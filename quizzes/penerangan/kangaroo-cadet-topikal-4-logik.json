@@ -1,0 +1,26 @@
+{
+ "penerangan": [
+  "[Cadet 2017 S2 · Logik susunan]\nLukis bulatan. Dari Yana ke kiri: ada 3 orang di antara Yana dan Dena. Dari Yana ke kanan: ada 6 orang di antara mereka.\nJumlah = Yana + Dena + 3 + 6 = 11.\nCara pantas: 4 + 7 = 11 (setiap orang dikira sekali).",
+  "[Cadet 2013 S6 · Prinsip sarang merpati]\nFikirkan kes paling malang: setiap bola yang diambil berlainan warna.\nAda 5 warna, jadi 5 bola pertama boleh semuanya berlainan warna.\nBola ke-6 pasti sama warna dengan salah satu daripadanya. Jawapan: 6.\nPerangkap: bilangan bola setiap warna (2, 3, 10…) tidak penting.",
+  "[Cadet 2016 S13 · Logik]\nPemain yang sampai ke perlawanan akhir mesti menang suku akhir dan separuh akhir, iaitu sekurang-kurangnya 2 kemenangan sebelum perlawanan akhir.\nKira kemenangan: Glen 3, Carl 2, Bart 1, Ed 1, lain-lain 0.\nHanya Glen dan Carl menang 2 kali atau lebih, jadi mereka bertemu di akhir (Glen menang).",
+  "[Cadet 2017 S14 · Logik]\nSenaraikan semua pasangan yang jumlahnya boleh dibahagi 5: 3 + 12 = 15 dan 8 + 12 = 20 sahaja.\nLina ada dalam kedua-dua pasangan, jadi Lina = 12. Ema dan Rita ialah 3 dan 8; Ema lebih muda, jadi Ema = 3, Rita = 8.\nUmur yang tinggal untuk Iva = 14.",
+  "[Cadet 2013 S19 · Logik]\nDua pasangan sama bulan (Andy-Eddy, Betty-Cathie) mesti mengambil bulan Mac dan April, jadi Dannie lahir pada 20/02/2001.\nDannie dan Eddy sama haribulan (20), jadi Eddy = 20/03/2001. Andy sebulan dengan Eddy → Andy = 12/03/2000.\nAndy dan Cathie sama haribulan (12) → Cathie = 12/04/2000. Tinggal Betty = 23/04/2001, tarikh paling lewat, jadi Betty paling muda.",
+  "[Cadet 2015 S11 · Prinsip sarang merpati]\nMurid lelaki tidak boleh ditambah lagi → setiap hari dalam seminggu sudah 'dipenuhi': 7 lelaki.\nMurid perempuan tidak boleh ditambah lagi → setiap bulan sudah dipenuhi: 12 perempuan.\nJumlah = 7 + 12 = 19.",
+  "[Cadet 2018 S16 · Logik]\nUndi belum dikira = 130 − 24 − 29 − 37 = 40.\nKes paling buruk: semua undi yang bukan untuk Aidel pergi kepada Fahmi (pesaing terdekat).\nJika Aidel dapat 16 lagi (53), Fahmi boleh dapat 24 lagi (53), seri. Jadi Aidel perlukan 17 (54 lawan paling banyak 52).",
+  "[Cadet 2015 S18 · Logik benar/bohong]\nKelima-lima jawapan berbeza, jadi paling banyak SATU orang bercakap benar.\nOrang yang bercakap benar = orang yang mengulang kaji, jadi bilangan yang mengulang kaji ialah 0 atau 1.\nJika 0, Pol bercakap benar, tetapi dia tidak mengulang kaji: bercanggah. Jadi 1 orang (Berta) mengulang kaji, dan kenyataannya benar.",
+  "[Cadet 2018 S14 · Prinsip sarang merpati]\n2018 ada 365 − 350 = 15 hari tidak cerah.\n31 hari tidak cukup: cerah dan tidak cerah boleh berselang-seli (16 cerah, 15 tidak cerah) tanpa dua hari cerah berturut-turut.\n32 hari: bahagikan kepada 16 pasangan hari berturutan. Hanya 15 hari tidak cerah, jadi sekurang-kurangnya satu pasangan kedua-duanya cerah. Jawapan: 32.",
+  "[Cadet 2014 S22 · Logik]\nBacaan di bawah 1000 adalah tepat: B + E = 800, B + C = 900, A + E = 700. Bacaan 1200 dan 2100 hanya bermaksud B + D ≥ 1000 dan C + E ≥ 1000.\nD ≥ 1000 − B, manakala C = 900 − B dan E = 800 − B. Jadi D lebih berat daripada C dan E.\nB dan A pula kecil (B + E = 800, A + E = 700). Jadi D paling berat."
+ ],
+ "jawapan": [
+  "C",
+  "E",
+  "B",
+  "A",
+  "B",
+  "B",
+  "E",
+  "B",
+  "D",
+  "D"
+ ]
+}

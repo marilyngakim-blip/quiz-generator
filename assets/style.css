@@ -301,3 +301,5 @@ footer b { font-family: 'Fredoka', sans-serif; color: var(--orange); font-weight
 .q-card .explain p { margin: 0; white-space: pre-line; line-height: 1.5; }
 
 .hist-date { display: block; font-size: .78rem; font-weight: 700; color: var(--muted); }
+
+.hero-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }

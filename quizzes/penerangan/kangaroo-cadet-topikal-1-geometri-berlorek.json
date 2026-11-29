@@ -1,0 +1,26 @@
+{
+ "penerangan": [
+  "[Cadet 2019 S8 · Geometri berlorek & luas]\nBahagikan setiap suku segi empat sama besar kepada 9 petak kecil seperti suku atas kiri. Jumlah = 4 × 9 = 36 petak kecil.\nBerlorek: 7 petak di suku atas kiri + 9 petak (seluruh suku bawah kanan) = 16.\n16/36 = 4/9.",
+  "[Cadet 2017 S4 · Geometri berlorek & luas]\nTinggi segi tiga membahagikannya kepada dua separuh yang sama (cermin).\nPada setiap jalur, bahagian hitam di satu sisi sama saiz dengan bahagian putih di sisi bertentangan.\nJadi jumlah putih = jumlah hitam → putih = 1/2.",
+  "[Cadet 2017 S9 · Geometri berlorek & luas]\nGelang hitam luar = 16 − 9 = 7 cm².\nGelang hitam dalam = 4 − 1 = 3 cm².\nJumlah = 7 + 3 = 10 cm².",
+  "[Cadet 2018 S8 · Geometri berlorek & luas]\nLuas segi empat sama = 3 × 3 = 9 cm², setiap bahagian = 3 cm².\nSegi tiga CDM: tapak DM, tinggi CD = 3. ½ × DM × 3 = 3 → DM = 2 cm.",
+  "[Cadet 2019 S17 · Geometri berlorek & luas]\nAda 4 baris, jadi tinggi setiap segi empat tepat = 6 ÷ 4 = 1.5 cm. Baris bawah ada 5 segi empat tepat merentasi 10 cm, jadi lebar = 2 cm.\nBilangan segi empat tepat = 5 + 4 + 3 + 2 = 14. Jumlah luas = 14 × 1.5 × 2 = 42 cm².\nLuas segi tiga = ½ × 10 × 6 = 30 cm². Berlorek = 42 − 30 = 12 cm².",
+  "[Cadet 2017 S18 · Geometri berlorek & luas]\nKawasan berlorek ialah dua segi tiga dengan tapak 1 cm (di atas dan di bawah). Tinggi masing-masing x dan y, dengan x + y = 8 cm.\nLuas = ½ × 1 × x + ½ × 1 × y = ½ × (x + y) = ½ × 8 = 4 cm².",
+  "[Cadet 2018 S19 · Geometri berlorek & luas]\nKatakan sisi satu petak = x cm. Lengkok bulatan yang 'keluar' dan 'masuk' saling menampung, jadi luas burung boleh dikira dalam petak penuh: jumlahnya 12 petak, iaitu 12x².\n12x² = 192 → x² = 16 → x = 4 cm.\nBendera = 6 petak × 4 petak = 24 cm × 16 cm.",
+  "[Cadet 2017 S23 · Geometri berlorek & luas]\nKatakan sisi segi empat sama kecil (berlian) = 1, jadi pepenjurunya √2.\nSisi alas meja = 5 pepenjuru = 5√2 → luas = 50. Sisi segi empat sama tengah = 3√2 → luas = 18. 16 berlian kecil → luas = 16.\nHitam = 50 − 18 − 16 = 16. Peratus = 16/50 × 100 = 32%.",
+  "[Cadet 2018 S21 · Geometri berlorek & luas]\nTitik L, M, N membahagikan sisi-sisi ABC dalam nisbah 1 : 2, jadi ABC boleh dibahagi kepada 9 segi tiga sama sisi kecil, setiap satu 36 ÷ 9 = 4 cm².\nSegi tiga LMN meliputi separuh daripada 6 segi tiga kecil itu.\nLuas LMN = ½ × 6 × 4 = 12 cm².",
+  "[Cadet 2019 S23 · Geometri berlorek & luas]\nKatakan sisi = 1, luas = 1. Segi tiga ARB: tapak AB = 1, tinggi 1 → luas ½.\nAQ dan BP bersilang di S, iaitu tepat di tengah AB pada tinggi ¼. Segi tiga ASB (tidak berlorek) = ½ × 1 × ¼ = ⅛.\nBerlorek = ½ − ⅛ = 3/8."
+ ],
+ "jawapan": [
+  "D",
+  "A",
+  "B",
+  "D",
+  "B",
+  "B",
+  "D",
+  "D",
+  "B",
+  "E"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "penerangan": [
+  "[Cadet 2014 S8 · Ruang 3D]\nKiub bersisi 3 unit memerlukan 3 × 3 × 3 = 27 kiub kecil.\nGeorg sudah ada 7 kiub, dan semuanya muat di dalam kiub 3 × 3 × 3 (satu di pusat dan enam di tengah setiap muka).\nPerlu ditambah 27 − 7 = 20.",
+  "[Cadet 2015 S4 · Ruang 3D]\nPada jalur mendatar 1-2-3-4, muka yang berselang satu adalah bertentangan: 1 dengan 3, dan 2 dengan 4.\nMuka 5 dilipat ke atas dan muka 6 dilipat ke bawah, jadi 5 bertentangan dengan 6.\nJumlah: 1 + 3 = 4, 2 + 4 = 6, 5 + 6 = 11.",
+  "[Cadet 2015 S7 · Ruang 3D]\nTiga segi empat tepat dilipat menjadi bahagian sisi prisma. Sisi YP bercantum dengan sisi UT, jadi titik Y bertemu titik U.\nSegi tiga WVU menjadi penutup atas. Bucu-bucunya mesti padan dengan hujung atas prisma: W kekal W, U = Y, maka V bertemu X.\nJadi sisi UV bertemu dengan sisi YX (XY).",
+  "[Cadet 2013 S14 · Ruang 3D]\nLipat setiap bentangan dalam fikiran: jalur empat petak menjadi gelang, kemudian segi tiga-segi tiga menutup dua hujung terbuka.\nBagi bentangan 1, 2, 4 dan 5, setiap hujung kiub ditutup oleh dua segi tiga yang bercantum.\nBagi bentangan 3, kepak bawah bertindih dengan kepak lain dan satu hujung tidak tertutup, jadi bentangan 3 tidak boleh membentuk kiub.",
+  "[Cadet 2013 S20 · Ruang 3D]\nDari belakang, kita nampak lajur yang paling tinggi dalam setiap lajur grid.\nLajur kiri hingga kanan (dari depan): maksimum 4, 3, 3, 2.\nDari belakang, kiri dan kanan bertukar: 2, 3, 3, 4. Pandangan ini ialah C.",
+  "[Cadet 2016 S14 · Ruang 3D]\nIkut susunan warna kiub (putih, kelabu, hitam) dari satu hujung ke hujung lain, dan arah setiap belokan.\nPilihan A, C, D dan E ialah bongkah yang sama dipusingkan.\nBongkah B ialah pantulan cermin bongkah asal (belokannya terbalik arah), jadi tidak boleh didapati dengan memutar sahaja.",
+  "[Cadet 2016 S18 · Ruang 3D]\nSetiap dadu ada 1 + 2 + … + 6 = 21 titik. Tujuh dadu = 7 × 21 = 147.\nDadu tengah tertutup sepenuhnya: 6 mukanya dilekatkan pada 6 dadu lain, dan setiap pasangan muka yang dilekatkan sama nilainya.\nTitik yang tersembunyi = 2 × 21 = 42 (semua muka dadu tengah + muka padanannya). Permukaan = 147 − 42 = 105.",
+  "[Cadet 2019 S20 · Ruang 3D]\nLipat setiap bentangan dan semak sama ada hujung-hujung garisan bertemu pada tepi kiub yang sama.\nPada A, B, C dan D, sekurang-kurangnya satu hujung garisan sampai ke tepi yang tidak bersambung dengan garisan pada muka sebelah, jadi laluan terputus.\nHanya E membentuk laluan tertutup yang lengkap.",
+  "[Cadet 2016 S21 · Ruang 3D]\nKiub kelabu berada di lapisan atas, bukan di tepi. Kira lapisan demi lapisan.\nLapisan atas: kiub asal + 4 jiran (hari 1) + 6 lagi (hari 2) = 11.\nLapisan kedua: kiub di bawahnya (hari 1) + 4 jirannya (hari 2) = 5.\nLapisan ketiga: 1 kiub (hari 2). Jumlah = 11 + 5 + 1 = 17.\nNota: skema buku menulis huruf A, tetapi penyelesaiannya sendiri memberi 17, iaitu pilihan E.",
+  "[Cadet 2017 S24 · Ruang 3D]\nKiub besar 5 × 5 × 5. Setiap terowong melalui 5 kiub, jadi 9 terowong = 9 × 5 = 45 kiub jika tiada pertindihan.\nTerowong bersilang: ada 3 tempat di mana tiga terowong bertemu. Setiap tempat itu dikira 3 kali, sepatutnya sekali, jadi lebih 2 setiap satu.\nKiub tidak digunakan = 45 − 3 × 2 = 39."
+ ],
+ "jawapan": [
+  "E",
+  "A",
+  "C",
+  "C",
+  "C",
+  "B",
+  "D",
+  "E",
+  "E",
+  "D"
+ ]
+}

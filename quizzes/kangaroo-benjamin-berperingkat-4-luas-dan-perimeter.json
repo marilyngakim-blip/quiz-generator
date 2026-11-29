@@ -1,0 +1,150 @@
+{
+ "id": "kangaroo-benjamin-berperingkat-4-luas-dan-perimeter",
+ "title": "Kangaroo Benjamin Berperingkat 4 Luas dan Perimeter",
+ "createdAt": "2026-11-29T11:59:53.000Z",
+ "questions": [
+  {
+   "q": "What is the perimeter of this rectangle? / Apakah perimeter segi empat tepat ini?",
+   "options": [
+    "26 cm",
+    "30 cm",
+    "40 cm",
+    "52 cm",
+    "80 cm"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-berperingkat-4/BB4_Q01.png"
+  },
+  {
+   "q": "What is the area of this rectangle? / Apakah luas segi empat tepat ini?",
+   "options": [
+    "11 cm²",
+    "22 cm²",
+    "28 cm²",
+    "32 cm²",
+    "56 cm²"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-berperingkat-4/BB4_Q02.png"
+  },
+  {
+   "q": "What fraction of the big square is shaded? / Berapakah pecahan segi empat sama besar yang berlorek?",
+   "options": [
+    "1/8",
+    "1/6",
+    "1/5",
+    "1/4",
+    "3/8"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-berperingkat-4/BB4_Q03.png"
+  },
+  {
+   "q": "A square has a perimeter of 36 cm. What is its area? / Sebuah segi empat sama mempunyai perimeter 36 cm. Apakah luasnya?",
+   "options": [
+    "9 cm²",
+    "36 cm²",
+    "72 cm²",
+    "81 cm²",
+    "144 cm²"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "All the corners of this shape are right angles. What is its perimeter? / Semua bucu bentuk ini ialah sudut tegak. Apakah perimeternya?",
+   "options": [
+    "17 cm",
+    "28 cm",
+    "34 cm",
+    "40 cm",
+    "70 cm"
+   ],
+   "marks": 2,
+   "image": "img/kangaroo-benjamin-berperingkat-4/BB4_Q05.png"
+  },
+  {
+   "q": "All the corners of this shape are right angles. What is its area? / Semua bucu bentuk ini ialah sudut tegak. Apakah luasnya?",
+   "options": [
+    "38 cm²",
+    "46 cm²",
+    "50 cm²",
+    "54 cm²",
+    "62 cm²"
+   ],
+   "marks": 2,
+   "image": "img/kangaroo-benjamin-berperingkat-4/BB4_Q06.png"
+  },
+  {
+   "q": "What fraction of the big square is shaded? / Berapakah pecahan segi empat sama besar yang berlorek?",
+   "options": [
+    "1/8",
+    "3/16",
+    "1/4",
+    "5/16",
+    "3/8"
+   ],
+   "marks": 2,
+   "image": "img/kangaroo-benjamin-berperingkat-4/BB4_Q07.png"
+  },
+  {
+   "q": "Three squares with sides 2 cm, 3 cm and 4 cm are placed side by side as shown. What is the perimeter of the whole shape? / Tiga segi empat sama bersisi 2 cm, 3 cm dan 4 cm disusun bersebelahan seperti ditunjukkan. Apakah perimeter seluruh bentuk itu?",
+   "options": [
+    "18 cm",
+    "24 cm",
+    "26 cm",
+    "29 cm",
+    "36 cm"
+   ],
+   "marks": 2,
+   "image": "img/kangaroo-benjamin-berperingkat-4/BB4_Q08.png"
+  },
+  {
+   "q": "A big square with sides of 10 cm is made of 4 identical rectangles around a small square with sides of 4 cm. What is the perimeter of one rectangle? / Sebuah segi empat sama besar bersisi 10 cm dibina daripada 4 segi empat tepat yang sama di sekeliling segi empat sama kecil bersisi 4 cm. Apakah perimeter satu segi empat tepat?",
+   "options": [
+    "10 cm",
+    "12 cm",
+    "14 cm",
+    "16 cm",
+    "20 cm"
+   ],
+   "marks": 3,
+   "image": "img/kangaroo-benjamin-berperingkat-4/BB4_Q09.png"
+  },
+  {
+   "q": "The rectangle measures 12 cm by 8 cm. P is a point on the top side. What is the area of the shaded triangle? / Segi empat tepat ini berukuran 12 cm × 8 cm. P ialah satu titik pada sisi atas. Apakah luas segi tiga berlorek?",
+   "options": [
+    "48 cm²",
+    "54 cm²",
+    "60 cm²",
+    "64 cm²",
+    "96 cm²"
+   ],
+   "marks": 3,
+   "image": "img/kangaroo-benjamin-berperingkat-4/BB4_Q10.png"
+  },
+  {
+   "q": "The midpoints of the sides of the big square are joined to make a second square. The midpoints of the second square are joined to make a third square. What fraction of the big square is shaded? / Titik tengah sisi segi empat sama besar disambung untuk membentuk segi empat sama kedua. Titik tengah segi empat sama kedua pula disambung untuk membentuk segi empat sama ketiga. Berapakah pecahan segi empat sama besar yang berlorek?",
+   "options": [
+    "1/8",
+    "1/4",
+    "1/3",
+    "3/8",
+    "1/2"
+   ],
+   "marks": 3,
+   "image": "img/kangaroo-benjamin-berperingkat-4/BB4_Q11.png"
+  },
+  {
+   "q": "This rectangle is made of 5 squares. The two smallest squares have sides of 1 cm. What is the perimeter of the rectangle? / Segi empat tepat ini dibina daripada 5 segi empat sama. Dua segi empat sama yang paling kecil bersisi 1 cm. Apakah perimeter segi empat tepat itu?",
+   "options": [
+    "21 cm",
+    "24 cm",
+    "25 cm",
+    "26 cm",
+    "30 cm"
+   ],
+   "marks": 3,
+   "image": "img/kangaroo-benjamin-berperingkat-4/BB4_Q12.png"
+  }
+ ]
+}

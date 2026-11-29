@@ -1,0 +1,30 @@
+{
+ "penerangan": [
+  "[Tahap 1 Asas · Perimeter]\nStrategi: perimeter ialah jumlah panjang semua sisi.\n8 + 5 + 8 + 5 = 26 cm.\n(40 ialah luas 8 × 5, bukan perimeter.)",
+  "[Tahap 1 Asas · Luas]\nStrategi: luas segi empat tepat = panjang × lebar.\n7 × 4 = 28 cm².\n(22 ialah perimeter, iaitu jarak sekeliling.)",
+  "[Tahap 1 Asas · Pecahan berlorek]\nStrategi: pecahan = bilangan petak berlorek ÷ jumlah petak.\nAda 6 petak berlorek daripada 16 petak.\n6/16 = 3/8 (bahagi atas dan bawah dengan 2).",
+  "[Tahap 1 Asas · Segi empat sama]\nStrategi: cari panjang sisi dahulu.\nSegi empat sama ada 4 sisi yang sama: 36 ÷ 4 = 9 cm.\nLuas = 9 × 9 = 81 cm².",
+  "[Tahap 2 Latih · Perimeter]\nStrategi (lanjutan soalan 1): tolak sisi bahagian yang \"masuk\" ke luar. Perimeter bentuk L sama dengan segi empat tepat 10 × 7.\nSisi mendatar di atas: jumlahnya 10 cm. Sisi menegak di kanan: jumlahnya 7 cm.\nPerimeter = 10 + 7 + 10 + 7 = 34 cm. Saiz potongan tidak diperlukan!",
+  "[Tahap 2 Latih · Luas]\nStrategi (lanjutan soalan 2): luas bentuk L = segi empat tepat besar − bahagian yang dipotong.\nSegi empat tepat besar: 9 × 6 = 54 cm². Bahagian yang dipotong: 4 × 2 = 8 cm².\nLuas = 54 − 8 = 46 cm².",
+  "[Tahap 2 Latih · Pecahan berlorek]\nStrategi (lanjutan soalan 3): dua separuh petak = satu petak penuh.\nAda 2 petak penuh dan 6 separuh petak (= 3 petak penuh).\nJumlah = 5 petak daripada 16 → 5/16.",
+  "[Tahap 2 Latih · Segi empat sama]\nStrategi (lanjutan soalan 5): bentuk ini seperti tangga — tolak anak tangga ke luar.\nLebar = 2 + 3 + 4 = 9 cm. Tinggi = 4 cm (segi empat sama paling besar).\nPerimeter = 2 × (9 + 4) = 26 cm. (36 salah kerana sisi yang bersentuhan bukan perimeter.)",
+  "[Tahap 3 Cabaran Kangaroo · Perimeter]\nStrategi (lanjutan soalan 5): namakan sisi panjang segi empat tepat a dan sisi pendek b.\nSisi segi empat sama besar = a + b = 10 cm.\nPerimeter satu segi empat tepat = 2 × (a + b) = 2 × 10 = 20 cm.\n(Semak: a − b = 4, jadi a = 7, b = 3; 7 + 3 + 7 + 3 = 20.)",
+  "[Tahap 3 Cabaran Kangaroo · Luas]\nStrategi (lanjutan soalan 6): luas segi tiga = ½ × tapak × tinggi.\nTapak = 12 cm (sisi bawah). Tinggi = 8 cm (dari P tegak ke bawah).\nLuas = ½ × 12 × 8 = 48 cm², iaitu separuh segi empat tepat — di mana-mana pun P berada.",
+  "[Tahap 3 Cabaran Kangaroo · Pecahan berlorek]\nStrategi (lanjutan soalan 7): menyambung titik tengah sisi segi empat sama menghasilkan segi empat sama baharu yang luasnya SEPARUH.\n(Lipat empat segi tiga di bucu ke dalam — ia menutup tepat segi empat sama di tengah.)\nSegi empat sama kedua = 1/2, segi empat sama ketiga = 1/4.\nKawasan berlorek = 1/2 − 1/4 = 1/4.",
+  "[Tahap 3 Cabaran Kangaroo · Segi empat sama]\nStrategi (lanjutan soalan 8): mulakan dengan segi empat sama terkecil, kemudian cari sisi segi empat sama di sebelahnya satu demi satu.\n1 + 1 = 2 cm; kemudian 1 + 2 = 3 cm; kemudian 2 + 3 = 5 cm.\nSegi empat tepat: 5 cm × 8 cm (3 + 5 = 8). Perimeter = 2 × (5 + 8) = 26 cm."
+ ],
+ "jawapan": [
+  "A",
+  "C",
+  "E",
+  "D",
+  "C",
+  "B",
+  "D",
+  "C",
+  "E",
+  "A",
+  "B",
+  "D"
+ ]
+}

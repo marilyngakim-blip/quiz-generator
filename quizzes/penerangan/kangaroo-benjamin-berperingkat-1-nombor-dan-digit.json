@@ -1,0 +1,30 @@
+{
+ "penerangan": [
+  "[Tahap 1 Asas · Digit hilang]\nStrategi: kerja dari digit sa dahulu.\n□ + 7 mesti berakhir dengan 3, jadi □ + 7 = 13 → □ = 6 (bawa 1 ke puluh).\nSemak: 46 + 27 = 73 ✓.",
+  "[Tahap 1 Asas · Kebolehbahagian]\nStrategi: nombor boleh dibahagi 3 jika hasil tambah digitnya boleh dibahagi 3.\n3 + 1 + 5 = 9, jadi 315 boleh dibahagi 3 (315 ÷ 3 = 105).\nYang lain: 2+1+4 = 7, 4+1+8 = 13, 5+0+2 = 7, 5+2+0 = 7. Tidak boleh.",
+  "[Tahap 1 Asas · Nilai tempat]\nStrategi: letak digit terkecil di tempat paling bernilai, tetapi digit pertama tidak boleh 0.\nRibu: 3 (bukan 0). Kemudian 0, 5, 7 → 3057.\n(0357 hanya nombor 3 digit, iaitu 357.)",
+  "[Tahap 1 Asas · Tertib operasi]\nStrategi: buat × dan ÷ dahulu, kemudian + dan −.\n2 + 0 + 2 + 7 = 11; 2 × 0 + 2 × 7 = 0 + 14 = 14; 2 + 0 × 2 × 7 = 2 + 0 = 2; 2027 − 2000 = 27; 20 + 27 = 47.\nTerbesar: 20 + 27 = 47.",
+  "[Tahap 2 Latih · Digit hilang]\nStrategi (lanjutan soalan 1): mulakan dengan digit sa, dan ingat \"pinjam\".\nSa: □ − 4 mesti memberi 9. Ini hanya boleh jika kita pinjam 10: (10 + □) − 4 = 9 → □ = 3.\nSemak: 73 − 34 = 39 ✓.",
+  "[Tahap 2 Latih · Kebolehbahagian]\nStrategi (lanjutan soalan 2): nombor boleh dibahagi 9 jika hasil tambah digitnya boleh dibahagi 9.\n5 + 2 + 8 = 15. Gandaan 9 seterusnya ialah 18, jadi □ = 18 − 15 = 3.\nSemak: 5238 ÷ 9 = 582 ✓.",
+  "[Tahap 2 Latih · Nilai tempat]\nStrategi (lanjutan soalan 3): senaraikan secara teratur mengikut digit ratus.\nRatus 1: 102, 111, 120. Ratus 2: 201, 210. Ratus 3: 300.\nJumlah: 6 nombor.",
+  "[Tahap 2 Latih · Tertib operasi]\nStrategi (lanjutan soalan 4): × dan ÷ dahulu, kemudian + dan − dari kiri ke kanan.\n4 × 3 = 12 dan 6 ÷ 2 = 3.\n20 − 12 + 3 = 11.\n(27 ialah jawapan jika dikira terus dari kiri ke kanan, iaitu salah.)",
+  "[Tahap 3 Cabaran Kangaroo · Digit hilang]\nStrategi (lanjutan soalan 5): tulis nombor mengikut nilai tempat.\nAB + BA = (10A + B) + (10B + A) = 11A + 11B = 11 × (A + B).\n11 × (A + B) = 132 → A + B = 12.\nNombornya: 39, 48, 57, 66, 75, 84, 93 → 7 nombor.",
+  "[Tahap 3 Cabaran Kangaroo · Kebolehbahagian]\nStrategi (lanjutan soalan 6): nombor itu ialah 1 lebih daripada gandaan sepunya 2, 3, 4, 5 dan 6.\nGandaan sepunya terkecil bagi 2, 3, 4, 5 dan 6 ialah 60.\nJadi nombor itu = 60 + 1 = 61. Semak: 61 ÷ 4 = 15 baki 1 ✓, 61 ÷ 6 = 10 baki 1 ✓.",
+  "[Tahap 3 Cabaran Kangaroo · Nilai tempat]\nStrategi (lanjutan soalan 7): kira digit sa dan digit puluh secara berasingan.\nDigit sa 2: 2, 12, 22, …, 92 → 10 kali.\nDigit puluh 2: 20, 21, …, 29 → 10 kali.\nJumlah: 20 kali. (Nombor 22 ada dua digit 2, jadi ia dikira dua kali.)",
+  "[Tahap 3 Cabaran Kangaroo · Tertib operasi]\nStrategi (lanjutan soalan 8): darab menjadikan nombor besar, tetapi darab dengan 1 tidak menambah apa-apa.\n8 × 4 × 2 = 64. Untuk nombor 1, + 1 lebih baik daripada × 1.\nTerbesar: 8 × 4 × 2 + 1 = 65."
+ ],
+ "jawapan": [
+  "C",
+  "B",
+  "A",
+  "E",
+  "B",
+  "A",
+  "D",
+  "A",
+  "C",
+  "B",
+  "E",
+  "D"
+ ]
+}

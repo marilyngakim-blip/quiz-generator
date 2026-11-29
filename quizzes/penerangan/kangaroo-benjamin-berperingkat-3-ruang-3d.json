@@ -1,0 +1,30 @@
+{
+ "penerangan": [
+  "[Tahap 1 Asas · Kira kubus]\nStrategi: kira lajur demi lajur (atau lapisan demi lapisan).\nLajur: 3 + 2 + 1 = 6.\nAtau lapisan: bawah 3, tengah 2, atas 1 → 6.",
+  "[Tahap 1 Asas · Kubus dicat]\nStrategi: tentukan kedudukan setiap kubus kecil. Kubus di bucu mempunyai 3 muka di luar.\nDalam kubus 2 × 2 × 2, SEMUA 8 kubus kecil berada di bucu.\nJadi 8 kubus kecil mempunyai 3 muka biru.",
+  "[Tahap 1 Asas · Bentangan dan dadu]\nStrategi: bayangkan melipat. Dalam baris 4 petak, petak sisi (\"sayap\") mesti berada satu di setiap sebelah.\nDalam C, kedua-dua sayap berada di sebelah kiri, jadi kedua-duanya menjadi muka kiri dan bertindih.\nA, B, D dan E boleh dilipat menjadi kubus.",
+  "[Tahap 1 Asas · Pandangan]\nStrategi: dari atas, setiap timbunan kelihatan sebagai SATU petak sahaja, walau berapa pun tingginya.\nAda 4 timbunan: 3 sebaris di belakang dan 1 di hadapan timbunan tengah.\nPandangan atas berbentuk T dengan 4 petak → A.",
+  "[Tahap 2 Latih · Kira kubus]\nStrategi (lanjutan soalan 1): kira tinggi setiap timbunan dari bahagian atasnya, termasuk kubus yang tersorok di bawah.\nBaris belakang: 3, 2, 1. Baris hadapan: 2, 1, 1.\nJumlah = 6 + 4 = 10.",
+  "[Tahap 2 Latih · Kubus dicat]\nStrategi (lanjutan soalan 2): kenal pasti jenis kedudukan.\nBucu: 3 muka biru (8 kubus). Tepi, bukan bucu: 2 muka (12). Tengah setiap muka: 1 muka. Paling dalam: 0 muka (1 kubus).\nSetiap muka besar ada 1 kubus di tengah, dan kubus ada 6 muka → 6.",
+  "[Tahap 2 Latih · Bentangan dan dadu]\nStrategi (lanjutan soalan 3): dua peraturan muka bertentangan dalam bentangan:\n(1) dua petak dalam satu garis lurus yang dipisahkan oleh satu petak; (2) dua petak di hujung bentuk \"Z\".\nPetak 1, 2, 3, 4 membentuk bentuk Z (1 → 2 mendatar, turun ke 3, kemudian 4). Hujungnya ialah 1 dan 4.\nJadi 4 bertentangan dengan 1 (begitu juga 2 dengan 5, dan 3 dengan 6).",
+  "[Tahap 2 Latih · Pandangan]\nStrategi (lanjutan soalan 4): dari hadapan, setiap lajur menunjukkan timbunan yang PALING TINGGI dalam lajur itu.\nLajur kiri: depan 1, belakang 2 → nampak 2. Lajur tengah: depan 1, belakang 3 → nampak 3. Lajur kanan: depan 2, belakang 1 → nampak 2.\nPandangan hadapan: 2, 3, 2 → A.",
+  "[Tahap 3 Cabaran Kangaroo · Kira kubus]\nStrategi (lanjutan soalan 5): kira lapisan demi lapisan. Setiap lapisan ialah segi empat sama.\nLapisan bawah 4 × 4 = 16, kemudian 3 × 3 = 9, 2 × 2 = 4, dan 1 × 1 = 1.\nJumlah = 16 + 9 + 4 + 1 = 30.",
+  "[Tahap 3 Cabaran Kangaroo · Kubus dicat]\nStrategi (lanjutan soalan 6): pada setiap muka besar 4 × 4, kubus yang hanya ada 1 muka biru ialah petak di bahagian tengah (bukan di tepi): 2 × 2 = 4.\nKubus ada 6 muka: 6 × 4 = 24.",
+  "[Tahap 3 Cabaran Kangaroo · Bentangan dan dadu]\nStrategi (lanjutan soalan 7): apabila dadu berguling ke satu arah, muka di sebelah bertentangan dengan arah itu naik ke atas. Catat 6 muka selepas setiap guling.\nMula: atas 1, depan 2, kanan 3 (bawah 6, belakang 5, kiri 4).\nGuling 1 (kanan): kiri naik → atas 4, kiri 6, kanan 1, bawah 3.\nGuling 2 (belakang): depan naik → atas 2, depan 3, belakang 4, bawah 5.\nGuling 3 (kanan): kiri naik → atas 6.",
+  "[Tahap 3 Cabaran Kangaroo · Pandangan]\nStrategi (lanjutan soalan 8): pandangan hadapan menunjukkan 3 lajur, pandangan kanan menunjukkan 2 baris. Jadi binaan itu ada 3 × 2 = 6 timbunan.\nSetiap timbunan tidak boleh lebih tinggi daripada lajurnya (hadapan) DAN barisnya (sisi). Untuk paling banyak, ambil nombor yang lebih kecil.\nBaris tinggi 3: 3, 1, 2 → 6. Baris tinggi 2: 2, 1, 2 → 5.\nJumlah paling banyak = 6 + 5 = 11."
+ ],
+ "jawapan": [
+  "B",
+  "E",
+  "C",
+  "A",
+  "D",
+  "B",
+  "C",
+  "A",
+  "D",
+  "C",
+  "E",
+  "D"
+ ]
+}

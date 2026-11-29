@@ -1,0 +1,30 @@
+{
+ "penerangan": [
+  "[Tahap 1 Asas · Kira bentuk]\nStrategi: kira secara teratur mengikut bilangan bahagian kecil yang membentuk segi tiga.\n1 bahagian: 3 segi tiga. 2 bahagian bersebelahan: 2 segi tiga. 3 bahagian: 1 segi tiga.\nJumlah = 3 + 2 + 1 = 6.",
+  "[Tahap 1 Asas · Putaran]\nStrategi: ikut satu petak yang mudah dikenal, contohnya petak hitam di bucu kiri atas.\nSuku pusingan ikut arah jam: bucu kiri atas → bucu kanan atas, kanan atas → kanan bawah, dan seterusnya.\nSemak setiap petak hitam dengan cara ini → C.",
+  "[Tahap 1 Asas · Kad lut sinar]\nStrategi: kad itu lut sinar, jadi petak yang hitam pada SALAH SATU kad akan kelihatan hitam.\nGabungkan semua petak hitam daripada kedua-dua kad: dua garis pepenjuru membentuk huruf X.\nJawapan: B.",
+  "[Tahap 1 Asas · Laluan dan arah]\nStrategi: ikut arahan satu demi satu dan sentiasa ingat arah robot menghadap. \"Pusing kiri\" ialah kiri bagi robot.\nMaju 3 ke atas → pusing kiri (kini menghadap ke kiri) → maju 2 → pusing kiri (kini menghadap ke bawah) → maju 1.\nRobot berhenti di C.",
+  "[Tahap 2 Latih · Kira bentuk]\nStrategi (lanjutan soalan 1): kira mengikut panjang.\nPanjang 1 petak: 4. Panjang 2: 3. Panjang 3: 2. Panjang 4: 1.\nJumlah = 4 + 3 + 2 + 1 = 10.",
+  "[Tahap 2 Latih · Cermin]\nStrategi (lanjutan soalan 2): cermin menterbalikkan SELURUH perkataan kiri-kanan.\nHuruf terakhir menjadi yang pertama, DAN setiap huruf juga terbalik (P dan E menghadap ke kiri).\nB hanya menukar susunan huruf; D hanya menterbalikkan setiap huruf. Hanya A betul.",
+  "[Tahap 2 Latih · Kad lut sinar]\nStrategi (lanjutan soalan 3): buat satu langkah pada satu masa.\nLangkah 1: terbalikkan kad 2 — petak di kiri pindah ke kanan dan sebaliknya.\nLangkah 2: gabungkan petak hitam kad 1 dengan kad 2 yang sudah diterbalikkan → E.",
+  "[Tahap 2 Latih · Laluan dan arah]\nStrategi (lanjutan soalan 4): lukis laluan sinar dengan pensel, satu petak demi satu petak.\nCermin \"\\\": sinar bergerak ke kanan membelok ke bawah. Cermin \"/\": sinar bergerak ke bawah membelok ke kiri.\nSinar bergerak ke kanan, kena cermin pertama → turun 2 petak, kena cermin kedua → ke kiri, keluar di A.",
+  "[Tahap 3 Cabaran Kangaroo · Kira bentuk]\nStrategi (lanjutan soalan 5): satu segi empat tepat ditentukan oleh 2 garis menegak dan 2 garis mendatar.\nAda 4 garis menegak → 6 cara memilih 2. Ada 3 garis mendatar → 3 cara memilih 2.\nJumlah = 6 × 3 = 18. (Cara lain: setiap baris ada 6, dua baris 12, ditambah 6 yang merentasi kedua-dua baris.)",
+  "[Tahap 3 Cabaran Kangaroo · Cermin]\nStrategi (lanjutan soalan 6): cermin menterbalikkan susunan digit DAN setiap digit.\nDalam cermin, digit 2 kelihatan seperti 5, digit 5 kelihatan seperti 2, manakala 0 dan 1 kelihatan sama.\nBaca dari kanan ke kiri sambil menterbalikkan setiap digit: \"02:51\" → 1, 2, :, 5, 0.\nMasa sebenar: 12:50.",
+  "[Tahap 3 Cabaran Kangaroo · Kad lut sinar]\nStrategi (lanjutan soalan 7): lukis dahulu kad yang diputar, kemudian gabungkan.\nSetiap kad ada 4 petak hitam. Selepas diputar, 2 petak hitam jatuh di atas petak yang sudah hitam.\nJumlah = 4 + 4 − 2 = 6.",
+  "[Tahap 3 Cabaran Kangaroo · Laluan dan arah]\nStrategi (lanjutan soalan 8): ikut sinar petak demi petak dan tanda arah selepas setiap cermin.\nKe kanan → cermin \"/\" → ke atas → cermin \"/\" → ke kanan → cermin \"\\\" → ke bawah → cermin \"\\\" → ke kanan.\nSinar keluar di D."
+ ],
+ "jawapan": [
+  "B",
+  "C",
+  "B",
+  "C",
+  "E",
+  "A",
+  "E",
+  "A",
+  "D",
+  "E",
+  "B",
+  "D"
+ ]
+}

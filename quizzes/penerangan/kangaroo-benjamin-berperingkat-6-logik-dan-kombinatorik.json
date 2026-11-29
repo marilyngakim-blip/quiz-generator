@@ -1,0 +1,30 @@
+{
+ "penerangan": [
+  "[Tahap 1 Asas · Benar dan bohong]\nStrategi: kata-kata pembohong sentiasa salah, jadi yang benar ialah LAWANNYA.\nLawan \"saya ada dua ekor kucing\" ialah \"saya TIDAK ada dua ekor kucing\".\nDia mungkin ada 0, 1, 3 atau lebih kucing — kita tidak tahu yang mana. Hanya B pasti benar.",
+  "[Tahap 1 Asas · Susunan]\nStrategi: sambungkan semua maklumat menjadi satu rantai.\nDina → Ali → Bala → Chong.\nPaling akhir: Chong.",
+  "[Tahap 1 Asas · Mengira susunan]\nStrategi: kira pilihan untuk setiap tempat.\nDigit puluh: 4 pilihan. Digit sa: 3 pilihan (tidak boleh sama dengan digit puluh).\n4 × 3 = 12.",
+  "[Tahap 1 Asas · Kes terburuk]\nStrategi: fikirkan nasib paling malang.\n12 orang pertama mungkin lahir dalam 12 bulan yang berbeza.\nOrang ke-13 pasti berkongsi bulan dengan seseorang → 13.",
+  "[Tahap 2 Latih · Benar dan bohong]\nStrategi (lanjutan soalan 1): uji setiap kemungkinan dan kira berapa ayat yang benar.\nHadiah di kotak 1: ayat 1 dan ayat 2 benar (2 ayat) ✗.\nHadiah di kotak 2: hanya ayat 3 benar ✓.\nHadiah di kotak 3: ayat 2 dan ayat 3 benar ✗. Jadi hadiah di kotak 2.",
+  "[Tahap 2 Latih · Susunan]\nStrategi (lanjutan soalan 2): tulis susunan selepas SETIAP langkah.\nMula: 1, 2, 3, 4, 5. Kereta 4 memotong 2 kereta: 1, 4, 2, 3, 5.\nKereta 5 memotong 3 kereta: 1, 5, 4, 2, 3.\nKereta 1 dipotong oleh 2 kereta: 5, 4, 1, 2, 3.",
+  "[Tahap 2 Latih · Mengira susunan]\nStrategi (lanjutan soalan 3): senaraikan pasangan secara teratur. Namakan murid A, B, C, D, E.\nAB, AC, AD, AE (4); BC, BD, BE (3); CD, CE (2); DE (1) → 4 + 3 + 2 + 1 = 10.\n(20 ialah jawapan jika AB dan BA dikira berlainan — tetapi ia pasangan yang sama.)",
+  "[Tahap 2 Latih · Kes terburuk]\nStrategi (lanjutan soalan 4): nasib paling malang — semua 10 stoking biru keluar dahulu.\nSelepas itu perlu 2 stoking merah: 10 + 2 = 12.\n(3 hanya memastikan sepasang stoking yang sama warna, bukan 2 merah.)",
+  "[Tahap 3 Cabaran Kangaroo · Benar dan bohong]\nStrategi (lanjutan soalan 5): mulakan dengan kenyataan yang boleh diuji terus.\nJika Ali pembohong, kata-katanya salah, jadi Bala jujur. Maka Ali dan Bala TIDAK mungkin kedua-duanya pembohong → kata Dina salah → Dina pembohong.\nChong berkata \"Dina pembohong\" → benar → Chong jujur. Bala berkata \"Chong pembohong\" → salah → Bala pembohong.\nAli berkata \"Bala pembohong\" → benar → Ali jujur. Pembohong: Bala dan Dina = 2 orang.",
+  "[Tahap 3 Cabaran Kangaroo · Susunan]\nStrategi (lanjutan soalan 6): lukis bulatan dengan 5 tempat. Letak Ben, Ana dan Cai bersebelahan dahulu.\nTinggal dua tempat: satu di sebelah Cai, satu di sebelah Ben. Dev tidak boleh di sebelah Ben → Dev di sebelah Cai, Eva di sebelah Ben.\nSusunan bulatan: Ben, Ana, Cai, Dev, Eva (kembali ke Ben). Yang duduk antara Dev dan Ben: Eva.",
+  "[Tahap 3 Cabaran Kangaroo · Mengira susunan]\nStrategi (lanjutan soalan 3 dan 7): pecahkan kepada kes, kemudian tambah.\n1 bendera: 3 isyarat. 2 bendera: 3 × 2 = 6. 3 bendera: 3 × 2 × 1 = 6.\nJumlah: 3 + 6 + 6 = 15.",
+  "[Tahap 3 Cabaran Kangaroo · Kes terburuk]\nStrategi (lanjutan soalan 8): nasib paling malang — ambil sebanyak mungkin tanpa mendapat 4 bola yang sama warna: 3 merah, 3 biru, 3 hijau = 9 bola.\nBola ke-10 pasti menjadikan salah satu warna 4 biji.\nJawapan: 10."
+ ],
+ "jawapan": [
+  "B",
+  "C",
+  "B",
+  "E",
+  "B",
+  "D",
+  "A",
+  "D",
+  "C",
+  "C",
+  "D",
+  "A"
+ ]
+}

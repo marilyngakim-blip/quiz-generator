@@ -1,0 +1,30 @@
+{
+ "penerangan": [
+  "[Tahap 1 Asas · Kira kubus]\nStrategi: kira mengikut lapisan, dari bawah ke atas.\nLapisan bawah: 3 kubus. Lapisan atas: 1 kubus.\nJumlah = 3 + 1 = 4.",
+  "[Tahap 1 Asas · Pandangan]\nStrategi: dari atas, kita hanya nampak bahagian atas setiap objek.\nBahagian atas kotak ialah segi empat sama; bahagian atas tin ialah bulatan.\nKotak di kiri, tin di kanan → C.",
+  "[Tahap 1 Asas · Bentangan kubus]\nStrategi: bentangan kubus mesti ada 6 petak, dan tiada dua petak yang bertindih apabila dilipat.\nPetua: jika ada blok 2 × 2 (B, E) atau 5 petak sebaris (C), ia bukan bentangan kubus.\nA pula ada dua petak di sebelah kiri yang kedua-duanya menjadi muka kiri, jadi bertindih.\nHanya D (bentuk salib) boleh dilipat menjadi kubus.",
+  "[Tahap 1 Asas · Perimeter]\nStrategi: perimeter ialah jarak sekeliling bentuk. Kira sisi di sepanjang tepi, bukan petak di dalamnya.\nPanjang 5 cm, lebar 2 cm: 5 + 2 + 5 + 2 = 14 cm.\n(10 ialah luas, iaitu bilangan petak, bukan perimeter.)",
+  "[Tahap 2 Latih · Kira kubus]\nStrategi (lanjutan soalan 1): kira lapisan demi lapisan, termasuk kubus yang tersembunyi.\nLapisan bawah: 2 baris × 3 kubus = 6 kubus (2 daripadanya tersembunyi di bawah kubus atas).\nLapisan atas: 2 kubus. Jumlah = 6 + 2 = 8.",
+  "[Tahap 2 Latih · Pandangan]\nStrategi: dari atas, kubus yang bertindan kelihatan sebagai SATU petak sahaja.\nAda 3 tempat yang berisi kubus (di satu tempat ada 2 kubus bertindan), jadi pandangan atas ialah 3 petak berbentuk L.\nBukan 4 petak, kerana dua kubus bertindan → B.",
+  "[Tahap 2 Latih · Bentangan kubus]\nStrategi: dalam satu baris petak, dua petak yang dipisahkan oleh SATU petak akan menjadi muka bertentangan.\nBaris tengah: ★ ● ▲ ■. Petak ★ dan ▲ dipisahkan oleh ●.\nJadi ▲ bertentangan dengan ★ (dan ● bertentangan dengan ■; ♥ bertentangan dengan ◆).",
+  "[Tahap 2 Latih · Perimeter]\nStrategi (lanjutan soalan 4): bayangkan anak tangga ditolak keluar sehingga bentuk menjadi segi empat sama 3 × 3. Perimeternya tidak berubah.\nSemua sisi mendatar anak tangga = 3 cm; semua sisi menegak anak tangga = 3 cm.\nPerimeter = 3 + 3 + 3 + 3 = 12 cm.",
+  "[Tahap 3 Cabaran Kangaroo · Kira kubus]\nStrategi (lanjutan soalan 5): kira kubus dalam bentuk itu mengikut lapisan, kemudian tolak daripada 27.\nKubus besar 3 × 3 × 3 = 27 kubus kecil.\nLapisan bawah 8 (satu bucu kosong), lapisan tengah 6, lapisan atas 3 → 17 kubus.\nPerlu lagi 27 − 17 = 10.",
+  "[Tahap 3 Cabaran Kangaroo · Pandangan]\nStrategi (lanjutan soalan 6): dari hadapan, setiap lajur menunjukkan timbunan yang PALING TINGGI dalam lajur itu. Kubus di belakang yang lebih rendah tersorok.\nLajur kiri: depan 1, belakang 3 → nampak 3. Lajur tengah: 1. Lajur kanan: depan 2 → nampak 2.\nPandangan hadapan: 3, 1, 2 → A.",
+  "[Tahap 3 Cabaran Kangaroo · Dadu]\nStrategi (lanjutan soalan 7): apabila dadu berguling ke satu arah, muka di sebelah BERTENTANGAN dengan arah itu naik ke atas.\nCari muka yang tersembunyi dahulu: bawah = 7 − 1 = 6, belakang = 7 − 2 = 5, kiri = 7 − 3 = 4.\nGuling ke belakang: muka hadapan (2) naik ke atas. Muka kiri masih 4.\nGuling ke kanan: muka kiri (4) naik ke atas. Jawapan: 4.",
+  "[Tahap 3 Cabaran Kangaroo · Perimeter]\nStrategi (lanjutan soalan 4 dan 8): kira berapa sisi segi empat sama yang membentuk perimeter segi empat tepat.\nAtas 3 sisi, bawah 3 sisi, kiri 1, kanan 1 → 8 sisi = 32 cm, jadi satu sisi = 32 ÷ 8 = 4 cm.\nPerimeter satu segi empat sama = 4 × 4 = 16 cm."
+ ],
+ "jawapan": [
+  "B",
+  "C",
+  "D",
+  "D",
+  "C",
+  "B",
+  "E",
+  "B",
+  "E",
+  "A",
+  "C",
+  "D"
+ ]
+}

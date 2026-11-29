@@ -1,0 +1,30 @@
+{
+ "penerangan": [
+  "[Tahap 1 Asas · Kira bentuk]\nStrategi: kira segi tiga kecil dahulu, kemudian segi tiga yang terbentuk apabila bahagian kecil digabungkan.\nSegi tiga kecil: 2 (kiri dan kanan).\nGabungan kedua-duanya membentuk 1 segi tiga besar.\nJumlah = 2 + 1 = 3.",
+  "[Tahap 1 Asas · Cermin]\nStrategi: cermin menukar kiri ↔ kanan, tetapi atas dan bawah tidak berubah.\nBendera asal berada di bahagian atas tiang dan menghala ke kanan.\nDalam cermin, bendera masih di bahagian atas tetapi menghala ke kiri → D.",
+  "[Tahap 1 Asas · Lipat dan potong]\nStrategi: bentuk yang dipotong di tepi lipatan menjadi berganda apabila kertas dibuka. Separuh bentuk menjadi bentuk penuh yang simetri pada garis lipatan.\nSeparuh bulatan di tepi lipatan → bulatan penuh di tengah-tengah kertas.\nJawapan: A.",
+  "[Tahap 1 Asas · Arah dan laluan]\nStrategi: gerak satu langkah demi satu langkah dan letak jari pada petak yang betul.\n→ → : 2 petak ke kanan. ↑ ↑ : 2 petak ke atas. → : 1 petak ke kanan.\nLebah berhenti di huruf B.",
+  "[Tahap 2 Latih · Kira bentuk]\nStrategi (lanjutan soalan 1): kira mengikut saiz.\nSaiz kecil (1 × 1): 4.\nSaiz besar (2 × 2): 1, iaitu seluruh gambar.\nJumlah = 4 + 1 = 5.",
+  "[Tahap 2 Latih · Cermin]\nStrategi: semak satu baris pada satu masa. Petak yang paling dekat dengan cermin kekal paling dekat dengan cermin.\nCermin menukar kiri ↔ kanan; baris atas kekal di atas, baris bawah kekal di bawah.\nHanya E menunjukkan setiap baris diterbalikkan kiri-kanan.",
+  "[Tahap 2 Latih · Lipat dan tebuk]\nStrategi: setiap lubang ditebuk melalui 2 lapisan kertas, jadi setiap lubang menjadi 2 lubang.\nLubang yang baharu ialah pantulan cermin lubang asal pada garis lipatan, bukan salinan yang dianjak.\nJadi ada 4 lubang yang simetri pada garis lipatan → C.",
+  "[Tahap 2 Latih · Arah dan laluan]\nStrategi (lanjutan soalan 4): uji setiap pilihan langkah demi langkah dengan jari. Berhenti sebaik sahaja laluan itu kena batu.\nB, C, D dan E masing-masing melalui petak batu.\nA: ↓ → → ↓ → → ↓ sampai ke bunga tanpa melalui batu.",
+  "[Tahap 3 Cabaran Kangaroo · Kira bentuk]\nStrategi (lanjutan soalan 5): kira mengikut saiz secara teratur.\nSaiz 1 × 1: 9.\nSaiz 2 × 2: 4 (kiri atas, kanan atas, kiri bawah, kanan bawah; ia bertindih).\nSaiz 3 × 3: 1.\nJumlah = 9 + 4 + 1 = 14.",
+  "[Tahap 3 Cabaran Kangaroo · Cermin dan putaran]\nStrategi (lanjutan soalan 6): buat satu langkah pada satu masa. Lukis hasil langkah pertama, kemudian buat langkah kedua.\nLangkah 1 (cermin): kiri ↔ kanan. Hasilnya ialah A, tetapi belum selesai.\nLangkah 2 (separuh pusingan): atas ↔ bawah DAN kiri ↔ kanan.\nKiri-kanan bertukar dua kali (kembali asal), jadi hasil akhir sama dengan menterbalikkan atas ↔ bawah sahaja → B.",
+  "[Tahap 3 Cabaran Kangaroo · Lipat dan tebuk]\nStrategi (lanjutan soalan 7): buka lipatan satu demi satu, mengikut urutan terbalik.\nBuka lipatan kedua (garis mendatar): 1 lubang → 2 lubang, satu di atas dan satu di bawah.\nBuka lipatan pertama (garis menegak): 2 lubang → 4 lubang.\nLubang ditebuk di sebelah garis lipatan menegak dan jauh dari lipatan mendatar, jadi 4 lubang berada dekat garis tengah menegak, di baris paling atas dan paling bawah → E.",
+  "[Tahap 3 Cabaran Kangaroo · Arah dan laluan]\nStrategi (lanjutan soalan 8): ikut arahan satu demi satu dan sentiasa ingat arah robot menghadap. \"Pusing kanan\" ialah kanan bagi robot, bukan kanan anda.\nMaju 2 ke atas → pusing kanan (kini menghadap ke kanan) → maju 3 → pusing kanan (kini menghadap ke bawah) → maju 1.\nRobot berhenti di C."
+ ],
+ "jawapan": [
+  "C",
+  "D",
+  "A",
+  "B",
+  "B",
+  "E",
+  "C",
+  "A",
+  "D",
+  "B",
+  "E",
+  "C"
+ ]
+}

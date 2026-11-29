@@ -1,0 +1,30 @@
+{
+ "penerangan": [
+  "[Tahap 1 Asas · Susunan]\nStrategi: susun nama dalam satu barisan, dari paling tinggi ke paling rendah.\nAli > Ben > Chong.\nPaling rendah: Chong.",
+  "[Tahap 1 Asas · Grid nombor]\nStrategi: cari baris atau lajur yang hampir penuh.\nBaris kedua sudah ada 2 dan 1.\nNombor yang tiada ialah 3, jadi ? = 3.",
+  "[Tahap 1 Asas · Padanan maklumat]\nStrategi: guna maklumat yang pasti dahulu, kemudian buang pilihan yang mustahil.\nAna = anjing. Tinggal kucing dan ikan untuk Bala dan Chen.\nBala bukan ikan → Bala = kucing (dan Chen = ikan).",
+  "[Tahap 1 Asas · Nasib paling malang]\nStrategi: fikirkan nasib yang paling malang.\n2 stoking pertama mungkin berlainan warna (1 hitam, 1 putih).\nStoking ke-3 pasti sama warna dengan salah satu daripadanya → 3.",
+  "[Tahap 2 Latih · Susunan]\nStrategi (lanjutan soalan 1): lukis 5 petak untuk tempat 1 hingga 5, dan isi maklumat yang pasti dahulu.\nTempat 1 = Dan, tempat 2 = Eva, tempat 5 = Fiza.\nTempat 3 dan 4 untuk Gopal dan Hana. Gopal di hadapan → tempat 3 = Gopal.",
+  "[Tahap 2 Latih · Grid nombor]\nStrategi (lanjutan soalan 2): cari nombor yang tiada dalam baris, kemudian semak lajur.\nBaris ketiga sudah ada 2 dan 3, jadi ? ialah 1 atau 4.\nLajur kedua sudah ada 4, jadi ? = 1.",
+  "[Tahap 2 Latih · Padanan maklumat]\nStrategi (lanjutan soalan 3): buat jadual nama × warna dan pangkah yang mustahil.\nDina = merah. Eli bukan biru, bukan kuning, bukan merah → Eli = hijau.\nTinggal biru dan kuning untuk Faiz dan Gina. Gina bukan biru → Gina = kuning.",
+  "[Tahap 2 Latih · Nasib paling malang]\nStrategi (lanjutan soalan 4): nasib paling malang, iaitu semua bola biru keluar dahulu.\n3 bola biru keluar dahulu, belum ada bola merah.\nBola ke-4 pasti merah → 4.",
+  "[Tahap 3 Cabaran Kangaroo · Susunan]\nStrategi (lanjutan soalan 5): sambungkan semua maklumat menjadi satu rantai.\nPam → Lina → Mei → Omar (Omar betul-betul selepas Mei).\nNora sebelum Pam, jadi susunannya: Nora, Pam, Lina, Mei, Omar.\nTempat kedua: Pam.",
+  "[Tahap 3 Cabaran Kangaroo · Grid nombor]\nStrategi (lanjutan soalan 6): jika ? belum pasti, cari petak lain dalam baris yang sama yang boleh dipastikan dahulu.\nPetak ?: baris 4 sudah ada 4, lajur 4 sudah ada 2 → ? ialah 1 atau 3.\nPetak baris 4, lajur 2: lajur 2 sudah ada 2 dan 3, baris 4 sudah ada 4 → petak itu mesti 1.\nKini baris 4 sudah ada 1 dan 4, jadi ? = 3.",
+  "[Tahap 3 Cabaran Kangaroo · Padanan maklumat]\nStrategi (lanjutan soalan 7): mulakan dengan maklumat yang pasti, kemudian uji kemungkinan.\nKiki di atas, jadi Jaya di bawah.\nJika Irfan dan Lim di bawah, tingkat bawah ada 3 orang (Irfan, Lim, Jaya). Mustahil, jadi Irfan dan Lim di atas.\nMona tidak setingkat dengan Irfan → Mona di bawah. Tingkat bawah: Jaya dan Mona.",
+  "[Tahap 3 Cabaran Kangaroo · Nasib paling malang]\nStrategi (lanjutan soalan 8): nasib paling malang, iaitu semua bola yang BUKAN merah keluar dahulu.\nBiru 4 + hijau 3 = 7 bola, belum ada bola merah.\nKemudian perlu 3 bola merah: 7 + 3 = 10."
+ ],
+ "jawapan": [
+  "C",
+  "C",
+  "B",
+  "B",
+  "D",
+  "A",
+  "D",
+  "C",
+  "E",
+  "C",
+  "B",
+  "D"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "penerangan": [
+  "[Tahap 1 Asas · Nombor hilang]\nStrategi: nombor yang hilang = jumlah tolak nombor yang diketahui.\n□ = 17 − 9 = 8.\nSemak: 9 + 8 = 17 ✓.",
+  "[Tahap 1 Asas · Kerja ke belakang]\nStrategi: kerja ke belakang dengan operasi songsang. Songsang bagi \"tambah 6\" ialah \"tolak 6\".\n15 − 6 = 9.\nSemak: 9 + 6 = 15 ✓.",
+  "[Tahap 1 Asas · Digit dan nilai tempat]\nStrategi: letak digit terbesar di tempat yang paling bernilai (ratus), kemudian puluh, kemudian sa.\nRatus: 8, puluh: 5, sa: 2 → 852.\n(882 menggunakan digit 8 dua kali, jadi tidak dibenarkan.)",
+  "[Tahap 1 Asas · Piramid nombor]\nStrategi: isi piramid dari bawah ke atas, satu baris pada satu masa.\nBaris tengah: 2 + 5 = 7 dan 5 + 3 = 8.\nBata atas: 7 + 8 = 15.",
+  "[Tahap 2 Latih · Nombor hilang]\nStrategi (lanjutan soalan 1): buang dahulu nombor yang diketahui.\n□ + □ = 19 − 7 = 12.\nDua nombor yang sama menjadi 12, jadi □ = 12 ÷ 2 = 6.\nSemak: 6 + 6 + 7 = 19 ✓.",
+  "[Tahap 2 Latih · Kerja ke belakang]\nStrategi (lanjutan soalan 2): kerja ke belakang dari jawapan, dan buat operasi songsang mengikut urutan terbalik.\n17 − 3 = 14 (songsang bagi \"tambah 3\").\n14 ÷ 2 = 7 (songsang bagi \"darab 2\").\nSemak: 7 × 2 + 3 = 17 ✓.",
+  "[Tahap 2 Latih · Digit dan nilai tempat]\nStrategi: senaraikan secara teratur, mulakan dengan digit puluh 1, kemudian 2, dan seterusnya.\n14, 23, 32, 41, 50.\nJangan lupa 50 (5 + 0 = 5). 05 bukan nombor 2 digit. Jumlah: 5 nombor.",
+  "[Tahap 2 Latih · Piramid nombor]\nStrategi (lanjutan soalan 4): bata tengah di baris bawah digunakan DUA kali untuk sampai ke atas.\nAtas = (4 + ?) + (? + 2) = 6 + ? + ?.\n6 + ? + ? = 18 → ? + ? = 12 → ? = 6.\nSemak: baris tengah 10 dan 8; 10 + 8 = 18 ✓.",
+  "[Tahap 3 Cabaran Kangaroo · Nombor hilang]\nStrategi (lanjutan soalan 5): mulakan dengan digit sa.\nSa: 3 + B mesti berakhir dengan 1, jadi 3 + B = 11 → B = 8 (bawa 1 ke puluh).\nPuluh: A + 2 + 1 = 7 → A = 4.\nSemak: 43 + 28 = 71 ✓. A + B = 4 + 8 = 12.",
+  "[Tahap 3 Cabaran Kangaroo · Kerja ke belakang]\nStrategi (lanjutan soalan 6): kerja ke belakang dari 5.\nSebelum makan 3 biji: 5 + 3 = 8.\nSebelum memberi separuh: 8 ialah separuh, jadi asalnya 8 × 2 = 16.\nSemak: 16 → beri 8 → tinggal 8 → makan 3 → tinggal 5 ✓.",
+  "[Tahap 3 Cabaran Kangaroo · Digit dan nilai tempat]\nStrategi (lanjutan soalan 3): digit di tempat puluh bernilai 10 kali ganda, jadi letak dua digit terbesar (4 dan 3) di tempat puluh.\nPuluh: 40 + 30 = 70. Sa: 2 + 1 = 3.\nContoh: 42 + 31 = 73 (atau 41 + 32 = 73). Jumlah terbesar = 73.",
+  "[Tahap 3 Cabaran Kangaroo · Piramid nombor]\nStrategi (lanjutan soalan 8): kira berapa kali setiap bata bawah \"digunakan\" untuk sampai ke atas.\nDua bata hujung digunakan 1 kali; dua bata tengah digunakan 3 kali setiap satu (atas = a + 3b + 3c + d).\nLetak nombor besar di tengah: 1 + 3 × 4 + 3 × 3 + 2 = 24.\nContoh: 1, 4, 3, 2 → 5, 7, 5 → 12, 12 → 24."
+ ],
+ "jawapan": [
+  "C",
+  "B",
+  "D",
+  "E",
+  "C",
+  "A",
+  "B",
+  "D",
+  "C",
+  "E",
+  "B",
+  "A"
+ ]
+}

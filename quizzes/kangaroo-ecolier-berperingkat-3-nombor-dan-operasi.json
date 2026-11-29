@@ -1,0 +1,142 @@
+{
+ "id": "kangaroo-ecolier-berperingkat-3-nombor-dan-operasi",
+ "title": "Kangaroo Ecolier Berperingkat 3 Nombor dan Operasi",
+ "createdAt": "2026-11-29T07:09:09.000Z",
+ "questions": [
+  {
+   "q": "Which number goes in the box? 9 + □ = 17 / Nombor manakah yang sesuai dalam petak? 9 + □ = 17",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "26"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Siti thinks of a number. She adds 6 to it and gets 15. What number did she think of? / Siti memikirkan satu nombor. Dia menambah 6 kepada nombor itu dan mendapat 15. Apakah nombor yang difikirkannya?",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11",
+    "21"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Using the digit cards 5, 2 and 8 once each, what is the largest 3-digit number you can make? / Menggunakan kad digit 5, 2 dan 8 sekali sahaja setiap satu, apakah nombor 3 digit terbesar yang boleh dibina?",
+   "options": [
+    "258",
+    "528",
+    "825",
+    "852",
+    "882"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "In this number pyramid, each brick is the sum of the two bricks below it. Which number goes in the top brick? / Dalam piramid nombor ini, setiap bata ialah hasil tambah dua bata di bawahnya. Nombor manakah di bata paling atas?",
+   "options": [
+    "7",
+    "10",
+    "12",
+    "13",
+    "15"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-ecolier-berperingkat-3/EB3_Q04.png"
+  },
+  {
+   "q": "Both boxes hold the same number. □ + □ + 7 = 19. What is the number? / Kedua-dua petak mengandungi nombor yang sama. □ + □ + 7 = 19. Apakah nombor itu?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "12",
+    "13"
+   ],
+   "marks": 2
+  },
+  {
+   "q": "Ravi thinks of a number. He multiplies it by 2 and then adds 3. He gets 17. What number did he think of? / Ravi memikirkan satu nombor. Dia mendarabnya dengan 2, kemudian menambah 3. Dia mendapat 17. Apakah nombor yang difikirkannya?",
+   "options": [
+    "7",
+    "8",
+    "10",
+    "14",
+    "17"
+   ],
+   "marks": 2
+  },
+  {
+   "q": "How many 2-digit numbers have digits that add up to 5? (Example: 23, because 2 + 3 = 5.) / Berapakah bilangan nombor 2 digit yang hasil tambah digitnya ialah 5? (Contoh: 23, kerana 2 + 3 = 5.)",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "9",
+    "10"
+   ],
+   "marks": 2
+  },
+  {
+   "q": "In this number pyramid, each brick is the sum of the two bricks below it. Which number is hidden under the question mark? / Dalam piramid nombor ini, setiap bata ialah hasil tambah dua bata di bawahnya. Nombor manakah yang tersembunyi di bawah tanda soal?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "12"
+   ],
+   "marks": 2,
+   "image": "img/kangaroo-ecolier-berperingkat-3/EB3_Q08.png"
+  },
+  {
+   "q": "A and B are digits. In the sum A3 + 2B = 71, both A3 and 2B are 2-digit numbers. What is A + B? / A dan B ialah digit. Dalam hasil tambah A3 + 2B = 71, kedua-dua A3 dan 2B ialah nombor 2 digit. Berapakah A + B?",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "marks": 3
+  },
+  {
+   "q": "Amy had some sweets. She gave half of them to her brother. Then she ate 3 sweets. Now she has 5 sweets left. How many sweets did Amy have at first? / Amy mempunyai beberapa biji gula-gula. Dia memberikan separuh daripadanya kepada adiknya. Kemudian dia makan 3 biji. Kini tinggal 5 biji. Berapakah bilangan gula-gula Amy pada mulanya?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "13",
+    "16"
+   ],
+   "marks": 3
+  },
+  {
+   "q": "Ali uses the digit cards 1, 2, 3 and 4, each exactly once, to make two 2-digit numbers. He adds the two numbers. What is the largest total he can get? / Ali menggunakan kad digit 1, 2, 3 dan 4, setiap satu sekali sahaja, untuk membina dua nombor 2 digit. Dia menjumlahkan kedua-dua nombor itu. Apakah jumlah terbesar yang boleh diperoleh?",
+   "options": [
+    "70",
+    "73",
+    "74",
+    "77",
+    "79"
+   ],
+   "marks": 3
+  },
+  {
+   "q": "The numbers 1, 2, 3 and 4 are written in the bottom row of this number pyramid, in any order. Each brick is the sum of the two bricks below it. What is the largest possible number in the top brick? / Nombor 1, 2, 3 dan 4 ditulis pada baris bawah piramid nombor ini dalam sebarang susunan. Setiap bata ialah hasil tambah dua bata di bawahnya. Apakah nombor terbesar yang mungkin di bata paling atas?",
+   "options": [
+    "24",
+    "25",
+    "26",
+    "27",
+    "30"
+   ],
+   "marks": 3,
+   "image": "img/kangaroo-ecolier-berperingkat-3/EB3_Q12.png"
+  }
+ ]
+}

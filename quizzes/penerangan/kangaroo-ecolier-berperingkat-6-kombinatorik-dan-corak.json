@@ -1,0 +1,30 @@
+{
+ "penerangan": [
+  "[Tahap 1 Asas · Corak nombor]\nStrategi: cari beza antara nombor yang bersebelahan.\nSetiap kali tambah 3: 2, 5, 8, 11.\nSeterusnya: 11 + 3 = 14.",
+  "[Tahap 1 Asas · Pilihan dan susunan]\nStrategi: senaraikan secara teratur.\nBaju merah dengan 3 skirt: 3 gabungan. Baju biru dengan 3 skirt: 3 gabungan.\nJumlah: 3 + 3 = 6 (atau 2 × 3 = 6).",
+  "[Tahap 1 Asas · Laluan grid]\nStrategi: senaraikan setiap laluan sebagai urutan anak panah.\n→ → ↓, → ↓ →, ↓ → →.\nJumlah: 3 laluan.",
+  "[Tahap 1 Asas · Jabat tangan]\nStrategi: senaraikan pasangan. Namakan mereka A, B dan C: A–B, A–C, B–C.\nJumlah: 3 jabat tangan.\n(A–B dan B–A ialah jabat tangan yang sama.)",
+  "[Tahap 2 Latih · Corak nombor]\nStrategi (lanjutan soalan 1): dari nombor pertama ke nombor ke-10 ada 9 lompatan, bukan 10.\nSetiap lompatan tambah 4: 9 × 4 = 36.\nNombor ke-10 = 3 + 36 = 39.",
+  "[Tahap 2 Latih · Pilihan dan susunan]\nStrategi (lanjutan soalan 2): tetapkan digit puluh, kemudian senaraikan digit sa.\nPuluh 1: 12, 13. Puluh 2: 21, 23. Puluh 3: 31, 32.\nJumlah: 6 (3 pilihan puluh × 2 pilihan sa).",
+  "[Tahap 2 Latih · Laluan grid]\nStrategi: tulis di setiap titik bilangan cara untuk sampai ke titik itu.\nTitik di tepi atas dan tepi kiri: 1 cara sahaja. Titik lain = cara dari kiri + cara dari atas.\nBaris 1: 1, 1, 1. Baris 2: 1, 2, 3. Baris 3: 1, 3, 6.\nJadi ada 6 laluan ke B.",
+  "[Tahap 2 Latih · Jabat tangan]\nStrategi (lanjutan soalan 4): orang pertama berjabat dengan 4 orang, orang kedua dengan 3 orang lagi, kemudian 2, kemudian 1.\n4 + 3 + 2 + 1 = 10.\n(20 ialah jawapan jika setiap jabat tangan dikira dua kali.)",
+  "[Tahap 3 Cabaran Kangaroo · Corak nombor]\nStrategi (lanjutan soalan 5): cari pola tambahan. Setiap segi empat sama baharu menambah 3 batang sahaja (satu sisi dikongsi).\nSegi empat pertama: 4 batang. 9 segi empat lagi: 9 × 3 = 27 batang.\nJumlah: 4 + 27 = 31. (40 salah kerana sisi yang dikongsi dikira dua kali.)",
+  "[Tahap 3 Cabaran Kangaroo · Pilihan dan susunan]\nStrategi (lanjutan soalan 6): tetapkan dahulu orang yang ada syarat.\nAna di tempat 1. Ben boleh di tempat 2 atau 3 sahaja.\nBen di tempat 2: Cai dan Dev di tempat 3 dan 4 → 2 cara. Ben di tempat 3: Cai dan Dev di tempat 2 dan 4 → 2 cara.\nJumlah: 2 + 2 = 4.",
+  "[Tahap 3 Cabaran Kangaroo · Laluan grid]\nStrategi (lanjutan soalan 7): tulis bilangan cara di setiap titik, iaitu cara dari kiri + cara dari atas.\nBaris 1: 1, 1, 1, 1. Baris 2: 1, 2, 3, 4. Baris 3: 1, 3, 6, 10.\nJadi ada 10 laluan ke B.",
+  "[Tahap 3 Cabaran Kangaroo · Jabat tangan]\nStrategi (lanjutan soalan 8): perlawanan sama seperti jabat tangan.\n2 pasukan: 1 perlawanan, 3: 3, 4: 6, 5: 10, 6: 15 (tambah 2, 3, 4, 5).\nJadi ada 6 pasukan."
+ ],
+ "jawapan": [
+  "D",
+  "A",
+  "B",
+  "C",
+  "D",
+  "C",
+  "E",
+  "D",
+  "C",
+  "B",
+  "E",
+  "A"
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "kangaroo-ecolier-berperingkat-6-kombinatorik-dan-corak",
+ "title": "Kangaroo Ecolier Berperingkat 6 Kombinatorik dan Corak",
+ "createdAt": "2026-11-29T07:09:09.000Z",
+ "questions": [
+  {
+   "q": "What is the next number in the pattern? 2, 5, 8, 11, ... / Apakah nombor seterusnya dalam pola ini? 2, 5, 8, 11, ...",
+   "options": [
+    "10",
+    "11",
+    "13",
+    "14",
+    "17"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Mia has 2 T-shirts (red and blue) and 3 skirts (black, white and pink). How many different outfits of one T-shirt and one skirt can she wear? / Mia ada 2 helai baju-T (merah dan biru) dan 3 helai skirt (hitam, putih dan merah jambu). Berapakah bilangan gabungan berlainan satu baju-T dan satu skirt yang boleh dipakainya?",
+   "options": [
+    "6",
+    "7",
+    "9",
+    "12",
+    "18"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "An ant walks along the lines from A to B. It can only move right (→) or down (↓). How many different routes can it take? / Seekor semut berjalan di sepanjang garisan dari A ke B. Ia hanya boleh bergerak ke kanan (→) atau ke bawah (↓). Berapakah bilangan laluan yang berlainan?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-ecolier-berperingkat-6/EB6_Q03.png"
+  },
+  {
+   "q": "Three friends meet. Each friend shakes hands once with each of the other friends. How many handshakes are there? / Tiga orang sahabat bertemu. Setiap orang berjabat tangan sekali dengan setiap sahabat yang lain. Berapakah jumlah jabat tangan?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "6",
+    "9"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "What is the 10th number in the pattern 3, 7, 11, 15, ...? / Apakah nombor ke-10 dalam pola 3, 7, 11, 15, ...?",
+   "options": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "43"
+   ],
+   "marks": 2
+  },
+  {
+   "q": "How many different 2-digit numbers can you make with the digit cards 1, 2 and 3? Each card can be used only once in a number. / Berapakah bilangan nombor 2 digit berlainan yang boleh dibina dengan kad digit 1, 2 dan 3? Setiap kad hanya boleh digunakan sekali dalam satu nombor.",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "8",
+    "9"
+   ],
+   "marks": 2
+  },
+  {
+   "q": "An ant walks along the lines from A to B. It can only move right (→) or down (↓). How many different routes can it take? / Seekor semut berjalan di sepanjang garisan dari A ke B. Ia hanya boleh bergerak ke kanan (→) atau ke bawah (↓). Berapakah bilangan laluan yang berlainan?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "marks": 2,
+   "image": "img/kangaroo-ecolier-berperingkat-6/EB6_Q07.png"
+  },
+  {
+   "q": "Five friends meet. Each friend shakes hands once with each of the other friends. How many handshakes are there? / Lima orang sahabat bertemu. Setiap orang berjabat tangan sekali dengan setiap sahabat yang lain. Berapakah jumlah jabat tangan?",
+   "options": [
+    "4",
+    "5",
+    "8",
+    "10",
+    "20"
+   ],
+   "marks": 2
+  },
+  {
+   "q": "Squares in a row are made with matchsticks: 1 square uses 4 sticks, 2 squares use 7 sticks and 3 squares use 10 sticks. How many sticks are needed for 10 squares in a row? / Segi empat sama disusun sebaris menggunakan batang mancis: 1 segi empat sama memerlukan 4 batang, 2 segi empat sama 7 batang dan 3 segi empat sama 10 batang. Berapakah bilangan batang mancis untuk 10 segi empat sama sebaris?",
+   "options": [
+    "28",
+    "30",
+    "31",
+    "34",
+    "40"
+   ],
+   "marks": 3,
+   "image": "img/kangaroo-ecolier-berperingkat-6/EB6_Q09.png"
+  },
+  {
+   "q": "Ana, Ben, Cai and Dev line up in a row. Ana must be first, and Ben must not be last. How many different orders are possible? / Ana, Ben, Cai dan Dev beratur dalam satu barisan. Ana mesti di hadapan sekali, dan Ben tidak boleh berada paling belakang. Berapakah bilangan susunan berlainan yang mungkin?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "8",
+    "24"
+   ],
+   "marks": 3
+  },
+  {
+   "q": "An ant walks along the lines from A to B. It can only move right (→) or down (↓). How many different routes can it take? / Seekor semut berjalan di sepanjang garisan dari A ke B. Ia hanya boleh bergerak ke kanan (→) atau ke bawah (↓). Berapakah bilangan laluan yang berlainan?",
+   "options": [
+    "5",
+    "6",
+    "8",
+    "9",
+    "10"
+   ],
+   "marks": 3,
+   "image": "img/kangaroo-ecolier-berperingkat-6/EB6_Q11.png"
+  },
+  {
+   "q": "In a football tournament, every team plays every other team exactly once. Altogether 15 matches are played. How many teams are there? / Dalam satu kejohanan bola sepak, setiap pasukan bermain dengan setiap pasukan lain sekali sahaja. Sebanyak 15 perlawanan dimainkan. Berapakah bilangan pasukan?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "10",
+    "15"
+   ],
+   "marks": 3
+  }
+ ]
+}

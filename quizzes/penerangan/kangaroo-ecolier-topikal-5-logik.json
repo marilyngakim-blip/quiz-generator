@@ -1,0 +1,28 @@
+{
+ "penerangan": [
+  "[Ecolier 2020 S9 · Logik]\nKawasan luar merah. Kawasan yang bersentuhan mesti berwarna berbeza, jadi warna berselang-seli ke arah dalam mengikut pasangan biru–merah, biru–kuning, merah–kuning.\nTermasuk kawasan luar, terdapat 3 kawasan berwarna merah.",
+  "[Ecolier 2020 S15 · Logik]\nSetiap bentuk pentagon terdiri daripada 5 segi tiga dengan nombor 1 hingga 5. Nombor pada sisi yang dikongsi mesti sepadan.\nLengkapkan rajah satu bentuk demi satu dari bentuk yang sudah diletakkan, mengikut susunan nombor (seperti dalam skema).\nSegi tiga X mendapat nombor 4.",
+  "[Ecolier 2020 S17 · Logik]\nJumlah 1 hingga 8 = 36. Segi tiga (4 nombor) = 10, segi empat (3 nombor) = 20.\nBulatan = 36 − 10 − 20 = 6.\n(Contoh: segi empat 7 + 8 + 5 = 20, segi tiga 1 + 2 + 3 + 4 = 10.)",
+  "[Ecolier 2021 S5 · Logik]\nKira mata setiap sasaran (tiga tembakan):\n(A) 10 + 8 + 7 = 25, (B) 7 + 7 + 10 = 24, (C) 8 + 8 + 8 = 24, (D) 7 + 7 + 8 = 22, (E) 8 + 9 + 9 = 26.\nRicky mendapat mata terbanyak, iaitu sasaran E.",
+  "[Ecolier 2021 S10 · Logik]\nKotak 3 hanya ada bulatan, jadi bulatan diambil dari kotak 3.\nKotak 1 (bintang, bulatan) mesti memberi bintang. Kotak 5 (pentagon, bintang) mesti memberi pentagon.\nKotak 2 memberi segi tiga, jadi kotak 4 mesti memberi berlian.",
+  "[Ecolier 2021 S18 · Logik]\nMula dengan pasangan jumlah 3: hanya 1 + 2. Daripada jumlah 7 dan 15 di sekelilingnya, susun nombor tanpa ulangan.\nSusunan: 9, 6, 1, 2, 7, 8, 3, 5, 4.\nSemak: 9 + 6 = 15, 6 + 1 = 7, 1 + 2 = 3, 2 + 7 = 9, 7 + 8 = 15, 8 + 3 = 11, 3 + 5 = 8, 5 + 4 = 9.\nPetak berlorek ialah 7.",
+  "[Ecolier 2022 S3 · Logik]\nKira syiling dalam setiap baris dan lajur:\nSyiling C berada dalam baris bawah dan lajur kiri yang masing-masing mempunyai 3 syiling.\nJika C dialihkan ke sel kosong di sebelah syiling B, setiap baris dan lajur akan mempunyai tepat 2 syiling.\nJadi syiling C perlu dialihkan.",
+  "[Ecolier 2022 S6 · Logik]\nSemak setiap kepingan sama ada nombornya sama dengan nombor bersebelahan dalam susun suai:\n(A) 1, 2 dan 3 akan bersebelahan dengan nombor yang sama. (B) 2 bersebelahan dengan 2. (C) 4 dan 3 bersebelahan dengan nombor yang sama. (E) 3 bersebelahan dengan 3.\nHanya kepingan D tiada nombor yang sama bersebelahan.",
+  "[Ecolier 2022 S11 · Logik]\nCara mendapat kad D (matahari). Paula mendapat kad C (dua makhluk: kumbang dan lalat). Lexi mendapat kad E (anjing). Heather mendapat kad B (kanggaru).\nKad yang tinggal ialah A, dan ia tiada itik. Jadi Mike mendapat kad A.",
+  "[Ecolier 2022 S17 · Logik]\nPilih bentuk yang memenuhi lebih daripada satu syarat:\nSegi empat sama besar berwarna (berwarna + besar), bulatan besar putih (besar + bulat), bulatan kecil berwarna (berwarna + bulat).\nTiga bentuk ini memberi 2 berwarna, 2 besar dan 2 bulat. Dua bentuk tidak mencukupi.\nJadi bilangan terkecil = 3.",
+  "[Ecolier 2022 S20 · Logik]\nKatakan Sophie makan x biji (Sophie hanya disebut sekali).\nLauren = x + 2. Betty = (x + 2) − 3 = x − 1. Claire = (x − 1) + 1 = x. Alice = x + 3.\nJadi Sophie dan Claire makan bilangan plum yang sama."
+ ],
+ "jawapan": [
+  "C",
+  "D",
+  "D",
+  "E",
+  "E",
+  "D",
+  "C",
+  "D",
+  "A",
+  "B",
+  "B"
+ ]
+}

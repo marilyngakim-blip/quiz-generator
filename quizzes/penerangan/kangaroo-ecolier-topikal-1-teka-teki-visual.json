@@ -1,0 +1,26 @@
+{
+ "penerangan": [
+  "[Ecolier 2020 S1 · Teka-teki visual]\nCendawan membesar setiap hari, jadi susun gambar dari yang paling rendah hingga paling tinggi: B, E, C, A, D.\nIsnin = B, Selasa = E, Rabu = C, Khamis = A, Jumaat = D.\nGambar hari Selasa ialah E.",
+  "[Ecolier 2020 S5 · Teka-teki visual]\nKepingan yang diberi: satu segi empat tepat, dua bulatan dan tiga segi tiga yang berlainan saiz.\n(A) dan (D) ada dua segi tiga yang serupa. (B) ada segi empat sama. (C) hanya ada dua segi tiga.\nHanya E menggunakan tepat kepingan yang diberi.",
+  "[Ecolier 2020 S8 · Teka-teki visual]\nGrid putih mempunyai 17 petak. Untuk menggunakan sebanyak mungkin kepingan, pilih kepingan yang paling pendek dahulu.\nKepingan pertama, kedua, ketiga dan keempat (yang paling pendek) tidak cukup, jadi satu kepingan panjang (kepingan ketujuh) digunakan untuk mengisi baki petak.\nLima kepingan ini menutup tepat 17 petak tanpa bertindih. Enam kepingan berbeza akan melebihi 17 petak.\nJadi Casper menggunakan 5 kepingan.",
+  "[Ecolier 2021 S2 · Teka-teki visual]\nIkut tali dari cincin hingga ke hujungnya. Ikan yang kepalanya menghala ke cincin ialah ikan yang menghadap ke belakang sepanjang tali.\nKira setiap ikan mengikut arah tali: hanya 6 ekor ikan yang kepalanya menghala ke cincin.",
+  "[Ecolier 2021 S4 · Teka-teki visual]\nBandingkan setiap pilihan dengan sinar matahari: perhatikan corak sinar hitam dan putih serta saiznya.\nHanya pilihan B sepadan dengan satu bahagian gambar matahari (seperti yang dibulatkan dalam skema).",
+  "[Ecolier 2021 S12 · Teka-teki visual]\n9 bertembung dengan 3: 9 + 3 = 12 (bergerak ke kanan).\n12 bertembung dengan 7: 12 + 7 = 19 (ke kanan).\n19 bertembung dengan 20: 20 lebih besar, 20 + 19 = 39 (ke kiri).\n39 bertembung dengan 10: 39 + 10 = 49 (ke kiri).\nHasil akhir: bola 49 bergerak ke kiri, iaitu C.",
+  "[Ecolier 2021 S16 · Teka-teki visual]\nSetiap langkah mengambil cawan paling kiri, menterbalikkannya dan meletakkannya di kanan.\nSelepas langkah ke-3, semua cawan menghadap ke bawah. Selepas langkah ke-6, semua menghadap ke atas. Selepas langkah ke-9, semua menghadap ke bawah.\nPada langkah ke-10, hanya cawan terakhir (di kanan) menghadap ke atas. Jadi jawapannya B.",
+  "[Ecolier 2022 S1 · Teka-teki visual]\nCuba setiap set arah. Setiap anak panah bermaksud bergerak satu petak.\nLebah bermula di petak kiri atas dan bunga di petak kanan bawah (grid 4 × 4), jadi lebah perlu 3 langkah ke kanan dan 3 langkah ke bawah.\nHanya set A (→ ↓ → ↓ ↓ →) mempunyai 3 anak panah → dan 3 anak panah ↓, jadi ia membawa lebah tepat ke bunga.",
+  "[Ecolier 2022 S2 · Teka-teki visual]\nArah pantulan laser ditentukan oleh kedudukan cermin (\\ atau /), seperti dalam gambar kiri.\nIkut laluan laser dari kiri: ia memantul ke bawah, kemudian ke kanan, ke atas, dan seterusnya setiap kali bertemu cermin.\nLaser akhirnya keluar di huruf B.",
+  "[Ecolier 2022 S4 · Teka-teki visual]\nKotak TRAIN berada di bawah kotak 'stuffed animals' dan 'bedding'. Untuk membukanya, Bill mesti mengalihkan:\n1. music sheets, 2. books (atas stuffed animals), 3. board games, 4. stuffed animals, 5. bedding.\nJumlah = 5 kotak."
+ ],
+ "jawapan": [
+  "E",
+  "E",
+  "C",
+  "C",
+  "B",
+  "C",
+  "B",
+  "A",
+  "B",
+  "C"
+ ]
+}

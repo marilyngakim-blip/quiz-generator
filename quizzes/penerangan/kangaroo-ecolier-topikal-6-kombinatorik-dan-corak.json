@@ -1,0 +1,16 @@
+{
+ "penerangan": [
+  "[Ecolier 2020 S6 · Kombinatorik & corak]\nBermula dari 1 dan sentiasa tambah 3: 1, 4, 7, 10, 13, 16, 19, 22, …\nNombor dalam petak yang ada dalam urutan ini: 1, 4, 7, 10, 13, 16, 19. (22 tiada dalam petak.)\nNombor terbesar = 19.",
+  "[Ecolier 2020 S18 · Kombinatorik & corak]\nSenaraikan semua cara mewarnakan kepala, ekor dan sayap dengan tiga warna berbeza:\nKepala merah: ekor biru sayap hijau, ekor hijau sayap biru. Kepala biru: 2 cara. Kepala hijau: 2 cara.\nJumlah = 6 cara. Satu sudah diwarnakan, jadi baki = 6 − 1 = 5.",
+  "[Ecolier 2021 S7 · Kombinatorik & corak]\nKira julat nombor setiap pusingan dari bawah:\nBaris 1 di hadapan: 1–11. Baris 2 di hadapan: 22–32. Baris 3 di hadapan: 43–53.\nTanda tanya berada di tengah baris ketiga: (43 + 53) ÷ 2 = 48.",
+  "[Ecolier 2021 S9 · Kombinatorik & corak]\nCuba tukar dua kad bagi setiap set.\nSet A: epal, ceri, anggur, epal, anggur. Dengan satu pertukaran, kita tidak dapat mengumpulkan semua epal bersama dan semua anggur bersama.\nSet lain boleh disusun dengan satu pertukaran, jadi jawapannya A.",
+  "[Ecolier 2022 S13 · Kombinatorik & corak]\nSetiap sisi mempunyai bilangan titik yang sama, dalam dua baris.\nBaris pertama (luar): 5 titik di setiap sisi, jadi jumlahnya 20 bagi 4 sisi.\nBaris kedua (dalam): 4 titik di setiap sisi, jadi jumlahnya 12.\nJumlah semua titik = 20 + 12 = 32."
+ ],
+ "jawapan": [
+  "D",
+  "D",
+  "C",
+  "A",
+  "E"
+ ]
+}

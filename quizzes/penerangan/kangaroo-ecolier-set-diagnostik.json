@@ -1,0 +1,34 @@
+{
+ "penerangan": [
+  "[Ecolier 2020 S2 · Teka-teki visual]\nTentukan bentuk di setiap sudut kepingan yang hilang berdasarkan corak di sekelilingnya:\nSudut kiri atas: bentuk 'U'. Sudut kiri bawah: titik tajam. Sudut kanan atas: titik tajam. Sudut kanan bawah: bentuk lengkung.\nKepingan yang sepadan ialah E.",
+  "[Ecolier 2020 S7 · Ruang 3D]\nLabelkan kiub dan gunakan dua pandangan: tikus, kumbang kura-kura dan itik bersebelahan dalam pandangan pertama; gajah, itik dan kucing bersebelahan dalam pandangan kedua.\nMaka itik bersebelahan dengan tikus, kumbang, gajah dan kucing.\nSatu-satunya pelekat yang tidak bersebelahan dengan itik ialah lalat, jadi lalat bertentangan dengan itik.",
+  "[Ecolier 2022 S7 · Nombor & operasi]\nSebelah kiri bermula dengan 2022, sebelah kanan 2020 (kurang 2). Jadi kotak kanan mesti 2 lebih besar daripada kotak kiri.\nSemak: (A) 2022 + 3 = 2025 dan 2020 + 5 = 2025 ✓.\nPilihan lain tidak sama, contohnya (C) 2025 dan 2024.",
+  "[Ecolier 2021 S6 · Masalah perkataan & masa]\nPerak + emas = 20, dan emas = perak + 6.\nPerak + perak + 6 = 20 → 2 perak = 14 → perak = 7.\nEmas = 7 + 6 = 13.",
+  "[Ecolier 2022 S5 · Kombinatorik & corak]\nSetiap kitaran: satu lompatan besar (2 unit) dan dua lompatan kecil (1 unit setiap satu) = 3 lompatan untuk 4 unit.\nDari 0 ke 16 = 16 unit = 4 kitaran.\nBilangan lompatan = 4 × 3 = 12.",
+  "[Ecolier 2020 S4 · Geometri & ukuran]\nKira kawasan berlorek: satu petak penuh = 1, satu petak separuh berlorek (segi tiga) = 0.5.\n(A) 12 + 2 × 0.5 = 13. (B) 12 + 0.5 = 12.5. (C) 11 + 3 × 0.5 = 12.5. (D) 12 + 0.5 = 12.5. (E) 9 + 7 × 0.5 = 12.5.\nKawasan berlorek terbesar ialah A.",
+  "[Ecolier 2022 S14 · Teka-teki visual]\nGunakan konsep pantulan (seperti cermin) untuk membuka lipatan satu demi satu.\nLipatan pertama ialah garis mendatar di antara baris 3 dan baris 4. Lipatan kedua ialah garis menegak di tengah kertas.\nLubang pada kertas terlipat terletak di lajur kedua dan di baris yang bersebelahan dengan garis lipatan pertama.\nApabila lipatan menegak dibuka, lubang muncul di lajur 2 dan lajur 5. Apabila lipatan mendatar dibuka, lubang muncul di baris 3 dan baris 4.\nNombor yang ditebuk: baris 3 → 14 dan 17; baris 4 → 20 dan 23.",
+  "[Ecolier 2022 S9 · Logik]\nMula: 1, 2, 3, 4, 5 (kereta 1 paling hadapan).\nKereta 5 memotong 3 dan 4: 1, 2, 5, 3, 4.\nKereta kedua terakhir (3) memotong 2 dan 5: 1, 3, 2, 5, 4.\nKereta di tengah (2) memotong 1 dan 3: 2, 1, 3, 5, 4.",
+  "[Ecolier 2020 S12 · Kombinatorik & corak]\nPagar 10 meter mempunyai dua garis mendatar: 10 × 2 = 20 batang.\nGaris menegak: 11 kedudukan (0 hingga 10 meter), setiap kedudukan 2 batang: 2 × 11 = 22 batang.\nJumlah = 20 + 22 = 42 batang.",
+  "[Ecolier 2020 S11 · Geometri & ukuran]\nSetiap ruang dalam rajah ialah 1 meter. Tali 11 meter, diikat 1 meter dari penjuru rumah.\nKuda boleh bergerak mengelilingi penjuru rumah selagi panjang tali mencukupi. Mengira dari kanan, kuda dapat mencapai sehingga timbunan rumput yang keempat.\nJawapan: 4 timbunan.",
+  "[Ecolier 2020 S16 · Ruang 3D]\nGolekkan dadu ke kanan petak demi petak dan ikut kedudukan setiap muka (muka bertentangan berjumlah 7).\nApabila sampai di petak terakhir, muka 3 berada di bawah. Tiga muka bertanda soal ialah 1, 4 dan 2.\nJumlah = 1 + 4 + 2 = 7.",
+  "[Ecolier 2020 S20 · Nombor & operasi]\nUntuk hasil terbesar, KAN dan GA mesti besar, ROO mesti kecil.\nROO paling kecil: R = 1, O = 2 → 122.\nCuba K = 9: 9AN − 122 + GA. Pilih A = 8, N = 6, G = 7: 986 − 122 + 78 = 942.\nCubaan lain (contohnya 896 − 122 + 79 = 853, 976 − 122 + 87 = 941) lebih kecil. Hasil terbesar = 942.",
+  "[Ecolier 2022 S19 · Masalah perkataan & masa]\nSatu pusingan taman segi empat sama = 4 × 5 = 20 m. Satu pusingan taman segi empat tepat = 10 + 5 + 10 + 5 = 30 m.\nMereka bertemu semula di A apabila jarak masing-masing ialah gandaan sepunya terkecil bagi 20 dan 30, iaitu 60 m.\nAhmad = 60 ÷ 20 = 3 pusingan.",
+  "[Ecolier 2021 S17 · Logik]\nCuba terbalikkan setiap kad dan bandingkan jumlah baris atas dan bawah:\n(A) atas 28, bawah 38. (B) atas 32, bawah 34. (C) atas 34, bawah 32. (D) atas 35, bawah 31. (E) atas 33, bawah 33.\nHanya pilihan E (kad F) memberi jumlah yang sama."
+ ],
+ "jawapan": [
+  "E",
+  "E",
+  "A",
+  "D",
+  "E",
+  "A",
+  "B",
+  "B",
+  "E",
+  "D",
+  "B",
+  "D",
+  "C",
+  "E"
+ ]
+}

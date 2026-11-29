@@ -1,0 +1,26 @@
+{
+ "penerangan": [
+  "[Cadet 2017 S1 · Masa]\n7 jam selepas 17:00 ialah 24:00 (tengah malam, 00:00).\nTambah 10 jam lagi: 10:00.",
+  "[Cadet 2019 S1 · Masa]\nSatu suku jam = ¼ jam.\n10 × ¼ = 10/4 = 2½ jam.",
+  "[Cadet 2015 S6 · Masa]\n130 − 35 = 95 minit.\nSoalan mudah: jangan tersalah tambah (165).",
+  "[Cadet 2013 S7 · Masa]\nLilin dinyalakan pada minit 0, 10, 20, 30, 40, 50 (6 lilin setakat minit 55).\nLilin minit 0 padam pada minit 40, lilin minit 10 padam pada minit 50.\nYang masih menyala: lilin minit 20, 30, 40, 50 = 4 lilin.",
+  "[Cadet 2015 S10 · Kelajuan]\nJarak dalam 5 saat = 5 × 5 = 25 m = 2500 cm.\nBilangan pusingan = 2500 ÷ 125 = 20.\nPerangkap: tukar unit dahulu (m kepada cm).",
+  "[Cadet 2015 S14 · Kadar & unit]\n15 liter = 15 000 cm³. Satu meter persegi = 10 000 cm².\nKenaikan = isi padu ÷ luas = 15 000 ÷ 10 000 = 1.5 cm.\nSaiz kolam tidak penting: setiap meter persegi naik sama banyak.",
+  "[Cadet 2016 S17 · Kelajuan]\nSelepas n lompatan: Jum = 6n, Per = 1 + 2 + … + n = n(n + 1)/2.\nSama apabila n(n + 1)/2 = 6n → n + 1 = 12 → n = 11.\nSemak: 6 × 11 = 66 dan 1 + 2 + … + 11 = 66. ✓",
+  "[Cadet 2014 S17 · Masa]\nJumlah masa = 8 + 10 + 12 + 17 + 21 + 22 = 90 minit. Bahagi sama rata → 45 minit setiap bilik air, jika boleh.\nTiada gabungan yang berjumlah tepat 45. Terbaik: 8 + 17 + 21 = 46 dan 10 + 12 + 22 = 44.\nSelesai paling awal 46 minit selepas 7:00, iaitu 7:46.",
+  "[Cadet 2013 S9 · Kelajuan]\nMark perlu menutup jarak ½ pusingan (mereka bermula bertentangan).\nSetiap kali Liza berlari 1 pusingan, Mark berlari 9/8 pusingan, jadi Mark mendekat ⅛ pusingan.\n½ ÷ ⅛ = 4. Liza telah melengkapkan 4 pusingan.",
+  "[Cadet 2018 S15 · Jarak]\nKatakan jarak titik 1 ke titik 2 = d, dan S = jumlah jarak dari titik 2 ke 9 titik di sebelah kanannya.\nDari titik 2: S + d = 2000. Dari titik 1: setiap satu daripada 9 jarak itu lebih panjang d, ditambah jarak ke titik 2 → S + 9d + d = S + 10d = 2018.\nTolak: 9d = 18 → d = 2."
+ ],
+ "jawapan": [
+  "B",
+  "E",
+  "A",
+  "C",
+  "D",
+  "D",
+  "B",
+  "B",
+  "A",
+  "B"
+ ]
+}

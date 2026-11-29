@@ -1,0 +1,26 @@
+{
+ "penerangan": [
+  "[Cadet 2018 S1 · Nombor tahun]\n20 + 18 = 38 dan 20 − 18 = 2.\n38 ÷ 2 = 19.\nSoalan 'nombor tahun' (2018) muncul hampir setiap tahun: kira dengan teliti, jangan meneka.",
+  "[Cadet 2016 S1 · Nombor]\nNombor bulat di antara 3.24 dan 20.16 ialah 4, 5, 6, …, 20.\nBilangan = 20 − 4 + 1 = 17.\nPerangkap: 20 − 3 = 17 juga, tetapi ingat cara mengira 'dari 4 hingga 20 termasuk'.",
+  "[Cadet 2018 S4 · Faktor perdana]\nPecahkan kepada faktor: 2 × 18 × 14 = 2 × (2 × 9) × (2 × 7).\n6 × ★ × 7: bahagikan kedua-dua belah dengan 6 dan 7 → ★ = (2 × 18 × 14) ÷ (6 × 7) = 504 ÷ 42 = 12.\nTanpa kalkulator: 18 ÷ 6 = 3 dan 14 ÷ 7 = 2, jadi ★ = 2 × 3 × 2 = 12.",
+  "[Cadet 2013 S5 · Digit]\nNombor terkecil ada digit paling sedikit. Tiada nombor satu digit bernilai 24, jadi cuba dua digit: 24 = 3 × 8 = 4 × 6.\nNombor dua digit terkecil: 38 (lebih kecil daripada 46, 64, 83).\nHasil tambah digit = 3 + 8 = 11.",
+  "[Cadet 2013 S10 · Persamaan]\nDarab ketiga-tiga: (xyz)² = 14 × 10 × 35 = 4900 → xyz = 70.\nx = 70 ÷ 10 = 7, y = 70 ÷ 35 = 2, z = 70 ÷ 14 = 5.\nx + y + z = 14.",
+  "[Cadet 2018 S13 · Nombor perdana]\nDigit 4 tidak boleh berada di tempat sa (nombor genap), dan 4 sendiri bukan perdana, jadi 4 mesti digit puluh: 41 atau 43.\nCuba kedua-dua: {2, 41, 53} dan {5, 23, 41} berjaya; dengan 43, baki digit 1, 2, 5 tidak boleh membentuk nombor perdana yang sesuai.\nJadi 41 mesti ada.",
+  "[Cadet 2016 S22 · Faktor]\nDua terkecil (berbeza): 1 × 16 atau 2 × 8. Dua terbesar (berbeza): 1 × 225, 3 × 75, 5 × 45 atau 9 × 25.\nDua terbesar mesti lebih besar daripada dua terkecil. Hanya 2, 8 dengan 9, 25 yang sesuai, dan tiada integer lain boleh berada di antara 8 dan 9.\nJumlah = 2 + 8 + 9 + 25 = 44.",
+  "[Cadet 2015 S13 · Nombor tahun]\nMula dengan semua tanda −: 2 − 0 − 1 − 5 − 2 − 0 − 1 − 5 − 2 − 0 − 1 − 5 = −20.\nMenukar satu −5 kepada +5 menambah 10. Kita perlu tambah 20, jadi tukar dua −5 kepada +5.\nContoh: 2 − 0 − 1 + 5 − 2 − 0 − 1 + 5 − 2 − 0 − 1 − 5 = 0. Satu + sahaja tidak cukup.",
+  "[Cadet 2013 S17 · Digit]\nBeza besar berlaku apabila digit ribu berubah.\nDari nombor terbesar bermula 1 (1320) ke terkecil bermula 2 (2013): beza 693.\nDari terbesar bermula 2 (2310) ke terkecil bermula 3 (3012): beza 702. Jawapan: 702.",
+  "[Cadet 2013 S23 · Digit]\n52713 ganjil. Jika digit lain yang dipadam, kedua-dua nombor ada digit sa yang sama dan jumlahnya genap. Jadi digit terakhir yang dipadam: abcde + abcd = 52713.\nCuba dari kiri: a = 4, kemudian b = 7, c = 9, d = 2, e = 1 → 47921 + 4792 = 52713. ✓\nHasil tambah digit = 4 + 7 + 9 + 2 + 1 = 23."
+ ],
+ "jawapan": [
+  "B",
+  "C",
+  "D",
+  "E",
+  "C",
+  "D",
+  "C",
+  "B",
+  "A",
+  "C"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "penerangan": [
+  "[Cadet 2018 S3 · Perimeter]\nPerimeter = 6 + 10 + 11 = 27 cm.\nSegi tiga sama sisi: 27 ÷ 3 = 9 cm.\nPerangkap: 27 cm ialah perimeter, bukan panjang sisi.",
+  "[Cadet 2015 S17 · Perimeter]\nKatakan sisi panjang x dan sisi pendek y. Rachel: 2x + y = 44. Heather: x + 2y = 40.\nTambah: 3x + 3y = 84 → x + y = 28.\nPerimeter = 2(x + y) = 56 cm.",
+  "[Cadet 2017 S6 · Perimeter]\nLebar segi empat besar = lebar kecil + 3 + 4, jadi beza lebar = 7 m. Tinggi besar = tinggi kecil + 2 + 3, jadi beza tinggi = 5 m.\nBeza perimeter = 2 × (7 + 5) = 24 m.\nUkuran sebenar segi empat kecil tidak perlu diketahui.",
+  "[Cadet 2016 S10 · Perimeter]\nKatakan sisi segi empat tepat a (panjang) dan b (pendek): 2a + 2b = 16 → a + b = 8.\nSetiap sisi segi empat sama besar = satu sisi panjang + satu sisi pendek = a + b = 8 cm.\nPerimeter = 4 × 8 = 32 cm.",
+  "[Cadet 2017 S13 · Perimeter]\nDalam setiap segi tiga sama sisi, laluan hitam ialah dua sisi dan garis putus-putus ialah satu sisi.\nJadi laluan hitam = 2 × garis putus-putus untuk setiap segi tiga, dan untuk keseluruhannya.\nPanjang = 2 × 20 = 40.",
+  "[Cadet 2014 S18 · Sudut]\nPembahagi dua sama sudut tegak membuat sudut 45°, jadi ia membentuk segi tiga tegak sama kaki dengan kaki 6 cm.\nSetiap pembahagi sampai ke sisi bertentangan pada jarak 6 cm dari bucunya sendiri.\nPada sisi 11 cm: 11 − 6 = 5 di setiap hujung, dan bahagian tengah = 6 + 6 − 11 = 1. Jawapan: 5, 1, 5 cm.",
+  "[Cadet 2016 S3 · Sudut]\nSetiap sudut bertanda ialah sudut luar segi tiga tegak: x = 180° − (sudut dalam) dan y = 180° − (sudut dalam yang lain).\nDua sudut tirus segi tiga tegak berjumlah 90°.\nx + y = 360° − 90° = 270°.",
+  "[Cadet 2018 S12 · Sudut]\nPeraturan zig-zag di antara dua garis selari (sisi atas dan bawah segi empat tepat): jumlah sudut yang 'membuka ke kanan' sama dengan jumlah sudut yang 'membuka ke kiri'.\nSudut di sebelah kiri: 10° + θ + 26°. Sudut di sebelah kanan: 14° + 33°.\n10 + θ + 26 = 14 + 33 → θ = 11°.",
+  "[Cadet 2017 S21 · Sudut]\nHasil tambah terkecil + terbesar = 180° − sudut tengah. Jadi kita mahu sudut tengah sebesar mungkin.\nSudut tengah mesti kurang daripada sudut terbesar, dan kedua-duanya berjumlah kurang daripada 180°, jadi sudut tengah paling besar 89°.\nContoh 1°, 89°, 90°: terkecil + terbesar = 91°.",
+  "[Cadet 2018 S24 · Sudut]\nKatakan ∠ABC = x. Segi tiga KLB sama kaki (KL = LB), jadi ∠BKL = x.\nOleh sebab AB = BC dan AK = LB, kita dapat LC = KB = AC, jadi AKLC ialah lelayang dengan ∠A = ∠C = ∠KLC = (180° − x) ÷ 2, dan ∠AKL = 180° − x.\nJumlah sudut lelayang: 3(180° − x)/2 + (180° − x) = 360° → x = 36°."
+ ],
+ "jawapan": [
+  "B",
+  "B",
+  "E",
+  "E",
+  "D",
+  "E",
+  "C",
+  "A",
+  "C",
+  "C"
+ ]
+}

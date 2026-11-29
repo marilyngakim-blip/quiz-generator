@@ -1,0 +1,26 @@
+{
+ "penerangan": [
+  "[Cadet 2016 S9 · Laluan]\nDari S ada 3 jalan untuk dipilih. Laluan pasti melalui Q sekali di tengah perjalanan, dan dari Q ada 2 jalan baharu untuk dipilih.\nSelepas dua pilihan itu, baki laluan sudah tetap.\nJumlah = 3 × 2 = 6.",
+  "[Cadet 2013 S11 · Kiraan kedudukan]\nTandakan semua petak yang dilarang: petak kapal dan semua petak yang bersentuhan dengannya (termasuk di bucu).\nKira kedudukan mendatar dan menegak 3 petak berturutan dalam kawasan yang tinggal.\nJumlah = 8 kedudukan.",
+  "[Cadet 2019 S22 · Kiraan perlawanan]\nDua pasukan bertemu → 3 × 3 = 9 perlawanan. Dengan n pasukan, bilangan pasangan pasukan = n(n − 1)/2.\nJumlah perlawanan = 9 × n(n − 1)/2 ≤ 250 → n(n − 1) ≤ 55.\nn = 7: 7 × 6 = 42 ✓; n = 8: 8 × 7 = 56 ✗. Maksimum 7 pasukan.",
+  "[Cadet 2013 S18 · Corak grid]\nGunakan simetri: lukis satu suku sahaja, iaitu grid 3 × 5 dengan satu pepenjuru.\nDalam suku itu, 8 petak tidak dilintasi.\nEmpat suku: 4 × 8 = 32.",
+  "[Cadet 2015 S24 · Kiraan]\nAda 7 tempat untuk menyisip satu digit dan 10 digit: 70 cara, tetapi ada nombor yang berulang.\nMenyisip digit yang sama dengan digit di sebelah kiri memberi nombor yang sama seperti menyisipnya di sebelah kiri digit itu.\nKiraan tanpa ulangan: 10 (di depan) + 6 × 9 (selepas setiap digit) = 64.",
+  "[Cadet 2017 S20 · Corak jadual]\nJika a + b = b + c untuk petak bersebelahan, maka a = c: petak yang 'selang satu' mesti sama nombor.\nJadual menjadi corak papan dam: 2 di petak bucu dan tengah (5 petak), 3 di petak tepi (4 petak).\nJumlah = 5 × 2 + 4 × 3 = 22.",
+  "[Cadet 2018 S18 · Corak jadual]\nJika tiga petak berturutan ialah a, b, c, maka b = a + c → c = b − a. Corak ini berulang setiap 6 petak: a, b, b − a, −a, −b, a − b, …\nMulakan dari 10 dan ikut sempadan; gunakan 3 di bucu kanan atas untuk mencari petak di sebelah 10 (= 7).\nIkut corak hingga petak x: x = 7.",
+  "[Cadet 2016 S24 · Pengoptimuman]\nLabelkan lapisan bawah 3 × 3. Kiub atas = 4 × (tengah) + 2 × (tepi) + 1 × (bucu): tengah dikira 4 kali, tepi 2 kali, bucu sekali.\nUntuk maksimum, letak nombor besar di tengah: bucu 1, 2, 3, 4 dan tepi 5, 6, 7, 8 (jumlah 36), tengah = 50 − 36 = 14.\nAtas = 4 × 14 + 2 × 26 + 10 = 118.",
+  "[Cadet 2015 S23 · Corak jarak]\nJarak terbesar 22 ialah dari titik pertama ke terakhir. 22 − 20 = 2 dan 22 − 17 = 5, jadi jarak hujung ialah 2 dan 5.\nBaki 22 − 2 − 5 = 15 dibahagi kepada dua jarak tengah: 6 dan 9 (supaya 8 dan 15 juga muncul).\nTitik: 0, 2, 8, 17, 22. Semua jarak: 2, 5, 6, 8, 9, 14, 15, 17, 20, 22 → k = 14.",
+  "[Cadet 2013 S24 · Pengoptimuman]\nDua maple tidak boleh berada pada kedudukan yang berbeza 4 (ada tepat 3 pokok di antaranya).\nBahagikan kedudukan kepada blok 8: dalam setiap blok, maple boleh ditanam di 4 kedudukan berturutan, kemudian 4 linden. Corak MMMMLLLL MMMMLLLL MMMM memberi 12.\nTidak boleh lebih: kedudukan dengan baki yang sama (mod 4) membentuk rantai di mana maple tidak boleh bersebelahan, maksimum 3 setiap rantai × 4 = 12."
+ ],
+ "jawapan": [
+  "C",
+  "E",
+  "E",
+  "E",
+  "C",
+  "D",
+  "B",
+  "E",
+  "E",
+  "C"
+ ]
+}

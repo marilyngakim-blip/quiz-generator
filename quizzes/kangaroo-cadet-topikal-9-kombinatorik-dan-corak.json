@@ -1,0 +1,123 @@
+{
+  "id": "kangaroo-cadet-topikal-9-kombinatorik-dan-corak",
+  "title": "Kangaroo Cadet Topikal 9 Kombinatorik dan Corak",
+  "createdAt": "2026-11-29T03:12:28.000Z",
+  "questions": [
+    {
+      "q": "Four towns P, Q, R and S are connected by roads, as shown. A race uses each road exactly once, starts at S and finishes at Q. How many possible routes are there? / Empat bandar P, Q, R dan S dihubungkan oleh jalan seperti dalam rajah. Suatu perlumbaan menggunakan setiap jalan tepat sekali, bermula di S dan tamat di Q. Berapakah bilangan laluan yang mungkin?",
+      "options": [
+        "10",
+        "8",
+        "6",
+        "4",
+        "2"
+      ],
+      "marks": 1,
+      "image": "img/kangaroo-cadet-topikal-9/KT9_Q01.png"
+    },
+    {
+      "q": "Carina is playing battleships on a 5 × 5 board and has already placed two ships, as shown. She still has to place a 3 × 1 ship covering exactly three cells. No two ships may have a point in common. How many positions are there for her 3 × 1 ship (it can be rotated)? / Carina bermain 'battleship' di atas papan 5 × 5 dan telah meletakkan dua kapal seperti dalam rajah. Dia perlu meletakkan sebuah kapal 3 × 1 yang menutup tepat tiga petak. Tiada dua kapal boleh mempunyai titik sepunya. Berapakah bilangan kedudukan untuk kapal 3 × 1 itu (boleh diputar)?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "marks": 1,
+      "image": "img/kangaroo-cadet-topikal-9/KT9_Q02.png"
+    },
+    {
+      "q": "Some three-player teams enter a chess tournament. Each player plays exactly once against every player from all the other teams. No more than 250 games can be played in total. At most, how many teams can enter? / Beberapa pasukan tiga pemain menyertai kejohanan catur. Setiap pemain bermain tepat sekali dengan setiap pemain daripada semua pasukan lain. Jumlah perlawanan tidak boleh melebihi 250. Berapakah bilangan maksimum pasukan yang boleh menyertai?",
+      "options": [
+        "11",
+        "10",
+        "9",
+        "8",
+        "7"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "In the 6 × 8 grid shown, 24 cells are not crossed by either diagonal. When the diagonals of a 6 × 10 grid are drawn, how many cells are not crossed by either diagonal? / Dalam grid 6 × 8 yang ditunjukkan, 24 petak tidak dilintasi oleh mana-mana pepenjuru. Apabila pepenjuru grid 6 × 10 dilukis, berapakah petak yang tidak dilintasi oleh mana-mana pepenjuru?",
+      "options": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32"
+      ],
+      "marks": 1,
+      "image": "img/kangaroo-cadet-topikal-9/KT9_Q04.png"
+    },
+    {
+      "q": "Yesterday I wrote down my friend Ekin's phone number, but my note has only six digits while the real number has seven. I do not know which digit I forgot or where. How many different numbers must I try to be sure of reaching the correct one? (A phone number may start with 0.) / Semalam saya menulis nombor telefon kawan saya, Ekin, tetapi catatan saya hanya ada enam digit sedangkan nombor sebenar ada tujuh. Saya tidak tahu digit mana yang tertinggal atau di mana kedudukannya. Berapakah bilangan nombor berbeza yang perlu dicuba supaya pasti mendapat nombor yang betul? (Nombor telefon boleh bermula dengan 0.)",
+      "options": [
+        "55",
+        "60",
+        "64",
+        "70",
+        "80"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Emily wants to write a number in each cell of a 3 × 3 table so that the sums of the numbers in any two cells sharing an edge are the same. She has already written two numbers, as shown. What is the sum of all the numbers in the table? / Emily mahu menulis satu nombor dalam setiap petak jadual 3 × 3 supaya hasil tambah nombor dalam mana-mana dua petak yang berkongsi sisi adalah sama. Dia telah menulis dua nombor seperti dalam rajah. Apakah hasil tambah semua nombor dalam jadual itu?",
+      "options": [
+        "18",
+        "20",
+        "21",
+        "22",
+        "23"
+      ],
+      "marks": 1,
+      "image": "img/kangaroo-cadet-topikal-9/KT9_Q06.png"
+    },
+    {
+      "q": "Ria writes a number in every cell on the border of a 5 × 6 table. Each number equals the sum of the two numbers in its neighbouring border cells. Two numbers are given. What number goes in the cell marked x? / Ria menulis satu nombor dalam setiap petak di sempadan jadual 5 × 6. Setiap nombor sama dengan hasil tambah dua nombor dalam petak jirannya di sempadan. Dua nombor telah diberi. Apakah nombor dalam petak bertanda x?",
+      "options": [
+        "10",
+        "7",
+        "13",
+        "−13",
+        "−3"
+      ],
+      "marks": 1,
+      "image": "img/kangaroo-cadet-topikal-9/KT9_Q07.png"
+    },
+    {
+      "q": "Katie writes a different positive integer on each of the 14 cubes in the pyramid. The nine numbers on the bottom cubes add up to 50. Each other cube shows the sum of the four cubes underneath it. What is the greatest possible number on the top cube? / Katie menulis integer positif yang berbeza pada setiap 14 kiub dalam piramid. Sembilan nombor pada lapisan bawah berjumlah 50. Setiap kiub lain bernilai hasil tambah empat kiub di bawahnya. Apakah nombor terbesar yang mungkin pada kiub paling atas?",
+      "options": [
+        "80",
+        "98",
+        "104",
+        "110",
+        "118"
+      ],
+      "marks": 1,
+      "image": "img/kangaroo-cadet-topikal-9/KT9_Q09.png"
+    },
+    {
+      "q": "Five points lie on a line. Alex finds the distances between every pair of points and gets, in increasing order, 2, 5, 6, 8, 9, k, 15, 17, 20 and 22. What is the value of k? / Lima titik terletak pada satu garis. Alex mengukur jarak antara setiap pasangan titik dan mendapat, dalam tertib menaik, 2, 5, 6, 8, 9, k, 15, 17, 20 dan 22. Apakah nilai k?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A gardener wants to plant twenty trees (maples and lindens) in a row. The number of trees between any two maples must not be equal to three. What is the greatest number of maples he can plant? / Seorang tukang kebun ingin menanam dua puluh pokok ('maple' dan 'linden') dalam satu barisan. Bilangan pokok di antara mana-mana dua pokok maple tidak boleh sama dengan tiga. Berapakah bilangan maksimum pokok maple yang boleh ditanam?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "marks": 1
+    }
+  ]
+}

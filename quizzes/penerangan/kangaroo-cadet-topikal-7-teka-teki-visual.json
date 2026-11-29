@@ -1,0 +1,26 @@
+{
+ "penerangan": [
+  "[Cadet 2018 S2 · Simetri]\nSetiap huruf mesti simetri pada garis menegak (kiri = kanan).\nR, B dan L tidak simetri menegak. T dan O simetri.\nHanya TOOT terdiri daripada huruf simetri sahaja.",
+  "[Cadet 2016 S2 · Simetri]\nKira paksi simetri setiap papan tanda: A (bulatan dengan pangkah X) ada 4, B ada 2, C (segi tiga sama sisi) ada 3, D (anak panah berputar) tiada, E ada 1.\nJawapan: A.",
+  "[Cadet 2019 S3 · Ruang/visual]\nDalam rajah asal, gelang tengah bertaut dengan kedua-dua gelang hujung, tetapi dua gelang hujung tidak bertaut antara satu sama lain.\nSemak setiap pilihan: siapa melalui siapa (atas/bawah di titik silang).\nHanya D mempunyai susunan yang sama.",
+  "[Cadet 2019 S4 · Lukisan satu garisan]\nPeraturan: rajah boleh dilukis dengan satu garisan jika bilangan titik 'ganjil' (titik yang mempunyai bilangan garisan ganjil bertemu) ialah 0 atau 2.\nRajah D (segi empat sama dengan dua pepenjuru) ada 4 bucu yang setiap satu bertemu 3 garisan → 4 titik ganjil.\nJadi D tidak boleh dilukis dengan satu garisan.",
+  "[Cadet 2016 S4 · Pantulan/putaran]\nDua kali membalik (pada sisi bawah, kemudian sisi kanan) sama dengan memutar kad 180°.\nPutar rajah asal 180°: segi tiga hitam yang di kiri atas pindah ke kanan bawah, dan bahagian kelabu cerah ke atas.\nPilihan B.",
+  "[Cadet 2018 S5 · Pantulan]\nPanel yang jatuh ke hadapan kelihatan seperti pantulan (atas menjadi bawah).\nSemak setiap pilihan: A, D dan E mempunyai segi tiga yang salah arah; B mempunyai bulatan di kedudukan yang salah.\nHanya C sepadan.",
+  "[Cadet 2019 S12 · Jubin]\nKepingan berbentuk L mesti diletakkan dengan 'siku'nya di salah satu bucu jubin 4 × 4.\nPada E, bucu yang berwarna hanya bucu kiri bawah dan kanan bawah, dan kepingan L tidak muat di kedua-duanya.\nJadi E tidak boleh dibentuk.",
+  "[Cadet 2019 S15 · Lipat dan potong]\nBuka lipatan dalam fikiran (atau cuba dengan kertas sebenar!). Potongan di tengah kertas yang dilipat empat menjadi garisan pada ¼ dan ¾ kertas asal, dalam kedua-dua arah.\nKertas terbahagi kepada grid: 4 segi empat sama kecil di bucu, 1 segi empat sama besar di tengah, dan 4 segi empat tepat di tepi.\nSegi empat sama = 4 + 1 = 5.",
+  "[Cadet 2013 S4 · Jubin]\nGrid 4 × 4 ada 16 petak; setiap bentuk Z/S menggunakan 4 petak.\nBentuk Z tidak boleh menutup bucu grid dengan baik; bila dicuba, paling banyak 3 bentuk sahaja boleh dipotong.\nBaki paling sedikit = 16 − 3 × 4 = 4 petak.",
+  "[Cadet 2016 S16 · Lipat kertas]\nIkut tengah jalur dari satu hujung ke hujung yang lain dan kira panjang setiap bahagian.\nBahagian mendatar berjumlah 27 cm (panjang keseluruhan rajah), dan bahagian menegak: 5 bahagian × 6 cm = 30 cm.\nPanjang jalur = 27 + 30 = 57 cm."
+ ],
+ "jawapan": [
+  "E",
+  "A",
+  "D",
+  "D",
+  "B",
+  "C",
+  "E",
+  "C",
+  "C",
+  "D"
+ ]
+}

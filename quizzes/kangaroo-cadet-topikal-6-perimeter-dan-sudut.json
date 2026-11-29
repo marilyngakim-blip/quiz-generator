@@ -1,0 +1,123 @@
+{
+  "id": "kangaroo-cadet-topikal-6-perimeter-dan-sudut",
+  "title": "Kangaroo Cadet Topikal 6 Perimeter dan Sudut",
+  "createdAt": "2026-11-29T03:12:28.000Z",
+  "questions": [
+    {
+      "q": "A triangle has sides of length 6 cm, 10 cm and 11 cm. An equilateral triangle has the same perimeter. What is the length of each side of the equilateral triangle? / Sebuah segi tiga mempunyai sisi 6 cm, 10 cm dan 11 cm. Sebuah segi tiga sama sisi mempunyai perimeter yang sama. Berapakah panjang setiap sisi segi tiga sama sisi itu?",
+      "options": [
+        "6 cm",
+        "9 cm",
+        "10 cm",
+        "11 cm",
+        "27 cm"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Rachel added the lengths of three sides of a rectangle and got 44 cm. Heather added the lengths of three sides of the same rectangle and got 40 cm. What is the perimeter of the rectangle? / Rachel menambah panjang tiga sisi sebuah segi empat tepat dan mendapat 44 cm. Heather menambah panjang tiga sisi segi empat tepat yang sama dan mendapat 40 cm. Apakah perimeter segi empat tepat itu?",
+      "options": [
+        "42 cm",
+        "56 cm",
+        "64 cm",
+        "84 cm",
+        "112 cm"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The diagram shows two rectangles whose sides are parallel. What is the difference in the perimeters of the two rectangles? / Rajah menunjukkan dua segi empat tepat yang sisi-sisinya selari. Apakah beza perimeter kedua-dua segi empat tepat itu?",
+      "options": [
+        "12 m",
+        "16 m",
+        "20 m",
+        "21 m",
+        "24 m"
+      ],
+      "marks": 1,
+      "image": "img/kangaroo-cadet-topikal-6/KT6_Q03.png"
+    },
+    {
+      "q": "The diagram shows four identical rectangles placed inside a square. The perimeter of each rectangle is 16 cm. What is the perimeter of the large square? / Rajah menunjukkan empat segi empat tepat yang serupa di dalam sebuah segi empat sama. Perimeter setiap segi empat tepat ialah 16 cm. Apakah perimeter segi empat sama besar itu?",
+      "options": [
+        "16 cm",
+        "20 cm",
+        "24 cm",
+        "28 cm",
+        "32 cm"
+      ],
+      "marks": 1,
+      "image": "img/kangaroo-cadet-topikal-6/KT6_Q04.png"
+    },
+    {
+      "q": "In the diagram, the dashed line and the black path form seven equilateral triangles. The length of the dashed line is 20. What is the length of the black path? / Dalam rajah, garis putus-putus dan laluan hitam membentuk tujuh segi tiga sama sisi. Panjang garis putus-putus ialah 20. Berapakah panjang laluan hitam itu?",
+      "options": [
+        "25",
+        "30",
+        "35",
+        "40",
+        "45"
+      ],
+      "marks": 1,
+      "image": "img/kangaroo-cadet-topikal-6/KT6_Q05.png"
+    },
+    {
+      "q": "A rectangle has sides 6 cm and 11 cm. One long side is chosen, and the bisectors of the angles at both ends of that side are drawn. These bisectors divide the other long side into three parts. What are the lengths of the parts? / Sebuah segi empat tepat bersisi 6 cm dan 11 cm. Satu sisi panjang dipilih, dan pembahagi dua sama sudut di kedua-dua hujung sisi itu dilukis. Garis-garis ini membahagikan sisi panjang yang satu lagi kepada tiga bahagian. Apakah panjang bahagian-bahagian itu?",
+      "options": [
+        "1, 9, 1 cm",
+        "2, 7, 2 cm",
+        "3, 5, 3 cm",
+        "4, 3, 4 cm",
+        "5, 1, 5 cm"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What is the sum of the two marked angles? / Apakah hasil tambah dua sudut yang ditandakan?",
+      "options": [
+        "150°",
+        "180°",
+        "270°",
+        "320°",
+        "360°"
+      ],
+      "marks": 1,
+      "image": "img/kangaroo-cadet-topikal-6/KT6_Q07.png"
+    },
+    {
+      "q": "Valeriu draws a zig-zag line inside a rectangle, creating angles of 10°, 14°, 33° and 26° as shown. What is the size of angle θ? / Valeriu melukis garis zig-zag di dalam sebuah segi empat tepat, membentuk sudut 10°, 14°, 33° dan 26° seperti dalam rajah. Berapakah saiz sudut θ?",
+      "options": [
+        "11°",
+        "12°",
+        "16°",
+        "17°",
+        "33°"
+      ],
+      "marks": 1,
+      "image": "img/kangaroo-cadet-topikal-6/KT6_Q08.png"
+    },
+    {
+      "q": "The angles of a triangle, in degrees, are three different integers. What is the minimum possible sum of its smallest and largest angles? / Sudut-sudut sebuah segi tiga, dalam darjah, ialah tiga integer berbeza. Apakah nilai terkecil yang mungkin bagi hasil tambah sudut terkecil dan terbesar?",
+      "options": [
+        "61°",
+        "90°",
+        "91°",
+        "120°",
+        "121°"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "In isosceles triangle ABC, points K and L are on sides AB and BC so that AK = KL = LB and KB = AC. What is the size of angle ABC? / Dalam segi tiga sama kaki ABC, titik K dan L berada pada sisi AB dan BC supaya AK = KL = LB dan KB = AC. Berapakah saiz sudut ABC?",
+      "options": [
+        "30°",
+        "35°",
+        "36°",
+        "40°",
+        "44°"
+      ],
+      "marks": 1,
+      "image": "img/kangaroo-cadet-topikal-6/KT6_Q10.png"
+    }
+  ]
+}

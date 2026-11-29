@@ -1,0 +1,28 @@
+{
+ "penerangan": [
+  "[Benjamin 2018 S4 · Digit hilang]\nTulis semula: □3 = 25 + 2□.\nDigit sa: 3 − □ berakhir dengan 5, jadi petak kedua = 8 (13 − 8 = 5, pinjam 1).\n25 + 28 = 53, jadi petak pertama = 5. Hasil tambah = 5 + 8 = 13.",
+  "[Benjamin 2018 S11 · Operasi]\nLaluan bawah: kiri × bawah ÷ kanan = 8. Dengan nombor 1 hingga 5, hanya 4 × 2 ÷ 1 = 8 (atau 2 × 4 ÷ 1) yang mungkin.\nLaluan atas: kiri + ★ − kanan = 8. Jika kiri = 2, ★ = 7 (tiada). Jadi kiri = 4, kanan = 1.\n4 + ★ − 1 = 8 → ★ = 5.",
+  "[Benjamin 2018 S16 · Hasil tambah]\nDasha: satu-satunya pilihan ialah 1 + 2 + 4 = 7.\nMasha: 1 + 2 + 5 = 8 atau 1 + 3 + 4 = 8.\nKedua-dua kes berkongsi tepat 2 nombor dengan Dasha (1, 2 atau 1, 4).",
+  "[Benjamin 2018 S18 · Nilai tempat]\nNombor terbesar menyusun digit dari besar ke kecil.\nJadi digit yang sama mesti duduk bersebelahan: AAA, BB dan C dalam satu blok masing-masing.\nAAABCB memisahkan dua digit B, jadi tidak mungkin nombor terbesar.",
+  "[Benjamin 2018 S20 · Faktor]\nJumlah 2 + 3 + … + 10 = 54. Setiap kumpulan mengandungi nombor 10, jadi jumlah setiap kumpulan ≥ 10.\nBilangan kumpulan mesti faktor 54 dan jumlah kumpulan ≥ 10: 6 kumpulan → 9 (terlalu kecil), 3 kumpulan → 18 (boleh).\nContoh: {10, 8}, {2, 7, 9}, {3, 4, 5, 6}.",
+  "[Benjamin 2019 S2 · Sistem nombor]\n17 = 5 + 5 + 5 + 1 + 1.\nJadi perlu 3 garis dan 2 titik.\nPilihan C menunjukkan 3 garis dan 2 titik.",
+  "[Benjamin 2019 S11 · Digit hilang]\nNombor: 243, 1□7 dan □26. Katakan digit tertutup b (puluh) dan c (ratus).\n243 + (100 + 10b + 7) + (100c + 26) = 826 → 10b + 100c = 450.\nJadi c = 4, b = 5, dan b + c = 9.",
+  "[Benjamin 2019 S19 · Faktor]\nKatakan muka bertentangan ialah x, y, z: 10x = 15y = 5z.\nHasil darab sepunya terkecil = KGSK(10, 15, 5) = 30 → x = 3, y = 2, z = 6.\nJumlah = 10 + 15 + 5 + 3 + 2 + 6 = 41.",
+  "[Benjamin 2019 S21 · Kebolehbahagian]\nJika nombor pertama x: x, x + 1, x + 2, 3(x + 2), 3x + 8, 6x + 16.\nTepat satu daripada x, x + 1, x + 2 boleh dibahagi 3. 3(x + 2) sentiasa boleh dibahagi 3.\n3x + 8 dan 6x + 16 berbaki 2 dan 1 bila dibahagi 3. Jadi jawapan = 2.",
+  "[Benjamin 2020 S2 · Penambahan]\nJarak ke Atown ditambah jarak ke Betown mesti sama pada setiap papan tanda (jumlah jarak Atown–Betown).\n(A) 2 + 9 = 11, (B) 3 + 8 = 11, (C) 5 + 6 = 11, (D) 8 + 3 = 11, (E) 9 + 4 = 13.\nPapan E salah.",
+  "[Benjamin 2020 S6 · Gabungan nombor]\n10 = 5 + 5. 12 = 5 + 7. 14 = 7 + 7. 15 = 5 + 5 + 5.\n13 tidak boleh dibentuk dengan gabungan 5 dan 7."
+ ],
+ "jawapan": [
+  "D",
+  "E",
+  "C",
+  "D",
+  "B",
+  "C",
+  "C",
+  "C",
+  "C",
+  "E",
+  "C"
+ ]
+}

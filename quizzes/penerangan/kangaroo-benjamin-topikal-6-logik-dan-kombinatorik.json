@@ -1,0 +1,28 @@
+{
+ "penerangan": [
+  "[Benjamin 2018 S5 · Sarang merpati]\nKes paling malang: 6 lemparan pertama memberi 6 nombor berbeza (1 hingga 6).\nLemparan ke-7 pasti mengulang salah satu nombor.\nIni prinsip sarang merpati: 6 'sarang', jadi perlu 6 + 1 = 7.",
+  "[Benjamin 2018 S9 · Graf]\nSatu sentuhan tidak cukup kerana tiada mentol yang bersambung dengan semua mentol lain.\nTetapi ada dua mentol yang jiran-jirannya bersama-sama meliputi semua mentol.\nJadi bilangan minimum = 2.",
+  "[Benjamin 2018 S12 · Logik urutan]\nLemparan 1: Eva → Adam. Lemparan 2: Adam → Isaac (atau Urban).\nLemparan 3: Isaac → Urban (tidak boleh balik kepada Adam). Lemparan 4: Urban → Adam (tidak boleh kepada Isaac).\nLemparan 5 dibuat oleh Adam. Kedua-dua kemungkinan memberi jawapan yang sama.",
+  "[Benjamin 2018 S13 · Corak grid]\nJika A + B = A + C, maka B = C. Jadi semua segi tiga 'menghala ke atas' bernombor sama, dan semua yang 'menghala ke bawah' juga sama.\nSegi tiga 2 menghala ke atas, segi tiga 3 menghala ke bawah.\nGrid ada 6 segi tiga ke atas dan 3 ke bawah: 6 × 2 + 3 × 3 = 21.",
+  "[Benjamin 2018 S17 · Neraca logik]\nJumlah semua bola = 260 g. Neraca 3 seimbang: A + D = B + C + E, jadi A + D = 130 → A dan D ialah 80 dan 50.\nNeraca 1: C + D lebih berat daripada A + B. Jika A = 80, perlu C > 30 + B (mustahil). Jadi A = 50, D = 80.\nNeraca 2: E + B lebih berat daripada A + C = 50 + C. Ini hanya benar jika C = 30 g.",
+  "[Benjamin 2018 S22 · Grid 0-1]\nUntuk jumlah besar, setiap 2 × 2 sebaiknya mengandungi tiga 1 dan satu 0.\nAda 4 segi empat 2 × 2 yang tidak bertindih (di sudut) — setiap satu perlu sekurang-kurangnya satu 0, jadi sekurang-kurangnya 4 sifar → jumlah ≤ 21.\nSusunan: sifar di petak (2,2), (2,4), (4,2), (4,4) memenuhi syarat. Jumlah = 25 − 4 = 21.",
+  "[Benjamin 2018 S24 · Domino]\nKira titik yang kelihatan: jumlahnya 37.\nJumlah semua titik mesti boleh dibahagi sama rata kepada 4 baris, jadi jumlah ialah gandaan 4.\nGandaan 4 seterusnya selepas 37 ialah 40, jadi bahagian tertutup = 3 titik (dan susunan 4 × 4 itu memang boleh dibina).",
+  "[Benjamin 2019 S7 · Mengira]\nKira semua kedudukan 2 × 2 yang muat sepenuhnya dalam rajah.\nAda 4 kedudukan di empat bucu rajah dan 4 lagi dalam bahagian 3 × 3 di tengah.\nJumlah = 4 + 4 = 8.",
+  "[Benjamin 2019 S16 · Corak]\nBilangan bongkah ikut lapisan: 1 + 2 + 3 + … (bilangan segi tiga). 28 = 1 + 2 + 3 + 4 + 5 + 6 + 7 → 7 lapisan.\nLapisan berselang: tegak (2 cm) dan baring (1 cm), bermula dan berakhir dengan tegak.\nTinggi = 2 + 1 + 2 + 1 + 2 + 1 + 2 = 11 cm.",
+  "[Benjamin 2020 S16 · Graf]\nChloe, Diana dan Fiona masing-masing ada 4 kawan, jadi mereka ialah nombor yang mempunyai 4 garisan: 1, 3 dan 4.\nBeatrice berkawan dengan Chloe dan Diana sahaja → nombor dengan 2 garisan yang bersambung ke dua daripada 1, 3, 4: nombor 5 (bersambung ke 1 dan 4).\nJadi 1 dan 4 ialah Chloe dan Diana, dan Fiona ialah 3.",
+  "[Benjamin 2020 S20 · Token]\nLangkah 1: terbalikkan 2 hitam dan 1 putih → 3 hitam, 6 putih.\nLangkah 2: terbalikkan 3 hitam → 9 putih.\nJadi 2 langkah sudah cukup (1 langkah tidak mungkin kerana 4 hitam)."
+ ],
+ "jawapan": [
+  "C",
+  "A",
+  "A",
+  "C",
+  "C",
+  "D",
+  "C",
+  "D",
+  "B",
+  "B",
+  "B"
+ ]
+}

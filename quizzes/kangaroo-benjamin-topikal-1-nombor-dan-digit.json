@@ -1,0 +1,135 @@
+{
+ "id": "kangaroo-benjamin-topikal-1-nombor-dan-digit",
+ "title": "Kangaroo Benjamin Topikal 1 Nombor dan Digit",
+ "createdAt": "2026-11-29T04:50:07.000Z",
+ "questions": [
+  {
+   "q": "Alice subtracted two 2-digit numbers: □3 − 2□ = 25. Then she painted the two boxes. What is the sum of the two digits in the painted boxes? / Alice menolak dua nombor 2 digit: □3 − 2□ = 25. Kemudian dia mewarnakan dua petak itu. Apakah hasil tambah dua digit dalam petak yang diwarnakan?",
+   "options": [
+    "8",
+    "9",
+    "12",
+    "13",
+    "15"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Each of the spots covers one of the numbers 1, 2, 3, 4 or 5 so that both of the calculations following the arrows are correct. What number is covered by the spot with the star? / Setiap tompok menutup salah satu nombor 1, 2, 3, 4 atau 5 supaya kedua-dua kiraan mengikut anak panah adalah betul. Apakah nombor yang ditutup oleh tompok bertanda bintang?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-1/BT1_Q02.png"
+  },
+  {
+   "q": "From the list 3, 5, 2, 6, 1, 4, 7, Masha chose 3 different numbers whose sum is 8. From the same list, Dasha chose 3 different numbers whose sum is 7. How many common numbers have been chosen by both girls? / Daripada senarai 3, 5, 2, 6, 1, 4, 7, Masha memilih 3 nombor berbeza dengan hasil tambah 8. Daripada senarai yang sama, Dasha memilih 3 nombor berbeza dengan hasil tambah 7. Berapakah nombor yang dipilih oleh kedua-duanya?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "If A, B, C are distinct digits, then the largest possible 6-digit number written using 3 digits A, 2 digits B and 1 digit C cannot be equal to / Jika A, B, C ialah digit berbeza, maka nombor 6 digit paling besar yang ditulis menggunakan 3 digit A, 2 digit B dan 1 digit C tidak mungkin sama dengan",
+   "options": [
+    "AAABBC",
+    "CAAABB",
+    "BBAAAC",
+    "AAABCB",
+    "AAACBB"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Nick wants to arrange the numbers 2, 3, 4, …, 10 into several groups such that the sum of the numbers in each group is the same. What is the largest number of groups he can get? / Nick ingin menyusun nombor 2, 3, 4, …, 10 kepada beberapa kumpulan supaya hasil tambah setiap kumpulan sama. Apakah bilangan kumpulan paling banyak?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6",
+    "7"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The Mayan people wrote numbers with dots and bars. A dot is written for 1 and a bar for 5. How did they write 17? / Kaum Maya menulis nombor dengan titik dan garis. Satu titik mewakili 1 dan satu garis mewakili 5. Bagaimanakah mereka menulis 17?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-1/BT1_Q06.png"
+  },
+  {
+   "q": "There are three digits on each paper as shown. Two of the digits are covered. The sum of the 3-digit numbers from all papers is 826. What is the sum of the two covered digits? / Terdapat tiga digit pada setiap kertas seperti ditunjukkan. Dua digit ditutup. Hasil tambah nombor 3 digit pada semua kertas ialah 826. Apakah hasil tambah dua digit yang ditutup?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-1/BT1_Q07.png"
+  },
+  {
+   "q": "A cube has a positive integer written on each face (three of them are 10, 15 and 5). The products of the two numbers on opposite faces are the same. What is the smallest possible sum of the six numbers on the cube? / Sebuah kubus mempunyai integer positif pada setiap muka (tiga daripadanya 10, 15 dan 5). Hasil darab dua nombor pada muka bertentangan adalah sama. Apakah hasil tambah terkecil yang mungkin bagi enam nombor itu?",
+   "options": [
+    "36",
+    "37",
+    "41",
+    "44",
+    "60"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-1/BT1_Q08.png"
+  },
+  {
+   "q": "Benjamin writes an integer in the first circle and then fills the other five circles by following the instructions. How many numbers from the six circles are divisible by 3? / Benjamin menulis satu integer dalam bulatan pertama dan kemudian mengisi lima bulatan lain mengikut arahan. Berapakah nombor dalam enam bulatan itu yang boleh dibahagi dengan 3?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-1/BT1_Q09.png"
+  },
+  {
+   "q": "As Amira is walking from Atown to Betown she passes the five signposts shown. Which one of the signposts is incorrect? / Ketika Amira berjalan dari Atown ke Betown, dia melalui lima papan tanda berikut. Papan tanda manakah yang salah?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-1/BT1_Q10.png"
+  },
+  {
+   "q": "Kim has several chains of length 5 and of length 7. By joining chains, Kim can create different lengths. Which of these lengths is impossible to make? / Kim mempunyai beberapa rantai dengan panjang 5 dan panjang 7. Dengan menyambungkan rantai, Kim dapat menghasilkan pelbagai panjang. Antara berikut, panjang manakah yang mustahil dihasilkan?",
+   "options": [
+    "10",
+    "12",
+    "13",
+    "14",
+    "15"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-1/BT1_Q11.png"
+  }
+ ]
+}

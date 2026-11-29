@@ -1,0 +1,22 @@
+{
+ "penerangan": [
+  "[Benjamin 2018 S2 · Pandangan atas]\nDari atas, kuboid kecil berada di hujung kanan atas kuboid panjang.\nSilinder (bulatan) berada di bawah kuboid panjang, di bahagian tengah (bukan di hujung).\nHanya pilihan C ada segi empat kecil di kanan dan bulatan di tengah bawah.",
+  "[Benjamin 2018 S14 · Bentangan]\nDalam bentangan, dua petak dalam satu baris yang dipisahkan oleh satu petak akan menjadi muka bertentangan.\nSemak setiap pasangan muka bertentangan dalam setiap bentangan: warnanya mesti berbeza.\nDalam E, apabila dilipat, muka bertentangan berwarna sama (putih dan putih), jadi E bukan bentangan kubus itu.",
+  "[Benjamin 2019 S5 · Dadu]\nPasangan muka bertentangan: 1–6, 2–5, 3–4. Pada dadu biasa, dua muka bertentangan tidak boleh kelihatan serentak.\nSemak tiga muka yang kelihatan pada setiap dadu: A, B, C dan D masing-masing menunjukkan satu pasangan bertentangan (jumlah 7) secara bersebelahan.\nHanya E tiada pasangan yang berjumlah 7.",
+  "[Benjamin 2019 S10 · Luas permukaan]\nCat diperlukan untuk semua muka luar (luas permukaan).\nKira unit persegi permukaan setiap binaan: A = 34, B = 30, C = 32, D = 32, E = 32.\nBinaan A paling banyak permukaan, jadi perlu paling banyak cat.",
+  "[Benjamin 2019 S18 · Bentangan]\nLipat bentangan dalam fikiran dan ikut hujung garisan: garisan tertutup mesti bersambung kembali ke titik mula.\nDalam A, B, C dan E, hujung garisan bertemu di tepi yang tidak sepadan.\nHanya D membentuk satu gelung tertutup.",
+  "[Benjamin 2019 S23 · Kubus berwarna]\nPermukaan = 6 × 16 = 96 petak. Kubus di bucu menunjukkan 3 muka, di tepi 2 muka, di tengah muka 1 muka, di dalam 0.\nLetak putih di tempat paling 'berbaloi': 8 bucu (24 petak) + 24 tepi (48 petak) = 32 kubus putih → 72 petak putih.\n72 ÷ 96 = 3/4.",
+  "[Benjamin 2020 S17 · Isi padu]\nSemua bekas sama tinggi dan jumlah cecair sama. Bekas dengan paras cecair paling rendah (III) mesti mempunyai tapak paling luas, dan bekas dengan paras paling tinggi (II) mempunyai tapak paling kecil.\nPilihan A menunjukkan III paling besar dan II paling kecil.",
+  "[Benjamin 2020 S24 · Piramid bola]\nLapisan bawah (3 × 3): 12 titik sentuhan antara bola bersebelahan.\nLapisan tengah (2 × 2): 4 titik sentuhan sesama sendiri, dan 16 titik sentuhan dengan lapisan bawah (setiap bola menyentuh 4 bola di bawah).\nBola atas: 4 titik sentuhan dengan lapisan tengah.\nJumlah = 12 + 4 + 16 + 4 = 36."
+ ],
+ "jawapan": [
+  "C",
+  "E",
+  "E",
+  "A",
+  "D",
+  "D",
+  "A",
+  "E"
+ ]
+}

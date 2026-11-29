@@ -1,0 +1,137 @@
+{
+ "id": "kangaroo-benjamin-topikal-6-logik-dan-kombinatorik",
+ "title": "Kangaroo Benjamin Topikal 6 Logik dan Kombinatorik",
+ "createdAt": "2026-11-29T04:50:07.000Z",
+ "questions": [
+  {
+   "q": "What is the least number of times we have to roll a regular die to be sure that at least one number will be repeated? / Berapakah bilangan lemparan dadu paling sedikit yang perlu dibuat supaya dapat dipastikan sekurang-kurangnya satu nombor berulang?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "12",
+    "18"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "In the figure, the circles are light bulbs connected to some other light bulbs. Initially all bulbs are off. When you touch a bulb, this bulb and all its neighbours are lit. At least how many bulbs do you have to touch to light all the bulbs? / Dalam rajah, bulatan ialah mentol yang disambungkan kepada mentol lain. Pada mulanya semua mentol padam. Apabila sebuah mentol disentuh, mentol itu dan semua jirannya menyala. Berapakah bilangan mentol paling sedikit yang perlu disentuh supaya semua mentol menyala?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-6/BT6_Q02.png"
+  },
+  {
+   "q": "Two girls, Eva and Olga, and three boys, Adam, Isaac and Urban, play a ball game. When a boy has the ball, he throws it to another boy but never to the boy from whom he just received it. Eva starts the game by throwing the ball to Adam. Who will do the fifth throw? / Dua perempuan, Eva dan Olga, serta tiga lelaki, Adam, Isaac dan Urban, bermain bola. Apabila seorang lelaki mendapat bola, dia melemparnya kepada lelaki lain tetapi bukan kepada lelaki yang baru melemparkan bola kepadanya. Eva memulakan permainan dengan melempar bola kepada Adam. Siapakah yang membuat lemparan kelima?",
+   "options": [
+    "Adam",
+    "Eva",
+    "Isaac",
+    "Olga",
+    "Urban"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Emily wants to enter a number into each cell of the triangular grid. The sum of the numbers in any two cells with a common edge must be the same. She has already entered two numbers (3 and 2). What is the sum of all the numbers in the grid? / Emily ingin mengisi nombor ke dalam setiap ruang grid segi tiga. Hasil tambah nombor dalam mana-mana dua ruang yang berkongsi sisi mesti sama. Dia sudah mengisi dua nombor (3 dan 2). Apakah hasil tambah semua nombor dalam grid?",
+   "options": [
+    "18",
+    "20",
+    "21",
+    "22",
+    "23"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-6/BT6_Q04.png"
+  },
+  {
+   "q": "Five balls weigh 30 g, 50 g, 50 g, 50 g and 80 g. Which ball weighs 30 g? / Lima biji bola mempunyai berat 30 g, 50 g, 50 g, 50 g dan 80 g. Bola manakah yang beratnya 30 g?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-6/BT6_Q05.png"
+  },
+  {
+   "q": "We write 0 or 1 in each cell of this 5 × 5 table such that each 2 × 2 square contains exactly 3 equal numbers. What is the largest possible sum of all the numbers in the table? / Kita menulis 0 atau 1 dalam setiap petak jadual 5 × 5 supaya setiap segi empat 2 × 2 mengandungi tepat 3 nombor yang sama. Apakah hasil tambah paling besar bagi semua nombor dalam jadual?",
+   "options": [
+    "18",
+    "19",
+    "20",
+    "21",
+    "22"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-6/BT6_Q06.png"
+  },
+  {
+   "q": "There are eight domino tiles on the table. Half of one tile is covered. The 8 tiles can be arranged into a 4 × 4 square so that the number of dots in each row and each column is the same. How many dots are on the covered part? / Terdapat lapan kepingan domino di atas meja. Separuh daripada satu kepingan ditutup. Lapan kepingan itu boleh disusun menjadi segi empat sama 4 × 4 supaya bilangan titik dalam setiap baris dan lajur sama. Berapakah bilangan titik pada bahagian yang ditutup?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-6/BT6_Q07.png"
+  },
+  {
+   "q": "Laura wants to colour a 2 × 2 square (left) from the figure (right). How many possibilities are there? / Laura ingin mewarnakan satu segi empat sama 2 × 2 (kiri) dalam rajah (kanan). Berapakah bilangan kemungkinan?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-6/BT6_Q08.png"
+  },
+  {
+   "q": "With blocks of dimension 1 cm × 1 cm × 2 cm, you can build towers as shown. What is the height of a tower if it is built in the same way with 28 blocks? / Menggunakan bongkah 1 cm × 1 cm × 2 cm, anda boleh membina menara seperti ditunjukkan. Berapakah ketinggian menara yang dibina dengan cara yang sama menggunakan 28 bongkah?",
+   "options": [
+    "9 cm",
+    "11 cm",
+    "12 cm",
+    "14 cm",
+    "17 cm"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-6/BT6_Q09.png"
+  },
+  {
+   "q": "The diagram shows the friendships of six girls: Ann, Beatrice, Chloe, Diana, Elisabeth and Fiona. Each number represents one girl and each line joining two numbers represents a friendship. Chloe, Diana and Fiona each have four friends. Beatrice is friends with only Chloe and Diana. Which number represents Fiona? / Rajah menunjukkan hubungan kawan antara enam pelajar perempuan: Ann, Beatrice, Chloe, Diana, Elisabeth dan Fiona. Setiap nombor mewakili seorang pelajar dan setiap garisan menunjukkan dua orang berkawan. Chloe, Diana dan Fiona masing-masing mempunyai empat kawan. Beatrice hanya berkawan dengan Chloe dan Diana. Nombor manakah yang mewakili Fiona?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-6/BT6_Q10.png"
+  },
+  {
+   "q": "Nine tokens are black on one side and white on the other. Initially, four tokens have the black side upwards. In each turn you have to flip three tokens. What is the least number of turns you need to have all tokens showing the same colour? / Sembilan token mempunyai satu muka hitam dan satu muka putih. Pada mulanya empat token menunjukkan warna hitam. Setiap langkah, anda perlu menterbalikkan tiga token. Apakah bilangan langkah paling sedikit untuk menjadikan semua token menunjukkan warna yang sama?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "marks": 1,
+   "image": "img/kangaroo-benjamin-topikal-6/BT6_Q11.png"
+  }
+ ]
+}

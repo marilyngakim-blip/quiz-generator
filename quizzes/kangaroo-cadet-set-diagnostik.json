@@ -1,0 +1,189 @@
+{
+  "id": "kangaroo-cadet-set-diagnostik",
+  "title": "Kangaroo Cadet Set Diagnostik",
+  "createdAt": "2026-11-29T02:04:53.000Z",
+  "questions": [
+    {
+      "q": "In a race, Lotar finished before Manfred, Victor finished after Jan, Manfred finished before Jan, and Eddy finished before Victor. Who finished last of these five runners? / Dalam suatu perlumbaan, Lotar tamat sebelum Manfred, Victor tamat selepas Jan, Manfred tamat sebelum Jan, dan Eddy tamat sebelum Victor. Siapakah yang berada di kedudukan terakhir?",
+      "options": [
+        "Victor",
+        "Manfred",
+        "Lotar",
+        "Jan",
+        "Eddy"
+      ],
+      "marks": 3
+    },
+    {
+      "q": "The pages of the book Juliet is reading are all numbered. The page numbers contain the digit 0 five times and the digit 8 six times. What is the number of the final page? / Semua muka surat buku yang dibaca oleh Juliet dinomborkan. Nombor-nombor muka surat itu mengandungi digit 0 sebanyak lima kali dan digit 8 sebanyak enam kali. Apakah nombor muka surat terakhir?",
+      "options": [
+        "48",
+        "58",
+        "60",
+        "68",
+        "88"
+      ],
+      "marks": 3
+    },
+    {
+      "q": "Andrew divided some apples into six equal piles. Boris divided the same number of apples into five equal piles. Each of Boris's piles contains two more apples than each of Andrew's piles. How many apples does Andrew have? / Andrew membahagikan sejumlah epal kepada enam kumpulan yang sama banyak. Boris membahagikan bilangan epal yang sama kepada lima kumpulan yang sama banyak. Setiap kumpulan Boris mempunyai dua epal lebih daripada setiap kumpulan Andrew. Berapakah bilangan epal Andrew?",
+      "options": [
+        "60",
+        "65",
+        "70",
+        "75",
+        "80"
+      ],
+      "marks": 3
+    },
+    {
+      "q": "A 3 × 3 × 3 cube is built from 1 × 1 × 1 cubes. Then some cubes are removed from front to back, from left to right and from top to bottom, as shown. How many 1 × 1 × 1 cubes are left? / Sebuah kubus 3 × 3 × 3 dibina menggunakan kubus 1 × 1 × 1. Kemudian beberapa kubus dibuang dari depan ke belakang, dari kiri ke kanan dan dari atas ke bawah, seperti yang ditunjukkan. Berapakah bilangan kubus 1 × 1 × 1 yang tinggal?",
+      "options": [
+        "15",
+        "18",
+        "20",
+        "21",
+        "22"
+      ],
+      "marks": 3,
+      "image": "img/kangaroo-cadet-diagnostik/KD_Q04.png"
+    },
+    {
+      "q": "A large rectangle is made up of nine identical rectangles whose longest sides are 10 cm long. What is the perimeter of the large rectangle? / Suatu segi empat tepat besar dibentuk daripada sembilan segi empat tepat yang sama saiz dengan sisi terpanjang 10 cm. Apakah perimeter segi empat tepat besar itu?",
+      "options": [
+        "40 cm",
+        "48 cm",
+        "76 cm",
+        "81 cm",
+        "90 cm"
+      ],
+      "marks": 3,
+      "image": "img/kangaroo-cadet-diagnostik/KD_Q05.png"
+    },
+    {
+      "q": "Bob folded a piece of paper twice and then cut one hole in the folded paper. When he unfolded the paper, he got the figure shown (top). How did Bob fold his piece of paper? / Bob melipat sekeping kertas dua kali dan kemudian menebuk satu lubang pada kertas yang terlipat. Apabila dibuka, dia mendapat rajah di atas. Bagaimanakah Bob melipat kertas tersebut?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "marks": 3,
+      "image": "img/kangaroo-cadet-diagnostik/KD_Q06.png"
+    },
+    {
+      "q": "A ball is dropped into rows of pins. It bounces either right or left each time it hits a pin. One possible route is shown. How many different routes could the ball take to reach bin D? / Sebiji bola dijatuhkan ke atas beberapa barisan pin. Bola memantul ke kiri atau ke kanan setiap kali terkena pin. Satu laluan yang mungkin ditunjukkan. Berapakah bilangan laluan berbeza bagi bola itu untuk masuk ke ruang D?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "marks": 3,
+      "image": "img/kangaroo-cadet-diagnostik/KD_Q07.png"
+    },
+    {
+      "q": "In a Kangaroo Run, 35% of the runners were women and there were 252 more men than women. How many runners were there in total? / Dalam Larian Kangaroo, 35% daripada peserta adalah wanita dan bilangan peserta lelaki 252 orang lebih daripada wanita. Berapakah jumlah peserta?",
+      "options": [
+        "802",
+        "810",
+        "822",
+        "824",
+        "840"
+      ],
+      "marks": 4
+    },
+    {
+      "q": "In the figure, PQ = PR = QS and ∠QPR = 20°. What is ∠RQS? / Pada rajah, PQ = PR = QS dan ∠QPR = 20°. Apakah ∠RQS?",
+      "options": [
+        "50°",
+        "60°",
+        "65°",
+        "70°",
+        "75°"
+      ],
+      "marks": 4,
+      "image": "img/kangaroo-cadet-diagnostik/KD_Q09.png"
+    },
+    {
+      "q": "The figure shows the net of a rectangular box. What is the volume of the box? / Rajah menunjukkan bentangan bagi sebuah kotak berbentuk kuboid. Apakah isi padu kotak tersebut?",
+      "options": [
+        "43 cm³",
+        "70 cm³",
+        "80 cm³",
+        "100 cm³",
+        "1820 cm³"
+      ],
+      "marks": 4,
+      "image": "img/kangaroo-cadet-diagnostik/KD_Q10.png"
+    },
+    {
+      "q": "Alan, Bella, Claire, Dora and Erik met at a gathering and shook hands exactly once with everyone they already knew. Alan shook hands once, Bella twice, Claire three times and Dora four times. How many times did Erik shake hands? / Alan, Bella, Claire, Dora dan Erik berjumpa di suatu majlis dan berjabat tangan sekali dengan semua orang yang mereka kenali. Alan berjabat tangan sekali, Bella dua kali, Claire tiga kali dan Dora empat kali. Berapa kalikah Erik berjabat tangan?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "0"
+      ],
+      "marks": 4
+    },
+    {
+      "q": "Tycho wants to exercise two days a week, on the same days every week. He does not want to exercise on two consecutive days. How many such schedules are there? / Tycho mahu bersenam dua hari seminggu, pada hari yang sama setiap minggu. Dia tidak mahu bersenam pada dua hari berturutan. Berapakah bilangan jadual sedemikian?",
+      "options": [
+        "16",
+        "14",
+        "12",
+        "10",
+        "8"
+      ],
+      "marks": 4
+    },
+    {
+      "q": "Julio has two cylindrical candles with different heights and diameters. The first lasts 6 hours and the second lasts 8 hours. He lit both at the same time, and three hours later both candles were the same height. What was the ratio of their original heights? / Julio mempunyai dua lilin silinder yang berbeza tinggi dan diameter. Lilin pertama bertahan 6 jam dan lilin kedua 8 jam. Dia menyalakan kedua-duanya serentak dan tiga jam kemudian kedua-dua lilin sama tinggi. Apakah nisbah tinggi asal dua lilin tersebut?",
+      "options": [
+        "4 : 3",
+        "8 : 5",
+        "5 : 4",
+        "3 : 5",
+        "7 : 3"
+      ],
+      "marks": 4
+    },
+    {
+      "q": "Diana has nine numbers: 1, 2, 3, 4, 5, 6, 7, 8 and 9. She adds 2 to some of them and 5 to all the others. What is the smallest number of different results she can obtain? / Diana mempunyai sembilan nombor: 1, 2, 3, 4, 5, 6, 7, 8 dan 9. Dia menambah 2 kepada beberapa nombor dan menambah 5 kepada semua nombor yang lain. Apakah bilangan terkecil hasil berbeza yang mungkin diperoleh?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "marks": 5
+    },
+    {
+      "q": "Viola is practising the long jump. Her average distance so far today is 3.80 m. On her next jump she jumped 3.99 m and her average increased to 3.81 m. What distance must she jump next to increase her average to 3.82 m? / Viola berlatih lompat jauh. Purata lompatannya setakat ini ialah 3.80 m. Lompatan seterusnya sejauh 3.99 m dan purata meningkat kepada 3.81 m. Berapa jauhkah lompatan berikutnya supaya purata meningkat kepada 3.82 m?",
+      "options": [
+        "3.97 m",
+        "4.00 m",
+        "4.01 m",
+        "4.03 m",
+        "4.04 m"
+      ],
+      "marks": 5
+    },
+    {
+      "q": "A train has 18 carriages with 700 passengers. In any block of five adjacent carriages there are 199 passengers in total. How many passengers are in the middle two carriages of the train? / Sebuah kereta api mempunyai 18 gerabak dengan 700 penumpang. Bagi mana-mana lima gerabak berturutan, terdapat 199 penumpang. Berapakah bilangan penumpang dalam dua gerabak di tengah-tengah kereta api itu?",
+      "options": [
+        "70",
+        "77",
+        "78",
+        "96",
+        "103"
+      ],
+      "marks": 5
+    }
+  ]
+}

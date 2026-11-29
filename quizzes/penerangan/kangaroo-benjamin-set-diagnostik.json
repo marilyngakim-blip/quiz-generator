@@ -1,0 +1,38 @@
+{
+ "penerangan": [
+  "[Benjamin 2020 S1 · Teka-teki visual]\nLengkapkan corak dengan melihat setiap bucu kepingan yang hilang:\nBucu kiri atas: bentuk 'U'. Bucu kiri bawah: titik tajam.\nBucu kanan atas: titik tajam. Bucu kanan bawah: bentuk lengkung.\nKepingan yang sepadan ialah E.",
+  "[Benjamin 2019 S8 · Nombor & digit]\nMuka dadu: 1, 3, 5, 7, 9, 11 (semua ganjil).\nGanjil + ganjil + ganjil = ganjil. Jadi hasil tambah tidak mungkin genap.\n20 genap, jadi tidak mungkin. (21 = 7+7+7, 3 = 1+1+1, 19 = 7+7+5, 29 = 11+9+9.)",
+  "[Benjamin 2019 S3 · Masa]\nSelepas 20:19, cuba waktu terdekat yang menggunakan digit 2, 0, 1, 9.\nJam 20: minit boleh 19 atau 91 (tidak sah), jadi tiada lagi. Jam 21: minit 09 atau 90 (tidak sah) → 21:09.\nJam 21:09 ialah yang terawal selepas 20:19.",
+  "[Benjamin 2019 S4 · Logik]\nJumlah = 14 + 12 = 26 orang, separuh = 13 orang.\nUntuk perempuan paling sedikit, masukkan semua 12 lelaki dahulu.\n13 − 12 = 1 perempuan sekurang-kurangnya.",
+  "[Benjamin 2019 S9 · Masalah perkataan]\nSetiap kanggaru bertambah 2 tahun dalam dua tahun.\nJumlah umur bertambah 60 − 36 = 24 tahun.\n24 ÷ 2 = 12 kanggaru.",
+  "[Benjamin 2020 S8 · Kombinatorik]\nWarnakan kawasan dari luar ke dalam dengan syarat kawasan bersentuhan berwarna berbeza (seperti rajah dalam skema).\nKawasan biru: kawasan luar dan dua kawasan lain, jumlah 3.",
+  "[Benjamin 2018 S15 · Nombor & digit]\nDua nombor 3 digit berjumlah kurang daripada 2000, jadi DDDD = 1111 (D = 1).\nLajur sa: C + A berakhir dengan 1, jadi C + A = 11 (bawa 1). Lajur puluh: B + B + 1 mesti berakhir dengan 1, jadi B + B = 0 atau 10.\nLajur ratus: A + C + bawa = 11, perlu bawa 0 dari lajur puluh, jadi B + B = 0 → B = 0. Contoh: 506 + 605 = 1111.",
+  "[Benjamin 2020 S11 · Masa]\nElise keluar pada 20:20. Apabila tergantung terbalik, paparan 02:02 kelihatan seperti 20:20.\nDari 20:20 hingga 02:02 = 3 jam 40 minit (hingga 24:00) + 2 jam 2 minit = 5 jam 42 minit.",
+  "[Benjamin 2020 S12 · Ruang 3D]\nKiub besar 3 × 3 × 3 = 27 kiub kecil: 10 putih, 9 kelabu cerah, 8 kelabu gelap.\nDalam pilihan B, 9 kiub kelabu cerah boleh diletakkan di sebelah kiri dan 8 kelabu gelap tersembunyi, manakala 10 kiub putih kelihatan. Pilihan lain menunjukkan terlalu banyak kiub satu warna.",
+  "[Benjamin 2020 S18 · Ruang 3D]\nLihat objek dari atas: bahagian atas menjadi heksagon kecil di tengah, tapak menjadi heksagon besar di luar, dan setiap batang hitam atau kelabu kekal pada kedudukannya.\nPandangan yang sepadan ialah B.",
+  "[Benjamin 2020 S13 · Geometri]\nBandingkan bahagian laluan: lengkung bulatan luar (L), tengah (M), dalam (S), garis menegak (X) dan mendatar (Y).\nLaluan B, C dan E menggunakan jumlah bahagian paling sedikit (10). Daripada ketiga-tiga ini, C menggunakan kurang lengkung bulatan luar (yang paling panjang).\nJadi laluan C paling pendek.",
+  "[Benjamin 2020 S19 · Geometri]\nSisi segi empat sama besar = 28 cm.\nSegi empat sama kecil pertama: 28 − 22 = 6 cm. Yang ketiga: 28 − 15 = 13 cm.\nYang kedua: 28 − 6 − 13 = 9 cm.\nGaris bertanda soal = 28 − 9 = 19 cm.",
+  "[Benjamin 2020 S23 · Teka-teki visual]\nLipat kertas mengikut arahan dan tulis 1 hingga 9 dari lapisan atas ke bawah. Kemudian buka lipatan dan baca nombor di setiap petak:\n1 6 7 / 2 5 8 / 3 4 9.\nJadi a = 6, b = 4, c = 8.",
+  "[Benjamin 2020 S22 · Masalah perkataan]\nKatakan x = perlawanan yang telah dimainkan.\nMenang ½x, kalah ⅓x, seri 2: ½x + ⅓x + 2 = x → ⅙x = 2 → x = 12.\nBaki = 15 − 12 = 3 perlawanan.",
+  "[Benjamin 2018 S23 · Logik]\nOrang jujur mesti diapit dua pembohong. Pembohong pula mesti ada sekurang-kurangnya seorang jiran jujur (jika tidak, kenyataannya benar).\nJadi tiga pembohong tidak boleh duduk berturut-turut. Corak terbaik: P P J P P J … (dua pembohong, seorang jujur).\n14 tempat: 4 kumpulan PPJ (12 tempat) + P J → pembohong = 8 + 1 = 9.",
+  "[Benjamin 2019 S22 · Kombinatorik]\nKira 'kemunculan': setiap gambar ada 5 sepupu, jadi jumlah kemunculan = 5 × (bilangan gambar).\nSetiap sepupu muncul 2 atau 3 kali, jadi jumlah kemunculan antara 8 × 2 = 16 dan 8 × 3 = 24.\nGandaan 5 dalam julat itu: 20 → 4 gambar (contohnya 4 sepupu muncul 3 kali dan 4 sepupu muncul 2 kali)."
+ ],
+ "jawapan": [
+  "E",
+  "C",
+  "C",
+  "E",
+  "B",
+  "B",
+  "A",
+  "E",
+  "B",
+  "B",
+  "C",
+  "E",
+  "A",
+  "B",
+  "C",
+  "B"
+ ]
+}

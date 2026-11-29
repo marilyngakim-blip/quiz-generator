@@ -25,6 +25,9 @@
   }
 
   if (!quizId || !/^[a-z0-9._-]+$/i.test(quizId)) { showError('Pautan kuiz tidak sah.'); return; }
+  // Butang cetak: kertas soalan untuk murid yang menjawab secara offline.
+  const printLink = document.getElementById('printLink');
+  if (printLink) { printLink.href = 'print.html?id=' + encodeURIComponent(quizId); printLink.classList.remove('hidden'); }
 
   fetch('quizzes/' + quizId + '.json', { cache: 'no-store' })
     .then(r => { if (!r.ok) throw new Error(); return r.json(); })

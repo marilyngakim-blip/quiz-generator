@@ -194,3 +194,10 @@ Folder [`taipsoalan/`](taipsoalan/) mengandungi sistem Python untuk menaip semul
 `index.html` dan `quiz.html` memuatkan fail CSS/JS dengan nombor versi (`?v=20261125`). Selepas mengubah
 fail dalam `assets/`, `site.js` atau `config.js`, tukar nombor itu (contoh tarikh hari ini) supaya telefon
 mengambil fail baharu dan bukan salinan lama.
+
+## Cetak kuiz (salinan offline)
+
+Di laman setiap kuiz, tekan **🖨️ Cetak soalan** (atau buka `print.html?id=<id kuiz>`). Halaman cetak
+menyediakan kertas soalan A4 hitam putih: ruang Nama/Kelas/Tarikh/Markah, semua soalan, pilihan dan rajah
+(tanpa jawapan), serta **Kertas Jawapan** (bulatan A–D/E) di halaman akhir – boleh dimatikan sebelum cetak.
+Tekan **Cetak / Simpan PDF**.

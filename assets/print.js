@@ -1,0 +1,97 @@
+// Kertas soalan untuk dicetak: semua soalan, pilihan dan rajah, tanpa jawapan,
+// serta kertas jawapan (bulatan A–D/E) di halaman akhir.
+(function () {
+  const LETTERS = ['A', 'B', 'C', 'D', 'E'];
+  const paper = document.getElementById('paper');
+  const quizId = new URLSearchParams(location.search).get('id');
+
+  function el(tag, cls, text) {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
+  document.getElementById('printBtn').addEventListener('click', () => window.print());
+  document.getElementById('withSheet').addEventListener('change', e => {
+    document.body.classList.toggle('no-sheet', !e.target.checked);
+  });
+
+  if (!quizId || !/^[a-z0-9._-]+$/i.test(quizId)) {
+    paper.innerHTML = '<p class="err">Pautan kuiz tidak sah.</p>';
+    return;
+  }
+  document.getElementById('back').href = 'quiz.html?id=' + encodeURIComponent(quizId);
+
+  fetch('quizzes/' + quizId + '.json', { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error(); return r.json(); })
+    .then(render)
+    .catch(() => { paper.innerHTML = '<p class="err">Kuiz tidak dijumpai.</p>'; });
+
+  function infoRow(a, b) {
+    const tr = el('tr');
+    tr.append(el('td', null, a[0]), el('td', 'line', a[1] || ''), el('td', null, '  ' + b[0]), el('td', 'line', b[1] || ''));
+    return tr;
+  }
+
+  function render(quiz) {
+    const qs = quiz.questions || [];
+    const total = qs.reduce((n, q) => n + (Number(q.marks) || 1), 0);
+    const nOpt = Math.max(...qs.map(q => q.options.length), 4);
+    document.title = quiz.title + ' – cetak';
+    paper.innerHTML = '';
+
+    // Pengepala: tajuk + ruang maklumat murid
+    const head = el('header', 'head');
+    const info = el('table', 'info');
+    info.append(infoRow(['Nama:'], ['Kelas:']), infoRow(['Tarikh:'], ['Markah:', ' '.repeat(14) + '/ ' + total]));
+    head.append(el('h1', null, quiz.title), el('div', 'meta', qs.length + ' soalan · Jumlah markah ' + total), info,
+      el('p', 'arahan', 'Arahan: Jawab semua soalan. Bulatkan jawapan yang betul, atau hitamkan bulatan di Kertas Jawapan.'));
+    paper.append(head);
+
+    // Soalan
+    const list = el('ol', 'qs');
+    qs.forEach((q, i) => {
+      const li = el('li', 'q');
+      const body = el('div');
+      // Buang nombor di awal teks (cth "6. ...") supaya tidak berganda.
+      body.append(el('div', 'text', String(q.q).replace(/^\s*\d+\s*[.)]\s+/, '')));
+      if (q.image) {
+        const img = el('img');
+        img.src = 'quizzes/' + q.image;
+        img.alt = 'Rajah soalan ' + (i + 1);
+        body.append(img);
+      }
+      const longest = Math.max(...q.options.map(o => String(o).length));
+      const ul = el('ul', 'opts' + (longest <= 12 && q.options.length === 5 ? ' five' : longest <= 32 ? ' two' : ''));
+      q.options.forEach((o, j) => {
+        const opt = el('li');
+        // Pilihan bergambar (teks pilihan hanya huruf itu sendiri): paparkan huruf sahaja.
+        const t = String(o).trim().replace(/[()]/g, '');
+        opt.append(el('b', null, LETTERS[j] + '.'), t === LETTERS[j] ? el('span') : el('span', null, o));
+        ul.append(opt);
+      });
+      body.append(ul);
+      li.append(el('span', 'no', (i + 1) + '.'), body);
+      list.append(li);
+    });
+    paper.append(list);
+
+    // Kertas jawapan
+    const sheet = el('section', 'sheet');
+    const info2 = el('table', 'info');
+    info2.append(infoRow(['Nama:'], ['Kelas:']));
+    sheet.append(el('h2', null, 'Kertas Jawapan'), el('div', 'meta', quiz.title), info2);
+    const grid = el('div', 'grid');
+    // Nombor menurun ikut lajur: 1–10 | 11–20 | 21–30
+    grid.style.gridTemplateRows = 'repeat(' + Math.ceil(qs.length / 3) + ', auto)';
+    qs.forEach((q, i) => {
+      const row = el('div', 'row');
+      row.append(el('span', 'n', (i + 1) + '.'));
+      for (let j = 0; j < Math.max(q.options.length, 4) && j < nOpt; j++) row.append(el('span', 'bub', LETTERS[j]));
+      grid.append(row);
+    });
+    sheet.append(grid);
+    paper.append(sheet);
+  }
+})();

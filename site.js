@@ -31,6 +31,11 @@ window.SITE = {
     { nama: 'Kangaroo Math',  awalan: ['Kangaroo'],                  emoji: '🦘', warna: '#e0a800', tahap: ['Tingkatan 2', 'Tahun 6', 'Tahun 3'] }
   ],
 
+  // Folder khas: id kuiz → nama folder (mengatasi folder automatik daripada tajuk).
+  FOLDER: {
+    'bahasa-melayu-tahun-3-anak-perempuan-yang-baik-ms-9': 'Pemahaman'
+  },
+
   // Tajuk tanpa "Tingkatan/Tahun": kata kunci → tahap (kategori Kangaroo Math).
   KATA_TAHAP: {
     'Pre-Ecolier': 'Tahun 3',   // Tahun 1–2

@@ -207,7 +207,7 @@ Tekan **Cetak / Simpan PDF**.
 Di muka depan, kuiz dikumpul dalam folder yang boleh dibuka/tutup, dijana automatik daripada tajuk:
 `(3.1-3.2)` → **Bab 3**, `(Unit 2 Bahagian 4)` → **Unit 2**, `(Tema 1 …)` → **Tema 1**, `(Bab 1)` → **Bab 1**,
 `(Pemahaman …)` → **Pemahaman**; Kangaroo: `2021 Set 2` → **Kertas 2021**, serta **Diagnostik**, **Topikal**,
-**Berperingkat**, **Simulasi**. Tajuk lain masuk **Lain-lain**. Kuiz dalam folder disusun ikut nombor.
+**Berperingkat**, **Simulasi**. Tajuk lain masuk **Lain-lain**, kecuali ditetapkan dalam `FOLDER` di `site.js` (id kuiz → folder). Kuiz dalam folder disusun ikut nombor.
 
 ## Carian soalan
 

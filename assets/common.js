@@ -51,7 +51,13 @@
   //  "Sejarah Tingkatan 2 (3.1-3.2)" → Bab 3   "Matematik Tahun 3 (Unit 2 Bahagian 4)" → Unit 2
   //  "Kangaroo Benjamin 2021 Set 2" → Kertas 2021   "Kangaroo Cadet Topikal 3 …" → Topikal
   // { nama, susun } – susun untuk menyusun folder (nombor dahulu).
-  function folderOf(title) {
+  function folderOf(title, id) {
+    const khas = id && (SITE.FOLDER || {})[id];
+    if (khas) {
+      const m = khas.match(/^(Unit|Bab|Tema|Topik)\s+(\d+)$/i);
+      return m ? { nama: khas, susun: [1, m[1], +m[2]] }
+        : { nama: khas, susun: [khas === 'Pemahaman' ? 2 : 8, khas, 0] };
+    }
     const t = String(title || '');
     const p = (t.match(/\(([^)]*)\)\s*$/) || [])[1];
     if (p != null) {

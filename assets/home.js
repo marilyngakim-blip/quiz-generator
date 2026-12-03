@@ -167,7 +167,7 @@
     shown.forEach(q => {
       const sub = itemSubject(q);
       const lv = itemLevel(q) || '';
-      const f = q.url ? { nama: 'Kad Imbas', susun: [0, '', 0] } : folderOf(q.title);
+      const f = q.url ? { nama: 'Kad Imbas', susun: [0, '', 0] } : folderOf(q.title, q.id);
       const key = sub.nama + '|' + lv + '|' + f.nama;
       if (!groups.has(key)) groups.set(key, { sub, lv, f, items: [] });
       groups.get(key).items.push(q);

@@ -1,33 +1,33 @@
 {
   "id": "mathematics-tingkatan-2-1.1-1.3",
   "title": "Mathematics Tingkatan 2 (1.1-1.3)",
-  "createdAt": "2026-10-28T15:39:42.701Z",
+  "createdAt": "2026-12-03T04:01:47.590Z",
   "questions": [
     {
       "q": "What is a pattern?",
       "options": [
         "A list of even numbers only",
+        "A list of numbers or objects arranged based on a rule or design",
         "A list of numbers arranged randomly",
-        "A list of numbers that always increases",
-        "A list of numbers or objects arranged based on a rule or design"
+        "A list of numbers that always increases"
       ],
       "marks": 1
     },
     {
       "q": "What is the pattern of the number sequence −10, −4, 2, 8, ...?",
       "options": [
+        "Add 6 to the previous number",
         "Subtract 6 from the previous number",
         "Add 4 to the previous number",
-        "Multiply the previous number by −2",
-        "Add 6 to the previous number"
+        "Multiply the previous number by −2"
       ],
       "marks": 1
     },
     {
       "q": "What is the pattern of the number sequence 2, 6, 18, 54, ...?",
       "options": [
-        "Multiply the previous number by 3",
         "Add 12 to the previous number",
+        "Multiply the previous number by 3",
         "Add 4 to the previous number",
         "Multiply the previous number by 2"
       ],
@@ -40,16 +40,6 @@
         "Divide the previous number by 3",
         "Divide the previous number by 9",
         "Subtract 54 from the previous number"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is the pattern of the number sequence −2.3, −2.6, −2.9, −3.2, ...?",
-      "options": [
-        "Add 0.3 to the previous number",
-        "Subtract 0.03 from the previous number",
-        "Multiply the previous number by 0.3",
-        "Subtract 0.3 from the previous number"
       ],
       "marks": 1
     },
@@ -68,27 +58,17 @@
       "options": [
         "0",
         "2",
-        "the row number",
-        "1"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which statement best describes a sequence?",
-      "options": [
-        "Any set of numbers written in a list",
-        "A set of numbers or objects arranged according to a certain pattern",
-        "A set of numbers with no repeated digits",
-        "A set of numbers that only increases"
+        "1",
+        "the row number"
       ],
       "marks": 1
     },
     {
       "q": "Which of the following is a sequence?",
       "options": [
-        "−10, −6, −2, 2, 6, ...",
         "2, 7, 3, 12, 1, ...",
         "4, 5, −7, 10, −14, ...",
+        "−10, −6, −2, 2, 6, ...",
         "3, 1, 4, 1, 5, 9, ..."
       ],
       "marks": 1
@@ -97,38 +77,28 @@
       "q": "Complete the number sequence: 7, 13, ___, 25, ...",
       "options": [
         "18",
-        "19",
         "20",
+        "19",
         "21"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Complete the number sequence: 88, ___, 64, 52, ...",
-      "options": [
-        "74",
-        "76",
-        "70",
-        "78"
       ],
       "marks": 1
     },
     {
       "q": "For the sequence 4, 8, 12, 16, ..., what is the value of T₃?",
       "options": [
-        "12",
         "8",
         "3",
-        "16"
+        "16",
+        "12"
       ],
       "marks": 1
     },
     {
       "q": "The sequence 4, 9, 14, 19, 24, 29, ... has even numbers 4, 14, 24, ... What is the pattern of these even numbers?",
       "options": [
+        "Add 10 to the previous number",
         "Add 5 to the previous number",
         "Add 4 to the previous number",
-        "Add 10 to the previous number",
         "Multiply the previous number by 2"
       ],
       "marks": 1
@@ -136,28 +106,18 @@
     {
       "q": "Which algebraic expression represents the sequence 3, 6, 9, 12, ... where n = 1, 2, 3, ...?",
       "options": [
-        "3n",
         "3n + 3",
+        "3n",
         "n³",
         "n + 3"
       ],
       "marks": 1
     },
     {
-      "q": "What is the next term of the sequence 96, 92, 88, 84, ...?",
-      "options": [
-        "76",
-        "78",
-        "80",
-        "82"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The diagram shows the first four patterns of a dot arrangement. How many dots are there in the 5th pattern?",
       "options": [
-        "21",
         "15",
+        "21",
         "13",
         "14"
       ],
@@ -180,8 +140,8 @@
       "options": [
         "18",
         "19",
-        "16",
-        "13"
+        "13",
+        "16"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2/S1_Q18.png"
@@ -191,17 +151,17 @@
       "options": [
         "4 and 8",
         "5 and 7",
-        "4 and 7",
-        "5 and 8"
+        "5 and 8",
+        "4 and 7"
       ],
       "marks": 1
     },
     {
       "q": "The diagram shows part of Pascal's Triangle. What is the value of P?",
       "options": [
-        "10",
         "6",
         "15",
+        "10",
         "9"
       ],
       "marks": 1,
@@ -211,30 +171,20 @@
       "q": "Based on Pascal's Triangle in the diagram, what is the value of Q?",
       "options": [
         "30",
+        "20",
         "16",
-        "25",
-        "20"
+        "25"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2/S1_Q20.png"
-    },
-    {
-      "q": "What is the next term of the sequence 21, 63, 189, ...?",
-      "options": [
-        "567",
-        "252",
-        "1 701",
-        "378"
-      ],
-      "marks": 1
     },
     {
       "q": "The table shows the departure times of buses from Kuala Lumpur to Pulau Pinang. What is the interval between the departure of one bus and the next?",
       "options": [
         "45 minutes",
         "20 minutes",
-        "30 minutes",
-        "1 hour"
+        "1 hour",
+        "30 minutes"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2/S1_Q23.png"
@@ -242,51 +192,21 @@
     {
       "q": "Based on the bus timetable, at what time does Bus E leave?",
       "options": [
-        "9:30 a.m.",
-        "11:00 a.m.",
-        "10:00 a.m.",
-        "10:30 a.m."
+        "⁠10:00 a.m.",
+        "⁠9:30 a.m.",
+        "⁠11:00 a.m.",
+        "⁠10:30 a.m."
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2/S1_Q23.png"
     },
     {
-      "q": "What is the next term of the sequence 13.3, 5.3, −2.7, ...?",
-      "options": [
-        "10.7",
-        "−8.7",
-        "−10.7",
-        "−10.3"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is the next term of the sequence 80, 16, 3.2, ...?",
-      "options": [
-        "0.32",
-        "6.4",
-        "0.064",
-        "0.64"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Given the sequence 65, 60, 55, 50, ..., which term is 40?",
       "options": [
-        "6th term",
         "5th term",
         "7th term",
+        "6th term",
         "8th term"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is the 5th term of the sequence 2, 10, 18, ...?",
-      "options": [
-        "26",
-        "42",
-        "34",
-        "40"
       ],
       "marks": 1
     },
@@ -294,17 +214,17 @@
       "q": "Which algebraic expression represents the sequence 5, 8, 11, 14, ... where n = 1, 2, 3, ...?",
       "options": [
         "3n",
-        "3n + 2",
         "5n",
-        "n + 3"
+        "n + 3",
+        "3n + 2"
       ],
       "marks": 1
     },
     {
       "q": "Which algebraic expression represents the sequence 2, 4, 8, 16, ... where n = 1, 2, 3, ...?",
       "options": [
-        "n²",
         "2ⁿ",
+        "n²",
         "2n",
         "2n + 2"
       ],
@@ -313,10 +233,10 @@
     {
       "q": "Nina arranges buttons as shown in the diagram. How many buttons are there in the 10th arrangement, T₁₀?",
       "options": [
-        "21",
         "30",
         "23",
-        "19"
+        "19",
+        "21"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2/S1_Q31.png"
@@ -325,43 +245,23 @@
       "q": "Based on Nina's button arrangement in the diagram, which arrangement has 41 buttons?",
       "options": [
         "19th arrangement",
-        "41st arrangement",
         "20th arrangement",
+        "41st arrangement",
         "21st arrangement"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2/S1_Q31.png"
     },
     {
-      "q": "The first four terms of a sequence are 9, x, −5, −12, ... What is the value of x?",
-      "options": [
-        "2",
-        "−2",
-        "4",
-        "1"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Based on the bus timetable, the journey from Kuala Lumpur to Pulau Pinang takes 5 hours. At what time does Bus E reach Pulau Pinang?",
       "options": [
-        "2:30 p.m.",
-        "3:00 p.m.",
-        "3:30 p.m.",
-        "1:00 p.m."
+        "⁠2:30 p.m.",
+        "⁠3:30 p.m.",
+        "⁠3:00 p.m.",
+        "⁠1:00 p.m."
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2/S1_Q23.png"
-    },
-    {
-      "q": "Eng Wei feeds his fish 4 times a day at equal intervals. The first feeding time is 7:35 a.m. At what time is the third feeding?",
-      "options": [
-        "11:35 a.m.",
-        "1:35 a.m.",
-        "1:35 p.m.",
-        "7:35 p.m."
-      ],
-      "marks": 1
     },
     {
       "q": "The table shows the first four terms of a sequence. What is the value of x?",
@@ -378,8 +278,8 @@
       "q": "Based on the sequence in the table, what is the tenth term, T₁₀?",
       "options": [
         "−53",
-        "−61",
         "−69",
+        "−61",
         "−72"
       ],
       "marks": 1,
@@ -389,18 +289,18 @@
       "q": "What are the 7th and 11th terms of the sequence −3, 5, 13, ...?",
       "options": [
         "37 and 69",
+        "45 and 77",
         "53 and 85",
-        "45 and 85",
-        "45 and 77"
+        "45 and 85"
       ],
       "marks": 1
     },
     {
       "q": "What are the next two terms of the sequence 3, 8, 15, 24, 35, ...?",
       "options": [
+        "48 and 63",
         "48 and 61",
         "47 and 60",
-        "48 and 63",
         "46 and 57"
       ],
       "marks": 1
@@ -408,10 +308,10 @@
     {
       "q": "Given 11 × 11 = 121, 111 × 111 = 12 321 and 1 111 × 1 111 = 1 234 321, what is 11 111 × 11 111?",
       "options": [
+        "123 454 321",
         "12 345 321",
         "123 456 321",
-        "1 234 554 321",
-        "123 454 321"
+        "1 234 554 321"
       ],
       "marks": 1
     }

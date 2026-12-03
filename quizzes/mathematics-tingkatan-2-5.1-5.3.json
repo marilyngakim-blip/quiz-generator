@@ -1,0 +1,315 @@
+{
+  "id": "mathematics-tingkatan-2-5.1-5.3",
+  "title": "Mathematics Tingkatan 2 (5.1-5.3)",
+  "createdAt": "2026-12-03T10:33:28.897Z",
+  "questions": [
+    {
+      "q": "In the diagram, O is the centre of the circle. The line OA is called the",
+      "options": [
+        "radius",
+        "chord",
+        "arc",
+        "diameter"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-5.1-5.3/S1_Q1.png"
+    },
+    {
+      "q": "In the diagram, O is the centre of the circle. The line DE is called a",
+      "options": [
+        "diameter",
+        "sector",
+        "radius",
+        "chord"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-5.1-5.3/S1_Q1.png"
+    },
+    {
+      "q": "The region bounded by a chord and an arc is called a",
+      "options": [
+        "radius",
+        "diameter",
+        "sector",
+        "segment"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The region bounded by two radii and an arc is called a",
+      "options": [
+        "chord",
+        "circumference",
+        "sector",
+        "segment"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The longest chord of a circle is the",
+      "options": [
+        "sector",
+        "arc",
+        "diameter",
+        "radius"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A circle has a radius of 7 cm. What is its diameter?",
+      "options": [
+        "49 cm",
+        "14 cm",
+        "21 cm",
+        "3.5 cm"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which formula gives the circumference, C, of a circle with radius r?",
+      "options": [
+        "C = πr",
+        "C = 2πr",
+        "C = 2πd",
+        "C = πr²"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which formula gives the area, A, of a circle with radius r?",
+      "options": [
+        "A = πr²",
+        "A = 2πr",
+        "A = πd²",
+        "A = πr"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the circumference of a circle with diameter 14 cm. (Use π = 22/7)",
+      "options": [
+        "44 cm",
+        "154 cm",
+        "88 cm",
+        "22 cm"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the area of a circle with radius 7 cm. (Use π = 22/7)",
+      "options": [
+        "308 cm²",
+        "44 cm²",
+        "49 cm²",
+        "154 cm²"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A perpendicular line drawn from the centre of a circle to a chord",
+      "options": [
+        "is parallel to the chord",
+        "divides the chord into two equal parts",
+        "divides the chord in the ratio 1 : 2",
+        "is always equal to the radius"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "In the diagram, O is the centre of the circle, AB = 16 cm and OM = 6 cm. OM is perpendicular to AB. Find the radius of the circle.",
+      "options": [
+        "22 cm",
+        "8 cm",
+        "10 cm",
+        "12 cm"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-5.1-5.3/S1_Q12.png"
+    },
+    {
+      "q": "In the diagram, O is the centre of the circle with radius 13 cm. ON = 5 cm and ON is perpendicular to PQ. Find the length of PQ.",
+      "options": [
+        "16 cm",
+        "12 cm",
+        "18 cm",
+        "24 cm"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-5.1-5.3/S1_Q13.png"
+    },
+    {
+      "q": "Two chords of a circle that are equal in length are",
+      "options": [
+        "perpendicular to each other",
+        "equidistant from the centre",
+        "parallel to each other",
+        "always diameters"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The perpendicular bisector of any chord of a circle passes through",
+      "options": [
+        "the midpoint of a radius",
+        "one end of the chord",
+        "the centre of the circle",
+        "the circumference only"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The circumference of a circle is 88 cm. Find its radius. (Use π = 22/7)",
+      "options": [
+        "14 cm",
+        "7 cm",
+        "44 cm",
+        "28 cm"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The area of a circle is 616 cm². Find its radius. (Use π = 22/7)",
+      "options": [
+        "196 cm",
+        "7 cm",
+        "14 cm",
+        "28 cm"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the length of the arc of a sector with angle 90° and radius 14 cm. (Use π = 22/7)",
+      "options": [
+        "22 cm",
+        "154 cm",
+        "44 cm",
+        "11 cm"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the area of a sector with angle 60° and radius 21 cm. (Use π = 22/7)",
+      "options": [
+        "231 cm²",
+        "1 386 cm²",
+        "462 cm²",
+        "22 cm²"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the perimeter of a semicircle with diameter 14 cm. (Use π = 22/7)",
+      "options": [
+        "22 cm",
+        "36 cm",
+        "50 cm",
+        "44 cm"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A sector of a circle with radius 7 cm has an arc length of 11 cm. Find the angle of the sector. (Use π = 22/7)",
+      "options": [
+        "60°",
+        "90°",
+        "180°",
+        "45°"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The circumference of a circle is 31.42 cm. Find its diameter. (Use π = 3.142)",
+      "options": [
+        "15.71 cm",
+        "5 cm",
+        "10 cm",
+        "20 cm"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The diagram shows a square of side 14 cm with a quarter circle centred at one corner. Find the area of the shaded region. (Use π = 22/7)",
+      "options": [
+        "154 cm²",
+        "196 cm²",
+        "42 cm²",
+        "98 cm²"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-5.1-5.3/S1_Q23.png"
+    },
+    {
+      "q": "A bicycle wheel has a diameter of 70 cm. Find the distance travelled, in metres, when the wheel turns 100 times. (Use π = 22/7)",
+      "options": [
+        "22 m",
+        "2 200 m",
+        "110 m",
+        "220 m"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The diagram shows a running track with two straight sides of 100 m and two semicircular ends of diameter 70 m. Find the perimeter of the track. (Use π = 22/7)",
+      "options": [
+        "370 m",
+        "320 m",
+        "640 m",
+        "420 m"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-5.1-5.3/S1_Q25.png"
+    },
+    {
+      "q": "In the diagram, AB and CD are parallel chords on opposite sides of the centre O of a circle with radius 10 cm. AB = 16 cm and CD = 12 cm. Find the distance between the two chords.",
+      "options": [
+        "2 cm",
+        "14 cm",
+        "10 cm",
+        "28 cm"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-5.1-5.3/S1_Q26.png"
+    },
+    {
+      "q": "If the radius of a circle is doubled, its area becomes",
+      "options": [
+        "8 times larger",
+        "4 times larger",
+        "the same",
+        "2 times larger"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The diagram shows two circles with the same centre O. The radii are 14 cm and 7 cm. Find the area of the shaded ring. (Use π = 22/7)",
+      "options": [
+        "154 cm²",
+        "616 cm²",
+        "308 cm²",
+        "462 cm²"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-5.1-5.3/S1_Q28.png"
+    },
+    {
+      "q": "A sector of a circle with radius 14 cm has an area of 77 cm². Find the angle of the sector. (Use π = 22/7)",
+      "options": [
+        "45°",
+        "60°",
+        "30°",
+        "90°"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A carpenter wants to find the centre of a round table top. Which method is correct?",
+      "options": [
+        "Draw two chords and construct their perpendicular bisectors; they meet at the centre",
+        "Draw two radii from the edge and join their two ends",
+        "Measure the circumference and then divide it by 2",
+        "Draw one chord and mark the midpoint of the chord as the centre"
+      ],
+      "marks": 1
+    }
+  ]
+}

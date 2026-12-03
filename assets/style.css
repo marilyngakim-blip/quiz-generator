@@ -303,3 +303,16 @@ footer b { font-family: 'Fredoka', sans-serif; color: var(--orange); font-weight
 .hist-date { display: block; font-size: .78rem; font-weight: 700; color: var(--muted); }
 
 .hero-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+
+/* ---------- Folder unit/bab/topikal ---------- */
+#list.grid { display: block; }
+.folder { --c: var(--orange); background: #fff; border-radius: 18px; margin: 0 0 12px; box-shadow: var(--shadow); border-left: 8px solid var(--c); overflow: hidden; }
+.folder > summary { list-style: none; display: flex; align-items: center; gap: 10px; padding: 14px 16px; cursor: pointer; font-weight: 800; }
+.folder > summary::-webkit-details-marker { display: none; }
+.folder > summary::after { content: '▸'; margin-left: 4px; color: var(--muted); transition: transform .15s; }
+.folder[open] > summary::after { transform: rotate(90deg); }
+.folder[open] > summary .f-ico { filter: none; }
+.f-ico { font-size: 1.3rem; }
+.f-name { flex: 1; font-family: 'Fredoka', 'Nunito', sans-serif; font-weight: 600; font-size: 1.05rem; }
+.f-count { font-size: .82rem; color: var(--muted); white-space: nowrap; }
+.folder-items { padding: 0 12px 14px; }

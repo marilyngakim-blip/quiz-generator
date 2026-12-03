@@ -201,3 +201,10 @@ Di laman setiap kuiz, tekan **🖨️ Cetak soalan** (atau buka `print.html?id=<
 menyediakan kertas soalan A4 hitam putih: ruang Nama/Kelas/Tarikh/Markah, semua soalan, pilihan dan rajah
 (tanpa jawapan), serta **Kertas Jawapan** (bulatan A–D/E) di halaman akhir – boleh dimatikan sebelum cetak.
 Tekan **Cetak / Simpan PDF**.
+
+## Folder unit/bab/topikal
+
+Di muka depan, kuiz dikumpul dalam folder yang boleh dibuka/tutup, dijana automatik daripada tajuk:
+`(3.1-3.2)` → **Bab 3**, `(Unit 2 Bahagian 4)` → **Unit 2**, `(Tema 1 …)` → **Tema 1**, `(Bab 1)` → **Bab 1**,
+`(Pemahaman …)` → **Pemahaman**; Kangaroo: `2021 Set 2` → **Kertas 2021**, serta **Diagnostik**, **Topikal**,
+**Berperingkat**, **Simulasi**. Tajuk lain masuk **Lain-lain**. Kuiz dalam folder disusun ikut nombor.

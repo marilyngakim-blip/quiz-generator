@@ -47,6 +47,35 @@
     return kata ? SITE.KATA_TAHAP[kata] : null;
   }
 
+  // Folder (unit/bab/topikal) bagi satu kuiz, daripada tajuknya. Contoh:
+  //  "Sejarah Tingkatan 2 (3.1-3.2)" → Bab 3   "Matematik Tahun 3 (Unit 2 Bahagian 4)" → Unit 2
+  //  "Kangaroo Benjamin 2021 Set 2" → Kertas 2021   "Kangaroo Cadet Topikal 3 …" → Topikal
+  // { nama, susun } – susun untuk menyusun folder (nombor dahulu).
+  function folderOf(title) {
+    const t = String(title || '');
+    const p = (t.match(/\(([^)]*)\)\s*$/) || [])[1];
+    if (p != null) {
+      let m;
+      if ((m = p.match(/^\s*(Unit|Bab|Tema|Topik|Chapter)\s*(\d+)/i))) {
+        const w = m[1].charAt(0).toUpperCase() + m[1].slice(1).toLowerCase();
+        return { nama: (w === 'Chapter' ? 'Bab' : w) + ' ' + m[2], susun: [1, w, +m[2]] };
+      }
+      if ((m = p.match(/^\s*(\d+)\./))) return { nama: 'Bab ' + m[1], susun: [1, 'Bab', +m[1]] };
+      if (/^\s*Pemahaman/i.test(p)) return { nama: 'Pemahaman', susun: [2, 'Pemahaman', 0] };
+      return { nama: 'Lain-lain', susun: [9, '', 0] };
+    }
+    const k = t.match(/^Kangaroo\s+(?:Pre-Ecolier|Ecolier|Benjamin|Cadet|Junior|Student)\s+(.*)$/i);
+    if (k) {
+      const r = k[1];
+      let m;
+      if ((m = r.match(/^(\d{4})\b/))) return { nama: 'Kertas ' + m[1], susun: [3, 'Kertas', +m[1]] };
+      for (const [w, n] of [['Diagnostik', 1], ['Topikal', 2], ['Berperingkat', 3], ['Simulasi', 4]]) {
+        if (new RegExp('\\b' + w + '\\b', 'i').test(r)) return { nama: w, susun: [2, '', n] };
+      }
+    }
+    return { nama: 'Lain-lain', susun: [9, '', 0] };
+  }
+
   // Simpanan pelayar: hanya untuk kemudahan (anak dipilih, markah terbaik).
   const store = {
     get(k) { try { return localStorage.getItem('kuiz.' + k); } catch (e) { return null; } },
@@ -114,5 +143,5 @@
   }
 
   window.KUIZ = { SITE, LAIN, decorateHero, subjectOf, levelOf, store, currentKid, bestKey,
-    api, getHistory, addLocalHistory, byQuiz, pctOf, fmtDate };
+    api, getHistory, addLocalHistory, byQuiz, pctOf, fmtDate, folderOf };
 })();

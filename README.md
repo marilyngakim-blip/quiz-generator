@@ -208,3 +208,10 @@ Di muka depan, kuiz dikumpul dalam folder yang boleh dibuka/tutup, dijana automa
 `(3.1-3.2)` → **Bab 3**, `(Unit 2 Bahagian 4)` → **Unit 2**, `(Tema 1 …)` → **Tema 1**, `(Bab 1)` → **Bab 1**,
 `(Pemahaman …)` → **Pemahaman**; Kangaroo: `2021 Set 2` → **Kertas 2021**, serta **Diagnostik**, **Topikal**,
 **Berperingkat**, **Simulasi**. Tajuk lain masuk **Lain-lain**. Kuiz dalam folder disusun ikut nombor.
+
+## Carian soalan
+
+Kotak **🔍 Cari soalan** di muka depan mencari dalam teks soalan dan pilihan jawapan (semua perkataan mesti ada,
+huruf besar/kecil tidak penting) bagi tahap anak yang dipilih dan subjek semasa; **Cari semua tahap** meluaskan
+carian. Soalan dimuat turun sekali sahaja semasa carian pertama. Tekan hasil untuk membuka kuiz terus pada soalan
+itu (`quiz.html?id=…&q=N`).

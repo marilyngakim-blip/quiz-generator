@@ -14,7 +14,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⭐</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261203">
+  <link rel="stylesheet" href="assets/style.css?v=20261208">
 </head>
 <body>
   <header class="hero">
@@ -30,6 +30,13 @@
       <div class="record hidden" id="record"></div>
     </section>
 
+    <div class="search-box">
+      <input type="search" id="search" placeholder="🔍 Cari soalan… (contoh: Funan, pecahan)" autocomplete="off" enterkeyhint="search" aria-label="Cari soalan">
+      <button type="button" id="searchClear" class="chip-btn hidden" aria-label="Kosongkan carian">✕</button>
+    </div>
+    <section id="searchResults" class="search-results hidden" aria-live="polite"></section>
+
+    <div id="browse">
     <div class="head">
       <h2>Pilih subjek 🎒</h2>
       <p>Tekan satu subjek untuk lihat kuiznya</p>
@@ -47,13 +54,14 @@
       <button class="chip-btn" type="button" data-f="todo">⏳ Belum dijawab</button>
     </div>
     <div class="grid" id="list"><div class="empty">Memuatkan kuiz…</div></div>
+    </div>
   </main>
 
   <footer>Dibuat dengan ❤️ untuk <b>anak-anak tersayang</b></footer>
 
-  <script src="site.js?v=20261203"></script>
-  <script src="config.js?v=20261203"></script>
-  <script src="assets/common.js?v=20261203"></script>
-  <script src="assets/home.js?v=20261203"></script>
+  <script src="site.js?v=20261208"></script>
+  <script src="config.js?v=20261208"></script>
+  <script src="assets/common.js?v=20261208"></script>
+  <script src="assets/home.js?v=20261208"></script>
 </body>
 </html>

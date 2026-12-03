@@ -27,7 +27,7 @@
   const inLevel = q => !level || !itemLevel(q) || itemLevel(q) === level;
   const subjectsForLevel = () => (SITE.SUBJEK || []).filter(s => !level || !s.tahap || s.tahap.indexOf(level) >= 0);
 
-  function renderAll() { renderKids(); renderLevels(); renderSubjects(); renderList(); }
+  function renderAll() { renderKids(); renderLevels(); renderSubjects(); renderList(); if ($('search').value.trim().length >= 2) { searchAllLevels = false; runSearch(); } }
 
   /* ---------- Pilih anak ---------- */
   function renderKids() {
@@ -217,6 +217,132 @@
     a.append(el('span', 'e', sub.emoji), body, el('span', 'go', '➜'));
     return a;
   }
+
+  /* ---------- Carian soalan ----------
+     Soalan dimuat turun (sekali sahaja) bagi kuiz dalam tahap/subjek semasa, kemudian dicari
+     dalam teks soalan dan pilihan jawapan. Semua perkataan mesti ada. */
+  const qCache = new Map();   // quizId → data kuiz
+  let searchSeq = 0;
+  let searchAllLevels = false;
+  const norm = t => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+  async function loadQuizzes(ids, onProgress) {
+    let done = 0, next = 0;
+    async function worker() {
+      while (next < ids.length) {
+        const id = ids[next++];
+        try {
+          const r = await fetch('quizzes/' + id + '.json');
+          if (r.ok) qCache.set(id, await r.json());
+        } catch (e) { /* abaikan kuiz yang gagal dimuat */ }
+        onProgress(++done, ids.length);
+      }
+    }
+    await Promise.all(Array.from({ length: Math.min(8, ids.length) }, worker));
+  }
+
+  // Teks dengan perkataan carian ditonjolkan (<mark>), dipendekkan di sekitar padanan pertama.
+  function highlighted(text, words, max) {
+    let t = String(text);
+    const low = t.toLowerCase();
+    if (max && t.length > max) {
+      const first = Math.min(...words.map(w => { const i = low.indexOf(w); return i < 0 ? Infinity : i; }));
+      const start = Math.max(0, (first === Infinity ? 0 : first) - 40);
+      t = (start ? '…' : '') + t.slice(start, start + max) + (start + max < t.length ? '…' : '');
+    }
+    const frag = document.createDocumentFragment();
+    const lt = t.toLowerCase();
+    let i = 0;
+    while (i < t.length) {
+      let best = -1, len = 0;
+      words.forEach(w => { const j = lt.indexOf(w, i); if (j >= 0 && (best < 0 || j < best)) { best = j; len = w.length; } });
+      if (best < 0) { frag.append(t.slice(i)); break; }
+      if (best > i) frag.append(t.slice(i, best));
+      frag.append(el('mark', null, t.slice(best, best + len)));
+      i = best + len;
+    }
+    return frag;
+  }
+
+  async function runSearch() {
+    const text = $('search').value.trim();
+    const seq = ++searchSeq;
+    const active = text.length >= 2;
+    $('searchClear').classList.toggle('hidden', !text);
+    $('browse').classList.toggle('hidden', active);
+    const box = $('searchResults');
+    box.classList.toggle('hidden', !active);
+    if (!active) return;
+    const words = norm(text).split(/\s+/).filter(Boolean);
+    const pool = quizzes.filter(q => !q.url && (searchAllLevels || inLevel(q)) && (!subject || itemSubject(q).nama === subject));
+
+    const scope = el('div', 'search-scope');
+    const where = [subject || 'semua subjek', searchAllLevels || !level ? 'semua tahap' : level].join(' · ');
+    scope.append(el('span', null, 'Mencari dalam: ' + where + ' (' + pool.length + ' kuiz)'));
+    if (level && !searchAllLevels) {
+      const all = el('button', 'chip-btn', 'Cari semua tahap');
+      all.type = 'button';
+      all.addEventListener('click', () => { searchAllLevels = true; runSearch(); });
+      scope.append(all);
+    }
+    const need = pool.filter(q => !qCache.has(q.id)).map(q => q.id);
+    if (need.length) {
+      box.innerHTML = '';
+      const msg = el('div', 'empty', '⏳ Memuatkan soalan… 0 / ' + need.length + ' kuiz');
+      box.append(scope, msg);
+      await loadQuizzes(need, (n, tot) => { if (seq === searchSeq) msg.textContent = '⏳ Memuatkan soalan… ' + n + ' / ' + tot + ' kuiz'; });
+    }
+    if (seq !== searchSeq) return; // carian lebih baharu sudah bermula
+
+    const MAX = 60;
+    let total = 0;
+    const byQuiz = [];
+    pool.forEach(q => {
+      const data = qCache.get(q.id);
+      if (!data) return;
+      const hits = [];
+      data.questions.forEach((qq, i) => {
+        const hay = norm(qq.q + ' ' + (qq.options || []).join(' '));
+        if (words.every(w => hay.includes(w))) hits.push(i);
+      });
+      if (hits.length) { byQuiz.push({ q, data, hits }); total += hits.length; }
+    });
+
+    box.innerHTML = '';
+    box.append(scope, el('div', 'search-count', total ? total + ' soalan dijumpai dalam ' + byQuiz.length + ' kuiz' +
+      (total > MAX ? ' (' + MAX + ' pertama dipaparkan)' : '') : 'Tiada soalan dijumpai untuk "' + text + '". Cuba perkataan lain.'));
+    let shown = 0;
+    byQuiz.sort((a, b) => a.q.title.localeCompare(b.q.title, 'ms', { numeric: true }));
+    for (const g of byQuiz) {
+      if (shown >= MAX) break;
+      const sub = itemSubject(g.q);
+      const group = el('div', 'search-group');
+      group.style.setProperty('--c', sub.warna);
+      group.append(el('div', 'sg-title', sub.emoji + ' ' + g.q.title));
+      for (const i of g.hits) {
+        if (shown++ >= MAX) break;
+        const qq = g.data.questions[i];
+        const a = el('a', 'search-hit');
+        a.href = 'quiz.html?id=' + encodeURIComponent(g.q.id) + '&q=' + (i + 1);
+        const t = el('div', 'sh-text');
+        t.append(el('b', null, 'S' + (i + 1) + '. '), highlighted(String(qq.q).replace(/^\s*\d+\s*[.)]\s+/, ''), words, 160));
+        const opts = el('div', 'sh-opts');
+        (qq.options || []).forEach((o, j) => {
+          const os = el('span');
+          os.append('ABCDE'[j] + '. ', highlighted(o, words, 50));
+          opts.append(os);
+        });
+        a.append(t, opts);
+        group.append(a);
+      }
+      box.append(group);
+    }
+  }
+
+  let searchTimer = null;
+  $('search').addEventListener('input', () => { clearTimeout(searchTimer); searchTimer = setTimeout(runSearch, 300); });
+  $('search').addEventListener('keydown', e => { if (e.key === 'Enter') { clearTimeout(searchTimer); runSearch(); e.target.blur(); } });
+  $('searchClear').addEventListener('click', () => { $('search').value = ''; searchAllLevels = false; runSearch(); $('search').focus(); });
 
   function links() {
     return (SITE.PAUTAN || []).map((p, i) => ({ id: 'pautan-' + i, title: p.tajuk, url: p.url, subjek: p.subjek, tahap: p.tahap, ket: p.ket }));

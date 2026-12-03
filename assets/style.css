@@ -316,3 +316,22 @@ footer b { font-family: 'Fredoka', sans-serif; color: var(--orange); font-weight
 .f-name { flex: 1; font-family: 'Fredoka', 'Nunito', sans-serif; font-weight: 600; font-size: 1.05rem; }
 .f-count { font-size: .82rem; color: var(--muted); white-space: nowrap; }
 .folder-items { padding: 0 12px 14px; }
+
+/* ---------- Carian soalan ---------- */
+.search-box { position: relative; display: flex; gap: 8px; align-items: center; margin: 18px 0 6px; }
+.search-box input {
+  flex: 1; font: inherit; font-weight: 700; padding: 13px 16px; border-radius: 999px; border: 2px solid var(--line);
+  background: #fff; color: var(--ink); outline: none; box-shadow: var(--shadow);
+}
+.search-box input:focus { border-color: var(--orange); }
+.search-results { margin-top: 8px; }
+.search-scope { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: .85rem; font-weight: 700; color: var(--muted); margin: 4px 0 8px; }
+.search-count { font-weight: 800; margin: 6px 0 10px; }
+.search-group { --c: var(--orange); background: #fff; border-radius: 18px; border-left: 8px solid var(--c); box-shadow: var(--shadow); padding: 10px 12px; margin-bottom: 12px; }
+.sg-title { font-family: 'Fredoka', 'Nunito', sans-serif; font-weight: 600; margin: 2px 4px 6px; }
+.search-hit { display: block; text-decoration: none; color: var(--ink); border-top: 1px dashed var(--line); padding: 8px 4px; }
+.search-hit:hover { background: var(--cream); }
+.sh-text { font-weight: 600; }
+.sh-opts { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: .85rem; color: var(--muted); margin-top: 4px; }
+.search-results mark { background: #ffe08a; color: inherit; border-radius: 3px; padding: 0 1px; }
+.search-box input::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }

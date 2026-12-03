@@ -326,7 +326,9 @@
         b.textContent = busy ? 'Menyemak… ⏳' : 'Hantar jawapan 🚀';
       });
     }
-    showQ(0);
+    // ?q=N (dari carian) → terus ke soalan N
+    const startQ = parseInt(new URLSearchParams(location.search).get('q'), 10);
+    showQ(startQ >= 1 && startQ <= N ? startQ - 1 : 0);
 
     form.addEventListener('submit', async (ev) => {
       ev.preventDefault();

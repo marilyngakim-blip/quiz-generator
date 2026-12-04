@@ -1,15 +1,15 @@
 {
   "id": "bahasa-melayu-tahun-6-karangan-gotong-royong-bersama-keluarga",
   "title": "Bahasa Melayu Tahun 6 (Karangan Gotong-royong Bersama Keluarga)",
-  "createdAt": "2026-12-04T06:18:35.095Z",
+  "createdAt": "2026-12-04T06:39:12.846Z",
   "questions": [
     {
       "q": "Baca catatan di bawah. Bilakah aktiviti gotong-royong itu diadakan?",
       "options": [
-        "⁠Ahad, 15 Jun",
         "⁠Sabtu, 5 Jun",
-        "⁠Isnin, 5 Jun",
-        "⁠Ahad, 5 Jun"
+        "⁠Ahad, 5 Jun",
+        "⁠Ahad, 15 Jun",
+        "⁠Isnin, 5 Jun"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
@@ -17,10 +17,10 @@
     {
       "q": "Pukul berapakah penulis dan keluarganya berkumpul di hadapan rumah?",
       "options": [
+        "⁠7.30 pagi",
         "⁠7.00 pagi",
-        "⁠8.00 pagi",
         "⁠8.30 pagi",
-        "⁠7.30 pagi"
+        "⁠8.00 pagi"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
@@ -28,21 +28,10 @@
     {
       "q": "Siapakah yang mengeluarkan peralatan gotong-royong?",
       "options": [
-        "Ayah dan abang",
         "Ayah dan adik",
         "Ibu dan kakak",
+        "Ayah dan abang",
         "Abang dan kakak"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
-    },
-    {
-      "q": "Antara peralatan berikut, yang manakah TIDAK disebut dalam catatan?",
-      "options": [
-        "Pongkes",
-        "Cangkul",
-        "Penyodok",
-        "Penyapu"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
@@ -50,9 +39,9 @@
     {
       "q": "Pukul berapakah kerja gotong-royong bermula?",
       "options": [
-        "⁠7.30 pagi",
-        "⁠8.00 pagi",
         "⁠10.00 pagi",
+        "⁠8.00 pagi",
+        "⁠7.30 pagi",
         "⁠8.30 pagi"
       ],
       "marks": 1,
@@ -61,10 +50,10 @@
     {
       "q": "Antara tugas berikut, yang manakah TIDAK dilakukan oleh keluarga itu?",
       "options": [
-        "Menyusun kasut",
-        "Mengecat pagar",
         "Memangkas rumput",
-        "Menyapu sampah"
+        "Menyapu sampah",
+        "Menyusun kasut",
+        "Mengecat pagar"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
@@ -72,10 +61,10 @@
     {
       "q": "Bagaimanakah suasana semasa gotong-royong itu?",
       "options": [
+        "Meriah",
         "Sunyi",
         "Tegang",
-        "Membosankan",
-        "Meriah"
+        "Membosankan"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
@@ -83,21 +72,10 @@
     {
       "q": "Apakah yang dilakukan oleh keluarga itu pada pukul 10.00 pagi?",
       "options": [
+        "Menamatkan gotong-royong",
         "Pulang ke rumah nenek di kampung",
         "Berhenti rehat dan menjamu selera",
-        "Mengeluarkan peralatan gotong-royong",
-        "Menamatkan gotong-royong"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
-    },
-    {
-      "q": "Siapakah yang menyediakan hidangan untuk keluarga itu?",
-      "options": [
-        "Ibu",
-        "Jiran",
-        "Ayah",
-        "Abang"
+        "Mengeluarkan peralatan gotong-royong"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
@@ -105,10 +83,10 @@
     {
       "q": "Pukul berapakah gotong-royong itu selesai?",
       "options": [
-        "⁠12.30 tengah hari",
-        "⁠12.00 tengah hari",
+        "⁠10.00 pagi",
         "⁠1.00 petang",
-        "⁠10.00 pagi"
+        "⁠12.30 tengah hari",
+        "⁠12.00 tengah hari"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
@@ -116,10 +94,10 @@
     {
       "q": "Apakah perasaan keluarga itu apabila gotong-royong selesai?",
       "options": [
-        "Kecewa dan tidak berpuas hati",
         "Gembira dan berpuas hati",
-        "Takut dan bimbang",
-        "Marah dan geram"
+        "Kecewa dan tidak berpuas hati",
+        "Marah dan geram",
+        "Takut dan bimbang"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
@@ -127,50 +105,30 @@
     {
       "q": "Antonim bagi perkataan 'bersih' ialah",
       "options": [
-        "Kotor",
+        "Ceria",
         "Cantik",
-        "Kemas",
-        "Ceria"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Antonim bagi perkataan 'cepat' ialah",
-      "options": [
-        "Pantas",
-        "Laju",
-        "Lambat",
-        "Segera"
+        "Kotor",
+        "Kemas"
       ],
       "marks": 1
     },
     {
       "q": "Kata dasar bagi perkataan 'penyapu' ialah",
       "options": [
-        "Sapu",
+        "Penyap",
         "Menyapu",
-        "Nyapu",
-        "Penyap"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Kata dasar bagi perkataan 'peralatan' ialah",
-      "options": [
-        "Alatan",
-        "Ralat",
-        "Alat",
-        "Peralat"
+        "Sapu",
+        "Nyapu"
       ],
       "marks": 1
     },
     {
       "q": "Mengapakah ayah membahagikan tugas kepada setiap orang?",
       "options": [
-        "Supaya ayah tidak perlu bekerja",
         "Agar kerja cepat selesai",
-        "Kerana ibu menyuruhnya",
-        "Supaya semua orang dapat berehat"
+        "Supaya semua orang dapat berehat",
+        "Supaya ayah tidak perlu bekerja",
+        "Kerana ibu menyuruhnya"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
@@ -179,8 +137,8 @@
       "q": "Perkataan 'pongkes' bermaksud",
       "options": [
         "Baldi plastik untuk menyiram pokok bunga",
-        "Alat bermata tajam untuk memotong rumput",
         "Penyapu lidi untuk menyapu daun kering",
+        "Alat bermata tajam untuk memotong rumput",
         "Bakul untuk mengisi sampah atau tanah"
       ],
       "marks": 1
@@ -188,70 +146,50 @@
     {
       "q": "Perkataan 'memangkas' dalam frasa 'memangkas rumput' bermaksud",
       "options": [
-        "Mencabut rumput hingga ke akarnya",
-        "Menyiram supaya rumput tumbuh subur",
         "Memotong supaya pendek dan kemas",
+        "Menyiram supaya rumput tumbuh subur",
+        "Mencabut rumput hingga ke akarnya",
         "Menanam rumput baharu di halaman"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Perkataan yang sama maksud dengan 'membahagikan' ialah",
-      "options": [
-        "Mengambil",
-        "Mengumpulkan",
-        "Mengagihkan",
-        "Menyembunyikan"
       ],
       "marks": 1
     },
     {
       "q": "Perkataan 'suasana' bermaksud",
       "options": [
-        "Keadaan sekeliling pada sesuatu masa",
-        "Bunyi yang kuat di sekitar rumah",
+        "Cuaca yang sangat panas pada waktu pagi",
         "Tempat yang bersih dan kemas",
-        "Cuaca yang sangat panas pada waktu pagi"
+        "Bunyi yang kuat di sekitar rumah",
+        "Keadaan sekeliling pada sesuatu masa"
       ],
       "marks": 1
     },
     {
       "q": "Perkataan yang sama maksud dengan 'bersungguh-sungguh' ialah",
       "options": [
+        "Tekun",
         "Lambat",
-        "Leka",
         "Malas",
-        "Tekun"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Perkataan 'kepenatan' bermaksud",
-      "options": [
-        "Berasa letih",
-        "Berasa lapar",
-        "Berasa sakit",
-        "Berasa sejuk"
+        "Leka"
       ],
       "marks": 1
     },
     {
       "q": "Perkataan 'tugas-tugas' ialah contoh",
       "options": [
-        "Kata majmuk",
-        "Kata ganda berentak",
+        "Kata ganda separa",
         "Kata ganda penuh",
-        "Kata ganda separa"
+        "Kata ganda berentak",
+        "Kata majmuk"
       ],
       "marks": 1
     },
     {
       "q": "Aku dan keluarga berkumpul di hadapan rumah. ___ hendak bergotong-royong. Kata ganti nama yang sesuai ialah",
       "options": [
-        "Kamu",
+        "Dia",
         "Engkau",
-        "Kami",
-        "Dia"
+        "Kamu",
+        "Kami"
       ],
       "marks": 1
     },
@@ -259,49 +197,29 @@
       "q": "Kata dasar bagi perkataan 'membersihkan' ialah",
       "options": [
         "Pembersih",
+        "Membersih",
         "Bersihkan",
-        "Bersih",
-        "Membersih"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Perkataan 'membersihkan' menggunakan imbuhan",
-      "options": [
-        "Awalan meN- sahaja",
-        "Akhiran -kan sahaja",
-        "Apitan ber-...-an",
-        "Apitan meN-...-kan"
+        "Bersih"
       ],
       "marks": 1
     },
     {
       "q": "Perkataan yang sama maksud dengan 'agar' ialah",
       "options": [
-        "Supaya",
-        "Tetapi",
+        "Atau",
         "Kerana",
-        "Atau"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Kata hubung 'walaupun' boleh digantikan dengan",
-      "options": [
-        "Sebab",
-        "Lalu",
-        "Meskipun",
-        "Dan"
+        "Supaya",
+        "Tetapi"
       ],
       "marks": 1
     },
     {
       "q": "Perkataan 'Setelah' dalam ayat 'Setelah selesai berehat, kami menyambung semula kerja.' sama maksud dengan",
       "options": [
-        "Sebelum",
+        "Sejak",
         "Selepas",
         "Semasa",
-        "Sejak"
+        "Sebelum"
       ],
       "marks": 1
     },
@@ -318,10 +236,10 @@
     {
       "q": "Berapa lamakah kerja gotong-royong berlangsung, dari mula bekerja hingga selesai?",
       "options": [
-        "⁠3 jam 30 minit",
         "⁠4 jam 30 minit",
-        "⁠3 jam",
-        "⁠2 jam 30 minit"
+        "⁠3 jam 30 minit",
+        "⁠2 jam 30 minit",
+        "⁠3 jam"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
@@ -330,8 +248,8 @@
       "q": "Frasa 'air tangan ibu' bermaksud",
       "options": [
         "Air yang digunakan untuk mencuci tangan",
-        "Tangan ibu yang basah selepas memasak",
         "Masakan yang disediakan sendiri oleh ibu",
+        "Tangan ibu yang basah selepas memasak",
         "Air minuman yang dibeli oleh ibu di kedai"
       ],
       "marks": 1,
@@ -341,8 +259,8 @@
       "q": "Selain kawasan rumah menjadi bersih, mengapakah keluarga itu juga berasa gembira?",
       "options": [
         "Dapat meluangkan masa bersama-sama",
-        "Tidak perlu ke sekolah",
         "Dapat menonton televisyen",
+        "Tidak perlu ke sekolah",
         "Mendapat hadiah daripada ayah"
       ],
       "marks": 1,
@@ -352,22 +270,12 @@
       "q": "Karangan di atas ditulis dalam bentuk",
       "options": [
         "Karangan berformat: surat kiriman rasmi",
+        "Karangan berformat: laporan",
         "Karangan berformat: catatan",
-        "Karangan tidak berformat: cerita",
-        "Karangan berformat: laporan"
+        "Karangan tidak berformat: cerita"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
-    },
-    {
-      "q": "Bahagian pendahuluan karangan catatan mesti mengandungi",
-      "options": [
-        "Salam dan pengenalan diri",
-        "Tandatangan penulis",
-        "Nama dan alamat penulis",
-        "Tajuk, hari, tarikh dan masa"
-      ],
-      "marks": 1
     },
     {
       "q": "Dalam karangan catatan, masa seperti '7.30 pagi' dan '8.00 pagi' ditulis untuk",
@@ -381,22 +289,12 @@
       "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
     },
     {
-      "q": "Dalam kerangka karangan, singkatan 'Pn' bermaksud",
-      "options": [
-        "Isi",
-        "Penutup",
-        "Pendahuluan",
-        "Pengenalan"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Nilai murni yang paling ketara dalam catatan ini ialah",
       "options": [
-        "Berani",
         "Berjimat cermat",
-        "Hormat-menghormati jiran",
-        "Kerjasama"
+        "Kerjasama",
+        "Berani",
+        "Hormat-menghormati jiran"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
@@ -404,10 +302,10 @@
     {
       "q": "Pengajaran yang boleh diambil daripada catatan ini ialah",
       "options": [
-        "Kita hendaklah berehat sepanjang hari kerana penat bekerja di sekolah",
         "Kita tidak perlu membantu ibu bapa kerana mereka lebih kuat daripada kita",
+        "Kita hendaklah menyerahkan semua kerja membersihkan rumah kepada ayah",
         "Kita hendaklah bekerjasama dengan keluarga untuk menjaga kebersihan rumah",
-        "Kita hendaklah menyerahkan semua kerja membersihkan rumah kepada ayah"
+        "Kita hendaklah berehat sepanjang hari kerana penat bekerja di sekolah"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-gotong-royong/S1_Q1.png"
@@ -416,9 +314,9 @@
       "q": "Ali ingin mengajak keluarganya bergotong-royong pada hujung minggu. Antara berikut, tindakan pertama yang paling sesuai ialah",
       "options": [
         "Membuat semua kerja seorang diri tanpa memberitahu sesiapa",
-        "Membeli peralatan baharu yang mahal di kedai",
+        "Berbincang dan membahagikan tugas kepada setiap ahli keluarga",
         "Menunggu jiran datang membantu membersihkan rumahnya",
-        "Berbincang dan membahagikan tugas kepada setiap ahli keluarga"
+        "Membeli peralatan baharu yang mahal di kedai"
       ],
       "marks": 1
     }

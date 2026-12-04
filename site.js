@@ -12,7 +12,7 @@ window.SITE = {
   ANAK: [
     { nama: 'Elnathan', tahap: 'Tingkatan 2', emoji: '🦁' },
     { nama: 'Ezequiel', tahap: 'Tahun 6',     emoji: '🚀' },
-    { nama: 'Elzeario', tahap: 'Tahun 3',     emoji: '🐬' }
+    { nama: 'Elzeario', tahap: 'Tahun 3',     emoji: '🏀' }
   ],
 
   // Subjek di muka depan.

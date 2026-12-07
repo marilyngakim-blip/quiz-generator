@@ -28,6 +28,9 @@
   // Butang cetak: kertas soalan untuk murid yang menjawab secara offline.
   const printLink = document.getElementById('printLink');
   if (printLink) { printLink.href = 'print.html?id=' + encodeURIComponent(quizId); printLink.classList.remove('hidden'); }
+  // Permainan Cari Kata daripada perkataan kuiz ini.
+  const wordLink = document.getElementById('wordLink');
+  if (wordLink) { wordLink.href = 'carikata.html?quiz=' + encodeURIComponent(quizId); wordLink.classList.remove('hidden'); }
 
   fetch('quizzes/' + quizId + '.json', { cache: 'no-store' })
     .then(r => { if (!r.ok) throw new Error(); return r.json(); })

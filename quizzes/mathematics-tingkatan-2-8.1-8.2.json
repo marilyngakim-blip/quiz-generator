@@ -1,0 +1,321 @@
+{
+  "id": "mathematics-tingkatan-2-8.1-8.2",
+  "title": "Mathematics Tingkatan 2 (8.1-8.2)",
+  "createdAt": "2026-12-07T23:55:34.366Z",
+  "questions": [
+    {
+      "q": "A function is a relation in which each object in the domain has",
+      "options": [
+        "exactly two images",
+        "no image at all",
+        "more than one image",
+        "only one image"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which type of relation is NOT a function?",
+      "options": [
+        "One-to-one relation",
+        "Many-to-one relation",
+        "One-to-many relation",
+        "One-to-one function"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The arrow diagram shows the function f that maps set P to set Q. State the range of the function.",
+      "options": [
+        "{3, 4, 5, 6}",
+        "{3, 4, 5}",
+        "{9, 16, 25, 36}",
+        "{1, 3, 4, 5, 6}"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q3.png"
+    },
+    {
+      "q": "Based on the same arrow diagram, state the codomain of the function.",
+      "options": [
+        "{1, 3, 4, 5}",
+        "{9, 16, 25, 36}",
+        "{1, 3, 4, 5, 6}",
+        "{3, 4, 5, 6}"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q3.png"
+    },
+    {
+      "q": "Given f(x) = 3x, find f(4).",
+      "options": [
+        "34",
+        "1",
+        "7",
+        "12"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which set of ordered pairs represents a function?",
+      "options": [
+        "{(1, 2), (2, 3), (3, 4), (4, 5)}",
+        "{(2, 1), (2, 3), (3, 1), (3, 4)}",
+        "{(25, 5), (25, −5), (9, 3), (9, −3)}",
+        "{(1, 6), (2, 5), (1, 9), (4, 3)}"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Given the function y = 5 − x, find the value of y when x = −2.",
+      "options": [
+        "3",
+        "10",
+        "−7",
+        "7"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Given the function y = 2x² − 1, find the value of y when x = 3.",
+      "options": [
+        "35",
+        "17",
+        "5",
+        "19"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The function y = x² − 2x − 3 is a",
+      "options": [
+        "linear function",
+        "cubic function",
+        "quadratic function",
+        "reciprocal function"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which equation represents a cubic function?",
+      "options": [
+        "y = 2x + 4",
+        "y = 24/x",
+        "y = 12 − x³",
+        "y = x² − 2x − 3"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The shape of the graph of the function y = 24/x is called a",
+      "options": [
+        "parabola",
+        "hyperbola",
+        "straight line",
+        "circle"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The table shows some values of the function y = 2x + 4. Find the values of p and q.",
+      "options": [
+        "p = 2, q = 10",
+        "p = 2, q = 8",
+        "p = 6, q = 8",
+        "p = 3, q = 6"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q12.png"
+    },
+    {
+      "q": "For the function y = x² − 2x − 3, find the value of y when x = −1.",
+      "options": [
+        "−2",
+        "6",
+        "0",
+        "−4"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "For the function y = 12 − x³, find the value of y when x = −2.",
+      "options": [
+        "20",
+        "18",
+        "4",
+        "6"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "For the function y = 24/x, find the value of y when x = −3.",
+      "options": [
+        "8",
+        "−8",
+        "21",
+        "−72"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The diagram shows the graph of y = 2x + 2. From the graph, find the value of y when x = 2.",
+      "options": [
+        "6",
+        "2",
+        "8",
+        "4"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q16.png"
+    },
+    {
+      "q": "Based on the same graph, find the value of x when y = 4.",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "2"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q16.png"
+    },
+    {
+      "q": "The diagram shows the graph of y = x² − 2. From the graph, find the values of x when y = 7.",
+      "options": [
+        "−3 only",
+        "3 only",
+        "5 or −5",
+        "3 or −3"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q18.png"
+    },
+    {
+      "q": "The diagram shows the graph of a function. Which function could it be?",
+      "options": [
+        "y = 24/x",
+        "y = 8 − x³",
+        "y = 2x + 8",
+        "y = x² − 3"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q19.png"
+    },
+    {
+      "q": "For the function y = 4 − x², find the value of y when x = −3.",
+      "options": [
+        "7",
+        "13",
+        "−5",
+        "−2"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which point lies on the graph of the function y = 3x + 2?",
+      "options": [
+        "(0, 3)",
+        "(3, 9)",
+        "(2, 7)",
+        "(4, 14)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Set P = {1, 2, 3} is mapped to set Q = {4, 5, 6} by adding 3. Which equation represents this function?",
+      "options": [
+        "f(x) = x − 3",
+        "f(x) = 4x",
+        "f(x) = x + 3",
+        "f(x) = 3x"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The graph shows the total savings of Johan and Erika. On which day do they have the same amount of savings?",
+      "options": [
+        "Day 10",
+        "Day 5",
+        "Day 20",
+        "Day 30"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q23.png"
+    },
+    {
+      "q": "Based on the same graph, on which day is the difference between their savings RM30?",
+      "options": [
+        "Day 25",
+        "Day 30",
+        "Day 15",
+        "Day 20"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q23.png"
+    },
+    {
+      "q": "Based on the same graph, how much more has Johan saved than Erika at the end of 30 days?",
+      "options": [
+        "RM20",
+        "RM40",
+        "RM80",
+        "RM120"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q23.png"
+    },
+    {
+      "q": "The graph shows the height of a golf ball, y = 8x − x², after x seconds. What is the maximum height of the ball?",
+      "options": [
+        "20 m",
+        "4 m",
+        "8 m",
+        "16 m"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q26.png"
+    },
+    {
+      "q": "Based on the same graph, at what times is the ball 12 m above the ground?",
+      "options": [
+        "3 s and 5 s",
+        "6 s only",
+        "2 s only",
+        "2 s and 6 s"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q26.png"
+    },
+    {
+      "q": "In a game, Jibam jumps along y = 6 + x − x² and a pebble moves along y = 2x, where y is the height (m) and x is the time (s). When does the pebble touch Jibam?",
+      "options": [
+        "At the 2nd second",
+        "At the 1st second",
+        "At the 4th second",
+        "At the 3rd second"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q28.png"
+    },
+    {
+      "q": "Based on the same graph, when does Jibam touch the ground?",
+      "options": [
+        "At the 4th second",
+        "At the 3rd second",
+        "At the 2nd second",
+        "At the 6th second"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q28.png"
+    },
+    {
+      "q": "Amira has RM100 and spends RM2 every day. Her balance after x days is y = 100 − 2x. After how many days will her balance be RM44?",
+      "options": [
+        "50 days",
+        "28 days",
+        "22 days",
+        "56 days"
+      ],
+      "marks": 1
+    }
+  ]
+}

@@ -215,3 +215,15 @@ Kotak **🔍 Cari soalan** di muka depan mencari dalam teks soalan dan pilihan j
 huruf besar/kecil tidak penting) bagi tahap anak yang dipilih dan subjek semasa; **Cari semua tahap** meluaskan
 carian. Soalan dimuat turun sekali sahaja semasa carian pertama. Tekan hasil untuk membuka kuiz terus pada soalan
 itu (`quiz.html?id=…&q=N`).
+
+## Permainan Cari Kata
+
+Di laman setiap kuiz, tekan **🔤 Cari Kata** (`carikata.html?quiz=<id kuiz>`). Perkataan dipilih secara
+automatik daripada pilihan jawapan (dan teks soalan) kuiz itu, jadi setiap kuiz ada permainannya sendiri;
+setiap kali "Main lagi", perkataan dan grid berubah.
+- Tahun 1–3: grid 9×9, 6 perkataan, mendatar dan menegak sahaja.
+- Tahap lain: grid 12×12, 9 perkataan, semua arah termasuk pepenjuru dan terbalik.
+- Kuiz bahasa Cina (cth Sains SJKC): istilah 2–5 aksara daripada pilihan jawapan (找字), grid lebih kecil.
+- Kuiz nombor sahaja (cth Matematik) tidak sesuai dan akan memaparkan mesej.
+Pilih perkataan dengan menekan huruf pertama kemudian huruf terakhir, atau seret. Masa terbaik setiap anak
+disimpan dalam peranti.

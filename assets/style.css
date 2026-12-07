@@ -335,3 +335,29 @@ footer b { font-family: 'Fredoka', sans-serif; color: var(--orange); font-weight
 .sh-opts { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: .85rem; color: var(--muted); margin-top: 4px; }
 .search-results mark { background: #ffe08a; color: inherit; border-radius: 3px; padding: 0 1px; }
 .search-box input::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
+
+/* ---------- Permainan Cari Kata ---------- */
+.ck-info { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px; }
+.ck-info b { font-family: 'Fredoka', 'Nunito', sans-serif; font-weight: 600; font-size: 1.15rem; }
+.ck-help { flex-basis: 100%; margin: 4px 0 0; font-size: .88rem; }
+.ck-grid {
+  display: grid; grid-template-columns: repeat(var(--n), 1fr); gap: 3px; margin: 12px 0;
+  background: #fff; padding: 8px; border-radius: 18px; box-shadow: var(--shadow);
+  touch-action: none; user-select: none; -webkit-user-select: none;
+}
+.ck-cell {
+  aspect-ratio: 1; display: flex; align-items: center; justify-content: center; border-radius: 8px;
+  font-family: 'Fredoka', 'Nunito', sans-serif; font-weight: 600; font-size: clamp(.9rem, 4.2vw, 1.35rem);
+  background: var(--cream); color: var(--ink); cursor: pointer;
+}
+.ck-cell.found { background: var(--fc); }
+.ck-cell.sel { background: var(--orange); color: #fff; }
+.ck-cell.start { outline: 3px solid var(--orange); outline-offset: -3px; }
+.ck-grid.shake { animation: ck-shake .3s; }
+@keyframes ck-shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+.ck-words { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 4px 0 24px; }
+.ck-word {
+  font-weight: 800; letter-spacing: .06em; padding: 6px 12px; border-radius: 999px; background: #fff;
+  border: 2px solid var(--wc); box-shadow: var(--shadow);
+}
+.ck-word.done { background: var(--wc); text-decoration: line-through; opacity: .75; }

@@ -1,0 +1,315 @@
+{
+  "id": "mathematics-tingkatan-2-11.1-11.3",
+  "title": "Mathematics Tingkatan 2 (11.1-11.3)",
+  "createdAt": "2026-12-08T04:40:55.032Z",
+  "questions": [
+    {
+      "q": "Before a transformation takes place, the original figure is called the",
+      "options": [
+        "image",
+        "object",
+        "axis",
+        "vector"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which transformation moves every point of an object through the same distance in the same direction?",
+      "options": [
+        "Translation",
+        "Rotation",
+        "Enlargement",
+        "Reflection"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Two objects are congruent if they have the same",
+      "options": [
+        "position and orientation",
+        "shape and size",
+        "shape only",
+        "size only"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Under a reflection, which property of the image is NOT the same as the object?",
+      "options": [
+        "Length of sides",
+        "Shape",
+        "Size",
+        "Orientation"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Under a reflection, the image of a point that lies on the axis of reflection is",
+      "options": [
+        "a point twice as far away",
+        "a point on the x-axis",
+        "the point itself",
+        "the origin"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Point P moves 3 units to the right and 4 units upwards. Translation vectors are written [horizontal, vertical]. Write this translation in vector form.",
+      "options": [
+        "[3, 4]",
+        "[3, −4]",
+        "[−3, 4]",
+        "[4, 3]"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the image of Q (3, 1) under the translation [−5, 2], which means 5 units to the left and 2 units upwards.",
+      "options": [
+        "(−2, −1)",
+        "(1, −4)",
+        "(8, −1)",
+        "(−2, 3)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the image of the point (3, 4) under a reflection in the x-axis.",
+      "options": [
+        "(3, −4)",
+        "(4, 3)",
+        "(−3, 4)",
+        "(−3, −4)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the image of the point (−3, −5) under a reflection in the y-axis.",
+      "options": [
+        "(3, 5)",
+        "(−3, 5)",
+        "(3, −5)",
+        "(−5, −3)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The diagram shows shape A and shapes P, Q, R and S drawn on a grid. Which shape is the image of A under a translation?",
+      "options": [
+        "P",
+        "Q",
+        "S",
+        "R"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q10.png"
+    },
+    {
+      "q": "Based on the same diagram, which shape is NOT congruent to A?",
+      "options": [
+        "S",
+        "R",
+        "P",
+        "Q"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q10.png"
+    },
+    {
+      "q": "Based on the same diagram, which shape is the image of A under a reflection?",
+      "options": [
+        "P",
+        "S",
+        "Q",
+        "R"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q10.png"
+    },
+    {
+      "q": "Find the translation that maps P (2, 9) to P' (3, 6).",
+      "options": [
+        "[1, −3]",
+        "[5, 15]",
+        "[1, 3]",
+        "[−1, 3]"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Object A undergoes the translation [3, −2] and its image is A' (−6, 1). Find the coordinates of A.",
+      "options": [
+        "(−9, 3)",
+        "(−3, −1)",
+        "(−3, 3)",
+        "(−9, −1)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "L (1, 4) is mapped to L' (3, −5) by a translation. Find the image of A (3, 1) under the same translation.",
+      "options": [
+        "(2, −9)",
+        "(5, −8)",
+        "(1, 10)",
+        "(5, 10)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The diagram shows triangle M and its image M' under a reflection. State the axis of reflection.",
+      "options": [
+        "x = 1",
+        "y = 1",
+        "y = 0",
+        "y = −1"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q16.png"
+    },
+    {
+      "q": "Based on the same diagram, find the image of P (−3, 3) under the same reflection.",
+      "options": [
+        "(3, 3)",
+        "(−3, −3)",
+        "(−3, −1)",
+        "(−3, 1)"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q16.png"
+    },
+    {
+      "q": "A (3, 1) is mapped to A' (−3, 1) under a reflection. State the axis of reflection.",
+      "options": [
+        "The line y = 1",
+        "The line x = 3",
+        "The x-axis",
+        "The y-axis"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "D (2, 2) is mapped to D' (4, 2) under a reflection. State the axis of reflection.",
+      "options": [
+        "x = 2",
+        "y = 2",
+        "x = 6",
+        "x = 3"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "L (4, 1) is mapped to L' (4, 5) under a reflection. Find the image of (−3, −1) under the same reflection.",
+      "options": [
+        "(−3, 3)",
+        "(−3, 7)",
+        "(3, −1)",
+        "(−3, 5)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which statement is a property of a reflection?",
+      "options": [
+        "The image is always bigger than the object",
+        "The object and image are the same distance from the axis",
+        "The object and image are on the same side of the axis",
+        "The image has the same orientation as the object"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The diagram shows checker pieces A, B and C on a board. Agnes moves her piece from A to B. State this translation in the form [horizontal, vertical].",
+      "options": [
+        "[−4, 2]",
+        "[4, 2]",
+        "[4, −2]",
+        "[2, −4]"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q22.png"
+    },
+    {
+      "q": "Based on the same diagram, which single translation moves the piece directly from A to C?",
+      "options": [
+        "[1, 4]",
+        "[1, −4]",
+        "[−1, 4]",
+        "[7, 0]"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q22.png"
+    },
+    {
+      "q": "Point K (2, 3) is translated by [4, −1] and then reflected in the x-axis. Find the final image.",
+      "options": [
+        "(6, −2)",
+        "(6, 2)",
+        "(−6, −2)",
+        "(2, −4)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Point R (−2, 5) is reflected in the line x = 1. Find its image.",
+      "options": [
+        "(−2, −3)",
+        "(2, 5)",
+        "(0, 5)",
+        "(4, 5)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The diagram shows triangle ABC and its image A'B'C'. Describe the transformation.",
+      "options": [
+        "Reflection in the line x = −1",
+        "Reflection in the x-axis",
+        "Translation [−5, 0]",
+        "Reflection in the y-axis"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q26.png"
+    },
+    {
+      "q": "A shape is translated by [3, 2] and then by [−5, 4]. Which single translation gives the same final image?",
+      "options": [
+        "[−2, 2]",
+        "[8, −2]",
+        "[−15, 8]",
+        "[−2, 6]"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Point P is reflected in the x-axis and its image is (4, −7). Find the image of P under the translation [−1, 3].",
+      "options": [
+        "(5, 4)",
+        "(3, −4)",
+        "(3, 10)",
+        "(3, 4)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Triangle PQR is congruent to triangle CBA, with P matching C, Q matching B and R matching A. Given PQ = 5 cm and ∠PQR = 40°, which statement is true?",
+      "options": [
+        "CB = 7 cm and ∠CBA = 40°",
+        "CB = 5 cm and ∠CBA = 40°",
+        "BA = 5 cm and ∠CAB = 40°",
+        "CA = 5 cm and ∠BCA = 40°"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A point is reflected in the y-axis, and its image is then reflected in the y-axis again. Where is the final image?",
+      "options": [
+        "At the origin",
+        "At its reflection in the x-axis",
+        "At the original point",
+        "Twice as far from the y-axis"
+      ],
+      "marks": 1
+    }
+  ]
+}

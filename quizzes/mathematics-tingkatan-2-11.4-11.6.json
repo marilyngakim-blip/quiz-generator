@@ -1,0 +1,315 @@
+{
+  "id": "mathematics-tingkatan-2-11.4-11.6",
+  "title": "Mathematics Tingkatan 2 (11.4-11.6)",
+  "createdAt": "2026-12-08T04:41:32.085Z",
+  "questions": [
+    {
+      "q": "To describe a rotation completely, we must state the",
+      "options": [
+        "centre of rotation and the image only",
+        "axis of reflection and distance moved",
+        "centre, angle and direction of rotation",
+        "angle and direction of rotation only"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Under a rotation, which point does not change its position?",
+      "options": [
+        "The point farthest from the centre",
+        "The centre of rotation",
+        "Every vertex of the object",
+        "Every point on the x-axis"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A rotation of 180° clockwise gives the same image as a rotation of",
+      "options": [
+        "270° clockwise",
+        "90° anticlockwise",
+        "90° clockwise",
+        "180° anticlockwise"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the image of the point (3, 2) under a rotation of 180° about the origin.",
+      "options": [
+        "(2, −3)",
+        "(3, −2)",
+        "(−3, −2)",
+        "(−2, 3)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the image of the point (5, 2) under a rotation of 90° anticlockwise about the origin.",
+      "options": [
+        "(−5, −2)",
+        "(−2, 5)",
+        "(2, −5)",
+        "(5, −2)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the image of A (−3, 2) under a rotation of 90° clockwise about the origin.",
+      "options": [
+        "(2, 3)",
+        "(3, 2)",
+        "(−3, −2)",
+        "(−2, −3)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "An isometry is a transformation that",
+      "options": [
+        "changes the size but keeps the shape",
+        "always keeps the object in one position",
+        "changes the shape but keeps the size",
+        "keeps the distance between any two points"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which of the following is NOT an isometry?",
+      "options": [
+        "Translation",
+        "Reflection",
+        "Enlargement",
+        "Rotation"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Under an isometry, the object and its image are",
+      "options": [
+        "congruent",
+        "always laterally inverted",
+        "always in the same position",
+        "different in size"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A shape has rotational symmetry if",
+      "options": [
+        "it can be moved by a translation",
+        "it only looks the same after a full 360° turn",
+        "it has at least one right angle",
+        "it looks the same after a turn of less than 360°"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The diagram shows shapes A, B, C and D. What is the order of rotational symmetry of the regular hexagon C?",
+      "options": [
+        "12",
+        "2",
+        "6",
+        "3"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.4-11.6/S1_Q11.png"
+    },
+    {
+      "q": "Based on the same diagram, which shape has rotational symmetry of order 2?",
+      "options": [
+        "D",
+        "B",
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.4-11.6/S1_Q11.png"
+    },
+    {
+      "q": "Based on the same diagram, which shape has NO rotational symmetry (order 1)?",
+      "options": [
+        "D",
+        "B",
+        "C",
+        "A"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.4-11.6/S1_Q11.png"
+    },
+    {
+      "q": "The diagram shows triangles P, Q and R on a Cartesian plane. Describe the rotation that maps P onto Q.",
+      "options": [
+        "180° about O",
+        "90° clockwise about O",
+        "90° anticlockwise about (1, 1)",
+        "90° anticlockwise about O"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.4-11.6/S1_Q14.png"
+    },
+    {
+      "q": "Based on the same diagram, which transformation maps P onto R?",
+      "options": [
+        "A rotation of 180° about O",
+        "A translation [−4, −5]",
+        "A reflection in the y-axis",
+        "A reflection in the x-axis"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.4-11.6/S1_Q14.png"
+    },
+    {
+      "q": "Based on the same diagram, under the rotation that maps P onto Q, what is the image of the vertex (3, 1)?",
+      "options": [
+        "(1, −3)",
+        "(−3, −1)",
+        "(−3, 1)",
+        "(−1, 3)"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.4-11.6/S1_Q14.png"
+    },
+    {
+      "q": "Find the image of the point (5, 2) under a rotation of 90° clockwise about the origin.",
+      "options": [
+        "(2, −5)",
+        "(−5, 2)",
+        "(−2, 5)",
+        "(5, −2)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "K' (−2, −3) is the image of K under a rotation of 90° clockwise about L (1, 0). Find the coordinates of K.",
+      "options": [
+        "(−2, 3)",
+        "(4, −3)",
+        "(2, −3)",
+        "(−4, 3)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the image of the point (3, 4) under a rotation of 180° about the point (1, 1).",
+      "options": [
+        "(5, 6)",
+        "(−1, −2)",
+        "(−3, −4)",
+        "(−2, −1)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the image of the point (5, 2) under a rotation of 90° anticlockwise about the point (2, 1).",
+      "options": [
+        "(−2, 5)",
+        "(1, 4)",
+        "(1, −2)",
+        "(3, −2)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The minute hand of a clock moves from 12 to 3. Describe this rotation.",
+      "options": [
+        "90° anticlockwise about the centre of the clock",
+        "90° clockwise about the number 12 on the clock",
+        "180° clockwise about the centre of the clock",
+        "90° clockwise about the centre of the clock"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which of these capital letters has rotational symmetry of order 2?",
+      "options": [
+        "E",
+        "S",
+        "T",
+        "A"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The diagram shows a fan with 3 identical blades equally spaced. What is the smallest angle the fan must turn to look exactly the same?",
+      "options": [
+        "360°",
+        "120°",
+        "180°",
+        "90°"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.4-11.6/S1_Q23.png"
+    },
+    {
+      "q": "A regular polygon has rotational symmetry of order 8. What is the smallest angle of rotation that maps it onto itself?",
+      "options": [
+        "90°",
+        "8°",
+        "45°",
+        "40°"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Triangle ABC is mapped onto triangle PQR by a rotation, with A → P, B → Q and C → R. Given AB = 6 cm and ∠ABC = 70°, find PQ and ∠PQR.",
+      "options": [
+        "6 cm and 70°",
+        "3 cm and 70°",
+        "6 cm and 110°",
+        "12 cm and 70°"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Point P (2, 3) is rotated 90° clockwise about the origin, and then reflected in the y-axis. Find the final image.",
+      "options": [
+        "(−3, −2)",
+        "(3, −2)",
+        "(−3, 2)",
+        "(2, −3)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Is a reflection followed by another reflection an isometry?",
+      "options": [
+        "Yes, but only if the two axes are parallel",
+        "No, the orientation changes twice",
+        "No, the position of the image changes",
+        "Yes, the final image is congruent to the object"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A (2, 0) is mapped onto A' (0, 2) and B (4, 0) is mapped onto B' (0, 4) by a rotation. Describe the rotation.",
+      "options": [
+        "90° clockwise about O",
+        "90° anticlockwise about (2, 2)",
+        "90° anticlockwise about O",
+        "180° about O"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Point Q is rotated 180° about the origin and its image is (−4, 6). Find the coordinates of Q.",
+      "options": [
+        "(4, −6)",
+        "(−4, −6)",
+        "(6, −4)",
+        "(−6, 4)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The diagram shows square ABCD with centre O. Through what angle must the square be rotated about O so that A moves onto C?",
+      "options": [
+        "90°",
+        "360°",
+        "180°",
+        "45°"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.4-11.6/S1_Q30.png"
+    }
+  ]
+}

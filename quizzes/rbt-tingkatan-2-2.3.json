@@ -1,0 +1,416 @@
+{
+  "id": "rbt-tingkatan-2-2.3",
+  "title": "RBT Tingkatan 2 (2.3)",
+  "createdAt": "2026-12-08T05:19:52.906Z",
+  "questions": [
+    {
+      "q": "Empat elemen utama dalam sistem elektrik ialah",
+      "options": [
+        "sumber, medium, beban dan kawalan",
+        "bateri, mentol, motor dan kipas",
+        "voltan, arus, rintangan dan kuasa",
+        "sumber, gear, tuas dan rantai"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Antara berikut, yang manakah sumber tenaga yang boleh diperbaharui?",
+      "options": [
+        "Angin",
+        "Arang batu",
+        "Gas asli",
+        "Petroleum"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Antara berikut, yang manakah sumber tenaga yang tidak boleh diperbaharui?",
+      "options": [
+        "Tenaga nuklear",
+        "Ombak",
+        "Matahari",
+        "Air"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Medium dalam sistem elektrik berfungsi untuk",
+      "options": [
+        "memutus dan menyambung litar dengan selamat",
+        "menghasilkan kesan cahaya, putaran atau bunyi",
+        "membekalkan tenaga elektrik kepada litar",
+        "mengalirkan arus elektrik dari sumber ke beban"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Kesan yang dihasilkan oleh pembesar suara sebagai beban ialah",
+      "options": [
+        "cahaya",
+        "bunyi",
+        "renjatan",
+        "putaran"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Kawalan elektrik bermaksud",
+      "options": [
+        "menghantar arus dari stesen jana kuasa ke rumah",
+        "mengukur nilai voltan dan arus dalam litar",
+        "menukar arus ulang-alik kepada arus terus",
+        "memutus dan menyambung litar secara selamat"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Kawalan suhu pada seterika dilakukan secara",
+      "options": [
+        "berwayar",
+        "automatik",
+        "manual",
+        "tanpa wayar"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Voltan arus ulang-alik boleh dinaikkan dan diturunkan dengan menggunakan",
+      "options": [
+        "ammeter",
+        "dinamo",
+        "transformer",
+        "perintang"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Bekalan arus ulang-alik ke rumah kediaman di Malaysia ialah",
+      "options": [
+        "11 kV",
+        "3 V",
+        "240 V",
+        "33 kV"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Antara berikut, yang manakah sumber arus terus?",
+      "options": [
+        "Soket dinding rumah",
+        "Bateri",
+        "Pencawang elektrik",
+        "Transformer"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Dalam arus terus, cas elektrik mengalir",
+      "options": [
+        "dalam satu arah sahaja",
+        "secara rawak di dalam litar",
+        "dalam dua arah secara berselang-seli",
+        "tanpa melalui sebarang wayar"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Empangan hidroelektrik Bakun terletak di",
+      "options": [
+        "Sarawak",
+        "Perak",
+        "Terengganu",
+        "Kelantan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Hukum Ohm menerangkan hubungan antara",
+      "options": [
+        "kuasa, masa dan tenaga",
+        "daya, beban dan fulkrum",
+        "voltan, arus dan rintangan",
+        "sumber, medium dan beban"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Unit bagi rintangan ialah",
+      "options": [
+        "watt (W)",
+        "volt (V)",
+        "ohm (Ω)",
+        "ampere (A)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Berapakah bilangan terminal pada sebuah suis mikro?",
+      "options": [
+        "Empat",
+        "Lima",
+        "Dua",
+        "Tiga"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mengapakah tenaga elektrik dihantar pada voltan yang tinggi?",
+      "options": [
+        "Untuk mengelakkan penggunaan transformer di pencawang",
+        "Untuk menukar arus ulang-alik kepada arus terus",
+        "Untuk merendahkan arus dan mengurangkan kehilangan kuasa",
+        "Untuk menambah arus supaya lampu di rumah lebih terang"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Rajah menunjukkan sebuah litar. Apakah jenis litar ini?",
+      "options": [
+        "Litar salah kekutuban",
+        "Litar pintas",
+        "Litar tertutup",
+        "Litar buka"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.3/S1_Q17.png"
+    },
+    {
+      "q": "Litar buka berlaku apabila",
+      "options": [
+        "kaki katod LED disambung pada punca positif",
+        "wayar positif dan negatif yang bocor bersentuhan",
+        "satu fius digunakan untuk dua perkakasan besar",
+        "suis dibuka atau wayar terputus"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "LED dalam sebuah litar tidak menyala kerana kaki katodnya disambung pada punca positif bateri. Litar ini dikenali sebagai",
+      "options": [
+        "litar tertutup",
+        "litar arus bocor",
+        "litar salah kekutuban",
+        "litar bypass"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Litar elektrik periuk nasi diletakkan di bahagian bawah dan tersembunyi supaya",
+      "options": [
+        "pengguna terlindung daripada renjatan elektrik",
+        "nasi dapat dimasak dengan lebih cepat",
+        "periuk itu kelihatan lebih besar dan menarik",
+        "litar itu mudah dibaiki sendiri oleh pengguna"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Hubungan antara rintangan dengan arus elektrik adalah",
+      "options": [
+        "sentiasa sama nilai",
+        "tiada sebarang kaitan",
+        "berkadar songsang",
+        "berkadar terus"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Rajah menunjukkan sebuah litar lengkap. Berapakah nilai voltan V?",
+      "options": [
+        "75 V",
+        "14.8 V",
+        "3 V",
+        "15.2 V"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.3/S1_Q22.png"
+    },
+    {
+      "q": "Berdasarkan rajah yang sama, berapakah kuasa elektrik dalam litar itu?",
+      "options": [
+        "0.6 W",
+        "45 W",
+        "15 W",
+        "3.2 W"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.3/S1_Q22.png"
+    },
+    {
+      "q": "Tukarkan 83.33 mA kepada ampere.",
+      "options": [
+        "8.333 A",
+        "0.08333 A",
+        "0.8333 A",
+        "83 330 A"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Rajah menunjukkan sebuah suis mikro. Untuk berfungsi sebagai suis tekan buka, wayar disambung pada terminal",
+      "options": [
+        "COM dan NO",
+        "COM dan NC",
+        "NO dan NC",
+        "NC sahaja"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.3/S1_Q25.png"
+    },
+    {
+      "q": "Berdasarkan rajah yang sama, untuk berfungsi sebagai suis tekan tutup, wayar disambung pada terminal",
+      "options": [
+        "NO dan NC",
+        "NO sahaja",
+        "COM dan NC",
+        "COM dan NO"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.3/S1_Q25.png"
+    },
+    {
+      "q": "Dalam gajet lampu almari, apakah yang berlaku apabila pintu almari ditutup?",
+      "options": [
+        "Suis mikro dilepaskan, litar lengkap dan mentol menyala",
+        "Suis mikro ditekan, litar terbuka dan mentol padam",
+        "Suis mikro ditekan, litar lengkap dan mentol menyala",
+        "Suis mikro dilepaskan, litar terbuka dan mentol padam"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Jadual menunjukkan analisis elemen sistem elektrik bagi gajet lampu almari. Apakah X?",
+      "options": [
+        "Kuasa",
+        "Rintangan",
+        "Medium",
+        "Voltan"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.3/S1_Q28.png"
+    },
+    {
+      "q": "Berdasarkan jadual yang sama, apakah fungsi Y?",
+      "options": [
+        "Menukar arus ulang-alik kepada arus terus",
+        "Menghasilkan kesan cahaya",
+        "Mengukur voltan dalam litar",
+        "Menaikkan voltan bekalan elektrik"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.3/S1_Q28.png"
+    },
+    {
+      "q": "Dua perintang 10 Ω dan 15 Ω disambung secara siri. Berapakah jumlah rintangan?",
+      "options": [
+        "150 Ω",
+        "5 Ω",
+        "6 Ω",
+        "25 Ω"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Rajah menunjukkan sebuah litar selari. Hitung jumlah rintangan litar itu.",
+      "options": [
+        "9 Ω",
+        "18 Ω",
+        "0.5 Ω",
+        "2 Ω"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.3/S1_Q31.png"
+    },
+    {
+      "q": "Berdasarkan rajah yang sama, hitung jumlah arus yang mengalir dari bateri.",
+      "options": [
+        "12 A",
+        "0.67 A",
+        "1 A",
+        "3 A"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.3/S1_Q31.png"
+    },
+    {
+      "q": "Mengapakah mentol dalam litar selari menyala lebih terang berbanding litar siri?",
+      "options": [
+        "Arus mengalir melalui satu lintasan sahaja",
+        "Jumlah rintangan litar selari lebih rendah",
+        "Jumlah rintangan litar selari lebih tinggi",
+        "Voltan bateri bertambah dalam litar selari"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Empat mentol dalam gajet lampu almari disambung secara siri. Jika satu mentol terbakar, apakah yang berlaku?",
+      "options": [
+        "Semua mentol lain turut padam",
+        "Hanya mentol bersebelahan yang padam",
+        "Mentol lain menyala lebih terang",
+        "Mentol lain menyala seperti biasa"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Satu fius di papan agihan digunakan untuk peti sejuk dan pendingin hawa. Apakah risikonya?",
+      "options": [
+        "Voltan bekalan bertukar menjadi arus terus",
+        "Lebihan beban yang boleh menyebabkan litar pintas",
+        "Arus menjadi terlalu rendah untuk peralatan itu",
+        "Kedua-dua peralatan tidak boleh dihidupkan langsung"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Antara berikut, yang manakah langkah keselamatan elektrik? I. Pastikan tangan kering semasa menyentuh peralatan elektrik II. Jauhi kawasan pencawang elektrik III. Gunakan satu fius untuk beberapa perkakasan besar IV. Letakkan litar di bahagian yang tidak dapat dicapai tangan",
+      "options": [
+        "II dan III sahaja",
+        "I, II dan III sahaja",
+        "I dan III sahaja",
+        "I, II dan IV sahaja"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mengapakah Malaysia sesuai membina empangan hidroelektrik?",
+      "options": [
+        "Mengalami musim sejuk yang panjang",
+        "Mempunyai banyak kawasan gurun yang kering",
+        "Mempunyai banyak gunung berapi yang aktif",
+        "Mempunyai tanah tinggi dan menerima hujan lebat"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Lampu almari yang dibina tidak cukup terang untuk menerangi seluruh almari. Apakah cadangan penambahbaikan yang paling sesuai?",
+      "options": [
+        "Menukar suis mikro kepada suis togol",
+        "Mengurangkan bilangan bateri kepada satu",
+        "Menukar litar siri kepada litar selari",
+        "Menambah panjang wayar dalam litar itu"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Sebuah mentol berkuasa 6 W disambung pada bekalan 12 V. Berapakah arus yang mengalir melalui mentol itu?",
+      "options": [
+        "0.5 A",
+        "72 A",
+        "18 A",
+        "2 A"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mengapakah lakaran litar perlu dibuat sebelum membina gajet elektrik?",
+      "options": [
+        "Untuk memastikan kuantiti dan kedudukan komponen yang betul",
+        "Untuk menambah nilai voltan bateri di dalam litar",
+        "Untuk menggantikan proses pengujian dan penilaian gajet",
+        "Untuk menentukan harga jualan gajet itu di pasaran"
+      ],
+      "marks": 1
+    }
+  ]
+}

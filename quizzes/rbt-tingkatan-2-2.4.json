@@ -1,0 +1,415 @@
+{
+  "id": "rbt-tingkatan-2-2.4",
+  "title": "RBT Tingkatan 2 (2.4)",
+  "createdAt": "2026-12-08T05:23:20.259Z",
+  "questions": [
+    {
+      "q": "Apakah yang dimaksudkan dengan mikropengawal (microcontroller)?",
+      "options": [
+        "Penderia yang mengesan cahaya",
+        "Alat pengukur arus dan voltan",
+        "Peranti kawalan dalam satu cip",
+        "Suis bagi litar berarus tinggi"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Rajah menunjukkan gambar rajah blok sebuah mikropengawal. Apakah X?",
+      "options": [
+        "Kapasitor",
+        "Diod",
+        "Transistor",
+        "ROM"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.4/S1_Q2.png"
+    },
+    {
+      "q": "Mikropemproses (microprocessor) biasanya digunakan untuk kawalan yang besar seperti",
+      "options": [
+        "jam pasir",
+        "lampu suluh",
+        "komputer",
+        "loceng basikal"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Tiga bahagian utama mikropengawal ialah",
+      "options": [
+        "input, proses dan output",
+        "sumber, medium dan beban",
+        "bateri, wayar dan suis",
+        "lakaran, simulasi dan laporan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Antara berikut, yang manakah peranti input digital?",
+      "options": [
+        "Penderia jarak",
+        "Penderia cahaya",
+        "Penderia suhu",
+        "Penderia pergerakan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Antara berikut, yang manakah peranti input analog?",
+      "options": [
+        "Suis mikro",
+        "Suis tekan tutup",
+        "Penderia air",
+        "Penderia suhu"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Penderia pergerakan (motion sensor) berfungsi untuk mengesan",
+      "options": [
+        "perubahan kecerahan cahaya",
+        "jarak antara penderia dengan objek",
+        "kehadiran air pada sesuatu tempat",
+        "pergerakan haba manusia atau haiwan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Isyarat digital 1 daripada peranti input memberikan nilai voltan",
+      "options": [
+        "12 V",
+        "5 V",
+        "0 V",
+        "240 V"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Data yang disimpan dalam RAM akan ___ apabila bekalan kuasa dimatikan.",
+      "options": [
+        "menjadi isyarat analog",
+        "berpindah ke ROM",
+        "terpadam",
+        "kekal tersimpan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Rajah menunjukkan simbol sebuah peranti output. Apakah peranti itu?",
+      "options": [
+        "Diod pemancar cahaya (LED)",
+        "Motor arus terus",
+        "Perintang peka cahaya (LDR)",
+        "Geganti (relay)"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.4/S1_Q10.png"
+    },
+    {
+      "q": "Pembaz (buzzer) boleh digunakan sebagai",
+      "options": [
+        "pengatur voltan",
+        "penyimpan atur cara",
+        "penderia suhu",
+        "penggera keselamatan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Geganti (relay) digunakan sebagai",
+      "options": [
+        "penyimpan cas elektrik dalam litar",
+        "penderia kecerahan cahaya di dalam bilik",
+        "suis kawalan litar berarus tinggi",
+        "pemancar isyarat Bluetooth tanpa wayar"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Apakah fungsi diod dalam litar?",
+      "options": [
+        "Membenarkan arus mengalir satu arah sahaja",
+        "Merendahkan voltan daripada 12 V kepada 5 V",
+        "Menjana isyarat jam (clock) bagi mikropengawal",
+        "Menyimpan dan membuang cas elektrik dalam litar"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Lakaran reka bentuk litar elektronik dihasilkan dalam dua bentuk, iaitu",
+      "options": [
+        "litar siri dan litar selari",
+        "gambar rajah blok dan litar skematik",
+        "carta alir dan carta pai",
+        "lakaran 3D dan lukisan ortografik"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Peranti disambungkan pada papan litar elektronik mikropengawal menggunakan",
+      "options": [
+        "wayar lembar tunggal bersama fius",
+        "kabel kuasa bersama plag tiga pin",
+        "kabel USB bersama pengecas",
+        "wayar pelompat bersama soket (female)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Apakah perbezaan mikropengawal dengan mikropemproses?",
+      "options": [
+        "RAM dan ROM mikropemproses berada di dalam cip yang sama",
+        "CPU, RAM, ROM dan port I/O mikropengawal berada dalam satu cip",
+        "Mikropemproses tidak memerlukan sebarang cip sokongan luar",
+        "Mikropengawal hanya digunakan dalam komputer yang besar sahaja"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Apakah fungsi bahagian input dalam mikropengawal?",
+      "options": [
+        "Membekalkan kuasa 12 V kepada papan litar",
+        "Menyimpan atur cara dan data secara kekal",
+        "Menghantar isyarat daripada CPU kepada peranti output",
+        "Menerima isyarat dan menghantarnya kepada CPU"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "ROM dalam mikropengawal digunakan untuk",
+      "options": [
+        "menyimpan atur cara dan data secara kekal",
+        "menukar isyarat analog kepada digital",
+        "menyimpan data secara sementara sahaja",
+        "menjana isyarat jam kepada mikropengawal"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Rajah menunjukkan graf ciri sebuah peranti input. Peranti manakah yang mempunyai ciri ini?",
+      "options": [
+        "Perintang peka cahaya (LDR)",
+        "Suis mikro (micro switch)",
+        "Penderia air (water sensor)",
+        "Penderia pergerakan (motion sensor)"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.4/S1_Q19.png"
+    },
+    {
+      "q": "Penderia air memberikan isyarat 0 (0 V) apabila",
+      "options": [
+        "suis mikro ditekan",
+        "tiada kehadiran air",
+        "ada kehadiran air",
+        "cahaya terlalu cerah"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Diod pemancar cahaya perlu disambung bersama perintang untuk",
+      "options": [
+        "menghasilkan isyarat analog",
+        "menyimpan cas elektrik",
+        "mengelakkannya daripada rosak",
+        "menukar warna cahayanya"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Motor arus terus akan berputar berlawanan arah apabila",
+      "options": [
+        "voltannya dinaikkan sebanyak dua kali ganda",
+        "perintang disambung secara siri dengannya",
+        "isyarat analog dihantar terus kepadanya",
+        "kekutuban wayarnya dipasang secara terbalik"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Rajah menunjukkan gambar rajah blok lampu kawalan penderia cahaya. Apakah X?",
+      "options": [
+        "Pembaz",
+        "Diod",
+        "Geganti",
+        "Kapasitor"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.4/S1_Q23.png"
+    },
+    {
+      "q": "Berdasarkan rajah yang sama, isyarat yang dihasilkan oleh peranti input itu adalah dalam bentuk",
+      "options": [
+        "haba",
+        "analog",
+        "bunyi",
+        "digital"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.4/S1_Q23.png"
+    },
+    {
+      "q": "Isyarat analog ditukar kepada isyarat digital di dalam mikropengawal menggunakan",
+      "options": [
+        "modul Bluetooth tanpa wayar",
+        "kristal 20 MHz penjana jam",
+        "penukar analog ke digital (ADC)",
+        "pengatur voltan 5 V (LM7805)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Penderia suhu perlu disambung pada pin ___ papan litar elektronik mikropengawal.",
+      "options": [
+        "DIN (input digital)",
+        "DOUT (output digital)",
+        "VSS (bumi)",
+        "AIN (input analog)"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mengapakah bekalan kuasa melebihi 5 V tidak boleh disambung pada plag (male) papan litar mikropengawal?",
+      "options": [
+        "Ia boleh menyebabkan mikropengawal rosak",
+        "Ia mempercepat pemprosesan CPU",
+        "Ia memadamkan semua data dalam ROM",
+        "Ia menyebabkan isyarat menjadi analog"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Litar simulasi dibina sebelum litar sebenar untuk",
+      "options": [
+        "menggantikan litar sebenar secara sepenuhnya dan kekal",
+        "melihat cara sistem berfungsi dan mengurangkan kerosakan",
+        "menambah bilangan komponen elektronik di dalam litar",
+        "menjimatkan penggunaan bateri telefon pintar pengguna"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Arahan yang digunakan untuk menulis catatan pengaturcaraan ialah",
+      "options": [
+        "Arahan End If",
+        "Arahan Timer = 1 sec",
+        "Arahan -Note",
+        "Arahan Goto = 1"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Apakah tujuan pengujian litar elektronik?",
+      "options": [
+        "Menulis laporan projek dengan lengkap, kemas dan teratur",
+        "Memastikan kekutuban sambungan betul dan komponen berfungsi",
+        "Menentukan harga jualan yang sesuai bagi litar elektronik itu",
+        "Menambah bilangan peranti input dan peranti output dalam litar"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Rajah menunjukkan pengaturcaraan bagi litar LED berkelip. Apakah yang berlaku apabila suis pada DIN1 ditekan?",
+      "options": [
+        "LED tidak menyala kerana arahan Goto = 1",
+        "LED menyala dan padam berselang 1 saat secara berterusan",
+        "LED menyala terus tanpa berkelip sehingga suis dilepas",
+        "LED menyala selama 1 saat kemudian terus padam"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.4/S1_Q31.png"
+    },
+    {
+      "q": "Berdasarkan pengaturcaraan yang sama, selepas arahan pada baris 8 dilaksanakan, baris manakah yang dilaksanakan seterusnya?",
+      "options": [
+        "Baris 9",
+        "Baris 10",
+        "Baris 4",
+        "Baris 1"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.4/S1_Q31.png"
+    },
+    {
+      "q": "Rajah menunjukkan pengaturcaraan lampu kawalan penderia cahaya. Jika bacaan pada AIN1 ialah 120, apakah keadaan lampu?",
+      "options": [
+        "Menyala, kerana bacaan melebihi 150",
+        "Padam, kerana bacaan tidak melebihi 150",
+        "Menyala, kerana bacaan kurang daripada 150",
+        "Berkelip, kerana bacaan sentiasa berubah"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.4/S1_Q33.png"
+    },
+    {
+      "q": "Seorang murid mahu membina penggera yang berbunyi apabila ada orang bergerak di dalam bilik. Gabungan peranti input dan output manakah paling sesuai?",
+      "options": [
+        "Penderia pergerakan dan pembaz",
+        "Perintang peka cahaya dan geganti",
+        "Penderia air dan motor arus terus",
+        "Penderia suhu dan diod pemancar cahaya"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Pengelap cermin kereta (wiper) automatik bergerak apabila hujan turun. Peranti input yang digunakan ialah",
+      "options": [
+        "penderia air",
+        "penderia suhu",
+        "suis mikro",
+        "penderia jarak"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mengapakah lampu LED 12 V tidak boleh disambung terus pada pin DOUT mikropengawal?",
+      "options": [
+        "Ia memerlukan bekalan kuasa tambahan dan geganti",
+        "Ia akan memadamkan semua atur cara di dalam ROM",
+        "Ia tidak dapat menghasilkan cahaya pada voltan 5 V",
+        "Ia hanya boleh menerima isyarat dalam bentuk analog"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Antara berikut, yang manakah peranti output? I. Pembaz II. Geganti III. Penderia jarak IV. Motor arus terus",
+      "options": [
+        "I dan III sahaja",
+        "I, II dan IV sahaja",
+        "I, III dan IV sahaja",
+        "II dan III sahaja"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Apakah cadangan penambahbaikan yang sesuai bagi reka bentuk litar LED berkelip?",
+      "options": [
+        "Menambah LED yang berlainan warna",
+        "Mengeluarkan perintang yang melindungi LED",
+        "Membuang suis tekan tutup daripada litar",
+        "Menyambung bateri 12 V terus ke pin DIN1"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Sebuah robot perlu berhenti sebelum melanggar dinding. Peranti input manakah paling sesuai?",
+      "options": [
+        "Penderia suhu",
+        "Penderia jarak",
+        "Pembaz",
+        "Penderia air"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Sebuah projek elektronik tidak berfungsi semasa pengujian. Apakah tindakan yang paling sesuai?",
+      "options": [
+        "Tambahkan bateri supaya voltan pin input melebihi 12 V",
+        "Teruskan penilaian tanpa membuat sebarang pembaikan",
+        "Gantikan semua komponen dengan komponen yang lebih mahal",
+        "Uji sambungan dengan meter pelbagai dan semak atur cara"
+      ],
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "id": "mathematics-tingkatan-2-12.1",
+  "title": "Mathematics Tingkatan 2 (12.1)",
+  "createdAt": "2026-12-08T04:42:10.867Z",
+  "questions": [
+    {
+      "q": "The mode of a set of data is the value that has the",
+      "options": [
+        "largest value",
+        "highest frequency",
+        "middle position",
+        "lowest frequency"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the mode of the data: 4, 5, 2, 3, 4, 4, 5",
+      "options": [
+        "4",
+        "5",
+        "2",
+        "3"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the mode of the data: 2, 4, 6, 8, 10",
+      "options": [
+        "2",
+        "No mode",
+        "6",
+        "10"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The daily pocket money of five students is RM5, RM8, RM3, RM7 and RM5. Find the median.",
+      "options": [
+        "RM5",
+        "RM7",
+        "RM5.60",
+        "RM3"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the median of the data: 4, 7, 2, 3, 4, 9, 6, 2, 1",
+      "options": [
+        "3",
+        "⁠4.2",
+        "4",
+        "6"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the median of the data: 28, 27, 21, 23, 24, 21, 25, 24",
+      "options": [
+        "⁠24.5",
+        "23",
+        "24",
+        "21"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Find the mean of RM3, RM4, RM4, RM6 and RM8.",
+      "options": [
+        "RM6",
+        "RM4",
+        "RM25",
+        "RM5"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The mean of a set of data is",
+      "options": [
+        "number of data ÷ sum of the data",
+        "sum of the data ÷ number of data",
+        "largest value − smallest value",
+        "the value in the middle"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "An extreme value in a set of data is a value that is",
+      "options": [
+        "much larger or smaller than the rest",
+        "a value equal to the mean of the data",
+        "the value exactly in the middle",
+        "the value that appears most often"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The times (minutes) taken by 7 students are 5, 6, 7, 7, 8, 9, 20. Which is the extreme value?",
+      "options": [
+        "5",
+        "7",
+        "20",
+        "9"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "In a frequency table of grouped data, the class with the highest frequency is called the",
+      "options": [
+        "modal class",
+        "median value",
+        "class midpoint",
+        "class interval"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The table shows the time taken by 12 groups of students to solve a crossword puzzle. Find the median.",
+      "options": [
+        "30 minutes",
+        "20 minutes",
+        "25 minutes",
+        "22.5 minutes"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-12.1/S1_Q12.png"
+    },
+    {
+      "q": "Based on the same table, state the mode.",
+      "options": [
+        "30 minutes",
+        "20 minutes",
+        "40 minutes",
+        "5 minutes"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-12.1/S1_Q12.png"
+    },
+    {
+      "q": "Based on the same table, calculate the mean time.",
+      "options": [
+        "72.5 minutes",
+        "100 minutes",
+        "25 minutes",
+        "24.17 minutes"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-12.1/S1_Q12.png"
+    },
+    {
+      "q": "The table shows the daily Internet usage of 35 Form 2 students. Calculate the mean, correct to 2 decimal places.",
+      "options": [
+        "7 hours",
+        "24 hours",
+        "3 hours",
+        "3.43 hours"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-12.1/S1_Q15.png"
+    },
+    {
+      "q": "The dot plot shows the number of cans of drinks consumed per day by 26 students. Calculate the mean.",
+      "options": [
+        "3.5 cans",
+        "13 cans",
+        "4 cans",
+        "3 cans"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-12.1/S1_Q16.png"
+    },
+    {
+      "q": "Based on the same dot plot, state the mode.",
+      "options": [
+        "3 cans",
+        "4 cans",
+        "7 cans",
+        "6 cans"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-12.1/S1_Q16.png"
+    },
+    {
+      "q": "The table shows the marks of a group of students. State the modal class.",
+      "options": [
+        "60 − 64",
+        "40 − 44",
+        "50 − 54",
+        "65 − 69"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-12.1/S1_Q18.png"
+    },
+    {
+      "q": "Find the midpoint of the class 70 − 74.",
+      "options": [
+        "70",
+        "72",
+        "144",
+        "74"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The mean of a set of data is RM3. If each value is increased by RM2, what is the new mean?",
+      "options": [
+        "RM15",
+        "RM3",
+        "RM6",
+        "RM5"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The mean of a set of data is RM3. If each value is multiplied by 3, what is the new mean?",
+      "options": [
+        "RM27",
+        "RM9",
+        "RM6",
+        "RM3"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which measure of central tendency is most affected by an extreme value?",
+      "options": [
+        "None of them",
+        "Median",
+        "Mean",
+        "Mode"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The pocket money of 5 students is RM3, RM4, RM4, RM6 and RM8. If RM8 is changed to RM32, which statement is true?",
+      "options": [
+        "Both the mean and the median increase",
+        "The median increases but the mean stays the same",
+        "The mode changes from RM4 to RM32",
+        "The mean increases but the median stays the same"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The mean of five numbers is 8. Four of the numbers are 6, 7, 9 and 10. Find the fifth number.",
+      "options": [
+        "40",
+        "8",
+        "6",
+        "32"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The table shows the heights of 25 trees. Calculate the mean height.",
+      "options": [
+        "17 cm",
+        "22 cm",
+        "88 cm",
+        "17.6 cm"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-12.1/S1_Q25.png"
+    },
+    {
+      "q": "Based on the dot plot of cans of drinks for 26 students, find the median.",
+      "options": [
+        "4 cans",
+        "3.5 cans",
+        "3 cans",
+        "2 cans"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-12.1/S1_Q16.png"
+    },
+    {
+      "q": "A shoe shop wants to know which shoe size to order the most. Which measure should it use?",
+      "options": [
+        "Mode",
+        "Range",
+        "Median",
+        "Mean"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The monthly salaries of 5 workers are RM1 500, RM1 600, RM1 700, RM1 800 and RM15 000. Which measure best shows a typical salary?",
+      "options": [
+        "Mean, because it is the largest value",
+        "Median, because of the extreme value",
+        "Mean, because it uses all the data",
+        "Mode, because it appears most often"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The mean mark of 10 students is 60. When the mark of one more student is added, the mean becomes 62. Find the mark of the new student.",
+      "options": [
+        "62",
+        "72",
+        "82",
+        "122"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The data 2, 4, 4, k, 8 has a mean of 5. Find the value of k.",
+      "options": [
+        "7",
+        "5",
+        "25",
+        "6"
+      ],
+      "marks": 1
+    }
+  ]
+}

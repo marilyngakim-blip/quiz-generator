@@ -1,14 +1,14 @@
 {
   "id": "geografi-tingkatan-2-2.1-2.3",
   "title": "Geografi Tingkatan 2 (2.1-2.3)",
-  "createdAt": "2026-11-09T15:05:16.763Z",
+  "createdAt": "2026-12-14T09:40:08.434Z",
   "questions": [
     {
       "q": "Peta topografi ialah peta yang menggambarkan",
       "options": [
-        "Jarak relatif berdasarkan kos dan masa",
-        "Taburan suhu dan hujan sesuatu kawasan",
-        "Sempadan negeri dan negara sahaja",
+        "Jarak relatif di antara tempat berdasarkan kos dan masa perjalanan",
+        "Taburan suhu, hujan dan tiupan angin sesuatu kawasan sepanjang tahun",
+        "Sempadan negeri dan negara sahaja tanpa ciri pandang darat",
         "Ciri pandang darat fizikal dan ciri pandang darat budaya sesuatu kawasan"
       ],
       "marks": 1
@@ -57,9 +57,9 @@
       "q": "Apakah yang dimaksudkan dengan rujukan grid?",
       "options": [
         "Kombinasi nilai garisan timuran dengan nilai garisan utaraan pada titik persilangan",
-        "Simbol yang mewakili ciri pandang darat budaya",
-        "Nisbah jarak di atas peta dengan jarak sebenar",
-        "Garisan yang menyambungkan tempat yang sama tinggi"
+        "Simbol dan warna yang mewakili ciri pandang darat budaya dan fizikal pada peta topografi",
+        "Nisbah jarak di atas peta berbanding dengan jarak sebenar di permukaan bumi",
+        "Garisan yang menyambungkan tempat-tempat yang sama tinggi dari aras laut"
       ],
       "marks": 1
     },
@@ -77,9 +77,9 @@
       "q": "Rujukan grid 4 angka lebih sesuai digunakan untuk menentukan kedudukan",
       "options": [
         "Kawasan yang luas dalam satu segi empat grid",
-        "Objek kecil secara spesifik",
-        "Bangunan seperti sekolah dan masjid",
-        "Puncak bukit dengan tepat"
+        "Objek kecil seperti telaga secara spesifik",
+        "Bangunan seperti sekolah, masjid dan balai polis",
+        "Puncak bukit dan stesen trigonometri dengan tepat"
       ],
       "marks": 1
     },
@@ -87,9 +87,9 @@
       "q": "Rujukan grid 6 angka digunakan untuk menentukan kedudukan",
       "options": [
         "Objek atau ciri geografi yang kecil secara spesifik",
-        "Kawasan hutan yang luas",
-        "Seluruh kawasan dalam peta",
-        "Kawasan pertanian yang luas"
+        "Kawasan hutan yang luas dalam satu segi empat grid",
+        "Seluruh kawasan yang ditunjukkan dalam peta topografi",
+        "Kawasan pertanian yang luas seperti ladang kelapa sawit"
       ],
       "marks": 1
     },
@@ -189,9 +189,9 @@
     {
       "q": "Apakah kebaikan menggunakan kaedah rujukan grid?",
       "options": [
-        "Jarak relatif dapat dikira dengan tepat",
-        "Ketinggian bukit dapat ditentukan",
-        "Skala peta dapat ditukar dengan mudah",
+        "Jarak relatif antara dua tempat dapat dikira dengan lebih tepat",
+        "Ketinggian bukit dan cerun dapat ditentukan dengan cepat dan mudah",
+        "Skala peta dapat ditukar kepada pecahan wakilan dengan mudah",
         "Kedudukan tempat atau objek dapat ditentukan dengan cepat dan mudah"
       ],
       "marks": 1

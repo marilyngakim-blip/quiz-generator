@@ -1,7 +1,7 @@
 {
   "id": "geografi-tingkatan-2-6.1-6.3",
   "title": "Geografi Tingkatan 2 (6.1-6.3)",
-  "createdAt": "2026-11-09T15:09:59.199Z",
+  "createdAt": "2026-12-14T09:45:50.244Z",
   "questions": [
     {
       "q": "Perkataan telekomunikasi berasal daripada bahasa",
@@ -116,9 +116,9 @@
     {
       "q": "Syarikat manakah memainkan peranan penting menyediakan telefon talian tetap di Malaysia?",
       "options": [
-        "MASKargo",
-        "KTMB",
-        "ASTRO",
+        "Pos Malaysia Berhad",
+        "Keretapi Tanah Melayu (KTMB)",
+        "MEASAT Broadcast (ASTRO)",
         "Telekom Malaysia (TM)"
       ],
       "marks": 1
@@ -158,9 +158,9 @@
     {
       "q": "Kabel fiber optik diperbuat daripada",
       "options": [
-        "Tembaga yang tebal",
-        "Besi dan keluli",
-        "Getah dan kayu",
+        "Dawai tembaga yang tebal dan berat",
+        "Besi dan keluli yang disalut getah",
+        "Getah sintetik dan kayu yang sangat halus",
         "Serat kaca atau plastik yang sangat halus"
       ],
       "marks": 1
@@ -178,20 +178,20 @@
     {
       "q": "Apakah tujuan penubuhan MSC?",
       "options": [
-        "Menguruskan pelabuhan kontena",
-        "Menyediakan perkhidmatan pos",
+        "Menguruskan pelabuhan kontena dan perkhidmatan kargo udara bagi seluruh negara",
+        "Menyediakan perkhidmatan pos dan telefon talian tetap kepada penduduk luar bandar",
         "Menarik syarikat berteknologi tinggi dengan pengecualian cukai dan kemudahan lain",
-        "Membina landasan kereta api"
+        "Membina landasan kereta api berkelajuan tinggi dari Kuala Lumpur ke Singapura"
       ],
       "marks": 1
     },
     {
       "q": "Apakah keistimewaan RazakSAT?",
       "options": [
-        "Menyalurkan data melalui kabel bawah laut",
+        "Menyalurkan data internet melalui kabel fiber optik di dasar laut",
         "Membekalkan imej data yang lebih spesifik dengan kamera beresolusi tinggi",
-        "Menyediakan telefon talian tetap",
-        "Menyiarkan 185 saluran televisyen"
+        "Menyediakan perkhidmatan telefon talian tetap ke seluruh kawasan pedalaman",
+        "Menyiarkan 185 saluran televisyen dan radio satelit melalui ASTRO"
       ],
       "marks": 1
     },
@@ -199,18 +199,18 @@
       "q": "Apakah maksud telefon pintar?",
       "options": [
         "Telefon bimbit yang memiliki ciri pengkomputeran maju",
-        "Mesin yang menghantar teks melalui teleprinter",
-        "Alat yang menghantar salinan dokumen",
-        "Telefon talian tetap di rumah"
+        "Mesin yang menghantar pesanan teks melalui jaringan teleprinter",
+        "Alat yang menghantar salinan dokumen melalui rangkaian telefon",
+        "Telefon talian tetap yang dipasang di rumah dan pejabat"
       ],
       "marks": 1
     },
     {
       "q": "Satelit cuaca penting kerana",
       "options": [
-        "Mengangkut penumpang",
-        "Menyimpan wang secara atas talian",
-        "Menyiarkan rancangan hiburan sahaja",
+        "Mengangkut penumpang dan kargo ke angkasa lepas dengan selamat",
+        "Menyimpan wang dan menguruskan akaun bank secara atas talian",
+        "Menyiarkan rancangan hiburan dan drama televisyen sahaja",
         "Memberi data ramalan cuaca dan fenomena alam dengan lebih tepat"
       ],
       "marks": 1
@@ -218,10 +218,10 @@
     {
       "q": "Melalui e-pembelajaran, telekomunikasi memberi",
       "options": [
-        "Ramalan cuaca yang tepat",
+        "Ramalan cuaca yang lebih tepat kepada para pelajar",
         "Peluang pendidikan yang lebih luas dan menjimatkan kos",
-        "Perkhidmatan pengangkutan awam",
-        "Peluang melancong secara percuma"
+        "Perkhidmatan pengangkutan awam yang lebih murah dan cepat",
+        "Peluang melancong ke luar negara secara percuma"
       ],
       "marks": 1
     },
@@ -269,10 +269,10 @@
     {
       "q": "Mengapakah kabel fiber optik dianggap berkapasiti tinggi?",
       "options": [
-        "Tidak memerlukan rangkaian komputer",
-        "Diperbuat daripada tembaga yang tebal",
+        "Tidak memerlukan rangkaian komputer dan satelit untuk berfungsi",
+        "Diperbuat daripada dawai tembaga yang tebal dan sangat kuat",
         "Dapat menyalurkan informasi dan memindahkan arus data yang banyak",
-        "Hanya digunakan untuk telefon talian tetap"
+        "Hanya digunakan untuk menyambungkan telefon talian tetap di rumah"
       ],
       "marks": 1
     },
@@ -301,9 +301,9 @@
       "q": "Murid di pedalaman Sarawak mengikuti kelas atas talian bersama guru di bandar. Kepentingan manakah ditunjukkan?",
       "options": [
         "Peluang pendidikan lebih luas melalui e-pembelajaran",
-        "Urusan perbankan lebih lancar",
-        "Siaran langsung televisyen",
-        "Ramalan cuaca lebih tepat"
+        "Urusan perbankan lebih lancar melalui e-perbankan",
+        "Siaran langsung televisyen melalui aplikasi satelit",
+        "Ramalan cuaca lebih tepat melalui satelit cuaca"
       ],
       "marks": 1
     }

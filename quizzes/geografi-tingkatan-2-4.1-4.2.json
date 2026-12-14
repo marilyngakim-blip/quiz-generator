@@ -1,7 +1,7 @@
 {
   "id": "geografi-tingkatan-2-4.1-4.2",
   "title": "Geografi Tingkatan 2 (4.1-4.2)",
-  "createdAt": "2026-11-09T15:07:49.115Z",
+  "createdAt": "2026-12-14T09:42:37.844Z",
   "questions": [
     {
       "q": "Apakah jenis iklim di Malaysia?",
@@ -17,9 +17,9 @@
       "q": "Iklim Khatulistiwa dialami oleh kawasan yang terletak di antara garisan lintang",
       "options": [
         "0° hingga 10°U dan 0° hingga 10°S",
-        "0° hingga 5°U sahaja",
-        "10°U hingga 23½°U",
-        "23½°U hingga 23½°S"
+        "0° hingga 5°U dan 0° hingga 5°S",
+        "10°U hingga 23½°U dan 10°S hingga 23½°S",
+        "0° hingga 23½°U dan 0° hingga 23½°S"
       ],
       "marks": 1
     },
@@ -36,9 +36,9 @@
     {
       "q": "Apakah maksud iklim?",
       "options": [
-        "Jumlah hujan yang diterima dalam sebulan",
-        "Perbezaan suhu maksimum dan minimum harian",
-        "Keadaan atmosfera sesuatu tempat dalam tempoh sehari",
+        "Jumlah hujan dan suhu yang diterima oleh sesuatu tempat dalam sebulan",
+        "Perbezaan antara suhu maksimum dengan suhu minimum harian sesuatu tempat",
+        "Keadaan atmosfera sesuatu tempat pada satu masa dalam tempoh yang singkat",
         "Purata suhu, hujan, tekanan udara dan angin sesuatu tempat selama 30 tahun"
       ],
       "marks": 1
@@ -66,10 +66,10 @@
     {
       "q": "Angin Monsun Barat Daya bertiup dari",
       "options": [
-        "Awal November hingga Mac",
-        "Januari hingga April",
+        "Awal November hingga akhir Mac",
+        "Pertengahan Januari hingga akhir April",
         "Pertengahan Mei hingga akhir September",
-        "Oktober hingga Disember"
+        "Awal Oktober hingga pertengahan Disember"
       ],
       "marks": 1
     },
@@ -218,20 +218,20 @@
     {
       "q": "Mengapakah nelayan di pantai barat Semenanjung Malaysia dapat menangkap ikan sepanjang tahun?",
       "options": [
-        "Selat Melaka tidak menerima hujan",
+        "Selat Melaka tidak menerima hujan dan ribut sepanjang tahun",
         "Selat Melaka terlindung oleh Banjaran Titiwangsa dan Sumatera",
-        "Pantai barat tidak mengalami bayu laut",
-        "Angin Monsun Timur Laut bertiup di pantai barat"
+        "Pantai barat tidak mengalami bayu laut dan bayu darat",
+        "Pantai barat menerima tiupan angin Sumatera sepanjang tahun"
       ],
       "marks": 1
     },
     {
       "q": "Suhu air laut antara 20°C hingga 30°C menggalakkan",
       "options": [
-        "Penanaman teh",
+        "Penanaman teh dan sayur-sayuran hawa sederhana",
         "Pertumbuhan batu karang dan aktiviti menyelam skuba",
-        "Penanaman padi sawah",
-        "Pertumbuhan hutan paya bakau"
+        "Penanaman padi sawah di sepanjang kawasan pantai",
+        "Pertumbuhan hutan paya bakau dan paya nipah di pedalaman"
       ],
       "marks": 1
     },
@@ -281,10 +281,10 @@
     {
       "q": "Berdasarkan rajah hujan bukit, mengapakah kawasan P menerima hujan lebih banyak daripada kawasan Q?",
       "options": [
-        "Kawasan P lebih jauh dari laut",
+        "Kawasan P lebih jauh dari laut dan menerima udara yang kering",
         "Kawasan P terletak di cerun yang menghadap udara lembap dari laut",
-        "Kawasan P terletak di kawasan lindungan hujan",
-        "Kawasan P menerima bayu darat"
+        "Kawasan P terletak di kawasan lindungan hujan di sebalik bukit",
+        "Kawasan P menerima bayu darat yang kering pada waktu malam"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S7_Q20.png"
@@ -302,10 +302,10 @@
     {
       "q": "Mengapakah kegiatan pertanian di Malaysia dapat dijalankan sepanjang tahun?",
       "options": [
-        "Malaysia tidak menerima tiupan angin monsun",
-        "Malaysia mengalami empat musim",
+        "Malaysia tidak menerima tiupan angin monsun sepanjang tahun",
+        "Malaysia mengalami empat musim yang sesuai untuk pertanian",
         "Iklim panas dan lembap serta menerima hujan sepanjang tahun",
-        "Julat suhu tahunan Malaysia sangat besar"
+        "Julat suhu tahunan Malaysia sangat besar dan hujan sedikit"
       ],
       "marks": 1
     }

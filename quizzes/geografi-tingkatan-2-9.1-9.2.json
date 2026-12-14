@@ -1,14 +1,14 @@
 {
   "id": "geografi-tingkatan-2-9.1-9.2",
   "title": "Geografi Tingkatan 2 (9.1-9.2)",
-  "createdAt": "2026-11-09T15:12:33.782Z",
+  "createdAt": "2026-12-14T09:50:08.326Z",
   "questions": [
     {
       "q": "Apakah maksud pemanasan global?",
       "options": [
-        "Pertukaran musim di kawasan iklim sederhana",
-        "Kejadian hujan lebat yang luar biasa",
-        "Penurunan suhu bumi akibat salji",
+        "Pertukaran empat musim di kawasan beriklim sederhana akibat peredaran bumi",
+        "Kejadian hujan lebat yang luar biasa akibat penurunan suhu Lautan Pasifik",
+        "Penurunan suhu atmosfera bumi secara berterusan akibat litupan salji",
         "Peningkatan suhu atmosfera bumi secara berterusan akibat kesan rumah hijau"
       ],
       "marks": 1
@@ -16,10 +16,10 @@
     {
       "q": "Apakah maksud global?",
       "options": [
-        "Berlaku di satu kawasan kecil sahaja",
+        "Berlaku dan mempengaruhi satu kawasan kecil sahaja",
         "Meliputi, mempengaruhi atau mengenai seluruh dunia",
-        "Berkaitan dengan satu negara sahaja",
-        "Berlaku pada waktu malam sahaja"
+        "Berkaitan dengan satu negara atau satu benua sahaja",
+        "Berlaku pada waktu malam di kawasan tertentu sahaja"
       ],
       "marks": 1
     },
@@ -27,19 +27,19 @@
       "q": "Gas manakah terlibat dalam pemanasan global?",
       "options": [
         "Karbon dioksida dan klorofluorokarbon",
-        "Oksigen dan hidrogen",
-        "Oksigen dan helium",
-        "Nitrogen dan helium"
+        "Oksigen, nitrogen, argon dan helium",
+        "Hidrogen, helium dan neon",
+        "Nitrogen, oksigen dan hidrogen"
       ],
       "marks": 1
     },
     {
       "q": "Mengapakah suhu bumi semakin panas?",
       "options": [
-        "Bumi berhenti berputar",
-        "Bumi semakin jauh dari matahari",
+        "Bumi berhenti berputar pada paksinya dan sentiasa menghadap matahari",
+        "Bumi bergerak semakin hampir dengan matahari pada setiap tahun dan menerima lebih haba",
         "Haba yang dibalikkan oleh bumi terperangkap dalam atmosfera oleh gas rumah hijau",
-        "Bulan memancarkan haba ke bumi"
+        "Bulan memancarkan haba ke bumi pada waktu malam melalui lapisan atmosfera"
       ],
       "marks": 1
     },
@@ -66,10 +66,10 @@
     {
       "q": "Faktor-faktor pemanasan global terbahagi kepada",
       "options": [
-        "Faktor ekonomi dan faktor politik",
-        "Faktor darat dan faktor laut",
+        "Faktor ekonomi negara dan faktor politik dunia",
+        "Faktor bentuk muka bumi dan faktor lautan",
         "Faktor aktiviti manusia dan faktor semula jadi",
-        "Faktor suhu dan faktor hujan"
+        "Faktor suhu udara dan faktor jumlah hujan"
       ],
       "marks": 1
     },
@@ -126,10 +126,10 @@
     {
       "q": "Bagaimanakah aktiviti pertanian menyumbang kepada pemanasan global?",
       "options": [
-        "Penggunaan tenaga suria",
-        "Penanaman pokok di sekitar rumah",
+        "Penggunaan tenaga suria untuk mengepam air ke sawah",
+        "Penanaman pokok buah-buahan di sekitar kawasan rumah",
         "Penggunaan racun serangga dan baja kimia secara berlebihan",
-        "Penggunaan baja kompos"
+        "Penggunaan baja kompos dan baja organik secara terkawal"
       ],
       "marks": 1
     },
@@ -137,9 +137,9 @@
       "q": "Penyahhutanan secara besar-besaran dijalankan untuk",
       "options": [
         "Pertanian, petempatan dan perindustrian",
-        "Pemuliharaan hidupan liar",
-        "Pendidikan alam sekitar",
-        "Kawasan tadahan air"
+        "Pemuliharaan hidupan liar dan flora",
+        "Pendidikan alam sekitar di sekolah",
+        "Mewujudkan kawasan tadahan air baharu"
       ],
       "marks": 1
     },
@@ -157,18 +157,18 @@
       "q": "Gas manakah dibebaskan oleh aktiviti perindustrian?",
       "options": [
         "Karbon dioksida, nitrogen dioksida dan CFC",
-        "Oksigen dan nitrogen",
-        "Metana dan nitrus oksida sahaja",
-        "Sulfur dioksida sahaja"
+        "Oksigen, nitrogen, hidrogen dan helium",
+        "Metana dan nitrus oksida daripada sawah sahaja",
+        "Sulfur dioksida dan karbon monoksida sahaja"
       ],
       "marks": 1
     },
     {
       "q": "Jadual di bawah menunjukkan sumber gas rumah hijau. Berdasarkan jadual, gas manakah dibebaskan oleh pengangkutan?",
       "options": [
-        "Metana dan nitrus oksida",
-        "Oksigen dan hidrogen",
-        "CFC dan oksigen",
+        "Metana dan nitrus oksida sahaja",
+        "Oksigen, hidrogen dan nitrogen",
+        "CFC dan nitrogen dioksida sahaja",
         "Karbon dioksida dan karbon monoksida"
       ],
       "marks": 1,
@@ -177,9 +177,9 @@
     {
       "q": "Letusan gunung berapi membebaskan gas",
       "options": [
-        "Oksigen dan helium",
-        "CFC dan nitrogen dioksida",
-        "Metana dan nitrus oksida",
+        "Oksigen, hidrogen, nitrogen dan helium",
+        "Klorofluorokarbon, nitrogen dioksida dan metana",
+        "Metana, nitrus oksida dan klorofluorokarbon (CFC)",
         "Karbon dioksida, karbon monoksida dan sulfur dioksida"
       ],
       "marks": 1
@@ -197,9 +197,9 @@
     {
       "q": "Rajah di bawah menunjukkan kesan rumah hijau. Proses R menunjukkan sebahagian haba diserap dan disebarkan ke semua arah oleh",
       "options": [
-        "Bulan",
-        "Lautan",
-        "Salji",
+        "Satelit di angkasa lepas",
+        "Permukaan lautan yang luas",
+        "Litupan salji di kutub",
         "Molekul gas rumah hijau"
       ],
       "marks": 1,
@@ -209,9 +209,9 @@
       "q": "Berdasarkan rajah kesan rumah hijau, apakah yang ditunjukkan oleh proses Q?",
       "options": [
         "Sebahagian besar haba daripada pancaran matahari diserap oleh bumi",
-        "Haba dipantulkan oleh salji di kutub",
-        "Sebahagian pancaran matahari terbebas ke angkasa",
-        "Haba diserap oleh bulan"
+        "Haba daripada pancaran matahari dipantulkan oleh salji di kutub",
+        "Sebahagian haba daripada pancaran matahari terbebas semula ke angkasa",
+        "Sebahagian besar haba daripada pancaran matahari diserap oleh bulan"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S19_Q23.png"
@@ -239,10 +239,10 @@
     {
       "q": "Apakah perkaitan antara gas rumah hijau dengan peningkatan suhu global?",
       "options": [
-        "Gas rumah hijau hanya mempengaruhi hujan",
+        "Gas rumah hijau hanya mempengaruhi jumlah hujan dan tidak mempengaruhi suhu bumi",
         "Semakin banyak gas rumah hijau, semakin banyak haba terperangkap dan suhu meningkat",
-        "Gas rumah hijau tidak mempengaruhi suhu",
-        "Semakin banyak gas rumah hijau, semakin sejuk suhu bumi"
+        "Gas rumah hijau tidak mempengaruhi suhu kerana semua haba terbebas ke angkasa",
+        "Semakin banyak gas rumah hijau, semakin banyak haba terbebas dan suhu menurun"
       ],
       "marks": 1
     },
@@ -267,7 +267,7 @@
       "marks": 1
     },
     {
-      "q": "Berdasarkan jadual sumber gas rumah hijau, aktiviti manakah membebaskan paling banyak jenis gas?",
+      "q": "Berdasarkan jadual sumber gas rumah hijau, antara aktiviti manusia berikut, yang manakah membebaskan paling banyak jenis gas?",
       "options": [
         "Perindustrian",
         "Pengangkutan",
@@ -280,9 +280,9 @@
     {
       "q": "Mengapakah penebangan hutan secara besar-besaran meningkatkan pemanasan global?",
       "options": [
-        "Hujan bertambah lebat",
-        "Suhu bumi menjadi lebih sejuk",
-        "Lebih banyak oksigen dihasilkan",
+        "Hujan bertambah lebat di kawasan yang ditebang",
+        "Suhu bumi menjadi lebih sejuk tanpa pokok",
+        "Lebih banyak oksigen dihasilkan oleh tanah terbuka",
         "Pokok yang menyerap karbon dioksida berkurang"
       ],
       "marks": 1

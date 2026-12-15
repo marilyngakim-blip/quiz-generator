@@ -1,0 +1,474 @@
+{
+  "id": "sains-tahun-3-10.1",
+  "title": "Sains Tahun 3 (10.1)",
+  "createdAt": "2026-12-15T07:23:32.000Z",
+  "questions": [
+    {
+      "q": "滑轮是一种什么？",
+      "options": [
+        "电器",
+        "测量工具",
+        "交通工具",
+        "简单机械"
+      ],
+      "marks": 1,
+      "py": "huá lún shì yì zhǒng shén me",
+      "optionsPy": [
+        "diàn qì",
+        "cè liáng gōng jù",
+        "jiāo tōng gōng jù",
+        "jiǎn dān jī xiè"
+      ],
+      "ms": "Takal ialah sejenis apa?",
+      "en": "What is a pulley?",
+      "optionsMs": [
+        "Alat elektrik",
+        "Alat pengukur",
+        "Kenderaan",
+        "Mesin ringkas"
+      ],
+      "optionsEn": [
+        "An electrical appliance",
+        "A measuring tool",
+        "A vehicle",
+        "A simple machine"
+      ]
+    },
+    {
+      "q": "滑轮的轮子周缘有什么？",
+      "options": [
+        "槽",
+        "刺",
+        "洞",
+        "齿"
+      ],
+      "marks": 1,
+      "py": "huá lún de lún zi zhōu yuán yǒu shén me",
+      "optionsPy": [
+        "cáo",
+        "cì",
+        "dòng",
+        "chǐ"
+      ],
+      "ms": "Apakah yang terdapat di sekeliling roda takal?",
+      "en": "What is around the edge of a pulley wheel?",
+      "optionsMs": [
+        "Alur",
+        "Duri",
+        "Lubang",
+        "Gigi"
+      ],
+      "optionsEn": [
+        "A groove",
+        "Spikes",
+        "Holes",
+        "Teeth"
+      ]
+    },
+    {
+      "q": "升旗时，旗杆顶部的轮子叫作什么？",
+      "options": [
+        "车轮",
+        "滑轮",
+        "方向盘",
+        "齿轮"
+      ],
+      "marks": 1,
+      "py": "shēng qí shí qí gān dǐng bù de lún zi jiào zuò shén me",
+      "optionsPy": [
+        "chē lún",
+        "huá lún",
+        "fāng xiàng pán",
+        "chǐ lún"
+      ],
+      "ms": "Apakah nama roda di puncak tiang bendera semasa menaikkan bendera?",
+      "en": "When raising a flag, what is the wheel at the top of the flagpole called?",
+      "optionsMs": [
+        "Roda kereta",
+        "Takal",
+        "Stereng",
+        "Gear"
+      ],
+      "optionsEn": [
+        "A car wheel",
+        "A pulley",
+        "A steering wheel",
+        "A gear"
+      ]
+    },
+    {
+      "q": "把定滑轮的绳子向下拉，重物会怎样？",
+      "options": [
+        "往上升",
+        "往下降",
+        "不会移动",
+        "向左移动"
+      ],
+      "marks": 1,
+      "py": "bǎ dìng huá lún de shéng zi xiàng xià lā zhòng wù huì zěn yàng",
+      "optionsPy": [
+        "wǎng shàng shēng",
+        "wǎng xià jiàng",
+        "bú huì yí dòng",
+        "xiàng zuǒ yí dòng"
+      ],
+      "ms": "Apabila tali takal tetap ditarik ke bawah, apakah yang berlaku kepada beban?",
+      "en": "When the rope of a fixed pulley is pulled down, what happens to the load?",
+      "optionsMs": [
+        "Naik ke atas",
+        "Turun ke bawah",
+        "Tidak bergerak",
+        "Bergerak ke kiri"
+      ],
+      "optionsEn": [
+        "It goes up",
+        "It goes down",
+        "It does not move",
+        "It moves left"
+      ]
+    },
+    {
+      "q": "使用定滑轮时，滑轮的位置会怎样？",
+      "options": [
+        "随着绳子下降",
+        "随着重物上升",
+        "不停地左右摆动",
+        "固定不动"
+      ],
+      "marks": 1,
+      "py": "shǐ yòng dìng huá lún shí huá lún de wèi zhì huì zěn yàng",
+      "optionsPy": [
+        "suí zhe shéng zi xià jiàng",
+        "suí zhe zhòng wù shàng shēng",
+        "bù tíng de zuǒ yòu bǎi dòng",
+        "gù dìng bú dòng"
+      ],
+      "ms": "Semasa menggunakan takal tetap, bagaimanakah kedudukan takal?",
+      "en": "When a fixed pulley is used, what happens to the position of the pulley?",
+      "optionsMs": [
+        "Turun bersama tali",
+        "Naik bersama beban",
+        "Berayun ke kiri dan kanan",
+        "Tetap, tidak bergerak"
+      ],
+      "optionsEn": [
+        "It goes down with the rope",
+        "It rises with the load",
+        "It keeps swinging",
+        "It stays fixed"
+      ]
+    },
+    {
+      "q": "滑轮的种类包括定滑轮、动滑轮和什么？",
+      "options": [
+        "轮轴",
+        "齿轮组",
+        "滑轮组",
+        "斜面"
+      ],
+      "marks": 1,
+      "py": "huá lún de zhǒng lèi bāo kuò dìng huá lún dòng huá lún hé shén me",
+      "optionsPy": [
+        "lún zhóu",
+        "chǐ lún zǔ",
+        "huá lún zǔ",
+        "xié miàn"
+      ],
+      "ms": "Jenis takal termasuk takal tetap, takal bergerak dan apa?",
+      "en": "Types of pulleys include fixed pulleys, movable pulleys and what else?",
+      "optionsMs": [
+        "Roda dan gandar",
+        "Sistem gear",
+        "Sistem takal",
+        "Satah condong"
+      ],
+      "optionsEn": [
+        "Wheels and axles",
+        "Gear systems",
+        "Pulley systems",
+        "Inclined planes"
+      ]
+    },
+    {
+      "q": "下列哪一项活动应用了滑轮？",
+      "options": [
+        "从井里取水",
+        "用尺子量长度",
+        "用量筒量水",
+        "用剪刀剪纸"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng huó dòng yìng yòng le huá lún",
+      "optionsPy": [
+        "cóng jǐng lǐ qǔ shuǐ",
+        "yòng chǐ zi liáng cháng dù",
+        "yòng liáng tǒng liáng shuǐ",
+        "yòng jiǎn dāo jiǎn zhǐ"
+      ],
+      "ms": "Antara aktiviti berikut, yang manakah menggunakan takal?",
+      "en": "Which of the following activities uses a pulley?",
+      "optionsMs": [
+        "Menimba air dari perigi",
+        "Mengukur panjang dengan pembaris",
+        "Menyukat air dengan silinder penyukat",
+        "Menggunting kertas"
+      ],
+      "optionsEn": [
+        "Drawing water from a well",
+        "Measuring length with a ruler",
+        "Measuring water with a measuring cylinder",
+        "Cutting paper with scissors"
+      ]
+    },
+    {
+      "q": "滑轮有什么用处？",
+      "options": [
+        "提起重物并运到高处",
+        "测试物质的酸碱性",
+        "增加水的密度",
+        "测量物体的体积"
+      ],
+      "marks": 1,
+      "py": "huá lún yǒu shén me yòng chù",
+      "optionsPy": [
+        "tí qǐ zhòng wù bìng yùn dào gāo chù",
+        "cè shì wù zhì de suān jiǎn xìng",
+        "zēng jiā shuǐ de mì dù",
+        "cè liáng wù tǐ de tǐ jī"
+      ],
+      "ms": "Apakah kegunaan takal?",
+      "en": "What is a pulley used for?",
+      "optionsMs": [
+        "Mengangkat beban ke tempat tinggi",
+        "Menguji sifat asid atau alkali bahan",
+        "Menambah ketumpatan air",
+        "Mengukur isi padu objek"
+      ],
+      "optionsEn": [
+        "Lifting loads to high places",
+        "Testing if a substance is acidic or alkaline",
+        "Increasing the density of water",
+        "Measuring an object's volume"
+      ]
+    },
+    {
+      "q": "图中显示一个定滑轮。要使物体往上升，应该怎样拉绳子？",
+      "options": [
+        "向左推",
+        "向下拉",
+        "放开绳子",
+        "向上推"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-3/S13_Q9.png",
+      "py": "tú zhōng xiǎn shì yí gè dìng huá lún yào shǐ wù tǐ wǎng shàng shēng yīng gāi zěn yàng lā shéng zi",
+      "optionsPy": [
+        "xiàng zuǒ tuī",
+        "xiàng xià lā",
+        "fàng kāi shéng zi",
+        "xiàng shàng tuī"
+      ],
+      "ms": "Rajah menunjukkan sebuah takal tetap. Bagaimanakah tali perlu ditarik supaya objek naik?",
+      "en": "The diagram shows a fixed pulley. How should the rope be pulled to make the object go up?",
+      "optionsMs": [
+        "Tolak ke kiri",
+        "Tarik ke bawah",
+        "Lepaskan tali",
+        "Tolak ke atas"
+      ],
+      "optionsEn": [
+        "Push left",
+        "Pull down",
+        "Let go of the rope",
+        "Push up"
+      ]
+    },
+    {
+      "q": "使用定滑轮提起重物有什么好处？",
+      "options": [
+        "能让重物的重量变轻很多",
+        "比直接用手抬起重物容易",
+        "能把重物变得又小又薄",
+        "拉绳子时完全不需要用力气"
+      ],
+      "marks": 1,
+      "py": "shǐ yòng dìng huá lún tí qǐ zhòng wù yǒu shén me hǎo chù",
+      "optionsPy": [
+        "néng ràng zhòng wù de zhòng liàng biàn qīng hěn duō",
+        "bǐ zhí jiē yòng shǒu tái qǐ zhòng wù róng yì",
+        "néng bǎ zhòng wù biàn de yòu xiǎo yòu báo",
+        "lā shéng zi shí wán quán bù xū yào yòng lì qì"
+      ],
+      "ms": "Apakah kebaikan menggunakan takal tetap untuk mengangkat beban?",
+      "en": "What is the benefit of using a fixed pulley to lift a load?",
+      "optionsMs": [
+        "Menjadikan beban jauh lebih ringan",
+        "Lebih mudah daripada mengangkat beban terus dengan tangan",
+        "Menjadikan beban kecil dan nipis",
+        "Langsung tidak perlu tenaga semasa menarik tali"
+      ],
+      "optionsEn": [
+        "It makes the load much lighter",
+        "It is easier than lifting the load by hand",
+        "It makes the load small and thin",
+        "Pulling the rope needs no effort at all"
+      ]
+    },
+    {
+      "q": "在建筑工地上，哪一种机械应用滑轮来提起建筑材料？",
+      "options": [
+        "搅拌机",
+        "压路机",
+        "起重机",
+        "推土机"
+      ],
+      "marks": 1,
+      "py": "zài jiàn zhù gōng dì shàng nǎ yì zhǒng jī xiè yìng yòng huá lún lái tí qǐ jiàn zhù cái liào",
+      "optionsPy": [
+        "jiǎo bàn jī",
+        "yā lù jī",
+        "qǐ zhòng jī",
+        "tuī tǔ jī"
+      ],
+      "ms": "Di tapak pembinaan, mesin manakah menggunakan takal untuk mengangkat bahan binaan?",
+      "en": "On a construction site, which machine uses pulleys to lift building materials?",
+      "optionsMs": [
+        "Mesin pengadun",
+        "Penggelek jalan",
+        "Kren",
+        "Jentolak"
+      ],
+      "optionsEn": [
+        "A mixer",
+        "A road roller",
+        "A crane",
+        "A bulldozer"
+      ]
+    },
+    {
+      "q": "家里的哪一种用具应用了滑轮？",
+      "options": [
+        "客厅里的电视机",
+        "厨房里的水龙头",
+        "煮饭用的电饭锅",
+        "可以升降的晾衣杆"
+      ],
+      "marks": 1,
+      "py": "jiā lǐ de nǎ yì zhǒng yòng jù yìng yòng le huá lún",
+      "optionsPy": [
+        "kè tīng lǐ de diàn shì jī",
+        "chú fáng lǐ de shuǐ lóng tóu",
+        "zhǔ fàn yòng de diàn fàn guō",
+        "kě yǐ shēng jiàng de liàng yī gān"
+      ],
+      "ms": "Peralatan manakah di rumah menggunakan takal?",
+      "en": "Which item at home uses a pulley?",
+      "optionsMs": [
+        "Televisyen di ruang tamu",
+        "Paip air di dapur",
+        "Periuk nasi elektrik",
+        "Penyidai baju yang boleh dinaikkan dan diturunkan"
+      ],
+      "optionsEn": [
+        "The living-room TV",
+        "The kitchen tap",
+        "The rice cooker",
+        "A clothes-drying rack that can be raised and lowered"
+      ]
+    },
+    {
+      "q": "下列哪些活动应用了滑轮？ I. 升起帆船的帆 II. 卷起或放下竹帘 III. 用剪刀剪布 IV. 拉起渔网",
+      "options": [
+        "II 和 III",
+        "III 和 IV",
+        "I、II 和 IV",
+        "I 和 III"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ xiē huó dòng yìng yòng le huá lún shēng qǐ fān chuán de fān juǎn qǐ huò fàng xià zhú lián yòng jiǎn dāo jiǎn bù lā qǐ yú wǎng",
+      "optionsPy": [
+        "hé",
+        "hé",
+        "hé",
+        "hé"
+      ],
+      "ms": "Aktiviti manakah yang menggunakan takal? I. Menaikkan layar perahu II. Menggulung atau menurunkan bidai buluh III. Menggunting kain IV. Menarik jaring ikan",
+      "en": "Which activities use a pulley? I. Raising a sail II. Rolling up or lowering a bamboo blind III. Cutting cloth with scissors IV. Pulling up a fishing net",
+      "optionsMs": [
+        "II dan III",
+        "III dan IV",
+        "I, II dan IV",
+        "I dan III"
+      ],
+      "optionsEn": [
+        "II and III",
+        "III and IV",
+        "I, II and IV",
+        "I and III"
+      ]
+    },
+    {
+      "q": "如果没有滑轮，升旗仪式会怎样？",
+      "options": [
+        "旗帜会变得比以前更重",
+        "很难把旗帜升到旗杆顶部",
+        "旗帜会自己慢慢地升上去",
+        "升旗会变得比以前更快"
+      ],
+      "marks": 1,
+      "py": "rú guǒ méi yǒu huá lún shēng qí yí shì huì zěn yàng",
+      "optionsPy": [
+        "qí zhì huì biàn de bǐ yǐ qián gèng zhòng",
+        "hěn nán bǎ qí zhì shēng dào qí gān dǐng bù",
+        "qí zhì huì zì jǐ màn màn de shēng shàng qù",
+        "shēng qí huì biàn de bǐ yǐ qián gèng kuài"
+      ],
+      "ms": "Jika tiada takal, apakah yang akan berlaku semasa upacara menaikkan bendera?",
+      "en": "Without a pulley, what would happen at the flag-raising ceremony?",
+      "optionsMs": [
+        "Bendera menjadi lebih berat daripada dahulu",
+        "Sukar menaikkan bendera ke puncak tiang",
+        "Bendera akan naik sendiri perlahan-lahan",
+        "Bendera naik lebih cepat daripada dahulu"
+      ],
+      "optionsEn": [
+        "The flag would become heavier than before",
+        "It would be hard to raise the flag to the top",
+        "The flag would slowly rise by itself",
+        "The flag would go up faster than before"
+      ]
+    },
+    {
+      "q": "阿德要把一桶沙从地面运到二楼。下列哪一个方法最容易？",
+      "options": [
+        "用双手把沙桶高高地举过头顶",
+        "把沙桶扛在肩上，一步一步爬楼梯",
+        "在二楼装定滑轮，在地面向下拉绳子",
+        "把沙子一把一把地往上抛到二楼"
+      ],
+      "marks": 1,
+      "py": "ā dé yào bǎ yì tǒng shā cóng dì miàn yùn dào èr lóu xià liè nǎ yí gè fāng fǎ zuì róng yì",
+      "optionsPy": [
+        "yòng shuāng shǒu bǎ shā tǒng gāo gāo de jǔ guò tóu dǐng",
+        "bǎ shā tǒng káng zài jiān shàng yí bù yí bù pá lóu tī",
+        "zài èr lóu zhuāng dìng huá lún zài dì miàn xiàng xià lā shéng zi",
+        "bǎ shā zi yì bǎ yì bǎ de wǎng shàng pāo dào èr lóu"
+      ],
+      "ms": "Ade mahu mengangkat sebaldi pasir dari tanah ke tingkat dua. Antara berikut, cara manakah paling mudah?",
+      "en": "Ade wants to move a bucket of sand from the ground up to the second floor. Which way is easiest?",
+      "optionsMs": [
+        "Angkat baldi pasir tinggi di atas kepala dengan dua tangan",
+        "Pikul baldi pasir di bahu dan naik tangga satu demi satu",
+        "Pasang takal tetap di tingkat dua dan tarik tali ke bawah dari tanah",
+        "Baling pasir segenggam demi segenggam ke tingkat dua"
+      ],
+      "optionsEn": [
+        "Lift the bucket high above his head with both hands",
+        "Carry the bucket on his shoulder up the stairs step by step",
+        "Fix a pulley upstairs and pull the rope down from the ground",
+        "Throw the sand up to the second floor handful by handful"
+      ]
+    }
+  ],
+  "pinyin": true
+}

@@ -1,0 +1,476 @@
+{
+  "id": "sains-tahun-3-7.1",
+  "title": "Sains Tahun 3 (7.1)",
+  "createdAt": "2026-12-15T07:23:29.000Z",
+  "questions": [
+    {
+      "q": "物体往下落入水中的现象叫作什么？",
+      "options": [
+        "蒸发",
+        "溶解",
+        "浮",
+        "沉"
+      ],
+      "marks": 1,
+      "py": "wù tǐ wǎng xià luò rù shuǐ zhōng de xiàn xiàng jiào zuò shén me",
+      "optionsPy": [
+        "zhēng fā",
+        "róng jiě",
+        "fú",
+        "chén"
+      ],
+      "ms": "Fenomena objek turun ke dalam air dipanggil apa?",
+      "en": "What do we call it when an object goes down in water?",
+      "optionsMs": [
+        "Menyejat",
+        "Melarut",
+        "Terapung",
+        "Tenggelam"
+      ],
+      "optionsEn": [
+        "Evaporating",
+        "Dissolving",
+        "Floating",
+        "Sinking"
+      ]
+    },
+    {
+      "q": "密度大于水的物体在水中会怎样？",
+      "options": [
+        "变大",
+        "浮",
+        "溶解",
+        "沉"
+      ],
+      "marks": 1,
+      "py": "mì dù dà yú shuǐ de wù tǐ zài shuǐ zhōng huì zěn yàng",
+      "optionsPy": [
+        "biàn dà",
+        "fú",
+        "róng jiě",
+        "chén"
+      ],
+      "ms": "Apakah yang berlaku kepada objek yang ketumpatannya lebih besar daripada air?",
+      "en": "What happens in water to an object denser than water?",
+      "optionsMs": [
+        "Menjadi besar",
+        "Terapung",
+        "Melarut",
+        "Tenggelam"
+      ],
+      "optionsEn": [
+        "It gets bigger",
+        "It floats",
+        "It dissolves",
+        "It sinks"
+      ]
+    },
+    {
+      "q": "密度小于水的物体在水中会怎样？",
+      "options": [
+        "溶解",
+        "浮",
+        "变小",
+        "沉"
+      ],
+      "marks": 1,
+      "py": "mì dù xiǎo yú shuǐ de wù tǐ zài shuǐ zhōng huì zěn yàng",
+      "optionsPy": [
+        "róng jiě",
+        "fú",
+        "biàn xiǎo",
+        "chén"
+      ],
+      "ms": "Apakah yang berlaku kepada objek yang ketumpatannya lebih kecil daripada air?",
+      "en": "What happens in water to an object less dense than water?",
+      "optionsMs": [
+        "Melarut",
+        "Terapung",
+        "Menjadi kecil",
+        "Tenggelam"
+      ],
+      "optionsEn": [
+        "It dissolves",
+        "It floats",
+        "It gets smaller",
+        "It sinks"
+      ]
+    },
+    {
+      "q": "下列哪一种物体在水中是浮的？",
+      "options": [
+        "螺钉",
+        "木塞",
+        "砝码",
+        "硬币"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng wù tǐ zài shuǐ zhōng shì fú de",
+      "optionsPy": [
+        "luó dīng",
+        "mù sāi",
+        "fǎ mǎ",
+        "yìng bì"
+      ],
+      "ms": "Antara berikut, objek manakah terapung di dalam air?",
+      "en": "Which of the following objects floats in water?",
+      "optionsMs": [
+        "Skru",
+        "Gabus",
+        "Pemberat",
+        "Duit syiling"
+      ],
+      "optionsEn": [
+        "Screw",
+        "Cork",
+        "Weight",
+        "Coin"
+      ]
+    },
+    {
+      "q": "炼乳在水中是沉还是浮？为什么？",
+      "options": [
+        "浮，因为炼乳的密度小于水",
+        "沉，因为炼乳的密度大于水",
+        "浮，因为炼乳是液体",
+        "沉，因为炼乳是白色的"
+      ],
+      "marks": 1,
+      "py": "liàn rǔ zài shuǐ zhōng shì chén hái shì fú wèi shén me",
+      "optionsPy": [
+        "fú yīn wèi liàn rǔ de mì dù xiǎo yú shuǐ",
+        "chén yīn wèi liàn rǔ de mì dù dà yú shuǐ",
+        "fú yīn wèi liàn rǔ shì yè tǐ",
+        "chén yīn wèi liàn rǔ shì bái sè de"
+      ],
+      "ms": "Adakah susu pekat tenggelam atau terapung di dalam air? Mengapa?",
+      "en": "Does condensed milk sink or float in water? Why?",
+      "optionsMs": [
+        "Terapung, kerana ketumpatan susu pekat lebih kecil daripada air",
+        "Tenggelam, kerana ketumpatan susu pekat lebih besar daripada air",
+        "Terapung, kerana susu pekat ialah cecair",
+        "Tenggelam, kerana susu pekat berwarna putih"
+      ],
+      "optionsEn": [
+        "It floats, because it is less dense than water",
+        "It sinks, because it is denser than water",
+        "It floats, because it is a liquid",
+        "It sinks, because it is white"
+      ]
+    },
+    {
+      "q": "把冰块放入水中，冰块会怎样？",
+      "options": [
+        "浮在水面",
+        "粘在杯底不动",
+        "马上变成水蒸气",
+        "沉入水底"
+      ],
+      "marks": 1,
+      "py": "bǎ bīng kuài fàng rù shuǐ zhōng bīng kuài huì zěn yàng",
+      "optionsPy": [
+        "fú zài shuǐ miàn",
+        "zhān zài bēi dǐ bú dòng",
+        "mǎ shàng biàn chéng shuǐ zhēng qì",
+        "chén rù shuǐ dǐ"
+      ],
+      "ms": "Apakah yang berlaku apabila ketulan ais dimasukkan ke dalam air?",
+      "en": "What happens when ice cubes are put into water?",
+      "optionsMs": [
+        "Terapung di permukaan air",
+        "Melekat di dasar gelas",
+        "Terus menjadi wap air",
+        "Tenggelam ke dasar"
+      ],
+      "optionsEn": [
+        "They float on the surface",
+        "They stick to the bottom of the glass",
+        "They turn into steam at once",
+        "They sink to the bottom"
+      ]
+    },
+    {
+      "q": "在水里加入什么可以增加水的密度？",
+      "options": [
+        "冰块",
+        "更多的水",
+        "盐",
+        "食油"
+      ],
+      "marks": 1,
+      "py": "zài shuǐ lǐ jiā rù shén me kě yǐ zēng jiā shuǐ de mì dù",
+      "optionsPy": [
+        "bīng kuài",
+        "gèng duō de shuǐ",
+        "yán",
+        "shí yóu"
+      ],
+      "ms": "Apakah yang boleh ditambah ke dalam air untuk menambah ketumpatan air?",
+      "en": "What can be added to water to increase its density?",
+      "optionsMs": [
+        "Ketulan ais",
+        "Lebih banyak air",
+        "Garam",
+        "Minyak masak"
+      ],
+      "optionsEn": [
+        "Ice cubes",
+        "More water",
+        "Salt",
+        "Cooking oil"
+      ]
+    },
+    {
+      "q": "渔网的两端分别有浮球和坠子。哪一个的密度大于水？",
+      "options": [
+        "浮球",
+        "两个都不是",
+        "坠子",
+        "两个都是"
+      ],
+      "marks": 1,
+      "py": "yú wǎng de liǎng duān fēn bié yǒu fú qiú hé zhuì zi nǎ yí gè de mì dù dà yú shuǐ",
+      "optionsPy": [
+        "fú qiú",
+        "liǎng gè dōu bú shì",
+        "zhuì zi",
+        "liǎng gè dōu shì"
+      ],
+      "ms": "Kedua-dua hujung jaring ikan ada pelampung dan pemberat. Yang manakah lebih tumpat daripada air?",
+      "en": "A fishing net has floats at one end and sinkers at the other. Which is denser than water?",
+      "optionsMs": [
+        "Pelampung",
+        "Kedua-duanya bukan",
+        "Pemberat",
+        "Kedua-duanya"
+      ],
+      "optionsEn": [
+        "The floats",
+        "Neither",
+        "The sinkers",
+        "Both"
+      ]
+    },
+    {
+      "q": "图中显示把食油、水和炼乳倒入同一个烧杯里的情况。哪一种液体的密度最小？",
+      "options": [
+        "食油",
+        "三种都一样",
+        "炼乳",
+        "水"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-3/S10_Q9.png",
+      "py": "tú zhōng xiǎn shì bǎ shí yóu shuǐ hé liàn rǔ dào rù tóng yí gè shāo bēi lǐ de qíng kuàng nǎ yì zhǒng yè tǐ de mì dù zuì xiǎo",
+      "optionsPy": [
+        "shí yóu",
+        "sān zhǒng dōu yí yàng",
+        "liàn rǔ",
+        "shuǐ"
+      ],
+      "ms": "Rajah menunjukkan minyak masak, air dan susu pekat di dalam satu bikar. Cecair manakah paling kecil ketumpatannya?",
+      "en": "The diagram shows cooking oil, water and condensed milk in one beaker. Which liquid has the lowest density?",
+      "optionsMs": [
+        "Minyak masak",
+        "Ketiga-tiganya sama",
+        "Susu pekat",
+        "Air"
+      ],
+      "optionsEn": [
+        "Cooking oil",
+        "All three are the same",
+        "Condensed milk",
+        "Water"
+      ]
+    },
+    {
+      "q": "根据图，塑料瓶盖停在食油和水之间。这说明了什么？",
+      "options": [
+        "瓶盖的密度小于水，但大于食油",
+        "瓶盖的密度小于食油",
+        "瓶盖的密度大于水和炼乳",
+        "瓶盖的密度和炼乳一样"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-3/S10_Q9.png",
+      "py": "gēn jù tú sù liào píng gài tíng zài shí yóu hé shuǐ zhī jiān zhè shuō míng le shén me",
+      "optionsPy": [
+        "píng gài de mì dù xiǎo yú shuǐ dàn dà yú shí yóu",
+        "píng gài de mì dù xiǎo yú shí yóu",
+        "píng gài de mì dù dà yú shuǐ hé liàn rǔ",
+        "píng gài de mì dù hé liàn rǔ yí yàng"
+      ],
+      "ms": "Berdasarkan rajah, penutup botol plastik berada di antara minyak masak dan air. Apakah yang ditunjukkan?",
+      "en": "Based on the diagram, the plastic bottle cap stays between the oil and the water. What does this show?",
+      "optionsMs": [
+        "Ketumpatan penutup botol kurang daripada air tetapi lebih daripada minyak",
+        "Ketumpatan penutup botol kurang daripada minyak",
+        "Ketumpatan penutup botol lebih daripada air dan susu pekat",
+        "Ketumpatan penutup botol sama dengan susu pekat"
+      ],
+      "optionsEn": [
+        "The cap is less dense than water but denser than oil",
+        "The cap is less dense than the oil",
+        "The cap is denser than water and condensed milk",
+        "The cap is as dense as condensed milk"
+      ]
+    },
+    {
+      "q": "把会沉的橡皮切成一半后放入水里，橡皮会怎样？",
+      "options": [
+        "仍然是沉的",
+        "溶解在水里",
+        "变成浮的",
+        "一半沉一半浮"
+      ],
+      "marks": 1,
+      "py": "bǎ huì chén de xiàng pí qiē chéng yí bàn hòu fàng rù shuǐ lǐ xiàng pí huì zěn yàng",
+      "optionsPy": [
+        "réng rán shì chén de",
+        "róng jiě zài shuǐ lǐ",
+        "biàn chéng fú de",
+        "yí bàn chén yí bàn fú"
+      ],
+      "ms": "Pemadam yang tenggelam dipotong separuh lalu dimasukkan ke dalam air. Apakah yang berlaku?",
+      "en": "An eraser that sinks is cut in half and put into water. What happens?",
+      "optionsMs": [
+        "Masih tenggelam",
+        "Melarut di dalam air",
+        "Menjadi terapung",
+        "Separuh tenggelam, separuh terapung"
+      ],
+      "optionsEn": [
+        "It still sinks",
+        "It dissolves",
+        "It floats",
+        "Half sinks and half floats"
+      ]
+    },
+    {
+      "q": "木块比硬币重，但木块在水中是浮的，硬币是沉的。这说明了什么？",
+      "options": [
+        "木块会吸水变轻",
+        "重的物体一定会沉",
+        "物体的沉浮与轻重无关",
+        "轻的物体一定会浮"
+      ],
+      "marks": 1,
+      "py": "mù kuài bǐ yìng bì zhòng dàn mù kuài zài shuǐ zhōng shì fú de yìng bì shì chén de zhè shuō míng le shén me",
+      "optionsPy": [
+        "mù kuài huì xī shuǐ biàn qīng",
+        "zhòng de wù tǐ yí dìng huì chén",
+        "wù tǐ de chén fú yǔ qīng zhòng wú guān",
+        "qīng de wù tǐ yí dìng huì fú"
+      ],
+      "ms": "Bongkah kayu lebih berat daripada syiling, tetapi kayu terapung dan syiling tenggelam. Apakah yang ditunjukkan?",
+      "en": "A wooden block is heavier than a coin, but the wood floats and the coin sinks. What does this show?",
+      "optionsMs": [
+        "Kayu menyerap air lalu menjadi ringan",
+        "Objek yang berat pasti tenggelam",
+        "Tenggelam atau terapung tidak bergantung pada berat objek",
+        "Objek yang ringan pasti terapung"
+      ],
+      "optionsEn": [
+        "Wood absorbs water and gets lighter",
+        "Heavy objects always sink",
+        "Sinking or floating does not depend on weight",
+        "Light objects always float"
+      ]
+    },
+    {
+      "q": "小番茄沉入水中。怎样做可以使小番茄浮起来？",
+      "options": [
+        "把小番茄切成两半",
+        "在水里溶解适量的盐",
+        "把水倒掉一半",
+        "在水里加入冰块"
+      ],
+      "marks": 1,
+      "py": "xiǎo fān qié chén rù shuǐ zhōng zěn yàng zuò kě yǐ shǐ xiǎo fān qié fú qǐ lái",
+      "optionsPy": [
+        "bǎ xiǎo fān qié qiē chéng liǎng bàn",
+        "zài shuǐ lǐ róng jiě shì liàng de yán",
+        "bǎ shuǐ dào diào yí bàn",
+        "zài shuǐ lǐ jiā rù bīng kuài"
+      ],
+      "ms": "Tomato ceri tenggelam di dalam air. Bagaimanakah cara untuk membuatnya terapung?",
+      "en": "A cherry tomato sinks in water. How can we make it float?",
+      "optionsMs": [
+        "Potong tomato ceri kepada dua",
+        "Larutkan garam secukupnya dalam air",
+        "Buang separuh air",
+        "Masukkan ketulan ais ke dalam air"
+      ],
+      "optionsEn": [
+        "Cut the tomato in half",
+        "Dissolve enough salt in the water",
+        "Pour away half the water",
+        "Add ice cubes to the water"
+      ]
+    },
+    {
+      "q": "图中显示 A 球和 B 球在水中的情况。哪一个球的密度大于水？",
+      "options": [
+        "A 球和 B 球",
+        "A 球",
+        "两个球都不是",
+        "B 球"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-3/S10_Q14.png",
+      "py": "tú zhōng xiǎn shì qiú hé qiú zài shuǐ zhōng de qíng kuàng nǎ yí gè qiú de mì dù dà yú shuǐ",
+      "optionsPy": [
+        "qiú hé qiú",
+        "qiú",
+        "liǎng gè qiú dōu bú shì",
+        "qiú"
+      ],
+      "ms": "Rajah menunjukkan bola A dan bola B di dalam air. Bola manakah lebih tumpat daripada air?",
+      "en": "The diagram shows ball A and ball B in water. Which ball is denser than water?",
+      "optionsMs": [
+        "Bola A dan bola B",
+        "Bola A",
+        "Kedua-dua bola bukan",
+        "Bola B"
+      ],
+      "optionsEn": [
+        "Both balls",
+        "Ball A",
+        "Neither ball",
+        "Ball B"
+      ]
+    },
+    {
+      "q": "制作彩色高塔时，必须先注入含糖量最多的颜色水。为什么？",
+      "options": [
+        "糖会使颜色水变成固体",
+        "它的密度最小，会浮在最上层",
+        "它的密度最大，会留在最下层",
+        "它最轻，所以要先倒"
+      ],
+      "marks": 1,
+      "py": "zhì zuò cǎi sè gāo tǎ shí bì xū xiān zhù rù hán táng liàng zuì duō de yán sè shuǐ wèi shén me",
+      "optionsPy": [
+        "táng huì shǐ yán sè shuǐ biàn chéng gù tǐ",
+        "tā de mì dù zuì xiǎo huì fú zài zuì shàng céng",
+        "tā de mì dù zuì dà huì liú zài zuì xià céng",
+        "tā zuì qīng suǒ yǐ yào xiān dào"
+      ],
+      "ms": "Semasa membuat menara warna, air berwarna yang paling banyak gula mesti dituang dahulu. Mengapa?",
+      "en": "When making a rainbow tower, the coloured water with the most sugar must be poured in first. Why?",
+      "optionsMs": [
+        "Gula menjadikan air berwarna pepejal",
+        "Ketumpatannya paling kecil, jadi ia terapung di atas",
+        "Ketumpatannya paling besar, jadi ia kekal di lapisan paling bawah",
+        "Ia paling ringan, jadi perlu dituang dahulu"
+      ],
+      "optionsEn": [
+        "Sugar turns the coloured water solid",
+        "It is the least dense, so it floats on top",
+        "It is the densest, so it stays at the bottom",
+        "It is the lightest, so it goes in first"
+      ]
+    }
+  ],
+  "pinyin": true
+}

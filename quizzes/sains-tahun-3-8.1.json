@@ -1,0 +1,475 @@
+{
+  "id": "sains-tahun-3-8.1",
+  "title": "Sains Tahun 3 (8.1)",
+  "createdAt": "2026-12-15T07:23:30.000Z",
+  "questions": [
+    {
+      "q": "酸性物质使蓝色石蕊试纸变成什么颜色？",
+      "options": [
+        "黄色",
+        "蓝色",
+        "红色",
+        "绿色"
+      ],
+      "marks": 1,
+      "py": "suān xìng wù zhì shǐ lán sè shí ruǐ shì zhǐ biàn chéng shén me yán sè",
+      "optionsPy": [
+        "huáng sè",
+        "lán sè",
+        "hóng sè",
+        "lǜ sè"
+      ],
+      "ms": "Bahan berasid menukarkan kertas litmus biru kepada warna apa?",
+      "en": "What colour do acidic substances turn blue litmus paper?",
+      "optionsMs": [
+        "Kuning",
+        "Biru",
+        "Merah",
+        "Hijau"
+      ],
+      "optionsEn": [
+        "Yellow",
+        "Blue",
+        "Red",
+        "Green"
+      ]
+    },
+    {
+      "q": "碱性物质使红色石蕊试纸变成什么颜色？",
+      "options": [
+        "白色",
+        "红色",
+        "蓝色",
+        "紫色"
+      ],
+      "marks": 1,
+      "py": "jiǎn xìng wù zhì shǐ hóng sè shí ruǐ shì zhǐ biàn chéng shén me yán sè",
+      "optionsPy": [
+        "bái sè",
+        "hóng sè",
+        "lán sè",
+        "zǐ sè"
+      ],
+      "ms": "Bahan beralkali menukarkan kertas litmus merah kepada warna apa?",
+      "en": "What colour do alkaline substances turn red litmus paper?",
+      "optionsMs": [
+        "Putih",
+        "Merah",
+        "Biru",
+        "Ungu"
+      ],
+      "optionsEn": [
+        "White",
+        "Red",
+        "Blue",
+        "Purple"
+      ]
+    },
+    {
+      "q": "中性物质会使石蕊试纸怎样？",
+      "options": [
+        "两种石蕊试纸都不变色",
+        "蓝色石蕊试纸变红",
+        "红色石蕊试纸变蓝",
+        "两种石蕊试纸都变白"
+      ],
+      "marks": 1,
+      "py": "zhōng xìng wù zhì huì shǐ shí ruǐ shì zhǐ zěn yàng",
+      "optionsPy": [
+        "liǎng zhǒng shí ruǐ shì zhǐ dōu bú biàn sè",
+        "lán sè shí ruǐ shì zhǐ biàn hóng",
+        "hóng sè shí ruǐ shì zhǐ biàn lán",
+        "liǎng zhǒng shí ruǐ shì zhǐ dōu biàn bái"
+      ],
+      "ms": "Apakah kesan bahan neutral pada kertas litmus?",
+      "en": "What does a neutral substance do to litmus paper?",
+      "optionsMs": [
+        "Kedua-dua kertas litmus tidak berubah warna",
+        "Kertas litmus biru menjadi merah",
+        "Kertas litmus merah menjadi biru",
+        "Kedua-dua kertas litmus menjadi putih"
+      ],
+      "optionsEn": [
+        "Neither litmus paper changes colour",
+        "Blue litmus turns red",
+        "Red litmus turns blue",
+        "Both litmus papers turn white"
+      ]
+    },
+    {
+      "q": "下列哪一种是酸性物质？",
+      "options": [
+        "醋",
+        "盐水",
+        "肥皂水",
+        "蒸馏水"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng shì suān xìng wù zhì",
+      "optionsPy": [
+        "cù",
+        "yán shuǐ",
+        "féi zào shuǐ",
+        "zhēng liú shuǐ"
+      ],
+      "ms": "Antara berikut, yang manakah bahan berasid?",
+      "en": "Which of the following is an acidic substance?",
+      "optionsMs": [
+        "Cuka",
+        "Air garam",
+        "Air sabun",
+        "Air suling"
+      ],
+      "optionsEn": [
+        "Vinegar",
+        "Salt water",
+        "Soapy water",
+        "Distilled water"
+      ]
+    },
+    {
+      "q": "下列哪一种是碱性物质？",
+      "options": [
+        "糖水",
+        "牙膏",
+        "柠檬汁",
+        "蒸馏水"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng shì jiǎn xìng wù zhì",
+      "optionsPy": [
+        "táng shuǐ",
+        "yá gāo",
+        "níng méng zhī",
+        "zhēng liú shuǐ"
+      ],
+      "ms": "Antara berikut, yang manakah bahan beralkali?",
+      "en": "Which of the following is an alkaline substance?",
+      "optionsMs": [
+        "Air gula",
+        "Ubat gigi",
+        "Jus lemon",
+        "Air suling"
+      ],
+      "optionsEn": [
+        "Sugar water",
+        "Toothpaste",
+        "Lemon juice",
+        "Distilled water"
+      ]
+    },
+    {
+      "q": "酸性物质一般上带有什么味道？",
+      "options": [
+        "酸味",
+        "咸味",
+        "甜味",
+        "苦味"
+      ],
+      "marks": 1,
+      "py": "suān xìng wù zhì yì bān shàng dài yǒu shén me wèi dào",
+      "optionsPy": [
+        "suān wèi",
+        "xián wèi",
+        "tián wèi",
+        "kǔ wèi"
+      ],
+      "ms": "Bahan berasid biasanya mempunyai rasa apa?",
+      "en": "What do acidic substances usually taste like?",
+      "optionsMs": [
+        "Masam",
+        "Masin",
+        "Manis",
+        "Pahit"
+      ],
+      "optionsEn": [
+        "Sour",
+        "Salty",
+        "Sweet",
+        "Bitter"
+      ]
+    },
+    {
+      "q": "碱性物质摸起来有什么感觉？",
+      "options": [
+        "刺痛的",
+        "黏黏的",
+        "滑溜溜的",
+        "粗糙的"
+      ],
+      "marks": 1,
+      "py": "jiǎn xìng wù zhì mō qǐ lái yǒu shén me gǎn jué",
+      "optionsPy": [
+        "cì tòng de",
+        "nián nián de",
+        "huá liū liū de",
+        "cū cāo de"
+      ],
+      "ms": "Bagaimanakah rasa bahan beralkali apabila disentuh?",
+      "en": "How do alkaline substances feel when touched?",
+      "optionsMs": [
+        "Pedih",
+        "Melekit",
+        "Licin",
+        "Kasar"
+      ],
+      "optionsEn": [
+        "Stinging",
+        "Sticky",
+        "Slippery",
+        "Rough"
+      ]
+    },
+    {
+      "q": "测试物质时，我们应该用什么来夹取石蕊试纸？",
+      "options": [
+        "镊子",
+        "剪刀",
+        "手指",
+        "汤匙"
+      ],
+      "marks": 1,
+      "py": "cè shì wù zhì shí wǒ men yīng gāi yòng shén me lái jiā qǔ shí ruǐ shì zhǐ",
+      "optionsPy": [
+        "niè zi",
+        "jiǎn dāo",
+        "shǒu zhǐ",
+        "tāng chí"
+      ],
+      "ms": "Semasa menguji bahan, apakah yang patut digunakan untuk mengepit kertas litmus?",
+      "en": "When testing substances, what should we use to pick up litmus paper?",
+      "optionsMs": [
+        "Penyepit",
+        "Gunting",
+        "Jari",
+        "Sudu"
+      ],
+      "optionsEn": [
+        "Forceps",
+        "Scissors",
+        "Fingers",
+        "A spoon"
+      ]
+    },
+    {
+      "q": "表显示用石蕊试纸测试 P、Q 和 R 物质的结果。哪一种物质是碱性物质？",
+      "options": [
+        "Q",
+        "P",
+        "P 和 R",
+        "R"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-3/S11_Q9.png",
+      "py": "biǎo xiǎn shì yòng shí ruǐ shì zhǐ cè shì hé wù zhì de jié guǒ nǎ yì zhǒng wù zhì shì jiǎn xìng wù zhì",
+      "optionsPy": [
+        "",
+        "",
+        "hé",
+        ""
+      ],
+      "ms": "Jadual menunjukkan keputusan ujian kertas litmus bagi bahan P, Q dan R. Bahan manakah beralkali?",
+      "en": "The table shows litmus test results for substances P, Q and R. Which substance is alkaline?",
+      "optionsMs": [
+        "Q",
+        "P",
+        "P dan R",
+        "R"
+      ],
+      "optionsEn": [
+        "Q",
+        "P",
+        "P and R",
+        "R"
+      ]
+    },
+    {
+      "q": "根据表，P 物质可能是什么？",
+      "options": [
+        "糖水",
+        "盐水",
+        "小苏打溶液",
+        "酸柑汁"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-3/S11_Q9.png",
+      "py": "gēn jù biǎo wù zhì kě néng shì shén me",
+      "optionsPy": [
+        "táng shuǐ",
+        "yán shuǐ",
+        "xiǎo sū dǎ róng yè",
+        "suān gān zhī"
+      ],
+      "ms": "Berdasarkan jadual, bahan P mungkin apa?",
+      "en": "Based on the table, what could substance P be?",
+      "optionsMs": [
+        "Air gula",
+        "Air garam",
+        "Larutan soda penaik",
+        "Jus limau kasturi"
+      ],
+      "optionsEn": [
+        "Sugar water",
+        "Salt water",
+        "Baking soda solution",
+        "Calamansi juice"
+      ]
+    },
+    {
+      "q": "汽水是甜的，但用石蕊试纸测试后，发现它是酸性物质。这说明了什么？",
+      "options": [
+        "所有甜的物质都是中性的",
+        "石蕊试纸已经坏了，不能再用",
+        "汽水其实是一种碱性的物质",
+        "只靠味道来分辨物质是不准确的"
+      ],
+      "marks": 1,
+      "py": "qì shuǐ shì tián de dàn yòng shí ruǐ shì zhǐ cè shì hòu fā xiàn tā shì suān xìng wù zhì zhè shuō míng le shén me",
+      "optionsPy": [
+        "suǒ yǒu tián de wù zhì dōu shì zhōng xìng de",
+        "shí ruǐ shì zhǐ yǐ jīng huài le bù néng zài yòng",
+        "qì shuǐ qí shí shì yì zhǒng jiǎn xìng de wù zhì",
+        "zhǐ kào wèi dào lái fēn biàn wù zhì shì bù zhǔn què de"
+      ],
+      "ms": "Minuman bergas rasanya manis, tetapi ujian kertas litmus menunjukkan ia berasid. Apakah yang ditunjukkan?",
+      "en": "Soft drinks taste sweet, but a litmus test shows they are acidic. What does this show?",
+      "optionsMs": [
+        "Semua bahan manis adalah neutral",
+        "Kertas litmus sudah rosak dan tidak boleh digunakan",
+        "Minuman bergas sebenarnya bahan beralkali",
+        "Mengenal pasti bahan dengan rasa sahaja tidak tepat"
+      ],
+      "optionsEn": [
+        "All sweet substances are neutral",
+        "The litmus paper is broken and cannot be used",
+        "Soft drinks are actually alkaline",
+        "Identifying substances by taste alone is not accurate"
+      ]
+    },
+    {
+      "q": "碱性物质在生活中有什么用途？",
+      "options": [
+        "作为调味料",
+        "制作胃药",
+        "腌渍食品",
+        "清洗伤口"
+      ],
+      "marks": 1,
+      "py": "jiǎn xìng wù zhì zài shēng huó zhōng yǒu shén me yòng tú",
+      "optionsPy": [
+        "zuò wéi tiáo wèi liào",
+        "zhì zuò wèi yào",
+        "yān zì shí pǐn",
+        "qīng xǐ shāng kǒu"
+      ],
+      "ms": "Apakah kegunaan bahan beralkali dalam kehidupan?",
+      "en": "What are alkaline substances used for in daily life?",
+      "optionsMs": [
+        "Sebagai perasa",
+        "Membuat ubat gastrik",
+        "Menjeruk makanan",
+        "Mencuci luka"
+      ],
+      "optionsEn": [
+        "As seasoning",
+        "Making stomach medicine",
+        "Pickling food",
+        "Cleaning wounds"
+      ]
+    },
+    {
+      "q": "为什么刷牙要用牙膏？",
+      "options": [
+        "牙膏是酸性的，能使牙齿变白",
+        "牙膏是碱性的，能中和口腔里的酸",
+        "牙膏是中性的，没有任何作用",
+        "牙膏是甜的，能使口腔变甜"
+      ],
+      "marks": 1,
+      "py": "wèi shén me shuā yá yào yòng yá gāo",
+      "optionsPy": [
+        "yá gāo shì suān xìng de néng shǐ yá chǐ biàn bái",
+        "yá gāo shì jiǎn xìng de néng zhōng hé kǒu qiāng lǐ de suān",
+        "yá gāo shì zhōng xìng de méi yǒu rèn hé zuò yòng",
+        "yá gāo shì tián de néng shǐ kǒu qiāng biàn tián"
+      ],
+      "ms": "Mengapakah kita menggunakan ubat gigi semasa memberus gigi?",
+      "en": "Why do we use toothpaste to brush our teeth?",
+      "optionsMs": [
+        "Ubat gigi berasid dan memutihkan gigi",
+        "Ubat gigi beralkali dan dapat meneutralkan asid dalam mulut",
+        "Ubat gigi neutral dan tiada kesan",
+        "Ubat gigi manis dan memaniskan mulut"
+      ],
+      "optionsEn": [
+        "Toothpaste is acidic and whitens teeth",
+        "Toothpaste is alkaline and neutralises acid in the mouth",
+        "Toothpaste is neutral and does nothing",
+        "Toothpaste is sweet and sweetens the mouth"
+      ]
+    },
+    {
+      "q": "紫甘蓝菜汁可以用来做什么？",
+      "options": [
+        "增加水的密度，使物体浮起来",
+        "测试物质是酸性、碱性或中性",
+        "准确地测量液体的体积",
+        "把用过的石蕊试纸弄干"
+      ],
+      "marks": 1,
+      "py": "zǐ gān lán cài zhī kě yǐ yòng lái zuò shén me",
+      "optionsPy": [
+        "zēng jiā shuǐ de mì dù shǐ wù tǐ fú qǐ lái",
+        "cè shì wù zhì shì suān xìng jiǎn xìng huò zhōng xìng",
+        "zhǔn què de cè liáng yè tǐ de tǐ jī",
+        "bǎ yòng guò de shí ruǐ shì zhǐ nòng gān"
+      ],
+      "ms": "Jus kubis ungu boleh digunakan untuk apa?",
+      "en": "What can red cabbage juice be used for?",
+      "optionsMs": [
+        "Menambah ketumpatan air supaya objek terapung",
+        "Menguji sama ada bahan berasid, beralkali atau neutral",
+        "Mengukur isi padu cecair dengan tepat",
+        "Mengeringkan kertas litmus yang sudah digunakan"
+      ],
+      "optionsEn": [
+        "Increasing water density so objects float",
+        "Testing whether a substance is acidic, alkaline or neutral",
+        "Measuring the volume of a liquid accurately",
+        "Drying used litmus paper"
+      ]
+    },
+    {
+      "q": "欣仪用石蕊试纸测试小苏打粉，发现石蕊试纸的颜色没有变化。为什么？",
+      "options": [
+        "小苏打粉是酸性物质",
+        "她用了红色和蓝色两种试纸",
+        "石蕊试纸不能测试干燥的物质",
+        "小苏打粉是中性物质"
+      ],
+      "marks": 1,
+      "py": "xīn yí yòng shí ruǐ shì zhǐ cè shì xiǎo sū dǎ fěn fā xiàn shí ruǐ shì zhǐ de yán sè méi yǒu biàn huà wèi shén me",
+      "optionsPy": [
+        "xiǎo sū dǎ fěn shì suān xìng wù zhì",
+        "tā yòng le hóng sè hé lán sè liǎng zhǒng shì zhǐ",
+        "shí ruǐ shì zhǐ bù néng cè shì gān zào de wù zhì",
+        "xiǎo sū dǎ fěn shì zhōng xìng wù zhì"
+      ],
+      "ms": "Xinyi menguji serbuk soda penaik dengan kertas litmus. Warna kertas litmus tidak berubah. Mengapa?",
+      "en": "Xinyi tested baking soda powder with litmus paper and the colour did not change. Why?",
+      "optionsMs": [
+        "Serbuk soda penaik ialah bahan berasid",
+        "Dia menggunakan kedua-dua kertas litmus merah dan biru",
+        "Kertas litmus tidak boleh menguji bahan kering",
+        "Serbuk soda penaik ialah bahan neutral"
+      ],
+      "optionsEn": [
+        "Baking soda is an acidic substance",
+        "She used both red and blue paper",
+        "Litmus paper cannot test dry substances",
+        "Baking soda is a neutral substance"
+      ]
+    }
+  ],
+  "pinyin": true
+}

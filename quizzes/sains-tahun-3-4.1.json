@@ -1,0 +1,477 @@
+{
+  "id": "sains-tahun-3-4.1",
+  "title": "Sains Tahun 3 (4.1)",
+  "createdAt": "2026-12-15T07:23:26.000Z",
+  "questions": [
+    {
+      "q": "只吃植物的动物称为什么？",
+      "options": [
+        "草食动物",
+        "野生动物",
+        "肉食动物",
+        "杂食动物"
+      ],
+      "marks": 1,
+      "py": "zhǐ chī zhí wù de dòng wù chēng wéi shén me",
+      "optionsPy": [
+        "cǎo shí dòng wù",
+        "yě shēng dòng wù",
+        "ròu shí dòng wù",
+        "zá shí dòng wù"
+      ],
+      "ms": "Haiwan yang makan tumbuhan sahaja dipanggil apa?",
+      "en": "What are animals that eat only plants called?",
+      "optionsMs": [
+        "Herbivor",
+        "Haiwan liar",
+        "Karnivor",
+        "Omnivor"
+      ],
+      "optionsEn": [
+        "Herbivores",
+        "Wild animals",
+        "Carnivores",
+        "Omnivores"
+      ]
+    },
+    {
+      "q": "以其他动物为食的动物称为什么？",
+      "options": [
+        "草食动物",
+        "肉食动物",
+        "杂食动物",
+        "稀有动物"
+      ],
+      "marks": 1,
+      "py": "yǐ qí tā dòng wù wéi shí de dòng wù chēng wéi shén me",
+      "optionsPy": [
+        "cǎo shí dòng wù",
+        "ròu shí dòng wù",
+        "zá shí dòng wù",
+        "xī yǒu dòng wù"
+      ],
+      "ms": "Haiwan yang makan haiwan lain dipanggil apa?",
+      "en": "What are animals that eat other animals called?",
+      "optionsMs": [
+        "Herbivor",
+        "Karnivor",
+        "Omnivor",
+        "Haiwan jarang ditemui"
+      ],
+      "optionsEn": [
+        "Herbivores",
+        "Carnivores",
+        "Omnivores",
+        "Rare animals"
+      ]
+    },
+    {
+      "q": "下列哪一种动物是杂食动物？",
+      "options": [
+        "老虎",
+        "长颈鹿",
+        "斑马",
+        "棕熊"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng dòng wù shì zá shí dòng wù",
+      "optionsPy": [
+        "lǎo hǔ",
+        "cháng jǐng lù",
+        "bān mǎ",
+        "zōng xióng"
+      ],
+      "ms": "Antara berikut, haiwan manakah omnivor?",
+      "en": "Which of the following animals is an omnivore?",
+      "optionsMs": [
+        "Harimau",
+        "Zirafah",
+        "Kuda belang",
+        "Beruang coklat"
+      ],
+      "optionsEn": [
+        "Tiger",
+        "Giraffe",
+        "Zebra",
+        "Brown bear"
+      ]
+    },
+    {
+      "q": "下列哪一种动物是草食动物？",
+      "options": [
+        "狼",
+        "大象",
+        "鳄鱼",
+        "老虎"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng dòng wù shì cǎo shí dòng wù",
+      "optionsPy": [
+        "láng",
+        "dà xiàng",
+        "è yú",
+        "lǎo hǔ"
+      ],
+      "ms": "Antara berikut, haiwan manakah herbivor?",
+      "en": "Which of the following animals is a herbivore?",
+      "optionsMs": [
+        "Serigala",
+        "Gajah",
+        "Buaya",
+        "Harimau"
+      ],
+      "optionsEn": [
+        "Wolf",
+        "Elephant",
+        "Crocodile",
+        "Tiger"
+      ]
+    },
+    {
+      "q": "肉食动物的犬齿用来做什么？",
+      "options": [
+        "杀死和撕裂猎物",
+        "磨碎植物的茎",
+        "切断植物的叶子",
+        "磨碎猎物的骨头"
+      ],
+      "marks": 1,
+      "py": "ròu shí dòng wù de quǎn chǐ yòng lái zuò shén me",
+      "optionsPy": [
+        "shā sǐ hé sī liè liè wù",
+        "mó suì zhí wù de jīng",
+        "qiē duàn zhí wù de yè zi",
+        "mó suì liè wù de gǔ tou"
+      ],
+      "ms": "Gigi taring karnivor digunakan untuk apa?",
+      "en": "What do carnivores use their canine teeth for?",
+      "optionsMs": [
+        "Membunuh dan mengoyak mangsa",
+        "Mengisar batang tumbuhan",
+        "Memotong daun tumbuhan",
+        "Mengisar tulang mangsa"
+      ],
+      "optionsEn": [
+        "Killing and tearing prey",
+        "Grinding plant stems",
+        "Cutting plant leaves",
+        "Grinding the prey's bones"
+      ]
+    },
+    {
+      "q": "草食动物的哪两种牙齿比较发达？",
+      "options": [
+        "门齿和臼齿",
+        "门齿和犬齿",
+        "只有犬齿",
+        "犬齿和臼齿"
+      ],
+      "marks": 1,
+      "py": "cǎo shí dòng wù de nǎ liǎng zhǒng yá chǐ bǐ jiào fā dá",
+      "optionsPy": [
+        "mén chǐ hé jiù chǐ",
+        "mén chǐ hé quǎn chǐ",
+        "zhǐ yǒu quǎn chǐ",
+        "quǎn chǐ hé jiù chǐ"
+      ],
+      "ms": "Dua jenis gigi herbivor yang manakah lebih berkembang?",
+      "en": "Which two types of teeth are better developed in herbivores?",
+      "optionsMs": [
+        "Gigi kacip dan gigi geraham",
+        "Gigi kacip dan gigi taring",
+        "Gigi taring sahaja",
+        "Gigi taring dan gigi geraham"
+      ],
+      "optionsEn": [
+        "Incisors and molars",
+        "Incisors and canines",
+        "Canines only",
+        "Canines and molars"
+      ]
+    },
+    {
+      "q": "草食动物用臼齿来做什么？",
+      "options": [
+        "咬住猎物",
+        "撕裂肉",
+        "杀死猎物",
+        "磨碎植物"
+      ],
+      "marks": 1,
+      "py": "cǎo shí dòng wù yòng jiù chǐ lái zuò shén me",
+      "optionsPy": [
+        "yǎo zhù liè wù",
+        "sī liè ròu",
+        "shā sǐ liè wù",
+        "mó suì zhí wù"
+      ],
+      "ms": "Herbivor menggunakan gigi geraham untuk apa?",
+      "en": "What do herbivores use their molars for?",
+      "optionsMs": [
+        "Menggigit mangsa supaya tidak terlepas",
+        "Mengoyak daging",
+        "Membunuh mangsa",
+        "Mengisar tumbuhan"
+      ],
+      "optionsEn": [
+        "Holding prey",
+        "Tearing meat",
+        "Killing prey",
+        "Grinding plants"
+      ]
+    },
+    {
+      "q": "树袋熊以什么为食？",
+      "options": [
+        "小鱼",
+        "竹子",
+        "桉树叶",
+        "昆虫"
+      ],
+      "marks": 1,
+      "py": "shù dài xióng yǐ shén me wéi shí",
+      "optionsPy": [
+        "xiǎo yú",
+        "zhú zi",
+        "ān shù yè",
+        "kūn chóng"
+      ],
+      "ms": "Apakah makanan koala?",
+      "en": "What does the koala eat?",
+      "optionsMs": [
+        "Ikan kecil",
+        "Buluh",
+        "Daun eukaliptus",
+        "Serangga"
+      ],
+      "optionsEn": [
+        "Small fish",
+        "Bamboo",
+        "Eucalyptus leaves",
+        "Insects"
+      ]
+    },
+    {
+      "q": "表显示三种动物所吃的食物。哪一种动物是杂食动物？",
+      "options": [
+        "P",
+        "Q",
+        "R",
+        "P 和 Q"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-3/S7_Q9.png",
+      "py": "biǎo xiǎn shì sān zhǒng dòng wù suǒ chī de shí wù nǎ yì zhǒng dòng wù shì zá shí dòng wù",
+      "optionsPy": [
+        "",
+        "",
+        "",
+        "hé"
+      ],
+      "ms": "Jadual menunjukkan makanan tiga jenis haiwan. Haiwan manakah omnivor?",
+      "en": "The table shows the food of three animals. Which animal is an omnivore?",
+      "optionsMs": [
+        "P",
+        "Q",
+        "R",
+        "P dan Q"
+      ],
+      "optionsEn": [
+        "P",
+        "Q",
+        "R",
+        "P and Q"
+      ]
+    },
+    {
+      "q": "根据表，Q 动物可能是什么动物？",
+      "options": [
+        "斑马",
+        "狮子",
+        "松鼠",
+        "兔子"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-3/S7_Q9.png",
+      "py": "gēn jù biǎo dòng wù kě néng shì shén me dòng wù",
+      "optionsPy": [
+        "bān mǎ",
+        "shī zi",
+        "sōng shǔ",
+        "tù zi"
+      ],
+      "ms": "Berdasarkan jadual, haiwan Q mungkin haiwan apa?",
+      "en": "Based on the table, what could animal Q be?",
+      "optionsMs": [
+        "Kuda belang",
+        "Singa",
+        "Tupai",
+        "Arnab"
+      ],
+      "optionsEn": [
+        "Zebra",
+        "Lion",
+        "Squirrel",
+        "Rabbit"
+      ]
+    },
+    {
+      "q": "表显示 P 动物和 Q 动物的牙齿。P 动物最可能是什么动物？",
+      "options": [
+        "狼",
+        "老虎",
+        "马",
+        "豹"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-3/S7_Q11.png",
+      "py": "biǎo xiǎn shì dòng wù hé dòng wù de yá chǐ dòng wù zuì kě néng shì shén me dòng wù",
+      "optionsPy": [
+        "láng",
+        "lǎo hǔ",
+        "mǎ",
+        "bào"
+      ],
+      "ms": "Jadual menunjukkan gigi haiwan P dan Q. Haiwan P paling mungkin haiwan apa?",
+      "en": "The table shows the teeth of animals P and Q. What is animal P most likely to be?",
+      "optionsMs": [
+        "Serigala",
+        "Harimau",
+        "Kuda",
+        "Harimau bintang"
+      ],
+      "optionsEn": [
+        "Wolf",
+        "Tiger",
+        "Horse",
+        "Leopard"
+      ]
+    },
+    {
+      "q": "根据表，Q 动物用哪一种牙齿来杀死猎物？",
+      "options": [
+        "犬齿",
+        "臼齿",
+        "门齿和臼齿",
+        "门齿"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-3/S7_Q11.png",
+      "py": "gēn jù biǎo dòng wù yòng nǎ yì zhǒng yá chǐ lái shā sǐ liè wù",
+      "optionsPy": [
+        "quǎn chǐ",
+        "jiù chǐ",
+        "mén chǐ hé jiù chǐ",
+        "mén chǐ"
+      ],
+      "ms": "Berdasarkan jadual, haiwan Q menggunakan gigi apa untuk membunuh mangsa?",
+      "en": "Based on the table, which teeth does animal Q use to kill its prey?",
+      "optionsMs": [
+        "Gigi taring",
+        "Gigi geraham",
+        "Gigi kacip dan geraham",
+        "Gigi kacip"
+      ],
+      "optionsEn": [
+        "Canines",
+        "Molars",
+        "Incisors and molars",
+        "Incisors"
+      ]
+    },
+    {
+      "q": "猫的牙齿结构属于肉食动物，但家里饲养的猫会吃主人准备的任何食物。为什么？",
+      "options": [
+        "因为猫没有犬齿",
+        "因为猫的牙齿掉了",
+        "因为猫只吃植物",
+        "为了适应环境"
+      ],
+      "marks": 1,
+      "py": "māo de yá chǐ jié gòu shǔ yú ròu shí dòng wù dàn jiā lǐ sì yǎng de māo huì chī zhǔ rén zhǔn bèi de rèn hé shí wù wèi shén me",
+      "optionsPy": [
+        "yīn wèi māo méi yǒu quǎn chǐ",
+        "yīn wèi māo de yá chǐ diào le",
+        "yīn wèi māo zhǐ chī zhí wù",
+        "wèi le shì yìng huán jìng"
+      ],
+      "ms": "Struktur gigi kucing ialah struktur gigi karnivor, tetapi kucing peliharaan makan apa sahaja makanan yang disediakan tuannya. Mengapa?",
+      "en": "Cats have the teeth of a carnivore, but pet cats eat any food their owners give them. Why?",
+      "optionsMs": [
+        "Kerana kucing tiada gigi taring",
+        "Kerana gigi kucing sudah tercabut",
+        "Kerana kucing makan tumbuhan sahaja",
+        "Untuk menyesuaikan diri dengan persekitaran"
+      ],
+      "optionsEn": [
+        "Because cats have no canines",
+        "Because the cat's teeth fell out",
+        "Because cats eat only plants",
+        "To adapt to their environment"
+      ]
+    },
+    {
+      "q": "北极熊的进食习性为什么从杂食改变成肉食？",
+      "options": [
+        "北极熊没有臼齿",
+        "北极地区有很多果实",
+        "北极地区的植物难以生长",
+        "北极熊不喜欢吃植物"
+      ],
+      "marks": 1,
+      "py": "běi jí xióng de jìn shí xí xìng wèi shén me cóng zá shí gǎi biàn chéng ròu shí",
+      "optionsPy": [
+        "běi jí xióng méi yǒu jiù chǐ",
+        "běi jí dì qū yǒu hěn duō guǒ shí",
+        "běi jí dì qū de zhí wù nán yǐ shēng zhǎng",
+        "běi jí xióng bù xǐ huān chī zhí wù"
+      ],
+      "ms": "Mengapakah tabiat makan beruang kutub berubah daripada omnivor kepada karnivor?",
+      "en": "Why did the polar bear's eating habit change from omnivore to carnivore?",
+      "optionsMs": [
+        "Beruang kutub tiada gigi geraham",
+        "Kawasan Kutub Utara ada banyak buah",
+        "Tumbuhan sukar tumbuh di kawasan Kutub Utara",
+        "Beruang kutub tidak suka makan tumbuhan"
+      ],
+      "optionsEn": [
+        "Polar bears have no molars",
+        "There is a lot of fruit in the Arctic",
+        "Plants hardly grow in the Arctic",
+        "Polar bears do not like plants"
+      ]
+    },
+    {
+      "q": "如果狮子只有草食动物的牙齿结构，会发生什么情况？",
+      "options": [
+        "狮子的身体会变得更强壮",
+        "狮子难以撕裂猎物的肉",
+        "狮子能更快地捕到猎物",
+        "狮子会长出更长的犬齿"
+      ],
+      "marks": 1,
+      "py": "rú guǒ shī zi zhǐ yǒu cǎo shí dòng wù de yá chǐ jié gòu huì fā shēng shén me qíng kuàng",
+      "optionsPy": [
+        "shī zi de shēn tǐ huì biàn de gèng qiáng zhuàng",
+        "shī zi nán yǐ sī liè liè wù de ròu",
+        "shī zi néng gèng kuài de bǔ dào liè wù",
+        "shī zi huì zhǎng chū gèng cháng de quǎn chǐ"
+      ],
+      "ms": "Jika singa hanya mempunyai struktur gigi herbivor, apakah yang akan berlaku?",
+      "en": "If a lion had only the teeth of a herbivore, what would happen?",
+      "optionsMs": [
+        "Badan singa akan menjadi lebih kuat",
+        "Singa sukar mengoyak daging mangsa",
+        "Singa dapat menangkap mangsa dengan lebih cepat",
+        "Singa akan menumbuhkan gigi taring yang lebih panjang"
+      ],
+      "optionsEn": [
+        "The lion's body would become stronger",
+        "The lion would find it hard to tear meat",
+        "The lion would catch prey faster",
+        "The lion would grow longer canines"
+      ]
+    }
+  ],
+  "pinyin": true
+}

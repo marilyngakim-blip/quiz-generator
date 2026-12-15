@@ -42,8 +42,8 @@
     .opts.five { grid-template-columns: repeat(5, 1fr); }
     .opts li { display: flex; gap: 6px; }
     .opts b { min-width: 1.4em; }
-    .zh ruby { ruby-position: over; } .zh rt { font-size: .6em; }
-    .q .text .zh, .opts .zh { line-height: 2.1; }
+    .zh ruby { display: inline-flex; flex-direction: column-reverse; align-items: center; vertical-align: bottom; margin: 0 .06em 2px; line-height: 1.15; }
+    .zh rt { display: block; font-size: .6em; line-height: 1.2; white-space: nowrap; }
     .tr { display: block; font-size: .85em; color: #333; }
     .sheet { break-before: page; page-break-before: always; }
     .sheet h2 { font-size: 14pt; margin: 0 0 4px; }
@@ -73,6 +73,6 @@
     <label><input type="checkbox" id="withSheet" checked> Sertakan kertas jawapan</label>
   </div>
   <main class="paper" id="paper"><p class="err">Memuatkan soalan…</p></main>
-  <script src="assets/print.js?v=20261215"></script>
+  <script src="assets/print.js?v=20261215b"></script>
 </body>
 </html>

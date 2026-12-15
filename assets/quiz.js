@@ -29,7 +29,7 @@
     for (const ch of String(text)) {
       if (HAN.test(ch) && k < toks.length) {
         if (buf) { span.append(buf); buf = ''; }
-        span.append(el('ruby', {}, ch, el('rt', { text: toks[k++] })));
+        span.append(el('span', { class: 'rb' }, el('span', { class: 'py', text: toks[k++] }), el('span', { class: 'hz', text: ch })));
       } else buf += ch;
     }
     if (buf) span.append(buf);

@@ -23,8 +23,8 @@
     for (const ch of String(text)) {
       if (HAN.test(ch) && k < toks.length) {
         if (buf) { n.append(buf); buf = ''; }
-        const r = document.createElement('ruby');
-        r.append(ch, el('rt', null, toks[k++]));
+        const r = el('span', 'rb');
+        r.append(el('span', 'py', toks[k++]), el('span', 'hz', ch));
         n.append(r);
       } else buf += ch;
     }

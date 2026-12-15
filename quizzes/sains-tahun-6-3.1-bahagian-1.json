@@ -1,6 +1,7 @@
 {
   "id": "sains-tahun-6-3.1-bahagian-1",
   "title": "Sains Tahun 6 (3.1 Bahagian 1)",
+  "pinyin": true,
   "createdAt": "2026-11-24T01:23:11.029Z",
   "questions": [
     {
@@ -11,7 +12,28 @@
         "植物",
         "微生物"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tǐ jī wēi xiǎo jué dà bù fèn wú fǎ yòng ròu yǎn kàn jiàn ér xū jiè zhù xiǎn wēi jìng cái néng guān chá dào de shēng wù chēng wéi shén me",
+      "optionsPy": [
+        "yuán shēng dòng wù",
+        "jì shēng chóng",
+        "zhí wù",
+        "wēi shēng wù"
+      ],
+      "ms": "Benda hidup yang sangat kecil, kebanyakannya tidak dapat dilihat dengan mata kasar dan perlu diperhatikan dengan mikroskop dipanggil apa?",
+      "en": "Living things that are very small, mostly invisible to the naked eye and must be seen with a microscope, are called what?",
+      "optionsMs": [
+        "Protozoa",
+        "Parasit",
+        "Tumbuhan",
+        "Mikroorganisma"
+      ],
+      "optionsEn": [
+        "Protozoa",
+        "Parasites",
+        "Plants",
+        "Microorganisms"
+      ]
     },
     {
       "q": "下列哪一个是细菌？",
@@ -21,7 +43,28 @@
         "酵母菌",
         "草履虫"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ yí gè shì xì jūn",
+      "optionsPy": [
+        "shuǐ mián",
+        "rǔ suān gǎn jūn",
+        "jiào mǔ jūn",
+        "cǎo lǚ chóng"
+      ],
+      "ms": "Antara berikut, yang manakah bakteria?",
+      "en": "Which of the following is a bacterium?",
+      "optionsMs": [
+        "Spirogyra",
+        "Lactobacillus",
+        "Yis",
+        "Paramecium"
+      ],
+      "optionsEn": [
+        "Spirogyra",
+        "Lactobacillus",
+        "Yeast",
+        "Paramecium"
+      ]
     },
     {
       "q": "酵母菌、毛霉菌和烟曲霉属于哪一种微生物？",
@@ -31,7 +74,28 @@
         "真菌",
         "藻类"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jiào mǔ jūn máo méi jūn hé yān qū méi shǔ yú nǎ yì zhǒng wēi shēng wù",
+      "optionsPy": [
+        "xì jūn",
+        "bìng dú",
+        "zhēn jūn",
+        "zǎo lèi"
+      ],
+      "ms": "Yis, Mucor dan Aspergillus fumigatus tergolong dalam jenis mikroorganisma yang manakah?",
+      "en": "Yeast, Mucor and Aspergillus fumigatus belong to which type of microorganism?",
+      "optionsMs": [
+        "Bakteria",
+        "Virus",
+        "Kulat",
+        "Alga"
+      ],
+      "optionsEn": [
+        "Bacteria",
+        "Viruses",
+        "Fungi",
+        "Algae"
+      ]
     },
     {
       "q": "体积最小、必须寄生在其他生物的细胞内复制繁殖的微生物是什么？",
@@ -41,7 +105,28 @@
         "原生动物",
         "真菌"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tǐ jī zuì xiǎo bì xū jì shēng zài qí tā shēng wù de xì bāo nèi fù zhì fán zhí de wēi shēng wù shì shén me",
+      "optionsPy": [
+        "xì jūn",
+        "bìng dú",
+        "yuán shēng dòng wù",
+        "zhēn jūn"
+      ],
+      "ms": "Mikroorganisma yang paling kecil dan mesti hidup dalam sel benda hidup lain untuk membiak ialah apa?",
+      "en": "What is the smallest microorganism that must live inside the cells of other living things to reproduce?",
+      "optionsMs": [
+        "Bakteria",
+        "Virus",
+        "Protozoa",
+        "Kulat"
+      ],
+      "optionsEn": [
+        "Bacteria",
+        "Virus",
+        "Protozoa",
+        "Fungi"
+      ]
     },
     {
       "q": "眼虫、变形虫和草履虫属于哪一种微生物？",
@@ -51,7 +136,28 @@
         "真菌",
         "藻类"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǎn chóng biàn xíng chóng hé cǎo lǚ chóng shǔ yú nǎ yì zhǒng wēi shēng wù",
+      "optionsPy": [
+        "yuán shēng dòng wù",
+        "bìng dú",
+        "zhēn jūn",
+        "zǎo lèi"
+      ],
+      "ms": "Euglena, Amoeba dan Paramecium tergolong dalam jenis mikroorganisma yang manakah?",
+      "en": "Euglena, Amoeba and Paramecium belong to which type of microorganism?",
+      "optionsMs": [
+        "Protozoa",
+        "Virus",
+        "Kulat",
+        "Alga"
+      ],
+      "optionsEn": [
+        "Protozoa",
+        "Viruses",
+        "Fungi",
+        "Algae"
+      ]
     },
     {
       "q": "哪一种微生物能进行光合作用？",
@@ -61,7 +167,28 @@
         "真菌",
         "藻类"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ yì zhǒng wēi shēng wù néng jìn xíng guāng hé zuò yòng",
+      "optionsPy": [
+        "xì jūn",
+        "bìng dú",
+        "zhēn jūn",
+        "zǎo lèi"
+      ],
+      "ms": "Mikroorganisma yang manakah boleh menjalankan fotosintesis?",
+      "en": "Which microorganism can carry out photosynthesis?",
+      "optionsMs": [
+        "Bakteria",
+        "Virus",
+        "Kulat",
+        "Alga"
+      ],
+      "optionsEn": [
+        "Bacteria",
+        "Viruses",
+        "Fungi",
+        "Algae"
+      ]
     },
     {
       "q": "地球上数量最多的生物是什么？",
@@ -71,7 +198,28 @@
         "原生动物",
         "细菌"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dì qiú shàng shù liàng zuì duō de shēng wù shì shén me",
+      "optionsPy": [
+        "zǎo lèi",
+        "bìng dú",
+        "yuán shēng dòng wù",
+        "xì jūn"
+      ],
+      "ms": "Apakah benda hidup yang paling banyak bilangannya di Bumi?",
+      "en": "What are the most numerous living things on Earth?",
+      "optionsMs": [
+        "Alga",
+        "Virus",
+        "Protozoa",
+        "Bakteria"
+      ],
+      "optionsEn": [
+        "Algae",
+        "Viruses",
+        "Protozoa",
+        "Bacteria"
+      ]
     },
     {
       "q": "世界上首位发现微生物的人是谁？",
@@ -81,7 +229,28 @@
         "安东尼·列文虎克",
         "达尔文"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shì jiè shàng shǒu wèi fā xiàn wēi shēng wù de rén shì shuí",
+      "optionsPy": [
+        "niú dùn",
+        "ài dí shēng",
+        "ān dōng ní liè wén hǔ kè",
+        "dá ěr wén"
+      ],
+      "ms": "Siapakah orang pertama di dunia yang menemui mikroorganisma?",
+      "en": "Who was the first person in the world to discover microorganisms?",
+      "optionsMs": [
+        "Newton",
+        "Edison",
+        "Antonie van Leeuwenhoek",
+        "Darwin"
+      ],
+      "optionsEn": [
+        "Newton",
+        "Edison",
+        "Antonie van Leeuwenhoek",
+        "Darwin"
+      ]
     },
     {
       "q": "根据表，P 是什么？",
@@ -92,7 +261,28 @@
         "水绵"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-3/S4_Q9.png"
+      "image": "img/sains-tahun-6-bab-3/S4_Q9.png",
+      "py": "gēn jù biǎo shì shén me",
+      "optionsPy": [
+        "cǎo lǚ chóng",
+        "huò luàn hú jūn",
+        "máo méi jūn",
+        "shuǐ mián"
+      ],
+      "ms": "Berdasarkan jadual, apakah P?",
+      "en": "Based on the table, what is P?",
+      "optionsMs": [
+        "Paramecium",
+        "Vibrio cholerae",
+        "Mucor",
+        "Spirogyra"
+      ],
+      "optionsEn": [
+        "Paramecium",
+        "Vibrio cholerae",
+        "Mucor",
+        "Spirogyra"
+      ]
     },
     {
       "q": "根据表，Q 是哪一种微生物？",
@@ -103,7 +293,28 @@
         "病毒"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-3/S4_Q9.png"
+      "image": "img/sains-tahun-6-bab-3/S4_Q9.png",
+      "py": "gēn jù biǎo shì nǎ yì zhǒng wēi shēng wù",
+      "optionsPy": [
+        "zǎo lèi",
+        "xì jūn",
+        "zhēn jūn",
+        "bìng dú"
+      ],
+      "ms": "Berdasarkan jadual, Q ialah mikroorganisma jenis apa?",
+      "en": "Based on the table, what type of microorganism is Q?",
+      "optionsMs": [
+        "Alga",
+        "Bakteria",
+        "Kulat",
+        "Virus"
+      ],
+      "optionsEn": [
+        "Algae",
+        "Bacteria",
+        "Fungi",
+        "Virus"
+      ]
     },
     {
       "q": "根据表，T 是哪一种微生物？",
@@ -114,7 +325,28 @@
         "藻类"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-3/S4_Q9.png"
+      "image": "img/sains-tahun-6-bab-3/S4_Q9.png",
+      "py": "gēn jù biǎo shì nǎ yì zhǒng wēi shēng wù",
+      "optionsPy": [
+        "yuán shēng dòng wù",
+        "bìng dú",
+        "xì jūn",
+        "zǎo lèi"
+      ],
+      "ms": "Berdasarkan jadual, T ialah mikroorganisma jenis apa?",
+      "en": "Based on the table, what type of microorganism is T?",
+      "optionsMs": [
+        "Protozoa",
+        "Virus",
+        "Bakteria",
+        "Alga"
+      ],
+      "optionsEn": [
+        "Protozoa",
+        "Virus",
+        "Bacteria",
+        "Algae"
+      ]
     },
     {
       "q": "面团加入干酵母菌后，30 分钟内膨胀了。合理的推断是什么？",
@@ -124,7 +356,28 @@
         "白糖融化后使面团变大",
         "面团吸收了空气中的水分"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "miàn tuán jiā rù gān jiào mǔ jūn hòu fēn zhōng nèi péng zhàng le hé lǐ de tuī duàn shì shén me",
+      "optionsPy": [
+        "jiào mǔ jūn hū xī shí shì fàng èr yǎng huà tàn shǐ miàn tuán péng zhàng",
+        "wēn shuǐ shǐ miàn fěn biàn chéng yè tǐ",
+        "bái táng róng huà hòu shǐ miàn tuán biàn dà",
+        "miàn tuán xī shōu le kōng qì zhōng de shuǐ fèn"
+      ],
+      "ms": "Selepas yis kering dimasukkan ke dalam doh, doh itu mengembang dalam masa 30 minit. Apakah inferens yang munasabah?",
+      "en": "After dry yeast was added to the dough, the dough rose within 30 minutes. What is a reasonable inference?",
+      "optionsMs": [
+        "Yis membebaskan karbon dioksida semasa respirasi, lalu doh mengembang",
+        "Air suam menjadikan tepung cecair",
+        "Gula yang larut menjadikan doh lebih besar",
+        "Doh menyerap wap air dari udara"
+      ],
+      "optionsEn": [
+        "Yeast gives off carbon dioxide when it respires, so the dough rises",
+        "Warm water turns the flour into liquid",
+        "Melted sugar makes the dough bigger",
+        "The dough absorbs water vapour from the air"
+      ]
     },
     {
       "q": "草履虫依靠什么在水中移动？",
@@ -134,7 +387,28 @@
         "尾巴的摆动",
         "翅膀"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "cǎo lǚ chóng yī kào shén me zài shuǐ zhōng yí dòng",
+      "optionsPy": [
+        "cháng cháng de jiǎo",
+        "shēn shàng xiān máo de bǎi dòng",
+        "wěi ba de bǎi dòng",
+        "chì bǎng"
+      ],
+      "ms": "Paramecium bergerak dalam air dengan menggunakan apa?",
+      "en": "What does Paramecium use to move in water?",
+      "optionsMs": [
+        "Kaki yang panjang",
+        "Gerakan silia pada badannya",
+        "Gerakan ekor",
+        "Sayap"
+      ],
+      "optionsEn": [
+        "Long legs",
+        "The beating of cilia on its body",
+        "The swinging of a tail",
+        "Wings"
+      ]
     },
     {
       "q": "面包上出现越来越多的霉斑。这显示微生物会进行哪一种生命过程？",
@@ -144,7 +418,28 @@
         "生长和繁殖",
         "排泄"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "miàn bāo shàng chū xiàn yuè lái yuè duō de méi bān zhè xiǎn shì wēi shēng wù huì jìn xíng nǎ yì zhǒng shēng mìng guò chéng",
+      "optionsPy": [
+        "yí dòng",
+        "hū xī",
+        "shēng zhǎng hé fán zhí",
+        "pái xiè"
+      ],
+      "ms": "Semakin banyak tompok kulat muncul pada roti. Ini menunjukkan mikroorganisma menjalankan proses hidup yang manakah?",
+      "en": "More and more mould spots appear on the bread. This shows microorganisms carry out which life process?",
+      "optionsMs": [
+        "Bergerak",
+        "Bernafas",
+        "Tumbuh dan membiak",
+        "Perkumuhan"
+      ],
+      "optionsEn": [
+        "Moving",
+        "Breathing",
+        "Growing and reproducing",
+        "Excretion"
+      ]
     },
     {
       "q": "下列哪一项不是微生物生长与繁殖的条件？",
@@ -154,7 +449,28 @@
         "适当的温度",
         "水"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng bú shì wēi shēng wù shēng zhǎng yǔ fán zhí de tiáo jiàn",
+      "optionsPy": [
+        "qiáng liè de yáng guāng",
+        "yǎng fèn",
+        "shì dàng de wēn dù",
+        "shuǐ"
+      ],
+      "ms": "Antara berikut, yang manakah bukan syarat untuk mikroorganisma tumbuh dan membiak?",
+      "en": "Which of the following is not a condition for microorganisms to grow and reproduce?",
+      "optionsMs": [
+        "Cahaya matahari yang terik",
+        "Nutrien",
+        "Suhu yang sesuai",
+        "Air"
+      ],
+      "optionsEn": [
+        "Strong sunlight",
+        "Nutrients",
+        "A suitable temperature",
+        "Water"
+      ]
     },
     {
       "q": "把湿面包和干面包放在同一个阴暗的橱里一星期。哪一个比较容易发霉？为什么？",
@@ -164,7 +480,28 @@
         "湿面包，因为微生物需要水",
         "两个都一样，因为放在同一个地方"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ shī miàn bāo hé gān miàn bāo fàng zài tóng yí gè yīn àn de chú lǐ yì xīng qī nǎ yí gè bǐ jiào róng yì fā méi wèi shén me",
+      "optionsPy": [
+        "gān miàn bāo yīn wèi tā bǐ jiào yìng",
+        "gān miàn bāo yīn wèi wēi shēng wù xū yào yáng guāng",
+        "shī miàn bāo yīn wèi wēi shēng wù xū yào shuǐ",
+        "liǎng gè dōu yí yàng yīn wèi fàng zài tóng yí gè dì fāng"
+      ],
+      "ms": "Roti lembap dan roti kering diletakkan dalam almari gelap yang sama selama seminggu. Yang manakah lebih mudah berkulat? Mengapa?",
+      "en": "A damp slice of bread and a dry slice are kept in the same dark cupboard for a week. Which goes mouldy more easily, and why?",
+      "optionsMs": [
+        "Roti kering, kerana ia lebih keras",
+        "Roti kering, kerana mikroorganisma memerlukan cahaya matahari",
+        "Roti lembap, kerana mikroorganisma memerlukan air",
+        "Kedua-duanya sama, kerana diletakkan di tempat yang sama"
+      ],
+      "optionsEn": [
+        "The dry bread, because it is harder",
+        "The dry bread, because microorganisms need sunlight",
+        "The damp bread, because microorganisms need water",
+        "Both the same, because they are in the same place"
+      ]
     },
     {
       "q": "根据表，为什么 Q 塑料瓶上的气球会膨胀？",
@@ -175,10 +512,31 @@
         "温水使气球变热而膨胀"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-3/S4_Q17.png"
+      "image": "img/sains-tahun-6-bab-3/S4_Q17.png",
+      "py": "gēn jù biǎo wèi shén me sù liào píng shàng de qì qiú huì péng zhàng",
+      "optionsPy": [
+        "píng zi lǐ de shuǐ zhēng fā le",
+        "bái táng wèi jiào mǔ jūn tí gōng yǎng fèn jiào mǔ jūn hū xī shì fàng èr yǎng huà tàn",
+        "qì qiú xī shōu le bái táng",
+        "wēn shuǐ shǐ qì qiú biàn rè ér péng zhàng"
+      ],
+      "ms": "Berdasarkan jadual, mengapakah belon pada botol plastik Q mengembang?",
+      "en": "Based on the table, why does the balloon on plastic bottle Q inflate?",
+      "optionsMs": [
+        "Air dalam botol menyejat",
+        "Gula memberi nutrien kepada yis, dan yis membebaskan karbon dioksida semasa respirasi",
+        "Belon menyerap gula",
+        "Air suam memanaskan belon lalu ia mengembang"
+      ],
+      "optionsEn": [
+        "The water in the bottle evaporates",
+        "The sugar feeds the yeast, and the yeast gives off carbon dioxide as it respires",
+        "The balloon absorbs the sugar",
+        "The warm water heats the balloon so it expands"
+      ]
     },
     {
-      "q": "根据表，这项实验的操纵变数是什么？",
+      "q": "根据表，这项实验的操纵性变数是什么？",
       "options": [
         "温水的分量",
         "气球的大小",
@@ -186,7 +544,28 @@
         "有没有加入白糖"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-3/S4_Q17.png"
+      "image": "img/sains-tahun-6-bab-3/S4_Q17.png",
+      "py": "gēn jù biǎo zhè xiàng shí yàn de cāo zòng xìng biàn shù shì shén me",
+      "optionsPy": [
+        "wēn shuǐ de fèn liàng",
+        "qì qiú de dà xiǎo",
+        "jiào mǔ jūn de fèn liàng",
+        "yǒu méi yǒu jiā rù bái táng"
+      ],
+      "ms": "Berdasarkan jadual, apakah pemboleh ubah dimanipulasikan dalam eksperimen ini?",
+      "en": "Based on the table, what is the manipulated variable in this experiment?",
+      "optionsMs": [
+        "Isi padu air suam",
+        "Saiz belon",
+        "Kuantiti yis",
+        "Sama ada gula ditambah atau tidak"
+      ],
+      "optionsEn": [
+        "The amount of warm water",
+        "The size of the balloon",
+        "The amount of yeast",
+        "Whether sugar is added or not"
+      ]
     },
     {
       "q": "凯雯在 R 塑料瓶里加入温水、白糖、酵母菌和白醋。预测气球会怎样？",
@@ -197,7 +576,28 @@
         "气球膨胀得比 Q 更大"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-3/S4_Q17.png"
+      "image": "img/sains-tahun-6-bab-3/S4_Q17.png",
+      "py": "kǎi wén zài sù liào píng lǐ jiā rù wēn shuǐ bái táng jiào mǔ jūn hé bái cù yù cè qì qiú huì zěn yàng",
+      "optionsPy": [
+        "qì qiú bù péng zhàng huò péng zhàng de hěn shǎo yīn wèi suān dù bú shì hé",
+        "qì qiú huì biàn chéng bái sè",
+        "qì qiú huì mǎ shàng bào pò",
+        "qì qiú péng zhàng de bǐ gèng dà"
+      ],
+      "ms": "Kai Wen memasukkan air suam, gula, yis dan cuka ke dalam botol plastik R. Ramalkan apakah yang akan berlaku kepada belon.",
+      "en": "Kai Wen puts warm water, sugar, yeast and vinegar into plastic bottle R. Predict what will happen to the balloon.",
+      "optionsMs": [
+        "Belon tidak mengembang atau mengembang sedikit sahaja, kerana keasidan tidak sesuai",
+        "Belon akan menjadi putih",
+        "Belon akan terus meletup",
+        "Belon mengembang lebih besar daripada Q"
+      ],
+      "optionsEn": [
+        "The balloon does not inflate, or inflates only a little, because the acidity is not suitable",
+        "The balloon will turn white",
+        "The balloon will burst at once",
+        "The balloon inflates more than Q"
+      ]
     },
     {
       "q": "为什么通过呼吸道传染的病毒在气温较低的时候较为活跃？",
@@ -207,7 +607,28 @@
         "病毒需要很热的温度才能生存",
         "气温低时人们比较少生病"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wèi shén me tōng guò hū xī dào chuán rǎn de bìng dú zài qì wēn jiào dī de shí hòu jiào wéi huó yuè",
+      "optionsPy": [
+        "bìng dú zài qì wēn jiào dī shí wěn dìng xìng jiào gāo",
+        "bìng dú zài hán lěng shí huì jìn xíng guāng hé zuò yòng",
+        "bìng dú xū yào hěn rè de wēn dù cái néng shēng cún",
+        "qì wēn dī shí rén men bǐ jiào shǎo shēng bìng"
+      ],
+      "ms": "Mengapakah virus yang merebak melalui saluran pernafasan lebih aktif apabila suhu lebih rendah?",
+      "en": "Why are viruses that spread through the airways more active when the temperature is lower?",
+      "optionsMs": [
+        "Virus lebih stabil pada suhu rendah",
+        "Virus menjalankan fotosintesis ketika sejuk",
+        "Virus memerlukan suhu yang sangat panas untuk hidup",
+        "Orang kurang sakit ketika suhu rendah"
+      ],
+      "optionsEn": [
+        "Viruses are more stable at low temperatures",
+        "Viruses photosynthesise when it is cold",
+        "Viruses need very hot temperatures to survive",
+        "People fall ill less when it is cold"
+      ]
     }
   ]
 }

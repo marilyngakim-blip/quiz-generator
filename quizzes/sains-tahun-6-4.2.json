@@ -1,6 +1,7 @@
 {
   "id": "sains-tahun-6-4.2",
   "title": "Sains Tahun 6 (4.2)",
+  "pinyin": true,
   "createdAt": "2026-11-24T01:25:46.600Z",
   "questions": [
     {
@@ -11,7 +12,28 @@
         "配偶和地盘",
         "阳光、空间、水分和养料"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhí wù zhī jiān huì wèi le shén me ér jìng zhēng",
+      "optionsPy": [
+        "shí wù hé shuǐ yuán",
+        "yáng guāng hé pèi ǒu",
+        "pèi ǒu hé dì pán",
+        "yáng guāng kōng jiān shuǐ fèn hé yǎng liào"
+      ],
+      "ms": "Tumbuhan bersaing antara satu sama lain untuk mendapatkan apa?",
+      "en": "What do plants compete with each other for?",
+      "optionsMs": [
+        "Makanan dan air",
+        "Cahaya matahari dan pasangan",
+        "Pasangan dan kawasan",
+        "Cahaya matahari, ruang, air dan nutrien"
+      ],
+      "optionsEn": [
+        "Food and water",
+        "Sunlight and mates",
+        "Mates and territory",
+        "Sunlight, space, water and nutrients"
+      ]
     },
     {
       "q": "鸟巢蕨附生在高大的树上。这两种植物之间存在什么关系？",
@@ -21,7 +43,28 @@
         "捕食",
         "寄生"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "niǎo cháo jué fù shēng zài gāo dà de shù shàng zhè liǎng zhǒng zhí wù zhī jiān cún zài shén me guān xì",
+      "optionsPy": [
+        "gòng qī",
+        "jìng zhēng",
+        "bǔ shí",
+        "jì shēng"
+      ],
+      "ms": "Paku pakis sarang burung tumbuh menumpang pada pokok yang tinggi. Apakah hubungan antara kedua-dua tumbuhan ini?",
+      "en": "The bird's nest fern grows on a tall tree. What is the relationship between these two plants?",
+      "optionsMs": [
+        "Komensalisme",
+        "Persaingan",
+        "Pemangsaan",
+        "Parasitisme"
+      ],
+      "optionsEn": [
+        "Commensalism",
+        "Competition",
+        "Predation",
+        "Parasitism"
+      ]
     },
     {
       "q": "菟丝子缠绕着宿主，吸取养料和水分。这是什么关系？",
@@ -31,7 +74,28 @@
         "捕食",
         "共栖"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tù sī zǐ chán rào zhe sù zhǔ xī qǔ yǎng liào hé shuǐ fèn zhè shì shén me guān xì",
+      "optionsPy": [
+        "jì shēng",
+        "hù lì gòng shēng",
+        "bǔ shí",
+        "gòng qī"
+      ],
+      "ms": "Tali emas (dodder) melilit perumahnya dan menyerap nutrien serta air. Apakah hubungan ini?",
+      "en": "Dodder twines around its host and takes its nutrients and water. What is this relationship?",
+      "optionsMs": [
+        "Parasitisme",
+        "Mutualisme",
+        "Pemangsaan",
+        "Komensalisme"
+      ],
+      "optionsEn": [
+        "Parasitism",
+        "Mutualism",
+        "Predation",
+        "Commensalism"
+      ]
     },
     {
       "q": "莱佛士花常寄生在哪一类植物上？",
@@ -41,7 +105,28 @@
         "藤类植物",
         "稻秧"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "lái fó shì huā cháng jì shēng zài nǎ yí lèi zhí wù shàng",
+      "optionsPy": [
+        "sōng shù",
+        "xiān rén zhǎng",
+        "téng lèi zhí wù",
+        "dào yāng"
+      ],
+      "ms": "Rafflesia selalunya hidup sebagai parasit pada tumbuhan jenis apa?",
+      "en": "Rafflesia usually lives as a parasite on which kind of plant?",
+      "optionsMs": [
+        "Pokok pain",
+        "Kaktus",
+        "Tumbuhan memanjat (pokok akar)",
+        "Anak padi"
+      ],
+      "optionsEn": [
+        "Pine tree",
+        "Cactus",
+        "Climbing vines",
+        "Rice seedlings"
+      ]
     },
     {
       "q": "仙人掌以什么来竞争水分？",
@@ -51,7 +136,28 @@
         "厚厚的树皮",
         "长和覆盖面广的根系"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiān rén zhǎng yǐ shén me lái jìng zhēng shuǐ fèn",
+      "optionsPy": [
+        "kuān dà de yè zi",
+        "xiān yàn de huā duǒ",
+        "hòu hòu de shù pí",
+        "cháng hé fù gài miàn guǎng de gēn xì"
+      ],
+      "ms": "Kaktus bersaing untuk mendapatkan air dengan menggunakan apa?",
+      "en": "What does the cactus use to compete for water?",
+      "optionsMs": [
+        "Daun yang lebar",
+        "Bunga yang berwarna terang",
+        "Kulit batang yang tebal",
+        "Sistem akar yang panjang dan meluas"
+      ],
+      "optionsEn": [
+        "Broad leaves",
+        "Bright flowers",
+        "Thick bark",
+        "A long, wide-spreading root system"
+      ]
     },
     {
       "q": "攀缘植物为什么会攀附在高大的树上？",
@@ -61,7 +167,28 @@
         "以获得更多的阳光",
         "为了吸取树的养料"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "pān yuán zhí wù wèi shén me huì pān fù zài gāo dà de shù shàng",
+      "optionsPy": [
+        "wèi le duǒ bì yǔ shuǐ",
+        "wèi le bǎo hù dà shù",
+        "yǐ huò dé gèng duō de yáng guāng",
+        "wèi le xī qǔ shù de yǎng liào"
+      ],
+      "ms": "Mengapakah tumbuhan memanjat memaut pada pokok yang tinggi?",
+      "en": "Why do climbing plants cling to tall trees?",
+      "optionsMs": [
+        "Untuk mengelak hujan",
+        "Untuk melindungi pokok besar",
+        "Untuk mendapat lebih banyak cahaya matahari",
+        "Untuk menyerap nutrien pokok"
+      ],
+      "optionsEn": [
+        "To avoid the rain",
+        "To protect the big tree",
+        "To get more sunlight",
+        "To take the tree's nutrients"
+      ]
     },
     {
       "q": "植物的共生关系有哪两种？",
@@ -71,7 +198,28 @@
         "共栖和寄生",
         "竞争和捕食"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhí wù de gòng shēng guān xì yǒu nǎ liǎng zhǒng",
+      "optionsPy": [
+        "hù lì gòng shēng hé bǔ shí",
+        "bǔ shí hé jì shēng",
+        "gòng qī hé jì shēng",
+        "jìng zhēng hé bǔ shí"
+      ],
+      "ms": "Apakah dua jenis simbiosis tumbuhan?",
+      "en": "What are the two kinds of symbiosis in plants?",
+      "optionsMs": [
+        "Mutualisme dan pemangsaan",
+        "Pemangsaan dan parasitisme",
+        "Komensalisme dan parasitisme",
+        "Persaingan dan pemangsaan"
+      ],
+      "optionsEn": [
+        "Mutualism and predation",
+        "Predation and parasitism",
+        "Commensalism and parasitism",
+        "Competition and predation"
+      ]
     },
     {
       "q": "松萝凤梨附生在树上，仅依靠什么生长？",
@@ -81,7 +229,28 @@
         "树的养料",
         "雨雾、阳光、空气或水中的养料"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "sōng luó fèng lí fù shēng zài shù shàng jǐn yī kào shén me shēng zhǎng",
+      "optionsPy": [
+        "dòng wù de xuè yè",
+        "shù de shuǐ fèn",
+        "shù de yǎng liào",
+        "yǔ wù yáng guāng kōng qì huò shuǐ zhōng de yǎng liào"
+      ],
+      "ms": "Spanish moss tumbuh menumpang pada pokok. Ia hanya bergantung pada apa untuk tumbuh?",
+      "en": "Spanish moss grows on trees. What does it rely on to grow?",
+      "optionsMs": [
+        "Darah haiwan",
+        "Air daripada pokok",
+        "Nutrien daripada pokok",
+        "Hujan, kabus, cahaya matahari, dan nutrien dalam udara atau air"
+      ],
+      "optionsEn": [
+        "Animal blood",
+        "Water from the tree",
+        "Nutrients from the tree",
+        "Rain, mist, sunlight, and nutrients in the air or water"
+      ]
     },
     {
       "q": "根据表，哪一个花盆里的幼苗长得比较好？",
@@ -92,7 +261,28 @@
         "M"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-4/S7_Q9.png"
+      "image": "img/sains-tahun-6-bab-4/S7_Q9.png",
+      "py": "gēn jù biǎo nǎ yí gè huā pén lǐ de yòu miáo zhǎng de bǐ jiào hǎo",
+      "optionsPy": [
+        "liǎng pén yí yàng",
+        "",
+        "liǎng pén dōu kū sǐ",
+        ""
+      ],
+      "ms": "Berdasarkan jadual, anak benih dalam pasu yang manakah tumbuh lebih baik?",
+      "en": "Based on the table, the seedlings in which pot grow better?",
+      "optionsMs": [
+        "Kedua-dua pasu sama",
+        "N",
+        "Kedua-dua pasu mati",
+        "M"
+      ],
+      "optionsEn": [
+        "Both pots the same",
+        "N",
+        "Both pots die",
+        "M"
+      ]
     },
     {
       "q": "根据表，这项研究的目的是什么？",
@@ -103,7 +293,28 @@
         "研究肥料对植物的影响"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-4/S7_Q9.png"
+      "image": "img/sains-tahun-6-bab-4/S7_Q9.png",
+      "py": "gēn jù biǎo zhè xiàng yán jiū de mù dì shì shén me",
+      "optionsPy": [
+        "yán jiū zhí wù huì bú huì wèi le kōng jiān ér jìng zhēng",
+        "yán jiū yáng guāng duì zhí wù de yǐng xiǎng",
+        "yán jiū zhí wù huì bú huì wèi le shuǐ fèn ér jìng zhēng",
+        "yán jiū féi liào duì zhí wù de yǐng xiǎng"
+      ],
+      "ms": "Berdasarkan jadual, apakah tujuan kajian ini?",
+      "en": "Based on the table, what is the aim of this investigation?",
+      "optionsMs": [
+        "Mengkaji sama ada tumbuhan bersaing untuk mendapatkan ruang",
+        "Mengkaji kesan cahaya matahari terhadap tumbuhan",
+        "Mengkaji sama ada tumbuhan bersaing untuk mendapatkan air",
+        "Mengkaji kesan baja terhadap tumbuhan"
+      ],
+      "optionsEn": [
+        "To find out whether plants compete for space",
+        "To find out how sunlight affects plants",
+        "To find out whether plants compete for water",
+        "To find out how fertiliser affects plants"
+      ]
     },
     {
       "q": "根据表，N 盆的幼苗长得矮小的原因是什么？",
@@ -114,7 +325,28 @@
         "水太多"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-4/S7_Q9.png"
+      "image": "img/sains-tahun-6-bab-4/S7_Q9.png",
+      "py": "gēn jù biǎo pén de yòu miáo zhǎng de ǎi xiǎo de yuán yīn shì shén me",
+      "optionsPy": [
+        "huā pén tài dà",
+        "yòu miáo shù liàng duō jìng zhēng jī liè",
+        "yáng guāng tài qiáng",
+        "shuǐ tài duō"
+      ],
+      "ms": "Berdasarkan jadual, mengapakah anak benih dalam pasu N tumbuh rendah dan kecil?",
+      "en": "Based on the table, why are the seedlings in pot N short and small?",
+      "optionsMs": [
+        "Pasu terlalu besar",
+        "Bilangan anak benih banyak, jadi persaingan sengit",
+        "Cahaya matahari terlalu terik",
+        "Air terlalu banyak"
+      ],
+      "optionsEn": [
+        "The pot is too big",
+        "There are many seedlings, so competition is fierce",
+        "The sunlight is too strong",
+        "There is too much water"
+      ]
     },
     {
       "q": "野生胡姬附生在高处有什么好处？",
@@ -124,7 +356,28 @@
         "可以避免被雨淋",
         "可以伤害大树"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yě shēng hú jī fù shēng zài gāo chù yǒu shén me hǎo chù",
+      "optionsPy": [
+        "kě yǐ xī qǔ shù de yǎng liào",
+        "kōng qì jiào liú tōng yáng guāng chōng zú bìng néng zēng jiā kūn chóng chuán bō huā fěn de gài lǜ",
+        "kě yǐ bì miǎn bèi yǔ lín",
+        "kě yǐ shāng hài dà shù"
+      ],
+      "ms": "Apakah kebaikan orkid liar tumbuh menumpang di tempat tinggi?",
+      "en": "What is the benefit for wild orchids of growing high up on trees?",
+      "optionsMs": [
+        "Dapat menyerap nutrien pokok",
+        "Udara lebih bebas mengalir, cahaya matahari cukup, dan peluang serangga membawa debunga bertambah",
+        "Dapat mengelak daripada terkena hujan",
+        "Dapat mencederakan pokok besar"
+      ],
+      "optionsEn": [
+        "It can take the tree's nutrients",
+        "Better airflow, plenty of sunlight, and a better chance of insects carrying its pollen",
+        "It can avoid the rain",
+        "It can harm the big tree"
+      ]
     },
     {
       "q": "为什么种植秧苗时，要让秧苗之间保持一定的距离？",
@@ -134,7 +387,28 @@
         "减少秧苗之间对阳光、空间、水分和养料的竞争",
         "让害虫更容易进入"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wèi shén me zhòng zhí yāng miáo shí yào ràng yāng miáo zhī jiān bǎo chí yí dìng de jù lí",
+      "optionsPy": [
+        "ràng yāng miáo zhǎng de gèng ǎi",
+        "ràng nóng fū róng yì zǒu lù",
+        "jiǎn shǎo yāng miáo zhī jiān duì yáng guāng kōng jiān shuǐ fèn hé yǎng liào de jìng zhēng",
+        "ràng hài chóng gèng róng yì jìn rù"
+      ],
+      "ms": "Mengapakah anak padi perlu ditanam dengan jarak tertentu antara satu sama lain?",
+      "en": "Why should rice seedlings be planted a certain distance apart?",
+      "optionsMs": [
+        "Supaya anak padi tumbuh lebih rendah",
+        "Supaya petani mudah berjalan",
+        "Untuk mengurangkan persaingan antara anak padi untuk cahaya matahari, ruang, air dan nutrien",
+        "Supaya perosak lebih mudah masuk"
+      ],
+      "optionsEn": [
+        "So the seedlings grow shorter",
+        "So the farmer can walk easily",
+        "To reduce competition between seedlings for sunlight, space, water and nutrients",
+        "So pests can get in more easily"
+      ]
     },
     {
       "q": "下列关于寄生关系的叙述，哪一项正确？",
@@ -144,7 +418,28 @@
         "双方都受害",
         "双方都获益"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè guān yú jì shēng guān xì de xù shù nǎ yí xiàng zhèng què",
+      "optionsPy": [
+        "jì shēng wù huò yì sù zhǔ shòu hài",
+        "sù zhǔ huò yì jì shēng wù shòu hài",
+        "shuāng fāng dōu shòu hài",
+        "shuāng fāng dōu huò yì"
+      ],
+      "ms": "Antara pernyataan berikut tentang hubungan parasitisme, yang manakah betul?",
+      "en": "Which of the following statements about parasitism is correct?",
+      "optionsMs": [
+        "Parasit mendapat faedah, perumah mengalami kerugian",
+        "Perumah mendapat faedah, parasit mengalami kerugian",
+        "Kedua-dua pihak mengalami kerugian",
+        "Kedua-dua pihak mendapat faedah"
+      ],
+      "optionsEn": [
+        "The parasite benefits and the host is harmed",
+        "The host benefits and the parasite is harmed",
+        "Both are harmed",
+        "Both benefit"
+      ]
     },
     {
       "q": "生物之间的相互关系对自然生态有什么重要性？",
@@ -154,7 +449,28 @@
         "使天然资源快速枯竭",
         "让植物停止生长"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shēng wù zhī jiān de xiāng hù guān xì duì zì rán shēng tài yǒu shén me zhòng yào xìng",
+      "optionsPy": [
+        "ràng suǒ yǒu dòng wù dōu biàn chéng bǔ shí zhě",
+        "què bǎo wù zhǒng de yán xù bìng bǎo chí zì rán jiè de píng héng",
+        "shǐ tiān rán zī yuán kuài sù kū jié",
+        "ràng zhí wù tíng zhǐ shēng zhǎng"
+      ],
+      "ms": "Apakah kepentingan interaksi antara organisma kepada alam semula jadi?",
+      "en": "Why are interactions between living things important to nature?",
+      "optionsMs": [
+        "Menjadikan semua haiwan pemangsa",
+        "Memastikan kesinambungan spesies dan mengekalkan keseimbangan alam",
+        "Menyebabkan sumber alam cepat habis",
+        "Menyebabkan tumbuhan berhenti tumbuh"
+      ],
+      "optionsEn": [
+        "They turn all animals into predators",
+        "They keep species going and keep nature in balance",
+        "They use up natural resources quickly",
+        "They make plants stop growing"
+      ]
     },
     {
       "q": "捕食关系或竞争关系对某栖息地有什么好处？",
@@ -164,7 +480,28 @@
         "能让动物不再需要食物",
         "能增加所有生物的数量"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǔ shí guān xì huò jìng zhēng guān xì duì mǒu qī xī dì yǒu shén me hǎo chù",
+      "optionsPy": [
+        "néng kòng zhì gāi qī xī dì de shēng wù shù liàng",
+        "néng shǐ qī xī dì biàn gān",
+        "néng ràng dòng wù bú zài xū yào shí wù",
+        "néng zēng jiā suǒ yǒu shēng wù de shù liàng"
+      ],
+      "ms": "Apakah kebaikan hubungan pemangsa-mangsa atau persaingan kepada sesuatu habitat?",
+      "en": "How do predator-prey or competition relationships help a habitat?",
+      "optionsMs": [
+        "Dapat mengawal bilangan organisma dalam habitat itu",
+        "Dapat menjadikan habitat kering",
+        "Dapat membuatkan haiwan tidak lagi memerlukan makanan",
+        "Dapat menambah bilangan semua organisma"
+      ],
+      "optionsEn": [
+        "They control the number of living things in that habitat",
+        "They make the habitat dry",
+        "They make animals stop needing food",
+        "They increase the number of all living things"
+      ]
     },
     {
       "q": "根据图，为什么 Q 盆的植物长得又细又弱？",
@@ -175,7 +512,28 @@
         "Q 盆的植物得到太多肥料"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-4/S7_Q17.png"
+      "image": "img/sains-tahun-6-bab-4/S7_Q17.png",
+      "py": "gēn jù tú wèi shén me pén de zhí wù zhǎng de yòu xì yòu ruò",
+      "optionsPy": [
+        "pén fàng zài tài duō yáng guāng xià",
+        "zhí wù shù liàng tài duō jìng zhēng yáng guāng shuǐ fèn hé yǎng liào",
+        "pén de zhí wù shì jì shēng zhí wù",
+        "pén de zhí wù dé dào tài duō féi liào"
+      ],
+      "ms": "Berdasarkan rajah, mengapakah tumbuhan dalam pasu Q tumbuh kurus dan lemah?",
+      "en": "Based on the diagram, why do the plants in pot Q grow thin and weak?",
+      "optionsMs": [
+        "Pasu Q diletakkan di bawah terlalu banyak cahaya matahari",
+        "Tumbuhan terlalu banyak dan bersaing untuk cahaya matahari, air dan nutrien",
+        "Tumbuhan dalam pasu Q ialah tumbuhan parasit",
+        "Tumbuhan dalam pasu Q mendapat terlalu banyak baja"
+      ],
+      "optionsEn": [
+        "Pot Q is in too much sunlight",
+        "There are too many plants competing for sunlight, water and nutrients",
+        "The plants in pot Q are parasitic plants",
+        "The plants in pot Q get too much fertiliser"
+      ]
     },
     {
       "q": "根据图，如何改善 Q 盆里植物的生长情况？",
@@ -186,17 +544,59 @@
         "加入更多幼苗"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-4/S7_Q17.png"
+      "image": "img/sains-tahun-6-bab-4/S7_Q17.png",
+      "py": "gēn jù tú rú hé gǎi shàn pén lǐ zhí wù de shēng zhǎng qíng kuàng",
+      "optionsPy": [
+        "tíng zhǐ jiāo shuǐ",
+        "bǎ huā pén fàng jìn hēi àn de chú lǐ",
+        "yí zǒu bù fèn zhí wù jiǎn shǎo jìng zhēng",
+        "jiā rù gèng duō yòu miáo"
+      ],
+      "ms": "Berdasarkan rajah, bagaimanakah pertumbuhan tumbuhan dalam pasu Q dapat diperbaik?",
+      "en": "Based on the diagram, how can the growth of the plants in pot Q be improved?",
+      "optionsMs": [
+        "Berhenti menyiram air",
+        "Letakkan pasu dalam almari yang gelap",
+        "Alihkan sebahagian tumbuhan untuk mengurangkan persaingan",
+        "Tambah lebih banyak anak benih"
+      ],
+      "optionsEn": [
+        "Stop watering",
+        "Put the pot in a dark cupboard",
+        "Remove some plants to reduce competition",
+        "Add more seedlings"
+      ]
     },
     {
       "q": "一些植物会随着环境而改变，以获得生存需求。哪一项是例子？",
       "options": [
         "仙人掌在雨林里长出宽大的叶子",
-        "葡萄藤在周围植物又矮又密时会向上生长以获取阳光",
+        "匍匐委陵菜在周围植物又矮又密时会向上生长以获取阳光",
         "菟丝子自己进行光合作用",
         "胡姬花把根插进树里吸取养料"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì xiē zhí wù huì suí zhe huán jìng ér gǎi biàn yǐ huò dé shēng cún xū qiú nǎ yí xiàng shì lì zi",
+      "optionsPy": [
+        "xiān rén zhǎng zài yǔ lín lǐ zhǎng chū kuān dà de yè zi",
+        "pú fú wěi líng cài zài zhōu wéi zhí wù yòu ǎi yòu mì shí huì xiàng shàng shēng zhǎng yǐ huò qǔ yáng guāng",
+        "tù sī zǐ zì jǐ jìn xíng guāng hé zuò yòng",
+        "hú jī huā bǎ gēn chā jìn shù lǐ xī qǔ yǎng liào"
+      ],
+      "ms": "Sesetengah tumbuhan berubah mengikut persekitaran untuk mendapat keperluan hidup. Yang manakah contohnya?",
+      "en": "Some plants change with their surroundings to get what they need to survive. Which is an example?",
+      "optionsMs": [
+        "Kaktus menumbuhkan daun yang lebar di hutan hujan",
+        "Potentilla reptans tumbuh ke atas untuk mendapat cahaya matahari apabila tumbuhan di sekelilingnya rendah dan padat",
+        "Tali emas menjalankan fotosintesis sendiri",
+        "Orkid mencucuk akarnya ke dalam pokok untuk menyerap nutrien"
+      ],
+      "optionsEn": [
+        "A cactus grows broad leaves in the rainforest",
+        "Creeping cinquefoil grows upward to reach sunlight when the plants around it are short and dense",
+        "Dodder carries out photosynthesis on its own",
+        "An orchid pushes its roots into the tree to take its nutrients"
+      ]
     },
     {
       "q": "如果森林里的寄生植物大量增加，最可能会对宿主植物造成什么影响？",
@@ -206,7 +606,28 @@
         "宿主植物不受影响",
         "宿主植物生长受阻，甚至死亡"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "rú guǒ sēn lín lǐ de jì shēng zhí wù dà liàng zēng jiā zuì kě néng huì duì sù zhǔ zhí wù zào chéng shén me yǐng xiǎng",
+      "optionsPy": [
+        "sù zhǔ zhí wù huì zhǎng de gèng gāo",
+        "sù zhǔ zhí wù dé dào gèng duō yǎng liào",
+        "sù zhǔ zhí wù bú shòu yǐng xiǎng",
+        "sù zhǔ zhí wù shēng zhǎng shòu zǔ shèn zhì sǐ wáng"
+      ],
+      "ms": "Jika tumbuhan parasit di hutan bertambah dengan banyak, apakah kesan yang paling mungkin terhadap tumbuhan perumah?",
+      "en": "If parasitic plants in the forest increase greatly, what is the most likely effect on the host plants?",
+      "optionsMs": [
+        "Tumbuhan perumah akan tumbuh lebih tinggi",
+        "Tumbuhan perumah mendapat lebih banyak nutrien",
+        "Tumbuhan perumah tidak terjejas",
+        "Pertumbuhan tumbuhan perumah terbantut, malah boleh mati"
+      ],
+      "optionsEn": [
+        "The host plants will grow taller",
+        "The host plants get more nutrients",
+        "The host plants are not affected",
+        "The host plants' growth is stunted, and they may even die"
+      ]
     }
   ]
 }

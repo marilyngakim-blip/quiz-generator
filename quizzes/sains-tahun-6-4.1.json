@@ -1,6 +1,7 @@
 {
   "id": "sains-tahun-6-4.1",
   "title": "Sains Tahun 6 (4.1)",
+  "pinyin": true,
   "createdAt": "2026-11-24T01:24:21.338Z",
   "questions": [
     {
@@ -11,7 +12,28 @@
         "寄主",
         "捕食者"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shí wù liàn zhōng bǔ shí qí tā dòng wù de dòng wù chēng wéi shén me",
+      "optionsPy": [
+        "jì shēng chóng",
+        "liè wù",
+        "jì zhǔ",
+        "bǔ shí zhě"
+      ],
+      "ms": "Dalam rantai makanan, haiwan yang memburu dan memakan haiwan lain dipanggil apa?",
+      "en": "In a food chain, an animal that hunts and eats other animals is called what?",
+      "optionsMs": [
+        "Parasit",
+        "Mangsa",
+        "Perumah",
+        "Pemangsa"
+      ],
+      "optionsEn": [
+        "Parasite",
+        "Prey",
+        "Host",
+        "Predator"
+      ]
     },
     {
       "q": "被捕食的动物称为什么？",
@@ -21,7 +43,28 @@
         "寄生虫",
         "猎物"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bèi bǔ shí de dòng wù chēng wéi shén me",
+      "optionsPy": [
+        "bǔ shí zhě",
+        "sù zhǔ",
+        "jì shēng chóng",
+        "liè wù"
+      ],
+      "ms": "Haiwan yang diburu dan dimakan dipanggil apa?",
+      "en": "An animal that is hunted and eaten is called what?",
+      "optionsMs": [
+        "Pemangsa",
+        "Perumah",
+        "Parasit",
+        "Mangsa"
+      ],
+      "optionsEn": [
+        "Predator",
+        "Host",
+        "Parasite",
+        "Prey"
+      ]
     },
     {
       "q": "动物之间的相互关系包括哪三种？",
@@ -31,7 +74,28 @@
         "冬眠、迁徙、竞争",
         "捕食、繁殖、迁徙"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dòng wù zhī jiān de xiāng hù guān xì bāo kuò nǎ sān zhǒng",
+      "optionsPy": [
+        "jì shēng gòng qī jìng zhēng",
+        "bǔ shí guān xì jìng zhēng guān xì gòng shēng guān xì",
+        "dōng mián qiān xǐ jìng zhēng",
+        "bǔ shí fán zhí qiān xǐ"
+      ],
+      "ms": "Apakah tiga jenis interaksi antara haiwan?",
+      "en": "What are the three kinds of interaction between animals?",
+      "optionsMs": [
+        "Parasitisme, komensalisme, persaingan",
+        "Pemangsa-mangsa, persaingan, simbiosis",
+        "Hibernasi, migrasi, persaingan",
+        "Pemangsaan, pembiakan, migrasi"
+      ],
+      "optionsEn": [
+        "Parasitism, commensalism, competition",
+        "Predator-prey, competition, symbiosis",
+        "Hibernation, migration, competition",
+        "Predation, reproduction, migration"
+      ]
     },
     {
       "q": "下列哪一种动物是捕食者？",
@@ -41,7 +105,28 @@
         "羚羊",
         "老虎"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng dòng wù shì bǔ shí zhě",
+      "optionsPy": [
+        "bān mǎ",
+        "tù zi",
+        "líng yáng",
+        "lǎo hǔ"
+      ],
+      "ms": "Antara haiwan berikut, yang manakah pemangsa?",
+      "en": "Which of the following animals is a predator?",
+      "optionsMs": [
+        "Zebra",
+        "Arnab",
+        "Antelop",
+        "Harimau"
+      ],
+      "optionsEn": [
+        "Zebra",
+        "Rabbit",
+        "Antelope",
+        "Tiger"
+      ]
     },
     {
       "q": "两种动物共存，双方都获益。这是哪一种共生关系？",
@@ -51,7 +136,28 @@
         "寄生",
         "共栖"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "liǎng zhǒng dòng wù gòng cún shuāng fāng dōu huò yì zhè shì nǎ yì zhǒng gòng shēng guān xì",
+      "optionsPy": [
+        "hù lì gòng shēng",
+        "jìng zhēng",
+        "jì shēng",
+        "gòng qī"
+      ],
+      "ms": "Dua jenis haiwan hidup bersama dan kedua-duanya mendapat faedah. Apakah jenis simbiosis ini?",
+      "en": "Two kinds of animals live together and both benefit. What kind of symbiosis is this?",
+      "optionsMs": [
+        "Mutualisme",
+        "Persaingan",
+        "Parasitisme",
+        "Komensalisme"
+      ],
+      "optionsEn": [
+        "Mutualism",
+        "Competition",
+        "Parasitism",
+        "Commensalism"
+      ]
     },
     {
       "q": "两种动物生活在一起，一方获益，另一方既不受益也不受害。这是什么关系？",
@@ -61,7 +167,28 @@
         "共栖",
         "寄生"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "liǎng zhǒng dòng wù shēng huó zài yì qǐ yì fāng huò yì lìng yì fāng jì bú shòu yì yě bú shòu hài zhè shì shén me guān xì",
+      "optionsPy": [
+        "bǔ shí",
+        "hù lì gòng shēng",
+        "gòng qī",
+        "jì shēng"
+      ],
+      "ms": "Dua jenis haiwan hidup bersama; satu pihak mendapat faedah dan pihak yang satu lagi tidak mendapat faedah atau kerugian. Apakah hubungan ini?",
+      "en": "Two kinds of animals live together; one benefits and the other neither benefits nor is harmed. What is this relationship?",
+      "optionsMs": [
+        "Pemangsaan",
+        "Mutualisme",
+        "Komensalisme",
+        "Parasitisme"
+      ],
+      "optionsEn": [
+        "Predation",
+        "Mutualism",
+        "Commensalism",
+        "Parasitism"
+      ]
     },
     {
       "q": "一种生物寄居在另一种生物的体内或体表以获取食物，宿主受害。这是什么关系？",
@@ -71,7 +198,28 @@
         "寄生",
         "共栖"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì zhǒng shēng wù jì jū zài lìng yì zhǒng shēng wù de tǐ nèi huò tǐ biǎo yǐ huò qǔ shí wù sù zhǔ shòu hài zhè shì shén me guān xì",
+      "optionsPy": [
+        "hù lì gòng shēng",
+        "jìng zhēng",
+        "jì shēng",
+        "gòng qī"
+      ],
+      "ms": "Satu organisma hidup di dalam atau pada badan organisma lain untuk mendapat makanan, dan perumah mengalami kerugian. Apakah hubungan ini?",
+      "en": "One organism lives inside or on the body of another to get food, and the host is harmed. What is this relationship?",
+      "optionsMs": [
+        "Mutualisme",
+        "Persaingan",
+        "Parasitisme",
+        "Komensalisme"
+      ],
+      "optionsEn": [
+        "Mutualism",
+        "Competition",
+        "Parasitism",
+        "Commensalism"
+      ]
     },
     {
       "q": "同类动物之间会为了什么而竞争？",
@@ -81,7 +229,28 @@
         "食物、水源、配偶、地盘",
         "只为了颜色"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tóng lèi dòng wù zhī jiān huì wèi le shén me ér jìng zhēng",
+      "optionsPy": [
+        "yáng guāng hé kōng qì",
+        "zhǐ wèi le wán shuǎ",
+        "shí wù shuǐ yuán pèi ǒu dì pán",
+        "zhǐ wèi le yán sè"
+      ],
+      "ms": "Haiwan yang sama jenis bersaing untuk mendapatkan apa?",
+      "en": "What do animals of the same kind compete for?",
+      "optionsMs": [
+        "Cahaya matahari dan udara",
+        "Untuk bermain sahaja",
+        "Makanan, air, pasangan dan kawasan",
+        "Untuk warna sahaja"
+      ],
+      "optionsEn": [
+        "Sunlight and air",
+        "Only to play",
+        "Food, water, mates and territory",
+        "Only for colour"
+      ]
     },
     {
       "q": "根据表，哪一对动物存在互利共生关系？",
@@ -89,21 +258,63 @@
         "蛔虫与人类",
         "小丑鱼与海葵",
         "跳蚤与猫",
-        "鲫鱼与鲨鱼"
+        "䲟鱼与鲨鱼"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-4/S6_Q9.png"
+      "image": "img/sains-tahun-6-bab-4/S6_Q9.png",
+      "py": "gēn jù biǎo nǎ yí duì dòng wù cún zài hù lì gòng shēng guān xì",
+      "optionsPy": [
+        "huí chóng yǔ rén lèi",
+        "xiǎo chǒu yú yǔ hǎi kuí",
+        "tiào zǎo yǔ māo",
+        "yìn yú yǔ shā yú"
+      ],
+      "ms": "Berdasarkan jadual, pasangan haiwan yang manakah mempunyai hubungan mutualisme?",
+      "en": "Based on the table, which pair of animals has a mutualism relationship?",
+      "optionsMs": [
+        "Cacing gelang dan manusia",
+        "Ikan badut dan anemone laut",
+        "Kutu dan kucing",
+        "Ikan remora dan ikan yu"
+      ],
+      "optionsEn": [
+        "Roundworm and humans",
+        "Clownfish and sea anemone",
+        "Flea and cat",
+        "Remora and shark"
+      ]
     },
     {
       "q": "根据表，哪一对动物存在共栖关系？",
       "options": [
         "跳蚤与猫",
-        "鲫鱼与鲨鱼",
+        "䲟鱼与鲨鱼",
         "小丑鱼与海葵",
         "啄木鸟与山雀"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-4/S6_Q9.png"
+      "image": "img/sains-tahun-6-bab-4/S6_Q9.png",
+      "py": "gēn jù biǎo nǎ yí duì dòng wù cún zài gòng qī guān xì",
+      "optionsPy": [
+        "tiào zǎo yǔ māo",
+        "yìn yú yǔ shā yú",
+        "xiǎo chǒu yú yǔ hǎi kuí",
+        "zhuó mù niǎo yǔ shān què"
+      ],
+      "ms": "Berdasarkan jadual, pasangan haiwan yang manakah mempunyai hubungan komensalisme?",
+      "en": "Based on the table, which pair of animals has a commensalism relationship?",
+      "optionsMs": [
+        "Kutu dan kucing",
+        "Ikan remora dan ikan yu",
+        "Ikan badut dan anemone laut",
+        "Burung belatuk dan burung gelatik"
+      ],
+      "optionsEn": [
+        "Flea and cat",
+        "Remora and shark",
+        "Clownfish and sea anemone",
+        "Woodpecker and tit"
+      ]
     },
     {
       "q": "根据表，跳蚤与猫之间，哪一方是宿主？",
@@ -114,7 +325,28 @@
         "猫"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-4/S6_Q9.png"
+      "image": "img/sains-tahun-6-bab-4/S6_Q9.png",
+      "py": "gēn jù biǎo tiào zǎo yǔ māo zhī jiān nǎ yì fāng shì sù zhǔ",
+      "optionsPy": [
+        "liǎng zhě dōu bú shì",
+        "liǎng zhě dōu shì",
+        "tiào zǎo",
+        "māo"
+      ],
+      "ms": "Berdasarkan jadual, antara kutu dan kucing, yang manakah perumah?",
+      "en": "Based on the table, between the flea and the cat, which is the host?",
+      "optionsMs": [
+        "Kedua-duanya bukan",
+        "Kedua-duanya",
+        "Kutu",
+        "Kucing"
+      ],
+      "optionsEn": [
+        "Neither",
+        "Both",
+        "The flea",
+        "The cat"
+      ]
     },
     {
       "q": "不同类的动物之间会为了什么而竞争？",
@@ -124,7 +356,28 @@
         "颜色",
         "叫声"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bù tóng lèi de dòng wù zhī jiān huì wèi le shén me ér jìng zhēng",
+      "optionsPy": [
+        "shí wù shuǐ yuán dì pán",
+        "pèi ǒu",
+        "yán sè",
+        "jiào shēng"
+      ],
+      "ms": "Haiwan yang berlainan jenis bersaing untuk mendapatkan apa?",
+      "en": "What do animals of different kinds compete for?",
+      "optionsMs": [
+        "Makanan, air dan kawasan",
+        "Pasangan",
+        "Warna",
+        "Bunyi panggilan"
+      ],
+      "optionsEn": [
+        "Food, water and territory",
+        "Mates",
+        "Colour",
+        "Calls"
+      ]
     },
     {
       "q": "为什么雄青蛙会发出不同的叫声？",
@@ -134,7 +387,28 @@
         "吸引雌青蛙的注意",
         "表示口渴"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wèi shén me xióng qīng wā huì fā chū bù tóng de jiào shēng",
+      "optionsPy": [
+        "xià zǒu yǔ shuǐ",
+        "xún zhǎo shí wù",
+        "xī yǐn cí qīng wā de zhù yì",
+        "biǎo shì kǒu kě"
+      ],
+      "ms": "Mengapakah katak jantan mengeluarkan bunyi yang berbeza-beza?",
+      "en": "Why do male frogs make different calls?",
+      "optionsMs": [
+        "Untuk menghalau hujan",
+        "Untuk mencari makanan",
+        "Untuk menarik perhatian katak betina",
+        "Untuk menunjukkan ia dahaga"
+      ],
+      "optionsEn": [
+        "To scare away the rain",
+        "To find food",
+        "To attract the female frogs",
+        "To show it is thirsty"
+      ]
     },
     {
       "q": "清洁虾为鱼类清理身上的寄生虫。清洁虾与鱼类存在什么关系？",
@@ -144,7 +418,28 @@
         "互利共生",
         "共栖"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "qīng jié xiā wèi yú lèi qīng lǐ shēn shàng de jì shēng chóng qīng jié xiā yǔ yú lèi cún zài shén me guān xì",
+      "optionsPy": [
+        "bǔ shí",
+        "jì shēng",
+        "hù lì gòng shēng",
+        "gòng qī"
+      ],
+      "ms": "Udang pembersih membuang parasit pada badan ikan. Apakah hubungan antara udang pembersih dengan ikan?",
+      "en": "Cleaner shrimp remove parasites from fish. What is the relationship between cleaner shrimp and fish?",
+      "optionsMs": [
+        "Pemangsaan",
+        "Parasitisme",
+        "Mutualisme",
+        "Komensalisme"
+      ],
+      "optionsEn": [
+        "Predation",
+        "Parasitism",
+        "Mutualism",
+        "Commensalism"
+      ]
     },
     {
       "q": "鸡啄食蜈蚣。鸡在这个关系中扮演什么角色？",
@@ -154,7 +449,28 @@
         "猎物",
         "寄主"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jī zhuó shí wú gōng jī zài zhè ge guān xì zhōng bàn yǎn shén me jué sè",
+      "optionsPy": [
+        "jì shēng chóng",
+        "bǔ shí zhě",
+        "liè wù",
+        "jì zhǔ"
+      ],
+      "ms": "Ayam mematuk dan memakan lipan. Apakah peranan ayam dalam hubungan ini?",
+      "en": "A chicken pecks and eats a centipede. What is the chicken's role in this relationship?",
+      "optionsMs": [
+        "Parasit",
+        "Pemangsa",
+        "Mangsa",
+        "Perumah"
+      ],
+      "optionsEn": [
+        "Parasite",
+        "Predator",
+        "Prey",
+        "Host"
+      ]
     },
     {
       "q": "旱季时，大部分河流干涸。最可能会发生什么？",
@@ -164,7 +480,28 @@
         "所有动物会冬眠",
         "动物之间为了争夺水源而竞争"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "hàn jì shí dà bù fèn hé liú gān hé zuì kě néng huì fā shēng shén me",
+      "optionsPy": [
+        "dòng wù huì jìn xíng guāng hé zuò yòng",
+        "dòng wù bú zài xū yào shuǐ",
+        "suǒ yǒu dòng wù huì dōng mián",
+        "dòng wù zhī jiān wèi le zhēng duó shuǐ yuán ér jìng zhēng"
+      ],
+      "ms": "Semasa musim kemarau, kebanyakan sungai kering. Apakah yang paling mungkin berlaku?",
+      "en": "In the dry season, most rivers dry up. What is most likely to happen?",
+      "optionsMs": [
+        "Haiwan akan menjalankan fotosintesis",
+        "Haiwan tidak lagi memerlukan air",
+        "Semua haiwan akan berhibernasi",
+        "Haiwan bersaing untuk mendapatkan air"
+      ],
+      "optionsEn": [
+        "Animals will photosynthesise",
+        "Animals will no longer need water",
+        "All animals will hibernate",
+        "Animals compete with each other for water"
+      ]
     },
     {
       "q": "一只猎豹和一只狮子都在抢食一只羚羊。它们之间存在什么关系？",
@@ -174,7 +511,28 @@
         "互利共生",
         "共栖"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì zhī liè bào hé yì zhī shī zi dōu zài qiǎng shí yì zhī líng yáng tā men zhī jiān cún zài shén me guān xì",
+      "optionsPy": [
+        "bù tóng lèi dòng wù zhī jiān de jìng zhēng",
+        "tóng lèi dòng wù zhī jiān de jìng zhēng",
+        "hù lì gòng shēng",
+        "gòng qī"
+      ],
+      "ms": "Seekor harimau bintang (cheetah) dan seekor singa berebut seekor antelop. Apakah hubungan antara mereka?",
+      "en": "A cheetah and a lion fight over an antelope. What is the relationship between them?",
+      "optionsMs": [
+        "Persaingan antara haiwan berlainan jenis",
+        "Persaingan antara haiwan sama jenis",
+        "Mutualisme",
+        "Komensalisme"
+      ],
+      "optionsEn": [
+        "Competition between different kinds of animals",
+        "Competition between animals of the same kind",
+        "Mutualism",
+        "Commensalism"
+      ]
     },
     {
       "q": "如果地球上所有的捕食者都消失了，最可能有什么后果？",
@@ -184,7 +542,28 @@
         "植物会长得更多",
         "猎物数量马上减少"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "rú guǒ dì qiú shàng suǒ yǒu de bǔ shí zhě dōu xiāo shī le zuì kě néng yǒu shén me hòu guǒ",
+      "optionsPy": [
+        "liè wù shù liàng dà zēng zhī hòu yīn shí wù bù zú ér è sǐ",
+        "suǒ yǒu dòng wù huì biàn chéng bǔ shí zhě",
+        "zhí wù huì zhǎng de gèng duō",
+        "liè wù shù liàng mǎ shàng jiǎn shǎo"
+      ],
+      "ms": "Jika semua pemangsa di Bumi hilang, apakah akibat yang paling mungkin?",
+      "en": "If all predators on Earth disappeared, what would most likely happen?",
+      "optionsMs": [
+        "Bilangan mangsa bertambah dengan banyak, kemudian mati kebuluran kerana makanan tidak cukup",
+        "Semua haiwan akan menjadi pemangsa",
+        "Tumbuhan akan tumbuh lebih banyak",
+        "Bilangan mangsa terus berkurang"
+      ],
+      "optionsEn": [
+        "Prey numbers would rise sharply, then many would starve from lack of food",
+        "All animals would become predators",
+        "Plants would grow more",
+        "Prey numbers would drop at once"
+      ]
     },
     {
       "q": "X 动物啄食 Y 动物皮肤上的寄生虫。X 和 Y 之间存在什么关系？",
@@ -194,7 +573,28 @@
         "寄生，X 是寄生虫",
         "共栖，Y 不受影响"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dòng wù zhuó shí dòng wù pí fū shàng de jì shēng chóng hé zhī jiān cún zài shén me guān xì",
+      "optionsPy": [
+        "hù lì gòng shēng huò dé shí wù huò dé qīng jié",
+        "bǔ shí shì liè wù",
+        "jì shēng shì jì shēng chóng",
+        "gòng qī bú shòu yǐng xiǎng"
+      ],
+      "ms": "Haiwan X mematuk dan memakan parasit pada kulit haiwan Y. Apakah hubungan antara X dengan Y?",
+      "en": "Animal X pecks and eats the parasites on animal Y's skin. What is the relationship between X and Y?",
+      "optionsMs": [
+        "Mutualisme; X mendapat makanan, Y menjadi bersih",
+        "Pemangsaan; Y ialah mangsa",
+        "Parasitisme; X ialah parasit",
+        "Komensalisme; Y tidak terjejas"
+      ],
+      "optionsEn": [
+        "Mutualism; X gets food, Y gets cleaned",
+        "Predation; Y is the prey",
+        "Parasitism; X is the parasite",
+        "Commensalism; Y is not affected"
+      ]
     },
     {
       "q": "人类开发森林会怎样影响动物之间的竞争？",
@@ -204,7 +604,28 @@
         "动物之间不再竞争",
         "动物数量会大增"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "rén lèi kāi fā sēn lín huì zěn yàng yǐng xiǎng dòng wù zhī jiān de jìng zhēng",
+      "optionsPy": [
+        "dòng wù de shí wù zēng jiā",
+        "dòng wù de qī xī dì jiǎn shǎo jìng zhēng biàn de gèng jī liè",
+        "dòng wù zhī jiān bú zài jìng zhēng",
+        "dòng wù shù liàng huì dà zēng"
+      ],
+      "ms": "Bagaimanakah pembukaan hutan oleh manusia mempengaruhi persaingan antara haiwan?",
+      "en": "How does people clearing forests affect competition between animals?",
+      "optionsMs": [
+        "Makanan haiwan bertambah",
+        "Habitat haiwan berkurang dan persaingan menjadi lebih sengit",
+        "Haiwan tidak lagi bersaing",
+        "Bilangan haiwan akan bertambah dengan banyak"
+      ],
+      "optionsEn": [
+        "Animals get more food",
+        "Animal habitats shrink and competition gets fiercer",
+        "Animals stop competing",
+        "Animal numbers will rise sharply"
+      ]
     }
   ]
 }

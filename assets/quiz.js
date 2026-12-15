@@ -19,7 +19,7 @@
 
   // Pinyin di atas aksara Cina (q.py / q.optionsPy: satu suku kata bagi setiap aksara, ikut urutan)
   // dan terjemahan BM / BI (q.ms, q.en, q.optionsMs, q.optionsEn). Semua medan ini pilihan.
-  const HAN = /[\u4e00-\u9fff]/;
+  const HAN = /[\u3400-\u9fff]/;
   function zh(text, py) {
     const span = el('span');
     const toks = String(py || '').split(/\s+/).filter(Boolean);

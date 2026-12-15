@@ -1,6 +1,7 @@
 {
   "id": "sains-tahun-6-2.2",
   "title": "Sains Tahun 6 (2.2)",
+  "pinyin": true,
   "createdAt": "2026-11-24T01:14:57.882Z",
   "questions": [
     {
@@ -11,7 +12,28 @@
         "中枢神经系统和周围神经系统",
         "感受器和效应器"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "rén tǐ de shén jīng xì tǒng bāo kuò nǎ liǎng gè bù fèn",
+      "optionsPy": [
+        "nǎo hé xīn zàng",
+        "jǐ suǐ hé jī ròu",
+        "zhōng shū shén jīng xì tǒng hé zhōu wéi shén jīng xì tǒng",
+        "gǎn shòu qì hé xiào yìng qì"
+      ],
+      "ms": "Sistem saraf manusia terdiri daripada dua bahagian yang manakah?",
+      "en": "Which two parts make up the human nervous system?",
+      "optionsMs": [
+        "Otak dan jantung",
+        "Saraf tunjang dan otot",
+        "Sistem saraf pusat dan sistem saraf periferi",
+        "Reseptor dan efektor"
+      ],
+      "optionsEn": [
+        "Brain and heart",
+        "Spinal cord and muscles",
+        "Central nervous system and peripheral nervous system",
+        "Receptors and effectors"
+      ]
     },
     {
       "q": "中枢神经系统主要由什么组成？",
@@ -21,7 +43,28 @@
         "眼睛和耳朵",
         "脑和心脏"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhōng shū shén jīng xì tǒng zhǔ yào yóu shén me zǔ chéng",
+      "optionsPy": [
+        "jǐ suǐ hé zhōu wéi shén jīng",
+        "nǎo hé jǐ suǐ",
+        "yǎn jīng hé ěr duǒ",
+        "nǎo hé xīn zàng"
+      ],
+      "ms": "Sistem saraf pusat terdiri terutamanya daripada apa?",
+      "en": "What is the central nervous system mainly made up of?",
+      "optionsMs": [
+        "Saraf tunjang dan saraf periferi",
+        "Otak dan saraf tunjang",
+        "Mata dan telinga",
+        "Otak dan jantung"
+      ],
+      "optionsEn": [
+        "Spinal cord and peripheral nerves",
+        "Brain and spinal cord",
+        "Eyes and ears",
+        "Brain and heart"
+      ]
     },
     {
       "q": "哪个部分是人体神经系统的指挥中心？",
@@ -31,7 +74,28 @@
         "脑",
         "周围神经"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ ge bù fèn shì rén tǐ shén jīng xì tǒng de zhǐ huī zhōng xīn",
+      "optionsPy": [
+        "jǐ suǐ",
+        "xīn zàng",
+        "nǎo",
+        "zhōu wéi shén jīng"
+      ],
+      "ms": "Bahagian manakah merupakan pusat kawalan sistem saraf manusia?",
+      "en": "Which part is the control centre of the human nervous system?",
+      "optionsMs": [
+        "Saraf tunjang",
+        "Jantung",
+        "Otak",
+        "Saraf periferi"
+      ],
+      "optionsEn": [
+        "Spinal cord",
+        "Heart",
+        "Brain",
+        "Peripheral nerves"
+      ]
     },
     {
       "q": "连接脑与周围神经的主要通路是什么？",
@@ -41,7 +105,28 @@
         "脊髓",
         "皮肤"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "lián jiē nǎo yǔ zhōu wéi shén jīng de zhǔ yào tōng lù shì shén me",
+      "optionsPy": [
+        "jī ròu",
+        "xīn zàng",
+        "jǐ suǐ",
+        "pí fū"
+      ],
+      "ms": "Apakah laluan utama yang menghubungkan otak dengan saraf periferi?",
+      "en": "What is the main pathway that connects the brain to the peripheral nerves?",
+      "optionsMs": [
+        "Otot",
+        "Jantung",
+        "Saraf tunjang",
+        "Kulit"
+      ],
+      "optionsEn": [
+        "Muscles",
+        "Heart",
+        "Spinal cord",
+        "Skin"
+      ]
     },
     {
       "q": "周围神经系统由什么组成？",
@@ -51,27 +136,90 @@
         "由脑和脊髓组成",
         "由骨骼组成"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhōu wéi shén jīng xì tǒng yóu shén me zǔ chéng",
+      "optionsPy": [
+        "yóu xīn zàng hé xuè guǎn zǔ chéng",
+        "yóu qí tā suǒ yǒu de shén jīng suǒ zǔ chéng",
+        "yóu nǎo hé jǐ suǐ zǔ chéng",
+        "yóu gǔ gé zǔ chéng"
+      ],
+      "ms": "Sistem saraf periferi terdiri daripada apa?",
+      "en": "What is the peripheral nervous system made up of?",
+      "optionsMs": [
+        "Jantung dan salur darah",
+        "Semua saraf yang lain",
+        "Otak dan saraf tunjang",
+        "Tulang"
+      ],
+      "optionsEn": [
+        "The heart and blood vessels",
+        "All the other nerves",
+        "The brain and spinal cord",
+        "Bones"
+      ]
     },
     {
-      "q": "下列哪一项是非自主反应？",
+      "q": "下列哪一项是自主反应？",
       "options": [
         "心跳",
         "写字",
         "跳舞",
         "说话"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng shì zì zhǔ fǎn yìng",
+      "optionsPy": [
+        "xīn tiào",
+        "xiě zì",
+        "tiào wǔ",
+        "shuō huà"
+      ],
+      "ms": "Antara berikut, yang manakah tindakan luar kawal (berlaku sendiri)?",
+      "en": "Which of the following is an involuntary action (happens on its own)?",
+      "optionsMs": [
+        "Degupan jantung",
+        "Menulis",
+        "Menari",
+        "Bercakap"
+      ],
+      "optionsEn": [
+        "Heartbeat",
+        "Writing",
+        "Dancing",
+        "Talking"
+      ]
     },
     {
-      "q": "下列哪一项是自主反应？",
+      "q": "下列哪一项是非自主反应？",
       "options": [
         "心跳",
         "呼吸",
         "消化",
         "跳舞"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng shì fēi zì zhǔ fǎn yìng",
+      "optionsPy": [
+        "xīn tiào",
+        "hū xī",
+        "xiāo huà",
+        "tiào wǔ"
+      ],
+      "ms": "Antara berikut, yang manakah tindakan terkawal (dibuat dengan sedar)?",
+      "en": "Which of the following is a voluntary action (done on purpose)?",
+      "optionsMs": [
+        "Degupan jantung",
+        "Bernafas",
+        "Pencernaan",
+        "Menari"
+      ],
+      "optionsEn": [
+        "Heartbeat",
+        "Breathing",
+        "Digestion",
+        "Dancing"
+      ]
     },
     {
       "q": "各种信息在神经细胞之间快速传递，这种信息称为什么？",
@@ -81,7 +229,28 @@
         "养分",
         "血液"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gè zhǒng xìn xī zài shén jīng xì bāo zhī jiān kuài sù chuán dì zhè zhǒng xìn xī chēng wéi shén me",
+      "optionsPy": [
+        "shén jīng chōng dòng",
+        "jī sù",
+        "yǎng fèn",
+        "xuè yè"
+      ],
+      "ms": "Maklumat bergerak dengan pantas antara sel-sel saraf. Apakah nama maklumat ini?",
+      "en": "Messages travel quickly between nerve cells. What are these messages called?",
+      "optionsMs": [
+        "Impuls saraf",
+        "Hormon",
+        "Nutrien",
+        "Darah"
+      ],
+      "optionsEn": [
+        "Nerve impulses",
+        "Hormones",
+        "Nutrients",
+        "Blood"
+      ]
     },
     {
       "q": "根据图，X 是什么？",
@@ -92,7 +261,28 @@
         "效应器"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-2/S3_Q9.png"
+      "image": "img/sains-tahun-6-bab-2/S3_Q9.png",
+      "py": "gēn jù tú shì shén me",
+      "optionsPy": [
+        "gǎn shòu qì",
+        "jī ròu",
+        "zhōng shū shén jīng xì tǒng",
+        "xiào yìng qì"
+      ],
+      "ms": "Berdasarkan rajah, apakah X?",
+      "en": "Based on the diagram, what is X?",
+      "optionsMs": [
+        "Reseptor",
+        "Otot",
+        "Sistem saraf pusat",
+        "Efektor"
+      ],
+      "optionsEn": [
+        "Receptor",
+        "Muscle",
+        "Central nervous system",
+        "Effector"
+      ]
     },
     {
       "q": "根据图，效应器的功能是什么？",
@@ -103,7 +293,28 @@
         "传递接收到的信息"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-2/S3_Q9.png"
+      "image": "img/sains-tahun-6-bab-2/S3_Q9.png",
+      "py": "gēn jù tú xiào yìng qì de gōng néng shì shén me",
+      "optionsPy": [
+        "gǎn zhī zhōu wéi de wài lái cì jī",
+        "zuò chū shì dàng de fǎn yìng",
+        "fēn xī xìn xī",
+        "chuán dì jiē shōu dào de xìn xī"
+      ],
+      "ms": "Berdasarkan rajah, apakah fungsi efektor?",
+      "en": "Based on the diagram, what does the effector do?",
+      "optionsMs": [
+        "Mengesan rangsangan dari luar",
+        "Bertindak balas dengan sesuai",
+        "Menganalisis maklumat",
+        "Menghantar maklumat yang diterima"
+      ],
+      "optionsEn": [
+        "Detects stimuli from outside",
+        "Makes the right response",
+        "Analyses information",
+        "Sends on the information received"
+      ]
     },
     {
       "q": "根据图，眼睛看到杯子属于哪一个部分？",
@@ -114,7 +325,28 @@
         "感受器"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-2/S3_Q9.png"
+      "image": "img/sains-tahun-6-bab-2/S3_Q9.png",
+      "py": "gēn jù tú yǎn jīng kàn dào bēi zi shǔ yú nǎ yí gè bù fèn",
+      "optionsPy": [
+        "xiào yìng qì",
+        "zhōng shū shén jīng xì tǒng",
+        "zhōu wéi shén jīng xì tǒng",
+        "gǎn shòu qì"
+      ],
+      "ms": "Berdasarkan rajah, mata melihat cawan termasuk dalam bahagian manakah?",
+      "en": "Based on the diagram, the eye seeing the cup belongs to which part?",
+      "optionsMs": [
+        "Efektor",
+        "Sistem saraf pusat",
+        "Sistem saraf periferi",
+        "Reseptor"
+      ],
+      "optionsEn": [
+        "Effector",
+        "Central nervous system",
+        "Peripheral nervous system",
+        "Receptor"
+      ]
     },
     {
       "q": "如果连接耳朵和脑的周围神经受损，将会怎样？",
@@ -124,7 +356,28 @@
         "无法看到东西",
         "无法闻到气味"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "rú guǒ lián jiē ěr duǒ hé nǎo de zhōu wéi shén jīng shòu sǔn jiāng huì zěn yàng",
+      "optionsPy": [
+        "wú fǎ tīng dào shēng yīn",
+        "xīn tiào huì tíng zhǐ",
+        "wú fǎ kàn dào dōng xi",
+        "wú fǎ wén dào qì wèi"
+      ],
+      "ms": "Jika saraf periferi yang menghubungkan telinga dengan otak rosak, apakah yang akan berlaku?",
+      "en": "If the peripheral nerve connecting the ear to the brain is damaged, what will happen?",
+      "optionsMs": [
+        "Tidak dapat mendengar bunyi",
+        "Jantung akan berhenti berdegup",
+        "Tidak dapat melihat",
+        "Tidak dapat menghidu bau"
+      ],
+      "optionsEn": [
+        "Cannot hear sounds",
+        "The heart will stop beating",
+        "Cannot see",
+        "Cannot smell"
+      ]
     },
     {
       "q": "骑摩托车时戴头盔可以保护神经系统的哪个部分？",
@@ -134,7 +387,28 @@
         "手部的神经",
         "脑"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "qí mó tuō chē shí dài tóu kuī kě yǐ bǎo hù shén jīng xì tǒng de nǎ ge bù fèn",
+      "optionsPy": [
+        "tuǐ bù de shén jīng",
+        "jǐ suǐ",
+        "shǒu bù de shén jīng",
+        "nǎo"
+      ],
+      "ms": "Memakai topi keledar ketika menunggang motosikal dapat melindungi bahagian manakah sistem saraf?",
+      "en": "Wearing a helmet when riding a motorcycle protects which part of the nervous system?",
+      "optionsMs": [
+        "Saraf kaki",
+        "Saraf tunjang",
+        "Saraf tangan",
+        "Otak"
+      ],
+      "optionsEn": [
+        "Leg nerves",
+        "Spinal cord",
+        "Hand nerves",
+        "Brain"
+      ]
     },
     {
       "q": "下列哪一项会损害神经系统？",
@@ -144,7 +418,28 @@
         "充足的睡眠",
         "过量饮用酒精"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng huì sǔn hài shén jīng xì tǒng",
+      "optionsPy": [
+        "shì liàng de yùn dòng",
+        "jūn héng de yǐn shí",
+        "chōng zú de shuì mián",
+        "guò liàng yǐn yòng jiǔ jīng"
+      ],
+      "ms": "Antara berikut, yang manakah boleh merosakkan sistem saraf?",
+      "en": "Which of the following can damage the nervous system?",
+      "optionsMs": [
+        "Bersenam secukupnya",
+        "Makanan seimbang",
+        "Tidur yang cukup",
+        "Minum alkohol berlebihan"
+      ],
+      "optionsEn": [
+        "Moderate exercise",
+        "A balanced diet",
+        "Enough sleep",
+        "Drinking too much alcohol"
+      ]
     },
     {
       "q": "为什么不良的坐姿会损害神经系统？",
@@ -154,7 +449,28 @@
         "会使胃部不适",
         "会使心跳加速"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wèi shén me bù liáng de zuò zī huì sǔn hài shén jīng xì tǒng",
+      "optionsPy": [
+        "huì shǐ yǎn jīng pí láo",
+        "huì shǐ jǐ suǐ shòu dào yā pò",
+        "huì shǐ wèi bù bú shì",
+        "huì shǐ xīn tiào jiā sù"
+      ],
+      "ms": "Mengapakah cara duduk yang salah boleh merosakkan sistem saraf?",
+      "en": "Why can bad sitting posture damage the nervous system?",
+      "optionsMs": [
+        "Menyebabkan mata letih",
+        "Menyebabkan saraf tunjang tertekan",
+        "Menyebabkan perut tidak selesa",
+        "Menyebabkan jantung berdegup lebih cepat"
+      ],
+      "optionsEn": [
+        "It makes the eyes tired",
+        "It puts pressure on the spinal cord",
+        "It upsets the stomach",
+        "It makes the heart beat faster"
+      ]
     },
     {
       "q": "根据图，Y 是什么？",
@@ -165,7 +481,28 @@
         "中枢神经系统"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-2/S3_Q16.png"
+      "image": "img/sains-tahun-6-bab-2/S3_Q16.png",
+      "py": "gēn jù tú shì shén me",
+      "optionsPy": [
+        "zhōu wéi shén jīng xì tǒng",
+        "jǐ suǐ",
+        "nǎo",
+        "zhōng shū shén jīng xì tǒng"
+      ],
+      "ms": "Berdasarkan rajah, apakah Y?",
+      "en": "Based on the diagram, what is Y?",
+      "optionsMs": [
+        "Sistem saraf periferi",
+        "Saraf tunjang",
+        "Otak",
+        "Sistem saraf pusat"
+      ],
+      "optionsEn": [
+        "Peripheral nervous system",
+        "Spinal cord",
+        "Brain",
+        "Central nervous system"
+      ]
     },
     {
       "q": "根据图，Z 的功能是什么？",
@@ -176,7 +513,28 @@
         "感知周围的外来刺激"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-2/S3_Q16.png"
+      "image": "img/sains-tahun-6-bab-2/S3_Q16.png",
+      "py": "gēn jù tú de gōng néng shì shén me",
+      "optionsPy": [
+        "bǎ jīng zi shū rù yīn dào",
+        "lián jiē nǎo yǔ zhōu wéi shén jīng",
+        "fēn xī hé chǔ lǐ jiē shōu dào de xìn xī bìng fā chū zhǐ lìng",
+        "gǎn zhī zhōu wéi de wài lái cì jī"
+      ],
+      "ms": "Berdasarkan rajah, apakah fungsi Z?",
+      "en": "Based on the diagram, what does Z do?",
+      "optionsMs": [
+        "Memasukkan sperma ke dalam faraj",
+        "Menghubungkan otak dengan saraf periferi",
+        "Menganalisis dan memproses maklumat yang diterima serta memberi arahan",
+        "Mengesan rangsangan dari luar"
+      ],
+      "optionsEn": [
+        "Puts sperm into the vagina",
+        "Connects the brain to the peripheral nerves",
+        "Analyses and processes the information received and gives instructions",
+        "Detects stimuli from outside"
+      ]
     },
     {
       "q": "俊轩的腿部周围神经受损。他最可能会遇到什么情况？",
@@ -186,7 +544,28 @@
         "无法听到声音",
         "无法呼吸"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jùn xuān de tuǐ bù zhōu wéi shén jīng shòu sǔn tā zuì kě néng huì yù dào shén me qíng kuàng",
+      "optionsPy": [
+        "wú fǎ zhàn lì hé xíng zǒu",
+        "wú fǎ kàn dào dōng xi",
+        "wú fǎ tīng dào shēng yīn",
+        "wú fǎ hū xī"
+      ],
+      "ms": "Saraf periferi di kaki Jun Xuan rosak. Apakah yang paling mungkin dialaminya?",
+      "en": "The peripheral nerves in Jun Xuan's legs are damaged. What is he most likely to experience?",
+      "optionsMs": [
+        "Tidak dapat berdiri dan berjalan",
+        "Tidak dapat melihat",
+        "Tidak dapat mendengar",
+        "Tidak dapat bernafas"
+      ],
+      "optionsEn": [
+        "Cannot stand or walk",
+        "Cannot see",
+        "Cannot hear",
+        "Cannot breathe"
+      ]
     },
     {
       "q": "过量的酒精会延缓信息在神经系统中的传递。为什么喝了酒的人不应该驾驶？",
@@ -196,7 +575,28 @@
         "会使汽车更快",
         "反应变慢，容易发生意外"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "guò liàng de jiǔ jīng huì yán huǎn xìn xī zài shén jīng xì tǒng zhōng de chuán dì wèi shén me hē le jiǔ de rén bù yīng gāi jià shǐ",
+      "optionsPy": [
+        "néng ràng rén gèng zhuān zhù",
+        "huì zēng qiáng shì lì",
+        "huì shǐ qì chē gèng kuài",
+        "fǎn yìng biàn màn róng yì fā shēng yì wài"
+      ],
+      "ms": "Alkohol yang berlebihan melambatkan penghantaran maklumat dalam sistem saraf. Mengapakah orang yang minum alkohol tidak patut memandu?",
+      "en": "Too much alcohol slows down messages in the nervous system. Why should people who have drunk alcohol not drive?",
+      "optionsMs": [
+        "Mereka lebih fokus",
+        "Penglihatan menjadi lebih baik",
+        "Kereta menjadi lebih laju",
+        "Tindak balas menjadi lambat dan mudah berlaku kemalangan"
+      ],
+      "optionsEn": [
+        "They focus better",
+        "Their eyesight improves",
+        "The car goes faster",
+        "They react slowly, so accidents happen easily"
+      ]
     },
     {
       "q": "如果一个人的脊髓在意外中受损，下列哪一项最可能发生？",
@@ -206,7 +606,28 @@
         "他会长得更高",
         "他的心脏会停止跳动"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "rú guǒ yí gè rén de jǐ suǐ zài yì wài zhōng shòu sǔn xià liè nǎ yí xiàng zuì kě néng fā shēng",
+      "optionsPy": [
+        "tā huì shī qù wèi jué dàn néng zǒu lù",
+        "nǎo yǔ shēn tǐ bù fèn bù wèi zhī jiān de xìn xī wú fǎ chuán dì",
+        "tā huì zhǎng de gèng gāo",
+        "tā de xīn zàng huì tíng zhǐ tiào dòng"
+      ],
+      "ms": "Jika saraf tunjang seseorang rosak dalam kemalangan, antara berikut, yang manakah paling mungkin berlaku?",
+      "en": "If a person's spinal cord is damaged in an accident, which of the following is most likely to happen?",
+      "optionsMs": [
+        "Dia hilang deria rasa tetapi masih boleh berjalan",
+        "Maklumat tidak dapat dihantar antara otak dengan sebahagian bahagian badan",
+        "Dia akan menjadi lebih tinggi",
+        "Jantungnya akan berhenti berdegup"
+      ],
+      "optionsEn": [
+        "They lose their sense of taste but can still walk",
+        "Messages cannot pass between the brain and some parts of the body",
+        "They will grow taller",
+        "Their heart will stop beating"
+      ]
     }
   ]
 }

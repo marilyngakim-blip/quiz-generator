@@ -1,6 +1,7 @@
 {
   "id": "sains-tahun-6-2.1",
   "title": "Sains Tahun 6 (2.1)",
+  "pinyin": true,
   "createdAt": "2026-11-24T01:13:44.877Z",
   "questions": [
     {
@@ -11,7 +12,28 @@
         "睾丸和阴茎",
         "睾丸和卵巢"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nán xìng de liǎng gè zhòng yào shēng zhí qì guān shì shén me",
+      "optionsPy": [
+        "luǎn cháo hé zǐ gōng",
+        "shū luǎn guǎn hé yīn dào",
+        "gāo wán hé yīn jīng",
+        "gāo wán hé luǎn cháo"
+      ],
+      "ms": "Apakah dua organ pembiakan lelaki yang penting?",
+      "en": "What are the two important male reproductive organs?",
+      "optionsMs": [
+        "Ovari dan uterus",
+        "Tiub falopio dan faraj",
+        "Testis dan zakar",
+        "Testis dan ovari"
+      ],
+      "optionsEn": [
+        "Ovaries and uterus",
+        "Fallopian tube and vagina",
+        "Testes and penis",
+        "Testes and ovaries"
+      ]
     },
     {
       "q": "哪个器官能产生精子？",
@@ -21,7 +43,28 @@
         "阴茎",
         "卵巢"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ ge qì guān néng chǎn shēng jīng zi",
+      "optionsPy": [
+        "zǐ gōng",
+        "gāo wán",
+        "yīn jīng",
+        "luǎn cháo"
+      ],
+      "ms": "Organ manakah yang menghasilkan sperma?",
+      "en": "Which organ produces sperm?",
+      "optionsMs": [
+        "Uterus",
+        "Testis",
+        "Zakar",
+        "Ovari"
+      ],
+      "optionsEn": [
+        "Uterus",
+        "Testis",
+        "Penis",
+        "Ovary"
+      ]
     },
     {
       "q": "哪个器官能产生卵子？",
@@ -31,7 +74,28 @@
         "输卵管",
         "子宫"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ ge qì guān néng chǎn shēng luǎn zi",
+      "optionsPy": [
+        "luǎn cháo",
+        "gāo wán",
+        "shū luǎn guǎn",
+        "zǐ gōng"
+      ],
+      "ms": "Organ manakah yang menghasilkan ovum?",
+      "en": "Which organ produces eggs (ova)?",
+      "optionsMs": [
+        "Ovari",
+        "Testis",
+        "Tiub falopio",
+        "Uterus"
+      ],
+      "optionsEn": [
+        "Ovary",
+        "Testis",
+        "Fallopian tube",
+        "Uterus"
+      ]
     },
     {
       "q": "把卵子从卵巢输入子宫的器官是什么？",
@@ -41,7 +105,28 @@
         "输卵管",
         "阴道"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ luǎn zi cóng luǎn cháo shū rù zǐ gōng de qì guān shì shén me",
+      "optionsPy": [
+        "yīn jīng",
+        "zǐ gōng",
+        "shū luǎn guǎn",
+        "yīn dào"
+      ],
+      "ms": "Apakah organ yang membawa ovum dari ovari ke uterus?",
+      "en": "Which organ carries the egg from the ovary to the uterus?",
+      "optionsMs": [
+        "Zakar",
+        "Uterus",
+        "Tiub falopio",
+        "Faraj"
+      ],
+      "optionsEn": [
+        "Penis",
+        "Uterus",
+        "Fallopian tube",
+        "Vagina"
+      ]
     },
     {
       "q": "胚胎发育和胎儿成长的地方是哪里？",
@@ -51,7 +136,28 @@
         "子宫",
         "卵巢"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "pēi tāi fā yù hé tāi ér chéng zhǎng de dì fāng shì nǎ lǐ",
+      "optionsPy": [
+        "shū luǎn guǎn",
+        "yīn dào",
+        "zǐ gōng",
+        "luǎn cháo"
+      ],
+      "ms": "Di manakah embrio berkembang dan fetus membesar?",
+      "en": "Where does the embryo develop and the fetus grow?",
+      "optionsMs": [
+        "Tiub falopio",
+        "Faraj",
+        "Uterus",
+        "Ovari"
+      ],
+      "optionsEn": [
+        "Fallopian tube",
+        "Vagina",
+        "Uterus",
+        "Ovary"
+      ]
     },
     {
       "q": "一个精子与卵子结合，形成受精卵。这个过程称为什么？",
@@ -61,7 +167,28 @@
         "分娩",
         "排卵"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí gè jīng zi yǔ luǎn zi jié hé xíng chéng shòu jīng luǎn zhè ge guò chéng chēng wéi shén me",
+      "optionsPy": [
+        "zhuó chuáng",
+        "shòu jīng",
+        "fēn miǎn",
+        "pái luǎn"
+      ],
+      "ms": "Satu sperma bercantum dengan ovum untuk membentuk zigot. Apakah nama proses ini?",
+      "en": "One sperm joins with an egg to form a zygote. What is this process called?",
+      "optionsMs": [
+        "Penempelan",
+        "Persenyawaan",
+        "Kelahiran",
+        "Ovulasi"
+      ],
+      "optionsEn": [
+        "Implantation",
+        "Fertilisation",
+        "Childbirth",
+        "Ovulation"
+      ]
     },
     {
       "q": "受精卵附在子宫壁上的过程称为什么？",
@@ -71,7 +198,28 @@
         "细胞分裂",
         "着床"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shòu jīng luǎn fù zài zǐ gōng bì shàng de guò chéng chēng wéi shén me",
+      "optionsPy": [
+        "shòu jīng",
+        "pái luǎn",
+        "xì bāo fēn liè",
+        "zhuó chuáng"
+      ],
+      "ms": "Apakah nama proses zigot melekat pada dinding uterus?",
+      "en": "What is the process of the zygote attaching to the wall of the uterus called?",
+      "optionsMs": [
+        "Persenyawaan",
+        "Ovulasi",
+        "Pembahagian sel",
+        "Penempelan"
+      ],
+      "optionsEn": [
+        "Fertilisation",
+        "Ovulation",
+        "Cell division",
+        "Implantation"
+      ]
     },
     {
       "q": "胎儿在母亲的子宫内大约发育多少个月后诞生？",
@@ -81,7 +229,28 @@
         "三个月",
         "九个月"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tāi ér zài mǔ qīn de zǐ gōng nèi dà yuē fā yù duō shǎo gè yuè hòu dàn shēng",
+      "optionsPy": [
+        "shí èr gè yuè",
+        "liù gè yuè",
+        "sān gè yuè",
+        "jiǔ gè yuè"
+      ],
+      "ms": "Selepas kira-kira berapa bulan berkembang dalam uterus ibu, fetus dilahirkan?",
+      "en": "After about how many months of growing in the mother's uterus is the fetus born?",
+      "optionsMs": [
+        "Dua belas bulan",
+        "Enam bulan",
+        "Tiga bulan",
+        "Sembilan bulan"
+      ],
+      "optionsEn": [
+        "Twelve months",
+        "Six months",
+        "Three months",
+        "Nine months"
+      ]
     },
     {
       "q": "根据图，X 是什么？",
@@ -92,7 +261,28 @@
         "胎盘"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-2/S2_Q9.png"
+      "image": "img/sains-tahun-6-bab-2/S2_Q9.png",
+      "py": "gēn jù tú shì shén me",
+      "optionsPy": [
+        "jīng zi",
+        "luǎn cháo",
+        "pēi tāi",
+        "tāi pán"
+      ],
+      "ms": "Berdasarkan rajah, apakah X?",
+      "en": "Based on the diagram, what is X?",
+      "optionsMs": [
+        "Sperma",
+        "Ovari",
+        "Embrio",
+        "Plasenta"
+      ],
+      "optionsEn": [
+        "Sperm",
+        "Ovary",
+        "Embryo",
+        "Placenta"
+      ]
     },
     {
       "q": "根据图，哪一个阶段的胎儿已发育出人形？",
@@ -103,7 +293,28 @@
         "受精卵"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-2/S2_Q9.png"
+      "image": "img/sains-tahun-6-bab-2/S2_Q9.png",
+      "py": "gēn jù tú nǎ yí gè jiē duàn de tāi ér yǐ fā yù chū rén xíng",
+      "optionsPy": [
+        "",
+        "tāi ér",
+        "luǎn zi",
+        "shòu jīng luǎn"
+      ],
+      "ms": "Berdasarkan rajah, pada peringkat manakah bayi dalam kandungan sudah berbentuk manusia?",
+      "en": "Based on the diagram, at which stage does the unborn baby already have a human shape?",
+      "optionsMs": [
+        "X",
+        "Fetus",
+        "Ovum",
+        "Zigot"
+      ],
+      "optionsEn": [
+        "X",
+        "Fetus",
+        "Egg",
+        "Zygote"
+      ]
     },
     {
       "q": "胎儿通过什么从母亲的血液中获得氧气和养分？",
@@ -113,7 +324,28 @@
         "卵巢",
         "输卵管"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tāi ér tōng guò shén me cóng mǔ qīn de xuè yè zhōng huò dé yǎng qì hé yǎng fèn",
+      "optionsPy": [
+        "qí dài hé tāi pán",
+        "yīn dào",
+        "luǎn cháo",
+        "shū luǎn guǎn"
+      ],
+      "ms": "Melalui apakah fetus mendapat oksigen dan nutrien daripada darah ibu?",
+      "en": "Through what does the fetus get oxygen and nutrients from the mother's blood?",
+      "optionsMs": [
+        "Tali pusat dan plasenta",
+        "Faraj",
+        "Ovari",
+        "Tiub falopio"
+      ],
+      "optionsEn": [
+        "Umbilical cord and placenta",
+        "Vagina",
+        "Ovary",
+        "Fallopian tube"
+      ]
     },
     {
       "q": "子宫里的羊水对胎儿有什么作用？",
@@ -123,7 +355,28 @@
         "产生卵子",
         "保护着胎儿"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zǐ gōng lǐ de yáng shuǐ duì tāi ér yǒu shén me zuò yòng",
+      "optionsPy": [
+        "chǎn shēng jīng zi",
+        "shū sòng jīng zi",
+        "chǎn shēng luǎn zi",
+        "bǎo hù zhe tāi ér"
+      ],
+      "ms": "Apakah fungsi cecair amnion dalam uterus kepada fetus?",
+      "en": "What does the amniotic fluid in the uterus do for the fetus?",
+      "optionsMs": [
+        "Menghasilkan sperma",
+        "Mengangkut sperma",
+        "Menghasilkan ovum",
+        "Melindungi fetus"
+      ],
+      "optionsEn": [
+        "Produces sperm",
+        "Carries sperm",
+        "Produces eggs",
+        "Protects the fetus"
+      ]
     },
     {
       "q": "从第几个月起，有些母亲开始能感觉到胎动？",
@@ -133,7 +386,28 @@
         "第一个月",
         "第四个月"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "cóng dì jǐ gè yuè qǐ yǒu xiē mǔ qīn kāi shǐ néng gǎn jué dào tāi dòng",
+      "optionsPy": [
+        "dì èr gè yuè",
+        "dì jiǔ gè yuè",
+        "dì yī gè yuè",
+        "dì sì gè yuè"
+      ],
+      "ms": "Mulai bulan ke berapakah sesetengah ibu dapat merasai pergerakan fetus?",
+      "en": "From which month can some mothers start to feel the baby move?",
+      "optionsMs": [
+        "Bulan kedua",
+        "Bulan kesembilan",
+        "Bulan pertama",
+        "Bulan keempat"
+      ],
+      "optionsEn": [
+        "Second month",
+        "Ninth month",
+        "First month",
+        "Fourth month"
+      ]
     },
     {
       "q": "一般上，成年女性的两侧卵巢每隔多少天会交替产生一个卵子？",
@@ -143,7 +417,28 @@
         "365 天",
         "14 天"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì bān shàng chéng nián nǚ xìng de liǎng cè luǎn cháo měi gé duō shǎo tiān huì jiāo tì chǎn shēng yí gè luǎn zi",
+      "optionsPy": [
+        "tiān",
+        "tiān",
+        "tiān",
+        "tiān"
+      ],
+      "ms": "Secara umumnya, setiap berapa hari kedua-dua ovari wanita dewasa menghasilkan satu ovum secara bergilir-gilir?",
+      "en": "Generally, every how many days do the two ovaries of an adult woman take turns to release one egg?",
+      "optionsMs": [
+        "7 hari",
+        "28 hari",
+        "365 hari",
+        "14 hari"
+      ],
+      "optionsEn": [
+        "7 days",
+        "28 days",
+        "365 days",
+        "14 days"
+      ]
     },
     {
       "q": "下列关于胎儿出生的叙述，哪一项正确？",
@@ -153,7 +448,28 @@
         "婴儿出生后，脐带仍留在子宫内",
         "胎儿通过输卵管被推出母体"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè guān yú tāi ér chū shēng de xù shù nǎ yí xiàng zhèng què",
+      "optionsPy": [
+        "dì jiǔ gè yuè tāi ér tóu bù cháo xià jí jiāng chū shēng",
+        "dì èr gè yuè tāi ér de qì guān fā yù wán chéng",
+        "yīng ér chū shēng hòu qí dài réng liú zài zǐ gōng nèi",
+        "tāi ér tōng guò shū luǎn guǎn bèi tuī chū mǔ tǐ"
+      ],
+      "ms": "Antara pernyataan berikut tentang kelahiran bayi, yang manakah betul?",
+      "en": "Which of the following statements about the birth of a baby is correct?",
+      "optionsMs": [
+        "Pada bulan kesembilan, kepala fetus menghala ke bawah dan bayi hampir dilahirkan",
+        "Pada bulan kedua, organ fetus sudah lengkap berkembang",
+        "Selepas bayi lahir, tali pusat masih tinggal dalam uterus",
+        "Fetus ditolak keluar dari badan ibu melalui tiub falopio"
+      ],
+      "optionsEn": [
+        "In the ninth month, the fetus's head points down and it is about to be born",
+        "In the second month, the fetus's organs are fully developed",
+        "After birth, the umbilical cord stays in the uterus",
+        "The fetus is pushed out of the mother's body through the fallopian tube"
+      ]
     },
     {
       "q": "根据表，K 是什么？",
@@ -164,7 +480,28 @@
         "卵巢"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-6-bab-2/S2_Q16.png"
+      "image": "img/sains-tahun-6-bab-2/S2_Q16.png",
+      "py": "gēn jù biǎo shì shén me",
+      "optionsPy": [
+        "shū luǎn guǎn",
+        "yīn jīng",
+        "yīn dào",
+        "luǎn cháo"
+      ],
+      "ms": "Berdasarkan jadual, apakah K?",
+      "en": "Based on the table, what is K?",
+      "optionsMs": [
+        "Tiub falopio",
+        "Zakar",
+        "Faraj",
+        "Ovari"
+      ],
+      "optionsEn": [
+        "Fallopian tube",
+        "Penis",
+        "Vagina",
+        "Ovary"
+      ]
     },
     {
       "q": "为什么繁殖对人类相当重要？",
@@ -174,7 +511,28 @@
         "繁殖能让人类长得更高",
         "繁殖能使身体保暖"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wèi shén me fán zhí duì rén lèi xiāng dāng zhòng yào",
+      "optionsPy": [
+        "fán zhí néng zēng jiā xīn gè tǐ què bǎo rén lèi de wù zhǒng dé yǐ yán xù",
+        "fán zhí néng bāng zhù xiāo huà shí wù",
+        "fán zhí néng ràng rén lèi zhǎng de gèng gāo",
+        "fán zhí néng shǐ shēn tǐ bǎo nuǎn"
+      ],
+      "ms": "Mengapakah pembiakan sangat penting kepada manusia?",
+      "en": "Why is reproduction very important to humans?",
+      "optionsMs": [
+        "Pembiakan menambah individu baharu dan memastikan spesies manusia terus wujud",
+        "Pembiakan membantu mencerna makanan",
+        "Pembiakan membuatkan manusia lebih tinggi",
+        "Pembiakan memanaskan badan"
+      ],
+      "optionsEn": [
+        "Reproduction adds new individuals and makes sure the human species continues",
+        "Reproduction helps digest food",
+        "Reproduction makes humans taller",
+        "Reproduction keeps the body warm"
+      ]
     },
     {
       "q": "如果胎盘无法正常运作，胎儿最可能会怎样？",
@@ -184,7 +542,28 @@
         "胎儿会提早有人形",
         "胎儿会长得更快"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "rú guǒ tāi pán wú fǎ zhèng cháng yùn zuò tāi ér zuì kě néng huì zěn yàng",
+      "optionsPy": [
+        "tāi ér wú fǎ huò dé zú gòu de yǎng qì hé yǎng fèn",
+        "mǔ qīn huì chǎn shēng gèng duō luǎn zi",
+        "tāi ér huì tí zǎo yǒu rén xíng",
+        "tāi ér huì zhǎng de gèng kuài"
+      ],
+      "ms": "Jika plasenta tidak berfungsi dengan normal, apakah yang paling mungkin berlaku kepada fetus?",
+      "en": "If the placenta does not work normally, what is most likely to happen to the fetus?",
+      "optionsMs": [
+        "Fetus tidak mendapat oksigen dan nutrien yang cukup",
+        "Ibu akan menghasilkan lebih banyak ovum",
+        "Fetus akan berbentuk manusia lebih awal",
+        "Fetus akan membesar lebih cepat"
+      ],
+      "optionsEn": [
+        "The fetus does not get enough oxygen and nutrients",
+        "The mother will produce more eggs",
+        "The fetus will get a human shape earlier",
+        "The fetus will grow faster"
+      ]
     },
     {
       "q": "通过繁殖，父母可以把哪些特征遗传给孩子？",
@@ -194,7 +573,28 @@
         "游泳的技能",
         "头发类型和虹膜的颜色"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tōng guò fán zhí fù mǔ kě yǐ bǎ nǎ xiē tè zhēng yí chuán gěi hái zi",
+      "optionsPy": [
+        "xǐ huān de shí wù",
+        "shòu shāng liú xià de bā hén",
+        "yóu yǒng de jì néng",
+        "tóu fà lèi xíng hé hóng mó de yán sè"
+      ],
+      "ms": "Melalui pembiakan, ciri manakah yang boleh diwarisi oleh anak daripada ibu bapa?",
+      "en": "Through reproduction, which features can parents pass on to their children?",
+      "optionsMs": [
+        "Makanan kegemaran",
+        "Parut akibat luka",
+        "Kemahiran berenang",
+        "Jenis rambut dan warna iris mata"
+      ],
+      "optionsEn": [
+        "Favourite food",
+        "Scars from injuries",
+        "Swimming skills",
+        "Hair type and eye (iris) colour"
+      ]
     },
     {
       "q": "如果两侧卵巢同时各排出一个卵子，并且都受精，最可能会怎样？",
@@ -204,7 +604,28 @@
         "胎儿会在输卵管内长大",
         "一定不会怀孕"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "rú guǒ liǎng cè luǎn cháo tóng shí gè pái chū yí gè luǎn zi bìng qiě dōu shòu jīng zuì kě néng huì zěn yàng",
+      "optionsPy": [
+        "huì chǎn shēng gèng duō jīng zi",
+        "kě néng huì huái shàng shuāng bāo tāi",
+        "tāi ér huì zài shū luǎn guǎn nèi zhǎng dà",
+        "yí dìng bú huì huái yùn"
+      ],
+      "ms": "Jika kedua-dua ovari masing-masing membebaskan satu ovum pada masa yang sama dan kedua-duanya disenyawakan, apakah yang paling mungkin berlaku?",
+      "en": "If both ovaries each release an egg at the same time and both are fertilised, what is most likely to happen?",
+      "optionsMs": [
+        "Lebih banyak sperma dihasilkan",
+        "Mungkin mengandungkan anak kembar",
+        "Fetus akan membesar dalam tiub falopio",
+        "Pasti tidak akan hamil"
+      ],
+      "optionsEn": [
+        "More sperm will be produced",
+        "The mother may carry twins",
+        "The fetus will grow in the fallopian tube",
+        "Pregnancy will definitely not happen"
+      ]
     }
   ]
 }

@@ -12,7 +12,7 @@
     return n;
   }
 
-  const HAN = /[\u4e00-\u9fff]/;
+  const HAN = /[\u3400-\u9fff]/;
   // Pinyin di atas aksara Cina, jika kuiz ada medan py / optionsPy.
   function zh(cls, text, py) {
     const n = el('span', cls);

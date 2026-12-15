@@ -11,7 +11,28 @@
         "先排队，老师允许后才进入",
         "直接跑进去"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jìn rù kē xué shì qián wǒ men yīng gāi zěn yàng zuò",
+      "optionsPy": [
+        "zài mén kǒu dà shēng xuān huá",
+        "tuī kāi tóng xué xiān jìn qù",
+        "xiān pái duì lǎo shī yǔn xǔ hòu cái jìn rù",
+        "zhí jiē pǎo jìn qù"
+      ],
+      "ms": "Apakah yang patut kita lakukan sebelum masuk ke bilik sains?",
+      "en": "What should we do before entering the science room?",
+      "optionsMs": [
+        "Bising di pintu",
+        "Tolak rakan untuk masuk dahulu",
+        "Beratur dahulu, masuk selepas guru benarkan",
+        "Terus berlari masuk"
+      ],
+      "optionsEn": [
+        "Make noise at the door",
+        "Push classmates to go in first",
+        "Line up first and enter only after the teacher allows",
+        "Run straight in"
+      ]
     },
     {
       "q": "我们可以在科学室里吃东西和喝水吗？",
@@ -21,7 +42,28 @@
         "可以，只要小声",
         "不可以，科学室里禁止吃喝"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wǒ men kě yǐ zài kē xué shì lǐ chī dōng xī hé hē shuǐ ma",
+      "optionsPy": [
+        "kě yǐ zhǐ néng hē shuǐ",
+        "kě yǐ zhǐ néng chī miàn bāo",
+        "kě yǐ zhǐ yào xiǎo shēng",
+        "bù kě yǐ kē xué shì lǐ jìn zhǐ chī hē"
+      ],
+      "ms": "Bolehkah kita makan dan minum di dalam bilik sains?",
+      "en": "May we eat and drink in the science room?",
+      "optionsMs": [
+        "Boleh, minum air sahaja",
+        "Boleh, makan roti sahaja",
+        "Boleh, asalkan senyap",
+        "Tidak boleh, makan dan minum dilarang di bilik sains"
+      ],
+      "optionsEn": [
+        "Yes, only drinking water",
+        "Yes, only eating bread",
+        "Yes, as long as we are quiet",
+        "No, eating and drinking are not allowed in the science room"
+      ]
     },
     {
       "q": "在科学室里发生意外时，应该怎样做？",
@@ -31,7 +73,28 @@
         "马上跑回家",
         "不告诉任何人"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zài kē xué shì lǐ fā shēng yì wài shí yīng gāi zěn yàng zuò",
+      "optionsPy": [
+        "zì jǐ tōu tōu chǔ lǐ",
+        "mǎ shàng tōng zhī lǎo shī",
+        "mǎ shàng pǎo huí jiā",
+        "bú gào sù rèn hé rén"
+      ],
+      "ms": "Apakah yang patut dilakukan jika berlaku kemalangan di bilik sains?",
+      "en": "What should be done if an accident happens in the science room?",
+      "optionsMs": [
+        "Uruskan sendiri secara senyap-senyap",
+        "Beritahu guru dengan segera",
+        "Lari pulang ke rumah",
+        "Tidak beritahu sesiapa"
+      ],
+      "optionsEn": [
+        "Handle it secretly yourself",
+        "Tell the teacher at once",
+        "Run home at once",
+        "Tell nobody"
+      ]
     },
     {
       "q": "实验后，科学用具应该怎样处理？",
@@ -41,7 +104,28 @@
         "留在桌上",
         "清洗后放回原位"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shí yàn hòu kē xué yòng jù yīng gāi zěn yàng chǔ lǐ",
+      "optionsPy": [
+        "diū jìn lā jī tǒng",
+        "dài huí jiā",
+        "liú zài zhuō shàng",
+        "qīng xǐ hòu fàng huí yuán wèi"
+      ],
+      "ms": "Selepas eksperimen, bagaimanakah radas sains patut dikendalikan?",
+      "en": "After an experiment, what should be done with the science apparatus?",
+      "optionsMs": [
+        "Buang ke dalam tong sampah",
+        "Bawa pulang ke rumah",
+        "Tinggalkan di atas meja",
+        "Cuci, kemudian simpan di tempat asal"
+      ],
+      "optionsEn": [
+        "Throw it into the bin",
+        "Take it home",
+        "Leave it on the table",
+        "Wash it, then put it back in its place"
+      ]
     },
     {
       "q": "离开科学室前，记得做什么？",
@@ -51,7 +135,28 @@
         "开着所有风扇",
         "把椅子推倒"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "lí kāi kē xué shì qián jì de zuò shén me",
+      "optionsPy": [
+        "dǎ kāi shuǐ lóng tóu",
+        "guān fēng shàn hé guān dēng",
+        "kāi zhe suǒ yǒu fēng shàn",
+        "bǎ yǐ zi tuī dào"
+      ],
+      "ms": "Apakah yang perlu diingat sebelum meninggalkan bilik sains?",
+      "en": "What should we remember to do before leaving the science room?",
+      "optionsMs": [
+        "Buka paip air",
+        "Tutup kipas dan lampu",
+        "Biarkan semua kipas terpasang",
+        "Tolak kerusi sampai jatuh"
+      ],
+      "optionsEn": [
+        "Turn on the tap",
+        "Switch off the fans and lights",
+        "Leave all the fans on",
+        "Push the chairs over"
+      ]
     },
     {
       "q": "下列哪项是科学室里禁止的行为？",
@@ -61,7 +166,28 @@
         "嬉戏",
         "保持整洁"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ xiàng shì kē xué shì lǐ jìn zhǐ de xíng wéi",
+      "optionsPy": [
+        "qīng xǐ yòng jù",
+        "pái duì",
+        "xī xì",
+        "bǎo chí zhěng jié"
+      ],
+      "ms": "Antara berikut, yang manakah perbuatan yang dilarang di bilik sains?",
+      "en": "Which of the following is not allowed in the science room?",
+      "optionsMs": [
+        "Mencuci radas",
+        "Beratur",
+        "Bermain-main",
+        "Menjaga kebersihan"
+      ],
+      "optionsEn": [
+        "Washing apparatus",
+        "Lining up",
+        "Playing around",
+        "Keeping the room clean"
+      ]
     },
     {
       "q": "我们可以擅自尝或闻科学物质吗？",
@@ -71,7 +197,28 @@
         "可以，如果很香",
         "可以，只闻不尝"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wǒ men kě yǐ shàn zì cháng huò wén kē xué wù zhì ma",
+      "optionsPy": [
+        "bù kě yǐ zhè hěn wēi xiǎn",
+        "kě yǐ cháng yì diǎn méi guān xì",
+        "kě yǐ rú guǒ hěn xiāng",
+        "kě yǐ zhǐ wén bù cháng"
+      ],
+      "ms": "Bolehkah kita merasa atau menghidu bahan sains tanpa kebenaran?",
+      "en": "May we taste or smell science substances without permission?",
+      "optionsMs": [
+        "Tidak boleh, ini berbahaya",
+        "Boleh, rasa sedikit tidak mengapa",
+        "Boleh, jika baunya wangi",
+        "Boleh, hidu sahaja tanpa rasa"
+      ],
+      "optionsEn": [
+        "No, this is dangerous",
+        "Yes, a little taste is fine",
+        "Yes, if it smells nice",
+        "Yes, smell but do not taste"
+      ]
     },
     {
       "q": "我们遵守科学室规则是为了什么？",
@@ -81,7 +228,28 @@
         "可以早点回家",
         "让老师高兴"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wǒ men zūn shǒu kē xué shì guī zé shì wèi le shén me",
+      "optionsPy": [
+        "què bǎo zì jǐ hé tā rén de ān quán",
+        "dé dào jiǎng pǐn",
+        "kě yǐ zǎo diǎn huí jiā",
+        "ràng lǎo shī gāo xìng"
+      ],
+      "ms": "Kita mematuhi peraturan bilik sains untuk apa?",
+      "en": "Why do we follow the science room rules?",
+      "optionsMs": [
+        "Untuk memastikan keselamatan diri dan orang lain",
+        "Untuk mendapat hadiah",
+        "Supaya boleh pulang awal",
+        "Supaya guru gembira"
+      ],
+      "optionsEn": [
+        "To keep ourselves and others safe",
+        "To get a prize",
+        "So that we can go home early",
+        "To make the teacher happy"
+      ]
     },
     {
       "q": "根据表，哪两位学生遵守了科学室规则？",
@@ -92,7 +260,28 @@
         "甲和丙"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-3/S3_Q9.png"
+      "image": "img/sains-tahun-3/S3_Q9.png",
+      "py": "gēn jù biǎo nǎ liǎng wèi xué shēng zūn shǒu le kē xué shì guī zé",
+      "optionsPy": [
+        "yǐ hé dīng",
+        "jiǎ hé yǐ",
+        "bǐng hé dīng",
+        "jiǎ hé bǐng"
+      ],
+      "ms": "Berdasarkan jadual, dua orang murid manakah yang mematuhi peraturan bilik sains?",
+      "en": "Based on the table, which two pupils followed the science room rules?",
+      "optionsMs": [
+        "Yi dan Ding",
+        "Jia dan Yi",
+        "Bing dan Ding",
+        "Jia dan Bing"
+      ],
+      "optionsEn": [
+        "Yi and Ding",
+        "Jia and Yi",
+        "Bing and Ding",
+        "Jia and Bing"
+      ]
     },
     {
       "q": "根据表，丙应该怎样做才正确？",
@@ -103,7 +292,28 @@
         "叫同学帮他拿"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-3/S3_Q9.png"
+      "image": "img/sains-tahun-3/S3_Q9.png",
+      "py": "gēn jù biǎo bǐng yīng gāi zěn yàng zuò cái zhèng què",
+      "optionsPy": [
+        "qǔ gèng duō de wēn dù jì",
+        "huò dé lǎo shī yǔn xǔ hòu cái qǔ yòng jù",
+        "bǎ wēn dù jì dài huí jiā",
+        "jiào tóng xué bāng tā ná"
+      ],
+      "ms": "Berdasarkan jadual, apakah yang patut Bing lakukan supaya betul?",
+      "en": "Based on the table, what should Bing have done to be right?",
+      "optionsMs": [
+        "Ambil lebih banyak termometer",
+        "Ambil radas hanya selepas mendapat kebenaran guru",
+        "Bawa termometer pulang ke rumah",
+        "Suruh rakan ambilkan"
+      ],
+      "optionsEn": [
+        "Take more thermometers",
+        "Take apparatus only after getting the teacher's permission",
+        "Take the thermometer home",
+        "Ask a classmate to take it for him"
+      ]
     },
     {
       "q": "下列哪些是科学室规则？ I. 禁止喧哗 II. 保持科学室的整洁 III. 可以擅自拿走科学室的东西 IV. 获得老师允许后才进行实验",
@@ -113,7 +323,28 @@
         "I 和 III",
         "I、II、III 和 IV"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ xiē shì kē xué shì guī zé jìn zhǐ xuān huá bǎo chí kē xué shì de zhěng jié kě yǐ shàn zì ná zǒu kē xué shì de dōng xī huò dé lǎo shī yǔn xǔ hòu cái jìn xíng shí yàn",
+      "optionsPy": [
+        "hé",
+        "hé",
+        "hé",
+        "hé"
+      ],
+      "ms": "Antara berikut, yang manakah peraturan bilik sains? I. Dilarang bising II. Jaga kebersihan bilik sains III. Boleh mengambil barang bilik sains tanpa kebenaran IV. Jalankan eksperimen selepas mendapat kebenaran guru",
+      "en": "Which of the following are science room rules? I. No noise II. Keep the science room clean III. You may take things from the science room without permission IV. Carry out experiments only after the teacher allows",
+      "optionsMs": [
+        "I, II dan IV",
+        "II, III dan IV",
+        "I dan III",
+        "I, II, III dan IV"
+      ],
+      "optionsEn": [
+        "I, II and IV",
+        "II, III and IV",
+        "I and III",
+        "I, II, III and IV"
+      ]
     },
     {
       "q": "建文看见朋友偷偷把放大镜放进口袋里。建文应该怎样做？",
@@ -123,7 +354,28 @@
         "立刻上前阻止他",
         "自己也拿一个"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jiàn wén kàn jiàn péng yǒu tōu tōu bǎ fàng dà jìng fàng jìn kǒu dài lǐ jiàn wén yīng gāi zěn yàng zuò",
+      "optionsPy": [
+        "jiǎ zhuāng méi kàn jiàn",
+        "bāng tā yì qǐ ná",
+        "lì kè shàng qián zǔ zhǐ tā",
+        "zì jǐ yě ná yí gè"
+      ],
+      "ms": "Jian Wen nampak kawannya memasukkan kanta pembesar ke dalam poket secara senyap-senyap. Apakah yang patut Jian Wen lakukan?",
+      "en": "Jian Wen sees a friend secretly putting a magnifying glass into a pocket. What should Jian Wen do?",
+      "optionsMs": [
+        "Buat-buat tidak nampak",
+        "Tolong kawannya mengambil",
+        "Segera halang kawannya",
+        "Ambil satu juga untuk diri sendiri"
+      ],
+      "optionsEn": [
+        "Pretend not to see",
+        "Help the friend take it",
+        "Stop the friend at once",
+        "Take one too"
+      ]
     },
     {
       "q": "实验后，霆凯把还没清洗的科学用具放回原位。他的做法对吗？",
@@ -133,7 +385,28 @@
         "对，下一班的同学会洗",
         "不对，应该把用具丢掉"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shí yàn hòu tíng kǎi bǎ hái méi qīng xǐ de kē xué yòng jù fàng huí yuán wèi tā de zuò fǎ duì ma",
+      "optionsPy": [
+        "duì zhè yàng bǐ jiào kuài",
+        "bú duì yīng gāi xiān qīng xǐ yòng jù",
+        "duì xià yì bān de tóng xué huì xǐ",
+        "bú duì yīng gāi bǎ yòng jù diū diào"
+      ],
+      "ms": "Selepas eksperimen, Ting Kai menyimpan radas sains yang belum dicuci di tempat asal. Betulkah perbuatannya?",
+      "en": "After the experiment, Ting Kai puts the unwashed apparatus back in its place. Is that right?",
+      "optionsMs": [
+        "Betul, cara ini lebih cepat",
+        "Tidak betul, radas patut dicuci dahulu",
+        "Betul, murid kelas seterusnya akan mencucinya",
+        "Tidak betul, radas patut dibuang"
+      ],
+      "optionsEn": [
+        "Right, this is faster",
+        "Not right, the apparatus should be washed first",
+        "Right, the next class will wash it",
+        "Not right, the apparatus should be thrown away"
+      ]
     },
     {
       "q": "为什么科学室里禁止嬉戏？",
@@ -143,7 +416,28 @@
         "科学室太小",
         "可能打破器材或造成意外"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wèi shén me kē xué shì lǐ jìn zhǐ xī xì",
+      "optionsPy": [
+        "huì làng fèi diàn",
+        "lǎo shī bù xǐ huān xiào shēng",
+        "kē xué shì tài xiǎo",
+        "kě néng dǎ pò qì cái huò zào chéng yì wài"
+      ],
+      "ms": "Mengapakah bermain-main dilarang di bilik sains?",
+      "en": "Why is playing around not allowed in the science room?",
+      "optionsMs": [
+        "Membazir elektrik",
+        "Guru tidak suka bunyi ketawa",
+        "Bilik sains terlalu kecil",
+        "Boleh memecahkan radas atau menyebabkan kemalangan"
+      ],
+      "optionsEn": [
+        "It wastes electricity",
+        "The teacher does not like laughter",
+        "The science room is too small",
+        "It could break apparatus or cause accidents"
+      ]
     },
     {
       "q": "文希很饿，想把早餐带进科学室里吃。最好的做法是什么？",
@@ -153,7 +447,29 @@
         "进科学室前先在食堂吃完",
         "分给同学一起在科学室吃"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wén xī hěn è xiǎng bǎ zǎo cān dài jìn kē xué shì lǐ chī zuì hǎo de zuò fǎ shì shén me",
+      "optionsPy": [
+        "duǒ zài zhuō zi xià chī",
+        "yì biān zuò shí yàn yì biān chī",
+        "jìn kē xué shì qián xiān zài shí táng chī wán",
+        "fēn gěi tóng xué yì qǐ zài kē xué shì chī"
+      ],
+      "ms": "Wen Xi sangat lapar dan mahu membawa sarapan ke bilik sains untuk dimakan. Apakah cara yang terbaik?",
+      "en": "Wen Xi is very hungry and wants to bring breakfast into the science room to eat. What is the best thing to do?",
+      "optionsMs": [
+        "Makan sambil bersembunyi di bawah meja",
+        "Makan sambil menjalankan eksperimen",
+        "Habiskan makanan di kantin sebelum masuk ke bilik sains",
+        "Kongsi dengan rakan dan makan bersama di bilik sains"
+      ],
+      "optionsEn": [
+        "Hide under the table and eat",
+        "Eat while doing the experiment",
+        "Finish eating in the canteen before entering the science room",
+        "Share it with classmates and eat together in the science room"
+      ]
     }
-  ]
+  ],
+  "pinyin": true
 }

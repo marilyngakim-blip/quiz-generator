@@ -12,6 +12,26 @@
     return n;
   }
 
+  const HAN = /[\u4e00-\u9fff]/;
+  // Pinyin di atas aksara Cina, jika kuiz ada medan py / optionsPy.
+  function zh(cls, text, py) {
+    const n = el('span', cls);
+    const toks = String(py || '').split(/\s+/).filter(Boolean);
+    if (!toks.length) { n.textContent = text; return n; }
+    n.classList.add('zh');
+    let k = 0, buf = '';
+    for (const ch of String(text)) {
+      if (HAN.test(ch) && k < toks.length) {
+        if (buf) { n.append(buf); buf = ''; }
+        const r = document.createElement('ruby');
+        r.append(ch, el('rt', null, toks[k++]));
+        n.append(r);
+      } else buf += ch;
+    }
+    if (buf) n.append(buf);
+    return n;
+  }
+
   document.getElementById('printBtn').addEventListener('click', () => window.print());
   document.getElementById('withSheet').addEventListener('change', e => {
     document.body.classList.toggle('no-sheet', !e.target.checked);
@@ -55,7 +75,11 @@
       const li = el('li', 'q');
       const body = el('div');
       // Buang nombor di awal teks (cth "6. ...") supaya tidak berganda.
-      body.append(el('div', 'text', String(q.q).replace(/^\s*\d+\s*[.)]\s+/, '')));
+      const qText = zh('text', String(q.q).replace(/^\s*\d+\s*[.)]\s+/, ''), q.py);
+      body.append(el('div', 'text'));
+      body.lastChild.append(qText);
+      if (q.ms) body.append(el('div', 'tr', 'BM: ' + q.ms));
+      if (q.en) body.append(el('div', 'tr', 'BI: ' + q.en));
       if (q.image) {
         const img = el('img');
         img.src = 'quizzes/' + q.image;
@@ -63,12 +87,16 @@
         body.append(img);
       }
       const longest = Math.max(...q.options.map(o => String(o).length));
-      const ul = el('ul', 'opts' + (longest <= 12 && q.options.length === 5 ? ' five' : longest <= 32 ? ' two' : ''));
+      const ul = el('ul', 'opts' + (q.optionsMs ? ' two' : longest <= 12 && q.options.length === 5 ? ' five' : longest <= 32 ? ' two' : ''));
       q.options.forEach((o, j) => {
         const opt = el('li');
         // Pilihan bergambar (teks pilihan hanya huruf itu sendiri): paparkan huruf sahaja.
         const t = String(o).trim().replace(/[()]/g, '');
-        opt.append(el('b', null, LETTERS[j] + '.'), t === LETTERS[j] ? el('span') : el('span', null, o));
+        let span = t === LETTERS[j] ? el('span') : zh(null, o, (q.optionsPy || [])[j]);
+        const ms = (q.optionsMs || [])[j], en = (q.optionsEn || [])[j];
+        const extra = [ms, en].filter((x, n, a) => x && x !== o && a.indexOf(x) === n);
+        if (extra.length) { const w = el('span'); w.append(span, el('small', 'tr', extra.join(' · '))); span = w; }
+        opt.append(el('b', null, LETTERS[j] + '.'), span);
         ul.append(opt);
       });
       body.append(ul);

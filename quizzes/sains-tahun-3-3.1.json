@@ -7,31 +7,94 @@
       "q": "哪一种牙齿呈扁平形，能够把食物切断？",
       "options": [
         "犬齿",
-        "白齿",
+        "臼齿",
         "门齿",
         "乳牙"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ yì zhǒng yá chǐ chéng biǎn píng xíng néng gòu bǎ shí wù qiē duàn",
+      "optionsPy": [
+        "quǎn chǐ",
+        "jiù chǐ",
+        "mén chǐ",
+        "rǔ yá"
+      ],
+      "ms": "Gigi jenis apakah yang berbentuk leper dan boleh memotong makanan?",
+      "en": "Which type of tooth is flat and can cut food?",
+      "optionsMs": [
+        "Gigi taring",
+        "Gigi geraham",
+        "Gigi kacip",
+        "Gigi susu"
+      ],
+      "optionsEn": [
+        "Canine",
+        "Molar",
+        "Incisor",
+        "Milk tooth"
+      ]
     },
     {
       "q": "哪一种牙齿的表面宽阔，能够把食物磨碎？",
       "options": [
-        "白齿",
+        "臼齿",
         "门齿",
         "犬齿",
         "假牙"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ yì zhǒng yá chǐ de biǎo miàn kuān kuò néng gòu bǎ shí wù mó suì",
+      "optionsPy": [
+        "jiù chǐ",
+        "mén chǐ",
+        "quǎn chǐ",
+        "jiǎ yá"
+      ],
+      "ms": "Gigi jenis apakah yang permukaannya lebar dan boleh mengisar makanan?",
+      "en": "Which type of tooth has a wide surface and can grind food?",
+      "optionsMs": [
+        "Gigi geraham",
+        "Gigi kacip",
+        "Gigi taring",
+        "Gigi palsu"
+      ],
+      "optionsEn": [
+        "Molar",
+        "Incisor",
+        "Canine",
+        "False teeth"
+      ]
     },
     {
       "q": "哪一种牙齿尖尖的，能够把食物撕裂？",
       "options": [
         "犬齿",
-        "白齿",
+        "臼齿",
         "乳牙",
         "门齿"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ yì zhǒng yá chǐ jiān jiān de néng gòu bǎ shí wù sī liè",
+      "optionsPy": [
+        "quǎn chǐ",
+        "jiù chǐ",
+        "rǔ yá",
+        "mén chǐ"
+      ],
+      "ms": "Gigi jenis apakah yang tajam dan boleh mengoyak makanan?",
+      "en": "Which type of tooth is pointed and can tear food?",
+      "optionsMs": [
+        "Gigi taring",
+        "Gigi geraham",
+        "Gigi susu",
+        "Gigi kacip"
+      ],
+      "optionsEn": [
+        "Canine",
+        "Molar",
+        "Milk tooth",
+        "Incisor"
+      ]
     },
     {
       "q": "牙齿最外层、很坚硬的部分是什么？",
@@ -41,7 +104,28 @@
         "神经",
         "牙本质"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yá chǐ zuì wài céng hěn jiān yìng de bù fèn shì shén me",
+      "optionsPy": [
+        "yá yín",
+        "yòu zhì",
+        "shén jīng",
+        "yá běn zhì"
+      ],
+      "ms": "Apakah bahagian gigi yang paling luar dan sangat keras?",
+      "en": "What is the outermost and very hard part of a tooth?",
+      "optionsMs": [
+        "Gusi",
+        "Enamel",
+        "Saraf",
+        "Dentin"
+      ],
+      "optionsEn": [
+        "Gum",
+        "Enamel",
+        "Nerve",
+        "Dentine"
+      ]
     },
     {
       "q": "牙齿里让我们感觉到冷、热或疼痛的部分是什么？",
@@ -51,7 +135,28 @@
         "神经",
         "牙龈"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yá chǐ lǐ ràng wǒ men gǎn jué dào lěng rè huò téng tòng de bù fèn shì shén me",
+      "optionsPy": [
+        "yòu zhì",
+        "xuè guǎn",
+        "shén jīng",
+        "yá yín"
+      ],
+      "ms": "Apakah bahagian dalam gigi yang membuatkan kita rasa sejuk, panas atau sakit?",
+      "en": "Which part inside the tooth lets us feel cold, heat or pain?",
+      "optionsMs": [
+        "Enamel",
+        "Salur darah",
+        "Saraf",
+        "Gusi"
+      ],
+      "optionsEn": [
+        "Enamel",
+        "Blood vessel",
+        "Nerve",
+        "Gum"
+      ]
     },
     {
       "q": "我们出生后长出的第一套牙齿叫什么？",
@@ -61,7 +166,28 @@
         "犬齿",
         "恒牙"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wǒ men chū shēng hòu zhǎng chū de dì yī tào yá chǐ jiào shén me",
+      "optionsPy": [
+        "jiǎ yá",
+        "rǔ yá",
+        "quǎn chǐ",
+        "héng yá"
+      ],
+      "ms": "Apakah nama set gigi pertama yang tumbuh selepas kita lahir?",
+      "en": "What is the first set of teeth that grows after we are born called?",
+      "optionsMs": [
+        "Gigi palsu",
+        "Gigi susu",
+        "Gigi taring",
+        "Gigi kekal"
+      ],
+      "optionsEn": [
+        "False teeth",
+        "Milk teeth",
+        "Canines",
+        "Permanent teeth"
+      ]
     },
     {
       "q": "乳牙总共有多少颗？",
@@ -71,7 +197,28 @@
         "12 颗",
         "20 颗"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "rǔ yá zǒng gòng yǒu duō shǎo kē",
+      "optionsPy": [
+        "kē",
+        "kē",
+        "kē",
+        "kē"
+      ],
+      "ms": "Berapakah jumlah gigi susu?",
+      "en": "How many milk teeth are there altogether?",
+      "optionsMs": [
+        "32 batang",
+        "28 batang",
+        "12 batang",
+        "20 batang"
+      ],
+      "optionsEn": [
+        "32",
+        "28",
+        "12",
+        "20"
+      ]
     },
     {
       "q": "恒牙总共有多少颗？",
@@ -81,7 +228,28 @@
         "24 颗",
         "36 颗"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "héng yá zǒng gòng yǒu duō shǎo kē",
+      "optionsPy": [
+        "kē",
+        "kē",
+        "kē",
+        "kē"
+      ],
+      "ms": "Berapakah jumlah gigi kekal?",
+      "en": "How many permanent teeth are there altogether?",
+      "optionsMs": [
+        "20 batang",
+        "32 batang",
+        "24 batang",
+        "36 batang"
+      ],
+      "optionsEn": [
+        "20",
+        "32",
+        "24",
+        "36"
+      ]
     },
     {
       "q": "根据图，P 是牙齿的哪一个部分？",
@@ -92,7 +260,28 @@
         "釉质"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-3/S4_Q9.png"
+      "image": "img/sains-tahun-3/S4_Q9.png",
+      "py": "gēn jù tú shì yá chǐ de nǎ yí gè bù fèn",
+      "optionsPy": [
+        "yá yín",
+        "xuè guǎn",
+        "yá běn zhì",
+        "yòu zhì"
+      ],
+      "ms": "Berdasarkan rajah, P ialah bahagian gigi yang mana?",
+      "en": "Based on the diagram, which part of the tooth is P?",
+      "optionsMs": [
+        "Gusi",
+        "Salur darah",
+        "Dentin",
+        "Enamel"
+      ],
+      "optionsEn": [
+        "Gum",
+        "Blood vessel",
+        "Dentine",
+        "Enamel"
+      ]
     },
     {
       "q": "根据图，Q 的功能是什么？",
@@ -103,7 +292,28 @@
         "让我们感觉到疼痛"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-3/S4_Q9.png"
+      "image": "img/sains-tahun-3/S4_Q9.png",
+      "py": "gēn jù tú de gōng néng shì shén me",
+      "optionsPy": [
+        "wèi yá chǐ tí gōng suǒ xū de yíng yǎng",
+        "huán rào yá chǐ de jī bù",
+        "bǎ shí wù mó suì",
+        "ràng wǒ men gǎn jué dào téng tòng"
+      ],
+      "ms": "Berdasarkan rajah, apakah fungsi Q?",
+      "en": "Based on the diagram, what is the function of Q?",
+      "optionsMs": [
+        "Membekalkan nutrien yang diperlukan oleh gigi",
+        "Mengelilingi pangkal gigi",
+        "Mengisar makanan",
+        "Membuatkan kita rasa sakit"
+      ],
+      "optionsEn": [
+        "Supplies the nutrients the tooth needs",
+        "Surrounds the base of the tooth",
+        "Grinds food",
+        "Makes us feel pain"
+      ]
     },
     {
       "q": "下列哪一项是乳牙的特征？",
@@ -113,7 +323,28 @@
         "大和坚固，能维持一辈子",
         "被拔掉后不会再长出来"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng shì rǔ yá de tè zhēng",
+      "optionsPy": [
+        "xiǎo hé ruò zhǐ néng wéi chí dào dà yuē suì",
+        "zǒng gòng yǒu kē",
+        "dà hé jiān gù néng wéi chí yí bèi zi",
+        "bèi bá diào hòu bú huì zài zhǎng chū lái"
+      ],
+      "ms": "Antara berikut, yang manakah ciri gigi susu?",
+      "en": "Which of the following is a feature of milk teeth?",
+      "optionsMs": [
+        "Kecil dan lemah, hanya kekal hingga kira-kira umur 12 tahun",
+        "Jumlahnya 32 batang",
+        "Besar dan kuat, kekal seumur hidup",
+        "Tidak akan tumbuh semula selepas dicabut"
+      ],
+      "optionsEn": [
+        "Small and weak, they last only until about age 12",
+        "There are 32 of them",
+        "Big and strong, they last for life",
+        "They never grow back after being pulled out"
+      ]
     },
     {
       "q": "蛀牙是怎样形成的？",
@@ -123,7 +354,28 @@
         "食物残渣被细菌分解，产生酸性物质，破坏牙齿釉质",
         "吃太多蔬菜"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhù yá shì zěn yàng xíng chéng de",
+      "optionsPy": [
+        "hē tài duō bái kāi shuǐ",
+        "měi tiān shuā liǎng cì yá",
+        "shí wù cán zhā bèi xì jūn fēn jiě chǎn shēng suān xìng wù zhì pò huài yá chǐ yòu zhì",
+        "chī tài duō shū cài"
+      ],
+      "ms": "Bagaimanakah gigi berlubang (gigi rosak) terjadi?",
+      "en": "How does tooth decay (a cavity) happen?",
+      "optionsMs": [
+        "Minum terlalu banyak air kosong",
+        "Memberus gigi dua kali sehari",
+        "Sisa makanan diuraikan oleh bakteria, menghasilkan asid yang merosakkan enamel gigi",
+        "Makan terlalu banyak sayur"
+      ],
+      "optionsEn": [
+        "Drinking too much plain water",
+        "Brushing teeth twice a day",
+        "Bacteria break down food bits and make acid that damages the tooth enamel",
+        "Eating too many vegetables"
+      ]
     },
     {
       "q": "下列哪一个做法可以保护牙齿？",
@@ -133,7 +385,28 @@
         "多吃糖果",
         "睡前喝汽水"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ yí gè zuò fǎ kě yǐ bǎo hù yá chǐ",
+      "optionsPy": [
+        "yòng yá chǐ kāi píng gài",
+        "yǐn shí zhī hòu yào shù kǒu",
+        "duō chī táng guǒ",
+        "shuì qián hē qì shuǐ"
+      ],
+      "ms": "Antara berikut, yang manakah cara melindungi gigi?",
+      "en": "Which of the following protects our teeth?",
+      "optionsMs": [
+        "Membuka penutup botol dengan gigi",
+        "Berkumur selepas makan dan minum",
+        "Makan banyak gula-gula",
+        "Minum minuman bergas sebelum tidur"
+      ],
+      "optionsEn": [
+        "Opening bottle caps with teeth",
+        "Rinsing the mouth after eating and drinking",
+        "Eating lots of sweets",
+        "Drinking fizzy drinks before bed"
+      ]
     },
     {
       "q": "美玲的牙齿排列不齐。哪一种治疗技术最适合她？",
@@ -143,7 +416,28 @@
         "根管治疗",
         "牙齿矫正"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "měi líng de yá chǐ pái liè bù qí nǎ yì zhǒng zhì liáo jì shù zuì shì hé tā",
+      "optionsPy": [
+        "bǔ yá",
+        "jiǎ yá",
+        "gēn guǎn zhì liáo",
+        "yá chǐ jiǎo zhèng"
+      ],
+      "ms": "Gigi Mei Ling tidak tersusun rapi. Rawatan apakah yang paling sesuai untuknya?",
+      "en": "Mei Ling's teeth are not straight. Which treatment suits her best?",
+      "optionsMs": [
+        "Tampal gigi",
+        "Gigi palsu",
+        "Rawatan saluran akar",
+        "Pendakap gigi"
+      ],
+      "optionsEn": [
+        "Filling",
+        "False teeth",
+        "Root canal treatment",
+        "Braces"
+      ]
     },
     {
       "q": "智琳吃面包时，先用门齿咬一口，然后在嘴里磨碎。她用哪一种牙齿来磨碎面包？",
@@ -151,9 +445,31 @@
         "犬齿",
         "门齿",
         "乳牙",
-        "白齿"
+        "臼齿"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhì lín chī miàn bāo shí xiān yòng mén chǐ yǎo yì kǒu rán hòu zài zuǐ lǐ mó suì tā yòng nǎ yì zhǒng yá chǐ lái mó suì miàn bāo",
+      "optionsPy": [
+        "quǎn chǐ",
+        "mén chǐ",
+        "rǔ yá",
+        "jiù chǐ"
+      ],
+      "ms": "Semasa makan roti, Zhi Lin menggigit dengan gigi kacip, kemudian mengisarnya di dalam mulut. Gigi jenis apakah yang digunakan untuk mengisar roti?",
+      "en": "When eating bread, Zhi Lin bites it with her incisors, then grinds it in her mouth. Which type of tooth does she use to grind the bread?",
+      "optionsMs": [
+        "Gigi taring",
+        "Gigi kacip",
+        "Gigi susu",
+        "Gigi geraham"
+      ],
+      "optionsEn": [
+        "Canines",
+        "Incisors",
+        "Milk teeth",
+        "Molars"
+      ]
     }
-  ]
+  ],
+  "pinyin": true
 }

@@ -182,6 +182,14 @@ input[type=text]:focus { border-color: var(--orange); }
   background: var(--orange); border-radius: 999px; padding: 2px 12px; font-size: .9rem;
 }
 .q-text { white-space: pre-wrap; margin: 10px 0 10px; font-weight: 700; font-size: 1.05rem; }
+.zh ruby { ruby-position: over; ruby-align: center; }
+.zh rt { font-size: .62em; font-weight: 600; color: var(--teal-d); letter-spacing: 0; }
+.has-py { line-height: 2.3; }
+.q-tr { margin: -2px 0 10px; padding: 8px 12px; border-radius: 12px; background: var(--cream); font-size: .92rem; line-height: 1.45; }
+.q-tr b { color: var(--muted); }
+.opt-body { display: flex; flex-direction: column; }
+.opt-body.has-py { line-height: 2.1; }
+.opt-tr { display: block; color: var(--muted); font-size: .85rem; line-height: 1.35; }
 .q-img { max-width: 100%; border-radius: 14px; margin: 6px 0 10px; }
 .opt {
   display: flex; gap: 12px; align-items: center; padding: 10px 14px; margin: 8px 0;

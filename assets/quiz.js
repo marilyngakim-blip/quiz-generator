@@ -17,6 +17,36 @@
     return node;
   }
 
+  // Pinyin di atas aksara Cina (q.py / q.optionsPy: satu suku kata bagi setiap aksara, ikut urutan)
+  // dan terjemahan BM / BI (q.ms, q.en, q.optionsMs, q.optionsEn). Semua medan ini pilihan.
+  const HAN = /[\u4e00-\u9fff]/;
+  function zh(text, py) {
+    const span = el('span');
+    const toks = String(py || '').split(/\s+/).filter(Boolean);
+    if (!toks.length) { span.textContent = text; return span; }
+    span.className = 'zh';
+    let k = 0, buf = '';
+    for (const ch of String(text)) {
+      if (HAN.test(ch) && k < toks.length) {
+        if (buf) { span.append(buf); buf = ''; }
+        span.append(el('ruby', {}, ch, el('rt', { text: toks[k++] })));
+      } else buf += ch;
+    }
+    if (buf) span.append(buf);
+    return span;
+  }
+  function trLines(ms, en) {
+    if (!ms && !en) return null;
+    const box = el('div', { class: 'q-tr' });
+    if (ms) box.append(el('div', {}, el('b', { text: 'BM: ' }), ms));
+    if (en) box.append(el('div', {}, el('b', { text: 'BI: ' }), en));
+    return box;
+  }
+  function optTr(opt, ms, en) {
+    const parts = [ms, en].filter((t, n, a) => t && t !== opt && a.indexOf(t) === n);
+    return parts.length ? el('small', { class: 'opt-tr', text: parts.join(' · ') }) : null;
+  }
+
   function showError(msg) {
     document.getElementById('title').textContent = 'Alamak! 😅';
     app.innerHTML = '';
@@ -61,11 +91,13 @@
     const form = el('form');
     quiz.questions.forEach((q, i) => {
       const card = el('div', { class: 'card q-card', id: 'q' + (i + 1) });
-      card.append(el('div', { class: 'q-no', text: 'Soalan ' + (i + 1) }), el('div', { class: 'q-text', text: q.q }));
+      card.append(el('div', { class: 'q-no', text: 'Soalan ' + (i + 1) }), el('div', { class: 'q-text' + (q.py ? ' has-py' : '') }, zh(q.q, q.py)), trLines(q.ms, q.en));
       if (q.image) card.append(el('img', { class: 'q-img', src: 'quizzes/' + q.image, alt: 'Rajah soalan ' + (i + 1) }));
       q.options.forEach((opt, j) => {
         const input = el('input', { type: 'radio', name: 'q' + i, value: LETTERS[j] });
-        const label = el('label', { class: 'opt' }, input, el('span', { class: 'L', text: LETTERS[j] }), el('span', { text: opt }));
+        const oPy = (q.optionsPy || [])[j];
+        const label = el('label', { class: 'opt' }, input, el('span', { class: 'L', text: LETTERS[j] }),
+          el('span', { class: 'opt-body' + (oPy ? ' has-py' : '') }, zh(opt, oPy), optTr(opt, (q.optionsMs || [])[j], (q.optionsEn || [])[j])));
         input.addEventListener('change', () => {
           markChosen(card, label);
           updateProgress();

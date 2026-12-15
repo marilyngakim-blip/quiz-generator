@@ -11,7 +11,28 @@
         "沟通技能",
         "分类技能"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jìn xíng kē xué huó dòng shí zhèng què de shǐ yòng hé chǔ lǐ kē xué yòng jù biāo běn de jì néng chēng wéi shén me",
+      "optionsPy": [
+        "kē xué chéng xù jì néng",
+        "cāo zòng xìng jì néng",
+        "gōu tōng jì néng",
+        "fēn lèi jì néng"
+      ],
+      "ms": "Semasa aktiviti sains, kemahiran menggunakan dan mengendalikan radas serta spesimen sains dengan betul dipanggil apa?",
+      "en": "During science activities, what is the skill of using and handling science apparatus and specimens correctly called?",
+      "optionsMs": [
+        "Kemahiran proses sains",
+        "Kemahiran manipulatif",
+        "Kemahiran berkomunikasi",
+        "Kemahiran mengelas"
+      ],
+      "optionsEn": [
+        "Science process skills",
+        "Manipulative skills",
+        "Communication skills",
+        "Classifying skills"
+      ]
     },
     {
       "q": "处理标本前，我们要戴上什么？",
@@ -21,7 +42,28 @@
         "围巾",
         "帽子"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "chǔ lǐ biāo běn qián wǒ men yào dài shàng shén me",
+      "optionsPy": [
+        "shǒu biǎo",
+        "shǒu tào",
+        "wéi jīn",
+        "mào zi"
+      ],
+      "ms": "Apakah yang perlu kita pakai sebelum mengendalikan spesimen?",
+      "en": "What must we wear before handling specimens?",
+      "optionsMs": [
+        "Jam tangan",
+        "Sarung tangan",
+        "Selendang",
+        "Topi"
+      ],
+      "optionsEn": [
+        "Watch",
+        "Gloves",
+        "Scarf",
+        "Hat"
+      ]
     },
     {
       "q": "测量水的体积，应该使用什么科学用具？",
@@ -31,7 +73,28 @@
         "量筒",
         "尺"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "cè liáng shuǐ de tǐ jī yīng gāi shǐ yòng shén me kē xué yòng jù",
+      "optionsPy": [
+        "fàng dà jìng",
+        "miǎo biǎo",
+        "liáng tǒng",
+        "chǐ"
+      ],
+      "ms": "Radas sains apakah yang patut digunakan untuk mengukur isi padu air?",
+      "en": "Which science apparatus should be used to measure the volume of water?",
+      "optionsMs": [
+        "Kanta pembesar",
+        "Jam randik",
+        "Silinder penyukat",
+        "Pembaris"
+      ],
+      "optionsEn": [
+        "Magnifying glass",
+        "Stopwatch",
+        "Measuring cylinder",
+        "Ruler"
+      ]
     },
     {
       "q": "活动结束后，应该怎样处理收集回来的土壤？",
@@ -41,7 +104,28 @@
         "带回家",
         "留在桌上"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "huó dòng jié shù hòu yīng gāi zěn yàng chǔ lǐ shōu jí huí lái de tǔ rǎng",
+      "optionsPy": [
+        "dào jìn xǐ shǒu pén",
+        "fàng huí yuán chù",
+        "dài huí jiā",
+        "liú zài zhuō shàng"
+      ],
+      "ms": "Selepas aktiviti, bagaimanakah tanah yang dikumpul patut dikendalikan?",
+      "en": "After the activity, what should be done with the soil that was collected?",
+      "optionsMs": [
+        "Tuang ke dalam sinki",
+        "Kembalikan ke tempat asal",
+        "Bawa pulang ke rumah",
+        "Tinggalkan di atas meja"
+      ],
+      "optionsEn": [
+        "Pour it into the sink",
+        "Return it to where it came from",
+        "Take it home",
+        "Leave it on the table"
+      ]
     },
     {
       "q": "我们用什么来清洗量筒？",
@@ -51,7 +135,28 @@
         "报纸",
         "扫把"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wǒ men yòng shén me lái qīng xǐ liáng tǒng",
+      "optionsPy": [
+        "shuā zi",
+        "shǒu pà",
+        "bào zhǐ",
+        "sào bǎ"
+      ],
+      "ms": "Apakah yang kita gunakan untuk mencuci silinder penyukat?",
+      "en": "What do we use to clean a measuring cylinder?",
+      "optionsMs": [
+        "Berus",
+        "Sapu tangan",
+        "Surat khabar",
+        "Penyapu"
+      ],
+      "optionsEn": [
+        "Brush",
+        "Handkerchief",
+        "Newspaper",
+        "Broom"
+      ]
     },
     {
       "q": "洗干净的漏斗应该怎样处理？",
@@ -61,7 +166,28 @@
         "马上丢掉",
         "留在洗手盆里"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xǐ gān jìng de lòu dǒu yīng gāi zěn yàng chǔ lǐ",
+      "optionsPy": [
+        "liàng gān hòu fàng huí yuán wèi",
+        "shī shī de fàng jìn shū bāo",
+        "mǎ shàng diū diào",
+        "liú zài xǐ shǒu pén lǐ"
+      ],
+      "ms": "Bagaimanakah corong yang sudah dicuci patut dikendalikan?",
+      "en": "What should be done with a funnel that has been washed?",
+      "optionsMs": [
+        "Keringkan, kemudian simpan di tempat asal",
+        "Masukkan ke dalam beg sekolah ketika masih basah",
+        "Buang dengan segera",
+        "Tinggalkan di dalam sinki"
+      ],
+      "optionsEn": [
+        "Dry it, then put it back in its place",
+        "Put it into the school bag while still wet",
+        "Throw it away at once",
+        "Leave it in the sink"
+      ]
     },
     {
       "q": "使用玻璃器材时，我们应该怎样做？",
@@ -71,7 +197,28 @@
         "用力敲打",
         "边跑边拿"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shǐ yòng bō lí qì cái shí wǒ men yīng gāi zěn yàng zuò",
+      "optionsPy": [
+        "xiǎo xīn shǐ yòng",
+        "pāo gěi tóng xué",
+        "yòng lì qiāo dǎ",
+        "biān pǎo biān ná"
+      ],
+      "ms": "Apakah yang patut kita lakukan semasa menggunakan alat kaca?",
+      "en": "What should we do when using glass apparatus?",
+      "optionsMs": [
+        "Gunakan dengan berhati-hati",
+        "Baling kepada rakan",
+        "Ketuk dengan kuat",
+        "Bawa sambil berlari"
+      ],
+      "optionsEn": [
+        "Use it carefully",
+        "Throw it to a classmate",
+        "Hit it hard",
+        "Carry it while running"
+      ]
     },
     {
       "q": "在渗水土壤的活动中，滤纸要放入哪个科学用具里？",
@@ -81,7 +228,28 @@
         "量筒",
         "漏斗"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zài shèn shuǐ tǔ rǎng de huó dòng zhōng lǜ zhǐ yào fàng rù nǎ ge kē xué yòng jù lǐ",
+      "optionsPy": [
+        "fàng dà jìng",
+        "shāo bēi",
+        "liáng tǒng",
+        "lòu dǒu"
+      ],
+      "ms": "Dalam aktiviti air meresap melalui tanah, kertas turas dimasukkan ke dalam radas sains yang mana?",
+      "en": "In the activity on water seeping through soil, the filter paper is put into which science apparatus?",
+      "optionsMs": [
+        "Kanta pembesar",
+        "Bikar",
+        "Silinder penyukat",
+        "Corong"
+      ],
+      "optionsEn": [
+        "Magnifying glass",
+        "Beaker",
+        "Measuring cylinder",
+        "Funnel"
+      ]
     },
     {
       "q": "根据图，眼睛在哪个位置读取读数才正确？",
@@ -92,7 +260,28 @@
         "P"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-3/S2_Q9.png"
+      "image": "img/sains-tahun-3/S2_Q9.png",
+      "py": "gēn jù tú yǎn jīng zài nǎ ge wèi zhì dú qǔ dú shù cái zhèng què",
+      "optionsPy": [
+        "",
+        "hé",
+        "",
+        ""
+      ],
+      "ms": "Berdasarkan rajah, di kedudukan manakah mata perlu berada untuk membaca bacaan dengan betul?",
+      "en": "Based on the diagram, at which position should the eye be to take the reading correctly?",
+      "optionsMs": [
+        "Q",
+        "P dan R",
+        "R",
+        "P"
+      ],
+      "optionsEn": [
+        "Q",
+        "P and R",
+        "R",
+        "P"
+      ]
     },
     {
       "q": "根据图，量筒里水的体积是多少？",
@@ -103,7 +292,28 @@
         "35 ml"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-3/S2_Q9.png"
+      "image": "img/sains-tahun-3/S2_Q9.png",
+      "py": "gēn jù tú liáng tǒng lǐ shuǐ de tǐ jī shì duō shǎo",
+      "optionsPy": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "ms": "Berdasarkan rajah, berapakah isi padu air dalam silinder penyukat?",
+      "en": "Based on the diagram, what is the volume of water in the measuring cylinder?",
+      "optionsMs": [
+        "40 ml",
+        "30 ml",
+        "20 ml",
+        "35 ml"
+      ],
+      "optionsEn": [
+        "40 ml",
+        "30 ml",
+        "20 ml",
+        "35 ml"
+      ]
     },
     {
       "q": "读取量筒的读数时，视线须与什么平行？",
@@ -113,7 +323,28 @@
         "量筒口",
         "弯月面"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dú qǔ liáng tǒng de dú shù shí shì xiàn xū yǔ shén me píng xíng",
+      "optionsPy": [
+        "liáng tǒng dǐ",
+        "zhuō miàn",
+        "liáng tǒng kǒu",
+        "wān yuè miàn"
+      ],
+      "ms": "Semasa membaca bacaan silinder penyukat, garis penglihatan mesti selari dengan apa?",
+      "en": "When reading a measuring cylinder, the line of sight must be level with what?",
+      "optionsMs": [
+        "Dasar silinder penyukat",
+        "Permukaan meja",
+        "Mulut silinder penyukat",
+        "Meniskus"
+      ],
+      "optionsEn": [
+        "The bottom of the measuring cylinder",
+        "The table top",
+        "The mouth of the measuring cylinder",
+        "The meniscus"
+      ]
     },
     {
       "q": "根据表，哪种土壤的渗水性最强？",
@@ -124,7 +355,28 @@
         "黏土"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-3/S2_Q12.png"
+      "image": "img/sains-tahun-3/S2_Q12.png",
+      "py": "gēn jù biǎo nǎ zhǒng tǔ rǎng de shèn shuǐ xìng zuì qiáng",
+      "optionsPy": [
+        "sān zhǒng dōu yí yàng",
+        "rǎng tǔ",
+        "shā tǔ",
+        "nián tǔ"
+      ],
+      "ms": "Berdasarkan jadual, tanah manakah yang paling mudah ditelap air?",
+      "en": "Based on the table, which soil lets water through most easily?",
+      "optionsMs": [
+        "Ketiga-tiganya sama",
+        "Tanah gembur",
+        "Tanah pasir",
+        "Tanah liat"
+      ],
+      "optionsEn": [
+        "All three are the same",
+        "Loam soil",
+        "Sandy soil",
+        "Clay soil"
+      ]
     },
     {
       "q": "根据表，P 植物需要含水量多的土壤。哪种土壤最适合种植 P 植物？",
@@ -135,7 +387,28 @@
         "黏土"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-3/S2_Q12.png"
+      "image": "img/sains-tahun-3/S2_Q12.png",
+      "py": "gēn jù biǎo zhí wù xū yào hán shuǐ liàng duō de tǔ rǎng nǎ zhǒng tǔ rǎng zuì shì hé zhòng zhí zhí wù",
+      "optionsPy": [
+        "rǎng tǔ",
+        "sān zhǒng dōu bú shì hé",
+        "shā tǔ",
+        "nián tǔ"
+      ],
+      "ms": "Berdasarkan jadual, tumbuhan P memerlukan tanah yang banyak menyimpan air. Tanah manakah paling sesuai untuk menanam tumbuhan P?",
+      "en": "Based on the table, plant P needs soil that holds a lot of water. Which soil is best for growing plant P?",
+      "optionsMs": [
+        "Tanah gembur",
+        "Ketiga-tiganya tidak sesuai",
+        "Tanah pasir",
+        "Tanah liat"
+      ],
+      "optionsEn": [
+        "Loam soil",
+        "None of the three is suitable",
+        "Sandy soil",
+        "Clay soil"
+      ]
     },
     {
       "q": "在渗水土壤的活动中，为什么要在每种土壤里倒入相同分量的水？",
@@ -145,7 +418,28 @@
         "使比较的结果公平",
         "为了节省水"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zài shèn shuǐ tǔ rǎng de huó dòng zhōng wèi shén me yào zài měi zhǒng tǔ rǎng lǐ dào rù xiāng tóng fèn liàng de shuǐ",
+      "optionsPy": [
+        "shǐ liáng tǒng biàn zhòng",
+        "ràng tǔ rǎng biàn gān",
+        "shǐ bǐ jiào de jié guǒ gōng píng",
+        "wèi le jié shěng shuǐ"
+      ],
+      "ms": "Dalam aktiviti air meresap melalui tanah, mengapakah air yang sama banyak dituang ke dalam setiap jenis tanah?",
+      "en": "In the activity on water seeping through soil, why is the same amount of water poured into each type of soil?",
+      "optionsMs": [
+        "Supaya silinder penyukat menjadi berat",
+        "Supaya tanah menjadi kering",
+        "Supaya perbandingan adil",
+        "Untuk menjimatkan air"
+      ],
+      "optionsEn": [
+        "To make the measuring cylinder heavy",
+        "To make the soil dry",
+        "To make the comparison fair",
+        "To save water"
+      ]
     },
     {
       "q": "活动后，丽莎把毛虫放回树叶上。她的行为正确吗？",
@@ -155,7 +449,29 @@
         "正确，标本要小心处理并放回原处",
         "不正确，应把毛虫丢进垃圾桶"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "huó dòng hòu lì shā bǎ máo chóng fàng huí shù yè shàng tā de xíng wéi zhèng què ma",
+      "optionsPy": [
+        "bú zhèng què yīng bǎ máo chóng dài huí jiā",
+        "bú zhèng què yīng bǎ máo chóng liú zài zhuō shàng",
+        "zhèng què biāo běn yào xiǎo xīn chǔ lǐ bìng fàng huí yuán chù",
+        "bú zhèng què yīng bǎ máo chóng diū jìn lā jī tǒng"
+      ],
+      "ms": "Selepas aktiviti, Lisa meletakkan semula ulat beluncas di atas daun. Adakah tindakannya betul?",
+      "en": "After the activity, Lisa puts the caterpillar back on the leaf. Is she right?",
+      "optionsMs": [
+        "Tidak betul, ulat patut dibawa pulang",
+        "Tidak betul, ulat patut ditinggalkan di atas meja",
+        "Betul, spesimen perlu dikendalikan dengan berhati-hati dan dikembalikan ke tempat asal",
+        "Tidak betul, ulat patut dibuang ke dalam tong sampah"
+      ],
+      "optionsEn": [
+        "Not right, the caterpillar should be taken home",
+        "Not right, the caterpillar should be left on the table",
+        "Right, specimens must be handled carefully and returned to where they came from",
+        "Not right, the caterpillar should be thrown into the bin"
+      ]
     }
-  ]
+  ],
+  "pinyin": true
 }

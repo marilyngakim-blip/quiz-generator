@@ -11,7 +11,28 @@
         "沟通",
         "推断"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yùn yòng guān néng lái shōu jí zī liào de kē xué chéng xù jì néng shì shén me",
+      "optionsPy": [
+        "guān chá",
+        "yù cè",
+        "gōu tōng",
+        "tuī duàn"
+      ],
+      "ms": "Apakah kemahiran proses sains yang menggunakan deria untuk mengumpul maklumat?",
+      "en": "Which science process skill uses the senses to collect information?",
+      "optionsMs": [
+        "Memerhati",
+        "Meramal",
+        "Berkomunikasi",
+        "Membuat inferens"
+      ],
+      "optionsEn": [
+        "Observing",
+        "Predicting",
+        "Communicating",
+        "Making inferences"
+      ]
     },
     {
       "q": "要知道水果的味道，我们使用哪个官能？",
@@ -21,7 +42,28 @@
         "眼睛",
         "舌头"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yào zhī dào shuǐ guǒ de wèi dào wǒ men shǐ yòng nǎ ge guān néng",
+      "optionsPy": [
+        "ěr duǒ",
+        "bí zi",
+        "yǎn jīng",
+        "shé tou"
+      ],
+      "ms": "Deria apakah yang kita gunakan untuk mengetahui rasa buah?",
+      "en": "Which sense organ do we use to know the taste of a fruit?",
+      "optionsMs": [
+        "Telinga",
+        "Hidung",
+        "Mata",
+        "Lidah"
+      ],
+      "optionsEn": [
+        "Ears",
+        "Nose",
+        "Eyes",
+        "Tongue"
+      ]
     },
     {
       "q": "根据相同点和不同点把物体分成几组的技能是什么？",
@@ -31,7 +73,28 @@
         "观察",
         "预测"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gēn jù xiāng tóng diǎn hé bù tóng diǎn bǎ wù tǐ fēn chéng jǐ zǔ de jì néng shì shén me",
+      "optionsPy": [
+        "cè liáng",
+        "fēn lèi",
+        "guān chá",
+        "yù cè"
+      ],
+      "ms": "Apakah kemahiran mengasingkan objek kepada beberapa kumpulan berdasarkan persamaan dan perbezaan?",
+      "en": "Which skill groups objects according to their similarities and differences?",
+      "optionsMs": [
+        "Mengukur",
+        "Mengelas",
+        "Memerhati",
+        "Meramal"
+      ],
+      "optionsEn": [
+        "Measuring",
+        "Classifying",
+        "Observing",
+        "Predicting"
+      ]
     },
     {
       "q": "测量课本的长度，应该使用什么工具？",
@@ -41,7 +104,28 @@
         "温度计",
         "量筒"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "cè liáng kè běn de cháng dù yīng gāi shǐ yòng shén me gōng jù",
+      "optionsPy": [
+        "chǐ",
+        "miǎo biǎo",
+        "wēn dù jì",
+        "liáng tǒng"
+      ],
+      "ms": "Alat apakah yang patut digunakan untuk mengukur panjang buku teks?",
+      "en": "Which tool should be used to measure the length of a textbook?",
+      "optionsMs": [
+        "Pembaris",
+        "Jam randik",
+        "Termometer",
+        "Silinder penyukat"
+      ],
+      "optionsEn": [
+        "Ruler",
+        "Stopwatch",
+        "Thermometer",
+        "Measuring cylinder"
+      ]
     },
     {
       "q": "测量网球滚动直到停止所需的时间，应该使用什么工具？",
@@ -51,7 +135,28 @@
         "量筒",
         "尺"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "cè liáng wǎng qiú gǔn dòng zhí dào tíng zhǐ suǒ xū de shí jiān yīng gāi shǐ yòng shén me gōng jù",
+      "optionsPy": [
+        "tiān píng",
+        "miǎo biǎo",
+        "liáng tǒng",
+        "chǐ"
+      ],
+      "ms": "Alat apakah yang patut digunakan untuk mengukur masa sebiji bola tenis bergolek sehingga berhenti?",
+      "en": "Which tool should be used to measure the time a tennis ball takes to roll until it stops?",
+      "optionsMs": [
+        "Neraca",
+        "Jam randik",
+        "Silinder penyukat",
+        "Pembaris"
+      ],
+      "optionsEn": [
+        "Balance",
+        "Stopwatch",
+        "Measuring cylinder",
+        "Ruler"
+      ]
     },
     {
       "q": "根据以往的经验来解释所观察到的事物或现象。这是什么技能？",
@@ -61,7 +166,28 @@
         "测量",
         "预测"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gēn jù yǐ wǎng de jīng yàn lái jiě shì suǒ guān chá dào de shì wù huò xiàn xiàng zhè shì shén me jì néng",
+      "optionsPy": [
+        "tuī duàn",
+        "fēn lèi",
+        "cè liáng",
+        "yù cè"
+      ],
+      "ms": "Menerangkan perkara atau fenomena yang diperhatikan berdasarkan pengalaman lalu. Apakah kemahiran ini?",
+      "en": "Explaining something observed based on past experience. Which skill is this?",
+      "optionsMs": [
+        "Membuat inferens",
+        "Mengelas",
+        "Mengukur",
+        "Meramal"
+      ],
+      "optionsEn": [
+        "Making inferences",
+        "Classifying",
+        "Measuring",
+        "Predicting"
+      ]
     },
     {
       "q": "通过观察和旧有经验，说出将会发生的情形。这是什么技能？",
@@ -71,7 +197,28 @@
         "推断",
         "沟通"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tōng guò guān chá hé jiù yǒu jīng yàn shuō chū jiāng huì fā shēng de qíng xíng zhè shì shén me jì néng",
+      "optionsPy": [
+        "guān chá",
+        "yù cè",
+        "tuī duàn",
+        "gōu tōng"
+      ],
+      "ms": "Menyatakan apa yang akan berlaku berdasarkan pemerhatian dan pengalaman lalu. Apakah kemahiran ini?",
+      "en": "Stating what will happen based on observation and past experience. Which skill is this?",
+      "optionsMs": [
+        "Memerhati",
+        "Meramal",
+        "Membuat inferens",
+        "Berkomunikasi"
+      ],
+      "optionsEn": [
+        "Observing",
+        "Predicting",
+        "Making inferences",
+        "Communicating"
+      ]
     },
     {
       "q": "把观察结果记录下来，并与同学分享。这是什么技能？",
@@ -81,7 +228,28 @@
         "推断",
         "分类"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ guān chá jié guǒ jì lù xià lái bìng yǔ tóng xué fēn xiǎng zhè shì shén me jì néng",
+      "optionsPy": [
+        "gōu tōng",
+        "yù cè",
+        "tuī duàn",
+        "fēn lèi"
+      ],
+      "ms": "Merekod hasil pemerhatian dan berkongsi dengan rakan. Apakah kemahiran ini?",
+      "en": "Recording the results of observation and sharing them with classmates. Which skill is this?",
+      "optionsMs": [
+        "Berkomunikasi",
+        "Meramal",
+        "Membuat inferens",
+        "Mengelas"
+      ],
+      "optionsEn": [
+        "Communicating",
+        "Predicting",
+        "Making inferences",
+        "Classifying"
+      ]
     },
     {
       "q": "天空乌云密布，小明说：“好像要下雨了。”小明运用了什么技能？",
@@ -91,7 +259,28 @@
         "分类",
         "观察"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tiān kōng wū yún mì bù xiǎo míng shuō hǎo xiàng yào xià yǔ le xiǎo míng yùn yòng le shén me jì néng",
+      "optionsPy": [
+        "cè liáng",
+        "yù cè",
+        "fēn lèi",
+        "guān chá"
+      ],
+      "ms": "Langit mendung. Xiao Ming berkata, “Macam nak hujan.” Apakah kemahiran yang digunakan oleh Xiao Ming?",
+      "en": "The sky is full of dark clouds. Xiao Ming says, “It looks like it is going to rain.” Which skill did Xiao Ming use?",
+      "optionsMs": [
+        "Mengukur",
+        "Meramal",
+        "Mengelas",
+        "Memerhati"
+      ],
+      "optionsEn": [
+        "Measuring",
+        "Predicting",
+        "Classifying",
+        "Observing"
+      ]
     },
     {
       "q": "地面湿了，小美说：“刚才下了大雨。”小美运用了什么技能？",
@@ -101,7 +290,28 @@
         "测量",
         "推断"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de miàn shī le xiǎo měi shuō gāng cái xià le dà yǔ xiǎo měi yùn yòng le shén me jì néng",
+      "optionsPy": [
+        "fēn lèi",
+        "yù cè",
+        "cè liáng",
+        "tuī duàn"
+      ],
+      "ms": "Lantai basah. Xiao Mei berkata, “Tadi hujan lebat.” Apakah kemahiran yang digunakan oleh Xiao Mei?",
+      "en": "The ground is wet. Xiao Mei says, “It rained heavily just now.” Which skill did Xiao Mei use?",
+      "optionsMs": [
+        "Mengelas",
+        "Meramal",
+        "Mengukur",
+        "Membuat inferens"
+      ],
+      "optionsEn": [
+        "Classifying",
+        "Predicting",
+        "Measuring",
+        "Making inferences"
+      ]
     },
     {
       "q": "鱼缸里的鱼都游向水面。合理的推断是什么？",
@@ -111,7 +321,28 @@
         "鱼在睡觉",
         "水里没有足够的空气"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yú gāng lǐ de yú dōu yóu xiàng shuǐ miàn hé lǐ de tuī duàn shì shén me",
+      "optionsPy": [
+        "yú gāng tài dà",
+        "shuǐ tài duō le",
+        "yú zài shuì jiào",
+        "shuǐ lǐ méi yǒu zú gòu de kōng qì"
+      ],
+      "ms": "Semua ikan dalam akuarium berenang ke permukaan air. Apakah inferens yang munasabah?",
+      "en": "All the fish in the aquarium swim to the surface of the water. What is a reasonable inference?",
+      "optionsMs": [
+        "Akuarium terlalu besar",
+        "Air terlalu banyak",
+        "Ikan sedang tidur",
+        "Air tidak cukup udara (oksigen)"
+      ],
+      "optionsEn": [
+        "The aquarium is too big",
+        "There is too much water",
+        "The fish are sleeping",
+        "The water does not have enough air (oxygen)"
+      ]
     },
     {
       "q": "根据表，每两年 P 动物的数量有什么变化？",
@@ -122,7 +353,28 @@
         "增加 100 只"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-3/S1_Q12.png"
+      "image": "img/sains-tahun-3/S1_Q12.png",
+      "py": "gēn jù biǎo měi liǎng nián dòng wù de shù liàng yǒu shén me biàn huà",
+      "optionsPy": [
+        "méi yǒu biàn huà",
+        "jiǎn shǎo zhī",
+        "jiǎn shǎo zhī",
+        "zēng jiā zhī"
+      ],
+      "ms": "Berdasarkan jadual, apakah perubahan bilangan haiwan P setiap dua tahun?",
+      "en": "Based on the table, how does the number of animal P change every two years?",
+      "optionsMs": [
+        "Tiada perubahan",
+        "Berkurang 50 ekor",
+        "Berkurang 100 ekor",
+        "Bertambah 100 ekor"
+      ],
+      "optionsEn": [
+        "No change",
+        "Decreases by 50",
+        "Decreases by 100",
+        "Increases by 100"
+      ]
     },
     {
       "q": "根据表，如果变化持续下去，预测 2019 年 P 动物的数量。",
@@ -133,7 +385,28 @@
         "450 只"
       ],
       "marks": 1,
-      "image": "img/sains-tahun-3/S1_Q12.png"
+      "image": "img/sains-tahun-3/S1_Q12.png",
+      "py": "gēn jù biǎo rú guǒ biàn huà chí xù xià qù yù cè nián dòng wù de shù liàng",
+      "optionsPy": [
+        "zhī",
+        "zhī",
+        "zhī",
+        "zhī"
+      ],
+      "ms": "Berdasarkan jadual, jika perubahan berterusan, ramalkan bilangan haiwan P pada tahun 2019.",
+      "en": "Based on the table, if the change continues, predict the number of animal P in 2019.",
+      "optionsMs": [
+        "250 ekor",
+        "550 ekor",
+        "350 ekor",
+        "450 ekor"
+      ],
+      "optionsEn": [
+        "250 animals",
+        "550 animals",
+        "350 animals",
+        "450 animals"
+      ]
     },
     {
       "q": "用黑色纸和白色纸分别包裹两个相同的容器，倒入相同的水后放在太阳下晒一小时。预测哪个容器里的水温比较高？",
@@ -143,7 +416,28 @@
         "黑色纸包裹的容器",
         "两个容器都没有变化"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yòng hēi sè zhǐ hé bái sè zhǐ fēn bié bāo guǒ liǎng gè xiāng tóng de róng qì dào rù xiāng tóng de shuǐ hòu fàng zài tài yáng xià shài yì xiǎo shí yù cè nǎ ge róng qì lǐ de shuǐ wēn bǐ jiào gāo",
+      "optionsPy": [
+        "liǎng gè róng qì yí yàng gāo",
+        "bái sè zhǐ bāo guǒ de róng qì",
+        "hēi sè zhǐ bāo guǒ de róng qì",
+        "liǎng gè róng qì dōu méi yǒu biàn huà"
+      ],
+      "ms": "Dua bekas yang sama dibalut dengan kertas hitam dan kertas putih, diisi air yang sama banyak, lalu dijemur di bawah matahari selama satu jam. Ramalkan bekas manakah yang suhu airnya lebih tinggi?",
+      "en": "Two identical containers are wrapped in black paper and white paper, filled with the same amount of water and left in the sun for one hour. Predict which container has the warmer water.",
+      "optionsMs": [
+        "Kedua-dua bekas sama tinggi",
+        "Bekas yang dibalut kertas putih",
+        "Bekas yang dibalut kertas hitam",
+        "Kedua-dua bekas tidak berubah"
+      ],
+      "optionsEn": [
+        "Both containers are the same",
+        "The container wrapped in white paper",
+        "The container wrapped in black paper",
+        "Neither container changes"
+      ]
     },
     {
       "q": "美华吃了一片橙后皱起眉头，文凯吃了另一片橙后露出笑容。合理的推断是什么？",
@@ -153,7 +447,29 @@
         "美华吃的橙是酸的",
         "两人吃的橙都是苦的"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "měi huá chī le yí piàn chéng hòu zhòu qǐ méi tóu wén kǎi chī le lìng yí piàn chéng hòu lù chū xiào róng hé lǐ de tuī duàn shì shén me",
+      "optionsPy": [
+        "wén kǎi chī de chéng shì suān de",
+        "měi huá chī de chéng shì tián de",
+        "měi huá chī de chéng shì suān de",
+        "liǎng rén chī de chéng dōu shì kǔ de"
+      ],
+      "ms": "Mei Hua mengerutkan dahi selepas makan sepotong oren, manakala Wen Kai tersenyum selepas makan sepotong oren lain. Apakah inferens yang munasabah?",
+      "en": "Mei Hua frowns after eating a slice of orange, while Wen Kai smiles after eating another slice. What is a reasonable inference?",
+      "optionsMs": [
+        "Oren yang dimakan Wen Kai masam",
+        "Oren yang dimakan Mei Hua manis",
+        "Oren yang dimakan Mei Hua masam",
+        "Oren kedua-duanya pahit"
+      ],
+      "optionsEn": [
+        "Wen Kai's orange is sour",
+        "Mei Hua's orange is sweet",
+        "Mei Hua's orange is sour",
+        "Both oranges are bitter"
+      ]
     }
-  ]
+  ],
+  "pinyin": true
 }

@@ -11,7 +11,28 @@
         "1 681 个罐头比 745 个罐头多多少个？",
         "仓库里有 1 681 个罐头，运走 745 个，还剩多少个罐头？"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ yí gè gù shì fú hé suàn shì",
+      "ms": "Cerita manakah yang sepadan dengan ayat matematik 1 681 + 745?",
+      "en": "Which story matches the number sentence 1 681 + 745?",
+      "optionsPy": [
+        "cāng kù lǐ yǒu gè guàn tou zài yùn lái gè gòng yǒu duō shǎo gè guàn tou",
+        "yǒu xiāng guàn tou měi xiāng gè gòng yǒu duō shǎo gè guàn tou",
+        "gè guàn tou bǐ gè guàn tou duō duō shǎo gè",
+        "cāng kù lǐ yǒu gè guàn tou yùn zǒu gè hái shèng duō shǎo gè guàn tou"
+      ],
+      "optionsMs": [
+        "Gudang ada 1 681 tin. 745 tin lagi dihantar masuk. Berapakah jumlah tin?",
+        "Ada 745 kotak tin, setiap kotak 1 681 tin. Berapakah jumlah tin?",
+        "Berapa lebihkah 1 681 tin daripada 745 tin?",
+        "Gudang ada 1 681 tin. 745 tin dihantar keluar. Berapakah tin yang tinggal?"
+      ],
+      "optionsEn": [
+        "A warehouse has 1 681 cans. 745 more are delivered. How many cans are there altogether?",
+        "There are 745 boxes of cans with 1 681 cans in each box. How many cans are there altogether?",
+        "How many more is 1 681 cans than 745 cans?",
+        "A warehouse has 1 681 cans. 745 are taken away. How many cans are left?"
+      ]
     },
     {
       "q": "哪一个故事符合算式 4 250 − 1 360？",
@@ -21,7 +42,28 @@
         "仓库里有 4 250 支牙膏，运出 1 360 支后，还剩多少支？",
         "把 4 250 支牙膏平分成 1 360 份，每份多少支？"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ yí gè gù shì fú hé suàn shì",
+      "ms": "Cerita manakah yang sepadan dengan ayat matematik 4 250 − 1 360?",
+      "en": "Which story matches the number sentence 4 250 − 1 360?",
+      "optionsPy": [
+        "yǒu hé yá gāo měi hé zhī gòng yǒu duō shǎo zhī",
+        "cāng kù lǐ yǒu zhī yá gāo zài yùn lái zhī gòng yǒu duō shǎo zhī",
+        "cāng kù lǐ yǒu zhī yá gāo yùn chū zhī hòu hái shèng duō shǎo zhī",
+        "bǎ zhī yá gāo píng fēn chéng fèn měi fèn duō shǎo zhī"
+      ],
+      "optionsMs": [
+        "Ada 1 360 kotak ubat gigi, setiap kotak 4 250 batang. Berapakah jumlahnya?",
+        "Gudang ada 4 250 batang ubat gigi. 1 360 batang lagi dihantar masuk. Berapakah jumlahnya?",
+        "Gudang ada 4 250 batang ubat gigi. Selepas 1 360 batang dihantar keluar, berapakah yang tinggal?",
+        "4 250 batang ubat gigi dibahagi sama banyak kepada 1 360 bahagian. Berapakah setiap bahagian?"
+      ],
+      "optionsEn": [
+        "There are 1 360 boxes of toothpaste with 4 250 tubes each. How many altogether?",
+        "A warehouse has 4 250 tubes of toothpaste. 1 360 more are delivered. How many altogether?",
+        "A warehouse has 4 250 tubes of toothpaste. After 1 360 are sent out, how many are left?",
+        "4 250 tubes of toothpaste are shared equally into 1 360 parts. How many in each part?"
+      ]
     },
     {
       "q": "哪一个故事符合算式 50 × 6？",
@@ -31,7 +73,28 @@
         "山竹有 6 排，每排 50 个，共有多少个山竹？",
         "有 50 个山竹，再买 6 个，共有多少个？"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ yí gè gù shì fú hé suàn shì",
+      "ms": "Cerita manakah yang sepadan dengan ayat matematik 50 × 6?",
+      "en": "Which story matches the number sentence 50 × 6?",
+      "optionsPy": [
+        "yǒu gè shān zhú chī le gè hái shèng duō shǎo gè",
+        "yǒu gè shān zhú píng fēn chéng pái měi pái duō shǎo gè",
+        "shān zhú yǒu pái měi pái gè gòng yǒu duō shǎo gè shān zhú",
+        "yǒu gè shān zhú zài mǎi gè gòng yǒu duō shǎo gè"
+      ],
+      "optionsMs": [
+        "Ada 50 biji manggis. 6 biji dimakan. Berapakah yang tinggal?",
+        "50 biji manggis dibahagi sama banyak kepada 6 baris. Berapa biji dalam setiap baris?",
+        "Ada 6 baris manggis, setiap baris 50 biji. Berapakah jumlah manggis?",
+        "Ada 50 biji manggis. 6 biji lagi dibeli. Berapakah jumlahnya?"
+      ],
+      "optionsEn": [
+        "There are 50 mangosteens. 6 are eaten. How many are left?",
+        "50 mangosteens are shared equally into 6 rows. How many are in each row?",
+        "There are 6 rows of mangosteens with 50 in each row. How many mangosteens are there altogether?",
+        "There are 50 mangosteens. 6 more are bought. How many altogether?"
+      ]
     },
     {
       "q": "哪一个故事符合算式 462 ÷ 7？",
@@ -41,7 +104,28 @@
         "有 462 个水蓊，吃了 7 个，还剩多少个？",
         "水蓊有 462 个，每 7 个一排，可以排成多少排？"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ yí gè gù shì fú hé suàn shì",
+      "ms": "Cerita manakah yang sepadan dengan ayat matematik 462 ÷ 7?",
+      "en": "Which story matches the number sentence 462 ÷ 7?",
+      "optionsPy": [
+        "shuǐ wěng yǒu pái měi pái gè gòng yǒu duō shǎo gè",
+        "yǒu gè shuǐ wěng zài mǎi gè gòng yǒu duō shǎo gè",
+        "yǒu gè shuǐ wěng chī le gè hái shèng duō shǎo gè",
+        "shuǐ wěng yǒu gè měi gè yì pái kě yǐ pái chéng duō shǎo pái"
+      ],
+      "optionsMs": [
+        "Ada 7 baris jambu air, setiap baris 462 biji. Berapakah jumlahnya?",
+        "Ada 462 biji jambu air. 7 biji lagi dibeli. Berapakah jumlahnya?",
+        "Ada 462 biji jambu air. 7 biji dimakan. Berapakah yang tinggal?",
+        "Ada 462 biji jambu air, setiap 7 biji satu baris. Berapa baris yang boleh dibuat?"
+      ],
+      "optionsEn": [
+        "There are 7 rows of water apples with 462 in each row. How many altogether?",
+        "There are 462 water apples. 7 more are bought. How many altogether?",
+        "There are 462 water apples. 7 are eaten. How many are left?",
+        "There are 462 water apples, 7 in each row. How many rows can be made?"
+      ]
     },
     {
       "q": "一群学生排成 6 列，每列 13 人。学生共有多少人？",
@@ -51,7 +135,10 @@
         "68",
         "78"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì qún xué shēng pái chéng liè měi liè rén xué shēng gòng yǒu duō shǎo rén",
+      "ms": "Sekumpulan murid berbaris dalam 6 barisan, setiap barisan 13 orang. Berapakah jumlah murid?",
+      "en": "A group of pupils lines up in 6 lines with 13 in each line. How many pupils are there altogether?"
     },
     {
       "q": "停车场三层的空车位分别有 351 个、370 个和 325 个。共有多少个空车位？",
@@ -61,7 +148,10 @@
         "721",
         "1 046"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tíng chē chǎng sān céng de kōng chē wèi fēn bié yǒu gè gè hé gè gòng yǒu duō shǎo gè kōng chē wèi",
+      "ms": "Tempat letak kereta ada tiga tingkat dengan 351, 370 dan 325 petak kosong. Berapakah jumlah petak kosong?",
+      "en": "A car park has three levels with 351, 370 and 325 empty spaces. How many empty spaces are there altogether?"
     },
     {
       "q": "问题中问“相差多少”，应该用哪一种运算？",
@@ -71,7 +161,28 @@
         "减法",
         "加法"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wèn tí zhōng wèn xiāng chà duō shǎo yīng gāi yòng nǎ yì zhǒng yùn suàn",
+      "ms": "Jika soalan bertanya \"berapakah bezanya\", operasi apakah yang patut digunakan?",
+      "en": "If a question asks \"what is the difference\", which operation should be used?",
+      "optionsPy": [
+        "chéng fǎ",
+        "chú fǎ",
+        "jiǎn fǎ",
+        "jiā fǎ"
+      ],
+      "optionsMs": [
+        "Darab",
+        "Bahagi",
+        "Tolak",
+        "Tambah"
+      ],
+      "optionsEn": [
+        "Multiplication",
+        "Division",
+        "Subtraction",
+        "Addition"
+      ]
     },
     {
       "q": "有 387 粒碌古果，平分成 9 份。每份有多少粒？",
@@ -81,7 +192,10 @@
         "43",
         "396"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǒu lì lù gǔ guǒ píng fēn chéng fèn měi fèn yǒu duō shǎo lì",
+      "ms": "Ada 387 biji buah langsat dibahagi sama banyak kepada 9 bahagian. Berapa biji dalam setiap bahagian?",
+      "en": "387 langsat fruits are shared equally into 9 portions. How many are in each portion?"
     },
     {
       "q": "文化节的门票编号从 0001 排到 3 000。永发买到编号 0349 的门票（门票按编号顺序卖出）。主办当局还剩多少张票？",
@@ -91,7 +205,10 @@
         "2 650",
         "3 349"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wén huà jié de mén piào biān hào cóng pái dào yǒng fā mǎi dào biān hào de mén piào mén piào àn biān hào shùn xù mài chū zhǔ bàn dāng jú hái shèng duō shǎo zhāng piào",
+      "ms": "Tiket pesta kebudayaan bernombor dari 0001 hingga 3 000. Wing Fatt membeli tiket bernombor 0349 (tiket dijual mengikut urutan nombor). Berapa keping tiket yang masih tinggal pada pihak penganjur?",
+      "en": "Tickets for the culture festival are numbered 0001 to 3 000. Wing Fatt bought ticket number 0349 (tickets are sold in number order). How many tickets do the organisers have left?"
     },
     {
       "q": "根据上表，蓝队得到多少分？",
@@ -102,7 +219,10 @@
         "175"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-2/S6_Q10.png"
+      "image": "img/matematik-tahun-3-unit-2/S6_Q10.png",
+      "py": "gēn jù shàng biǎo lán duì dé dào duō shǎo fēn",
+      "ms": "Berdasarkan jadual di atas, berapakah markah pasukan biru?",
+      "en": "Based on the table above, how many points did the blue team get?"
     },
     {
       "q": "叠杯子比赛共有 246 个参赛者。男参赛者的人数是女参赛者的 2 倍。女参赛者有多少人？",
@@ -112,7 +232,10 @@
         "123",
         "492"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dié bēi zi bǐ sài gòng yǒu gè cān sài zhě nán cān sài zhě de rén shù shì nǚ cān sài zhě de bèi nǚ cān sài zhě yǒu duō shǎo rén",
+      "ms": "Pertandingan menyusun cawan ada 246 orang peserta. Bilangan peserta lelaki ialah 2 kali bilangan peserta perempuan. Berapakah bilangan peserta perempuan?",
+      "en": "A cup-stacking contest has 246 participants. There are twice as many male participants as female. How many female participants are there?"
     },
     {
       "q": "五个人围成一圈玩传手帕游戏，顺时针的次序是：秀婷 → 拉希 → 文龙 → 玲达 → 温妮 → 秀婷。手帕从秀婷开始传，传了 81 次之后，手帕在谁手上？",
@@ -122,7 +245,28 @@
         "温妮",
         "文龙"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wǔ gè rén wéi chéng yì quān wán chuán shǒu pà yóu xì shùn shí zhēn de cì xù shì xiù tíng lā xī wén lóng líng dá wēn nī xiù tíng shǒu pà cóng xiù tíng kāi shǐ chuán chuán le cì zhī hòu shǒu pà zài shuí shǒu shàng",
+      "ms": "Lima orang duduk dalam bulatan dan bermain hantar sapu tangan. Urutan ikut arah jam ialah: Siew Ting → Rashid → Boon Leong → Linda → Winnie → Siew Ting. Sapu tangan bermula daripada Siew Ting. Selepas dihantar 81 kali, siapakah yang memegang sapu tangan itu?",
+      "en": "Five people sit in a circle and pass a handkerchief. The clockwise order is: Siew Ting → Rashid → Boon Leong → Linda → Winnie → Siew Ting. The handkerchief starts with Siew Ting. After 81 passes, who has it?",
+      "optionsPy": [
+        "xiù tíng",
+        "lā xī",
+        "wēn nī",
+        "wén lóng"
+      ],
+      "optionsMs": [
+        "Siew Ting",
+        "Rashid",
+        "Winnie",
+        "Boon Leong"
+      ],
+      "optionsEn": [
+        "Siew Ting",
+        "Rashid",
+        "Winnie",
+        "Boon Leong"
+      ]
     },
     {
       "q": "一本故事书有 2 450 个字，另一本有 4 157 个字。两本故事书的字数相差多少？",
@@ -132,7 +276,10 @@
         "2 307",
         "1 717"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì běn gù shì shū yǒu gè zì lìng yì běn yǒu gè zì liǎng běn gù shì shū de zì shù xiāng chà duō shǎo",
+      "ms": "Sebuah buku cerita ada 2 450 patah perkataan dan sebuah lagi ada 4 157 patah perkataan. Berapakah beza bilangan perkataan dua buku cerita itu?",
+      "en": "One storybook has 2 450 words and another has 4 157 words. What is the difference in the number of words?"
     },
     {
       "q": "图形按 ○□□△○□□△○□⋯⋯ 的规律排列。第 59 个图形是什么？",
@@ -142,7 +289,10 @@
         "△",
         "○"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tú xíng àn de guī lǜ pái liè dì gè tú xíng shì shén me",
+      "ms": "Bentuk disusun mengikut pola ○□□△○□□△○□⋯⋯. Apakah bentuk yang ke-59?",
+      "en": "Shapes are arranged in the pattern ○□□△○□□△○□⋯⋯. What is the 59th shape?"
     },
     {
       "q": "一个网袋能装 150 至 250 颗洋葱。8 个相同的网袋能装得下 1 500 颗洋葱吗？",
@@ -152,7 +302,29 @@
         "不能，因为 8 × 250 = 2 000，比 1 500 多",
         "不能，因为 8 × 150 = 1 200，比 1 500 少"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí gè wǎng dài néng zhuāng zhì kē yáng cōng gè xiāng tóng de wǎng dài néng zhuāng de xià kē yáng cōng ma",
+      "ms": "Satu beg jaring boleh mengisi 150 hingga 250 biji bawang. Bolehkah 8 beg jaring yang sama mengisi 1 500 biji bawang?",
+      "en": "One net bag can hold 150 to 250 onions. Can 8 of the same net bags hold 1 500 onions?",
+      "optionsPy": [
+        "néng yīn wèi zài hé zhī jiān",
+        "néng yīn wèi bǐ shǎo",
+        "bù néng yīn wèi bǐ duō",
+        "bù néng yīn wèi bǐ shǎo"
+      ],
+      "optionsMs": [
+        "Boleh, kerana 1 500 berada di antara 1 200 dan 2 000",
+        "Boleh, kerana 1 500 kurang daripada 1 200",
+        "Tidak boleh, kerana 8 × 250 = 2 000, lebih daripada 1 500",
+        "Tidak boleh, kerana 8 × 150 = 1 200, kurang daripada 1 500"
+      ],
+      "optionsEn": [
+        "Yes, because 1 500 is between 1 200 and 2 000",
+        "Yes, because 1 500 is less than 1 200",
+        "No, because 8 × 250 = 2 000, which is more than 1 500",
+        "No, because 8 × 150 = 1 200, which is less than 1 500"
+      ]
     }
-  ]
+  ],
+  "pinyin": true
 }

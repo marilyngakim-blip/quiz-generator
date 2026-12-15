@@ -71,7 +71,10 @@
         "4 l",
         "3 l"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tǒng shí yóu gòng měi tǒng yí yàng duō měi tǒng yǒu duō shǎo shí yóu",
+      "ms": "8 tin minyak masak mengandungi 24 l semuanya, dan setiap tin sama banyak. Berapa banyakkah minyak masak dalam setiap tin?",
+      "en": "8 tins of cooking oil hold 24 l altogether, the same amount in each. How much oil is in each tin?"
     },
     {
       "q": "1 l 500 ml + 500 ml = ？",
@@ -92,7 +95,10 @@
         "3 l 40 ml"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-6/S3_Q9.png"
+      "image": "img/matematik-tahun-3-unit-6/S3_Q9.png",
+      "py": "gēn jù shàng tú liáng hú lǐ yǒu duō shǎo shuǐ",
+      "ms": "Berdasarkan rajah di atas, berapakah isi padu air di dalam jag penyukat itu?",
+      "en": "Based on the diagram above, how much water is in the measuring jug?"
     },
     {
       "q": "柠檬汁有 450 ml，橙汁有 1 l 200 ml，苹果汁有 850 ml。三种果汁共有多少？",
@@ -102,7 +108,10 @@
         "2 l 500 ml",
         "2 l 400 ml"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "níng méng zhī yǒu chéng zhī yǒu píng guǒ zhī yǒu sān zhǒng guǒ zhī gòng yǒu duō shǎo",
+      "ms": "Ada 450 ml jus lemon, 1 l 200 ml jus oren dan 850 ml jus epal. Berapakah jumlah ketiga-tiga jus itu?",
+      "en": "There are 450 ml of lemon juice, 1 l 200 ml of orange juice and 850 ml of apple juice. How much juice is there altogether?"
     },
     {
       "q": "有 24 l 的漆，画壁画用了 15 l 750 ml。还剩多少漆？",
@@ -112,7 +121,10 @@
         "9 l 250 ml",
         "8 l 250 ml"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǒu de qī huà bì huà yòng le hái shèng duō shǎo qī",
+      "ms": "Ada 24 l cat. 15 l 750 ml digunakan untuk melukis mural. Berapakah cat yang tinggal?",
+      "en": "There are 24 l of paint. 15 l 750 ml was used to paint a mural. How much paint is left?"
     },
     {
       "q": "6 杯果汁，每杯 250 ml。共有多少果汁？",
@@ -122,7 +134,10 @@
         "15 l",
         "1 l 250 ml"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bēi guǒ zhī měi bēi gòng yǒu duō shǎo guǒ zhī",
+      "ms": "Ada 6 cawan jus, setiap cawan 250 ml. Berapakah jumlah jus?",
+      "en": "There are 6 cups of juice with 250 ml in each. How much juice is there altogether?"
     },
     {
       "q": "把 2 l 果汁平分到 8 个杯子里。每个杯子有多少果汁？",
@@ -132,7 +147,10 @@
         "25 ml",
         "200 ml"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ guǒ zhī píng fēn dào gè bēi zi lǐ měi gè bēi zi yǒu duō shǎo guǒ zhī",
+      "ms": "2 l jus dituang sama banyak ke dalam 8 biji cawan. Berapakah jus dalam setiap cawan?",
+      "en": "2 l of juice is poured equally into 8 cups. How much juice is in each cup?"
     },
     {
       "q": "志华每天喝 1 l 500 ml 的水。他一个星期（7 天）共喝多少水？",
@@ -142,7 +160,10 @@
         "8 l 500 ml",
         "7 l 500 ml"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhì huá měi tiān hē de shuǐ tā yí gè xīng qī tiān gòng hē duō shǎo shuǐ",
+      "ms": "Chee Wah minum 1 l 500 ml air setiap hari. Berapakah jumlah air yang diminumnya dalam seminggu (7 hari)?",
+      "en": "Chee Wah drinks 1 l 500 ml of water every day. How much water does he drink in one week (7 days)?"
     },
     {
       "q": "一个瓶子装满 1 l 200 ml 的水。把水倒进 3 个杯子，每杯 350 ml。瓶子里还剩多少水？",
@@ -152,7 +173,11 @@
         "50 ml",
         "250 ml"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí gè píng zi zhuāng mǎn de shuǐ bǎ shuǐ dào jìn gè bēi zi měi bēi píng zi lǐ hái shèng duō shǎo shuǐ",
+      "ms": "Sebuah botol penuh dengan 1 l 200 ml air. Air itu dituang ke dalam 3 biji cawan, setiap cawan 350 ml. Berapakah air yang tinggal di dalam botol?",
+      "en": "A bottle is full with 1 l 200 ml of water. The water is poured into 3 cups, 350 ml in each. How much water is left in the bottle?"
     }
-  ]
+  ],
+  "pinyin": true
 }

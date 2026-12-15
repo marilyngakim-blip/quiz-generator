@@ -11,7 +11,10 @@
         "60",
         "600"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 30 × 2 =",
+      "en": "Calculate: 30 × 2 ="
     },
     {
       "q": "计算：4 000 × 2 =",
@@ -21,7 +24,10 @@
         "80 000",
         "6 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 4 000 × 2 =",
+      "en": "Calculate: 4 000 × 2 ="
     },
     {
       "q": "每个盒子里有 4 个月饼。21 个盒子里共有多少个月饼？",
@@ -31,7 +37,10 @@
         "48",
         "25"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "měi gè hé zi lǐ yǒu gè yuè bǐng gè hé zi lǐ gòng yǒu duō shǎo gè yuè bǐng",
+      "ms": "Setiap kotak ada 4 biji kuih bulan. Berapakah jumlah kuih bulan dalam 21 kotak?",
+      "en": "Each box has 4 mooncakes. How many mooncakes are there in 21 boxes?"
     },
     {
       "q": "计算：5 × 34 =",
@@ -41,7 +50,10 @@
         "170",
         "39"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 5 × 34 =",
+      "en": "Calculate: 5 × 34 ="
     },
     {
       "q": "计算：213 × 3 =",
@@ -51,7 +63,10 @@
         "693",
         "609"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 213 × 3 =",
+      "en": "Calculate: 213 × 3 ="
     },
     {
       "q": "计算：128 × 7 =",
@@ -61,7 +76,10 @@
         "846",
         "856"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 128 × 7 =",
+      "en": "Calculate: 128 × 7 ="
     },
     {
       "q": "计算：97 × 10 =",
@@ -71,7 +89,10 @@
         "9 700",
         "970"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 97 × 10 =",
+      "en": "Calculate: 97 × 10 ="
     },
     {
       "q": "计算：1 000 × 9 =",
@@ -81,7 +102,10 @@
         "90 000",
         "9 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 1 000 × 9 =",
+      "en": "Calculate: 1 000 × 9 ="
     },
     {
       "q": "1 034 块饼干的 8 倍是多少块？",
@@ -91,7 +115,10 @@
         "8 272",
         "8 072"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "kuài bǐng gān de bèi shì duō shǎo kuài",
+      "ms": "Berapakah 8 kali 1 034 keping biskut?",
+      "en": "What is 8 times 1 034 biscuits?"
     },
     {
       "q": "计算：1 612 × 4 =",
@@ -101,7 +128,10 @@
         "4 448",
         "6 448"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 1 612 × 4 =",
+      "en": "Calculate: 1 612 × 4 ="
     },
     {
       "q": "根据上图，输入的数目是 690，输出的数目是多少？",
@@ -112,7 +142,10 @@
         "4 134"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-2/S3_Q11.png"
+      "image": "img/matematik-tahun-3-unit-2/S3_Q11.png",
+      "py": "gēn jù shàng tú shū rù de shù mù shì shū chū de shù mù shì duō shǎo",
+      "ms": "Berdasarkan rajah di atas, jika nombor input ialah 690, berapakah nombor output?",
+      "en": "Based on the diagram above, if the input number is 690, what is the output number?"
     },
     {
       "q": "一辆货车每次运 2 628 个箱子。它运了 3 次，共运了多少个箱子？",
@@ -122,7 +155,10 @@
         "2 631",
         "6 884"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí liàng huò chē měi cì yùn gè xiāng zi tā yùn le cì gòng yùn le duō shǎo gè xiāng zi",
+      "ms": "Sebuah lori mengangkut 2 628 buah kotak setiap kali. Lori itu membuat 3 kali perjalanan. Berapakah jumlah kotak yang diangkut?",
+      "en": "A lorry carries 2 628 boxes each trip. It made 3 trips. How many boxes did it carry altogether?"
     },
     {
       "q": "18 + 19 + 20 + 21 + 22 可以用哪一个乘法算式快速算出总和？",
@@ -132,7 +168,10 @@
         "18 × 5",
         "22 × 5"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "kě yǐ yòng nǎ yí gè chéng fǎ suàn shì kuài sù suàn chū zǒng hé",
+      "ms": "Ayat darab manakah yang boleh digunakan untuk mengira jumlah 18 + 19 + 20 + 21 + 22 dengan cepat?",
+      "en": "Which multiplication sentence can quickly give the total of 18 + 19 + 20 + 21 + 22?"
     },
     {
       "q": "每包有 125 张贴纸。8 包共有多少张贴纸？",
@@ -142,7 +181,10 @@
         "1 000",
         "133"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "měi bāo yǒu zhāng tiē zhǐ bāo gòng yǒu duō shǎo zhāng tiē zhǐ",
+      "ms": "Setiap peket ada 125 keping pelekat. Berapakah jumlah pelekat dalam 8 peket?",
+      "en": "Each packet has 125 stickers. How many stickers are there in 8 packets?"
     },
     {
       "q": "阿明先算 1 034 × 4，再把结果乘以 2，得到 8 × 1 034 的答案。以下哪一个算式也等于 8 × 1 034？",
@@ -152,7 +194,11 @@
         "1 034 + 8",
         "1 034 × 6 + 2"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "ā míng xiān suàn zài bǎ jié guǒ chéng yǐ dé dào de dá àn yǐ xià nǎ yí gè suàn shì yě děng yú",
+      "ms": "Amin mengira 1 034 × 4 dahulu, kemudian mendarab hasilnya dengan 2 untuk mendapat jawapan 8 × 1 034. Ayat matematik manakah yang juga sama dengan 8 × 1 034?",
+      "en": "Amin first worked out 1 034 × 4, then multiplied the result by 2 to get 8 × 1 034. Which number sentence also equals 8 × 1 034?"
     }
-  ]
+  ],
+  "pinyin": true
 }

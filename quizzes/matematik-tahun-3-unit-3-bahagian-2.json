@@ -21,7 +21,10 @@
         "²⁄₈",
         "¹⁄₂"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiě chéng zuì jiǎn fēn shù",
+      "ms": "¹⁄₄ + ¹⁄₄ = ? (Tulis dalam bentuk termudah)",
+      "en": "¹⁄₄ + ¹⁄₄ = ? (Write it in simplest form)"
     },
     {
       "q": "⁵⁄₇ − ⁴⁄₇ = ？",
@@ -41,7 +44,10 @@
         "⁵⁄₆",
         "¹⁄₂"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiě chéng zuì jiǎn fēn shù",
+      "ms": "⁵⁄₆ − ¹⁄₆ = ? (Tulis dalam bentuk termudah)",
+      "en": "⁵⁄₆ − ¹⁄₆ = ? (Write it in simplest form)"
     },
     {
       "q": "¹⁄₃ + ²⁄₉ = ？",
@@ -71,7 +77,10 @@
         "¹⁄₆",
         "²⁄₃"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiě chéng zuì jiǎn fēn shù",
+      "ms": "⁵⁄₆ − ¹⁄₃ = ? (Tulis dalam bentuk termudah)",
+      "en": "⁵⁄₆ − ¹⁄₃ = ? (Write it in simplest form)"
     },
     {
       "q": "³⁄₄ − ²⁄₈ = ？（写成最简分数）",
@@ -81,7 +90,10 @@
         "¹⁄₂",
         "¹⁄₈"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiě chéng zuì jiǎn fēn shù",
+      "ms": "³⁄₄ − ²⁄₈ = ? (Tulis dalam bentuk termudah)",
+      "en": "³⁄₄ − ²⁄₈ = ? (Write it in simplest form)"
     },
     {
       "q": "哥哥吃了 ¹⁄₄ 个葱油饼，妹妹也吃了 ¹⁄₄ 个葱油饼。他们共吃了几分之几个葱油饼？",
@@ -91,7 +103,10 @@
         "¹⁄₂",
         "¹⁄₁₆"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gē gē chī le gè cōng yóu bǐng mèi mèi yě chī le gè cōng yóu bǐng tā men gòng chī le jǐ fēn zhī jǐ gè cōng yóu bǐng",
+      "ms": "Abang makan ¹⁄₄ keping roti bawang dan adik perempuan juga makan ¹⁄₄ keping. Mereka makan pecahan berapa keping roti bawang semuanya?",
+      "en": "Big brother ate ¹⁄₄ of a scallion pancake and little sister also ate ¹⁄₄. What fraction of a scallion pancake did they eat altogether?"
     },
     {
       "q": "第一个鸟蛋重 ⁵⁄₆ g，第二个比第一个轻 ¹⁄₃ g。第二个鸟蛋重多少 g？",
@@ -101,7 +116,10 @@
         "⁷⁄₆ g",
         "¹⁄₂ g"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dì yī gè niǎo dàn zhòng dì èr gè bǐ dì yī gè qīng dì èr gè niǎo dàn zhòng duō shǎo",
+      "ms": "Telur burung pertama berjisim ⁵⁄₆ g. Telur kedua ¹⁄₃ g lebih ringan daripada telur pertama. Berapakah jisim telur kedua dalam g?",
+      "en": "The first bird's egg has a mass of ⁵⁄₆ g. The second is ¹⁄₃ g lighter than the first. What is the mass of the second egg in g?"
     },
     {
       "q": "静雯喝了 ⁸⁄₁₀ 盒牛奶，妹妹喝了 ¹⁄₅ 盒牛奶。她们共喝了多少盒牛奶？",
@@ -111,7 +129,28 @@
         "1 盒",
         "⁹⁄₁₀ 盒"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jìng wén hē le hé niú nǎi mèi mèi hē le hé niú nǎi tā men gòng hē le duō shǎo hé niú nǎi",
+      "ms": "Ching Wen minum ⁸⁄₁₀ kotak susu dan adiknya minum ¹⁄₅ kotak susu. Berapa kotak susu yang mereka minum semuanya?",
+      "en": "Ching Wen drank ⁸⁄₁₀ of a box of milk and her little sister drank ¹⁄₅ of a box. How many boxes of milk did they drink altogether?",
+      "optionsPy": [
+        "hé",
+        "hé",
+        "hé",
+        "hé"
+      ],
+      "optionsMs": [
+        "⁷⁄₁₀ kotak",
+        "⁹⁄₁₅ kotak",
+        "1 kotak",
+        "⁹⁄₁₀ kotak"
+      ],
+      "optionsEn": [
+        "⁷⁄₁₀ box",
+        "⁹⁄₁₅ box",
+        "1 box",
+        "⁹⁄₁₀ box"
+      ]
     },
     {
       "q": "桌上有 ⁷⁄₈ 个比萨，哥哥吃了 ³⁄₄ 个比萨。还剩几分之几个比萨？",
@@ -121,7 +160,10 @@
         "¹⁄₈",
         "⁵⁄₈"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhuō shàng yǒu gè bǐ sà gē gē chī le gè bǐ sà hái shèng jǐ fēn zhī jǐ gè bǐ sà",
+      "ms": "Ada ⁷⁄₈ biji piza di atas meja. Abang makan ³⁄₄ biji piza. Berapakah pecahan piza yang tinggal?",
+      "en": "There is ⁷⁄₈ of a pizza on the table. Big brother ate ³⁄₄ of a pizza. What fraction of a pizza is left?"
     },
     {
       "q": "A⁄₃ + B⁄₆ = ¹⁄₂，A 和 B 都是不等于 0 的整数。A 和 B 是什么数目？",
@@ -131,7 +173,10 @@
         "A = 1，B = 3",
         "A = 2，B = 1"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "hé dōu shì bù děng yú de zhěng shù hé shì shén me shù mù",
+      "ms": "A⁄₃ + B⁄₆ = ¹⁄₂, dan A dan B ialah nombor bulat yang bukan 0. Apakah nombor A dan B?",
+      "en": "A⁄₃ + B⁄₆ = ¹⁄₂, and A and B are whole numbers that are not 0. What are A and B?"
     },
     {
       "q": "一个蛋糕切成 9 份。根据上图，我拿了 ¹⁄₉ 个（蓝色），你拿了 ¹⁄₃ 个（橙色）。还剩几分之几个蛋糕？",
@@ -142,7 +187,10 @@
         "⁸⁄₉"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-3/S2_Q14.png"
+      "image": "img/matematik-tahun-3-unit-3/S2_Q14.png",
+      "py": "yí gè dàn gāo qiè chéng fèn gēn jù shàng tú wǒ ná le gè lán sè nǐ ná le gè chéng sè hái shèng jǐ fēn zhī jǐ gè dàn gāo",
+      "ms": "Sebiji kek dipotong kepada 9 bahagian. Berdasarkan rajah di atas, saya ambil ¹⁄₉ biji (biru) dan awak ambil ¹⁄₃ biji (jingga). Berapakah pecahan kek yang tinggal?",
+      "en": "A cake is cut into 9 pieces. Based on the diagram above, I took ¹⁄₉ (blue) and you took ¹⁄₃ (orange). What fraction of the cake is left?"
     },
     {
       "q": "永辉要 ³⁄₈ 个馅饼，慧慧要 ¹⁄₄ 个馅饼。馅饼最少要切成几块大小相同的块，才能分给他们？",
@@ -152,7 +200,29 @@
         "4 块",
         "12 块"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǒng huī yào gè xiàn bǐng huì huì yào gè xiàn bǐng xiàn bǐng zuì shǎo yào qiè chéng jǐ kuài dà xiǎo xiāng tóng de kuài cái néng fēn gěi tā men",
+      "ms": "Wing Fai mahu ³⁄₈ biji pai dan Hui Hui mahu ¹⁄₄ biji pai. Pai itu perlu dipotong kepada sekurang-kurangnya berapa ketul yang sama besar supaya boleh dibahagikan kepada mereka?",
+      "en": "Wing Fai wants ³⁄₈ of a pie and Hui Hui wants ¹⁄₄ of a pie. What is the smallest number of equal pieces the pie must be cut into so it can be shared between them?",
+      "optionsPy": [
+        "kuài",
+        "kuài",
+        "kuài",
+        "kuài"
+      ],
+      "optionsMs": [
+        "8 ketul",
+        "7 ketul",
+        "4 ketul",
+        "12 ketul"
+      ],
+      "optionsEn": [
+        "8 pieces",
+        "7 pieces",
+        "4 pieces",
+        "12 pieces"
+      ]
     }
-  ]
+  ],
+  "pinyin": true
 }

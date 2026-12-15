@@ -12,7 +12,10 @@
         "⁠0.4%"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-3/S4_Q1.png"
+      "image": "img/matematik-tahun-3-unit-3/S4_Q1.png",
+      "py": "gēn jù shàng miàn de bǎi gé tú lán sè bù fèn zhàn le bǎi fēn zhī jǐ",
+      "ms": "Berdasarkan grid seratus petak di atas, bahagian biru ialah berapa peratus?",
+      "en": "Based on the hundred square above, what percentage is blue?"
     },
     {
       "q": "52% 读作什么？",
@@ -22,7 +25,28 @@
         "五十二百分",
         "百分之五十二"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dú zuò shén me",
+      "ms": "Bagaimanakah 52% dibaca?",
+      "en": "How is 52% read?",
+      "optionsPy": [
+        "bǎi fēn zhī èr shí wǔ",
+        "wǔ shí èr fēn zhī yì bǎi",
+        "wǔ shí èr bǎi fēn",
+        "bǎi fēn zhī wǔ shí èr"
+      ],
+      "optionsMs": [
+        "dua puluh lima peratus",
+        "seratus per lima puluh dua",
+        "lima puluh dua perseratus",
+        "lima puluh dua peratus"
+      ],
+      "optionsEn": [
+        "twenty-five percent",
+        "one hundred over fifty-two",
+        "fifty-two hundred",
+        "fifty-two percent"
+      ]
     },
     {
       "q": "把 ²⁵⁄₁₀₀ 写成百分比。",
@@ -32,17 +56,23 @@
         "25%",
         "⁠0.25%"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ xiě chéng bǎi fēn bǐ",
+      "ms": "Tulis ²⁵⁄₁₀₀ sebagai peratus.",
+      "en": "Write ²⁵⁄₁₀₀ as a percentage."
     },
     {
-      "q": "把 9% 写成百分数。",
+      "q": "把 9% 写成分数。",
       "options": [
         "⁹⁄₁₀",
         "¹⁰⁰⁄₉",
         "⁹⁄₁₀₀",
         "⁹¹⁄₁₀₀"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ xiě chéng fèn shù",
+      "ms": "Tulis 9% sebagai pecahan.",
+      "en": "Write 9% as a fraction."
     },
     {
       "q": "把 0.32 写成百分比。",
@@ -52,7 +82,10 @@
         "⁠0.32%",
         "68%"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ xiě chéng bǎi fēn bǐ",
+      "ms": "Tulis 0.32 sebagai peratus.",
+      "en": "Write 0.32 as a percentage."
     },
     {
       "q": "把 40% 写成小数。",
@@ -62,7 +95,10 @@
         "⁠0.04",
         "40"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ xiě chéng xiǎo shù",
+      "ms": "Tulis 40% sebagai perpuluhan.",
+      "en": "Write 40% as a decimal."
     },
     {
       "q": "40% + 52% = ？",
@@ -82,7 +118,10 @@
         "¹⁰⁰⁄₉₃",
         "⁹³⁄₁₀"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhè lǐ yǒu gè tāng yuán qí zhōng gè shì bái sè de bái sè tāng yuán zhàn le duō shǎo",
+      "ms": "Di sini ada 100 biji ladu dan 93 biji daripadanya berwarna putih. Ladu putih ialah berapa bahagian daripada semuanya?",
+      "en": "There are 100 glutinous rice balls here, and 93 of them are white. What part of them are white?"
     },
     {
       "q": "生活营有 100 个小孩，其中 38% 是男孩。有多少个女孩？",
@@ -92,7 +131,10 @@
         "62",
         "72"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shēng huó yíng yǒu gè xiǎo hái qí zhōng shì nán hái yǒu duō shǎo gè nǚ hái",
+      "ms": "Ada 100 orang kanak-kanak di kem, dan 38% daripadanya lelaki. Berapakah bilangan kanak-kanak perempuan?",
+      "en": "There are 100 children at a camp, and 38% of them are boys. How many girls are there?"
     },
     {
       "q": "根据上面的百格图，红色占 30%，其余的格子要涂上蓝色和黄色，而且两种颜色的格子一样多。蓝色要涂多少格？",
@@ -103,7 +145,10 @@
         "30"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-3/S4_Q10.png"
+      "image": "img/matematik-tahun-3-unit-3/S4_Q10.png",
+      "py": "gēn jù shàng miàn de bǎi gé tú hóng sè zhàn qí yú de gé zi yào tú shàng lán sè hé huáng sè ér qiě liǎng zhǒng yán sè de gé zi yí yàng duō lán sè yào tú duō shǎo gé",
+      "ms": "Berdasarkan grid seratus petak di atas, warna merah ialah 30%. Petak yang selebihnya perlu diwarnakan biru dan kuning dengan bilangan yang sama. Berapa petak yang perlu diwarnakan biru?",
+      "en": "Based on the hundred square above, red is 30%. The remaining squares are to be coloured blue and yellow, with the same number of each. How many squares should be blue?"
     },
     {
       "q": "胜洋搓了 0.18 的汤圆，薇薇搓了 19% 的汤圆。谁搓得比较多？",
@@ -113,7 +158,28 @@
         "两个人搓得一样多",
         "胜洋，因为 0.18 = 18%，比 19% 大"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shèng yáng cuō le de tāng yuán wēi wēi cuō le de tāng yuán shuí cuō de bǐ jiào duō",
+      "ms": "Seng Yong menggolek 0.18 daripada ladu dan Wei Wei menggolek 19% daripada ladu. Siapakah yang menggolek lebih banyak?",
+      "en": "Seng Yong rolled 0.18 of the rice balls and Wei Wei rolled 19%. Who rolled more?",
+      "optionsPy": [
+        "shèng yáng yīn wèi shì xiǎo shù bǐ jiào dà",
+        "wēi wēi yīn wèi bǐ dà",
+        "liǎng gè rén cuō dé yí yàng duō",
+        "shèng yáng yīn wèi bǐ dà"
+      ],
+      "optionsMs": [
+        "Seng Yong, kerana 0.18 ialah perpuluhan, jadi lebih besar",
+        "Wei Wei, kerana 19% = 0.19, lebih besar daripada 0.18",
+        "Kedua-duanya menggolek sama banyak",
+        "Seng Yong, kerana 0.18 = 18%, lebih besar daripada 19%"
+      ],
+      "optionsEn": [
+        "Seng Yong, because 0.18 is a decimal, so it is bigger",
+        "Wei Wei, because 19% = 0.19, which is greater than 0.18",
+        "They both rolled the same amount",
+        "Seng Yong, because 0.18 = 18%, which is greater than 19%"
+      ]
     },
     {
       "q": "100 个球中，蓝色的球占 20%，绿色的球占 38%。蓝色和绿色的球共占百分之几？",
@@ -123,7 +189,10 @@
         "42%",
         "48%"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gè qiú zhōng lán sè de qiú zhàn lǜ sè de qiú zhàn lán sè hé lǜ sè de qiú gòng zhàn bǎi fēn zhī jǐ",
+      "ms": "Daripada 100 biji bola, bola biru ialah 20% dan bola hijau ialah 38%. Bola biru dan hijau semuanya berapa peratus?",
+      "en": "Of 100 balls, 20% are blue and 38% are green. What percentage are blue and green altogether?"
     },
     {
       "q": "妈妈原有 0.92 kg 的面粉，用了 0.78 kg 来烘焙饼干。还剩多少 kg 的面粉？",
@@ -133,7 +202,10 @@
         "1.70 kg",
         "0.16 kg"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "mā mā yuán yǒu de miàn fěn yòng le lái hōng bèi bǐng gān hái shèng duō shǎo de miàn fěn",
+      "ms": "Ibu ada 0.92 kg tepung dan menggunakan 0.78 kg untuk membakar biskut. Berapa kg tepung yang tinggal?",
+      "en": "Mother had 0.92 kg of flour and used 0.78 kg to bake biscuits. How many kg of flour are left?"
     },
     {
       "q": "心悦比景鸿高 0.08 m，启明比心悦高 0.15 m。启明比景鸿高多少 m？",
@@ -143,7 +215,10 @@
         "0.13 m",
         "0.23 m"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xīn yuè bǐ jǐng hóng gāo qǐ míng bǐ xīn yuè gāo qǐ míng bǐ jǐng hóng gāo duō shǎo",
+      "ms": "Sim Yuet 0.08 m lebih tinggi daripada Keng Hong, dan Kai Ming 0.15 m lebih tinggi daripada Sim Yuet. Berapa m Kai Ming lebih tinggi daripada Keng Hong?",
+      "en": "Sim Yuet is 0.08 m taller than Keng Hong, and Kai Ming is 0.15 m taller than Sim Yuet. How many m taller is Kai Ming than Keng Hong?"
     },
     {
       "q": "乐儿有 8 支蓝笔、12 支红笔和 16 支黑笔。她把每种颜色的笔都送出 ¹⁄₄。乐儿共送出多少支笔？",
@@ -153,7 +228,11 @@
         "36",
         "9"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "lè ér yǒu zhī lán bǐ zhī hóng bǐ hé zhī hēi bǐ tā bǎ měi zhǒng yán sè de bǐ dōu sòng chū lè ér gòng sòng chū duō shǎo zhī bǐ",
+      "ms": "Lok Yee ada 8 batang pen biru, 12 batang pen merah dan 16 batang pen hitam. Dia memberikan ¹⁄₄ daripada setiap warna pen. Berapa batang pen yang diberikan semuanya?",
+      "en": "Lok Yee has 8 blue pens, 12 red pens and 16 black pens. She gives away ¹⁄₄ of each colour. How many pens does she give away altogether?"
     }
-  ]
+  ],
+  "pinyin": true
 }

@@ -11,7 +11,10 @@
         "1 260",
         "1 460"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 160 + 1 200 =",
+      "en": "Calculate: 160 + 1 200 ="
     },
     {
       "q": "计算：2 762 + 3 105 =",
@@ -21,7 +24,10 @@
         "5 857",
         "5 877"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 2 762 + 3 105 =",
+      "en": "Calculate: 2 762 + 3 105 ="
     },
     {
       "q": "3 个千 + 15 个百 =",
@@ -31,7 +37,10 @@
         "4 050",
         "4 500"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gè qiān gè bǎi",
+      "ms": "3 ribu + 15 ratus =",
+      "en": "3 thousands + 15 hundreds ="
     },
     {
       "q": "计算：725 + 466 =",
@@ -41,7 +50,10 @@
         "1 101",
         "1 191"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 725 + 466 =",
+      "en": "Calculate: 725 + 466 ="
     },
     {
       "q": "计算：3 999 + 732 =",
@@ -51,7 +63,10 @@
         "3 731",
         "4 721"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 3 999 + 732 =",
+      "en": "Calculate: 3 999 + 732 ="
     },
     {
       "q": "计算：1 723 + 51 + 120 =",
@@ -61,7 +76,10 @@
         "1 884",
         "1 794"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 1 723 + 51 + 120 =",
+      "en": "Calculate: 1 723 + 51 + 120 ="
     },
     {
       "q": "计算：6 531 + 2 052 =",
@@ -71,7 +89,10 @@
         "8 573",
         "8 593"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 6 531 + 2 052 =",
+      "en": "Calculate: 6 531 + 2 052 ="
     },
     {
       "q": "160 + 1 200 = 1 200 + □，□ 是多少？",
@@ -81,7 +102,10 @@
         "1 360",
         "160"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shì duō shǎo",
+      "ms": "160 + 1 200 = 1 200 + □. Berapakah □?",
+      "en": "160 + 1 200 = 1 200 + □. What is □?"
     },
     {
       "q": "根据上表，日丽村的居民有多少人？",
@@ -92,7 +116,10 @@
         "7 853"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-2/S1_Q9.png"
+      "image": "img/matematik-tahun-3-unit-2/S1_Q9.png",
+      "py": "gēn jù shàng biǎo rì lì cūn de jū mín yǒu duō shǎo rén",
+      "ms": "Berdasarkan jadual di atas, berapakah bilangan penduduk Kampung Ri Li?",
+      "en": "Based on the table above, how many residents does Ri Li Village have?"
     },
     {
       "q": "2 978 + □ = 4 578，□ 是多少？",
@@ -102,7 +129,10 @@
         "1 600",
         "2 600"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shì duō shǎo",
+      "ms": "2 978 + □ = 4 578. Berapakah □?",
+      "en": "2 978 + □ = 4 578. What is □?"
     },
     {
       "q": "估算 5 198 + 1 462。哪一个估算最接近计算结果？",
@@ -112,7 +142,10 @@
         "5 000 + 1 000",
         "5 200 + 1 400"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gū suàn nǎ yí gè gū suàn zuì jiē jìn jì suàn jié guǒ",
+      "ms": "Anggarkan 5 198 + 1 462. Anggaran manakah yang paling hampir dengan jawapan sebenar?",
+      "en": "Estimate 5 198 + 1 462. Which estimate is closest to the actual answer?"
     },
     {
       "q": "计算：734 + 709 + 756 =",
@@ -122,7 +155,10 @@
         "2 189",
         "2 299"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 734 + 709 + 756 =",
+      "en": "Calculate: 734 + 709 + 756 ="
     },
     {
       "q": "图书馆星期一借出 2 430 本书，星期二借出 2 248 本书，星期三借出 2 075 本书。三天共借出多少本书？",
@@ -132,7 +168,10 @@
         "6 653",
         "6 743"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tú shū guǎn xīng qī yī jiè chū běn shū xīng qī èr jiè chū běn shū xīng qī sān jiè chū běn shū sān tiān gòng jiè chū duō shǎo běn shū",
+      "ms": "Perpustakaan meminjamkan 2 430 buah buku pada hari Isnin, 2 248 buah pada hari Selasa dan 2 075 buah pada hari Rabu. Berapakah jumlah buku yang dipinjamkan dalam tiga hari itu?",
+      "en": "The library lent out 2 430 books on Monday, 2 248 on Tuesday and 2 075 on Wednesday. How many books were lent out in the three days altogether?"
     },
     {
       "q": "一个加数加 1，另一个加数减 1，和保持不变。哪一个算式的和与 2 999 + 456 相同？",
@@ -142,7 +181,10 @@
         "3 000 + 455",
         "3 000 + 456"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí gè jiā shù jiā lìng yí gè jiā shù jiǎn hé bǎo chí bú biàn nǎ yí gè suàn shì de hé yǔ xiāng tóng",
+      "ms": "Jika satu nombor yang ditambah ditambah 1 dan satu lagi ditolak 1, hasil tambahnya tidak berubah. Ayat matematik manakah yang mempunyai hasil tambah yang sama dengan 2 999 + 456?",
+      "en": "If one addend is increased by 1 and the other is decreased by 1, the sum stays the same. Which number sentence has the same sum as 2 999 + 456?"
     },
     {
       "q": "用数字 1 至 9（每个数字只用一次）组成三个三位数。它们的总和最大可以是多少？",
@@ -152,7 +194,11 @@
         "2 556",
         "2 646"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yòng shù zì zhì měi gè shù zì zhǐ yòng yí cì zǔ chéng sān gè sān wèi shù tā men de zǒng hé zuì dà kě yǐ shì duō shǎo",
+      "ms": "Gunakan digit 1 hingga 9 (setiap digit sekali sahaja) untuk membentuk tiga nombor tiga digit. Berapakah hasil tambah yang paling besar?",
+      "en": "Use the digits 1 to 9 (each digit only once) to make three three-digit numbers. What is the greatest possible sum?"
     }
-  ]
+  ],
+  "pinyin": true
 }

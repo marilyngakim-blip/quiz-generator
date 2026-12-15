@@ -11,7 +11,10 @@
         "20",
         "80"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 40 ÷ 2 =",
+      "en": "Calculate: 40 ÷ 2 ="
     },
     {
       "q": "计算：4 000 ÷ 2 =",
@@ -21,7 +24,10 @@
         "20",
         "200"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 4 000 ÷ 2 =",
+      "en": "Calculate: 4 000 ÷ 2 ="
     },
     {
       "q": "有 36 个苹果，平分成 3 盘。每盘放多少个？",
@@ -31,7 +37,10 @@
         "33",
         "13"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǒu gè píng guǒ píng fēn chéng pán měi pán fàng duō shǎo gè",
+      "ms": "Ada 36 biji epal dibahagi sama banyak ke dalam 3 pinggan. Berapa biji epal dalam setiap pinggan?",
+      "en": "36 apples are shared equally on 3 plates. How many apples are on each plate?"
     },
     {
       "q": "从 65 连减 5，减了几次才等于 0？",
@@ -41,7 +50,10 @@
         "15",
         "13"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "cóng lián jiǎn jiǎn le jǐ cì cái děng yú",
+      "ms": "Tolak 5 berulang kali daripada 65. Berapa kalikah ditolak sehingga menjadi 0?",
+      "en": "Subtract 5 repeatedly from 65. How many times must you subtract to reach 0?"
     },
     {
       "q": "计算：364 ÷ 4 =",
@@ -51,7 +63,10 @@
         "91",
         "901"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 364 ÷ 4 =",
+      "en": "Calculate: 364 ÷ 4 ="
     },
     {
       "q": "计算：700 ÷ 100 =",
@@ -61,7 +76,10 @@
         "70",
         "600"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 700 ÷ 100 =",
+      "en": "Calculate: 700 ÷ 100 ="
     },
     {
       "q": "计算：2 000 ÷ 10 =",
@@ -71,7 +89,10 @@
         "20",
         "200"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 2 000 ÷ 10 =",
+      "en": "Calculate: 2 000 ÷ 10 ="
     },
     {
       "q": "把 2 736 枚贴纸平分给 9 人。每人得多少枚贴纸？",
@@ -81,7 +102,10 @@
         "304",
         "34"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ méi tiē zhǐ píng fēn gěi rén měi rén dé duō shǎo méi tiē zhǐ",
+      "ms": "2 736 keping pelekat dibahagi sama banyak kepada 9 orang. Berapa keping pelekat yang diterima oleh setiap orang?",
+      "en": "2 736 stickers are shared equally among 9 people. How many stickers does each person get?"
     },
     {
       "q": "计算：603 ÷ 8 =",
@@ -91,7 +115,28 @@
         "76 余 3",
         "75"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 603 ÷ 8 =",
+      "en": "Calculate: 603 ÷ 8 =",
+      "optionsPy": [
+        "yú",
+        "yú",
+        "yú",
+        ""
+      ],
+      "optionsMs": [
+        "75 baki 3",
+        "75 baki 1",
+        "76 baki 3",
+        ""
+      ],
+      "optionsEn": [
+        "75 remainder 3",
+        "75 remainder 1",
+        "76 remainder 3",
+        ""
+      ]
     },
     {
       "q": "以下哪一个数目可以被 3 整除？",
@@ -101,7 +146,10 @@
         "389",
         "382"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǐ xià nǎ yí gè shù mù kě yǐ bèi zhěng chú",
+      "ms": "Nombor manakah yang boleh dibahagi tepat dengan 3?",
+      "en": "Which number can be divided exactly by 3?"
     },
     {
       "q": "计算：352 ÷ 10 =",
@@ -111,7 +159,28 @@
         "35 余 2",
         "3 余 52"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 352 ÷ 10 =",
+      "en": "Calculate: 352 ÷ 10 =",
+      "optionsPy": [
+        "",
+        "",
+        "yú",
+        "yú"
+      ],
+      "optionsMs": [
+        "",
+        "",
+        "35 baki 2",
+        "3 baki 52"
+      ],
+      "optionsEn": [
+        "",
+        "",
+        "35 remainder 2",
+        "3 remainder 52"
+      ]
     },
     {
       "q": "以下哪一个数目能被 2、5 和 10 整除？",
@@ -121,7 +190,10 @@
         "215",
         "75"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǐ xià nǎ yí gè shù mù néng bèi hé zhěng chú",
+      "ms": "Nombor manakah yang boleh dibahagi tepat dengan 2, 5 dan 10?",
+      "en": "Which number can be divided exactly by 2, 5 and 10?"
     },
     {
       "q": "把 1 506 枚贴纸平分给 6 人。每人得多少枚？",
@@ -131,7 +203,10 @@
         "215",
         "256"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ méi tiē zhǐ píng fēn gěi rén měi rén dé duō shǎo méi",
+      "ms": "1 506 keping pelekat dibahagi sama banyak kepada 6 orang. Berapa keping yang diterima oleh setiap orang?",
+      "en": "1 506 stickers are shared equally among 6 people. How many does each person get?"
     },
     {
       "q": "计算：5 405 ÷ 3 =",
@@ -141,7 +216,28 @@
         "1 800 余 5",
         "1 810 余 2"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 5 405 ÷ 3 =",
+      "en": "Calculate: 5 405 ÷ 3 =",
+      "optionsPy": [
+        "",
+        "yú",
+        "yú",
+        "yú"
+      ],
+      "optionsMs": [
+        "",
+        "1 801 baki 2",
+        "1 800 baki 5",
+        "1 810 baki 2"
+      ],
+      "optionsEn": [
+        "",
+        "1 801 remainder 2",
+        "1 800 remainder 5",
+        "1 810 remainder 2"
+      ]
     },
     {
       "q": "一个数目除以 7，商是 125，余数是 3。这个数目是多少？",
@@ -151,7 +247,11 @@
         "875",
         "878"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí gè shù mù chú yǐ shāng shì yú shù shì zhè ge shù mù shì duō shǎo",
+      "ms": "Suatu nombor dibahagi dengan 7, hasil bahaginya 125 dan bakinya 3. Berapakah nombor itu?",
+      "en": "A number divided by 7 gives a quotient of 125 and a remainder of 3. What is the number?"
     }
-  ]
+  ],
+  "pinyin": true
 }

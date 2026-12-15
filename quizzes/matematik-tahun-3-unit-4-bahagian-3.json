@@ -11,7 +11,28 @@
         "铢",
         "卢比"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tài guó de qián bì dān wèi shì shén me",
+      "ms": "Apakah unit mata wang Thailand?",
+      "en": "What is the currency unit of Thailand?",
+      "optionsPy": [
+        "yuán",
+        "bǐ suǒ",
+        "zhū",
+        "lú bǐ"
+      ],
+      "optionsMs": [
+        "dolar",
+        "peso",
+        "baht",
+        "rupee"
+      ],
+      "optionsEn": [
+        "dollar",
+        "peso",
+        "baht",
+        "rupee"
+      ]
     },
     {
       "q": "印度尼西亚的钱币单位是什么？",
@@ -21,7 +42,28 @@
         "盾",
         "基普"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yìn dù ní xī yà de qián bì dān wèi shì shén me",
+      "ms": "Apakah unit mata wang Indonesia?",
+      "en": "What is the currency unit of Indonesia?",
+      "optionsPy": [
+        "lú bǐ",
+        "ruì ěr",
+        "dùn",
+        "jī pǔ"
+      ],
+      "optionsMs": [
+        "rupiah",
+        "riel",
+        "dong",
+        "kip"
+      ],
+      "optionsEn": [
+        "rupiah",
+        "riel",
+        "dong",
+        "kip"
+      ]
     },
     {
       "q": "越南的钱币单位是什么？",
@@ -31,7 +73,28 @@
         "铢",
         "比索"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yuè nán de qián bì dān wèi shì shén me",
+      "ms": "Apakah unit mata wang Vietnam?",
+      "en": "What is the currency unit of Vietnam?",
+      "optionsPy": [
+        "ruì ěr",
+        "dùn",
+        "zhū",
+        "bǐ suǒ"
+      ],
+      "optionsMs": [
+        "riel",
+        "dong",
+        "baht",
+        "peso"
+      ],
+      "optionsEn": [
+        "riel",
+        "dong",
+        "baht",
+        "peso"
+      ]
     },
     {
       "q": "菲律宾的钱币单位是什么？",
@@ -41,7 +104,28 @@
         "瑞尔",
         "卢比"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "fēi lǜ bīn de qián bì dān wèi shì shén me",
+      "ms": "Apakah unit mata wang Filipina?",
+      "en": "What is the currency unit of the Philippines?",
+      "optionsPy": [
+        "bàng",
+        "bǐ suǒ",
+        "ruì ěr",
+        "lú bǐ"
+      ],
+      "optionsMs": [
+        "paun",
+        "peso",
+        "riel",
+        "rupee"
+      ],
+      "optionsEn": [
+        "pound",
+        "peso",
+        "riel",
+        "rupee"
+      ]
     },
     {
       "q": "马来西亚的钱币单位是什么？",
@@ -51,7 +135,28 @@
         "卢比",
         "比索"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "mǎ lái xī yà de qián bì dān wèi shì shén me",
+      "ms": "Apakah unit mata wang Malaysia?",
+      "en": "What is the currency unit of Malaysia?",
+      "optionsPy": [
+        "zhū",
+        "lìng jí",
+        "lú bǐ",
+        "bǐ suǒ"
+      ],
+      "optionsMs": [
+        "baht",
+        "ringgit",
+        "rupee",
+        "peso"
+      ],
+      "optionsEn": [
+        "baht",
+        "ringgit",
+        "rupee",
+        "peso"
+      ]
     },
     {
       "q": "根据上表，1 令吉可兑换多少泰国铢？",
@@ -62,7 +167,28 @@
         "13.01 铢"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-4/S3_Q6.png"
+      "image": "img/matematik-tahun-3-unit-4/S3_Q6.png",
+      "py": "gēn jù shàng biǎo lìng jí kě duì huàn duō shǎo tài guó zhū",
+      "ms": "Berdasarkan jadual di atas, 1 ringgit boleh ditukar kepada berapa baht Thailand?",
+      "en": "Based on the table above, 1 ringgit can be exchanged for how many Thai baht?",
+      "optionsPy": [
+        "zhū",
+        "zhū",
+        "zhū",
+        "zhū"
+      ],
+      "optionsMs": [
+        "0.33 baht",
+        "7.91 baht",
+        "984 baht",
+        "13.01 baht"
+      ],
+      "optionsEn": [
+        "0.33 baht",
+        "7.91 baht",
+        "984 baht",
+        "13.01 baht"
+      ]
     },
     {
       "q": "以下哪一个是“需求”的物品？",
@@ -72,7 +198,28 @@
         "零食",
         "玩具"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǐ xià nǎ yí gè shì xū qiú de wù pǐn",
+      "ms": "Yang manakah barang \"keperluan\"?",
+      "en": "Which of these is a \"need\"?",
+      "optionsPy": [
+        "shí wù",
+        "diàn zǐ yóu xì",
+        "líng shí",
+        "wán jù"
+      ],
+      "optionsMs": [
+        "Makanan",
+        "Permainan video",
+        "Makanan ringan",
+        "Mainan"
+      ],
+      "optionsEn": [
+        "Food",
+        "Video games",
+        "Snacks",
+        "Toys"
+      ]
     },
     {
       "q": "把钱存入银行，不提款的话，将会获得什么？",
@@ -82,7 +229,28 @@
         "贷款",
         "税"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ qián cún rù yín háng bù tí kuǎn de huà jiāng huì huò dé shén me",
+      "ms": "Jika wang disimpan di bank dan tidak dikeluarkan, apakah yang akan diperoleh?",
+      "en": "If money is saved in a bank and not withdrawn, what will you get?",
+      "optionsPy": [
+        "lì xī",
+        "fá kuǎn",
+        "dài kuǎn",
+        "shuì"
+      ],
+      "optionsMs": [
+        "Faedah",
+        "Denda",
+        "Pinjaman",
+        "Cukai"
+      ],
+      "optionsEn": [
+        "Interest",
+        "A fine",
+        "A loan",
+        "Tax"
+      ]
     },
     {
       "q": "根据上表，1 令吉可兑换的哪一种钱币，数目最大？",
@@ -93,7 +261,28 @@
         "越南盾"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-4/S3_Q6.png"
+      "image": "img/matematik-tahun-3-unit-4/S3_Q6.png",
+      "py": "gēn jù shàng biǎo lìng jí kě duì huàn de nǎ yì zhǒng qián bì shù mù zuì dà",
+      "ms": "Berdasarkan jadual di atas, mata wang manakah yang memberikan nombor paling besar bagi 1 ringgit?",
+      "en": "Based on the table above, which currency gives the biggest number for 1 ringgit?",
+      "optionsPy": [
+        "lǎo wō jī pǔ",
+        "yìn dù ní xī yà lú bǐ",
+        "jiǎn pǔ zhài ruì ěr",
+        "yuè nán dùn"
+      ],
+      "optionsMs": [
+        "Kip Laos",
+        "Rupiah Indonesia",
+        "Riel Kemboja",
+        "Dong Vietnam"
+      ],
+      "optionsEn": [
+        "Lao kip",
+        "Indonesian rupiah",
+        "Cambodian riel",
+        "Vietnamese dong"
+      ]
     },
     {
       "q": "20 令吉和 20 泰国铢的币值相同吗？",
@@ -103,7 +292,28 @@
         "不相同，1 令吉可兑换 7.91 铢",
         "不相同，1 铢可兑换 7.91 令吉"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "lìng jí hé tài guó zhū de bì zhí xiāng tóng ma",
+      "ms": "Adakah nilai 20 ringgit sama dengan 20 baht Thailand?",
+      "en": "Is 20 ringgit worth the same as 20 Thai baht?",
+      "optionsPy": [
+        "xiāng tóng yīn wèi shù zì dōu shì",
+        "xiāng tóng yīn wèi dōu shì qián bì",
+        "bù xiāng tóng lìng jí kě duì huàn zhū",
+        "bù xiāng tóng zhū kě duì huàn lìng jí"
+      ],
+      "optionsMs": [
+        "Sama, kerana nombornya sama-sama 20",
+        "Sama, kerana kedua-duanya wang",
+        "Tidak sama, 1 ringgit boleh ditukar kepada 7.91 baht",
+        "Tidak sama, 1 baht boleh ditukar kepada 7.91 ringgit"
+      ],
+      "optionsEn": [
+        "Yes, because both numbers are 20",
+        "Yes, because both are money",
+        "No, 1 ringgit can be exchanged for 7.91 baht",
+        "No, 1 baht can be exchanged for 7.91 ringgit"
+      ]
     },
     {
       "q": "以下关于投资的叙述，哪一个是正确的？",
@@ -113,7 +323,28 @@
         "投资可能会失败，也可能获得比银行利息更多的回报",
         "投资一定会成功"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǐ xià guān yú tóu zī de xù shù nǎ yí gè shì zhèng què de",
+      "ms": "Pernyataan manakah tentang pelaburan yang betul?",
+      "en": "Which statement about investing is correct?",
+      "optionsPy": [
+        "tóu zī bú huì yǒu rèn hé fēng xiǎn",
+        "tóu zī de huí bào yí dìng bǐ yín háng lì xī shǎo",
+        "tóu zī kě néng huì shī bài yě kě néng huò dé bǐ yín háng lì xī gèng duō de huí bào",
+        "tóu zī yí dìng huì chéng gōng"
+      ],
+      "optionsMs": [
+        "Pelaburan tidak ada sebarang risiko",
+        "Pulangan pelaburan pasti kurang daripada faedah bank",
+        "Pelaburan mungkin gagal, dan mungkin juga memberikan pulangan lebih tinggi daripada faedah bank",
+        "Pelaburan pasti berjaya"
+      ],
+      "optionsEn": [
+        "Investing has no risk at all",
+        "Investment returns are always less than bank interest",
+        "An investment may fail, or it may give a higher return than bank interest",
+        "Investing always succeeds"
+      ]
     },
     {
       "q": "阿明每星期的零用是 RM20。他储蓄 RM8，捐献 RM2，其余的钱用来消费。他用多少钱来消费？",
@@ -123,7 +354,10 @@
         "RM30",
         "RM10"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "ā míng měi xīng qī de líng yòng shì tā chǔ xù juān xiàn qí yú de qián yòng lái xiāo fèi tā yòng duō shǎo qián lái xiāo fèi",
+      "ms": "Wang saku Amin setiap minggu ialah RM20. Dia menyimpan RM8, menderma RM2, dan selebihnya dibelanjakan. Berapakah wang yang dibelanjakan?",
+      "en": "Amin's weekly pocket money is RM20. He saves RM8, donates RM2 and spends the rest. How much does he spend?"
     },
     {
       "q": "美美每星期储蓄 RM15，她要储蓄 RM180 买书包。她需要储蓄几个星期？",
@@ -133,7 +367,10 @@
         "12",
         "10"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "měi měi měi xīng qī chǔ xù tā yào chǔ xù mǎi shū bāo tā xū yào chǔ xù jǐ gè xīng qī",
+      "ms": "Mei Mei menyimpan RM15 setiap minggu. Dia perlu menyimpan RM180 untuk membeli beg sekolah. Berapa minggukah dia perlu menyimpan?",
+      "en": "Mei Mei saves RM15 every week. She needs to save RM180 to buy a school bag. How many weeks must she save?"
     },
     {
       "q": "哪一个故事符合算式 4 × RM50？",
@@ -143,7 +380,28 @@
         "把 RM50 平分给 4 个人，每人得多少钱？",
         "4 个学生，每人捐 RM50，共捐多少钱？"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ yí gè gù shì fú hé suàn shì",
+      "ms": "Cerita manakah yang sepadan dengan ayat matematik 4 × RM50?",
+      "en": "Which story matches the number sentence 4 × RM50?",
+      "optionsPy": [
+        "yǒu yòng le hái shèng duō shǎo qián",
+        "yǒu zài dé dào gòng yǒu duō shǎo qián",
+        "bǎ píng fēn gěi gè rén měi rén dé duō shǎo qián",
+        "gè xué shēng měi rén juān gòng juān duō shǎo qián"
+      ],
+      "optionsMs": [
+        "Ada RM50, menggunakan RM4. Berapakah bakinya?",
+        "Ada RM50, mendapat RM4 lagi. Berapakah jumlahnya?",
+        "RM50 dibahagi sama banyak kepada 4 orang. Berapakah setiap orang dapat?",
+        "4 orang murid, setiap orang menderma RM50. Berapakah jumlah derma?"
+      ],
+      "optionsEn": [
+        "You have RM50 and use RM4. How much is left?",
+        "You have RM50 and get RM4 more. How much altogether?",
+        "RM50 is shared equally among 4 people. How much does each get?",
+        "4 pupils each donate RM50. How much is donated altogether?"
+      ]
     },
     {
       "q": "小明把 RM500 存入银行，每年获得利息 RM10（不提款，利息也不变）。3 年后，他的存款共有多少钱？",
@@ -153,7 +411,11 @@
         "RM510",
         "RM1 500"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiǎo míng bǎ cún rù yín háng měi nián huò dé lì xī bù tí kuǎn lì xī yě bú biàn nián hòu tā de cún kuǎn gòng yǒu duō shǎo qián",
+      "ms": "Xiao Ming menyimpan RM500 di bank dan mendapat faedah RM10 setiap tahun (tidak dikeluarkan dan faedah tidak berubah). Selepas 3 tahun, berapakah jumlah simpanannya?",
+      "en": "Xiao Ming saves RM500 in a bank and gets RM10 interest every year (no withdrawals, and the interest stays the same). After 3 years, how much are his savings altogether?"
     }
-  ]
+  ],
+  "pinyin": true
 }

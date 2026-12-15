@@ -11,7 +11,10 @@
         "4 400",
         "4 300"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de qiān wèi jìn sì zhí shì duō shǎo",
+      "ms": "Berapakah 4 382 dibundarkan kepada ribu yang terdekat?",
+      "en": "What is 4 382 rounded to the nearest thousand?"
     },
     {
       "q": "2 964 的千位近似值是多少？",
@@ -21,7 +24,10 @@
         "3 000",
         "2 900"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de qiān wèi jìn sì zhí shì duō shǎo",
+      "ms": "Berapakah 2 964 dibundarkan kepada ribu yang terdekat?",
+      "en": "What is 2 964 rounded to the nearest thousand?"
     },
     {
       "q": "4 382 的百位近似值是多少？",
@@ -31,7 +37,10 @@
         "4 380",
         "4 300"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de bǎi wèi jìn sì zhí shì duō shǎo",
+      "ms": "Berapakah 4 382 dibundarkan kepada ratus yang terdekat?",
+      "en": "What is 4 382 rounded to the nearest hundred?"
     },
     {
       "q": "2 157 的百位近似值是多少？",
@@ -41,7 +50,10 @@
         "2 000",
         "2 160"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de bǎi wèi jìn sì zhí shì duō shǎo",
+      "ms": "Berapakah 2 157 dibundarkan kepada ratus yang terdekat?",
+      "en": "What is 2 157 rounded to the nearest hundred?"
     },
     {
       "q": "4 382 的十位近似值是多少？",
@@ -51,7 +63,10 @@
         "4 400",
         "4 390"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de shí wèi jìn sì zhí shì duō shǎo",
+      "ms": "Berapakah 4 382 dibundarkan kepada puluh yang terdekat?",
+      "en": "What is 4 382 rounded to the nearest ten?"
     },
     {
       "q": "2 157 的十位近似值是多少？",
@@ -61,7 +76,10 @@
         "2 150",
         "2 160"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de shí wèi jìn sì zhí shì duō shǎo",
+      "ms": "Berapakah 2 157 dibundarkan kepada puluh yang terdekat?",
+      "en": "What is 2 157 rounded to the nearest ten?"
     },
     {
       "q": "把数目写成千位近似值时，要看哪个数位的数字？",
@@ -71,7 +89,28 @@
         "百位",
         "十位"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ shù mù xiě chéng qiān wèi jìn sì zhí shí yào kàn nǎ ge shù wèi de shù zì",
+      "ms": "Apabila membundarkan nombor kepada ribu yang terdekat, digit di rumah manakah yang perlu dilihat?",
+      "en": "When rounding a number to the nearest thousand, which place's digit should you look at?",
+      "optionsPy": [
+        "gè wèi",
+        "qiān wèi",
+        "bǎi wèi",
+        "shí wèi"
+      ],
+      "optionsMs": [
+        "rumah sa",
+        "rumah ribu",
+        "rumah ratus",
+        "rumah puluh"
+      ],
+      "optionsEn": [
+        "ones place",
+        "thousands place",
+        "hundreds place",
+        "tens place"
+      ]
     },
     {
       "q": "写近似值时，所看的数字是多少或以上，就要向前一位进 1？",
@@ -81,7 +120,10 @@
         "4",
         "5"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiě jìn sì zhí shí suǒ kàn de shù zì shì duō shǎo huò yǐ shàng jiù yào xiàng qián yí wèi jìn",
+      "ms": "Semasa membundarkan, jika digit yang dilihat ialah berapa atau lebih, kita menambah 1 pada nilai tempat di sebelah kirinya?",
+      "en": "When rounding, if the digit you look at is what number or more, do you add 1 to the place on its left?"
     },
     {
       "q": "6 475 的千位近似值是多少？",
@@ -91,7 +133,10 @@
         "7 000",
         "6 400"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de qiān wèi jìn sì zhí shì duō shǎo",
+      "ms": "Berapakah 6 475 dibundarkan kepada ribu yang terdekat?",
+      "en": "What is 6 475 rounded to the nearest thousand?"
     },
     {
       "q": "8 927 的百位近似值是多少？",
@@ -101,7 +146,10 @@
         "8 930",
         "9 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de bǎi wèi jìn sì zhí shì duō shǎo",
+      "ms": "Berapakah 8 927 dibundarkan kepada ratus yang terdekat?",
+      "en": "What is 8 927 rounded to the nearest hundred?"
     },
     {
       "q": "5 959 的百位近似值是多少？",
@@ -111,7 +159,10 @@
         "5 960",
         "5 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de bǎi wèi jìn sì zhí shì duō shǎo",
+      "ms": "Berapakah 5 959 dibundarkan kepada ratus yang terdekat?",
+      "en": "What is 5 959 rounded to the nearest hundred?"
     },
     {
       "q": "根据图，估计 P 罐子里珠子的数量大约是多少？",
@@ -122,7 +173,28 @@
         "3 000 颗"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3/S3_Q12.png"
+      "image": "img/matematik-tahun-3/S3_Q12.png",
+      "py": "gēn jù tú gū jì guàn zi lǐ zhū zi de shù liàng dà yuē shì duō shǎo",
+      "ms": "Berdasarkan rajah, anggarkan lebih kurang berapa biji manik di dalam balang P?",
+      "en": "Based on the diagram, estimate about how many beads are in jar P.",
+      "optionsPy": [
+        "kē",
+        "kē",
+        "kē",
+        "kē"
+      ],
+      "optionsMs": [
+        "1 000 biji",
+        "5 000 biji",
+        "2 000 biji",
+        "3 000 biji"
+      ],
+      "optionsEn": [
+        "1 000 beads",
+        "5 000 beads",
+        "2 000 beads",
+        "3 000 beads"
+      ]
     },
     {
       "q": "根据图，估计 Q 罐子里珠子的数量大约是多少？",
@@ -133,7 +205,28 @@
         "4 000 颗"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3/S3_Q12.png"
+      "image": "img/matematik-tahun-3/S3_Q12.png",
+      "py": "gēn jù tú gū jì guàn zi lǐ zhū zi de shù liàng dà yuē shì duō shǎo",
+      "ms": "Berdasarkan rajah, anggarkan lebih kurang berapa biji manik di dalam balang Q?",
+      "en": "Based on the diagram, estimate about how many beads are in jar Q.",
+      "optionsPy": [
+        "kē",
+        "kē",
+        "kē",
+        "kē"
+      ],
+      "optionsMs": [
+        "2 000 biji",
+        "3 000 biji",
+        "6 000 biji",
+        "4 000 biji"
+      ],
+      "optionsEn": [
+        "2 000 beads",
+        "3 000 beads",
+        "6 000 beads",
+        "4 000 beads"
+      ]
     },
     {
       "q": "哪个数目的千位近似值是 5 000？",
@@ -143,7 +236,10 @@
         "5 678",
         "4 499"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ ge shù mù de qiān wèi jìn sì zhí shì",
+      "ms": "Nombor manakah yang menjadi 5 000 apabila dibundarkan kepada ribu yang terdekat?",
+      "en": "Which number becomes 5 000 when rounded to the nearest thousand?"
     },
     {
       "q": "一个数目的百位近似值是 3 500。这个数目最大可能是多少？",
@@ -153,7 +249,11 @@
         "3 549",
         "3 599"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí gè shù mù de bǎi wèi jìn sì zhí shì zhè ge shù mù zuì dà kě néng shì duō shǎo",
+      "ms": "Suatu nombor menjadi 3 500 apabila dibundarkan kepada ratus yang terdekat. Berapakah nombor terbesar yang mungkin?",
+      "en": "A number becomes 3 500 when rounded to the nearest hundred. What is the greatest possible number?"
     }
-  ]
+  ],
+  "pinyin": true
 }

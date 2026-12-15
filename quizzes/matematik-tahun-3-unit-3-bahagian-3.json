@@ -12,7 +12,10 @@
         "¹⁄₈"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-3/S3_Q1.png"
+      "image": "img/matematik-tahun-3-unit-3/S3_Q1.png",
+      "py": "gēn jù shàng miàn de bǎi gé tú tú sè bù fèn zhàn le duō shǎo",
+      "ms": "Berdasarkan grid seratus petak di atas, bahagian berlorek ialah berapa?",
+      "en": "Based on the hundred square above, how much is shaded?"
     },
     {
       "q": "⁴³⁄₁₀₀ 读作什么？",
@@ -22,7 +25,28 @@
         "四十三分之一百",
         "百分之四十三"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dú zuò shén me",
+      "ms": "Bagaimanakah ⁴³⁄₁₀₀ dibaca?",
+      "en": "How is ⁴³⁄₁₀₀ read?",
+      "optionsPy": [
+        "shí fēn zhī sì shí sān",
+        "bǎi fēn zhī sān shí sì",
+        "sì shí sān fēn zhī yì bǎi",
+        "bǎi fēn zhī sì shí sān"
+      ],
+      "optionsMs": [
+        "empat puluh tiga per sepuluh",
+        "tiga puluh empat per seratus",
+        "seratus per empat puluh tiga",
+        "empat puluh tiga per seratus"
+      ],
+      "optionsEn": [
+        "forty-three tenths",
+        "thirty-four hundredths",
+        "one hundred over forty-three",
+        "forty-three hundredths"
+      ]
     },
     {
       "q": "把 ⁴⁄₁₀₀ 写成小数。",
@@ -32,7 +56,10 @@
         "⁠4.00",
         "⁠0.4"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ xiě chéng xiǎo shù",
+      "ms": "Tulis ⁴⁄₁₀₀ sebagai perpuluhan.",
+      "en": "Write ⁴⁄₁₀₀ as a decimal."
     },
     {
       "q": "0.16 读作什么？",
@@ -42,7 +69,28 @@
         "十六点零",
         "零点六一"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dú zuò shén me",
+      "ms": "Bagaimanakah 0.16 dibaca?",
+      "en": "How is 0.16 read?",
+      "optionsPy": [
+        "líng diǎn shí liù",
+        "líng diǎn yī liù",
+        "shí liù diǎn líng",
+        "líng diǎn liù yī"
+      ],
+      "optionsMs": [
+        "sifar perpuluhan enam belas",
+        "sifar perpuluhan satu enam",
+        "enam belas perpuluhan sifar",
+        "sifar perpuluhan enam satu"
+      ],
+      "optionsEn": [
+        "zero point sixteen",
+        "zero point one six",
+        "sixteen point zero",
+        "zero point six one"
+      ]
     },
     {
       "q": "在小数 0.72 里，数字 2 的数位是什么？",
@@ -52,7 +100,28 @@
         "十分位",
         "十位"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zài xiǎo shù lǐ shù zì de shù wèi shì shén me",
+      "ms": "Dalam perpuluhan 0.72, digit 2 berada di nilai tempat apa?",
+      "en": "In the decimal 0.72, what place is the digit 2 in?",
+      "optionsPy": [
+        "gè wèi",
+        "bǎi fēn wèi",
+        "shí fēn wèi",
+        "shí wèi"
+      ],
+      "optionsMs": [
+        "sa",
+        "perseratus",
+        "persepuluh",
+        "puluh"
+      ],
+      "optionsEn": [
+        "ones",
+        "hundredths",
+        "tenths",
+        "tens"
+      ]
     },
     {
       "q": "在小数 0.53 里，数字 5 的数值是多少？",
@@ -62,7 +131,10 @@
         "⁠0.05",
         "⁠0.53"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zài xiǎo shù lǐ shù zì de shù zhí shì duō shǎo",
+      "ms": "Dalam perpuluhan 0.53, berapakah nilai digit 5?",
+      "en": "In the decimal 0.53, what is the value of the digit 5?"
     },
     {
       "q": "以下哪一个小数等于 0.8？",
@@ -72,7 +144,10 @@
         "⁠0.80",
         "8"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǐ xià nǎ yí gè xiǎo shù děng yú",
+      "ms": "Perpuluhan manakah yang sama dengan 0.8?",
+      "en": "Which decimal is equal to 0.8?"
     },
     {
       "q": "0.8 + 0.1 = ？",
@@ -92,7 +167,10 @@
         "⁠0.84",
         "⁠0.9"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǐ xià nǎ yí gè xiǎo shù zuì dà",
+      "ms": "Perpuluhan manakah yang paling besar?",
+      "en": "Which decimal is the greatest?"
     },
     {
       "q": "以下哪一个比较是正确的？",
@@ -102,7 +180,10 @@
         "0.7 < 0.69",
         "0.58 < 0.3"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǐ xià nǎ yí gè bǐ jiào shì zhèng què de",
+      "ms": "Perbandingan manakah yang betul?",
+      "en": "Which comparison is correct?"
     },
     {
       "q": "0.4 + 0.28 = ？",
@@ -122,7 +203,10 @@
         "0.93 m",
         "0.43 m"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí shàn chuāng yóu liǎng bù fèn zǔ chéng fēn bié kuān hé zhì shǎo xū yào duō cháng de chuāng lián",
+      "ms": "Sebuah tingkap terdiri daripada dua bahagian, masing-masing lebar 0.25 m dan 0.68 m. Sekurang-kurangnya berapa panjang langsir yang diperlukan?",
+      "en": "A window has two parts, 0.25 m and 0.68 m wide. What is the shortest curtain length needed?"
     },
     {
       "q": "Q 木板厚 0.8 cm，P 木板比 Q 木板薄 0.35 cm。P 木板厚多少 cm？",
@@ -132,7 +216,10 @@
         "0.45 cm",
         "0.53 cm"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "mù bǎn hòu mù bǎn bǐ mù bǎn báo mù bǎn hòu duō shǎo",
+      "ms": "Papan Q setebal 0.8 cm. Papan P 0.35 cm lebih nipis daripada papan Q. Berapakah ketebalan papan P dalam cm?",
+      "en": "Board Q is 0.8 cm thick. Board P is 0.35 cm thinner than board Q. How thick is board P in cm?"
     },
     {
       "q": "1 − □ = 0.68，□ 是多少？",
@@ -142,7 +229,10 @@
         "⁠0.42",
         "⁠1.68"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shì duō shǎo",
+      "ms": "1 − □ = 0.68. Berapakah □?",
+      "en": "1 − □ = 0.68. What is □?"
     },
     {
       "q": "二位小数一定比一位小数大吗？",
@@ -152,7 +242,29 @@
         "一定，例如 0.25 比 0.3 大",
         "不一定，例如 0.25 比 0.3 大"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "èr wèi xiǎo shù yí dìng bǐ yí wèi xiǎo shù dà ma",
+      "ms": "Adakah perpuluhan dua tempat semestinya lebih besar daripada perpuluhan satu tempat?",
+      "en": "Is a number with two decimal places always greater than one with one decimal place?",
+      "optionsPy": [
+        "bù yí dìng lì rú bǐ xiǎo",
+        "yí dìng yīn wèi èr wèi xiǎo shù de shù zì bǐ jiào duō",
+        "yí dìng lì rú bǐ dà",
+        "bù yí dìng lì rú bǐ dà"
+      ],
+      "optionsMs": [
+        "Tidak semestinya, contohnya 0.25 lebih kecil daripada 0.3",
+        "Semestinya, kerana perpuluhan dua tempat ada lebih banyak digit",
+        "Semestinya, contohnya 0.25 lebih besar daripada 0.3",
+        "Tidak semestinya, contohnya 0.25 lebih besar daripada 0.3"
+      ],
+      "optionsEn": [
+        "Not always, for example 0.25 is smaller than 0.3",
+        "Always, because it has more digits",
+        "Always, for example 0.25 is greater than 0.3",
+        "Not always, for example 0.25 is greater than 0.3"
+      ]
     }
-  ]
+  ],
+  "pinyin": true
 }

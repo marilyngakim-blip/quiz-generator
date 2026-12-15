@@ -11,7 +11,10 @@
         "300",
         "180"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiǎo shí fēn zhōng",
+      "ms": "3 jam = ? minit",
+      "en": "3 hours = ? minutes"
     },
     {
       "q": "300 分钟 = ？小时",
@@ -21,7 +24,10 @@
         "50",
         "3"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "fēn zhōng xiǎo shí",
+      "ms": "300 minit = ? jam",
+      "en": "300 minutes = ? hours"
     },
     {
       "q": "8 分钟 = ？秒",
@@ -31,7 +37,10 @@
         "800",
         "48"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "fēn zhōng miǎo",
+      "ms": "8 minit = ? saat",
+      "en": "8 minutes = ? seconds"
     },
     {
       "q": "240 秒 = ？分钟",
@@ -41,7 +50,10 @@
         "40",
         "24"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "miǎo fēn zhōng",
+      "ms": "240 saat = ? minit",
+      "en": "240 seconds = ? minutes"
     },
     {
       "q": "1 小时 20 分钟 = ？分钟",
@@ -51,7 +63,10 @@
         "21",
         "80"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiǎo shí fēn zhōng fēn zhōng",
+      "ms": "1 jam 20 minit = ? minit",
+      "en": "1 hour 20 minutes = ? minutes"
     },
     {
       "q": "125 秒 = ？",
@@ -61,7 +76,28 @@
         "1 分钟 25 秒",
         "2 分钟 25 秒"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "miǎo",
+      "ms": "125 saat = ?",
+      "en": "125 seconds = ?",
+      "optionsPy": [
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo"
+      ],
+      "optionsMs": [
+        "2 minit 5 saat",
+        "12 minit 5 saat",
+        "1 minit 25 saat",
+        "2 minit 25 saat"
+      ],
+      "optionsEn": [
+        "2 minutes 5 seconds",
+        "12 minutes 5 seconds",
+        "1 minute 25 seconds",
+        "2 minutes 25 seconds"
+      ]
     },
     {
       "q": "一年的第一天是几月几日？",
@@ -71,7 +107,28 @@
         "2 月 1 日",
         "12 月 31 日"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì nián de dì yī tiān shì jǐ yuè jǐ rì",
+      "ms": "Apakah tarikh hari pertama dalam setahun?",
+      "en": "What is the date of the first day of the year?",
+      "optionsPy": [
+        "yuè rì",
+        "yuè rì",
+        "yuè rì",
+        "yuè rì"
+      ],
+      "optionsMs": [
+        "1 Januari",
+        "31 Januari",
+        "1 Februari",
+        "31 Disember"
+      ],
+      "optionsEn": [
+        "1 January",
+        "31 January",
+        "1 February",
+        "31 December"
+      ]
     },
     {
       "q": "哪一个月的天数最少？",
@@ -81,7 +138,28 @@
         "2 月",
         "6 月"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ yí gè yuè de tiān shù zuì shǎo",
+      "ms": "Bulan manakah yang paling sedikit bilangan harinya?",
+      "en": "Which month has the fewest days?",
+      "optionsPy": [
+        "yuè",
+        "yuè",
+        "yuè",
+        "yuè"
+      ],
+      "optionsMs": [
+        "April",
+        "November",
+        "Februari",
+        "Jun"
+      ],
+      "optionsEn": [
+        "April",
+        "November",
+        "February",
+        "June"
+      ]
     },
     {
       "q": "根据上面的月历，母亲节是 5 月的第二个星期日。那是 5 月几日？",
@@ -92,7 +170,28 @@
         "5 日"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-5/S1_Q9.png"
+      "image": "img/matematik-tahun-3-unit-5/S1_Q9.png",
+      "py": "gēn jù shàng miàn de yuè lì mǔ qīn jié shì yuè de dì èr gè xīng qī rì nà shì yuè jǐ rì",
+      "ms": "Berdasarkan kalendar di atas, Hari Ibu jatuh pada hari Ahad kedua bulan Mei. Pada hari bulan berapakah itu?",
+      "en": "Based on the calendar above, Mother's Day is on the second Sunday of May. What date in May is that?",
+      "optionsPy": [
+        "rì",
+        "rì",
+        "rì",
+        "rì"
+      ],
+      "optionsMs": [
+        "19 hari bulan",
+        "12 hari bulan",
+        "13 hari bulan",
+        "5 hari bulan"
+      ],
+      "optionsEn": [
+        "the 19th",
+        "the 12th",
+        "the 13th",
+        "the 5th"
+      ]
     },
     {
       "q": "根据上面的月历，2019 年 5 月有几个星期五？",
@@ -103,7 +202,10 @@
         "4"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-5/S1_Q9.png"
+      "image": "img/matematik-tahun-3-unit-5/S1_Q9.png",
+      "py": "gēn jù shàng miàn de yuè lì nián yuè yǒu jǐ gè xīng qī wǔ",
+      "ms": "Berdasarkan kalendar di atas, berapa hari Jumaatkah dalam bulan Mei 2019?",
+      "en": "Based on the calendar above, how many Fridays are there in May 2019?"
     },
     {
       "q": "2019 年 1 月 1 日是星期二。1 月 8 日是星期几？",
@@ -113,7 +215,28 @@
         "星期日",
         "星期二"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nián yuè rì shì xīng qī èr yuè rì shì xīng qī jǐ",
+      "ms": "1 Januari 2019 ialah hari Selasa. 8 Januari ialah hari apa?",
+      "en": "1 January 2019 was a Tuesday. What day was 8 January?",
+      "optionsPy": [
+        "xīng qī yī",
+        "xīng qī sān",
+        "xīng qī rì",
+        "xīng qī èr"
+      ],
+      "optionsMs": [
+        "Isnin",
+        "Rabu",
+        "Ahad",
+        "Selasa"
+      ],
+      "optionsEn": [
+        "Monday",
+        "Wednesday",
+        "Sunday",
+        "Tuesday"
+      ]
     },
     {
       "q": "2 小时 15 分钟 = ？分钟",
@@ -123,7 +246,10 @@
         "215",
         "145"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiǎo shí fēn zhōng fēn zhōng",
+      "ms": "2 jam 15 minit = ? minit",
+      "en": "2 hours 15 minutes = ? minutes"
     },
     {
       "q": "3 分钟 40 秒 = ？秒",
@@ -133,7 +259,10 @@
         "220",
         "230"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "fēn zhōng miǎo miǎo",
+      "ms": "3 minit 40 saat = ? saat",
+      "en": "3 minutes 40 seconds = ? seconds"
     },
     {
       "q": "400 秒 = ？",
@@ -143,7 +272,28 @@
         "6 分钟 40 秒",
         "4 分钟"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "miǎo",
+      "ms": "400 saat = ?",
+      "en": "400 seconds = ?",
+      "optionsPy": [
+        "fēn zhōng miǎo",
+        "fēn zhōng",
+        "fēn zhōng miǎo",
+        "fēn zhōng"
+      ],
+      "optionsMs": [
+        "6 minit 4 saat",
+        "40 minit",
+        "6 minit 40 saat",
+        "4 minit"
+      ],
+      "optionsEn": [
+        "6 minutes 4 seconds",
+        "40 minutes",
+        "6 minutes 40 seconds",
+        "4 minutes"
+      ]
     },
     {
       "q": "昙花只在晚上开花，开 3 小时至 5 小时。以分钟计算，昙花开花的时间是多少？",
@@ -153,7 +303,29 @@
         "120 分钟至 240 分钟",
         "30 分钟至 50 分钟"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tán huā zhǐ zài wǎn shàng kāi huā kāi xiǎo shí zhì xiǎo shí yǐ fēn zhōng jì suàn tán huā kāi huā de shí jiān shì duō shǎo",
+      "ms": "Bunga Bakawali hanya berkembang pada waktu malam, selama 3 jam hingga 5 jam. Dalam minit, berapa lamakah bunga itu berkembang?",
+      "en": "The night-blooming cereus only blooms at night, for 3 to 5 hours. In minutes, how long does it bloom?",
+      "optionsPy": [
+        "fēn zhōng zhì fēn zhōng",
+        "fēn zhōng zhì fēn zhōng",
+        "fēn zhōng zhì fēn zhōng",
+        "fēn zhōng zhì fēn zhōng"
+      ],
+      "optionsMs": [
+        "180 minit hingga 300 minit",
+        "300 minit hingga 500 minit",
+        "120 minit hingga 240 minit",
+        "30 minit hingga 50 minit"
+      ],
+      "optionsEn": [
+        "180 to 300 minutes",
+        "300 to 500 minutes",
+        "120 to 240 minutes",
+        "30 to 50 minutes"
+      ]
     }
-  ]
+  ],
+  "pinyin": true
 }

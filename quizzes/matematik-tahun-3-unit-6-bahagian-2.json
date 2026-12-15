@@ -92,7 +92,10 @@
         "3 kg 30 g"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-6/S2_Q9.png"
+      "image": "img/matematik-tahun-3-unit-6/S2_Q9.png",
+      "py": "gēn jù shàng tú nán guā hé hú luó bo gòng zhòng duō shǎo",
+      "ms": "Berdasarkan rajah di atas, berapakah jumlah jisim labu dan lobak merah?",
+      "en": "Based on the diagram above, what is the total mass of the pumpkin and the carrots?"
     },
     {
       "q": "货车与货物共重 3 650 kg，货车重 2 800 kg。货物重多少？",
@@ -102,7 +105,10 @@
         "950 kg",
         "1 850 kg"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "huò chē yǔ huò wù gòng zhòng huò chē zhòng huò wù zhòng duō shǎo",
+      "ms": "Jisim sebuah lori bersama muatannya ialah 3 650 kg, dan jisim lori itu ialah 2 800 kg. Berapakah jisim muatannya?",
+      "en": "A lorry with its load has a mass of 3 650 kg, and the lorry alone is 2 800 kg. What is the mass of the load?"
     },
     {
       "q": "3 kg ÷ 8 = ？g",
@@ -122,7 +128,10 @@
         "20 kg",
         "86 kg"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "měi xiāng huò wù zhòng xiāng huò wù gòng zhòng duō shǎo",
+      "ms": "Setiap kotak barang berjisim 12 kg. Berapakah jumlah jisim 8 kotak barang?",
+      "en": "Each box of goods has a mass of 12 kg. What is the total mass of 8 boxes?"
     },
     {
       "q": "一袋米重 5 kg，妈妈用了 1 kg 750 g。还剩多少米？",
@@ -132,7 +141,10 @@
         "3 kg 250 g",
         "4 kg 750 g"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí dài mǐ zhòng mā mā yòng le hái shèng duō shǎo mǐ",
+      "ms": "Satu beg beras berjisim 5 kg. Ibu menggunakan 1 kg 750 g. Berapakah jisim beras yang tinggal?",
+      "en": "A bag of rice is 5 kg. Mother used 1 kg 750 g. How much rice is left?"
     },
     {
       "q": "洗衣粉每包重 5 kg。妈妈买了 7 包，共重多少？",
@@ -142,7 +154,10 @@
         "2 kg",
         "40 kg"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xǐ yī fěn měi bāo zhòng mā mā mǎi le bāo gòng zhòng duō shǎo",
+      "ms": "Setiap peket serbuk pencuci berjisim 5 kg. Ibu membeli 7 peket. Berapakah jumlah jisimnya?",
+      "en": "Each packet of washing powder is 5 kg. Mother bought 7 packets. What is their total mass?"
     },
     {
       "q": "根据上图，天平平衡。左边放了一个盒子和一个 250 g 的砝码，右边放了一个 1 kg 的砝码。盒子重多少 g？",
@@ -153,7 +168,11 @@
         "850"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-6/S2_Q15.png"
+      "image": "img/matematik-tahun-3-unit-6/S2_Q15.png",
+      "py": "gēn jù shàng tú tiān píng píng héng zuǒ biān fàng le yí gè hé zi hé yí gè de fá mǎ yòu biān fàng le yí gè de fá mǎ hé zi zhòng duō shǎo",
+      "ms": "Berdasarkan rajah di atas, neraca seimbang. Di sebelah kiri ada sebuah kotak dan sebuah pemberat 250 g, dan di sebelah kanan ada sebuah pemberat 1 kg. Berapakah jisim kotak itu dalam g?",
+      "en": "Based on the diagram above, the balance is level. On the left are a box and a 250 g weight, and on the right is a 1 kg weight. What is the mass of the box in g?"
     }
-  ]
+  ],
+  "pinyin": true
 }

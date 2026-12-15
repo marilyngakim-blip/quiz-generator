@@ -12,7 +12,28 @@
         "正七边形"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-7/S2_Q1.png"
+      "image": "img/matematik-tahun-3-unit-7/S2_Q1.png",
+      "py": "shàng tú shì shén me píng miàn",
+      "ms": "Apakah bentuk dua dimensi di atas?",
+      "en": "What 2D shape is shown above?",
+      "optionsPy": [
+        "zhèng bā biān xíng",
+        "zhèng wǔ biān xíng",
+        "zhèng liù biān xíng",
+        "zhèng qī biān xíng"
+      ],
+      "optionsMs": [
+        "Oktagon sekata",
+        "Pentagon sekata",
+        "Heksagon sekata",
+        "Heptagon sekata"
+      ],
+      "optionsEn": [
+        "Regular octagon",
+        "Regular pentagon",
+        "Regular hexagon",
+        "Regular heptagon"
+      ]
     },
     {
       "q": "多边形是由几条或以上的直边组成的平面？",
@@ -22,7 +43,28 @@
         "四条",
         "五条"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "duō biān xíng shì yóu jǐ tiáo huò yǐ shàng de zhí biān zǔ chéng de píng miàn",
+      "ms": "Poligon ialah bentuk dua dimensi yang terdiri daripada berapa sisi lurus atau lebih?",
+      "en": "A polygon is a 2D shape made up of how many or more straight sides?",
+      "optionsPy": [
+        "sān tiáo",
+        "liǎng tiáo",
+        "sì tiáo",
+        "wǔ tiáo"
+      ],
+      "optionsMs": [
+        "Tiga",
+        "Dua",
+        "Empat",
+        "Lima"
+      ],
+      "optionsEn": [
+        "Three",
+        "Two",
+        "Four",
+        "Five"
+      ]
     },
     {
       "q": "正六边形有几个顶点？",
@@ -32,7 +74,10 @@
         "8",
         "5"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhèng liù biān xíng yǒu jǐ gè dǐng diǎn",
+      "ms": "Berapakah bilangan bucu sebuah heksagon sekata?",
+      "en": "How many vertices does a regular hexagon have?"
     },
     {
       "q": "正八边形有几条边？",
@@ -42,7 +87,10 @@
         "8",
         "6"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhèng bā biān xíng yǒu jǐ tiáo biān",
+      "ms": "Berapakah bilangan sisi sebuah oktagon sekata?",
+      "en": "How many sides does a regular octagon have?"
     },
     {
       "q": "以下哪一个不是多边形？",
@@ -52,7 +100,28 @@
         "圆形",
         "六边形"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǐ xià nǎ yí gè bú shì duō biān xíng",
+      "ms": "Yang manakah bukan poligon?",
+      "en": "Which one is not a polygon?",
+      "optionsPy": [
+        "zhèng fāng xíng",
+        "sān jiǎo xíng",
+        "yuán xíng",
+        "liù biān xíng"
+      ],
+      "optionsMs": [
+        "Segi empat sama",
+        "Segi tiga",
+        "Bulatan",
+        "Heksagon"
+      ],
+      "optionsEn": [
+        "Square",
+        "Triangle",
+        "Circle",
+        "Hexagon"
+      ]
     },
     {
       "q": "正七边形有几个顶点？",
@@ -62,7 +131,10 @@
         "14",
         "6"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhèng qī biān xíng yǒu jǐ gè dǐng diǎn",
+      "ms": "Berapakah bilangan bucu sebuah heptagon sekata?",
+      "en": "How many vertices does a regular heptagon have?"
     },
     {
       "q": "沿着对称轴对折，图形的两边会怎样？",
@@ -72,7 +144,28 @@
         "变成圆形",
         "完全重合"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yán zhe duì chèn zhóu duì zhé tú xíng de liǎng biān huì zěn yàng",
+      "ms": "Apabila dilipat pada paksi simetri, apakah yang berlaku pada dua bahagian bentuk itu?",
+      "en": "When a shape is folded along its line of symmetry, what happens to its two halves?",
+      "optionsPy": [
+        "bù chóng hé",
+        "biàn dà",
+        "biàn chéng yuán xíng",
+        "wán quán chóng hé"
+      ],
+      "optionsMs": [
+        "Tidak bertindih",
+        "Menjadi lebih besar",
+        "Menjadi bulatan",
+        "Bertindih dengan tepat"
+      ],
+      "optionsEn": [
+        "They do not match",
+        "They get bigger",
+        "They become a circle",
+        "They match exactly"
+      ]
     },
     {
       "q": "正方形有几条对称轴？",
@@ -82,7 +175,10 @@
         "8",
         "2"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhèng fāng xíng yǒu jǐ tiáo duì chèn zhóu",
+      "ms": "Berapakah bilangan paksi simetri sebuah segi empat sama?",
+      "en": "How many lines of symmetry does a square have?"
     },
     {
       "q": "根据上图，哪一个图的虚线是对称轴？",
@@ -93,7 +189,10 @@
         "R"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-7/S2_Q9.png"
+      "image": "img/matematik-tahun-3-unit-7/S2_Q9.png",
+      "py": "gēn jù shàng tú nǎ yí gè tú de xū xiàn shì duì chèn zhóu",
+      "ms": "Berdasarkan rajah di atas, dalam rajah manakah garis putus-putus ialah paksi simetri?",
+      "en": "Based on the diagram above, in which picture is the dotted line a line of symmetry?"
     },
     {
       "q": "正五边形有几条对称轴？",
@@ -103,7 +202,10 @@
         "5",
         "2"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhèng wǔ biān xíng yǒu jǐ tiáo duì chèn zhóu",
+      "ms": "Berapakah bilangan paksi simetri sebuah pentagon sekata?",
+      "en": "How many lines of symmetry does a regular pentagon have?"
     },
     {
       "q": "正六边形有几条对称轴？",
@@ -113,7 +215,10 @@
         "2",
         "6"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhèng liù biān xíng yǒu jǐ tiáo duì chèn zhóu",
+      "ms": "Berapakah bilangan paksi simetri sebuah heksagon sekata?",
+      "en": "How many lines of symmetry does a regular hexagon have?"
     },
     {
       "q": "长方形有几条对称轴？",
@@ -123,7 +228,10 @@
         "2",
         "0"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "cháng fāng xíng yǒu jǐ tiáo duì chèn zhóu",
+      "ms": "Berapakah bilangan paksi simetri sebuah segi empat tepat?",
+      "en": "How many lines of symmetry does a rectangle have?"
     },
     {
       "q": "根据上图，哪一个图形是八边形？",
@@ -134,7 +242,10 @@
         "S"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-7/S2_Q13.png"
+      "image": "img/matematik-tahun-3-unit-7/S2_Q13.png",
+      "py": "gēn jù shàng tú nǎ yí gè tú xíng shì bā biān xíng",
+      "ms": "Berdasarkan rajah di atas, bentuk manakah ialah oktagon?",
+      "en": "Based on the diagram above, which shape is an octagon?"
     },
     {
       "q": "一个图案用了 4 个正六边形（每个正六边形分开计算）。4 个正六边形共有几条边？",
@@ -144,7 +255,10 @@
         "20",
         "10"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí gè tú àn yòng le gè zhèng liù biān xíng měi gè zhèng liù biān xíng fēn kāi jì suàn gè zhèng liù biān xíng gòng yǒu jǐ tiáo biān",
+      "ms": "Satu corak menggunakan 4 buah heksagon sekata (setiap heksagon dikira berasingan). Berapakah jumlah sisi 4 buah heksagon sekata itu?",
+      "en": "A pattern uses 4 regular hexagons (each hexagon counted separately). How many sides do the 4 regular hexagons have altogether?"
     },
     {
       "q": "正多边形的边数和对称轴数量有什么关系？",
@@ -154,7 +268,29 @@
         "对称轴的数量比边数少 1",
         "对称轴的数量等于边的数量"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhèng duō biān xíng de biān shù hé duì chèn zhóu shù liàng yǒu shén me guān xì",
+      "ms": "Apakah hubungan antara bilangan sisi dan bilangan paksi simetri sebuah poligon sekata?",
+      "en": "What is the link between the number of sides and the number of lines of symmetry of a regular polygon?",
+      "optionsPy": [
+        "duì chèn zhóu de shù liàng shì biān shù de bèi",
+        "suǒ yǒu zhèng duō biān xíng dōu zhǐ yǒu tiáo duì chèn zhóu",
+        "duì chèn zhóu de shù liàng bǐ biān shù shǎo",
+        "duì chèn zhóu de shù liàng děng yú biān de shù liàng"
+      ],
+      "optionsMs": [
+        "Bilangan paksi simetri ialah 2 kali bilangan sisi",
+        "Semua poligon sekata hanya ada 1 paksi simetri",
+        "Bilangan paksi simetri kurang 1 daripada bilangan sisi",
+        "Bilangan paksi simetri sama dengan bilangan sisi"
+      ],
+      "optionsEn": [
+        "There are twice as many lines of symmetry as sides",
+        "All regular polygons have only 1 line of symmetry",
+        "There is 1 fewer line of symmetry than sides",
+        "The number of lines of symmetry equals the number of sides"
+      ]
     }
-  ]
+  ],
+  "pinyin": true
 }

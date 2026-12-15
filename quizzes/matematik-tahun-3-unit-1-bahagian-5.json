@@ -11,7 +11,28 @@
         "1 026 块",
         "2 025 块"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jùn wěi yǐ pīn hǎo kuài pīn tú tā zài pīn kuài hòu gòng pīn hǎo duō shǎo kuài",
+      "ms": "Jun Wei sudah menyusun 1 025 keping puzzle. Selepas dia menyusun 100 keping lagi, berapa kepingkah yang sudah disusun semuanya?",
+      "en": "Jun Wei has put together 1 025 puzzle pieces. After he puts together 100 more, how many pieces has he done in total?",
+      "optionsPy": [
+        "kuài",
+        "kuài",
+        "kuài",
+        "kuài"
+      ],
+      "optionsMs": [
+        "1 035 keping",
+        "1 125 keping",
+        "1 026 keping",
+        "2 025 keping"
+      ],
+      "optionsEn": [
+        "1 035 pieces",
+        "1 125 pieces",
+        "1 026 pieces",
+        "2 025 pieces"
+      ]
     },
     {
       "q": "A 牌子电脑卖了 2 846 台，B 牌子电脑卖了 3 008 台。哪个牌子的销量比较好？",
@@ -21,7 +42,28 @@
         "两个牌子的销量一样",
         "B 牌子，因为 3 008 比 2 846 大"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "pái zi diàn nǎo mài le tái pái zi diàn nǎo mài le tái nǎ ge pái zi de xiāo liàng bǐ jiào hǎo",
+      "ms": "Komputer jenama A terjual 2 846 unit dan komputer jenama B terjual 3 008 unit. Jenama manakah yang lebih laris?",
+      "en": "Brand A sold 2 846 computers and brand B sold 3 008 computers. Which brand sold better?",
+      "optionsPy": [
+        "pái zi yīn wèi bǐ xiǎo",
+        "pái zi yīn wèi bǐ dà",
+        "liǎng gè pái zi de xiāo liàng yí yàng",
+        "pái zi yīn wèi bǐ dà"
+      ],
+      "optionsMs": [
+        "Jenama B, kerana 3 008 lebih kecil daripada 2 846",
+        "Jenama A, kerana 2 846 lebih besar daripada 3 008",
+        "Jualan kedua-dua jenama sama",
+        "Jenama B, kerana 3 008 lebih besar daripada 2 846"
+      ],
+      "optionsEn": [
+        "Brand B, because 3 008 is smaller than 2 846",
+        "Brand A, because 2 846 is greater than 3 008",
+        "Both brands sold the same",
+        "Brand B, because 3 008 is greater than 2 846"
+      ]
     },
     {
       "q": "3 502 的百位近似值是多少？",
@@ -31,7 +73,10 @@
         "3 500",
         "3 600"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de bǎi wèi jìn sì zhí shì duō shǎo",
+      "ms": "Berapakah 3 502 dibundarkan kepada ratus yang terdekat?",
+      "en": "What is 3 502 rounded to the nearest hundred?"
     },
     {
       "q": "1 463 的百位近似值是多少？",
@@ -41,7 +86,10 @@
         "1 460",
         "1 400"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de bǎi wèi jìn sì zhí shì duō shǎo",
+      "ms": "Berapakah 1 463 dibundarkan kepada ratus yang terdekat?",
+      "en": "What is 1 463 rounded to the nearest hundred?"
     },
     {
       "q": "一盒有 1 000 颗珠子。5 盒共有多少颗珠子？",
@@ -51,7 +99,28 @@
         "5 000 颗",
         "500 颗"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì hé yǒu kē zhū zi hé gòng yǒu duō shǎo kē zhū zi",
+      "ms": "Satu kotak ada 1 000 biji manik. Berapa biji manik dalam 5 kotak?",
+      "en": "One box has 1 000 beads. How many beads are in 5 boxes?",
+      "optionsPy": [
+        "kē",
+        "kē",
+        "kē",
+        "kē"
+      ],
+      "optionsMs": [
+        "6 000 biji",
+        "1 005 biji",
+        "5 000 biji",
+        "500 biji"
+      ],
+      "optionsEn": [
+        "6 000 beads",
+        "1 005 beads",
+        "5 000 beads",
+        "500 beads"
+      ]
     },
     {
       "q": "商店的目标是卖出 2 890 台电脑，现在卖了 2 846 台。目标达到了吗？",
@@ -61,7 +130,28 @@
         "还没达到，因为 2 846 比 2 890 大",
         "已经达到，因为 2 846 比 2 890 大"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shāng diàn de mù biāo shì mài chū tái diàn nǎo xiàn zài mài le tái mù biāo dá dào le ma",
+      "ms": "Sasaran kedai ialah menjual 2 890 unit komputer. Sekarang 2 846 unit sudah dijual. Adakah sasaran sudah dicapai?",
+      "en": "The shop's target is to sell 2 890 computers. It has now sold 2 846. Has the target been reached?",
+      "optionsPy": [
+        "hái méi dá dào yīn wèi bǐ xiǎo",
+        "yǐ jīng dá dào yīn wèi liǎng gè shù mù yí yàng",
+        "hái méi dá dào yīn wèi bǐ dà",
+        "yǐ jīng dá dào yīn wèi bǐ dà"
+      ],
+      "optionsMs": [
+        "Belum dicapai, kerana 2 846 lebih kecil daripada 2 890",
+        "Sudah dicapai, kerana kedua-dua nombor sama",
+        "Belum dicapai, kerana 2 846 lebih besar daripada 2 890",
+        "Sudah dicapai, kerana 2 846 lebih besar daripada 2 890"
+      ],
+      "optionsEn": [
+        "Not yet, because 2 846 is smaller than 2 890",
+        "Yes, because both numbers are the same",
+        "Not yet, because 2 846 is greater than 2 890",
+        "Yes, because 2 846 is greater than 2 890"
+      ]
     },
     {
       "q": "小明有 2 300 张贴纸，小华有 2 030 张贴纸。谁的贴纸比较多？",
@@ -71,7 +161,28 @@
         "小明，因为 2 300 比 2 030 小",
         "两人的贴纸一样多"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiǎo míng yǒu zhāng tiē zhǐ xiǎo huá yǒu zhāng tiē zhǐ shéi de tiē zhǐ bǐ jiào duō",
+      "ms": "Xiao Ming ada 2 300 keping pelekat dan Xiao Hua ada 2 030 keping pelekat. Siapakah yang mempunyai lebih banyak pelekat?",
+      "en": "Xiao Ming has 2 300 stickers and Xiao Hua has 2 030 stickers. Who has more stickers?",
+      "optionsPy": [
+        "xiǎo huá yīn wèi bǐ dà",
+        "xiǎo míng yīn wèi bǐ dà",
+        "xiǎo míng yīn wèi bǐ xiǎo",
+        "liǎng rén de tiē zhǐ yí yàng duō"
+      ],
+      "optionsMs": [
+        "Xiao Hua, kerana 2 030 lebih besar daripada 2 300",
+        "Xiao Ming, kerana 2 300 lebih besar daripada 2 030",
+        "Xiao Ming, kerana 2 300 lebih kecil daripada 2 030",
+        "Pelekat mereka sama banyak"
+      ],
+      "optionsEn": [
+        "Xiao Hua, because 2 030 is greater than 2 300",
+        "Xiao Ming, because 2 300 is greater than 2 030",
+        "Xiao Ming, because 2 300 is smaller than 2 030",
+        "They have the same number of stickers"
+      ]
     },
     {
       "q": "1 500 等于 1 000 和多少？",
@@ -81,7 +192,10 @@
         "150",
         "5 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "děng yú hé duō shǎo",
+      "ms": "1 500 sama dengan 1 000 dan berapa?",
+      "en": "1 500 equals 1 000 and how much?"
     },
     {
       "q": "根据表，哪一天借阅的书籍数量最多？",
@@ -92,7 +206,28 @@
         "星期二"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3/S5_Q9.png"
+      "image": "img/matematik-tahun-3/S5_Q9.png",
+      "py": "gēn jù biǎo nǎ yì tiān jiè yuè de shū jí shù liàng zuì duō",
+      "ms": "Berdasarkan jadual, pada hari apakah paling banyak buku dipinjam?",
+      "en": "Based on the table, on which day were the most books borrowed?",
+      "optionsPy": [
+        "xīng qī yī",
+        "xīng qī sì",
+        "xīng qī sān",
+        "xīng qī èr"
+      ],
+      "optionsMs": [
+        "Isnin",
+        "Khamis",
+        "Rabu",
+        "Selasa"
+      ],
+      "optionsEn": [
+        "Monday",
+        "Thursday",
+        "Wednesday",
+        "Tuesday"
+      ]
     },
     {
       "q": "根据表，哪一天借阅的书籍数量最少？",
@@ -103,7 +238,28 @@
         "星期三"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3/S5_Q9.png"
+      "image": "img/matematik-tahun-3/S5_Q9.png",
+      "py": "gēn jù biǎo nǎ yì tiān jiè yuè de shū jí shù liàng zuì shǎo",
+      "ms": "Berdasarkan jadual, pada hari apakah paling sedikit buku dipinjam?",
+      "en": "Based on the table, on which day were the fewest books borrowed?",
+      "optionsPy": [
+        "xīng qī èr",
+        "xīng qī yī",
+        "xīng qī wǔ",
+        "xīng qī sān"
+      ],
+      "optionsMs": [
+        "Selasa",
+        "Isnin",
+        "Jumaat",
+        "Rabu"
+      ],
+      "optionsEn": [
+        "Tuesday",
+        "Monday",
+        "Friday",
+        "Wednesday"
+      ]
     },
     {
       "q": "根据表，借阅数量少过 2 000 本的有多少天？",
@@ -114,7 +270,28 @@
         "3 天"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3/S5_Q9.png"
+      "image": "img/matematik-tahun-3/S5_Q9.png",
+      "py": "gēn jù biǎo jiè yuè shù liàng shǎo guò běn de yǒu duō shǎo tiān",
+      "ms": "Berdasarkan jadual, berapa harikah bilangan buku yang dipinjam kurang daripada 2 000?",
+      "en": "Based on the table, on how many days were fewer than 2 000 books borrowed?",
+      "optionsPy": [
+        "tiān",
+        "tiān",
+        "tiān",
+        "tiān"
+      ],
+      "optionsMs": [
+        "4 hari",
+        "1 hari",
+        "2 hari",
+        "3 hari"
+      ],
+      "optionsEn": [
+        "4 days",
+        "1 day",
+        "2 days",
+        "3 days"
+      ]
     },
     {
       "q": "永安新村有 3 502 个居民，亚依淡新村有 1 463 个居民。用百位近似值估算，两个新村共有大约多少个居民？",
@@ -124,7 +301,28 @@
         "4 900 个",
         "4 000 个"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǒng ān xīn cūn yǒu gè jū mín yà yī dàn xīn cūn yǒu gè jū mín yòng bǎi wèi jìn sì zhí gū suàn liǎng gè xīn cūn gòng yǒu dà yuē duō shǎo gè jū mín",
+      "ms": "Kampung Baru Yong An ada 3 502 penduduk dan Kampung Baru Ayer Tawar ada 1 463 penduduk. Dengan membundarkan kepada ratus yang terdekat, anggarkan lebih kurang berapa orang penduduk kedua-dua kampung itu semuanya.",
+      "en": "Yong An New Village has 3 502 residents and Ayer Tawar New Village has 1 463 residents. Rounding to the nearest hundred, estimate about how many residents the two villages have altogether.",
+      "optionsPy": [
+        "gè",
+        "gè",
+        "gè",
+        "gè"
+      ],
+      "optionsMs": [
+        "6 000 orang",
+        "5 000 orang",
+        "4 900 orang",
+        "4 000 orang"
+      ],
+      "optionsEn": [
+        "6 000 people",
+        "5 000 people",
+        "4 900 people",
+        "4 000 people"
+      ]
     },
     {
       "q": "俊伟已拼好 1 025 块拼图。接下来他每天拼 100 块。第五天他共拼好多少块？",
@@ -134,7 +332,28 @@
         "1 125 块",
         "1 530 块"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jùn wěi yǐ pīn hǎo kuài pīn tú jiē xià lái tā měi tiān pīn kuài dì wǔ tiān tā gòng pīn hǎo duō shǎo kuài",
+      "ms": "Jun Wei sudah menyusun 1 025 keping puzzle. Selepas itu dia menyusun 100 keping setiap hari. Pada hari kelima, berapa kepingkah yang sudah disusun semuanya?",
+      "en": "Jun Wei has put together 1 025 puzzle pieces. After that he puts together 100 pieces every day. On the fifth day, how many pieces has he done in total?",
+      "optionsPy": [
+        "kuài",
+        "kuài",
+        "kuài",
+        "kuài"
+      ],
+      "optionsMs": [
+        "1 525 keping",
+        "1 425 keping",
+        "1 125 keping",
+        "1 530 keping"
+      ],
+      "optionsEn": [
+        "1 525 pieces",
+        "1 425 pieces",
+        "1 125 pieces",
+        "1 530 pieces"
+      ]
     },
     {
       "q": "工厂第一天生产 4 500 个玩具。之后每天比前一天多生产 100 个。第六天生产多少个玩具？",
@@ -144,7 +363,28 @@
         "5 000 个",
         "5 100 个"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gōng chǎng dì yī tiān shēng chǎn gè wán jù zhī hòu měi tiān bǐ qián yì tiān duō shēng chǎn gè dì liù tiān shēng chǎn duō shǎo gè wán jù",
+      "ms": "Sebuah kilang menghasilkan 4 500 alat permainan pada hari pertama. Selepas itu, setiap hari ia menghasilkan 100 lebih banyak daripada hari sebelumnya. Berapakah alat permainan yang dihasilkan pada hari keenam?",
+      "en": "A factory makes 4 500 toys on the first day. After that, it makes 100 more each day than the day before. How many toys does it make on the sixth day?",
+      "optionsPy": [
+        "gè",
+        "gè",
+        "gè",
+        "gè"
+      ],
+      "optionsMs": [
+        "4 900 buah",
+        "4 600 buah",
+        "5 000 buah",
+        "5 100 buah"
+      ],
+      "optionsEn": [
+        "4 900 toys",
+        "4 600 toys",
+        "5 000 toys",
+        "5 100 toys"
+      ]
     },
     {
       "q": "温迪组成的四位数是 6 8 □ 0。拉昔的数位表上，十位是 0，个位是 1，千位和百位还空着。他抽到数字卡 5。他应该把 5 放在哪个数位，才有可能胜出？",
@@ -154,7 +394,29 @@
         "十位",
         "百位"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wēn dí zǔ chéng de sì wèi shù shì lā xī de shù wèi biǎo shàng shí wèi shì gè wèi shì qiān wèi hé bǎi wèi hái kōng zhe tā chōu dào shù zì kǎ tā yīng gāi bǎ fàng zài nǎ ge shù wèi cái yǒu kě néng shèng chū",
+      "ms": "Nombor empat digit Wendy ialah 6 8 □ 0. Dalam jadual nilai tempat Rasyid, digit puluh ialah 0 dan digit sa ialah 1, manakala rumah ribu dan ratus masih kosong. Dia mendapat kad nombor 5. Di rumah manakah dia patut meletakkan 5 supaya dia masih boleh menang?",
+      "en": "Wendy's four-digit number is 6 8 □ 0. On Rasyid's place value chart, the tens digit is 0 and the ones digit is 1, while the thousands and hundreds places are still empty. He draws the number card 5. Which place should he put the 5 in so that he can still win?",
+      "optionsPy": [
+        "gè wèi",
+        "qiān wèi",
+        "shí wèi",
+        "bǎi wèi"
+      ],
+      "optionsMs": [
+        "rumah sa",
+        "rumah ribu",
+        "rumah puluh",
+        "rumah ratus"
+      ],
+      "optionsEn": [
+        "ones place",
+        "thousands place",
+        "tens place",
+        "hundreds place"
+      ]
     }
-  ]
+  ],
+  "pinyin": true
 }

@@ -91,7 +91,10 @@
         "RM1 480",
         "RM1 280"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gē gē měi qī huán dài xué jīn tā huán le qī gòng huán le duō shǎo qián",
+      "ms": "Abang membayar balik pinjaman pelajaran RM460 setiap ansuran. Dia sudah membayar 3 ansuran. Berapakah jumlah yang sudah dibayar?",
+      "en": "Big brother repays RM460 of his study loan each instalment. He has paid 3 instalments. How much has he repaid altogether?"
     },
     {
       "q": "5 个人共捐了 RM1 250，每人捐的钱一样多。平均每人捐了多少钱？",
@@ -101,7 +104,10 @@
         "RM1 245",
         "RM205"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gè rén gòng juān le měi rén juān de qián yí yàng duō píng jūn měi rén juān le duō shǎo qián",
+      "ms": "5 orang menderma RM1 250 semuanya, dan setiap orang menderma sama banyak. Purata setiap orang menderma berapa?",
+      "en": "5 people donated RM1 250 altogether, each giving the same amount. On average, how much did each person donate?"
     },
     {
       "q": "RM45.60 ÷ 4 = ？",
@@ -121,7 +127,10 @@
         "RM111.50",
         "RM24.50"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì zhāng mén piào mài mǎi zhāng mén piào xū fù duō shǎo qián",
+      "ms": "Sekeping tiket berharga RM18.50. Berapakah perlu dibayar untuk membeli 6 keping tiket?",
+      "en": "One ticket costs RM18.50. How much must be paid for 6 tickets?"
     },
     {
       "q": "根据上表，买 5 本笔记本和 2 支铅笔，共须付多少钱？",
@@ -132,7 +141,10 @@
         "RM17.60"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-4/S2_Q13.png"
+      "image": "img/matematik-tahun-3-unit-4/S2_Q13.png",
+      "py": "gēn jù shàng biǎo mǎi běn bǐ jì běn hé zhī qiān bǐ gòng xū fù duō shǎo qián",
+      "ms": "Berdasarkan jadual di atas, berapakah perlu dibayar untuk membeli 5 buah buku nota dan 2 batang pensel?",
+      "en": "Based on the table above, how much must be paid for 5 notebooks and 2 pencils?"
     },
     {
       "q": "学校把 RM2 450 平分给 7 个班。每个班得多少钱？",
@@ -142,7 +154,10 @@
         "RM17 150",
         "RM350"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xué xiào bǎ píng fēn gěi gè bān měi gè bān dé duō shǎo qián",
+      "ms": "Sekolah membahagikan RM2 450 sama banyak kepada 7 buah kelas. Berapakah yang diterima oleh setiap kelas?",
+      "en": "The school shares RM2 450 equally among 7 classes. How much does each class get?"
     },
     {
       "q": "一张布料沙发卖 RM158，一张皮革沙发的价钱是布料沙发的 3 倍。买一张皮革沙发比买一张布料沙发多付多少钱？",
@@ -152,7 +167,11 @@
         "RM316",
         "RM474"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì zhāng bù liào shā fā mài yì zhāng pí gé shā fā de jià qián shì bù liào shā fā de bèi mǎi yì zhāng pí gé shā fā bǐ mǎi yì zhāng bù liào shā fā duō fù duō shǎo qián",
+      "ms": "Sebuah sofa kain berharga RM158, dan harga sebuah sofa kulit ialah 3 kali harga sofa kain. Berapa lebihkah perlu dibayar untuk membeli sofa kulit berbanding sofa kain?",
+      "en": "A fabric sofa costs RM158, and a leather sofa costs 3 times as much. How much more must be paid for the leather sofa than for the fabric sofa?"
     }
-  ]
+  ],
+  "pinyin": true
 }

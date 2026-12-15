@@ -11,7 +11,28 @@
         "三角形",
         "正方形"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǐng fēn tú shì yóu jǐ gè shén me zǔ chéng zhěng gè yuán de tǒng jì tú",
+      "ms": "Carta pai ialah carta yang terdiri daripada beberapa bentuk apa yang membentuk sebuah bulatan penuh?",
+      "en": "A pie chart is made up of several of which shape to form a whole circle?",
+      "optionsPy": [
+        "cháng fāng xíng",
+        "shàn xíng",
+        "sān jiǎo xíng",
+        "zhèng fāng xíng"
+      ],
+      "optionsMs": [
+        "Segi empat tepat",
+        "Sektor",
+        "Segi tiga",
+        "Segi empat sama"
+      ],
+      "optionsEn": [
+        "Rectangles",
+        "Sectors",
+        "Triangles",
+        "Squares"
+      ]
     },
     {
       "q": "根据上面的饼分图，林伯伯的园地里最多的是什么植物？",
@@ -22,7 +43,28 @@
         "草药"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-9/S1_Q2.png"
+      "image": "img/matematik-tahun-3-unit-9/S1_Q2.png",
+      "py": "gēn jù shàng miàn de bǐng fēn tú lín bó bo de yuán dì lǐ zuì duō de shì shén me zhí wù",
+      "ms": "Berdasarkan carta pai di atas, tumbuhan apakah yang paling banyak di kebun Pak Cik Lim?",
+      "en": "Based on the pie chart above, which plant is most common in Uncle Lim's garden?",
+      "optionsPy": [
+        "guǒ shù",
+        "huā shù",
+        "shū cài",
+        "cǎo yào"
+      ],
+      "optionsMs": [
+        "Pokok buah",
+        "Pokok bunga",
+        "Sayur-sayuran",
+        "Herba"
+      ],
+      "optionsEn": [
+        "Fruit trees",
+        "Flowering plants",
+        "Vegetables",
+        "Herbs"
+      ]
     },
     {
       "q": "根据上面的饼分图，园地里最少的是什么植物？",
@@ -33,7 +75,28 @@
         "果树"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-9/S1_Q2.png"
+      "image": "img/matematik-tahun-3-unit-9/S1_Q2.png",
+      "py": "gēn jù shàng miàn de bǐng fēn tú yuán dì lǐ zuì shǎo de shì shén me zhí wù",
+      "ms": "Berdasarkan carta pai di atas, tumbuhan apakah yang paling sedikit di kebun itu?",
+      "en": "Based on the pie chart above, which plant is least common in the garden?",
+      "optionsPy": [
+        "huā shù",
+        "cǎo yào",
+        "shū cài",
+        "guǒ shù"
+      ],
+      "optionsMs": [
+        "Pokok bunga",
+        "Herba",
+        "Sayur-sayuran",
+        "Pokok buah"
+      ],
+      "optionsEn": [
+        "Flowering plants",
+        "Herbs",
+        "Vegetables",
+        "Fruit trees"
+      ]
     },
     {
       "q": "根据上面的饼分图，园地里有多少棵花树？",
@@ -44,7 +107,10 @@
         "15"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-9/S1_Q2.png"
+      "image": "img/matematik-tahun-3-unit-9/S1_Q2.png",
+      "py": "gēn jù shàng miàn de bǐng fēn tú yuán dì lǐ yǒu duō shǎo kē huā shù",
+      "ms": "Berdasarkan carta pai di atas, berapakah bilangan pokok bunga di kebun itu?",
+      "en": "Based on the pie chart above, how many flowering plants are in the garden?"
     },
     {
       "q": "根据上面的饼分图，园地里共有多少棵植物？",
@@ -55,7 +121,10 @@
         "4"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-9/S1_Q2.png"
+      "image": "img/matematik-tahun-3-unit-9/S1_Q2.png",
+      "py": "gēn jù shàng miàn de bǐng fēn tú yuán dì lǐ gòng yǒu duō shǎo kē zhí wù",
+      "ms": "Berdasarkan carta pai di atas, berapakah jumlah tumbuhan di kebun itu?",
+      "en": "Based on the pie chart above, how many plants are in the garden altogether?"
     },
     {
       "q": "根据上面的饼分图，有多少个学生乘坐汽车上学？",
@@ -66,7 +135,10 @@
         "42"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-9/S1_Q6.png"
+      "image": "img/matematik-tahun-3-unit-9/S1_Q6.png",
+      "py": "gēn jù shàng miàn de bǐng fēn tú yǒu duō shǎo gè xué shēng chéng zuò qì chē shàng xué",
+      "ms": "Berdasarkan carta pai di atas, berapakah bilangan murid yang ke sekolah dengan kereta?",
+      "en": "Based on the pie chart above, how many pupils go to school by car?"
     },
     {
       "q": "根据上面的饼分图，最少学生使用哪一种交通工具上学？",
@@ -77,7 +149,28 @@
         "摩托车"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-9/S1_Q6.png"
+      "image": "img/matematik-tahun-3-unit-9/S1_Q6.png",
+      "py": "gēn jù shàng miàn de bǐng fēn tú zuì shǎo xué shēng shǐ yòng nǎ yì zhǒng jiāo tōng gōng jù shàng xué",
+      "ms": "Berdasarkan carta pai di atas, kenderaan apakah yang digunakan oleh paling sedikit murid untuk ke sekolah?",
+      "en": "Based on the pie chart above, which way of getting to school is used by the fewest pupils?",
+      "optionsPy": [
+        "xiào chē",
+        "qì chē",
+        "qí tā",
+        "mó tuō chē"
+      ],
+      "optionsMs": [
+        "Bas sekolah",
+        "Kereta",
+        "Lain-lain",
+        "Motosikal"
+      ],
+      "optionsEn": [
+        "School bus",
+        "Car",
+        "Others",
+        "Motorcycle"
+      ]
     },
     {
       "q": "收集数据后，接下来要做什么？",
@@ -87,7 +180,28 @@
         "给数据涂颜色",
         "画出对称轴"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shōu jí shù jù hòu jiē xià lái yào zuò shén me",
+      "ms": "Selepas data dikumpul, apakah langkah seterusnya?",
+      "en": "After collecting data, what is the next step?",
+      "optionsPy": [
+        "fēn lèi hé zhěng lǐ shù jù",
+        "bǎ shù jù diū diào",
+        "gěi shù jù tú yán sè",
+        "huà chū duì chèn zhóu"
+      ],
+      "optionsMs": [
+        "Mengelaskan dan menyusun data",
+        "Membuang data",
+        "Mewarnakan data",
+        "Melukis paksi simetri"
+      ],
+      "optionsEn": [
+        "Sort and organise the data",
+        "Throw the data away",
+        "Colour the data",
+        "Draw a line of symmetry"
+      ]
     },
     {
       "q": "根据上面的饼分图，乘坐摩托车上学的学生比乘坐校车的多几人？",
@@ -98,7 +212,10 @@
         "10"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-9/S1_Q6.png"
+      "image": "img/matematik-tahun-3-unit-9/S1_Q6.png",
+      "py": "gēn jù shàng miàn de bǐng fēn tú chéng zuò mó tuō chē shàng xué de xué shēng bǐ chéng zuò xiào chē de duō jǐ rén",
+      "ms": "Berdasarkan carta pai di atas, berapa orang lebih ramaikah murid yang menaiki motosikal berbanding murid yang menaiki bas sekolah?",
+      "en": "Based on the pie chart above, how many more pupils go by motorcycle than by school bus?"
     },
     {
       "q": "根据上面的饼分图，果树比蔬菜多几棵？",
@@ -109,7 +226,10 @@
         "15"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-9/S1_Q2.png"
+      "image": "img/matematik-tahun-3-unit-9/S1_Q2.png",
+      "py": "gēn jù shàng miàn de bǐng fēn tú guǒ shù bǐ shū cài duō jǐ kē",
+      "ms": "Berdasarkan carta pai di atas, berapa pokok lebih banyakkah pokok buah berbanding sayur-sayuran?",
+      "en": "Based on the pie chart above, how many more fruit trees are there than vegetables?"
     },
     {
       "q": "根据上面的饼分图，蔬菜和草药共有几棵？",
@@ -120,7 +240,10 @@
         "5"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-9/S1_Q2.png"
+      "image": "img/matematik-tahun-3-unit-9/S1_Q2.png",
+      "py": "gēn jù shàng miàn de bǐng fēn tú shū cài hé cǎo yào gòng yǒu jǐ kē",
+      "ms": "Berdasarkan carta pai di atas, berapakah jumlah sayur-sayuran dan herba?",
+      "en": "Based on the pie chart above, how many vegetables and herbs are there altogether?"
     },
     {
       "q": "根据上面的象形图，黄队答对了几题？",
@@ -131,7 +254,10 @@
         "7"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-9/S1_Q12.png"
+      "image": "img/matematik-tahun-3-unit-9/S1_Q12.png",
+      "py": "gēn jù shàng miàn de xiàng xíng tú huáng duì dá duì le jǐ tí",
+      "ms": "Berdasarkan piktograf di atas, berapa soalan yang dijawab betul oleh pasukan kuning?",
+      "en": "Based on the pictograph above, how many questions did the yellow team answer correctly?"
     },
     {
       "q": "哪一种统计图最容易看出各部分和总数的关系？",
@@ -141,7 +267,28 @@
         "饼分图",
         "表格"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ yì zhǒng tǒng jì tú zuì róng yì kàn chū gè bù fèn hé zǒng shù de guān xì",
+      "ms": "Carta manakah yang paling mudah menunjukkan hubungan antara setiap bahagian dengan jumlah keseluruhan?",
+      "en": "Which chart most easily shows how each part relates to the whole?",
+      "optionsPy": [
+        "xiàng xíng tú",
+        "bàng xíng tú",
+        "bǐng fēn tú",
+        "biǎo gé"
+      ],
+      "optionsMs": [
+        "Piktograf",
+        "Carta palang",
+        "Carta pai",
+        "Jadual"
+      ],
+      "optionsEn": [
+        "Pictograph",
+        "Bar chart",
+        "Pie chart",
+        "Table"
+      ]
     },
     {
       "q": "根据上面的饼分图，有一些学生骑自行车上学（属于“其他”）。骑自行车上学的学生最多可能有几人？",
@@ -152,7 +299,10 @@
         "8"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-9/S1_Q6.png"
+      "image": "img/matematik-tahun-3-unit-9/S1_Q6.png",
+      "py": "gēn jù shàng miàn de bǐng fēn tú yǒu yì xiē xué shēng qí zì xíng chē shàng xué shǔ yú qí tā qí zì xíng chē shàng xué de xué shēng zuì duō kě néng yǒu jǐ rén",
+      "ms": "Berdasarkan carta pai di atas, ada beberapa murid yang ke sekolah dengan basikal (termasuk dalam \"lain-lain\"). Paling ramai berapa orang murid yang mungkin ke sekolah dengan basikal?",
+      "en": "Based on the pie chart above, some pupils cycle to school (counted under \"others\"). What is the greatest possible number of pupils who cycle?"
     },
     {
       "q": "根据上面的象形图，如果红队再答对 3 题，哪一队答对的题数最多？",
@@ -163,7 +313,29 @@
         "红队和黄队一样多"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-9/S1_Q12.png"
+      "image": "img/matematik-tahun-3-unit-9/S1_Q12.png",
+      "py": "gēn jù shàng miàn de xiàng xíng tú rú guǒ hóng duì zài dá duì tí nǎ yí duì dá duì de tí shù zuì duō",
+      "ms": "Berdasarkan piktograf di atas, jika pasukan merah menjawab betul 3 soalan lagi, pasukan manakah yang paling banyak menjawab betul?",
+      "en": "Based on the pictograph above, if the red team answers 3 more questions correctly, which team has the most correct answers?",
+      "optionsPy": [
+        "huáng duì",
+        "lán duì",
+        "hóng duì",
+        "hóng duì hé huáng duì yí yàng duō"
+      ],
+      "optionsMs": [
+        "Pasukan kuning",
+        "Pasukan biru",
+        "Pasukan merah",
+        "Pasukan merah dan kuning sama banyak"
+      ],
+      "optionsEn": [
+        "Yellow team",
+        "Blue team",
+        "Red team",
+        "Red and yellow teams have the same"
+      ]
     }
-  ]
+  ],
+  "pinyin": true
 }

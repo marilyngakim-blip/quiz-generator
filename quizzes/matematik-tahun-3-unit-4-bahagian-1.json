@@ -91,7 +91,10 @@
         "RM2 160",
         "RM1 160"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shì duō shǎo",
+      "ms": "RM5 086 + RM1 523 + □ = RM8 769. Berapakah □?",
+      "en": "RM5 086 + RM1 523 + □ = RM8 769. What is □?"
     },
     {
       "q": "根据上表，小强有 RM700。买哪一款桌椅会剩下比较多的钱？剩下多少？",
@@ -102,7 +105,28 @@
         "P 款，剩下 RM321.20"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-4/S1_Q10.png"
+      "image": "img/matematik-tahun-3-unit-4/S1_Q10.png",
+      "py": "gēn jù shàng biǎo xiǎo qiáng yǒu mǎi nǎ yì kuǎn zhuō yǐ huì shèng xià bǐ jiào duō de qián shèng xià duō shǎo",
+      "ms": "Berdasarkan jadual di atas, Siew Keong ada RM700. Set meja dan kerusi yang manakah akan meninggalkan lebih banyak wang? Berapakah bakinya?",
+      "en": "Based on the table above, Siew Keong has RM700. Which table-and-chair set leaves him more money? How much is left?",
+      "optionsPy": [
+        "kuǎn shèng xià",
+        "kuǎn shèng xià",
+        "kuǎn shèng xià",
+        "kuǎn shèng xià"
+      ],
+      "optionsMs": [
+        "Set P, baki RM378.80",
+        "Set Q, baki RM279.50",
+        "Set Q, baki RM321.20",
+        "Set P, baki RM321.20"
+      ],
+      "optionsEn": [
+        "Set P, RM378.80 left",
+        "Set Q, RM279.50 left",
+        "Set Q, RM321.20 left",
+        "Set P, RM321.20 left"
+      ]
     },
     {
       "q": "RM6 974.80 − RM420 − RM54.70 = ？",
@@ -122,7 +146,10 @@
         "RM3 120",
         "RM3 020"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "chú shī de gōng zī kòu chú fáng wū dài kuǎn hé qì chē dài kuǎn hòu shèng xià chú shī de gōng zī shì duō shǎo",
+      "ms": "Gaji seorang tukang masak ditolak pinjaman rumah RM720 dan pinjaman kereta RM400, dan bakinya RM2 000. Berapakah gaji tukang masak itu?",
+      "en": "A cook's salary minus a house loan of RM720 and a car loan of RM400 leaves RM2 000. What is the cook's salary?"
     },
     {
       "q": "上个月的家庭开销是 RM4 830.15，这个月比上个月少 RM250.50。这个月的家庭开销是多少？",
@@ -132,7 +159,10 @@
         "RM5 080.65",
         "RM4 580.65"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shàng gè yuè de jiā tíng kāi xiāo shì zhè ge yuè bǐ shàng gè yuè shǎo zhè ge yuè de jiā tíng kāi xiāo shì duō shǎo",
+      "ms": "Perbelanjaan keluarga bulan lepas ialah RM4 830.15. Bulan ini RM250.50 kurang daripada bulan lepas. Berapakah perbelanjaan keluarga bulan ini?",
+      "en": "Last month the family spent RM4 830.15. This month they spent RM250.50 less. How much did the family spend this month?"
     },
     {
       "q": "永发有 RM1 000。他买了 RM459.90 的手机和 RM89.50 的耳机。他还剩多少钱？",
@@ -142,7 +172,10 @@
         "RM450.40",
         "RM460.60"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǒng fā yǒu tā mǎi le de shǒu jī hé de ěr jī tā hái shèng duō shǎo qián",
+      "ms": "Wing Fatt ada RM1 000. Dia membeli telefon bimbit berharga RM459.90 dan fon telinga berharga RM89.50. Berapakah baki wangnya?",
+      "en": "Wing Fatt has RM1 000. He bought a mobile phone for RM459.90 and earphones for RM89.50. How much money does he have left?"
     },
     {
       "q": "学校筹款的目标是 RM10 000。第一个月筹得 RM3 450，第二个月比第一个月多筹得 RM1 200。还差多少钱才达到目标？",
@@ -152,7 +185,11 @@
         "RM5 350",
         "RM2 900"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xué xiào chóu kuǎn de mù biāo shì dì yī gè yuè chóu dé dì èr gè yuè bǐ dì yī gè yuè duō chóu dé hái chà duō shǎo qián cái dá dào mù biāo",
+      "ms": "Sasaran kutipan derma sekolah ialah RM10 000. Bulan pertama mengutip RM3 450, dan bulan kedua mengutip RM1 200 lebih daripada bulan pertama. Berapa lagi wang yang diperlukan untuk mencapai sasaran?",
+      "en": "The school's fundraising target is RM10 000. It raised RM3 450 in the first month and RM1 200 more than that in the second month. How much more is needed to reach the target?"
     }
-  ]
+  ],
+  "pinyin": true
 }

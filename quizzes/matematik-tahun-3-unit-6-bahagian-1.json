@@ -92,7 +92,10 @@
         "2 133 m"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-6/S1_Q9.png"
+      "image": "img/matematik-tahun-3-unit-6/S1_Q9.png",
+      "py": "gēn jù shàng biǎo liǎng zuò shān de gāo dù xiāng chà duō shǎo",
+      "ms": "Berdasarkan jadual di atas, berapakah beza ketinggian dua buah gunung itu?",
+      "en": "Based on the table above, what is the difference in height between the two mountains?"
     },
     {
       "q": "德康绕房子跑一圈是 85 m。他跑了 6 圈，共跑了多少 m？",
@@ -102,7 +105,10 @@
         "510 m",
         "91 m"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dé kāng rào fáng zi pǎo yì quān shì tā pǎo le quān gòng pǎo le duō shǎo",
+      "ms": "Tak Hong berlari mengelilingi rumah sejauh 85 m satu pusingan. Dia berlari 6 pusingan. Berapa m dia berlari semuanya?",
+      "en": "One lap around the house is 85 m. Tak Hong ran 6 laps. How many m did he run altogether?"
     },
     {
       "q": "3 m 25 cm + 2 m 80 cm = ？",
@@ -122,7 +128,10 @@
         "4 m 40 cm",
         "3 m 40 cm"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí kuài bù cháng jiǎn qù hòu hái shèng duō cháng",
+      "ms": "Sehelai kain panjangnya 5 m. Selepas 1 m 40 cm dipotong, berapakah panjang kain yang tinggal?",
+      "en": "A piece of cloth is 5 m long. After 1 m 40 cm is cut off, how long is the rest?"
     },
     {
       "q": "桌子与两把米尺一样长。桌子长多少 cm？",
@@ -132,7 +141,10 @@
         "2 cm",
         "102 cm"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhuō zi yǔ liǎng bǎ mǐ chǐ yí yàng cháng zhuō zi cháng duō shǎo",
+      "ms": "Panjang sebuah meja sama dengan panjang dua batang pembaris meter. Berapakah panjang meja itu dalam cm?",
+      "en": "A table is as long as two metre rulers. How long is the table in cm?"
     },
     {
       "q": "9 条绳子，每条长 15 m。这些绳子共长多少？",
@@ -142,7 +154,10 @@
         "6 m",
         "145 m"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tiáo shéng zi měi tiáo cháng zhè xiē shéng zi gòng cháng duō shǎo",
+      "ms": "Ada 9 utas tali, setiap utas panjangnya 15 m. Berapakah jumlah panjang semua tali itu?",
+      "en": "There are 9 ropes, each 15 m long. What is the total length of the ropes?"
     },
     {
       "q": "一只长颈鹿高 5 m 50 cm，小长颈鹿的高度是它的一半。小长颈鹿高多少？",
@@ -152,7 +167,11 @@
         "2 m 75 cm",
         "2 m 25 cm"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì zhī cháng jǐng lù gāo xiǎo cháng jǐng lù de gāo dù shì tā de yí bàn xiǎo cháng jǐng lù gāo duō shǎo",
+      "ms": "Seekor zirafah tingginya 5 m 50 cm, dan anak zirafah tingginya separuh daripada itu. Berapakah tinggi anak zirafah itu?",
+      "en": "A giraffe is 5 m 50 cm tall, and the baby giraffe is half as tall. How tall is the baby giraffe?"
     }
-  ]
+  ],
+  "pinyin": true
 }

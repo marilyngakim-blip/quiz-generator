@@ -11,7 +11,10 @@
         "1 318",
         "1 208"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 1 468 − 250 =",
+      "en": "Calculate: 1 468 − 250 ="
     },
     {
       "q": "计算：6 785 − 1 320 =",
@@ -21,7 +24,10 @@
         "5 455",
         "5 565"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 6 785 − 1 320 =",
+      "en": "Calculate: 6 785 − 1 320 ="
     },
     {
       "q": "计算：1 572 − 409 =",
@@ -31,7 +37,10 @@
         "1 263",
         "1 063"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 1 572 − 409 =",
+      "en": "Calculate: 1 572 − 409 ="
     },
     {
       "q": "计算：3 075 − 1 206 =",
@@ -41,7 +50,10 @@
         "1 969",
         "2 131"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 3 075 − 1 206 =",
+      "en": "Calculate: 3 075 − 1 206 ="
     },
     {
       "q": "计算：7 400 − 299 =",
@@ -51,7 +63,10 @@
         "7 111",
         "7 101"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 7 400 − 299 =",
+      "en": "Calculate: 7 400 − 299 ="
     },
     {
       "q": "计算：5 825 − 1 304 =",
@@ -61,7 +76,10 @@
         "4 511",
         "4 621"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 5 825 − 1 304 =",
+      "en": "Calculate: 5 825 − 1 304 ="
     },
     {
       "q": "计算：2 854 − 423 − 410 =",
@@ -71,7 +89,10 @@
         "2 021",
         "2 031"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 2 854 − 423 − 410 =",
+      "en": "Calculate: 2 854 − 423 − 410 ="
     },
     {
       "q": "计算：4 506 − 0 =",
@@ -81,7 +102,10 @@
         "4 505",
         "4 506"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 4 506 − 0 =",
+      "en": "Calculate: 4 506 − 0 ="
     },
     {
       "q": "两个数目的差是 1 200，其中一个数目是 3 600。另一个数目可能是多少？",
@@ -91,7 +115,28 @@
         "2 400 或 4 800",
         "2 400 或 3 600"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "liǎng gè shù mù de chā shì qí zhōng yí gè shù mù shì lìng yí gè shù mù kě néng shì duō shǎo",
+      "ms": "Beza dua nombor ialah 1 200. Salah satu nombor ialah 3 600. Berapakah nombor yang satu lagi?",
+      "en": "The difference between two numbers is 1 200. One of the numbers is 3 600. What could the other number be?",
+      "optionsPy": [
+        "huò",
+        "huò",
+        "huò",
+        "huò"
+      ],
+      "optionsMs": [
+        "4 800 atau 6 000",
+        "1 200 atau 4 800",
+        "2 400 atau 4 800",
+        "2 400 atau 3 600"
+      ],
+      "optionsEn": [
+        "4 800 or 6 000",
+        "1 200 or 4 800",
+        "2 400 or 4 800",
+        "2 400 or 3 600"
+      ]
     },
     {
       "q": "根据上表，光明小学有多少个学生？",
@@ -102,7 +147,10 @@
         "1 829"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-2/S2_Q10.png"
+      "image": "img/matematik-tahun-3-unit-2/S2_Q10.png",
+      "py": "gēn jù shàng biǎo guāng míng xiǎo xué yǒu duō shǎo gè xué shēng",
+      "ms": "Berdasarkan jadual di atas, berapakah bilangan murid Sekolah Guang Ming?",
+      "en": "Based on the table above, how many pupils does Guang Ming School have?"
     },
     {
       "q": "秀婷不小心把 8 203 − 3 169 看成 8 230 − 3 169，得到 5 061。正确的答案是多少？",
@@ -112,7 +160,10 @@
         "5 044",
         "5 034"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiù tíng bù xiǎo xīn bǎ kàn chéng dé dào zhèng què de dá àn shì duō shǎo",
+      "ms": "Siew Ting tersilap membaca 8 203 − 3 169 sebagai 8 230 − 3 169 dan mendapat 5 061. Berapakah jawapan yang betul?",
+      "en": "Siew Ting misread 8 203 − 3 169 as 8 230 − 3 169 and got 5 061. What is the correct answer?"
     },
     {
       "q": "有 5 700 个塑料球，其中 1 240 个是红色，845 个是黄色，其余是蓝色。蓝色塑料球有多少个？",
@@ -122,7 +173,10 @@
         "3 615",
         "4 615"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yǒu gè sù liào qiú qí zhōng gè shì hóng sè gè shì huáng sè qí yú shì lán sè lán sè sù liào qiú yǒu duō shǎo gè",
+      "ms": "Ada 5 700 biji bola plastik. Antaranya 1 240 biji berwarna merah, 845 biji berwarna kuning dan selebihnya berwarna biru. Berapakah bola plastik biru?",
+      "en": "There are 5 700 plastic balls. 1 240 are red, 845 are yellow and the rest are blue. How many blue plastic balls are there?"
     },
     {
       "q": "商店有 6 200 个面包，早上卖了 1 200 个，下午卖了 2 970 个。还剩多少个面包？",
@@ -132,7 +186,10 @@
         "2 130",
         "2 070"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shāng diàn yǒu gè miàn bāo zǎo shàng mài le gè xià wǔ mài le gè hái shèng duō shǎo gè miàn bāo",
+      "ms": "Sebuah kedai ada 6 200 buku roti. Pada waktu pagi 1 200 buku terjual dan pada waktu petang 2 970 buku terjual. Berapakah roti yang tinggal?",
+      "en": "A shop has 6 200 loaves of bread. It sold 1 200 in the morning and 2 970 in the afternoon. How many loaves are left?"
     },
     {
       "q": "2 854 − 423 − 410 和以下哪一个算式的结果相同？",
@@ -142,7 +199,10 @@
         "2 854 − 833",
         "2 854 + 833"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "hé yǐ xià nǎ yí gè suàn shì de jié guǒ xiāng tóng",
+      "ms": "Hasil 2 854 − 423 − 410 sama dengan ayat matematik yang manakah?",
+      "en": "2 854 − 423 − 410 gives the same result as which number sentence?"
     },
     {
       "q": "一本字典的第 1 756 页至第 2 051 页都是字母 S 开头的词语。这些词语占多少页？",
@@ -152,7 +212,11 @@
         "295",
         "297"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì běn zì diǎn de dì yè zhì dì yè dōu shì zì mǔ kāi tóu de cí yǔ zhè xiē cí yǔ zhàn duō shǎo yè",
+      "ms": "Dalam sebuah kamus, halaman 1 756 hingga 2 051 ialah perkataan yang bermula dengan huruf S. Berapa halamankah perkataan-perkataan ini?",
+      "en": "In a dictionary, pages 1 756 to 2 051 are words beginning with the letter S. How many pages do these words take up?"
     }
-  ]
+  ],
+  "pinyin": true
 }

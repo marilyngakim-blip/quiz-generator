@@ -11,7 +11,28 @@
         "60 分钟",
         "40 分钟"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "fēn zhōng fēn zhōng",
+      "ms": "15 minit + 35 minit = ?",
+      "en": "15 minutes + 35 minutes = ?",
+      "optionsPy": [
+        "fēn zhōng",
+        "fēn zhōng",
+        "fēn zhōng",
+        "fēn zhōng"
+      ],
+      "optionsMs": [
+        "50 minit",
+        "20 minit",
+        "60 minit",
+        "40 minit"
+      ],
+      "optionsEn": [
+        "50 minutes",
+        "20 minutes",
+        "60 minutes",
+        "40 minutes"
+      ]
     },
     {
       "q": "2 小时 5 分钟 + 1 小时 52 分钟 = ？",
@@ -21,7 +42,28 @@
         "4 小时 57 分钟",
         "3 小时 47 分钟"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiǎo shí fēn zhōng xiǎo shí fēn zhōng",
+      "ms": "2 jam 5 minit + 1 jam 52 minit = ?",
+      "en": "2 hours 5 minutes + 1 hour 52 minutes = ?",
+      "optionsPy": [
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng"
+      ],
+      "optionsMs": [
+        "3 jam 57 minit",
+        "3 jam 7 minit",
+        "4 jam 57 minit",
+        "3 jam 47 minit"
+      ],
+      "optionsEn": [
+        "3 hours 57 minutes",
+        "3 hours 7 minutes",
+        "4 hours 57 minutes",
+        "3 hours 47 minutes"
+      ]
     },
     {
       "q": "14 分钟 30 秒 + 7 分钟 8 秒 = ？",
@@ -31,7 +73,28 @@
         "21 分钟 38 秒",
         "21 分钟 22 秒"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "fēn zhōng miǎo fēn zhōng miǎo",
+      "ms": "14 minit 30 saat + 7 minit 8 saat = ?",
+      "en": "14 minutes 30 seconds + 7 minutes 8 seconds = ?",
+      "optionsPy": [
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo"
+      ],
+      "optionsMs": [
+        "22 minit 38 saat",
+        "7 minit 22 saat",
+        "21 minit 38 saat",
+        "21 minit 22 saat"
+      ],
+      "optionsEn": [
+        "22 minutes 38 seconds",
+        "7 minutes 22 seconds",
+        "21 minutes 38 seconds",
+        "21 minutes 22 seconds"
+      ]
     },
     {
       "q": "45 分钟 + 30 分钟 = ？",
@@ -41,7 +104,28 @@
         "1 小时 15 分钟",
         "7 小时 5 分钟"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "fēn zhōng fēn zhōng",
+      "ms": "45 minit + 30 minit = ?",
+      "en": "45 minutes + 30 minutes = ?",
+      "optionsPy": [
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng"
+      ],
+      "optionsMs": [
+        "1 jam 25 minit",
+        "1 jam 5 minit",
+        "1 jam 15 minit",
+        "7 jam 5 minit"
+      ],
+      "optionsEn": [
+        "1 hour 25 minutes",
+        "1 hour 5 minutes",
+        "1 hour 15 minutes",
+        "7 hours 5 minutes"
+      ]
     },
     {
       "q": "5 小时 40 分钟 − 2 小时 15 分钟 = ？",
@@ -51,7 +135,28 @@
         "2 小时 25 分钟",
         "7 小时 55 分钟"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiǎo shí fēn zhōng xiǎo shí fēn zhōng",
+      "ms": "5 jam 40 minit − 2 jam 15 minit = ?",
+      "en": "5 hours 40 minutes − 2 hours 15 minutes = ?",
+      "optionsPy": [
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng"
+      ],
+      "optionsMs": [
+        "3 jam 55 minit",
+        "3 jam 25 minit",
+        "2 jam 25 minit",
+        "7 jam 55 minit"
+      ],
+      "optionsEn": [
+        "3 hours 55 minutes",
+        "3 hours 25 minutes",
+        "2 hours 25 minutes",
+        "7 hours 55 minutes"
+      ]
     },
     {
       "q": "3 小时 − 1 小时 20 分钟 = ？",
@@ -61,7 +166,28 @@
         "2 小时 40 分钟",
         "1 小时 40 分钟"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiǎo shí xiǎo shí fēn zhōng",
+      "ms": "3 jam − 1 jam 20 minit = ?",
+      "en": "3 hours − 1 hour 20 minutes = ?",
+      "optionsPy": [
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng"
+      ],
+      "optionsMs": [
+        "2 jam 20 minit",
+        "1 jam 20 minit",
+        "2 jam 40 minit",
+        "1 jam 40 minit"
+      ],
+      "optionsEn": [
+        "2 hours 20 minutes",
+        "1 hour 20 minutes",
+        "2 hours 40 minutes",
+        "1 hour 40 minutes"
+      ]
     },
     {
       "q": "10 分钟 5 秒 − 3 分钟 20 秒 = ？",
@@ -71,7 +197,28 @@
         "6 分钟 15 秒",
         "7 分钟 15 秒"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "fēn zhōng miǎo fēn zhōng miǎo",
+      "ms": "10 minit 5 saat − 3 minit 20 saat = ?",
+      "en": "10 minutes 5 seconds − 3 minutes 20 seconds = ?",
+      "optionsPy": [
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo"
+      ],
+      "optionsMs": [
+        "7 minit 45 saat",
+        "6 minit 45 saat",
+        "6 minit 15 saat",
+        "7 minit 15 saat"
+      ],
+      "optionsEn": [
+        "7 minutes 45 seconds",
+        "6 minutes 45 seconds",
+        "6 minutes 15 seconds",
+        "7 minutes 15 seconds"
+      ]
     },
     {
       "q": "2 小时 + 3 小时 − 1 小时 = ？",
@@ -81,7 +228,28 @@
         "5 小时",
         "0 小时"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiǎo shí xiǎo shí xiǎo shí",
+      "ms": "2 jam + 3 jam − 1 jam = ?",
+      "en": "2 hours + 3 hours − 1 hour = ?",
+      "optionsPy": [
+        "xiǎo shí",
+        "xiǎo shí",
+        "xiǎo shí",
+        "xiǎo shí"
+      ],
+      "optionsMs": [
+        "6 jam",
+        "4 jam",
+        "5 jam",
+        "0 jam"
+      ],
+      "optionsEn": [
+        "6 hours",
+        "4 hours",
+        "5 hours",
+        "0 hours"
+      ]
     },
     {
       "q": "根据上表，最快和最慢的参赛者相差多少时间？",
@@ -92,7 +260,28 @@
         "1 分钟 43 秒"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-5/S2_Q9.png"
+      "image": "img/matematik-tahun-3-unit-5/S2_Q9.png",
+      "py": "gēn jù shàng biǎo zuì kuài hé zuì màn de cān sài zhě xiāng chà duō shǎo shí jiān",
+      "ms": "Berdasarkan jadual di atas, berapakah beza masa antara peserta yang paling cepat dan yang paling lambat?",
+      "en": "Based on the table above, what is the time difference between the fastest and the slowest contestant?",
+      "optionsPy": [
+        "fēn zhōng miǎo",
+        "miǎo",
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo"
+      ],
+      "optionsMs": [
+        "2 minit 17 saat",
+        "57 saat",
+        "1 minit 17 saat",
+        "1 minit 43 saat"
+      ],
+      "optionsEn": [
+        "2 minutes 17 seconds",
+        "57 seconds",
+        "1 minute 17 seconds",
+        "1 minute 43 seconds"
+      ]
     },
     {
       "q": "根据上表，三个参赛者共用了多少时间？",
@@ -103,7 +292,28 @@
         "6 分钟 8 秒"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-5/S2_Q9.png"
+      "image": "img/matematik-tahun-3-unit-5/S2_Q9.png",
+      "py": "gēn jù shàng biǎo sān gè cān sài zhě gòng yòng le duō shǎo shí jiān",
+      "ms": "Berdasarkan jadual di atas, berapakah jumlah masa yang digunakan oleh tiga orang peserta itu?",
+      "en": "Based on the table above, how much time did the three contestants take altogether?",
+      "optionsPy": [
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo"
+      ],
+      "optionsMs": [
+        "7 minit 8 saat",
+        "6 minit 68 saat",
+        "7 minit 18 saat",
+        "6 minit 8 saat"
+      ],
+      "optionsEn": [
+        "7 minutes 8 seconds",
+        "6 minutes 68 seconds",
+        "7 minutes 18 seconds",
+        "6 minutes 8 seconds"
+      ]
     },
     {
       "q": "一项工作原本要用 5 小时完成。大家齐心协力，提早了 1 小时 25 分钟完成。他们用了多少时间？",
@@ -113,7 +323,28 @@
         "3 小时 25 分钟",
         "3 小时 35 分钟"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí xiàng gōng zuò yuán běn yào yòng xiǎo shí wán chéng dà jiā qí xīn xié lì tí zǎo le xiǎo shí fēn zhōng wán chéng tā men yòng le duō shǎo shí jiān",
+      "ms": "Suatu kerja sepatutnya siap dalam 5 jam. Semua orang bekerjasama dan kerja itu siap 1 jam 25 minit lebih awal. Berapa lamakah masa yang mereka gunakan?",
+      "en": "A job should take 5 hours. Everyone worked together and finished 1 hour 25 minutes early. How long did they take?",
+      "optionsPy": [
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng"
+      ],
+      "optionsMs": [
+        "4 jam 35 minit",
+        "6 jam 25 minit",
+        "3 jam 25 minit",
+        "3 jam 35 minit"
+      ],
+      "optionsEn": [
+        "4 hours 35 minutes",
+        "6 hours 25 minutes",
+        "3 hours 25 minutes",
+        "3 hours 35 minutes"
+      ]
     },
     {
       "q": "可欣组装汽车模型用了 1 小时 30 分钟，学习编码用了 45 分钟，拼拼图用了 50 分钟。她共用了多少时间？",
@@ -123,7 +354,28 @@
         "2 小时 5 分钟",
         "3 小时 5 分钟"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "kě xīn zǔ zhuāng qì chē mó xíng yòng le xiǎo shí fēn zhōng xué xí biān mǎ yòng le fēn zhōng pīn pīn tú yòng le fēn zhōng tā gòng yòng le duō shǎo shí jiān",
+      "ms": "Ho Yan mengambil masa 1 jam 30 minit untuk memasang model kereta, 45 minit untuk belajar pengekodan dan 50 minit untuk menyusun puzzle. Berapakah jumlah masa yang digunakannya?",
+      "en": "Ho Yan took 1 hour 30 minutes to build a model car, 45 minutes to learn coding and 50 minutes to do a jigsaw puzzle. How much time did she spend altogether?",
+      "optionsPy": [
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng"
+      ],
+      "optionsMs": [
+        "3 jam 25 minit",
+        "3 jam 15 minit",
+        "2 jam 5 minit",
+        "3 jam 5 minit"
+      ],
+      "optionsEn": [
+        "3 hours 25 minutes",
+        "3 hours 15 minutes",
+        "2 hours 5 minutes",
+        "3 hours 5 minutes"
+      ]
     },
     {
       "q": "猎豹跑 300 m 用了 11 秒，马跑 300 m 用了 20 秒。马比猎豹多用了几秒？",
@@ -133,7 +385,28 @@
         "5 秒",
         "4 秒"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "liè bào pǎo yòng le miǎo mǎ pǎo yòng le miǎo mǎ bǐ liè bào duō yòng le jǐ miǎo",
+      "ms": "Seekor cheetah berlari 300 m dalam 11 saat dan seekor kuda berlari 300 m dalam 20 saat. Berapa saat lebih lamakah kuda itu?",
+      "en": "A cheetah runs 300 m in 11 seconds and a horse runs 300 m in 20 seconds. How many seconds longer does the horse take?",
+      "optionsPy": [
+        "miǎo",
+        "miǎo",
+        "miǎo",
+        "miǎo"
+      ],
+      "optionsMs": [
+        "9 saat",
+        "31 saat",
+        "5 saat",
+        "4 saat"
+      ],
+      "optionsEn": [
+        "9 seconds",
+        "31 seconds",
+        "5 seconds",
+        "4 seconds"
+      ]
     },
     {
       "q": "5 小时 + 4 小时 − 2 小时 30 分钟 = ？",
@@ -143,7 +416,28 @@
         "6 小时 30 分钟",
         "11 小时 30 分钟"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiǎo shí xiǎo shí xiǎo shí fēn zhōng",
+      "ms": "5 jam + 4 jam − 2 jam 30 minit = ?",
+      "en": "5 hours + 4 hours − 2 hours 30 minutes = ?",
+      "optionsPy": [
+        "xiǎo shí",
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng",
+        "xiǎo shí fēn zhōng"
+      ],
+      "optionsMs": [
+        "6 jam",
+        "7 jam 30 minit",
+        "6 jam 30 minit",
+        "11 jam 30 minit"
+      ],
+      "optionsEn": [
+        "6 hours",
+        "7 hours 30 minutes",
+        "6 hours 30 minutes",
+        "11 hours 30 minutes"
+      ]
     },
     {
       "q": "美美参加了 3 场比赛，共用了 10 分钟。第一场用了 3 分钟 20 秒，第二场比第一场多用了 40 秒。第三场用了多少时间？",
@@ -153,7 +447,29 @@
         "2 分钟 20 秒",
         "3 分钟 20 秒"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "měi měi cān jiā le chǎng bǐ sài gòng yòng le fēn zhōng dì yī cháng yòng le fēn zhōng miǎo dì èr chǎng bǐ dì yī cháng duō yòng le miǎo dì sān chǎng yòng le duō shǎo shí jiān",
+      "ms": "Mei Mei menyertai 3 pertandingan dan menggunakan 10 minit semuanya. Pertandingan pertama mengambil masa 3 minit 20 saat, dan pertandingan kedua 40 saat lebih lama daripada yang pertama. Berapa lamakah pertandingan ketiga?",
+      "en": "Mei Mei took part in 3 contests, taking 10 minutes altogether. The first took 3 minutes 20 seconds, and the second took 40 seconds longer than the first. How long did the third take?",
+      "optionsPy": [
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo",
+        "fēn zhōng miǎo"
+      ],
+      "optionsMs": [
+        "6 minit 40 saat",
+        "2 minit 40 saat",
+        "2 minit 20 saat",
+        "3 minit 20 saat"
+      ],
+      "optionsEn": [
+        "6 minutes 40 seconds",
+        "2 minutes 40 seconds",
+        "2 minutes 20 seconds",
+        "3 minutes 20 seconds"
+      ]
     }
-  ]
+  ],
+  "pinyin": true
 }

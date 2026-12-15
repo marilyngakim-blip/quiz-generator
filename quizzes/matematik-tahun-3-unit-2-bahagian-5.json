@@ -11,7 +11,10 @@
         "13",
         "11"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 12 + 5 − 4 =",
+      "en": "Calculate: 12 + 5 − 4 ="
     },
     {
       "q": "计算：428 − 30 + 65 =",
@@ -21,7 +24,10 @@
         "523",
         "333"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 428 − 30 + 65 =",
+      "en": "Calculate: 428 − 30 + 65 ="
     },
     {
       "q": "计算：515 + 43 − 11 =",
@@ -31,7 +37,10 @@
         "547",
         "557"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 515 + 43 − 11 =",
+      "en": "Calculate: 515 + 43 − 11 ="
     },
     {
       "q": "计算：204 − 37 + 140 =",
@@ -41,7 +50,10 @@
         "27",
         "307"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 204 − 37 + 140 =",
+      "en": "Calculate: 204 − 37 + 140 ="
     },
     {
       "q": "计算：844 + 207 − 641 =",
@@ -51,7 +63,10 @@
         "1 692",
         "420"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 844 + 207 − 641 =",
+      "en": "Calculate: 844 + 207 − 641 ="
     },
     {
       "q": "6 + □ = 11，□ 是多少？",
@@ -61,7 +76,10 @@
         "4",
         "17"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shì duō shǎo",
+      "ms": "6 + □ = 11. Berapakah □?",
+      "en": "6 + □ = 11. What is □?"
     },
     {
       "q": "□ − 3 = 5，□ 是多少？",
@@ -71,7 +89,10 @@
         "5",
         "8"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shì duō shǎo",
+      "ms": "□ − 3 = 5. Berapakah □?",
+      "en": "□ − 3 = 5. What is □?"
     },
     {
       "q": "4 × □ = 40，□ 是多少？",
@@ -81,7 +102,10 @@
         "10",
         "36"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shì duō shǎo",
+      "ms": "4 × □ = 40. Berapakah □?",
+      "en": "4 × □ = 40. What is □?"
     },
     {
       "q": "计算：896 + 198 − 700 =",
@@ -91,7 +115,10 @@
         "1 794",
         "384"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 896 + 198 − 700 =",
+      "en": "Calculate: 896 + 198 − 700 ="
     },
     {
       "q": "根据上表，巴士到了第二站之后，车上有多少人？",
@@ -102,7 +129,10 @@
         "44"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-3-unit-2/S5_Q10.png"
+      "image": "img/matematik-tahun-3-unit-2/S5_Q10.png",
+      "py": "gēn jù shàng biǎo bā shì dào le dì èr zhàn zhī hòu chē shàng yǒu duō shǎo rén",
+      "ms": "Berdasarkan jadual di atas, berapakah bilangan penumpang di dalam bas selepas bas sampai di hentian kedua?",
+      "en": "Based on the table above, how many people are on the bus after it reaches the second stop?"
     },
     {
       "q": "志成这个月得到 6 颗星，上个月也得到一些星，他共得到 11 颗星。用 □ 表示上个月得到的星数，哪一个算式是正确的？",
@@ -112,7 +142,10 @@
         "11 + 6 = □",
         "6 + □ = 11"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhì chéng zhè ge yuè dé dào kē xīng shàng gè yuè yě dé dào yì xiē xīng tā gòng dé dào kē xīng yòng biǎo shì shàng gè yuè dé dào de xīng shù nǎ yí gè suàn shì shì zhèng què de",
+      "ms": "Zhi Cheng mendapat 6 bintang bulan ini. Bulan lepas dia juga mendapat beberapa bintang, dan semuanya dia mendapat 11 bintang. Jika □ mewakili bilangan bintang bulan lepas, ayat matematik manakah yang betul?",
+      "en": "Zhi Cheng got 6 stars this month. He also got some stars last month, and he got 11 stars altogether. If □ stands for last month's stars, which number sentence is correct?"
     },
     {
       "q": "把全班学生平分成 5 组，每组有 7 人。用 □ 表示全班学生人数，哪一个算式是正确的？",
@@ -122,7 +155,10 @@
         "5 + □ = 7",
         "□ × 7 = 5"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ quán bān xué shēng píng fēn chéng zǔ měi zǔ yǒu rén yòng biǎo shì quán bān xué shēng rén shù nǎ yí gè suàn shì shì zhèng què de",
+      "ms": "Semua murid dalam kelas dibahagi sama banyak kepada 5 kumpulan, dan setiap kumpulan ada 7 orang. Jika □ mewakili jumlah murid kelas itu, ayat matematik manakah yang betul?",
+      "en": "The whole class is divided equally into 5 groups, with 7 pupils in each group. If □ stands for the number of pupils in the class, which number sentence is correct?"
     },
     {
       "q": "12 + 5 − 4 = 13。12 + 4 − 5 的答案也是 13 吗？",
@@ -132,7 +168,28 @@
         "不是，12 + 4 − 5 = 21",
         "是，两个答案都是 11"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de dá àn yě shì ma",
+      "ms": "12 + 5 − 4 = 13. Adakah jawapan 12 + 4 − 5 juga 13?",
+      "en": "12 + 5 − 4 = 13. Is the answer to 12 + 4 − 5 also 13?",
+      "optionsPy": [
+        "shì liǎng gè dá àn dōu shì",
+        "bú shì",
+        "bú shì",
+        "shì liǎng gè dá àn dōu shì"
+      ],
+      "optionsMs": [
+        "Ya, kedua-dua jawapan ialah 13",
+        "Tidak, 12 + 4 − 5 = 11",
+        "Tidak, 12 + 4 − 5 = 21",
+        "Ya, kedua-dua jawapan ialah 11"
+      ],
+      "optionsEn": [
+        "Yes, both answers are 13",
+        "No, 12 + 4 − 5 = 11",
+        "No, 12 + 4 − 5 = 21",
+        "Yes, both answers are 11"
+      ]
     },
     {
       "q": "一个数目减去 1 250 后，还剩 2 750。这个数目是多少？",
@@ -142,7 +199,10 @@
         "3 000",
         "4 500"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí gè shù mù jiǎn qù hòu hái shèng zhè ge shù mù shì duō shǎo",
+      "ms": "Suatu nombor ditolak 1 250 dan bakinya 2 750. Berapakah nombor itu?",
+      "en": "A number minus 1 250 leaves 2 750. What is the number?"
     },
     {
       "q": "1 500 + □ − 600 = 2 000，□ 是多少？",
@@ -152,7 +212,11 @@
         "1 100",
         "900"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shì duō shǎo",
+      "ms": "1 500 + □ − 600 = 2 000. Berapakah □?",
+      "en": "1 500 + □ − 600 = 2 000. What is □?"
     }
-  ]
+  ],
+  "pinyin": true
 }

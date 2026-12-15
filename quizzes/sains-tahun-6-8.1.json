@@ -1,0 +1,629 @@
+{
+  "id": "sains-tahun-6-8.1",
+  "title": "Sains Tahun 6 (8.1)",
+  "createdAt": "2026-12-15T07:47:27.000Z",
+  "questions": [
+    {
+      "q": "食物因保存不当或存放时间过长而出现的变化称为什么？",
+      "options": [
+        "变质",
+        "冷冻",
+        "溶解",
+        "蒸发"
+      ],
+      "marks": 1,
+      "py": "shí wù yīn bǎo cún bú dàng huò cún fàng shí jiān guò cháng ér chū xiàn de biàn huà chēng wéi shén me",
+      "optionsPy": [
+        "biàn zhì",
+        "lěng dòng",
+        "róng jiě",
+        "zhēng fā"
+      ],
+      "ms": "Perubahan pada makanan kerana disimpan dengan tidak betul atau terlalu lama dipanggil apa?",
+      "en": "Changes in food caused by poor storage or keeping it too long are called what?",
+      "optionsMs": [
+        "Kerosakan makanan",
+        "Pembekuan",
+        "Pelarutan",
+        "Penyejatan"
+      ],
+      "optionsEn": [
+        "Spoilage",
+        "Freezing",
+        "Dissolving",
+        "Evaporation"
+      ]
+    },
+    {
+      "q": "面包变质后会出现什么？",
+      "options": [
+        "颜色变得比原来更白",
+        "长出灰色或绿色的斑点",
+        "味道变得比原来更甜",
+        "变得更加柔软、更加香"
+      ],
+      "marks": 1,
+      "py": "miàn bāo biàn zhì hòu huì chū xiàn shén me",
+      "optionsPy": [
+        "yán sè biàn de bǐ yuán lái gèng bái",
+        "zhǎng chū huī sè huò lǜ sè de bān diǎn",
+        "wèi dào biàn de bǐ yuán lái gèng tián",
+        "biàn de gèng jiā róu ruǎn gèng jiā xiāng"
+      ],
+      "ms": "Apakah yang berlaku kepada roti yang rosak?",
+      "en": "What happens to bread when it spoils?",
+      "optionsMs": [
+        "Warnanya menjadi lebih putih",
+        "Tumbuh tompok kelabu atau hijau",
+        "Rasanya menjadi lebih manis",
+        "Menjadi lebih lembut dan wangi"
+      ],
+      "optionsEn": [
+        "It turns whiter",
+        "Grey or green spots grow on it",
+        "It tastes sweeter",
+        "It gets softer and smells nicer"
+      ]
+    },
+    {
+      "q": "牛奶变质后会怎样？",
+      "options": [
+        "变得更加清澈",
+        "变成白色的粉末",
+        "变得浑浊、起泡和结块",
+        "变得更加香甜"
+      ],
+      "marks": 1,
+      "py": "niú nǎi biàn zhì hòu huì zěn yàng",
+      "optionsPy": [
+        "biàn de gèng jiā qīng chè",
+        "biàn chéng bái sè de fěn mò",
+        "biàn de hún zhuó qǐ pào hé jié kuài",
+        "biàn de gèng jiā xiāng tián"
+      ],
+      "ms": "Apakah yang berlaku kepada susu yang rosak?",
+      "en": "What happens to milk when it spoils?",
+      "optionsMs": [
+        "Menjadi lebih jernih",
+        "Menjadi serbuk putih",
+        "Menjadi keruh, berbuih dan berketul",
+        "Menjadi lebih manis"
+      ],
+      "optionsEn": [
+        "It becomes clearer",
+        "It turns into white powder",
+        "It turns cloudy, frothy and lumpy",
+        "It becomes sweeter"
+      ]
+    },
+    {
+      "q": "鱼变质后，它的质地会怎样？",
+      "options": [
+        "完全没有改变",
+        "变硬并更有弹性",
+        "变得更新鲜",
+        "变软并失去弹性"
+      ],
+      "marks": 1,
+      "py": "yú biàn zhì hòu tā de zhì dì huì zěn yàng",
+      "optionsPy": [
+        "wán quán méi yǒu gǎi biàn",
+        "biàn yìng bìng gèng yǒu tán xìng",
+        "biàn de gèng xīn xiān",
+        "biàn ruǎn bìng shī qù tán xìng"
+      ],
+      "ms": "Bagaimanakah tekstur ikan yang rosak?",
+      "en": "What happens to the texture of fish that has spoiled?",
+      "optionsMs": [
+        "Tidak berubah langsung",
+        "Menjadi keras dan lebih kenyal",
+        "Menjadi lebih segar",
+        "Menjadi lembik dan hilang kekenyalan"
+      ],
+      "optionsEn": [
+        "It does not change at all",
+        "It becomes hard and springier",
+        "It becomes fresher",
+        "It becomes soft and loses its springiness"
+      ]
+    },
+    {
+      "q": "青菜变质后会怎样？",
+      "options": [
+        "变得更绿",
+        "长出新的叶子",
+        "变得更脆",
+        "枯萎和发黄"
+      ],
+      "marks": 1,
+      "py": "qīng cài biàn zhì hòu huì zěn yàng",
+      "optionsPy": [
+        "biàn de gèng lǜ",
+        "zhǎng chū xīn de yè zi",
+        "biàn de gèng cuì",
+        "kū wěi hé fā huáng"
+      ],
+      "ms": "Apakah yang berlaku kepada sayur yang rosak?",
+      "en": "What happens to leafy vegetables when they spoil?",
+      "optionsMs": [
+        "Menjadi lebih hijau",
+        "Tumbuh daun baharu",
+        "Menjadi lebih rangup",
+        "Layu dan menjadi kuning"
+      ],
+      "optionsEn": [
+        "They turn greener",
+        "They grow new leaves",
+        "They become crispier",
+        "They wilt and turn yellow"
+      ]
+    },
+    {
+      "q": "导致食物变质的是什么？",
+      "options": [
+        "冰块",
+        "糖",
+        "盐",
+        "微生物"
+      ],
+      "marks": 1,
+      "py": "dǎo zhì shí wù biàn zhì de shì shén me",
+      "optionsPy": [
+        "bīng kuài",
+        "táng",
+        "yán",
+        "wēi shēng wù"
+      ],
+      "ms": "Apakah yang menyebabkan makanan rosak?",
+      "en": "What causes food to spoil?",
+      "optionsMs": [
+        "Ketulan ais",
+        "Gula",
+        "Garam",
+        "Mikroorganisma"
+      ],
+      "optionsEn": [
+        "Ice cubes",
+        "Sugar",
+        "Salt",
+        "Microorganisms"
+      ]
+    },
+    {
+      "q": "微生物在什么环境中会迅速地生长和繁殖？",
+      "options": [
+        "明亮、干燥和寒冷",
+        "阴暗、潮湿和温热",
+        "冰冻、干燥的环境",
+        "没有空气和水的环境"
+      ],
+      "marks": 1,
+      "py": "wēi shēng wù zài shén me huán jìng zhōng huì xùn sù dì shēng zhǎng hé fán zhí",
+      "optionsPy": [
+        "míng liàng gān zào hé hán lěng",
+        "yīn àn cháo shī hé wēn rè",
+        "bīng dòng gān zào de huán jìng",
+        "méi yǒu kōng qì hé shuǐ de huán jìng"
+      ],
+      "ms": "Dalam keadaan apakah mikroorganisma tumbuh dan membiak dengan cepat?",
+      "en": "In what conditions do microorganisms grow and multiply quickly?",
+      "optionsMs": [
+        "Terang, kering dan sejuk",
+        "Gelap, lembap dan suam",
+        "Beku dan kering",
+        "Tiada udara dan air"
+      ],
+      "optionsEn": [
+        "Bright, dry and cold",
+        "Dark, damp and warm",
+        "Frozen and dry",
+        "No air and no water"
+      ]
+    },
+    {
+      "q": "观察食物是否变质时，应该怎样闻食物的气味？",
+      "options": [
+        "以扇闻的方式",
+        "把鼻子贴近食物用力吸",
+        "用手直接拿起来闻",
+        "用舌头尝一尝"
+      ],
+      "marks": 1,
+      "py": "guān chá shí wù shì fǒu biàn zhì shí yīng gāi zěn yàng wén shí wù de qì wèi",
+      "optionsPy": [
+        "yǐ shān wén de fāng shì",
+        "bǎ bí zi tiē jìn shí wù yòng lì xī",
+        "yòng shǒu zhí jiē ná qǐ lái wén",
+        "yòng shé tou cháng yì cháng"
+      ],
+      "ms": "Semasa memerhati makanan yang rosak, bagaimanakah cara yang betul untuk menghidu baunya?",
+      "en": "When checking if food has spoiled, how should you smell it?",
+      "optionsMs": [
+        "Dengan cara mengipas bau ke hidung",
+        "Mendekatkan hidung dan menghidu kuat-kuat",
+        "Memegang dengan tangan lalu menghidu",
+        "Merasa dengan lidah"
+      ],
+      "optionsEn": [
+        "By wafting the smell towards your nose",
+        "By putting your nose close and sniffing hard",
+        "By picking it up with bare hands",
+        "By tasting it"
+      ]
+    },
+    {
+      "q": "微生物如何导致食物变质？",
+      "options": [
+        "分解食物来获取养分，并排出废物",
+        "把食物中的空气全部吸走",
+        "把食物中的水分全部变成冰",
+        "使食物的温度变得非常低"
+      ],
+      "marks": 1,
+      "py": "wēi shēng wù rú hé dǎo zhì shí wù biàn zhì",
+      "optionsPy": [
+        "fēn jiě shí wù lái huò qǔ yǎng fēn bìng pái chū fèi wù",
+        "bǎ shí wù zhōng de kōng qì quán bù xī zǒu",
+        "bǎ shí wù zhōng de shuǐ fēn quán bù biàn chéng bīng",
+        "shǐ shí wù de wēn dù biàn de fēi cháng dī"
+      ],
+      "ms": "Bagaimanakah mikroorganisma menyebabkan makanan rosak?",
+      "en": "How do microorganisms make food spoil?",
+      "optionsMs": [
+        "Menguraikan makanan untuk nutrien dan air, serta membuang bahan kumuh",
+        "Menyedut semua udara daripada makanan",
+        "Menukar semua air dalam makanan menjadi ais",
+        "Menurunkan suhu makanan"
+      ],
+      "optionsEn": [
+        "They break down food for nutrients and water and give out waste",
+        "They suck all the air out of food",
+        "They turn all the water in food into ice",
+        "They make food very cold"
+      ]
+    },
+    {
+      "q": "下列哪一组官能可以用来确认食物是否变质？",
+      "options": [
+        "听觉和味觉",
+        "只有味觉",
+        "嗅觉、视觉和触觉",
+        "只有听觉"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zǔ guān néng kě yǐ yòng lái què rèn shí wù shì fǒu biàn zhì",
+      "optionsPy": [
+        "tīng jué hé wèi jué",
+        "zhǐ yǒu wèi jué",
+        "xiù jué shì jué hé chù jué",
+        "zhǐ yǒu tīng jué"
+      ],
+      "ms": "Kumpulan deria manakah boleh digunakan untuk mengenal pasti makanan yang rosak?",
+      "en": "Which senses can be used to tell if food has spoiled?",
+      "optionsMs": [
+        "Pendengaran dan rasa",
+        "Rasa sahaja",
+        "Bau, penglihatan dan sentuhan",
+        "Pendengaran sahaja"
+      ],
+      "optionsEn": [
+        "Hearing and taste",
+        "Taste only",
+        "Smell, sight and touch",
+        "Hearing only"
+      ]
+    },
+    {
+      "q": "椰浆饭变质后会出现什么特征？",
+      "options": [
+        "颜色变得更鲜艳",
+        "发出难闻的臭味",
+        "长出新的叶子",
+        "变得更加香"
+      ],
+      "marks": 1,
+      "py": "yē jiāng fàn biàn zhì hòu huì chū xiàn shén me tè zhēng",
+      "optionsPy": [
+        "yán sè biàn de gèng xiān yàn",
+        "fā chū nán wén de chòu wèi",
+        "zhǎng chū xīn de yè zi",
+        "biàn de gèng jiā xiāng"
+      ],
+      "ms": "Apakah ciri nasi lemak yang rosak?",
+      "en": "What is a sign that nasi lemak has spoiled?",
+      "optionsMs": [
+        "Warnanya lebih terang",
+        "Berbau busuk",
+        "Tumbuh daun baharu",
+        "Menjadi lebih wangi"
+      ],
+      "optionsEn": [
+        "Its colour becomes brighter",
+        "It smells bad",
+        "It grows new leaves",
+        "It smells nicer"
+      ]
+    },
+    {
+      "q": "苹果和甜椒变质后，表皮会怎样？",
+      "options": [
+        "变皱",
+        "变得很硬",
+        "变得更红",
+        "变得光滑"
+      ],
+      "marks": 1,
+      "py": "píng guǒ hé tián jiāo biàn zhì hòu biǎo pí huì zěn yàng",
+      "optionsPy": [
+        "biàn zhòu",
+        "biàn de hěn yìng",
+        "biàn de gèng hóng",
+        "biàn de guāng huá"
+      ],
+      "ms": "Apakah yang berlaku kepada kulit epal dan lada benggala yang rosak?",
+      "en": "What happens to the skin of apples and bell peppers when they spoil?",
+      "optionsMs": [
+        "Berkedut",
+        "Menjadi sangat keras",
+        "Menjadi lebih merah",
+        "Menjadi licin"
+      ],
+      "optionsEn": [
+        "It wrinkles",
+        "It becomes very hard",
+        "It becomes redder",
+        "It becomes smooth"
+      ]
+    },
+    {
+      "q": "表显示三种食物一个星期后的变化。X、Y 和 Z 最可能是什么食物？",
+      "options": [
+        "青菜、牛奶、面包",
+        "牛奶、面包、青菜",
+        "面包、牛奶、青菜",
+        "面包、青菜、牛奶"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-6-bab-8/S12_Q13.png",
+      "py": "biǎo xiǎn shì sān zhǒng shí wù yí gè xīng qī hòu de biàn huà hé zuì kě néng shì shén me shí wù",
+      "optionsPy": [
+        "qīng cài niú nǎi miàn bāo",
+        "niú nǎi miàn bāo qīng cài",
+        "miàn bāo niú nǎi qīng cài",
+        "miàn bāo qīng cài niú nǎi"
+      ],
+      "ms": "Jadual menunjukkan perubahan tiga jenis makanan selepas seminggu. X, Y dan Z paling mungkin makanan apa?",
+      "en": "The table shows how three foods changed after a week. What are X, Y and Z most likely to be?",
+      "optionsMs": [
+        "Sayur, susu, roti",
+        "Susu, roti, sayur",
+        "Roti, susu, sayur",
+        "Roti, sayur, susu"
+      ],
+      "optionsEn": [
+        "Vegetables, milk, bread",
+        "Milk, bread, vegetables",
+        "Bread, milk, vegetables",
+        "Bread, vegetables, milk"
+      ]
+    },
+    {
+      "q": "活动中观察变质的食物时，为什么要戴上手套和口罩？",
+      "options": [
+        "使食物不会发出气味",
+        "避免接触食物上的微生物",
+        "使食物更快变质",
+        "使食物保持温热"
+      ],
+      "marks": 1,
+      "py": "huó dòng zhōng guān chá biàn zhì de shí wù shí wèi shén me yào dài shàng shǒu tào hé kǒu zhào",
+      "optionsPy": [
+        "shǐ shí wù bú huì fā chū qì wèi",
+        "bì miǎn jiē chù shí wù shàng de wēi shēng wù",
+        "shǐ shí wù gèng kuài biàn zhì",
+        "shǐ shí wù bǎo chí wēn rè"
+      ],
+      "ms": "Mengapakah kita memakai sarung tangan dan pelitup muka semasa memerhati makanan yang rosak?",
+      "en": "Why should we wear gloves and a mask when observing spoiled food?",
+      "optionsMs": [
+        "Supaya makanan tidak berbau",
+        "Mengelakkan sentuhan dengan mikroorganisma pada makanan",
+        "Supaya makanan lebih cepat rosak",
+        "Supaya makanan kekal suam"
+      ],
+      "optionsEn": [
+        "To stop the food from smelling",
+        "To avoid contact with microorganisms on the food",
+        "To make the food spoil faster",
+        "To keep the food warm"
+      ]
+    },
+    {
+      "q": "活动后，应该怎样处理已经变质的食物？",
+      "options": [
+        "把它丢在课室的角落里",
+        "装进垃圾袋绑紧，丢进有盖的垃圾桶",
+        "把它倒进课室的水槽里",
+        "放回冰箱里，留到明天再拿出来吃"
+      ],
+      "marks": 1,
+      "py": "huó dòng hòu yīng gāi zěn yàng chǔ lǐ yǐ jīng biàn zhì de shí wù",
+      "optionsPy": [
+        "bǎ tā diū zài kè shì de jiǎo luò lǐ",
+        "zhuāng jìn lā jī dài bǎng jǐn diū jìn yǒu gài de lā jī tǒng",
+        "bǎ tā dào jìn kè shì de shuǐ cáo lǐ",
+        "fàng huí bīng xiāng lǐ liú dào míng tiān zài ná chū lái chī"
+      ],
+      "ms": "Selepas aktiviti, bagaimanakah makanan yang rosak patut dibuang?",
+      "en": "After the activity, how should spoiled food be thrown away?",
+      "optionsMs": [
+        "Buang di sudut kelas",
+        "Masukkan ke dalam beg sampah, ikat dan buang ke dalam tong bertutup",
+        "Tuang ke dalam sinki kelas",
+        "Simpan semula dalam peti sejuk untuk dimakan esok"
+      ],
+      "optionsEn": [
+        "Leave it in a corner of the classroom",
+        "Tie it in a rubbish bag and put it in a covered bin",
+        "Pour it into the classroom sink",
+        "Put it back in the fridge to eat tomorrow"
+      ]
+    },
+    {
+      "q": "长时间曝露在空气中的食物为什么容易变质？",
+      "options": [
+        "空气中有很多盐分",
+        "空气会使食物变得更甜",
+        "空气会使食物变得很冷",
+        "空气中散布着许多微生物"
+      ],
+      "marks": 1,
+      "py": "cháng shí jiān pù lù zài kōng qì zhōng de shí wù wèi shén me róng yì biàn zhì",
+      "optionsPy": [
+        "kōng qì zhōng yǒu hěn duō yán fēn",
+        "kōng qì huì shǐ shí wù biàn de gèng tián",
+        "kōng qì huì shǐ shí wù biàn de hěn lěng",
+        "kōng qì zhōng sàn bù zhe xǔ duō wēi shēng wù"
+      ],
+      "ms": "Mengapakah makanan yang lama terdedah kepada udara mudah rosak?",
+      "en": "Why does food left out in the air for a long time spoil easily?",
+      "optionsMs": [
+        "Udara mengandungi banyak garam",
+        "Udara menjadikan makanan lebih manis",
+        "Udara menjadikan makanan sejuk",
+        "Udara mengandungi banyak mikroorganisma"
+      ],
+      "optionsEn": [
+        "There is a lot of salt in the air",
+        "Air makes food sweeter",
+        "Air makes food very cold",
+        "There are many microorganisms in the air"
+      ]
+    },
+    {
+      "q": "姐姐忘了把椰浆放进冰箱，第二天椰浆变质了。最可能的原因是什么？",
+      "options": [
+        "室温适合微生物生长，椰浆被分解了",
+        "椰浆里的水分被阳光晒干",
+        "椰浆在室温下慢慢地被冻结了",
+        "椰浆里被加入太多的盐"
+      ],
+      "marks": 1,
+      "py": "jiě jiě wàng le bǎ yē jiāng fàng jìn bīng xiāng dì èr tiān yē jiāng biàn zhì le zuì kě néng de yuán yīn shì shén me",
+      "optionsPy": [
+        "shì wēn shì hé wēi shēng wù shēng zhǎng yē jiāng bèi fēn jiě le",
+        "yē jiāng lǐ de shuǐ fēn bèi yáng guāng shài gān",
+        "yē jiāng zài shì wēn xià màn màn de bèi dòng jié le",
+        "yē jiāng lǐ bèi jiā rù tài duō de yán"
+      ],
+      "ms": "Kakak terlupa menyimpan santan dalam peti sejuk. Keesokan harinya santan itu rosak. Apakah sebab paling mungkin?",
+      "en": "Sister forgot to put the coconut milk in the fridge and it spoiled the next day. What is the most likely reason?",
+      "optionsMs": [
+        "Suhu bilik sesuai untuk mikroorganisma yang menguraikan santan",
+        "Air dalam santan kering kerana matahari",
+        "Santan menjadi beku pada suhu bilik",
+        "Terlalu banyak garam dalam santan"
+      ],
+      "optionsEn": [
+        "Room temperature suits microbes, which broke down the coconut milk",
+        "The sun dried out the coconut milk",
+        "The coconut milk froze at room temperature",
+        "Too much salt was added"
+      ]
+    },
+    {
+      "q": "阿明把一片湿面包和一片干面包放在阴暗的橱里。三天后，只有湿面包长满了霉菌。这说明微生物的生长需要什么？",
+      "options": [
+        "盐分",
+        "阳光",
+        "寒冷的环境",
+        "水分"
+      ],
+      "marks": 1,
+      "py": "ā míng bǎ yí piàn shī miàn bāo hé yí piàn gān miàn bāo fàng zài yīn àn de chú lǐ sān tiān hòu zhǐ yǒu shī miàn bāo zhǎng mǎn le méi jūn zhè shuō míng wēi shēng wù de shēng zhǎng xū yào shén me",
+      "optionsPy": [
+        "yán fēn",
+        "yáng guāng",
+        "hán lěng de huán jìng",
+        "shuǐ fēn"
+      ],
+      "ms": "Amin meletakkan sekeping roti basah dan sekeping roti kering di dalam almari gelap. Selepas tiga hari, hanya roti basah berkulat. Apakah yang diperlukan untuk pertumbuhan mikroorganisma?",
+      "en": "Amin put a wet slice and a dry slice of bread in a dark cupboard. After three days only the wet bread was mouldy. What do microorganisms need to grow?",
+      "optionsMs": [
+        "Garam",
+        "Cahaya matahari",
+        "Keadaan sejuk",
+        "Air (kelembapan)"
+      ],
+      "optionsEn": [
+        "Salt",
+        "Sunlight",
+        "Cold conditions",
+        "Water (moisture)"
+      ]
+    },
+    {
+      "q": "妈妈买鱼时，会观察鱼眼睛的明亮度和鳃的颜色。这样做的目的是什么？",
+      "options": [
+        "确认鱼是在哪里捕到的",
+        "确认鱼的价钱是多少",
+        "确认鱼是否新鲜、没有变质",
+        "确认鱼有多重"
+      ],
+      "marks": 1,
+      "py": "mā mā mǎi yú shí huì guān chá yú yǎn jīng de míng liàng dù hé sāi de yán sè zhè yàng zuò de mù de shì shén me",
+      "optionsPy": [
+        "què rèn yú shì zài nǎ lǐ bǔ dào de",
+        "què rèn yú de jià qián shì duō shao",
+        "què rèn yú shì fǒu xīn xiān méi yǒu biàn zhì",
+        "què rèn yú yǒu duō zhòng"
+      ],
+      "ms": "Semasa membeli ikan, ibu memerhati kecerahan mata dan warna insang ikan. Apakah tujuannya?",
+      "en": "When buying fish, Mother looks at how bright the eyes are and the colour of the gills. Why?",
+      "optionsMs": [
+        "Mengetahui tempat ikan ditangkap",
+        "Mengetahui harga ikan",
+        "Memastikan ikan segar dan tidak rosak",
+        "Mengetahui berat ikan"
+      ],
+      "optionsEn": [
+        "To find out where it was caught",
+        "To find out the price",
+        "To check that the fish is fresh and not spoiled",
+        "To find out how heavy it is"
+      ]
+    },
+    {
+      "q": "下列哪一项能减缓微生物在面包上的生长？",
+      "options": [
+        "把面包放在温热潮湿的地方",
+        "在面包上洒一些水",
+        "把面包放进冰箱的冷藏室",
+        "把面包打开放在空气中"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng néng jiǎn huǎn wēi shēng wù zài miàn bāo shàng de shēng zhǎng",
+      "optionsPy": [
+        "bǎ miàn bāo fàng zài wēn rè cháo shī de dì fang",
+        "zài miàn bāo shàng sǎ yì xiē shuǐ",
+        "bǎ miàn bāo fàng jìn bīng xiāng de lěng cáng shì",
+        "bǎ miàn bāo dǎ kāi fàng zài kōng qì zhōng"
+      ],
+      "ms": "Antara berikut, tindakan manakah dapat melambatkan pertumbuhan mikroorganisma pada roti?",
+      "en": "Which of the following slows the growth of microorganisms on bread?",
+      "optionsMs": [
+        "Letak roti di tempat suam dan lembap",
+        "Renjis sedikit air pada roti",
+        "Simpan roti di dalam peti sejuk",
+        "Biarkan roti terbuka kepada udara"
+      ],
+      "optionsEn": [
+        "Keep it somewhere warm and damp",
+        "Sprinkle water on it",
+        "Keep the bread in the fridge",
+        "Leave it open to the air"
+      ]
+    }
+  ],
+  "pinyin": true
+}

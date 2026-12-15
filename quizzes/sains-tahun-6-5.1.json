@@ -1,0 +1,629 @@
+{
+  "id": "sains-tahun-6-5.1",
+  "title": "Sains Tahun 6 (5.1)",
+  "createdAt": "2026-12-15T07:47:23.000Z",
+  "questions": [
+    {
+      "q": "维护动物和植物原有的生态环境，让它们有安全的栖息地，这称为什么？",
+      "options": [
+        "保护",
+        "开发",
+        "发展",
+        "复育"
+      ],
+      "marks": 1,
+      "py": "wéi hù dòng wù hé zhí wù yuán yǒu de shēng tài huán jìng ràng tā men yǒu ān quán de qī xī dì zhè chēng wéi shén me",
+      "optionsPy": [
+        "bǎo hù",
+        "kāi fā",
+        "fā zhǎn",
+        "fù yù"
+      ],
+      "ms": "Mengekalkan persekitaran asal haiwan dan tumbuhan supaya mereka ada habitat yang selamat dipanggil apa?",
+      "en": "Keeping the original environment of animals and plants so they have a safe habitat is called what?",
+      "optionsMs": [
+        "Pemeliharaan",
+        "Penerokaan tanah",
+        "Pembangunan",
+        "Pemuliharaan"
+      ],
+      "optionsEn": [
+        "Conservation",
+        "Land clearing",
+        "Development",
+        "Restoration"
+      ]
+    },
+    {
+      "q": "帮助濒临绝种的动植物繁殖后代，以及重建被破坏的生态系统，这称为什么？",
+      "options": [
+        "伐木",
+        "捕猎",
+        "复育",
+        "保护"
+      ],
+      "marks": 1,
+      "py": "bāng zhù bīn lín jué zhǒng de dòng zhí wù fán zhí hòu dài yǐ jí chóng jiàn bèi pò huài de shēng tài xì tǒng zhè chēng wéi shén me",
+      "optionsPy": [
+        "fá mù",
+        "bǔ liè",
+        "fù yù",
+        "bǎo hù"
+      ],
+      "ms": "Membantu haiwan dan tumbuhan yang hampir pupus membiak dan membina semula ekosistem yang rosak dipanggil apa?",
+      "en": "Helping endangered animals and plants breed and rebuilding damaged ecosystems is called what?",
+      "optionsMs": [
+        "Pembalakan",
+        "Memburu",
+        "Pemuliharaan",
+        "Pemeliharaan"
+      ],
+      "optionsEn": [
+        "Logging",
+        "Hunting",
+        "Restoration",
+        "Conservation"
+      ]
+    },
+    {
+      "q": "下列哪一种动物已经绝种？",
+      "options": [
+        "犀鸟",
+        "人猿",
+        "渡渡鸟",
+        "马来貘"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng dòng wù yǐ jīng jué zhǒng",
+      "optionsPy": [
+        "xī niǎo",
+        "rén yuán",
+        "dù dù niǎo",
+        "mǎ lái mò"
+      ],
+      "ms": "Antara berikut, haiwan manakah sudah pupus?",
+      "en": "Which of the following animals is already extinct?",
+      "optionsMs": [
+        "Burung enggang",
+        "Orang utan",
+        "Burung dodo",
+        "Tapir"
+      ],
+      "optionsEn": [
+        "Hornbill",
+        "Orang-utan",
+        "Dodo",
+        "Malayan tapir"
+      ]
+    },
+    {
+      "q": "恐龙为什么会绝种？",
+      "options": [
+        "被渔船意外捕获",
+        "被人类大量捕杀",
+        "无法适应环境的变化",
+        "栖息地被填海破坏"
+      ],
+      "marks": 1,
+      "py": "kǒng lóng wèi shén me huì jué zhǒng",
+      "optionsPy": [
+        "bèi yú chuán yì wài bǔ huò",
+        "bèi rén lèi dà liàng bǔ shā",
+        "wú fǎ shì yìng huán jìng de biàn huà",
+        "qī xī dì bèi tián hǎi pò huài"
+      ],
+      "ms": "Mengapakah dinosaur pupus?",
+      "en": "Why did the dinosaurs become extinct?",
+      "optionsMs": [
+        "Tertangkap oleh bot nelayan",
+        "Diburu besar-besaran oleh manusia",
+        "Tidak dapat menyesuaikan diri dengan perubahan persekitaran",
+        "Habitat rosak kerana penambakan laut"
+      ],
+      "optionsEn": [
+        "They were caught by fishing boats",
+        "They were hunted by humans",
+        "They could not adapt to environmental change",
+        "Their habitat was destroyed by land reclamation"
+      ]
+    },
+    {
+      "q": "下列哪一种是我国濒临绝种的植物？",
+      "options": [
+        "椰树",
+        "莱佛士花",
+        "稻",
+        "油棕"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng shì wǒ guó bīn lín jué zhǒng de zhí wù",
+      "optionsPy": [
+        "yē shù",
+        "lái fó shì huā",
+        "dào",
+        "yóu zōng"
+      ],
+      "ms": "Antara berikut, yang manakah tumbuhan hampir pupus di negara kita?",
+      "en": "Which of the following is an endangered plant in Malaysia?",
+      "optionsMs": [
+        "Pokok kelapa",
+        "Bunga Rafflesia",
+        "Padi",
+        "Kelapa sawit"
+      ],
+      "optionsEn": [
+        "Coconut tree",
+        "Rafflesia",
+        "Rice plant",
+        "Oil palm"
+      ]
+    },
+    {
+      "q": "东革阿里为什么濒临绝种？",
+      "options": [
+        "常被渔船意外捕获",
+        "产下的卵被人偷走",
+        "根部药用价值高，被大量采集",
+        "木质坚固，被大量砍伐"
+      ],
+      "marks": 1,
+      "py": "dōng gé ā lǐ wèi shén me bīn lín jué zhǒng",
+      "optionsPy": [
+        "cháng bèi yú chuán yì wài bǔ huò",
+        "chǎn xià de luǎn bèi rén tōu zǒu",
+        "gēn bù yào yòng jià zhí gāo bèi dà liàng cǎi jí",
+        "mù zhì jiān gù bèi dà liàng kǎn fá"
+      ],
+      "ms": "Mengapakah tongkat ali hampir pupus?",
+      "en": "Why is tongkat ali endangered?",
+      "optionsMs": [
+        "Sering tertangkap oleh bot nelayan",
+        "Telurnya dicuri orang",
+        "Akarnya bernilai ubat tinggi dan dikutip secara besar-besaran",
+        "Kayunya kuat dan ditebang secara besar-besaran"
+      ],
+      "optionsEn": [
+        "It is often caught by fishing boats",
+        "Its eggs are stolen",
+        "Its roots are valuable as medicine and are over-collected",
+        "Its wood is strong and over-logged"
+      ]
+    },
+    {
+      "q": "下列哪一个是我国实行保护和复育的机构？",
+      "options": [
+        "昔加里海龟复育中心",
+        "国家图书馆阅览室",
+        "国家博物馆展览厅",
+        "国家体育馆和运动场"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí gè shì wǒ guó shí xíng bǎo hù hé fù yù de jī gòu",
+      "optionsPy": [
+        "xī jiā lǐ hǎi guī fù yù zhōng xīn",
+        "guó jiā tú shū guǎn yuè lǎn shì",
+        "guó jiā bó wù guǎn zhǎn lǎn tīng",
+        "guó jiā tǐ yù guǎn hé yùn dòng chǎng"
+      ],
+      "ms": "Antara berikut, yang manakah pusat pemeliharaan dan pemuliharaan di negara kita?",
+      "en": "Which of the following is a conservation centre in Malaysia?",
+      "optionsMs": [
+        "Pusat Konservasi Penyu Segari",
+        "Bilik bacaan Perpustakaan Negara",
+        "Dewan pameran Muzium Negara",
+        "Stadium dan padang sukan negara"
+      ],
+      "optionsEn": [
+        "Segari Turtle Conservation Centre",
+        "National Library reading room",
+        "National Museum exhibition hall",
+        "National stadium and sports field"
+      ]
+    },
+    {
+      "q": "杨桃龟的数量为什么逐渐减少？",
+      "options": [
+        "无法适应寒冷天气",
+        "森林被大量砍伐",
+        "根部被采集来制药",
+        "海洋污染，产下的卵被偷"
+      ],
+      "marks": 1,
+      "py": "yáng táo guī de shù liàng wèi shén me zhú jiàn jiǎn shǎo",
+      "optionsPy": [
+        "wú fǎ shì yìng hán lěng tiān qì",
+        "sēn lín bèi dà liàng kǎn fá",
+        "gēn bù bèi cǎi jí lái zhì yào",
+        "hǎi yáng wū rǎn chǎn xià de luǎn bèi tōu"
+      ],
+      "ms": "Mengapakah bilangan penyu belimbing semakin berkurang?",
+      "en": "Why is the number of leatherback turtles falling?",
+      "optionsMs": [
+        "Tidak tahan cuaca sejuk",
+        "Hutan ditebang besar-besaran",
+        "Akarnya dikutip untuk ubat",
+        "Pencemaran laut dan telurnya dicuri"
+      ],
+      "optionsEn": [
+        "It cannot stand cold weather",
+        "Forests are cut down",
+        "Its roots are used for medicine",
+        "Sea pollution and stolen eggs"
+      ]
+    },
+    {
+      "q": "表中的动物是根据什么来分组的？",
+      "options": [
+        "X 组已经绝种，Y 组濒临绝种",
+        "X 组濒临绝种，Y 组已经绝种",
+        "X 组只吃植物，Y 组只吃动物",
+        "X 组生活在海里，Y 组生活在陆地"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-6-bab-5/S8_Q9.png",
+      "py": "biǎo zhōng de dòng wù shì gēn jù shén me lái fēn zǔ de",
+      "optionsPy": [
+        "zǔ yǐ jīng jué zhǒng zǔ bīn lín jué zhǒng",
+        "zǔ bīn lín jué zhǒng zǔ yǐ jīng jué zhǒng",
+        "zǔ zhǐ chī zhí wù zǔ zhǐ chī dòng wù",
+        "zǔ shēng huó zài hǎi lǐ zǔ shēng huó zài lù dì"
+      ],
+      "ms": "Haiwan dalam jadual dikumpulkan berdasarkan apa?",
+      "en": "How are the animals in the table grouped?",
+      "optionsMs": [
+        "Kumpulan X sudah pupus, kumpulan Y hampir pupus",
+        "Kumpulan X hampir pupus, kumpulan Y sudah pupus",
+        "Kumpulan X makan tumbuhan, kumpulan Y makan haiwan",
+        "Kumpulan X hidup di laut, kumpulan Y di darat"
+      ],
+      "optionsEn": [
+        "Group X is extinct, group Y is endangered",
+        "Group X is endangered, group Y is extinct",
+        "Group X eats plants, group Y eats animals",
+        "Group X lives in the sea, group Y on land"
+      ]
+    },
+    {
+      "q": "砍伐森林导致犀鸟和婆罗洲矮象的数量减少。为什么？",
+      "options": [
+        "它们失去栖息地和食物来源",
+        "它们无法适应寒冷的天气",
+        "它们被用来制作药物",
+        "它们被渔民大量捕捉"
+      ],
+      "marks": 1,
+      "py": "kǎn fá sēn lín dǎo zhì xī niǎo hé pó luó zhōu ǎi xiàng de shù liàng jiǎn shǎo wèi shén me",
+      "optionsPy": [
+        "tā men shī qù qī xī dì hé shí wù lái yuán",
+        "tā men wú fǎ shì yìng hán lěng de tiān qì",
+        "tā men bèi yòng lái zhì zuò yào wù",
+        "tā men bèi yú mín dà liàng bǔ zhuō"
+      ],
+      "ms": "Penebangan hutan menyebabkan bilangan burung enggang dan gajah pigmi Borneo berkurang. Mengapa?",
+      "en": "Logging reduces the number of hornbills and Borneo pygmy elephants. Why?",
+      "optionsMs": [
+        "Mereka kehilangan habitat dan sumber makanan",
+        "Mereka tidak tahan cuaca sejuk",
+        "Mereka dijadikan ubat",
+        "Mereka ditangkap oleh nelayan"
+      ],
+      "optionsEn": [
+        "They lose their habitat and food sources",
+        "They cannot stand cold weather",
+        "They are used to make medicine",
+        "They are caught by fishermen"
+      ]
+    },
+    {
+      "q": "人类为了获取动物的皮、角和牙而大量捕杀动物。这是哪一个导致动物濒临绝种的因素？",
+      "options": [
+        "天灾",
+        "非法伐木",
+        "非法捕猎",
+        "环境污染"
+      ],
+      "marks": 1,
+      "py": "rén lèi wèi le huò qǔ dòng wù de pí jiǎo hé yá ér dà liàng bǔ shā dòng wù zhè shì nǎ yí gè dǎo zhì dòng wù bīn lín jué zhǒng de yīn sù",
+      "optionsPy": [
+        "tiān zāi",
+        "fēi fǎ fá mù",
+        "fēi fǎ bǔ liè",
+        "huán jìng wū rǎn"
+      ],
+      "ms": "Manusia membunuh haiwan untuk mendapatkan kulit, tanduk dan gadingnya. Ini faktor apa yang menyebabkan haiwan hampir pupus?",
+      "en": "People kill animals for their skin, horns and tusks. Which cause of endangerment is this?",
+      "optionsMs": [
+        "Bencana alam",
+        "Pembalakan haram",
+        "Pemburuan haram",
+        "Pencemaran alam sekitar"
+      ],
+      "optionsEn": [
+        "Natural disasters",
+        "Illegal logging",
+        "Illegal hunting",
+        "Pollution"
+      ]
+    },
+    {
+      "q": "下列哪一项属于导致动植物濒临绝种的天灾？",
+      "options": [
+        "无节制地开发土地",
+        "海啸",
+        "非法伐木",
+        "走私木材"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng shǔ yú dǎo zhì dòng zhí wù bīn lín jué zhǒng de tiān zāi",
+      "optionsPy": [
+        "wú jié zhì de kāi fā tǔ dì",
+        "hǎi xiào",
+        "fēi fǎ fá mù",
+        "zǒu sī mù cái"
+      ],
+      "ms": "Antara berikut, yang manakah bencana alam yang menyebabkan haiwan dan tumbuhan hampir pupus?",
+      "en": "Which of the following is a natural disaster that endangers animals and plants?",
+      "optionsMs": [
+        "Penerokaan tanah tanpa kawalan",
+        "Tsunami",
+        "Pembalakan haram",
+        "Penyeludupan kayu"
+      ],
+      "optionsEn": [
+        "Uncontrolled land clearing",
+        "Tsunami",
+        "Illegal logging",
+        "Timber smuggling"
+      ]
+    },
+    {
+      "q": "下列哪些是保护和复育的方法？ I. 设立国家公园 II. 管制伐木活动 III. 无节制地开发土地 IV. 严惩非法捕猎者",
+      "options": [
+        "I 和 III",
+        "III 和 IV",
+        "II 和 III",
+        "I、II 和 IV"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ xiē shì bǎo hù hé fù yù de fāng fǎ shè lì guó jiā gōng yuán guǎn zhì fá mù huó dòng wú jié zhì de kāi fā tǔ dì yán chéng fēi fǎ bǔ liè zhě",
+      "optionsPy": [
+        "hé",
+        "hé",
+        "hé",
+        "hé"
+      ],
+      "ms": "Yang manakah cara pemeliharaan dan pemuliharaan? I. Menubuhkan taman negara II. Mengawal pembalakan III. Meneroka tanah tanpa kawalan IV. Menghukum pemburu haram",
+      "en": "Which are ways of conservation? I. Setting up national parks II. Controlling logging III. Uncontrolled land clearing IV. Punishing poachers",
+      "optionsMs": [
+        "I dan III",
+        "III dan IV",
+        "II dan III",
+        "I, II dan IV"
+      ],
+      "optionsEn": [
+        "I and III",
+        "III and IV",
+        "II and III",
+        "I, II and IV"
+      ]
+    },
+    {
+      "q": "保护和复育动植物有什么重要性？",
+      "options": [
+        "减少森林的面积",
+        "维持生态平衡",
+        "增加环境污染",
+        "让人们捕猎更多动物"
+      ],
+      "marks": 1,
+      "py": "bǎo hù hé fù yù dòng zhí wù yǒu shén me zhòng yào xìng",
+      "optionsPy": [
+        "jiǎn shǎo sēn lín de miàn jī",
+        "wéi chí shēng tài píng héng",
+        "zēng jiā huán jìng wū rǎn",
+        "ràng rén men bǔ liè gèng duō dòng wù"
+      ],
+      "ms": "Apakah kepentingan pemeliharaan dan pemuliharaan haiwan dan tumbuhan?",
+      "en": "Why is conserving animals and plants important?",
+      "optionsMs": [
+        "Mengurangkan keluasan hutan",
+        "Mengekalkan keseimbangan ekosistem",
+        "Menambah pencemaran",
+        "Membolehkan lebih banyak haiwan diburu"
+      ],
+      "optionsEn": [
+        "It reduces forest area",
+        "It keeps nature in balance",
+        "It increases pollution",
+        "It lets people hunt more animals"
+      ]
+    },
+    {
+      "q": "珊瑚为什么濒临绝种？",
+      "options": [
+        "被捉去表演马戏",
+        "根部被采集来制药",
+        "森林被大量砍伐",
+        "过度捕捞和海水水质下降"
+      ],
+      "marks": 1,
+      "py": "shān hú wèi shén me bīn lín jué zhǒng",
+      "optionsPy": [
+        "bèi zhuō qù biǎo yǎn mǎ xì",
+        "gēn bù bèi cǎi jí lái zhì yào",
+        "sēn lín bèi dà liàng kǎn fá",
+        "guò dù bǔ lāo hé hǎi shuǐ shuǐ zhì xià jiàng"
+      ],
+      "ms": "Mengapakah batu karang hampir pupus?",
+      "en": "Why are corals endangered?",
+      "optionsMs": [
+        "Ditangkap untuk persembahan sarkas",
+        "Akarnya dikutip untuk ubat",
+        "Hutan ditebang besar-besaran",
+        "Penangkapan berlebihan dan kualiti air laut merosot"
+      ],
+      "optionsEn": [
+        "They are caught for circus shows",
+        "Its roots are used for medicine",
+        "Forests are cut down",
+        "Overharvesting and poorer seawater quality"
+      ]
+    },
+    {
+      "q": "儒艮的栖息地为什么遭到破坏？",
+      "options": [
+        "火山爆发和地震",
+        "山上的森林被砍伐",
+        "人们采集它的根部",
+        "填海和船只航行等活动"
+      ],
+      "marks": 1,
+      "py": "rú gèn de qī xī dì wèi shén me zāo dào pò huài",
+      "optionsPy": [
+        "huǒ shān bào fā hé dì zhèn",
+        "shān shàng de sēn lín bèi kǎn fá",
+        "rén men cǎi jí tā de gēn bù",
+        "tián hǎi hé chuán zhī háng xíng děng huó dòng"
+      ],
+      "ms": "Mengapakah habitat dugong musnah?",
+      "en": "Why has the dugong's habitat been destroyed?",
+      "optionsMs": [
+        "Letusan gunung berapi dan gempa bumi",
+        "Hutan di bukit ditebang",
+        "Orang mengutip akarnya",
+        "Aktiviti seperti penambakan laut dan pelayaran kapal"
+      ],
+      "optionsEn": [
+        "Volcanoes and earthquakes",
+        "Hill forests being cut down",
+        "People collecting its roots",
+        "Land reclamation and ship traffic"
+      ]
+    },
+    {
+      "q": "设立国家公园能避免动植物绝种。下列哪一项最能支持这个说法？",
+      "options": [
+        "国家公园能为工厂提供更多木材",
+        "国家公园保护栖息地，杜绝破坏生态的活动",
+        "国家公园能吸引很多游客到里面来购物",
+        "国家公园里可以随意狩猎动物"
+      ],
+      "marks": 1,
+      "py": "shè lì guó jiā gōng yuán néng bì miǎn dòng zhí wù jué zhǒng xià liè nǎ yí xiàng zuì néng zhī chí zhè gè shuō fǎ",
+      "optionsPy": [
+        "guó jiā gōng yuán néng wèi gōng chǎng tí gōng gèng duō mù cái",
+        "guó jiā gōng yuán bǎo hù qī xī dì dù jué pò huài shēng tài de huó dòng",
+        "guó jiā gōng yuán néng xī yǐn hěn duō yóu kè dào lǐ miàn lái gòu wù",
+        "guó jiā gōng yuán lǐ kě yǐ suí yì shòu liè dòng wù"
+      ],
+      "ms": "Menubuhkan taman negara dapat mengelakkan kepupusan. Pernyataan manakah paling menyokong idea ini?",
+      "en": "National parks can prevent extinction. Which statement best supports this?",
+      "optionsMs": [
+        "Taman negara membekalkan kayu kepada kilang",
+        "Taman negara menghalang aktiviti yang merosakkan alam dan memberi habitat selamat",
+        "Taman negara menarik ramai pelancong untuk membeli-belah",
+        "Haiwan boleh diburu sesuka hati di taman negara"
+      ],
+      "optionsEn": [
+        "National parks supply timber to factories",
+        "National parks stop harmful activities and give living things a safe home",
+        "National parks attract shoppers",
+        "Hunting is allowed anywhere in national parks"
+      ]
+    },
+    {
+      "q": "身为学生，下列哪一项最能支持我国的保护和复育活动？",
+      "options": [
+        "把野生动物带回家饲养",
+        "到森林里采摘野生兰花",
+        "购买用野生动物制成的药物",
+        "参加植树活动，宣传保护动物的信息"
+      ],
+      "marks": 1,
+      "py": "shēn wèi xué shēng xià liè nǎ yí xiàng zuì néng zhī chí wǒ guó de bǎo hù hé fù yù huó dòng",
+      "optionsPy": [
+        "bǎ yě shēng dòng wù dài huí jiā sì yǎng",
+        "dào sēn lín lǐ cǎi zhāi yě shēng lán huā",
+        "gòu mǎi yòng yě shēng dòng wù zhì chéng de yào wù",
+        "cān jiā zhí shù huó dòng xuān chuán bǎo hù dòng wù de xìn xī"
+      ],
+      "ms": "Sebagai murid, tindakan manakah paling menyokong aktiviti pemeliharaan dan pemuliharaan negara?",
+      "en": "As a pupil, which action best supports conservation in Malaysia?",
+      "optionsMs": [
+        "Membawa haiwan liar pulang untuk dipelihara",
+        "Memetik orkid liar di hutan",
+        "Membeli ubat yang dibuat daripada haiwan liar",
+        "Menyertai aktiviti menanam pokok dan menyebarkan mesej melindungi haiwan"
+      ],
+      "optionsEn": [
+        "Take wild animals home as pets",
+        "Pick wild orchids in the forest",
+        "Buy medicine made from wild animals",
+        "Join tree planting and spread the message to protect animals"
+      ]
+    },
+    {
+      "q": "如果濒临绝种的动植物持续受到伤害，人类将会面临什么处境？",
+      "options": [
+        "森林的面积会越来越大",
+        "生态失去平衡，失去重要的自然资源",
+        "空气会变得越来越清新",
+        "人类会有更多的食物和药物"
+      ],
+      "marks": 1,
+      "py": "rú guǒ bīn lín jué zhǒng de dòng zhí wù chí xù shòu dào shāng hài rén lèi jiāng huì miàn lín shén me chǔ jìng",
+      "optionsPy": [
+        "sēn lín de miàn jī huì yuè lái yuè dà",
+        "shēng tài shī qù píng héng shī qù zhòng yào de zì rán zī yuán",
+        "kōng qì huì biàn de yuè lái yuè qīng xīn",
+        "rén lèi huì yǒu gèng duō de shí wù hé yào wù"
+      ],
+      "ms": "Jika haiwan dan tumbuhan yang hampir pupus terus diancam, apakah yang akan dihadapi manusia?",
+      "en": "If endangered animals and plants keep being harmed, what will humans face?",
+      "optionsMs": [
+        "Keluasan hutan semakin bertambah",
+        "Ekosistem tidak seimbang dan manusia kehilangan sumber alam yang penting",
+        "Udara menjadi semakin bersih",
+        "Manusia mendapat lebih banyak makanan dan ubat"
+      ],
+      "optionsEn": [
+        "Forests will get bigger",
+        "Nature loses its balance and humans lose important natural resources",
+        "The air will get cleaner",
+        "Humans will have more food and medicine"
+      ]
+    },
+    {
+      "q": "工作人员把成功孵化的海龟宝宝放回大海。这项活动有什么作用？",
+      "options": [
+        "提高海龟的生存率，避免绝种",
+        "减少海里鱼类的数量",
+        "让海龟适应陆地的生活",
+        "让海龟成为人们的宠物"
+      ],
+      "marks": 1,
+      "py": "gōng zuò rén yuán bǎ chéng gōng fū huà de hǎi guī bǎo bǎo fàng huí dà hǎi zhè xiàng huó dòng yǒu shén me zuò yòng",
+      "optionsPy": [
+        "tí gāo hǎi guī de shēng cún lǜ bì miǎn jué zhǒng",
+        "jiǎn shǎo hǎi lǐ yú lèi de shù liàng",
+        "ràng hǎi guī shì yìng lù dì de shēng huó",
+        "ràng hǎi guī chéng wéi rén men de chǒng wù"
+      ],
+      "ms": "Petugas melepaskan anak penyu yang berjaya menetas ke laut. Apakah kesan aktiviti ini?",
+      "en": "Workers release newly hatched baby turtles into the sea. What does this do?",
+      "optionsMs": [
+        "Meningkatkan kadar kemandirian penyu dan mengelakkan kepupusan",
+        "Mengurangkan bilangan ikan di laut",
+        "Membiasakan penyu hidup di darat",
+        "Menjadikan penyu haiwan peliharaan"
+      ],
+      "optionsEn": [
+        "It raises the turtles' survival rate and prevents extinction",
+        "It reduces the number of fish",
+        "It helps turtles get used to life on land",
+        "It makes turtles into pets"
+      ]
+    }
+  ],
+  "pinyin": true
+}

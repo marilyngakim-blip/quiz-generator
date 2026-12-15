@@ -1,0 +1,630 @@
+{
+  "id": "sains-tahun-6-8.2",
+  "title": "Sains Tahun 6 (8.2)",
+  "createdAt": "2026-12-15T07:47:28.000Z",
+  "questions": [
+    {
+      "q": "食物保存的目的是什么？",
+      "options": [
+        "使食物更快变质",
+        "改变食物的颜色",
+        "抑制或减缓微生物的生长",
+        "增加微生物的数量"
+      ],
+      "marks": 1,
+      "py": "shí wù bǎo cún de mù de shì shén me",
+      "optionsPy": [
+        "shǐ shí wù gèng kuài biàn zhì",
+        "gǎi biàn shí wù de yán sè",
+        "yì zhì huò jiǎn huǎn wēi shēng wù de shēng zhǎng",
+        "zēng jiā wēi shēng wù de shù liàng"
+      ],
+      "ms": "Apakah tujuan pengawetan makanan?",
+      "en": "What is the purpose of food preservation?",
+      "optionsMs": [
+        "Mempercepatkan kerosakan makanan",
+        "Mengubah warna makanan",
+        "Menghalang atau melambatkan pertumbuhan mikroorganisma",
+        "Menambah bilangan mikroorganisma"
+      ],
+      "optionsEn": [
+        "To make food spoil faster",
+        "To change the colour of food",
+        "To stop or slow the growth of microorganisms",
+        "To increase the number of microorganisms"
+      ]
+    },
+    {
+      "q": "干藏法是怎样保存食物的？",
+      "options": [
+        "在食物表面涂上一层蜡",
+        "减少或去除食物中的水分",
+        "把食物浸泡在醋里",
+        "把食物放进冰箱冷冻"
+      ],
+      "marks": 1,
+      "py": "gān cáng fǎ shì zěn yàng bǎo cún shí wù de",
+      "optionsPy": [
+        "zài shí wù biǎo miàn tú shàng yì céng là",
+        "jiǎn shǎo huò qù chú shí wù zhōng de shuǐ fēn",
+        "bǎ shí wù jìn pào zài cù lǐ",
+        "bǎ shí wù fàng jìn bīng xiāng lěng dòng"
+      ],
+      "ms": "Bagaimanakah kaedah pengeringan mengawet makanan?",
+      "en": "How does drying preserve food?",
+      "optionsMs": [
+        "Menyapu lilin pada makanan",
+        "Mengurangkan atau membuang air daripada makanan",
+        "Merendam makanan dalam cuka",
+        "Membekukan makanan"
+      ],
+      "optionsEn": [
+        "By waxing food",
+        "By reducing or removing the water in food",
+        "By soaking food in vinegar",
+        "By freezing food"
+      ]
+    },
+    {
+      "q": "下列哪一种食物是用干藏法保存的？",
+      "options": [
+        "咸蛋",
+        "罐头玉米",
+        "冷冻饺子",
+        "虾米"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng shí wù shì yòng gān cáng fǎ bǎo cún de",
+      "optionsPy": [
+        "xián dàn",
+        "guàn tou yù mǐ",
+        "lěng dòng jiǎo zi",
+        "xiā mǐ"
+      ],
+      "ms": "Antara berikut, makanan manakah diawet dengan kaedah pengeringan?",
+      "en": "Which of the following foods is preserved by drying?",
+      "optionsMs": [
+        "Telur masin",
+        "Jagung dalam tin",
+        "Ladu sejuk beku",
+        "Udang kering"
+      ],
+      "optionsEn": [
+        "Salted egg",
+        "Canned corn",
+        "Frozen dumplings",
+        "Dried shrimp"
+      ]
+    },
+    {
+      "q": "真空包装能保存食物，因为什么？",
+      "options": [
+        "食物在袋子里被冻结",
+        "食物变得非常咸",
+        "微生物在阳光下被杀死",
+        "没有空气，微生物就无法生长"
+      ],
+      "marks": 1,
+      "py": "zhēn kōng bāo zhuāng néng bǎo cún shí wù yīn wèi shén me",
+      "optionsPy": [
+        "shí wù zài dài zi lǐ bèi dòng jié",
+        "shí wù biàn de fēi cháng xián",
+        "wēi shēng wù zài yáng guāng xià bèi shā sǐ",
+        "méi yǒu kōng qì wēi shēng wù jiù wú fǎ shēng zhǎng"
+      ],
+      "ms": "Mengapakah pembungkusan vakum dapat mengawet makanan?",
+      "en": "Why does vacuum packing preserve food?",
+      "optionsMs": [
+        "Makanan dibekukan dalam beg",
+        "Makanan menjadi sangat masin",
+        "Mikroorganisma mati di bawah cahaya matahari",
+        "Mikroorganisma tidak dapat tumbuh tanpa udara"
+      ],
+      "optionsEn": [
+        "The food freezes in the bag",
+        "The food becomes very salty",
+        "Sunlight kills microorganisms",
+        "Microorganisms cannot grow without air"
+      ]
+    },
+    {
+      "q": "冰箱冷冻室的温度一般是多少？",
+      "options": [
+        "3°C 至 5°C",
+        "25°C",
+        "零下 18°C",
+        "60°C 至 82°C"
+      ],
+      "marks": 1,
+      "py": "bīng xiāng lěng dòng shì de wēn dù yì bān shì duō shao",
+      "optionsPy": [
+        "zhì",
+        "",
+        "líng xià",
+        "zhì"
+      ],
+      "ms": "Berapakah suhu biasa ruang sejuk beku peti sejuk?",
+      "en": "What is the usual temperature of a freezer?",
+      "optionsMs": [
+        "3°C hingga 5°C",
+        "25°C",
+        "Negatif 18°C",
+        "60°C hingga 82°C"
+      ],
+      "optionsEn": [
+        "3°C to 5°C",
+        "25°C",
+        "Minus 18°C",
+        "60°C to 82°C"
+      ]
+    },
+    {
+      "q": "下列哪一种食物适合用盐腌法保存？",
+      "options": [
+        "鸭蛋",
+        "果汁",
+        "冰淇淋",
+        "牛奶"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng shí wù shì hé yòng yán yān fǎ bǎo cún",
+      "optionsPy": [
+        "yā dàn",
+        "guǒ zhī",
+        "bīng qí lín",
+        "niú nǎi"
+      ],
+      "ms": "Antara berikut, makanan manakah sesuai diawet dengan kaedah penggaraman?",
+      "en": "Which of the following foods is suitable for salting?",
+      "optionsMs": [
+        "Telur itik",
+        "Jus buah",
+        "Aiskrim",
+        "Susu"
+      ],
+      "optionsEn": [
+        "Duck eggs",
+        "Fruit juice",
+        "Ice cream",
+        "Milk"
+      ]
+    },
+    {
+      "q": "巴氏杀菌法是把食物加热至大约多少度，然后立即冷却？",
+      "options": [
+        "60°C 至 82°C",
+        "30°C 至 40°C",
+        "0°C 至 5°C",
+        "100°C 至 120°C"
+      ],
+      "marks": 1,
+      "py": "bā shì shā jūn fǎ shì bǎ shí wù jiā rè zhì dà yuē duō shao dù rán hòu lì jí lěng què",
+      "optionsPy": [
+        "zhì",
+        "zhì",
+        "zhì",
+        "zhì"
+      ],
+      "ms": "Dalam kaedah pempasteuran, makanan dipanaskan kira-kira berapa darjah sebelum terus disejukkan?",
+      "en": "In pasteurisation, food is heated to about what temperature before being cooled at once?",
+      "optionsMs": [
+        "60°C hingga 82°C",
+        "30°C hingga 40°C",
+        "0°C hingga 5°C",
+        "100°C hingga 120°C"
+      ],
+      "optionsEn": [
+        "60°C to 82°C",
+        "30°C to 40°C",
+        "0°C to 5°C",
+        "100°C to 120°C"
+      ]
+    },
+    {
+      "q": "腌渍黄瓜时，醋能保存食物，因为什么？",
+      "options": [
+        "醋使黄瓜很快就冻结",
+        "醋能增加微生物的数量",
+        "醋的酸度能抑制微生物的生长",
+        "醋使黄瓜变得比较重"
+      ],
+      "marks": 1,
+      "py": "yān zì huáng guā shí cù néng bǎo cún shí wù yīn wèi shén me",
+      "optionsPy": [
+        "cù shǐ huáng guā hěn kuài jiù dòng jié",
+        "cù néng zēng jiā wēi shēng wù de shù liàng",
+        "cù de suān dù néng yì zhì wēi shēng wù de shēng zhǎng",
+        "cù shǐ huáng guā biàn de bǐ jiào zhòng"
+      ],
+      "ms": "Semasa menjeruk timun, mengapakah cuka dapat mengawet makanan?",
+      "en": "When pickling cucumbers, why does vinegar preserve them?",
+      "optionsMs": [
+        "Cuka membekukan timun",
+        "Cuka menambah bilangan mikroorganisma",
+        "Keasidan cuka menghalang pertumbuhan mikroorganisma",
+        "Cuka menjadikan timun lebih berat"
+      ],
+      "optionsEn": [
+        "Vinegar freezes cucumbers",
+        "Vinegar adds microorganisms",
+        "Vinegar's acidity stops microorganisms growing",
+        "Vinegar makes cucumbers heavier"
+      ]
+    },
+    {
+      "q": "图中显示的是哪一种食物保存法？",
+      "options": [
+        "巴氏杀菌法",
+        "真空包装",
+        "熏制",
+        "冷冻"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-6-bab-8/S13_Q9.png",
+      "py": "tú zhōng xiǎn shì de shì nǎ yì zhǒng shí wù bǎo cún fǎ",
+      "optionsPy": [
+        "bā shì shā jūn fǎ",
+        "zhēn kōng bāo zhuāng",
+        "xūn zhì",
+        "lěng dòng"
+      ],
+      "ms": "Rajah menunjukkan kaedah pengawetan makanan yang mana?",
+      "en": "Which food preservation method does the diagram show?",
+      "optionsMs": [
+        "Pempasteuran",
+        "Pembungkusan vakum",
+        "Pengasapan",
+        "Pembekuan"
+      ],
+      "optionsEn": [
+        "Pasteurisation",
+        "Vacuum packing",
+        "Smoking",
+        "Freezing"
+      ]
+    },
+    {
+      "q": "根据图，为什么牛奶加热后要立即冷却？",
+      "options": [
+        "让微生物重新开始生长",
+        "保留牛奶的味道和营养",
+        "使牛奶变得浑浊结块",
+        "使牛奶变成白色粉末"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-6-bab-8/S13_Q9.png",
+      "py": "gēn jù tú wèi shén me niú nǎi jiā rè hòu yào lì jí lěng què",
+      "optionsPy": [
+        "ràng wēi shēng wù chóng xīn kāi shǐ shēng zhǎng",
+        "bǎo liú niú nǎi de wèi dào hé yíng yǎng",
+        "shǐ niú nǎi biàn de hún zhuó jié kuài",
+        "shǐ niú nǎi biàn chéng bái sè fěn mò"
+      ],
+      "ms": "Berdasarkan rajah, mengapakah susu terus disejukkan selepas dipanaskan?",
+      "en": "Based on the diagram, why is the milk cooled straight after heating?",
+      "optionsMs": [
+        "Supaya mikroorganisma tumbuh semula",
+        "Mengekalkan rasa dan nutrien susu",
+        "Menjadikan susu keruh dan berketul",
+        "Menjadikan susu serbuk putih"
+      ],
+      "optionsEn": [
+        "To let microorganisms grow again",
+        "To keep the milk's taste and nutrients",
+        "To make the milk lumpy",
+        "To turn the milk into powder"
+      ]
+    },
+    {
+      "q": "上蜡能延长苹果的保存时间，因为什么？",
+      "options": [
+        "蜡使苹果变得更甜",
+        "蜡能增加苹果的水分",
+        "蜡形成保护膜，隔绝空气",
+        "蜡使苹果很快冻结"
+      ],
+      "marks": 1,
+      "py": "shàng là néng yán cháng píng guǒ de bǎo cún shí jiān yīn wèi shén me",
+      "optionsPy": [
+        "là shǐ píng guǒ biàn de gèng tián",
+        "là néng zēng jiā píng guǒ de shuǐ fēn",
+        "là xíng chéng bǎo hù mó gé jué kōng qì",
+        "là shǐ píng guǒ hěn kuài dòng jié"
+      ],
+      "ms": "Mengapakah lilin dapat memanjangkan masa simpanan epal?",
+      "en": "Why does waxing make apples last longer?",
+      "optionsMs": [
+        "Lilin menjadikan epal lebih manis",
+        "Lilin menambah air dalam epal",
+        "Lilin membentuk lapisan pelindung yang menghalang udara",
+        "Lilin membekukan epal"
+      ],
+      "optionsEn": [
+        "The wax makes apples sweeter",
+        "The wax adds water to apples",
+        "The wax forms a layer that keeps out air",
+        "The wax freezes apples"
+      ]
+    },
+    {
+      "q": "熏制是怎样保存食物的？",
+      "options": [
+        "把食物装进罐子里密封",
+        "把食物浸泡在很甜的糖水里",
+        "把食物放进冰箱冷藏",
+        "用烟熏食物，使食物的水分蒸发"
+      ],
+      "marks": 1,
+      "py": "xūn zhì shì zěn yàng bǎo cún shí wù de",
+      "optionsPy": [
+        "bǎ shí wù zhuāng jìn guàn zi lǐ mì fēng",
+        "bǎ shí wù jìn pào zài hěn tián de táng shuǐ lǐ",
+        "bǎ shí wù fàng jìn bīng xiāng lěng cáng",
+        "yòng yān xūn shí wù shǐ shí wù de shuǐ fēn zhēng fā"
+      ],
+      "ms": "Bagaimanakah kaedah pengasapan mengawet makanan?",
+      "en": "How does smoking preserve food?",
+      "optionsMs": [
+        "Memasukkan makanan dalam tin dan menutupnya",
+        "Merendam makanan dalam air gula",
+        "Menyimpan makanan dalam peti sejuk",
+        "Makanan diasap supaya air di dalamnya tersejat"
+      ],
+      "optionsEn": [
+        "Sealing food in cans",
+        "Soaking food in sugar water",
+        "Keeping food in the fridge",
+        "Smoke dries out the water in the food"
+      ]
+    },
+    {
+      "q": "咸鱼的保存法结合了哪些方法？",
+      "options": [
+        "冷冻和上蜡",
+        "盐腌、干藏和真空包装",
+        "腌渍和冷藏",
+        "巴氏杀菌法和熏制"
+      ],
+      "marks": 1,
+      "py": "xián yú de bǎo cún fǎ jié hé le nǎ xiē fāng fǎ",
+      "optionsPy": [
+        "lěng dòng hé shàng là",
+        "yán yān gān cáng hé zhēn kōng bāo zhuāng",
+        "yān zì hé lěng cáng",
+        "bā shì shā jūn fǎ hé xūn zhì"
+      ],
+      "ms": "Kaedah pengawetan ikan masin menggabungkan cara yang mana?",
+      "en": "Which methods are combined to preserve salted fish?",
+      "optionsMs": [
+        "Pembekuan dan pelilinan",
+        "Penggaraman, pengeringan dan pembungkusan vakum",
+        "Penjerukan dan penyejukan",
+        "Pempasteuran dan pengasapan"
+      ],
+      "optionsEn": [
+        "Freezing and waxing",
+        "Salting, drying and vacuum packing",
+        "Pickling and chilling",
+        "Pasteurisation and smoking"
+      ]
+    },
+    {
+      "q": "牛奶、蔬菜和鸡蛋适合用哪一种方法保存？",
+      "options": [
+        "上蜡",
+        "冷藏",
+        "盐腌",
+        "熏制"
+      ],
+      "marks": 1,
+      "py": "niú nǎi shū cài hé jī dàn shì hé yòng nǎ yì zhǒng fāng fǎ bǎo cún",
+      "optionsPy": [
+        "shàng là",
+        "lěng cáng",
+        "yán yān",
+        "xūn zhì"
+      ],
+      "ms": "Susu, sayur dan telur sesuai diawet dengan cara apa?",
+      "en": "Which method suits milk, vegetables and eggs?",
+      "optionsMs": [
+        "Pelilinan",
+        "Penyejukan",
+        "Penggaraman",
+        "Pengasapan"
+      ],
+      "optionsEn": [
+        "Waxing",
+        "Chilling in the fridge",
+        "Salting",
+        "Smoking"
+      ]
+    },
+    {
+      "q": "为什么用煮沸法处理的食物不宜放置太久？",
+      "options": [
+        "恢复室温时，微生物会重新生长",
+        "煮沸会使食物变成粉末",
+        "煮沸后的食物会马上冻结",
+        "煮沸后的食物会变得太咸"
+      ],
+      "marks": 1,
+      "py": "wèi shén me yòng zhǔ fèi fǎ chǔ lǐ de shí wù bù yí fàng zhì tài jiǔ",
+      "optionsPy": [
+        "huī fù shì wēn shí wēi shēng wù huì chóng xīn shēng zhǎng",
+        "zhǔ fèi huì shǐ shí wù biàn chéng fěn mò",
+        "zhǔ fèi hòu de shí wù huì mǎ shàng dòng jié",
+        "zhǔ fèi hòu de shí wù huì biàn de tài xián"
+      ],
+      "ms": "Mengapakah makanan yang dididihkan tidak sesuai disimpan terlalu lama?",
+      "en": "Why should boiled food not be kept for too long?",
+      "optionsMs": [
+        "Apabila kembali ke suhu bilik, mikroorganisma tumbuh semula",
+        "Makanan menjadi serbuk",
+        "Makanan terus membeku",
+        "Makanan menjadi terlalu masin"
+      ],
+      "optionsEn": [
+        "At room temperature, microorganisms grow again",
+        "The food turns into powder",
+        "The food freezes straight away",
+        "The food becomes too salty"
+      ]
+    },
+    {
+      "q": "装罐的食物密封后，为什么还要以高温加热？",
+      "options": [
+        "让空气进入罐子里",
+        "增加食物里的水分",
+        "使罐子看起来更漂亮",
+        "杀灭罐子里所有的微生物"
+      ],
+      "marks": 1,
+      "py": "zhuāng guàn de shí wù mì fēng hòu wèi shén me hái yào yǐ gāo wēn jiā rè",
+      "optionsPy": [
+        "ràng kōng qì jìn rù guàn zi lǐ",
+        "zēng jiā shí wù lǐ de shuǐ fēn",
+        "shǐ guàn zi kàn qǐ lái gèng piào liang",
+        "shā miè guàn zi lǐ suǒ yǒu de wēi shēng wù"
+      ],
+      "ms": "Mengapakah makanan dalam tin perlu dipanaskan pada suhu tinggi selepas ditutup rapat?",
+      "en": "Why are canned foods heated to a high temperature after sealing?",
+      "optionsMs": [
+        "Supaya udara masuk ke dalam tin",
+        "Menambah air dalam makanan",
+        "Menjadikan tin lebih cantik",
+        "Membunuh semua mikroorganisma dalam tin"
+      ],
+      "optionsEn": [
+        "To let air into the can",
+        "To add water to the food",
+        "To make the can look nicer",
+        "To kill all the microorganisms in the can"
+      ]
+    },
+    {
+      "q": "张伯伯收获了大量芒果，但无法运输出去，也没有足够大的冰箱。他应该怎么做才能避免浪费？",
+      "options": [
+        "制成芒果干、芒果酱或腌芒果",
+        "把芒果全部丢掉",
+        "把芒果晒在太阳下直到变软",
+        "把芒果放在潮湿的仓库里"
+      ],
+      "marks": 1,
+      "py": "zhāng bó bó shōu huò le dà liàng máng guǒ dàn wú fǎ yùn shū chū qù yě méi yǒu zú gòu dà de bīng xiāng tā yīng gāi zěn me zuò cái néng bì miǎn làng fèi",
+      "optionsPy": [
+        "zhì chéng máng guǒ gān máng guǒ jiàng huò yān máng guǒ",
+        "bǎ máng guǒ quán bù diū diào",
+        "bǎ máng guǒ shài zài tài yáng xià zhí dào biàn ruǎn",
+        "bǎ máng guǒ fàng zài cháo shī de cāng kù lǐ"
+      ],
+      "ms": "Pak Cik Zhang menuai banyak mangga, tetapi tidak dapat menghantarnya dan tiada peti sejuk yang cukup besar. Apakah yang patut dilakukan supaya tidak membazir?",
+      "en": "Uncle Zhang harvested lots of mangoes but cannot transport them and has no big fridge. What should he do to avoid waste?",
+      "optionsMs": [
+        "Jadikan mangga kering, jem mangga atau jeruk mangga",
+        "Buang semua mangga",
+        "Jemur mangga sehingga lembik",
+        "Simpan mangga di stor yang lembap"
+      ],
+      "optionsEn": [
+        "Make dried mango, mango jam or pickled mango",
+        "Throw all the mangoes away",
+        "Leave them in the sun until soft",
+        "Store them in a damp storeroom"
+      ]
+    },
+    {
+      "q": "食物保存技术如何帮助水灾的灾民？",
+      "options": [
+        "使灾区的洪水比平时退得更快",
+        "使灾区的新鲜蔬菜永远不坏",
+        "让灾民完全不需要再吃任何东西",
+        "罐头和即食品保存得久，方便运到灾区"
+      ],
+      "marks": 1,
+      "py": "shí wù bǎo cún jì shù rú hé bāng zhù shuǐ zāi de zāi mín",
+      "optionsPy": [
+        "shǐ zāi qū de hóng shuǐ bǐ píng shí tuì de gèng kuài",
+        "shǐ zāi qū de xīn xiān shū cài yǒng yuǎn bú huài",
+        "ràng zāi mín wán quán bù xū yào zài chī rèn hé dōng xi",
+        "guàn tou hé jí shí pǐn bǎo cún de jiǔ fāng biàn yùn dào zāi qū"
+      ],
+      "ms": "Bagaimanakah teknologi pengawetan makanan membantu mangsa banjir?",
+      "en": "How does food preservation technology help flood victims?",
+      "optionsMs": [
+        "Menjadikan air banjir surut lebih cepat",
+        "Sayur segar di kawasan banjir tidak rosak",
+        "Mangsa tidak perlu makan langsung",
+        "Makanan dalam tin dan makanan segera tahan lama dan mudah dihantar ke kawasan bencana"
+      ],
+      "optionsEn": [
+        "It makes the flood go down faster",
+        "Fresh vegetables never spoil there",
+        "Victims no longer need to eat",
+        "Canned and instant food lasts long and is easy to send to disaster areas"
+      ]
+    },
+    {
+      "q": "为什么我们一年四季都能吃到榴梿？",
+      "options": [
+        "榴梿是用盐腌渍过的",
+        "榴梿本身永远不会变质",
+        "榴梿经过真空包装和冷冻保存",
+        "榴梿树一年四季都结果"
+      ],
+      "marks": 1,
+      "py": "wèi shén me wǒ men yì nián sì jì dōu néng chī dào liú lián",
+      "optionsPy": [
+        "liú lián shì yòng yán yān zì guò de",
+        "liú lián běn shēn yǒng yuǎn bú huì biàn zhì",
+        "liú lián jīng guò zhēn kōng bāo zhuāng hé lěng dòng bǎo cún",
+        "liú lián shù yì nián sì jì dōu jiē guǒ"
+      ],
+      "ms": "Mengapakah kita boleh makan durian sepanjang tahun?",
+      "en": "Why can we eat durian all year round?",
+      "optionsMs": [
+        "Durian diperam dengan garam",
+        "Durian tidak akan rosak",
+        "Durian dibungkus vakum dan dibekukan",
+        "Pokok durian berbuah sepanjang tahun"
+      ],
+      "optionsEn": [
+        "Durian is salted",
+        "Durian never spoils",
+        "Durian is vacuum packed and frozen",
+        "Durian trees fruit all year"
+      ]
+    },
+    {
+      "q": "以巴氏杀菌法保存的牛奶开封后，应该怎样处理？",
+      "options": [
+        "放在阳光下保存",
+        "放进冷藏室，在三天内喝完",
+        "放在桌上一个星期",
+        "放进烤箱里加热保存"
+      ],
+      "marks": 1,
+      "py": "yǐ bā shì shā jūn fǎ bǎo cún de niú nǎi kāi fēng hòu yīng gāi zěn yàng chǔ lǐ",
+      "optionsPy": [
+        "fàng zài yáng guāng xià bǎo cún",
+        "fàng jìn lěng cáng shì zài sān tiān nèi hē wán",
+        "fàng zài zhuō shàng yí gè xīng qī",
+        "fàng jìn kǎo xiāng lǐ jiā rè bǎo cún"
+      ],
+      "ms": "Selepas kotak susu yang dipasteur dibuka, apakah yang patut dilakukan?",
+      "en": "After opening pasteurised milk, what should you do?",
+      "optionsMs": [
+        "Simpan di bawah cahaya matahari",
+        "Simpan dalam peti sejuk dan habiskan dalam tiga hari",
+        "Biarkan di atas meja seminggu",
+        "Simpan dalam ketuhar panas"
+      ],
+      "optionsEn": [
+        "Keep it in the sun",
+        "Keep it in the fridge and finish it within three days",
+        "Leave it on the table for a week",
+        "Keep it in a hot oven"
+      ]
+    }
+  ],
+  "pinyin": true
+}

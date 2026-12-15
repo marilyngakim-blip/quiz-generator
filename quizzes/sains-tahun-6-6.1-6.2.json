@@ -1,0 +1,631 @@
+{
+  "id": "sains-tahun-6-6.1-6.2",
+  "title": "Sains Tahun 6 (6.1-6.2)",
+  "createdAt": "2026-12-15T07:47:24.000Z",
+  "questions": [
+    {
+      "q": "力是指什么？",
+      "options": [
+        "物体在移动时的快慢程度",
+        "物体对另一个物体施加的推或拉",
+        "两个物体之间的距离",
+        "物体在空间中所占据的大小"
+      ],
+      "marks": 1,
+      "py": "lì shì zhǐ shén me",
+      "optionsPy": [
+        "wù tǐ zài yí dòng shí de kuài màn chéng dù",
+        "wù tǐ duì lìng yí gè wù tǐ shī jiā de tuī huò lā",
+        "liǎng gè wù tǐ zhī jiān de jù lí",
+        "wù tǐ zài kōng jiān zhōng suǒ zhàn jù de dà xiǎo"
+      ],
+      "ms": "Apakah daya?",
+      "en": "What is a force?",
+      "optionsMs": [
+        "Kelajuan pergerakan objek",
+        "Tolakan atau tarikan oleh satu objek ke atas objek lain",
+        "Jarak antara dua objek",
+        "Saiz ruang yang dipenuhi objek"
+      ],
+      "optionsEn": [
+        "How fast an object moves",
+        "A push or pull one object puts on another",
+        "The distance between two objects",
+        "The space an object takes up"
+      ]
+    },
+    {
+      "q": "用球杆打静止的桌球，球开始移动。这显示了力的哪一种效应？",
+      "options": [
+        "让静止的物体移动",
+        "让物体停止移动",
+        "改变物体移动的方向",
+        "改变物体的形状"
+      ],
+      "marks": 1,
+      "py": "yòng qiú gān dǎ jìng zhǐ de zhuō qiú qiú kāi shǐ yí dòng zhè xiǎn shì le lì de nǎ yì zhǒng xiào yìng",
+      "optionsPy": [
+        "ràng jìng zhǐ de wù tǐ yí dòng",
+        "ràng wù tǐ tíng zhǐ yí dòng",
+        "gǎi biàn wù tǐ yí dòng de fāng xiàng",
+        "gǎi biàn wù tǐ de xíng zhuàng"
+      ],
+      "ms": "Bola biliard yang pegun dipukul dengan kayu lalu bergerak. Apakah kesan daya ini?",
+      "en": "A still snooker ball is hit with a cue and starts moving. Which effect of force is this?",
+      "optionsMs": [
+        "Menggerakkan objek yang pegun",
+        "Memberhentikan objek",
+        "Mengubah arah objek",
+        "Mengubah bentuk objek"
+      ],
+      "optionsEn": [
+        "Making a still object move",
+        "Stopping an object",
+        "Changing an object's direction",
+        "Changing an object's shape"
+      ]
+    },
+    {
+      "q": "用脚踩扁铝罐，显示了力的哪一种效应？",
+      "options": [
+        "改变物体移动的速度",
+        "让物体停止移动",
+        "改变物体移动的方向",
+        "改变物体的形状"
+      ],
+      "marks": 1,
+      "py": "yòng jiǎo cǎi biǎn lǚ guàn xiǎn shì le lì de nǎ yì zhǒng xiào yìng",
+      "optionsPy": [
+        "gǎi biàn wù tǐ yí dòng de sù dù",
+        "ràng wù tǐ tíng zhǐ yí dòng",
+        "gǎi biàn wù tǐ yí dòng de fāng xiàng",
+        "gǎi biàn wù tǐ de xíng zhuàng"
+      ],
+      "ms": "Memijak tin aluminium sehingga kemek menunjukkan kesan daya yang mana?",
+      "en": "Stepping on an aluminium can until it is flat shows which effect of force?",
+      "optionsMs": [
+        "Mengubah laju objek",
+        "Memberhentikan objek",
+        "Mengubah arah objek",
+        "Mengubah bentuk objek"
+      ],
+      "optionsEn": [
+        "Changing an object's speed",
+        "Stopping an object",
+        "Changing an object's direction",
+        "Changing an object's shape"
+      ]
+    },
+    {
+      "q": "接住飞来的飞盘，显示了力的哪一种效应？",
+      "options": [
+        "改变物体移动的速度",
+        "改变物体的形状",
+        "让物体停止移动",
+        "让静止的物体移动"
+      ],
+      "marks": 1,
+      "py": "jiē zhù fēi lái de fēi pán xiǎn shì le lì de nǎ yì zhǒng xiào yìng",
+      "optionsPy": [
+        "gǎi biàn wù tǐ yí dòng de sù dù",
+        "gǎi biàn wù tǐ de xíng zhuàng",
+        "ràng wù tǐ tíng zhǐ yí dòng",
+        "ràng jìng zhǐ de wù tǐ yí dòng"
+      ],
+      "ms": "Menangkap cakera terbang yang dilempar menunjukkan kesan daya yang mana?",
+      "en": "Catching a flying frisbee shows which effect of force?",
+      "optionsMs": [
+        "Mengubah laju objek",
+        "Mengubah bentuk objek",
+        "Memberhentikan objek yang bergerak",
+        "Menggerakkan objek yang pegun"
+      ],
+      "optionsEn": [
+        "Changing an object's speed",
+        "Changing an object's shape",
+        "Stopping a moving object",
+        "Making a still object move"
+      ]
+    },
+    {
+      "q": "当两个表面相互接触时，阻碍物体移动的力称为什么？",
+      "options": [
+        "拉力",
+        "气压",
+        "摩擦力",
+        "推力"
+      ],
+      "marks": 1,
+      "py": "dāng liǎng gè biǎo miàn xiāng hù jiē chù shí zǔ ài wù tǐ yí dòng de lì chēng wéi shén me",
+      "optionsPy": [
+        "lā lì",
+        "qì yā",
+        "mó cā lì",
+        "tuī lì"
+      ],
+      "ms": "Daya yang menentang pergerakan apabila dua permukaan bersentuhan dipanggil apa?",
+      "en": "The force that opposes movement when two surfaces touch is called what?",
+      "optionsMs": [
+        "Daya tarikan",
+        "Tekanan udara",
+        "Daya geseran",
+        "Daya tolakan"
+      ],
+      "optionsEn": [
+        "Pull",
+        "Air pressure",
+        "Friction",
+        "Push"
+      ]
+    },
+    {
+      "q": "摩擦力的方向与物体移动的方向有什么关系？",
+      "options": [
+        "总是向上",
+        "方向相反",
+        "方向相同",
+        "总是向下"
+      ],
+      "marks": 1,
+      "py": "mó cā lì de fāng xiàng yǔ wù tǐ yí dòng de fāng xiàng yǒu shén me guān xì",
+      "optionsPy": [
+        "zǒng shì xiàng shàng",
+        "fāng xiàng xiāng fǎn",
+        "fāng xiàng xiāng tóng",
+        "zǒng shì xiàng xià"
+      ],
+      "ms": "Apakah hubungan antara arah daya geseran dengan arah pergerakan objek?",
+      "en": "How is the direction of friction related to the direction of movement?",
+      "optionsMs": [
+        "Sentiasa ke atas",
+        "Arah bertentangan",
+        "Arah yang sama",
+        "Sentiasa ke bawah"
+      ],
+      "optionsEn": [
+        "Always upward",
+        "Opposite direction",
+        "Same direction",
+        "Always downward"
+      ]
+    },
+    {
+      "q": "下列哪一项是摩擦力带来的好处？",
+      "options": [
+        "轮胎的花纹会磨损",
+        "鞋底的花纹使我们能站稳",
+        "物体发出刺耳的声音",
+        "机器会变得很热"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng shì mó cā lì dài lái de hǎo chù",
+      "optionsPy": [
+        "lún tāi de huā wén huì mó sǔn",
+        "xié dǐ de huā wén shǐ wǒ men néng zhàn wěn",
+        "wù tǐ fā chū cì ěr de shēng yīn",
+        "jī qì huì biàn de hěn rè"
+      ],
+      "ms": "Antara berikut, yang manakah kebaikan daya geseran?",
+      "en": "Which of the following is a benefit of friction?",
+      "optionsMs": [
+        "Bunga tayar menjadi haus",
+        "Bunga tapak kasut membolehkan kita berdiri dengan stabil",
+        "Objek mengeluarkan bunyi bising",
+        "Mesin menjadi panas"
+      ],
+      "optionsEn": [
+        "Tyre treads wear out",
+        "Shoe treads help us stand firmly",
+        "Objects make screeching sounds",
+        "Machines get hot"
+      ]
+    },
+    {
+      "q": "摩擦火柴头可以点燃火柴，因为摩擦能产生什么？",
+      "options": [
+        "热能",
+        "风能",
+        "水能",
+        "电能"
+      ],
+      "marks": 1,
+      "py": "mó cā huǒ chái tóu kě yǐ diǎn rán huǒ chái yīn wèi mó cā néng chǎn shēng shén me",
+      "optionsPy": [
+        "rè néng",
+        "fēng néng",
+        "shuǐ néng",
+        "diàn néng"
+      ],
+      "ms": "Menggeser kepala mancis boleh menyalakannya kerana geseran menghasilkan apa?",
+      "en": "Striking a match lights it because friction produces what?",
+      "optionsMs": [
+        "Tenaga haba",
+        "Tenaga angin",
+        "Tenaga air",
+        "Tenaga elektrik"
+      ],
+      "optionsEn": [
+        "Heat energy",
+        "Wind energy",
+        "Water energy",
+        "Electrical energy"
+      ]
+    },
+    {
+      "q": "图中的木块向右移动。哪一个箭头表示摩擦力的方向？",
+      "options": [
+        "S",
+        "R",
+        "P",
+        "Q"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-6-bab-6/S9_Q9.png",
+      "py": "tú zhōng de mù kuài xiàng yòu yí dòng nǎ yí gè jiàn tóu biǎo shì mó cā lì de fāng xiàng",
+      "optionsPy": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "ms": "Bongkah kayu dalam rajah bergerak ke kanan. Anak panah manakah menunjukkan arah daya geseran?",
+      "en": "The block in the diagram moves to the right. Which arrow shows the direction of friction?",
+      "optionsMs": [
+        "S",
+        "R",
+        "P",
+        "Q"
+      ],
+      "optionsEn": [
+        "S",
+        "R",
+        "P",
+        "Q"
+      ]
+    },
+    {
+      "q": "在相同的地面上，15 公斤的箱子比 10 公斤的箱子更难推动。为什么？",
+      "options": [
+        "物体越轻，摩擦力越大",
+        "10 公斤的箱子没有摩擦力",
+        "两个箱子的地面不一样",
+        "物体越重，摩擦力越大"
+      ],
+      "marks": 1,
+      "py": "zài xiāng tóng de dì miàn shàng gōng jīn de xiāng zi bǐ gōng jīn de xiāng zi gèng nán tuī dòng wèi shén me",
+      "optionsPy": [
+        "wù tǐ yuè qīng mó cā lì yuè dà",
+        "gōng jīn de xiāng zi méi yǒu mó cā lì",
+        "liǎng gè xiāng zi de dì miàn bù yí yàng",
+        "wù tǐ yuè zhòng mó cā lì yuè dà"
+      ],
+      "ms": "Di atas lantai yang sama, kotak 15 kg lebih sukar ditolak daripada kotak 10 kg. Mengapa?",
+      "en": "On the same floor, a 15 kg box is harder to push than a 10 kg box. Why?",
+      "optionsMs": [
+        "Semakin ringan objek, semakin besar geseran",
+        "Kotak 10 kg tiada geseran",
+        "Lantai bagi kedua-dua kotak berbeza",
+        "Semakin berat objek, semakin besar geseran"
+      ],
+      "optionsEn": [
+        "The lighter the object, the greater the friction",
+        "The 10 kg box has no friction",
+        "The floors are different",
+        "The heavier the object, the greater the friction"
+      ]
+    },
+    {
+      "q": "表显示木块从三种不同表面的斜面滑到底部所需的时间。哪一种表面产生的摩擦力最大？",
+      "options": [
+        "玻璃",
+        "木板",
+        "地毯",
+        "三种表面都一样"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-6-bab-6/S9_Q11.png",
+      "py": "biǎo xiǎn shì mù kuài cóng sān zhǒng bù tóng biǎo miàn de xié miàn huá dào dǐ bù suǒ xū de shí jiān nǎ yì zhǒng biǎo miàn chǎn shēng de mó cā lì zuì dà",
+      "optionsPy": [
+        "bō lí",
+        "mù bǎn",
+        "dì tǎn",
+        "sān zhǒng biǎo miàn dōu yí yàng"
+      ],
+      "ms": "Jadual menunjukkan masa bongkah kayu menggelongsor turun satah condong dengan tiga permukaan berbeza. Permukaan manakah menghasilkan geseran paling besar?",
+      "en": "The table shows the time a block takes to slide down slopes with three surfaces. Which surface gives the most friction?",
+      "optionsMs": [
+        "Kaca",
+        "Papan",
+        "Permaidani",
+        "Ketiga-tiga permukaan sama"
+      ],
+      "optionsEn": [
+        "Glass",
+        "Wooden board",
+        "Carpet",
+        "All three are the same"
+      ]
+    },
+    {
+      "q": "根据表，这项实验可以得出什么结论？",
+      "options": [
+        "表面的种类不影响摩擦力",
+        "表面越光滑，摩擦力越大",
+        "表面越粗糙，摩擦力越大",
+        "木块越重，滑得越快"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-6-bab-6/S9_Q11.png",
+      "py": "gēn jù biǎo zhè xiàng shí yàn kě yǐ dé chū shén me jié lùn",
+      "optionsPy": [
+        "biǎo miàn de zhǒng lèi bù yǐng xiǎng mó cā lì",
+        "biǎo miàn yuè guāng huá mó cā lì yuè dà",
+        "biǎo miàn yuè cū cāo mó cā lì yuè dà",
+        "mù kuài yuè zhòng huá de yuè kuài"
+      ],
+      "ms": "Berdasarkan jadual, apakah kesimpulan eksperimen ini?",
+      "en": "Based on the table, what is the conclusion of this experiment?",
+      "optionsMs": [
+        "Jenis permukaan tidak mempengaruhi geseran",
+        "Semakin licin permukaan, semakin besar geseran",
+        "Semakin kasar permukaan, semakin besar geseran",
+        "Semakin berat bongkah, semakin laju"
+      ],
+      "optionsEn": [
+        "Surface type does not affect friction",
+        "The smoother the surface, the greater the friction",
+        "The rougher the surface, the greater the friction",
+        "The heavier the block, the faster it slides"
+      ]
+    },
+    {
+      "q": "下列哪一种方法可以减少摩擦力？",
+      "options": [
+        "戴上手套",
+        "在表面添加花纹",
+        "使用防滑垫",
+        "使用油或润滑剂"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng fāng fǎ kě yǐ jiǎn shǎo mó cā lì",
+      "optionsPy": [
+        "dài shàng shǒu tào",
+        "zài biǎo miàn tiān jiā huā wén",
+        "shǐ yòng fáng huá diàn",
+        "shǐ yòng yóu huò rùn huá jì"
+      ],
+      "ms": "Antara berikut, cara manakah dapat mengurangkan geseran?",
+      "en": "Which of the following reduces friction?",
+      "optionsMs": [
+        "Memakai sarung tangan",
+        "Menambah bunga pada permukaan",
+        "Menggunakan alas anti gelincir",
+        "Menggunakan minyak atau pelincir"
+      ],
+      "optionsEn": [
+        "Wearing gloves",
+        "Adding treads to a surface",
+        "Using a non-slip mat",
+        "Using oil or lubricant"
+      ]
+    },
+    {
+      "q": "伟宏发现浴室的地面很滑，容易滑倒。他应该怎么做？",
+      "options": [
+        "在地面上倒一些油",
+        "在浴室里铺上防滑垫",
+        "穿鞋底光滑的拖鞋",
+        "在地面上涂一层肥皂"
+      ],
+      "marks": 1,
+      "py": "wěi hóng fā xiàn yù shì de dì miàn hěn huá róng yì huá dǎo tā yīng gāi zěn me zuò",
+      "optionsPy": [
+        "zài dì miàn shàng dào yì xiē yóu",
+        "zài yù shì lǐ pū shàng fáng huá diàn",
+        "chuān xié dǐ guāng huá de tuō xié",
+        "zài dì miàn shàng tú yì céng féi zào"
+      ],
+      "ms": "Weihong mendapati lantai bilik air licin dan mudah tergelincir. Apakah yang patut dia lakukan?",
+      "en": "Weihong finds the bathroom floor slippery. What should he do?",
+      "optionsMs": [
+        "Menuang minyak di lantai",
+        "Meletakkan alas anti gelincir di bilik air",
+        "Memakai selipar bertapak licin",
+        "Menyapu sabun di lantai"
+      ],
+      "optionsEn": [
+        "Pour oil on the floor",
+        "Put a non-slip mat in the bathroom",
+        "Wear slippers with smooth soles",
+        "Spread soap on the floor"
+      ]
+    },
+    {
+      "q": "下列哪一项是摩擦力带来的坏处？",
+      "options": [
+        "摩擦双手会感到温暖",
+        "刹车能使脚车停下来",
+        "指纹使我们能握牢物体",
+        "鞋底和轮胎的花纹会磨损"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng shì mó cā lì dài lái de huài chǔ",
+      "optionsPy": [
+        "mó cā shuāng shǒu huì gǎn dào wēn nuǎn",
+        "shā chē néng shǐ jiǎo chē tíng xià lái",
+        "zhǐ wén shǐ wǒ men néng wò láo wù tǐ",
+        "xié dǐ hé lún tāi de huā wén huì mó sǔn"
+      ],
+      "ms": "Antara berikut, yang manakah keburukan daya geseran?",
+      "en": "Which of the following is a drawback of friction?",
+      "optionsMs": [
+        "Menggosok tangan terasa panas",
+        "Brek dapat memberhentikan basikal",
+        "Cap jari membolehkan kita memegang objek dengan kuat",
+        "Bunga tapak kasut dan tayar menjadi haus"
+      ],
+      "optionsEn": [
+        "Rubbing hands warms them",
+        "Brakes can stop a bicycle",
+        "Fingerprints help us grip things",
+        "Shoe soles and tyre treads wear out"
+      ]
+    },
+    {
+      "q": "用手把纸揉成纸团，这个动作涉及了力的哪一种效应？",
+      "options": [
+        "改变物体移动的速度",
+        "让物体停止移动",
+        "改变物体移动的方向",
+        "改变物体的形状"
+      ],
+      "marks": 1,
+      "py": "yòng shǒu bǎ zhǐ róu chéng zhǐ tuán zhè gè dòng zuò shè jí le lì de nǎ yì zhǒng xiào yìng",
+      "optionsPy": [
+        "gǎi biàn wù tǐ yí dòng de sù dù",
+        "ràng wù tǐ tíng zhǐ yí dòng",
+        "gǎi biàn wù tǐ yí dòng de fāng xiàng",
+        "gǎi biàn wù tǐ de xíng zhuàng"
+      ],
+      "ms": "Meronyok kertas menjadi bebola melibatkan kesan daya yang mana?",
+      "en": "Crumpling paper into a ball shows which effect of force?",
+      "optionsMs": [
+        "Mengubah laju objek",
+        "Memberhentikan objek",
+        "Mengubah arah objek",
+        "Mengubah bentuk objek"
+      ],
+      "optionsEn": [
+        "Changing an object's speed",
+        "Stopping an object",
+        "Changing an object's direction",
+        "Changing an object's shape"
+      ]
+    },
+    {
+      "q": "装有冷饮的玻璃杯有时会在桌面上自己滑动。最可能的原因是什么？",
+      "options": [
+        "杯底的水珠减少了杯子与桌面的摩擦力",
+        "桌面变得比以前粗糙，摩擦力增加",
+        "冷饮使杯子产生了很多热能",
+        "杯子变重了，所以摩擦力增加了"
+      ],
+      "marks": 1,
+      "py": "zhuāng yǒu lěng yǐn de bō lí bēi yǒu shí huì zài zhuō miàn shàng zì jǐ huá dòng zuì kě néng de yuán yīn shì shén me",
+      "optionsPy": [
+        "bēi dǐ de shuǐ zhū jiǎn shǎo le bēi zi yǔ zhuō miàn de mó cā lì",
+        "zhuō miàn biàn de bǐ yǐ qián cū cāo mó cā lì zēng jiā",
+        "lěng yǐn shǐ bēi zi chǎn shēng le hěn duō rè néng",
+        "bēi zi biàn zhòng le suǒ yǐ mó cā lì zēng jiā le"
+      ],
+      "ms": "Gelas berisi minuman sejuk kadang-kadang menggelongsor sendiri di atas meja. Apakah sebab yang paling mungkin?",
+      "en": "A glass of cold drink sometimes slides by itself on a table. What is the most likely reason?",
+      "optionsMs": [
+        "Titisan air di bawah gelas mengurangkan geseran antara gelas dan meja",
+        "Permukaan meja menjadi lebih kasar",
+        "Minuman sejuk menghasilkan banyak haba",
+        "Gelas menjadi berat dan geseran bertambah"
+      ],
+      "optionsEn": [
+        "Water drops under the glass reduce the friction with the table",
+        "The table became rougher",
+        "The cold drink produced a lot of heat",
+        "The glass became heavier so friction increased"
+      ]
+    },
+    {
+      "q": "体操运动员在比赛前会在手上涂碳酸镁粉。为什么？",
+      "options": [
+        "增加摩擦力，使手能握牢器械",
+        "减少摩擦力，使手容易滑动",
+        "使手变得比较重",
+        "使手产生更多热能"
+      ],
+      "marks": 1,
+      "py": "tǐ cāo yùn dòng yuán zài bǐ sài qián huì zài shǒu shàng tú tàn suān měi fěn wèi shén me",
+      "optionsPy": [
+        "zēng jiā mó cā lì shǐ shǒu néng wò láo qì xiè",
+        "jiǎn shǎo mó cā lì shǐ shǒu róng yì huá dòng",
+        "shǐ shǒu biàn de bǐ jiào zhòng",
+        "shǐ shǒu chǎn shēng gèng duō rè néng"
+      ],
+      "ms": "Ahli gimnastik menyapu serbuk magnesium karbonat pada tangan sebelum bertanding. Mengapa?",
+      "en": "Gymnasts put magnesium carbonate powder on their hands before competing. Why?",
+      "optionsMs": [
+        "Menambah geseran supaya tangan dapat memegang alat dengan kuat",
+        "Mengurangkan geseran supaya tangan mudah menggelongsor",
+        "Menjadikan tangan lebih berat",
+        "Menghasilkan lebih banyak haba pada tangan"
+      ],
+      "optionsEn": [
+        "To increase friction so they can grip the apparatus",
+        "To reduce friction so their hands slide easily",
+        "To make their hands heavier",
+        "To make their hands produce more heat"
+      ]
+    },
+    {
+      "q": "在草地上滚球比在水泥地上滚球更费力。为什么？",
+      "options": [
+        "草地比较粗糙，摩擦力较大",
+        "草地上完全没有摩擦力",
+        "草地比较光滑，摩擦力较小",
+        "球在草地上会变重"
+      ],
+      "marks": 1,
+      "py": "zài cǎo dì shàng gǔn qiú bǐ zài shuǐ ní dì shàng gǔn qiú gèng fèi lì wèi shén me",
+      "optionsPy": [
+        "cǎo dì bǐ jiào cū cāo mó cā lì jiào dà",
+        "cǎo dì shàng wán quán méi yǒu mó cā lì",
+        "cǎo dì bǐ jiào guāng huá mó cā lì jiào xiǎo",
+        "qiú zài cǎo dì shàng huì biàn zhòng"
+      ],
+      "ms": "Menggolekkan bola di atas rumput lebih memenatkan daripada di atas lantai simen. Mengapa?",
+      "en": "Rolling a ball on grass is harder than on cement. Why?",
+      "optionsMs": [
+        "Rumput lebih kasar, jadi geseran lebih besar",
+        "Tiada geseran langsung di atas rumput",
+        "Rumput lebih licin, jadi geseran lebih kecil",
+        "Bola menjadi lebih berat di atas rumput"
+      ],
+      "optionsEn": [
+        "Grass is rougher, so friction is greater",
+        "There is no friction on grass",
+        "Grass is smoother, so friction is smaller",
+        "The ball becomes heavier on grass"
+      ]
+    },
+    {
+      "q": "汽车的轮胎上有很深的花纹。这有什么作用？",
+      "options": [
+        "减少摩擦力，使汽车跑得更快",
+        "使轮胎看起来更加美观",
+        "增加轮胎与路面的摩擦力，不易打滑",
+        "使轮胎永远都不会磨损"
+      ],
+      "marks": 1,
+      "py": "qì chē de lún tāi shàng yǒu hěn shēn de huā wén zhè yǒu shén me zuò yòng",
+      "optionsPy": [
+        "jiǎn shǎo mó cā lì shǐ qì chē pǎo de gèng kuài",
+        "shǐ lún tāi kàn qǐ lái gèng jiā měi guān",
+        "zēng jiā lún tāi yǔ lù miàn de mó cā lì bú yì dǎ huá",
+        "shǐ lún tāi yǒng yuǎn dōu bú huì mó sǔn"
+      ],
+      "ms": "Tayar kereta mempunyai bunga yang dalam. Apakah fungsinya?",
+      "en": "Car tyres have deep treads. What are they for?",
+      "optionsMs": [
+        "Mengurangkan geseran supaya kereta lebih laju",
+        "Menjadikan tayar lebih cantik",
+        "Menambah geseran antara tayar dan jalan supaya tidak mudah tergelincir",
+        "Supaya tayar tidak akan haus"
+      ],
+      "optionsEn": [
+        "They reduce friction so the car goes faster",
+        "They make the tyres look nicer",
+        "They increase grip on the road so the car does not skid",
+        "They stop the tyres from ever wearing out"
+      ]
+    }
+  ],
+  "pinyin": true
+}

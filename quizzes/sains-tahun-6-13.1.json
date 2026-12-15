@@ -1,0 +1,629 @@
+{
+  "id": "sains-tahun-6-13.1",
+  "title": "Sains Tahun 6 (13.1)",
+  "createdAt": "2026-12-15T07:56:26.000Z",
+  "questions": [
+    {
+      "q": "工艺是什么？",
+      "options": [
+        "只在工厂里使用的机器",
+        "人类用手做的所有东西",
+        "自然界里的天然现象",
+        "应用科学知识克服能力的极限"
+      ],
+      "marks": 1,
+      "py": "gōng yì shì shén me",
+      "optionsPy": [
+        "zhǐ zài gōng chǎng lǐ shǐ yòng de jī qì",
+        "rén lèi yòng shǒu zuò de suǒ yǒu dōng xi",
+        "zì rán jiè lǐ de tiān rán xiàn xiàng",
+        "yìng yòng kē xué zhī shi kè fú néng lì de jí xiàn"
+      ],
+      "ms": "Apakah teknologi?",
+      "en": "What is technology?",
+      "optionsMs": [
+        "Mesin yang digunakan di kilang sahaja",
+        "Semua barang yang dibuat dengan tangan",
+        "Fenomena semula jadi",
+        "Mengaplikasikan pengetahuan sains untuk mengatasi had keupayaan manusia"
+      ],
+      "optionsEn": [
+        "Machines used only in factories",
+        "Everything made by hand",
+        "Natural events",
+        "Using science to overcome human limits"
+      ]
+    },
+    {
+      "q": "高速铁路帮助人类克服哪方面的极限？",
+      "options": [
+        "听力",
+        "脑力",
+        "体力",
+        "嗅觉"
+      ],
+      "marks": 1,
+      "py": "gāo sù tiě lù bāng zhù rén lèi kè fú nǎ fāng miàn de jí xiàn",
+      "optionsPy": [
+        "tīng lì",
+        "nǎo lì",
+        "tǐ lì",
+        "xiù jué"
+      ],
+      "ms": "Kereta api laju membantu manusia mengatasi had apa?",
+      "en": "High-speed rail helps people overcome which limit?",
+      "optionsMs": [
+        "Pendengaran",
+        "Mental",
+        "Fizikal",
+        "Bau"
+      ],
+      "optionsEn": [
+        "Hearing",
+        "Mental",
+        "Physical",
+        "Smell"
+      ]
+    },
+    {
+      "q": "平板电脑帮助人类克服哪方面的极限？",
+      "options": [
+        "嗅觉",
+        "脑力",
+        "味觉",
+        "体力"
+      ],
+      "marks": 1,
+      "py": "píng bǎn diàn nǎo bāng zhù rén lèi kè fú nǎ fāng miàn de jí xiàn",
+      "optionsPy": [
+        "xiù jué",
+        "nǎo lì",
+        "wèi jué",
+        "tǐ lì"
+      ],
+      "ms": "Komputer tablet membantu manusia mengatasi had apa?",
+      "en": "A tablet computer helps people overcome which limit?",
+      "optionsMs": [
+        "Bau",
+        "Mental",
+        "Rasa",
+        "Fizikal"
+      ],
+      "optionsEn": [
+        "Smell",
+        "Mental",
+        "Taste",
+        "Physical"
+      ]
+    },
+    {
+      "q": "人类无法用肉眼看到微生物。哪一种工艺产品能帮助人类？",
+      "options": [
+        "显微镜",
+        "计算器",
+        "望远镜",
+        "扬声器"
+      ],
+      "marks": 1,
+      "py": "rén lèi wú fǎ yòng ròu yǎn kàn dào wēi shēng wù nǎ yì zhǒng gōng yì chǎn pǐn néng bāng zhù rén lèi",
+      "optionsPy": [
+        "xiǎn wēi jìng",
+        "jì suàn qì",
+        "wàng yuǎn jìng",
+        "yáng shēng qì"
+      ],
+      "ms": "Manusia tidak dapat melihat mikroorganisma dengan mata kasar. Produk teknologi manakah membantu?",
+      "en": "We cannot see microorganisms with our eyes. Which product helps?",
+      "optionsMs": [
+        "Mikroskop",
+        "Kalkulator",
+        "Teleskop",
+        "Pembesar suara"
+      ],
+      "optionsEn": [
+        "Microscope",
+        "Calculator",
+        "Telescope",
+        "Loudspeaker"
+      ]
+    },
+    {
+      "q": "下列哪一项是通信工艺的发展？",
+      "options": [
+        "网课",
+        "智能化农机",
+        "疫苗",
+        "混合动力汽车"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng shì tōng xìn gōng yì de fā zhǎn",
+      "optionsPy": [
+        "wǎng kè",
+        "zhì néng huà nóng jī",
+        "yì miáo",
+        "hùn hé dòng lì qì chē"
+      ],
+      "ms": "Antara berikut, yang manakah perkembangan teknologi komunikasi?",
+      "en": "Which of the following is a development in communication technology?",
+      "optionsMs": [
+        "Kelas dalam talian",
+        "Jentera pertanian pintar",
+        "Vaksin",
+        "Kereta hibrid"
+      ],
+      "optionsEn": [
+        "Online classes",
+        "Smart farm machines",
+        "Vaccines",
+        "Hybrid cars"
+      ]
+    },
+    {
+      "q": "下列哪一项是医药工艺的发展？",
+      "options": [
+        "机器人手术",
+        "货船",
+        "网上银行",
+        "高速列车"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng shì yī yào gōng yì de fā zhǎn",
+      "optionsPy": [
+        "jī qì rén shǒu shù",
+        "huò chuán",
+        "wǎng shàng yín háng",
+        "gāo sù liè chē"
+      ],
+      "ms": "Antara berikut, yang manakah perkembangan teknologi perubatan?",
+      "en": "Which of the following is a development in medical technology?",
+      "optionsMs": [
+        "Pembedahan robot",
+        "Kapal kargo",
+        "Perbankan dalam talian",
+        "Kereta api laju"
+      ],
+      "optionsEn": [
+        "Robotic surgery",
+        "Cargo ships",
+        "Online banking",
+        "High-speed trains"
+      ]
+    },
+    {
+      "q": "下列哪一项是农业工艺的发展？",
+      "options": [
+        "内窥镜",
+        "网上购物",
+        "智能化农机",
+        "潜水艇"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng shì nóng yè gōng yì de fā zhǎn",
+      "optionsPy": [
+        "nèi kuī jìng",
+        "wǎng shàng gòu wù",
+        "zhì néng huà nóng jī",
+        "qián shuǐ tǐng"
+      ],
+      "ms": "Antara berikut, yang manakah perkembangan teknologi pertanian?",
+      "en": "Which of the following is a development in farming technology?",
+      "optionsMs": [
+        "Endoskop",
+        "Membeli-belah dalam talian",
+        "Jentera pertanian pintar",
+        "Kapal selam"
+      ],
+      "optionsEn": [
+        "Endoscope",
+        "Online shopping",
+        "Smart farm machines",
+        "Submarine"
+      ]
+    },
+    {
+      "q": "下列哪一种是航空交通工具？",
+      "options": [
+        "轻快铁",
+        "潜水艇",
+        "载客无人机",
+        "货船"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng shì háng kōng jiāo tōng gōng jù",
+      "optionsPy": [
+        "qīng kuài tiě",
+        "qián shuǐ tǐng",
+        "zài kè wú rén jī",
+        "huò chuán"
+      ],
+      "ms": "Antara berikut, yang manakah pengangkutan udara?",
+      "en": "Which of the following is air transport?",
+      "optionsMs": [
+        "LRT",
+        "Kapal selam",
+        "Dron penumpang",
+        "Kapal kargo"
+      ],
+      "optionsEn": [
+        "Light rail",
+        "Submarine",
+        "Passenger drone",
+        "Cargo ship"
+      ]
+    },
+    {
+      "q": "表显示一些工艺产品和它们所属的领域。P 和 Q 分别是什么领域？",
+      "options": [
+        "P：通信，Q：医药",
+        "P：交通，Q：建筑",
+        "P：医药，Q：通信",
+        "P：建筑，Q：农业"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-6-bab-13/S18_Q9.png",
+      "py": "biǎo xiǎn shì yì xiē gōng yì chǎn pǐn hé tā men suǒ shǔ de lǐng yù hé fēn bié shì shén me lǐng yù",
+      "optionsPy": [
+        "tōng xìn yī yào",
+        "jiāo tōng jiàn zhù",
+        "yī yào tōng xìn",
+        "jiàn zhù nóng yè"
+      ],
+      "ms": "Jadual menunjukkan beberapa produk teknologi dan bidangnya. Apakah bidang P dan Q?",
+      "en": "The table shows some technology products and their fields. What are fields P and Q?",
+      "optionsMs": [
+        "P: Komunikasi, Q: Perubatan",
+        "P: Pengangkutan, Q: Pembinaan",
+        "P: Perubatan, Q: Komunikasi",
+        "P: Pembinaan, Q: Pertanian"
+      ],
+      "optionsEn": [
+        "P: Communication, Q: Medicine",
+        "P: Transport, Q: Construction",
+        "P: Medicine, Q: Communication",
+        "P: Construction, Q: Farming"
+      ]
+    },
+    {
+      "q": "混合动力汽车和电动汽车有什么好处？",
+      "options": [
+        "节约石油，减少空气污染",
+        "增加空气污染",
+        "使交通更加阻塞",
+        "需要消耗更多石油"
+      ],
+      "marks": 1,
+      "py": "hùn hé dòng lì qì chē hé diàn dòng qì chē yǒu shén me hǎo chù",
+      "optionsPy": [
+        "jié yuē shí yóu jiǎn shǎo kōng qì wū rǎn",
+        "zēng jiā kōng qì wū rǎn",
+        "shǐ jiāo tōng gèng jiā zǔ sè",
+        "xū yào xiāo hào gèng duō shí yóu"
+      ],
+      "ms": "Apakah kebaikan kereta hibrid dan kereta elektrik?",
+      "en": "What is good about hybrid and electric cars?",
+      "optionsMs": [
+        "Menjimatkan petroleum dan mengurangkan pencemaran udara",
+        "Menambah pencemaran udara",
+        "Menyebabkan jalan lebih sesak",
+        "Menggunakan lebih banyak petroleum"
+      ],
+      "optionsEn": [
+        "They save oil and reduce air pollution",
+        "They increase air pollution",
+        "They cause more traffic jams",
+        "They use more oil"
+      ]
+    },
+    {
+      "q": "下列哪一项是工艺带来的负面影响？",
+      "options": [
+        "人们的寿命延长了很多",
+        "通信变得更快捷和便利",
+        "交通工具增多，造成交通阻塞",
+        "农作物的产量大大增加"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng shì gōng yì dài lái de fù miàn yǐng xiǎng",
+      "optionsPy": [
+        "rén men de shòu mìng yán cháng le hěn duō",
+        "tōng xìn biàn de gèng kuài jié hé biàn lì",
+        "jiāo tōng gōng jù zēng duō zào chéng jiāo tōng zǔ sè",
+        "nóng zuò wù de chǎn liàng dà dà zēng jiā"
+      ],
+      "ms": "Antara berikut, yang manakah kesan negatif teknologi?",
+      "en": "Which of the following is a negative effect of technology?",
+      "optionsMs": [
+        "Jangka hayat manusia bertambah",
+        "Komunikasi lebih cepat dan mudah",
+        "Kenderaan bertambah dan menyebabkan kesesakan",
+        "Hasil tanaman bertambah banyak"
+      ],
+      "optionsEn": [
+        "People live much longer",
+        "Communication is faster and easier",
+        "More vehicles cause traffic jams",
+        "Crop yields increase a lot"
+      ]
+    },
+    {
+      "q": "农业中过度施肥会带来什么后果？",
+      "options": [
+        "附近的空气变得更清新",
+        "过量的肥料流进河流，污染水源",
+        "农作物的产量永远增加",
+        "河里的鱼会越来越多"
+      ],
+      "marks": 1,
+      "py": "nóng yè zhōng guò dù shī féi huì dài lái shén me hòu guǒ",
+      "optionsPy": [
+        "fù jìn de kōng qì biàn de gèng qīng xīn",
+        "guò liàng de féi liào liú jìn hé liú wū rǎn shuǐ yuán",
+        "nóng zuò wù de chǎn liàng yǒng yuǎn zēng jiā",
+        "hé lǐ de yú huì yuè lái yuè duō"
+      ],
+      "ms": "Apakah akibat penggunaan baja berlebihan dalam pertanian?",
+      "en": "What happens when too much fertiliser is used on farms?",
+      "optionsMs": [
+        "Udara menjadi lebih segar",
+        "Baja berlebihan mengalir ke sungai dan mencemarkan air",
+        "Hasil tanaman bertambah selama-lamanya",
+        "Ikan di sungai semakin banyak"
+      ],
+      "optionsEn": [
+        "The air gets fresher",
+        "Extra fertiliser flows into rivers and pollutes them",
+        "Crop yields rise forever",
+        "There are more fish in rivers"
+      ]
+    },
+    {
+      "q": "马来西亚钻石大厦是一栋绿色建筑。绿色建筑的特点是什么？",
+      "options": [
+        "建在森林的正中间",
+        "外墙全部涂上绿色的油漆",
+        "只用绿色的玻璃来建造",
+        "消耗最少资源和能源，减少废物"
+      ],
+      "marks": 1,
+      "py": "mǎ lái xī yà zuàn shí dà shà shì yí dòng lǜ sè jiàn zhù lǜ sè jiàn zhù de tè diǎn shì shén me",
+      "optionsPy": [
+        "jiàn zài sēn lín de zhèng zhōng jiān",
+        "wài qiáng quán bù tú shàng lǜ sè de yóu qī",
+        "zhǐ yòng lǜ sè de bō lí lái jiàn zào",
+        "xiāo hào zuì shǎo zī yuán hé néng yuán jiǎn shǎo fèi wù"
+      ],
+      "ms": "Bangunan Diamond ialah bangunan hijau. Apakah ciri bangunan hijau?",
+      "en": "The Diamond Building is a green building. What is a green building?",
+      "optionsMs": [
+        "Dibina di tengah hutan",
+        "Dinding luarnya dicat hijau",
+        "Dibina dengan kaca hijau sahaja",
+        "Menggunakan sumber dan tenaga paling sedikit serta mengurangkan sisa"
+      ],
+      "optionsEn": [
+        "It is built in a forest",
+        "Its walls are painted green",
+        "It is made only of green glass",
+        "It uses the least resources and energy and cuts waste"
+      ]
+    },
+    {
+      "q": "工业 4.0 的特点是什么？",
+      "options": [
+        "运用电脑来自动化生产",
+        "开始用机器代替手工劳动",
+        "采用电力来大规模生产",
+        "把机器、产品、人员和系统相连"
+      ],
+      "marks": 1,
+      "py": "gōng yè de tè diǎn shì shén me",
+      "optionsPy": [
+        "yùn yòng diàn nǎo lái zì dòng huà shēng chǎn",
+        "kāi shǐ yòng jī qì dài tì shǒu gōng láo dòng",
+        "cǎi yòng diàn lì lái dà guī mó shēng chǎn",
+        "bǎ jī qì chǎn pǐn rén yuán hé xì tǒng xiāng lián"
+      ],
+      "ms": "Apakah ciri Industri 4.0?",
+      "en": "What is special about Industry 4.0?",
+      "optionsMs": [
+        "Pengeluaran automatik dengan komputer",
+        "Mula menggantikan tenaga tangan dengan mesin",
+        "Pengeluaran besar-besaran menggunakan elektrik",
+        "Kilang pintar menghubungkan mesin, produk, manusia dan sistem"
+      ],
+      "optionsEn": [
+        "Automation using computers",
+        "Machines start replacing hand labour",
+        "Mass production using electricity",
+        "Smart factories link machines, products, people and systems"
+      ]
+    },
+    {
+      "q": "为什么人们研发电动汽车和太阳能汽车？",
+      "options": [
+        "让汽车跑得比以前更慢",
+        "应对石油短缺，减少空气污染",
+        "增加石油的使用量",
+        "让汽车发出更大的声音"
+      ],
+      "marks": 1,
+      "py": "wèi shén me rén men yán fā diàn dòng qì chē hé tài yáng néng qì chē",
+      "optionsPy": [
+        "ràng qì chē pǎo de bǐ yǐ qián gèng màn",
+        "yìng duì shí yóu duǎn quē jiǎn shǎo kōng qì wū rǎn",
+        "zēng jiā shí yóu de shǐ yòng liàng",
+        "ràng qì chē fā chū gèng dà de shēng yīn"
+      ],
+      "ms": "Mengapakah kereta elektrik dan kereta solar dikaji dan dibangunkan?",
+      "en": "Why are electric and solar cars being developed?",
+      "optionsMs": [
+        "Supaya kereta bergerak lebih perlahan",
+        "Menghadapi kekurangan petroleum dan mengurangkan pencemaran udara",
+        "Menambah penggunaan petroleum",
+        "Supaya kereta lebih bising"
+      ],
+      "optionsEn": [
+        "To make cars slower",
+        "To deal with oil shortages and cut air pollution",
+        "To use more oil",
+        "To make cars louder"
+      ]
+    },
+    {
+      "q": "无需泥土的水耕法和垂直农耕有什么好处？",
+      "options": [
+        "需要砍伐更多森林",
+        "需要比以前更多宽阔的土地",
+        "使农作物无法生长",
+        "不需要宽阔的土地，减少破坏"
+      ],
+      "marks": 1,
+      "py": "wú xū ní tǔ de shuǐ gēng fǎ hé chuí zhí nóng gēng yǒu shén me hǎo chù",
+      "optionsPy": [
+        "xū yào kǎn fá gèng duō sēn lín",
+        "xū yào bǐ yǐ qián gèng duō kuān kuò de tǔ dì",
+        "shǐ nóng zuò wù wú fǎ shēng zhǎng",
+        "bù xū yào kuān kuò de tǔ dì jiǎn shǎo pò huài"
+      ],
+      "ms": "Apakah kebaikan hidroponik tanpa tanah dan pertanian menegak?",
+      "en": "What is good about soil-free hydroponics and vertical farming?",
+      "optionsMs": [
+        "Perlu menebang lebih banyak hutan",
+        "Memerlukan lebih banyak tanah luas",
+        "Tanaman tidak dapat tumbuh",
+        "Tidak memerlukan tanah yang luas dan kurang memusnahkan habitat"
+      ],
+      "optionsEn": [
+        "They need more forests cut down",
+        "They need more land",
+        "Crops cannot grow",
+        "They need little land and harm fewer habitats"
+      ]
+    },
+    {
+      "q": "手机使通信变得快捷，但使用不当会带来负面影响。身为学生，下列哪一项做法最恰当？",
+      "options": [
+        "把个人资料发给陌生人",
+        "完成功课后才使用，并控制时间",
+        "上课时偷偷使用手机",
+        "整天玩手机游戏"
+      ],
+      "marks": 1,
+      "py": "shǒu jī shǐ tōng xìn biàn de kuài jié dàn shǐ yòng bú dàng huì dài lái fù miàn yǐng xiǎng shēn wèi xué shēng xià liè nǎ yí xiàng zuò fǎ zuì qià dàng",
+      "optionsPy": [
+        "bǎ gè rén zī liào fā gěi mò shēng rén",
+        "wán chéng gōng kè hòu cái shǐ yòng bìng kòng zhì shí jiān",
+        "shàng kè shí tōu tōu shǐ yòng shǒu jī",
+        "zhěng tiān wán shǒu jī yóu xì"
+      ],
+      "ms": "Telefon bimbit memudahkan komunikasi tetapi boleh membawa kesan buruk. Sebagai murid, tindakan manakah paling sesuai?",
+      "en": "Phones make communication fast but can cause harm. As a pupil, which is the best practice?",
+      "optionsMs": [
+        "Menghantar maklumat peribadi kepada orang asing",
+        "Guna selepas siap kerja rumah dan hadkan masa",
+        "Menggunakan telefon secara senyap dalam kelas",
+        "Bermain permainan telefon sepanjang hari"
+      ],
+      "optionsEn": [
+        "Send personal details to strangers",
+        "Use it after homework and limit the time",
+        "Use the phone secretly in class",
+        "Play phone games all day"
+      ]
+    },
+    {
+      "q": "建造高楼大厦时，为了确保人类持续优质的生活，须要考量什么？",
+      "options": [
+        "完全不需要考虑安全",
+        "减少开发森林，保护栖息地",
+        "尽量使用最多的能源",
+        "尽量砍伐更多的森林来建楼"
+      ],
+      "marks": 1,
+      "py": "jiàn zào gāo lóu dà shà shí wèi le què bǎo rén lèi chí xù yōu zhì de shēng huó xū yào kǎo liáng shén me",
+      "optionsPy": [
+        "wán quán bù xū yào kǎo lǜ ān quán",
+        "jiǎn shǎo kāi fā sēn lín bǎo hù qī xī dì",
+        "jǐn liàng shǐ yòng zuì duō de néng yuán",
+        "jǐn liàng kǎn fá gèng duō de sēn lín lái jiàn lóu"
+      ],
+      "ms": "Apakah yang perlu dipertimbangkan semasa membina bangunan tinggi supaya kehidupan berkualiti dapat dikekalkan?",
+      "en": "When building skyscrapers, what must be considered for a lasting good life?",
+      "optionsMs": [
+        "Tidak perlu memikirkan keselamatan",
+        "Kurangkan pembukaan hutan dan lindungi habitat",
+        "Menggunakan tenaga sebanyak mungkin",
+        "Menebang sebanyak mungkin hutan"
+      ],
+      "optionsEn": [
+        "Ignore safety completely",
+        "Clear less forest and protect habitats",
+        "Use as much energy as possible",
+        "Cut down as much forest as possible"
+      ]
+    },
+    {
+      "q": "未来，人类可能把经过处理的塑料碎片制成砖块。这有什么好处？",
+      "options": [
+        "减少废物，节省资源",
+        "增加环境污染",
+        "使砖块很容易破裂",
+        "增加更多废物"
+      ],
+      "marks": 1,
+      "py": "wèi lái rén lèi kě néng bǎ jīng guò chǔ lǐ de sù liào suì piàn zhì chéng zhuān kuài zhè yǒu shén me hǎo chù",
+      "optionsPy": [
+        "jiǎn shǎo fèi wù jié shěng zī yuán",
+        "zēng jiā huán jìng wū rǎn",
+        "shǐ zhuān kuài hěn róng yì pò liè",
+        "zēng jiā gèng duō fèi wù"
+      ],
+      "ms": "Pada masa depan, cebisan plastik yang diproses mungkin dijadikan bata. Apakah kebaikannya?",
+      "en": "In future, processed plastic bits may be made into bricks. What is the benefit?",
+      "optionsMs": [
+        "Mengurangkan sisa dan menjimatkan sumber",
+        "Menambah pencemaran",
+        "Bata menjadi mudah pecah",
+        "Menambah lebih banyak sisa"
+      ],
+      "optionsEn": [
+        "It reduces waste and saves resources",
+        "It increases pollution",
+        "It makes bricks break easily",
+        "It creates more waste"
+      ]
+    },
+    {
+      "q": "为什么我们应该明智地应用工艺？",
+      "options": [
+        "让人们不需要再学习",
+        "让工艺产品的价钱更贵",
+        "让工厂可以生产更多废气",
+        "避免地球被污染，确保生物不灭绝"
+      ],
+      "marks": 1,
+      "py": "wèi shén me wǒ men yīng gāi míng zhì dì yìng yòng gōng yì",
+      "optionsPy": [
+        "ràng rén men bù xū yào zài xué xí",
+        "ràng gōng yì chǎn pǐn de jià qián gèng guì",
+        "ràng gōng chǎng kě yǐ shēng chǎn gèng duō fèi qì",
+        "bì miǎn dì qiú bèi wū rǎn què bǎo shēng wù bú miè jué"
+      ],
+      "ms": "Mengapakah kita perlu menggunakan teknologi dengan bijak?",
+      "en": "Why should we use technology wisely?",
+      "optionsMs": [
+        "Supaya manusia tidak perlu belajar",
+        "Supaya produk teknologi lebih mahal",
+        "Supaya kilang menghasilkan lebih banyak gas buangan",
+        "Mengelakkan Bumi tercemar teruk dan memastikan hidupan tidak pupus"
+      ],
+      "optionsEn": [
+        "So people no longer need to learn",
+        "To make products more expensive",
+        "So factories can make more fumes",
+        "To stop serious pollution and keep living things from dying out"
+      ]
+    }
+  ],
+  "pinyin": true
+}

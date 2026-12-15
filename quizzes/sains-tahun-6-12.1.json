@@ -1,0 +1,630 @@
+{
+  "id": "sains-tahun-6-12.1",
+  "title": "Sains Tahun 6 (12.1)",
+  "createdAt": "2026-12-15T07:56:25.000Z",
+  "questions": [
+    {
+      "q": "稳度是指什么？",
+      "options": [
+        "物体所含的物质有多少",
+        "物体处于平衡状态的稳定程度",
+        "物体在移动时的快慢程度",
+        "物体承受外力作用的能力"
+      ],
+      "marks": 1,
+      "py": "wěn dù shì zhǐ shén me",
+      "optionsPy": [
+        "wù tǐ suǒ hán de wù zhì yǒu duō shao",
+        "wù tǐ chǔ yú píng héng zhuàng tài de wěn dìng chéng dù",
+        "wù tǐ zài yí dòng shí de kuài màn chéng dù",
+        "wù tǐ chéng shòu wài lì zuò yòng de néng lì"
+      ],
+      "ms": "Apakah kestabilan?",
+      "en": "What is stability?",
+      "optionsMs": [
+        "Jumlah jirim dalam objek",
+        "Tahap kestabilan objek dalam keadaan seimbang",
+        "Kelajuan objek bergerak",
+        "Keupayaan objek menahan daya luar"
+      ],
+      "optionsEn": [
+        "How much matter an object has",
+        "How steady an object is when balanced",
+        "How fast an object moves",
+        "An object's ability to withstand force"
+      ]
+    },
+    {
+      "q": "强度是指什么？",
+      "options": [
+        "物体表面所涂上的颜色",
+        "物体承受外力作用的能力",
+        "物体从底部到顶部的高度",
+        "物体处于平衡状态的稳定程度"
+      ],
+      "marks": 1,
+      "py": "qiáng dù shì zhǐ shén me",
+      "optionsPy": [
+        "wù tǐ biǎo miàn suǒ tú shàng de yán sè",
+        "wù tǐ chéng shòu wài lì zuò yòng de néng lì",
+        "wù tǐ cóng dǐ bù dào dǐng bù de gāo dù",
+        "wù tǐ chǔ yú píng héng zhuàng tài de wěn dìng chéng dù"
+      ],
+      "ms": "Apakah kekuatan?",
+      "en": "What is strength?",
+      "optionsMs": [
+        "Warna permukaan objek",
+        "Keupayaan objek menahan daya luar",
+        "Ketinggian objek",
+        "Tahap kestabilan objek dalam keadaan seimbang"
+      ],
+      "optionsEn": [
+        "An object's colour",
+        "An object's ability to withstand force",
+        "An object's height",
+        "How steady an object is when balanced"
+      ]
+    },
+    {
+      "q": "当高度相同时，底部面积越大的物体，稳度会怎样？",
+      "options": [
+        "不会改变",
+        "无法确定",
+        "越低",
+        "越高"
+      ],
+      "marks": 1,
+      "py": "dāng gāo dù xiāng tóng shí dǐ bù miàn jī yuè dà de wù tǐ wěn dù huì zěn yàng",
+      "optionsPy": [
+        "bú huì gǎi biàn",
+        "wú fǎ què dìng",
+        "yuè dī",
+        "yuè gāo"
+      ],
+      "ms": "Jika ketinggian sama, bagaimanakah kestabilan objek yang luas tapaknya lebih besar?",
+      "en": "At the same height, how stable is an object with a larger base?",
+      "optionsMs": [
+        "Tidak berubah",
+        "Tidak dapat ditentukan",
+        "Semakin rendah",
+        "Semakin tinggi"
+      ],
+      "optionsEn": [
+        "No change",
+        "Cannot be known",
+        "Less stable",
+        "More stable"
+      ]
+    },
+    {
+      "q": "当底部面积相同时，物体越矮，稳度会怎样？",
+      "options": [
+        "变成零",
+        "不会改变",
+        "越低",
+        "越高"
+      ],
+      "marks": 1,
+      "py": "dāng dǐ bù miàn jī xiāng tóng shí wù tǐ yuè ǎi wěn dù huì zěn yàng",
+      "optionsPy": [
+        "biàn chéng líng",
+        "bú huì gǎi biàn",
+        "yuè dī",
+        "yuè gāo"
+      ],
+      "ms": "Jika luas tapak sama, bagaimanakah kestabilan objek yang lebih rendah?",
+      "en": "With the same base area, how stable is a shorter object?",
+      "optionsMs": [
+        "Menjadi sifar",
+        "Tidak berubah",
+        "Semakin rendah",
+        "Semakin tinggi"
+      ],
+      "optionsEn": [
+        "Zero",
+        "No change",
+        "Less stable",
+        "More stable"
+      ]
+    },
+    {
+      "q": "下列哪一种物体的形状强度最大？",
+      "options": [
+        "瓦楞形的纸板",
+        "一团松散的棉花",
+        "一根细细的线",
+        "一张平平的纸"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng wù tǐ de xíng zhuàng qiáng dù zuì dà",
+      "optionsPy": [
+        "wǎ léng xíng de zhǐ bǎn",
+        "yì tuán sōng sàn de mián huā",
+        "yì gēn xì xì de xiàn",
+        "yì zhāng píng píng de zhǐ"
+      ],
+      "ms": "Antara berikut, objek manakah mempunyai bentuk yang paling kuat?",
+      "en": "Which of the following has the strongest shape?",
+      "optionsMs": [
+        "Kadbod beralun",
+        "Segumpal kapas longgar",
+        "Seutas benang halus",
+        "Sehelai kertas rata"
+      ],
+      "optionsEn": [
+        "Corrugated cardboard",
+        "A loose ball of cotton",
+        "A thin thread",
+        "A flat sheet of paper"
+      ]
+    },
+    {
+      "q": "下列哪一种是强度大的建筑材料？",
+      "options": [
+        "塑料袋",
+        "混凝土",
+        "棉花",
+        "纸张"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng shì qiáng dù dà de jiàn zhù cái liào",
+      "optionsPy": [
+        "sù liào dài",
+        "hùn níng tǔ",
+        "mián huā",
+        "zhǐ zhāng"
+      ],
+      "ms": "Antara berikut, yang manakah bahan binaan yang kuat?",
+      "en": "Which of the following is a strong building material?",
+      "optionsMs": [
+        "Beg plastik",
+        "Konkrit",
+        "Kapas",
+        "Kertas"
+      ],
+      "optionsEn": [
+        "Plastic bags",
+        "Concrete",
+        "Cotton",
+        "Paper"
+      ]
+    },
+    {
+      "q": "物体的平衡点叫什么？",
+      "options": [
+        "顶部",
+        "强度",
+        "重心",
+        "底部"
+      ],
+      "marks": 1,
+      "py": "wù tǐ de píng héng diǎn jiào shén me",
+      "optionsPy": [
+        "dǐng bù",
+        "qiáng dù",
+        "zhòng xīn",
+        "dǐ bù"
+      ],
+      "ms": "Titik keseimbangan objek dipanggil apa?",
+      "en": "What is an object's balance point called?",
+      "optionsMs": [
+        "Puncak",
+        "Kekuatan",
+        "Pusat graviti",
+        "Tapak"
+      ],
+      "optionsEn": [
+        "Top",
+        "Strength",
+        "Centre of gravity",
+        "Base"
+      ]
+    },
+    {
+      "q": "重心低的物体，稳度会怎样？",
+      "options": [
+        "比较低",
+        "一直在改变",
+        "比较高",
+        "完全没有稳度"
+      ],
+      "marks": 1,
+      "py": "zhòng xīn dī de wù tǐ wěn dù huì zěn yàng",
+      "optionsPy": [
+        "bǐ jiào dī",
+        "yì zhí zài gǎi biàn",
+        "bǐ jiào gāo",
+        "wán quán méi yǒu wěn dù"
+      ],
+      "ms": "Bagaimanakah kestabilan objek yang pusat gravitinya rendah?",
+      "en": "How stable is an object with a low centre of gravity?",
+      "optionsMs": [
+        "Lebih rendah",
+        "Sentiasa berubah",
+        "Lebih tinggi",
+        "Tiada kestabilan langsung"
+      ],
+      "optionsEn": [
+        "Less stable",
+        "Keeps changing",
+        "More stable",
+        "Not stable at all"
+      ]
+    },
+    {
+      "q": "图中的 P 和 Q 是用相同材料做成的。哪一个物体的稳度较高？为什么？",
+      "options": [
+        "P，因为它比较高",
+        "Q，因为它的重心比较高",
+        "P，因为它的底部面积较小",
+        "Q，因为它较矮，底部面积较大"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-6-bab-12/S17_Q9.png",
+      "py": "tú zhōng de hé shì yòng xiāng tóng cái liào zuò chéng de nǎ yí gè wù tǐ de wěn dù jiào gāo wèi shén me",
+      "optionsPy": [
+        "yīn wèi tā bǐ jiào gāo",
+        "yīn wèi tā de zhòng xīn bǐ jiào gāo",
+        "yīn wèi tā de dǐ bù miàn jī jiào xiǎo",
+        "yīn wèi tā jiào ǎi dǐ bù miàn jī jiào dà"
+      ],
+      "ms": "P dan Q dalam rajah dibuat daripada bahan yang sama. Objek manakah lebih stabil? Mengapa?",
+      "en": "P and Q are made of the same material. Which is more stable and why?",
+      "optionsMs": [
+        "P, kerana lebih tinggi",
+        "Q, kerana pusat gravitinya lebih tinggi",
+        "P, kerana tapaknya lebih kecil",
+        "Q, kerana lebih rendah dan tapaknya lebih luas"
+      ],
+      "optionsEn": [
+        "P, because it is taller",
+        "Q, because its centre of gravity is higher",
+        "P, because its base is smaller",
+        "Q, because it is shorter with a larger base"
+      ]
+    },
+    {
+      "q": "国油双峰塔很高却很平稳，原因之一是什么？",
+      "options": [
+        "地基坚固，结构底部宽、顶部窄",
+        "大厦是用纸板建成的",
+        "结构顶部宽、底部窄",
+        "大厦是建在水面上的"
+      ],
+      "marks": 1,
+      "py": "guó yóu shuāng fēng tǎ hěn gāo què hěn píng wěn yuán yīn zhī yí shì shén me",
+      "optionsPy": [
+        "dì jī jiān gù jié gòu dǐ bù kuān dǐng bù zhǎi",
+        "dà shà shì yòng zhǐ bǎn jiàn chéng de",
+        "jié gòu dǐng bù kuān dǐ bù zhǎi",
+        "dà shà shì jiàn zài shuǐ miàn shàng de"
+      ],
+      "ms": "Menara Berkembar Petronas sangat tinggi tetapi stabil. Apakah salah satu sebabnya?",
+      "en": "The Petronas Twin Towers are very tall but stable. Why?",
+      "optionsMs": [
+        "Asas kukuh dan struktur lebar di bawah, sempit di atas",
+        "Dibina daripada kadbod",
+        "Struktur lebar di atas, sempit di bawah",
+        "Dibina di atas air"
+      ],
+      "optionsEn": [
+        "Strong foundations and a wide base with a narrow top",
+        "Built from cardboard",
+        "Wide top and narrow base",
+        "Built on water"
+      ]
+    },
+    {
+      "q": "一级方程式赛车的设计是底部宽、车身低。这有什么作用？",
+      "options": [
+        "使赛车变得更重",
+        "增加赛车的稳度",
+        "减少赛车的稳度",
+        "使赛车更容易翻倒"
+      ],
+      "marks": 1,
+      "py": "yì jí fāng chéng shì sài chē de shè jì shì dǐ bù kuān chē shēn dī zhè yǒu shén me zuò yòng",
+      "optionsPy": [
+        "shǐ sài chē biàn de gèng zhòng",
+        "zēng jiā sài chē de wěn dù",
+        "jiǎn shǎo sài chē de wěn dù",
+        "shǐ sài chē gèng róng yì fān dǎo"
+      ],
+      "ms": "Kereta Formula Satu direka dengan tapak lebar dan badan rendah. Apakah fungsinya?",
+      "en": "F1 cars have a wide base and low body. Why?",
+      "optionsMs": [
+        "Menjadikan kereta lebih berat",
+        "Menambah kestabilan kereta",
+        "Mengurangkan kestabilan",
+        "Supaya kereta mudah terbalik"
+      ],
+      "optionsEn": [
+        "To make it heavier",
+        "To make the car more stable",
+        "To make it less stable",
+        "To make it tip over easily"
+      ]
+    },
+    {
+      "q": "表显示长度和粗细相同的三种材料能支撑的砝码数量。哪一种材料的强度最大？",
+      "options": [
+        "铁枝",
+        "三种材料都一样",
+        "塑料棒",
+        "竹签"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-6-bab-12/S17_Q12.png",
+      "py": "biǎo xiǎn shì cháng dù hé cū xì xiāng tóng de sān zhǒng cái liào néng zhī chēng de fǎ mǎ shù liàng nǎ yì zhǒng cái liào de qiáng dù zuì dà",
+      "optionsPy": [
+        "tiě zhī",
+        "sān zhǒng cái liào dōu yí yàng",
+        "sù liào bàng",
+        "zhú qiān"
+      ],
+      "ms": "Jadual menunjukkan bilangan pemberat yang dapat disokong oleh tiga bahan yang sama panjang dan tebal. Bahan manakah paling kuat?",
+      "en": "The table shows how many weights three materials of the same size can hold. Which is strongest?",
+      "optionsMs": [
+        "Rod besi",
+        "Ketiga-tiganya sama",
+        "Batang plastik",
+        "Lidi buluh"
+      ],
+      "optionsEn": [
+        "Iron rod",
+        "All the same",
+        "Plastic rod",
+        "Bamboo skewer"
+      ]
+    },
+    {
+      "q": "为什么多数的桥都是拱形的？",
+      "options": [
+        "拱形能使压力向下及向外分散",
+        "拱形的桥用的材料比较轻",
+        "拱形的桥看起来比较漂亮",
+        "拱形能让河水流得更快"
+      ],
+      "marks": 1,
+      "py": "wèi shén me duō shù de qiáo dōu shì gǒng xíng de",
+      "optionsPy": [
+        "gǒng xíng néng shǐ yā lì xiàng xià jí xiàng wài fēn sàn",
+        "gǒng xíng de qiáo yòng de cái liào bǐ jiào qīng",
+        "gǒng xíng de qiáo kàn qǐ lái bǐ jiào piào liang",
+        "gǒng xíng néng ràng hé shuǐ liú de gèng kuài"
+      ],
+      "ms": "Mengapakah kebanyakan jambatan berbentuk gerbang?",
+      "en": "Why are many bridges arch-shaped?",
+      "optionsMs": [
+        "Bentuk gerbang menyebarkan tekanan ke bawah dan ke luar",
+        "Bahan gerbang lebih ringan",
+        "Gerbang kelihatan lebih cantik",
+        "Gerbang membolehkan air mengalir lebih laju"
+      ],
+      "optionsEn": [
+        "Arches spread pressure downwards and outwards",
+        "Arches use lighter materials",
+        "Arches look nicer",
+        "Arches make rivers flow faster"
+      ]
+    },
+    {
+      "q": "美琳把几块石头放进圆柱形瓶子的底部。瓶子会怎样？为什么？",
+      "options": [
+        "更不稳，因为重心升高了",
+        "更不稳，因为瓶子变重了",
+        "更稳，因为重心降低了",
+        "没有改变，因为底部面积一样"
+      ],
+      "marks": 1,
+      "py": "měi lín bǎ jǐ kuài shí tou fàng jìn yuán zhù xíng píng zi de dǐ bù píng zi huì zěn yàng wèi shén me",
+      "optionsPy": [
+        "gèng bù wěn yīn wèi zhòng xīn shēng gāo le",
+        "gèng bù wěn yīn wèi píng zi biàn zhòng le",
+        "gèng wěn yīn wèi zhòng xīn jiàng dī le",
+        "méi yǒu gǎi biàn yīn wèi dǐ bù miàn jī yí yàng"
+      ],
+      "ms": "Meilin memasukkan beberapa ketul batu ke dasar botol berbentuk silinder. Apakah yang berlaku? Mengapa?",
+      "en": "Meilin puts some stones at the bottom of a cylindrical bottle. What happens and why?",
+      "optionsMs": [
+        "Kurang stabil, kerana pusat graviti naik",
+        "Kurang stabil, kerana botol berat",
+        "Lebih stabil, kerana pusat graviti menjadi rendah",
+        "Tiada perubahan, kerana tapak sama"
+      ],
+      "optionsEn": [
+        "Less stable, because its centre of gravity rises",
+        "Less stable, because it is heavier",
+        "More stable, because its centre of gravity is lower",
+        "No change, because the base is the same"
+      ]
+    },
+    {
+      "q": "Nyuka 长屋用婆罗洲铁木建成，可使用数百年。为什么？",
+      "options": [
+        "铁木在晚上会发光",
+        "铁木非常轻，容易搬运",
+        "铁木很软，容易弯曲",
+        "铁木质地坚硬，不易腐烂"
+      ],
+      "marks": 1,
+      "py": "cháng wū yòng pó luó zhōu tiě mù jiàn chéng kě shǐ yòng shù bǎi nián wèi shén me",
+      "optionsPy": [
+        "tiě mù zài wǎn shàng huì fā guāng",
+        "tiě mù fēi cháng qīng róng yì bān yùn",
+        "tiě mù hěn ruǎn róng yì wān qū",
+        "tiě mù zhì dì jiān yìng bú yì fǔ làn"
+      ],
+      "ms": "Rumah panjang Nyuka dibina daripada kayu belian dan boleh bertahan ratusan tahun. Mengapa?",
+      "en": "The Nyuka longhouse is built of Borneo ironwood and lasts hundreds of years. Why?",
+      "optionsMs": [
+        "Kayu belian bercahaya pada waktu malam",
+        "Kayu belian sangat ringan dan mudah diangkut",
+        "Kayu belian lembut dan mudah bengkok",
+        "Kayu belian keras dan tidak mudah reput"
+      ],
+      "optionsEn": [
+        "Ironwood glows at night",
+        "Ironwood is very light",
+        "Ironwood is soft and bends easily",
+        "Ironwood is hard and does not rot easily"
+      ]
+    },
+    {
+      "q": "坚固和平稳的建筑物有什么重要性？",
+      "options": [
+        "使建筑物不能发挥功用",
+        "增加维修和重建房屋的费用",
+        "使建筑物很容易倒塌",
+        "保障使用者安全，减少维修费用"
+      ],
+      "marks": 1,
+      "py": "jiān gù hé píng wěn de jiàn zhù wù yǒu shén me zhòng yào xìng",
+      "optionsPy": [
+        "shǐ jiàn zhù wù bù néng fā huī gōng yòng",
+        "zēng jiā wéi xiū hé chóng jiàn fáng wū de fèi yòng",
+        "shǐ jiàn zhù wù hěn róng yì dǎo tā",
+        "bǎo zhàng shǐ yòng zhě ān quán jiǎn shǎo wéi xiū fèi yòng"
+      ],
+      "ms": "Apakah kepentingan bangunan yang kukuh dan stabil?",
+      "en": "Why are strong and stable buildings important?",
+      "optionsMs": [
+        "Bangunan tidak dapat berfungsi",
+        "Menambah kos pembaikan dan pembinaan semula",
+        "Menjadikan bangunan mudah runtuh",
+        "Menjamin keselamatan pengguna dan mengurangkan kos pembaikan"
+      ],
+      "optionsEn": [
+        "They stop buildings from working",
+        "They raise repair costs",
+        "They make buildings collapse easily",
+        "They keep users safe and cut repair costs"
+      ]
+    },
+    {
+      "q": "天宝溜冰时弯曲膝盖。这个动作如何增加稳度？",
+      "options": [
+        "增加身体的重量",
+        "减少底部的面积",
+        "降低身体的重心",
+        "升高身体的重心"
+      ],
+      "marks": 1,
+      "py": "tiān bǎo liū bīng shí wān qū xī gài zhè gè dòng zuò rú hé zēng jiā wěn dù",
+      "optionsPy": [
+        "zēng jiā shēn tǐ de zhòng liàng",
+        "jiǎn shǎo dǐ bù de miàn jī",
+        "jiàng dī shēn tǐ de zhòng xīn",
+        "shēng gāo shēn tǐ de zhòng xīn"
+      ],
+      "ms": "Tianbao membengkokkan lutut semasa meluncur. Bagaimanakah ini menambah kestabilan?",
+      "en": "Tianbao bends his knees when skating. How does this make him more stable?",
+      "optionsMs": [
+        "Menambah berat badan",
+        "Mengurangkan luas tapak",
+        "Menurunkan pusat graviti badan",
+        "Menaikkan pusat graviti badan"
+      ],
+      "optionsEn": [
+        "It increases his weight",
+        "It reduces his base area",
+        "It lowers his centre of gravity",
+        "It raises his centre of gravity"
+      ]
+    },
+    {
+      "q": "为什么走路不稳的人须使用拐杖？",
+      "options": [
+        "使身体变得更轻",
+        "增加底部面积，提高稳度",
+        "升高身体的重心",
+        "减少底部面积，提高稳度"
+      ],
+      "marks": 1,
+      "py": "wèi shén me zǒu lù bù wěn de rén xū shǐ yòng guǎi zhàng",
+      "optionsPy": [
+        "shǐ shēn tǐ biàn de gèng qīng",
+        "zēng jiā dǐ bù miàn jī tí gāo wěn dù",
+        "shēng gāo shēn tǐ de zhòng xīn",
+        "jiǎn shǎo dǐ bù miàn jī tí gāo wěn dù"
+      ],
+      "ms": "Mengapakah orang yang tidak stabil berjalan perlu menggunakan tongkat?",
+      "en": "Why do people who walk unsteadily use a walking stick?",
+      "optionsMs": [
+        "Menjadikan badan lebih ringan",
+        "Menambah luas tapak dan meningkatkan kestabilan",
+        "Menaikkan pusat graviti",
+        "Mengurangkan luas tapak"
+      ],
+      "optionsEn": [
+        "It makes the body lighter",
+        "It increases the base area and improves stability",
+        "It raises the centre of gravity",
+        "It reduces the base area"
+      ]
+    },
+    {
+      "q": "爷爷的木屋屋顶被暴风雨刮走了。下列哪一个建议最能增加新屋子的强度？",
+      "options": [
+        "用钢铁和混凝土，屋顶用三角形结构",
+        "用纸板来建造整个屋子的屋顶",
+        "用很多塑料袋把屋顶盖起来",
+        "把屋子建得又高又窄又细长"
+      ],
+      "marks": 1,
+      "py": "yé yé de mù wū wū dǐng bèi bào fēng yǔ guā zǒu le xià liè nǎ yí gè jiàn yì zuì néng zēng jiā xīn wū zi de qiáng dù",
+      "optionsPy": [
+        "yòng gāng tiě hé hùn níng tǔ wū dǐng yòng sān jiǎo xíng jié gòu",
+        "yòng zhǐ bǎn lái jiàn zào zhěng gè wū zi de wū dǐng",
+        "yòng hěn duō sù liào dài bǎ wū dǐng gài qǐ lái",
+        "bǎ wū zi jiàn de yòu gāo yòu zhǎi yòu xì zhǎng"
+      ],
+      "ms": "Bumbung rumah kayu datuk diterbangkan ribut. Cadangan manakah paling dapat menambah kekuatan rumah baharu?",
+      "en": "Grandpa's wooden roof was blown away in a storm. Which suggestion best makes the new house stronger?",
+      "optionsMs": [
+        "Gunakan keluli dan konkrit serta struktur bumbung segi tiga",
+        "Bina bumbung dengan kadbod",
+        "Tutup bumbung dengan banyak beg plastik",
+        "Bina rumah tinggi, sempit dan kurus"
+      ],
+      "optionsEn": [
+        "Use steel and concrete with a triangular roof frame",
+        "Build the roof from cardboard",
+        "Cover the roof with plastic bags",
+        "Make the house tall and narrow"
+      ]
+    },
+    {
+      "q": "为什么锥形路标的稳度较高？",
+      "options": [
+        "它非常非常轻",
+        "颜色非常鲜艳",
+        "底部宽，重心低",
+        "顶部宽，重心高"
+      ],
+      "marks": 1,
+      "py": "wèi shén me zhuī xíng lù biāo de wěn dù jiào gāo",
+      "optionsPy": [
+        "tā fēi cháng fēi cháng qīng",
+        "yán sè fēi cháng xiān yàn",
+        "dǐ bù kuān zhòng xīn dī",
+        "dǐng bù kuān zhòng xīn gāo"
+      ],
+      "ms": "Mengapakah kon jalan raya sangat stabil?",
+      "en": "Why is a traffic cone very stable?",
+      "optionsMs": [
+        "Ia sangat ringan",
+        "Warnanya terang",
+        "Tapaknya lebar dan pusat gravitinya rendah",
+        "Puncaknya lebar dan pusat graviti tinggi"
+      ],
+      "optionsEn": [
+        "It is very light",
+        "It is brightly coloured",
+        "It has a wide base and low centre of gravity",
+        "It has a wide top and high centre of gravity"
+      ]
+    }
+  ],
+  "pinyin": true
+}

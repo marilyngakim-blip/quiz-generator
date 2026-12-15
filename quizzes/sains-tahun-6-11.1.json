@@ -1,0 +1,629 @@
+{
+  "id": "sains-tahun-6-11.1",
+  "title": "Sains Tahun 6 (11.1)",
+  "createdAt": "2026-12-15T07:56:24.000Z",
+  "questions": [
+    {
+      "q": "星系是由什么组成的？",
+      "options": [
+        "恒星、尘埃和气体",
+        "海洋和陆地",
+        "只有月球",
+        "只有行星"
+      ],
+      "marks": 1,
+      "py": "xīng xì shì yóu shén me zǔ chéng de",
+      "optionsPy": [
+        "héng xīng chén āi hé qì tǐ",
+        "hǎi yáng hé lù dì",
+        "zhǐ yǒu yuè qiú",
+        "zhǐ yǒu xíng xīng"
+      ],
+      "ms": "Galaksi terdiri daripada apa?",
+      "en": "What is a galaxy made of?",
+      "optionsMs": [
+        "Bintang, debu dan gas",
+        "Lautan dan daratan",
+        "Bulan sahaja",
+        "Planet sahaja"
+      ],
+      "optionsEn": [
+        "Stars, dust and gas",
+        "Oceans and land",
+        "Only moons",
+        "Only planets"
+      ]
+    },
+    {
+      "q": "在星系里，什么会发光？",
+      "options": [
+        "天然卫星",
+        "恒星",
+        "尘埃",
+        "行星"
+      ],
+      "marks": 1,
+      "py": "zài xīng xì lǐ shén me huì fā guāng",
+      "optionsPy": [
+        "tiān rán wèi xīng",
+        "héng xīng",
+        "chén āi",
+        "xíng xīng"
+      ],
+      "ms": "Dalam galaksi, apakah yang mengeluarkan cahaya?",
+      "en": "In a galaxy, what gives off light?",
+      "optionsMs": [
+        "Satelit semula jadi",
+        "Bintang",
+        "Debu",
+        "Planet"
+      ],
+      "optionsEn": [
+        "Moons",
+        "Stars",
+        "Dust",
+        "Planets"
+      ]
+    },
+    {
+      "q": "太阳系位于哪一个星系？",
+      "options": [
+        "大麦哲伦星系",
+        "仙女座星系",
+        "三角座星系",
+        "银河系"
+      ],
+      "marks": 1,
+      "py": "tài yáng xì wèi yú nǎ yí gè xīng xì",
+      "optionsPy": [
+        "dà mài zhé lún xīng xì",
+        "xiān nǚ zuò xīng xì",
+        "sān jiǎo zuò xīng xì",
+        "yín hé xì"
+      ],
+      "ms": "Sistem Suria terletak dalam galaksi yang mana?",
+      "en": "Which galaxy is the Solar System in?",
+      "optionsMs": [
+        "Awan Magellan Besar",
+        "Galaksi Andromeda",
+        "Galaksi Triangulum",
+        "Galaksi Bima Sakti"
+      ],
+      "optionsEn": [
+        "Large Magellanic Cloud",
+        "Andromeda Galaxy",
+        "Triangulum Galaxy",
+        "The Milky Way"
+      ]
+    },
+    {
+      "q": "银河系属于哪一种星系？",
+      "options": [
+        "不规则星系",
+        "螺旋星系",
+        "星系群",
+        "椭圆星系"
+      ],
+      "marks": 1,
+      "py": "yín hé xì shǔ yú nǎ yì zhǒng xīng xì",
+      "optionsPy": [
+        "bù guī zé xīng xì",
+        "luó xuán xīng xì",
+        "xīng xì qún",
+        "tuǒ yuán xīng xì"
+      ],
+      "ms": "Galaksi Bima Sakti tergolong dalam jenis galaksi apa?",
+      "en": "What type of galaxy is the Milky Way?",
+      "optionsMs": [
+        "Galaksi tidak sekata",
+        "Galaksi lingkaran",
+        "Kumpulan galaksi",
+        "Galaksi elips"
+      ],
+      "optionsEn": [
+        "Irregular galaxy",
+        "Spiral galaxy",
+        "Galaxy group",
+        "Elliptical galaxy"
+      ]
+    },
+    {
+      "q": "星系的种类是根据什么来划分的？",
+      "options": [
+        "年龄",
+        "外观形态",
+        "温度",
+        "颜色"
+      ],
+      "marks": 1,
+      "py": "xīng xì de zhǒng lèi shì gēn jù shén me lái huà fēn de",
+      "optionsPy": [
+        "nián líng",
+        "wài guān xíng tài",
+        "wēn dù",
+        "yán sè"
+      ],
+      "ms": "Jenis galaksi dibahagikan berdasarkan apa?",
+      "en": "How are galaxies classified?",
+      "optionsMs": [
+        "Umur",
+        "Bentuk luarannya",
+        "Suhu",
+        "Warna"
+      ],
+      "optionsEn": [
+        "By age",
+        "By their shape",
+        "By temperature",
+        "By colour"
+      ]
+    },
+    {
+      "q": "天文学家估计宇宙中至少有多少个星系？",
+      "options": [
+        "八个",
+        "两万亿个",
+        "一百个",
+        "一千个"
+      ],
+      "marks": 1,
+      "py": "tiān wén xué jiā gū jì yǔ zhòu zhōng zhì shǎo yǒu duō shao gè xīng xì",
+      "optionsPy": [
+        "bā gè",
+        "liǎng wàn yì gè",
+        "yì bǎi gè",
+        "yì qiān gè"
+      ],
+      "ms": "Ahli astronomi menganggarkan sekurang-kurangnya berapa banyak galaksi dalam alam semesta?",
+      "en": "Astronomers estimate there are at least how many galaxies in the universe?",
+      "optionsMs": [
+        "Lapan",
+        "Dua trilion",
+        "Seratus",
+        "Seribu"
+      ],
+      "optionsEn": [
+        "Eight",
+        "Two trillion",
+        "One hundred",
+        "One thousand"
+      ]
+    },
+    {
+      "q": "银河系中大约有多少颗恒星？",
+      "options": [
+        "大约一万颗",
+        "一千亿至四千亿颗",
+        "大约一百颗",
+        "大约八颗"
+      ],
+      "marks": 1,
+      "py": "yín hé xì zhōng dà yuē yǒu duō shao kē héng xīng",
+      "optionsPy": [
+        "dà yuē yí wàn kē",
+        "yì qiān yì zhì sì qiān yì kē",
+        "dà yuē yì bǎi kē",
+        "dà yuē bā kē"
+      ],
+      "ms": "Kira-kira berapa banyak bintang dalam galaksi Bima Sakti?",
+      "en": "About how many stars are in the Milky Way?",
+      "optionsMs": [
+        "Kira-kira sepuluh ribu",
+        "100 bilion hingga 400 bilion",
+        "Kira-kira seratus",
+        "Kira-kira lapan"
+      ],
+      "optionsEn": [
+        "About ten thousand",
+        "100 to 400 billion",
+        "About one hundred",
+        "About eight"
+      ]
+    },
+    {
+      "q": "聚集在一起的星系称为什么？",
+      "options": [
+        "星系群",
+        "星团",
+        "星云",
+        "太阳系"
+      ],
+      "marks": 1,
+      "py": "jù jí zài yì qǐ de xīng xì chēng wéi shén me",
+      "optionsPy": [
+        "xīng xì qún",
+        "xīng tuán",
+        "xīng yún",
+        "tài yáng xì"
+      ],
+      "ms": "Galaksi yang berkumpul bersama dipanggil apa?",
+      "en": "What are galaxies grouped together called?",
+      "optionsMs": [
+        "Kumpulan galaksi",
+        "Gugusan bintang",
+        "Nebula",
+        "Sistem Suria"
+      ],
+      "optionsEn": [
+        "A galaxy group",
+        "A star cluster",
+        "A nebula",
+        "A solar system"
+      ]
+    },
+    {
+      "q": "图显示从上方看的银河系。太阳系大约位于哪个位置？",
+      "options": [
+        "银河系的外面",
+        "X",
+        "Z",
+        "Y"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-6-bab-11/S16_Q9.png",
+      "py": "tú xiǎn shì cóng shàng fāng kàn de yín hé xì tài yáng xì dà yuē wèi yú nǎ gè wèi zhì",
+      "optionsPy": [
+        "yín hé xì de wài miàn",
+        "",
+        "",
+        ""
+      ],
+      "ms": "Rajah menunjukkan galaksi Bima Sakti dilihat dari atas. Di manakah lebih kurang kedudukan Sistem Suria?",
+      "en": "The diagram shows the Milky Way from above. Where is the Solar System?",
+      "optionsMs": [
+        "Di luar Bima Sakti",
+        "X",
+        "Z",
+        "Y"
+      ],
+      "optionsEn": [
+        "Outside the Milky Way",
+        "X",
+        "Z",
+        "Y"
+      ]
+    },
+    {
+      "q": "太阳系位于银河系的什么位置？",
+      "options": [
+        "在银河系的正中心",
+        "在银河系外面很远的地方",
+        "在中心的厚厚云团里面",
+        "旋臂上，距离中心约三分之二"
+      ],
+      "marks": 1,
+      "py": "tài yáng xì wèi yú yín hé xì de shén me wèi zhì",
+      "optionsPy": [
+        "zài yín hé xì de zhèng zhōng xīn",
+        "zài yín hé xì wài miàn hěn yuǎn de dì fang",
+        "zài zhōng xīn de hòu hòu yún tuán lǐ miàn",
+        "xuán bì shàng jù lí zhōng xīn yuē sān fēn zhī èr"
+      ],
+      "ms": "Di manakah Sistem Suria dalam galaksi Bima Sakti?",
+      "en": "Where is the Solar System in the Milky Way?",
+      "optionsMs": [
+        "Tepat di pusat Bima Sakti",
+        "Jauh di luar Bima Sakti",
+        "Di dalam awan tebal di pusat",
+        "Pada lengan, kira-kira dua pertiga dari pusat"
+      ],
+      "optionsEn": [
+        "Right at the centre",
+        "Far outside the Milky Way",
+        "Inside the thick central cloud",
+        "On an arm, about two-thirds from the centre"
+      ]
+    },
+    {
+      "q": "银河系的外观是怎样的？",
+      "options": [
+        "像圆盘，中心略厚，有旋臂",
+        "像一条长长的直线",
+        "像一个圆球，没有旋臂",
+        "形状不规则，没有中心"
+      ],
+      "marks": 1,
+      "py": "yín hé xì de wài guān shì zěn yàng de",
+      "optionsPy": [
+        "xiàng yuán pán zhōng xīn lüè hòu yǒu xuán bì",
+        "xiàng yì tiáo cháng cháng de zhí xiàn",
+        "xiàng yí gè yuán qiú méi yǒu xuán bì",
+        "xíng zhuàng bù guī zé méi yǒu zhōng xīn"
+      ],
+      "ms": "Bagaimanakah rupa galaksi Bima Sakti?",
+      "en": "What does the Milky Way look like?",
+      "optionsMs": [
+        "Seperti cakera, tebal di tengah, dengan lengan melengkung",
+        "Seperti garis lurus yang panjang",
+        "Seperti bola tanpa lengan",
+        "Bentuk tidak sekata tanpa pusat"
+      ],
+      "optionsEn": [
+        "Like a disc, thicker in the middle, with curved arms",
+        "Like a long straight line",
+        "Like a ball with no arms",
+        "Irregular with no centre"
+      ]
+    },
+    {
+      "q": "星团是什么？",
+      "options": [
+        "由无数颗恒星汇聚而成的群体",
+        "聚集在一起的许多星系",
+        "由气体和尘埃构成的云雾状天体",
+        "绕着行星运转的天体"
+      ],
+      "marks": 1,
+      "py": "xīng tuán shì shén me",
+      "optionsPy": [
+        "yóu wú shù kē héng xīng huì jù ér chéng de qún tǐ",
+        "jù jí zài yì qǐ de xǔ duō xīng xì",
+        "yóu qì tǐ hé chén āi gòu chéng de yún wù zhuàng tiān tǐ",
+        "rào zhe xíng xīng yùn zhuàn de tiān tǐ"
+      ],
+      "ms": "Apakah gugusan bintang?",
+      "en": "What is a star cluster?",
+      "optionsMs": [
+        "Kumpulan banyak bintang yang berkumpul",
+        "Banyak galaksi yang berkumpul",
+        "Objek seperti awan daripada gas dan debu",
+        "Objek yang beredar mengelilingi planet"
+      ],
+      "optionsEn": [
+        "A group of many stars together",
+        "Many galaxies together",
+        "A cloud of gas and dust",
+        "Objects orbiting a planet"
+      ]
+    },
+    {
+      "q": "星云是什么？",
+      "options": [
+        "一颗有长尾巴的彗星",
+        "由无数颗恒星汇聚而成的群体",
+        "由气体和尘埃构成的云雾状天体",
+        "一颗会发光的行星"
+      ],
+      "marks": 1,
+      "py": "xīng yún shì shén me",
+      "optionsPy": [
+        "yì kē yǒu cháng wěi ba de huì xīng",
+        "yóu wú shù kē héng xīng huì jù ér chéng de qún tǐ",
+        "yóu qì tǐ hé chén āi gòu chéng de yún wù zhuàng tiān tǐ",
+        "yì kē huì fā guāng de xíng xīng"
+      ],
+      "ms": "Apakah nebula?",
+      "en": "What is a nebula?",
+      "optionsMs": [
+        "Komet berekor panjang",
+        "Kumpulan banyak bintang yang berkumpul",
+        "Objek seperti awan daripada gas dan debu",
+        "Planet yang bercahaya"
+      ],
+      "optionsEn": [
+        "A comet with a long tail",
+        "A group of many stars",
+        "A cloud of gas and dust",
+        "A glowing planet"
+      ]
+    },
+    {
+      "q": "为什么人们无法清楚地观测到银河系的中心？",
+      "options": [
+        "银河系的中心一直在下雨",
+        "银河系的中心没有恒星",
+        "银河系的中心离地球太近",
+        "中心有气体和尘埃组成的厚云团"
+      ],
+      "marks": 1,
+      "py": "wèi shén me rén men wú fǎ qīng chu dì guān cè dào yín hé xì de zhōng xīn",
+      "optionsPy": [
+        "yín hé xì de zhōng xīn yì zhí zài xià yǔ",
+        "yín hé xì de zhōng xīn méi yǒu héng xīng",
+        "yín hé xì de zhōng xīn lí dì qiú tài jìn",
+        "zhōng xīn yǒu qì tǐ hé chén āi zǔ chéng de hòu yún tuán"
+      ],
+      "ms": "Mengapakah kita tidak dapat melihat pusat Bima Sakti dengan jelas?",
+      "en": "Why can't we see the centre of the Milky Way clearly?",
+      "optionsMs": [
+        "Sentiasa hujan di pusat",
+        "Tiada bintang di pusat",
+        "Pusatnya terlalu dekat dengan Bumi",
+        "Pusatnya diliputi awan tebal gas dan debu"
+      ],
+      "optionsEn": [
+        "It is always raining there",
+        "There are no stars at the centre",
+        "The centre is too close to Earth",
+        "A thick cloud of gas and dust covers it"
+      ]
+    },
+    {
+      "q": "我们在晴朗的夜晚看到的银河是什么？",
+      "options": [
+        "月球的影子",
+        "整个宇宙",
+        "银河系的一部分",
+        "整个太阳系"
+      ],
+      "marks": 1,
+      "py": "wǒ men zài qíng lǎng de yè wǎn kàn dào de yín hé shì shén me",
+      "optionsPy": [
+        "yuè qiú de yǐng zi",
+        "zhěng gè yǔ zhòu",
+        "yín hé xì de yí bù fen",
+        "zhěng gè tài yáng xì"
+      ],
+      "ms": "Apakah jalur Bima Sakti yang kita lihat pada malam yang cerah?",
+      "en": "What is the Milky Way band we see on clear nights?",
+      "optionsMs": [
+        "Bayang-bayang Bulan",
+        "Seluruh alam semesta",
+        "Sebahagian daripada galaksi Bima Sakti",
+        "Seluruh Sistem Suria"
+      ],
+      "optionsEn": [
+        "The Moon's shadow",
+        "The whole universe",
+        "Part of the Milky Way galaxy",
+        "The whole Solar System"
+      ]
+    },
+    {
+      "q": "为什么住在城市里的人很难看到银河？",
+      "options": [
+        "城市的上空没有星星",
+        "城市的夜空太黑暗",
+        "光害使星光被灯光覆盖",
+        "银河只在白天才出现"
+      ],
+      "marks": 1,
+      "py": "wèi shén me zhù zài chéng shì lǐ de rén hěn nán kàn dào yín hé",
+      "optionsPy": [
+        "chéng shì de shàng kōng méi yǒu xīng xīng",
+        "chéng shì de yè kōng tài hēi àn",
+        "guāng hài shǐ xīng guāng bèi dēng guāng fù gài",
+        "yín hé zhǐ zài bái tiān cái chū xiàn"
+      ],
+      "ms": "Mengapakah orang di bandar sukar melihat jalur Bima Sakti?",
+      "en": "Why is it hard for city people to see the Milky Way?",
+      "optionsMs": [
+        "Tiada bintang di atas bandar",
+        "Langit malam bandar terlalu gelap",
+        "Pencemaran cahaya menenggelamkan cahaya bintang",
+        "Bima Sakti muncul pada siang hari sahaja"
+      ],
+      "optionsEn": [
+        "There are no stars above cities",
+        "City skies are too dark",
+        "Light pollution drowns out the starlight",
+        "The Milky Way only appears by day"
+      ]
+    },
+    {
+      "q": "比较太阳系和银河系的大小，可以得出什么结论？",
+      "options": [
+        "太阳系比银河系大得多",
+        "银河系在太阳系的里面",
+        "太阳系和银河系的大小一样",
+        "太阳系只是银河系很小的一部分"
+      ],
+      "marks": 1,
+      "py": "bǐ jiào tài yáng xì hé yín hé xì de dà xiǎo kě yǐ dé chū shén me jié lùn",
+      "optionsPy": [
+        "tài yáng xì bǐ yín hé xì dà de duō",
+        "yín hé xì zài tài yáng xì de lǐ miàn",
+        "tài yáng xì hé yín hé xì de dà xiǎo yí yàng",
+        "tài yáng xì zhǐ shì yín hé xì hěn xiǎo de yí bù fen"
+      ],
+      "ms": "Apakah kesimpulan apabila membandingkan saiz Sistem Suria dengan Bima Sakti?",
+      "en": "Comparing the Solar System with the Milky Way, what can we conclude?",
+      "optionsMs": [
+        "Sistem Suria jauh lebih besar",
+        "Bima Sakti berada dalam Sistem Suria",
+        "Kedua-duanya sama besar",
+        "Sistem Suria hanya bahagian yang sangat kecil dalam Bima Sakti"
+      ],
+      "optionsEn": [
+        "The Solar System is much bigger",
+        "The Milky Way is inside the Solar System",
+        "They are the same size",
+        "The Solar System is only a tiny part of the Milky Way"
+      ]
+    },
+    {
+      "q": "在模拟活动中，用 25 米长的绳子画圆代表银河系，用 50 仙硬币代表太阳系。这说明了什么？",
+      "options": [
+        "太阳系比银河系还要大",
+        "太阳系在银河系的正中心",
+        "与银河系相比，太阳系非常渺小",
+        "银河系是一个圆球形的星系"
+      ],
+      "marks": 1,
+      "py": "zài mó nǐ huó dòng zhōng yòng mǐ cháng de shéng zi huà yuán dài biǎo yín hé xì yòng xiān yìng bì dài biǎo tài yáng xì zhè shuō míng le shén me",
+      "optionsPy": [
+        "tài yáng xì bǐ yín hé xì hái yào dà",
+        "tài yáng xì zài yín hé xì de zhèng zhōng xīn",
+        "yǔ yín hé xì xiāng bǐ tài yáng xì fēi cháng miǎo xiǎo",
+        "yín hé xì shì yí gè yuán qiú xíng de xīng xì"
+      ],
+      "ms": "Dalam aktiviti simulasi, bulatan dengan tali 25 m mewakili Bima Sakti dan syiling 50 sen mewakili Sistem Suria. Apakah yang ditunjukkan?",
+      "en": "In a model, a circle drawn with a 25 m rope is the Milky Way and a 50 sen coin is the Solar System. What does this show?",
+      "optionsMs": [
+        "Sistem Suria lebih besar daripada Bima Sakti",
+        "Sistem Suria di pusat Bima Sakti",
+        "Berbanding Bima Sakti, Sistem Suria sangat kecil",
+        "Bima Sakti berbentuk bola"
+      ],
+      "optionsEn": [
+        "The Solar System is bigger",
+        "The Solar System is at the centre",
+        "The Solar System is tiny compared with the Milky Way",
+        "The Milky Way is ball-shaped"
+      ]
+    },
+    {
+      "q": "地球、太阳系和银河系，由小到大的顺序是什么？",
+      "options": [
+        "地球、太阳系、银河系",
+        "银河系、太阳系、地球",
+        "地球、银河系、太阳系",
+        "太阳系、地球、银河系"
+      ],
+      "marks": 1,
+      "py": "dì qiú tài yáng xì hé yín hé xì yóu xiǎo dào dà de shùn xù shì shén me",
+      "optionsPy": [
+        "dì qiú tài yáng xì yín hé xì",
+        "yín hé xì tài yáng xì dì qiú",
+        "dì qiú yín hé xì tài yáng xì",
+        "tài yáng xì dì qiú yín hé xì"
+      ],
+      "ms": "Apakah susunan Bumi, Sistem Suria dan Bima Sakti dari paling kecil hingga paling besar?",
+      "en": "What is the order of Earth, the Solar System and the Milky Way from smallest to largest?",
+      "optionsMs": [
+        "Bumi, Sistem Suria, Bima Sakti",
+        "Bima Sakti, Sistem Suria, Bumi",
+        "Bumi, Bima Sakti, Sistem Suria",
+        "Sistem Suria, Bumi, Bima Sakti"
+      ],
+      "optionsEn": [
+        "Earth, Solar System, Milky Way",
+        "Milky Way, Solar System, Earth",
+        "Earth, Milky Way, Solar System",
+        "Solar System, Earth, Milky Way"
+      ]
+    },
+    {
+      "q": "光从太阳传到海王星大约需要 4 小时，从银河系中心传到边缘大约需要 5 千万年。这说明了什么？",
+      "options": [
+        "海王星在银河系的边缘",
+        "光在银河系里走得比较慢",
+        "银河系比太阳系大得多",
+        "太阳系比银河系大得多"
+      ],
+      "marks": 1,
+      "py": "guāng cóng tài yáng chuán dào hǎi wáng xīng dà yuē xū yào xiǎo shí cóng yín hé xì zhōng xīn chuán dào biān yuán dà yuē xū yào qiān wàn nián zhè shuō míng le shén me",
+      "optionsPy": [
+        "hǎi wáng xīng zài yín hé xì de biān yuán",
+        "guāng zài yín hé xì lǐ zǒu de bǐ jiào màn",
+        "yín hé xì bǐ tài yáng xì dà de duō",
+        "tài yáng xì bǐ yín hé xì dà de duō"
+      ],
+      "ms": "Cahaya mengambil kira-kira 4 jam dari Matahari ke Neptun, tetapi kira-kira 50 juta tahun dari pusat Bima Sakti ke pinggirnya. Apakah yang ditunjukkan?",
+      "en": "Light takes about 4 hours from the Sun to Neptune but about 50 million years from the Milky Way's centre to its edge. What does this show?",
+      "optionsMs": [
+        "Neptun berada di pinggir Bima Sakti",
+        "Cahaya bergerak lebih perlahan dalam Bima Sakti",
+        "Bima Sakti jauh lebih besar daripada Sistem Suria",
+        "Sistem Suria jauh lebih besar"
+      ],
+      "optionsEn": [
+        "Neptune is at the edge of the Milky Way",
+        "Light is slower in the Milky Way",
+        "The Milky Way is much bigger than the Solar System",
+        "The Solar System is much bigger"
+      ]
+    }
+  ],
+  "pinyin": true
+}

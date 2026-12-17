@@ -1,175 +1,178 @@
 {
   "id": "kancil-science-beta-set-topikal-1-manusia",
-  "title": "Kancil Science Beta (Set Topikal 1 Manusia)",
+  "title": "Sains Tahun 6 (Kancil Beta Topikal 1 Manusia)",
   "createdAt": "2026-12-13T06:30:15.475Z",
   "questions": [
     {
-      "q": "Pada 16 Mei 2021, Kementerian Kesihatan Malaysia mengumumkan kes COVID-19 mencecah 470,110 kes di Malaysia. Virus ini boleh menyerang sistem pernafasan manusia. Antara berikut, yang manakah langkah yang boleh diambil untuk mengelak dijangkiti virus tersebut? I. Elakkan berada di tempat sesak II. Kerap mencuci tangan menggunakan air dan sabun III. Menyapu pembasmi kuman tangan IV. Memakai pelitup muka",
+      "q": "On 16 May 2021, the Ministry of Health Malaysia announced that COVID-19 cases in Malaysia reached 470,110. This virus can attack the human respiratory system. Which of the following steps can be taken to avoid being infected by the virus?\nPada 16 Mei 2021, Kementerian Kesihatan Malaysia mengumumkan kes COVID-19 di Malaysia mencecah 470,110. Virus ini boleh menyerang sistem pernafasan manusia. Antara berikut, yang manakah langkah yang boleh diambil untuk mengelak dijangkiti virus tersebut?\nI. Avoid crowded places / Elakkan berada di tempat sesak\nII. Wash hands frequently with soap and water / Kerap mencuci tangan dengan air dan sabun\nIII. Apply hand sanitiser / Menyapu pembasmi kuman tangan\nIV. Wear a face mask / Memakai pelitup muka",
       "options": [
-        "I, II dan III",
-        "I, II dan IV",
-        "I, III dan IV",
-        "II, III dan IV",
-        "I, II, III dan IV"
+        "I, II & III",
+        "I, II & IV",
+        "I, III & IV",
+        "II, III & IV",
+        "I, II, III & IV"
       ],
       "marks": 1
     },
     {
-      "q": "Rajah di bawah menunjukkan sistem pernafasan manusia. Apakah P dan Q?",
+      "q": "The diagram shows the human respiratory system. What are P and Q?\nRajah menunjukkan sistem pernafasan manusia. Apakah P dan Q?",
       "options": [
-        "P: Trakea, Q: Peparu",
-        "P: Epiglotis, Q: Peparu",
-        "P: Peparu, Q: Trakea",
-        "P: Diafragma, Q: Peparu",
-        "P: Tulang rusuk, Q: Peparu"
+        "P: Trachea / Trakea; Q: Lung / Peparu",
+        "P: Epiglottis / Epiglotis; Q: Lung / Peparu",
+        "P: Lung / Peparu; Q: Trachea / Trakea",
+        "P: Diaphragm / Diafragma; Q: Lung / Peparu",
+        "P: Rib / Tulang rusuk; Q: Lung / Peparu"
+      ],
+      "marks": 1,
+      "image": "img/kancil-science-beta-set-topikal-1-manusia/q2.png"
+    },
+    {
+      "q": "Which of the following substances are transported by blood?\nAntara bahan berikut, yang manakah diangkut oleh darah?\nP: Oxygen / Oksigen\nQ: Carbon dioxide / Karbon dioksida\nR: Faeces / Tinja\nS: Nutrients / Nutrien",
+      "options": [
+        "P, Q & R",
+        "P, Q & S",
+        "P, R & S",
+        "Q, R & S",
+        "P, Q, R & S"
       ],
       "marks": 1
     },
     {
-      "q": "Antara bahan berikut, yang manakah diangkut oleh darah? P: Oksigen Q: Karbon dioksida R: Tinja S: Nutrien",
+      "q": "The diagram shows equipment P fixed on a door. Which part of the human body functions like P?\nRajah menunjukkan peralatan P yang dipasang pada pintu. Bahagian tubuh manusia yang manakah berfungsi seperti P?",
       "options": [
-        "P, Q dan R",
-        "P, Q dan S",
-        "P, R dan S",
-        "Q, R dan S",
-        "P, Q, R dan S"
+        "Kidney / Buah pinggang",
+        "Joint / Sendi",
+        "Armpit / Ketiak",
+        "Lung / Peparu",
+        "Heart / Jantung"
+      ],
+      "marks": 1,
+      "image": "img/kancil-science-beta-set-topikal-1-manusia/q4.png"
+    },
+    {
+      "q": "A drunk person is not allowed to drive. Which of the following is an effect of drinking alcohol?\nSeseorang yang mabuk dilarang memandu. Antara berikut, yang manakah kesan minum arak?",
+      "options": [
+        "Causes breathing difficulty / Menyebabkan kesukaran bernafas",
+        "Reduces stress / Mengurangkan tekanan",
+        "Causes difficulty in sleeping / Menyebabkan kesukaran untuk tidur",
+        "Response becomes fast, making a person easily angry / Gerak balas menjadi laju menyebabkan seseorang cepat marah",
+        "Response becomes slow because the sense organs are affected / Gerak balas menjadi lambat kerana organ deria terganggu"
       ],
       "marks": 1
     },
     {
-      "q": "Rajah di bawah menunjukkan peralatan P yang dipasang pada pintu. Antara berikut, bahagian tubuh manusia yang manakah berfungsi seperti P?",
+      "q": "Farah has constipation. What are the healthy ways to treat her problem?\nFarah mengalami masalah sembelit. Apakah cara yang sihat untuk merawat masalahnya?\nI. Eat fruits and vegetables / Makan buah-buahan dan sayur-sayuran\nII. Eat chocolate / Makan coklat\nIII. Drink plain water / Minum air kosong\nIV. Take laxatives / Mengambil julap",
       "options": [
-        "Buah pinggang",
-        "Sendi",
-        "Ketiak",
-        "Peparu",
-        "Jantung"
+        "I & III",
+        "I, II & III",
+        "I, II, III & IV",
+        "II & III",
+        "I, III & IV"
       ],
       "marks": 1
     },
     {
-      "q": "Seseorang yang mabuk dilarang untuk memandu. Antara berikut, yang manakah kesan minum arak?",
+      "q": "The diagram shows a food pyramid. Choose the ACCURATE answer about the effect of eating according to this pyramid on humans.\nRajah menunjukkan satu piramid makanan. Pilih jawapan yang TEPAT tentang kesan makan mengikut piramid ini kepada manusia.",
       "options": [
-        "Menyebabkan kesukaran bernafas",
-        "Mengurangkan tekanan",
-        "Menyebabkan kesukaran untuk tidur",
-        "Gerak balas menjadi laju menyebabkan seseorang cepat marah",
-        "Gerak balas menjadi lambat kerana organ deria terganggu"
+        "Increases body weight / Menambah berat badan",
+        "Prevents disease / Mencegah penyakit",
+        "Helps body growth, gives energy and prevents disease / Membantu tumbesaran badan, memberikan tenaga dan mencegah penyakit",
+        "Beautifies the skin / Mencantikkan kulit",
+        "Gives energy and prevents disease / Memberikan tenaga dan mencegah penyakit"
+      ],
+      "marks": 1,
+      "image": "img/kancil-science-beta-set-topikal-1-manusia/q7.png"
+    },
+    {
+      "q": "The following are inherited traits EXCEPT\nBerikut merupakan ciri keturunan yang diwarisi KECUALI",
+      "options": [
+        "Facial features / Rupa paras",
+        "Cleverness / Kecerdikan",
+        "Skin colour / Warna kulit",
+        "Hair type / Jenis rambut",
+        "Blood group / Kumpulan darah"
       ],
       "marks": 1
     },
     {
-      "q": "Farah mengalami masalah sembelit. Apakah cara-cara yang sihat untuk merawat masalahnya? I. Makan buah-buahan dan sayur-sayuran II. Makan coklat III. Minum air kosong IV. Mengambil julap",
+      "q": "Why is the left lung smaller than the right lung?\nMengapakah peparu kiri lebih kecil berbanding peparu kanan?",
       "options": [
-        "I dan III",
-        "I, II dan III",
-        "I, II, III dan IV",
-        "II dan III",
-        "I, III dan IV"
+        "Because the heart is located on the left side / Kerana jantung berada di sebelah kiri",
+        "Because the heart is located on the right side / Kerana jantung berada di sebelah kanan",
+        "Because the surface area of the left lung is smaller / Kerana luas permukaan peparu kiri lebih kecil",
+        "Because the surface area of the left lung is bigger / Kerana luas permukaan peparu kiri lebih besar",
+        "Because the surface area of the right lung is bigger / Kerana luas permukaan peparu kanan lebih besar"
       ],
       "marks": 1
     },
     {
-      "q": "Rajah di bawah menunjukkan satu piramid makanan. Pilih jawapan yang TEPAT tentang kesan hidangan tersebut kepada manusia.",
+      "q": "What are the functions of the lungs and the kidneys?\nApakah fungsi peparu dan ginjal?",
       "options": [
-        "Menambah berat badan",
-        "Mencegah penyakit",
-        "Membantu tumbesaran badan, memberikan tenaga dan mencegah penyakit",
-        "Mencantikkan kulit",
-        "Memberikan tenaga dan mencegah penyakit"
+        "Lungs: remove faeces; Kidneys: excrete sweat / Peparu: menyingkirkan tinja; Ginjal: mengumuhkan peluh",
+        "Lungs: take in oxygen and release carbon dioxide and water vapour; Kidneys: excrete urine / Peparu: menyedut oksigen dan membebaskan karbon dioksida dan wap air; Ginjal: mengumuhkan air kencing",
+        "Lungs: excrete sweat; Kidneys: take in oxygen and release carbon dioxide and water vapour / Peparu: mengumuhkan peluh; Ginjal: menyedut oksigen dan membebaskan karbon dioksida dan wap air",
+        "Lungs: take in carbon dioxide and release oxygen and water vapour; Kidneys: excrete urine / Peparu: menyedut karbon dioksida dan membebaskan oksigen dan wap air; Ginjal: mengumuhkan air kencing",
+        "Lungs: remove faeces; Kidneys: excrete urine / Peparu: menyingkirkan tinja; Ginjal: mengumuhkan air kencing"
       ],
       "marks": 1
     },
     {
-      "q": "Berikut merupakan contoh ciri keturunan yang diwarisi KECUALI",
+      "q": "What is the function of joints?\nApakah fungsi sendi?",
       "options": [
-        "Rupa paras",
-        "Kecerdikan",
-        "Warna kulit",
-        "Jenis rambut",
-        "Kumpulan darah"
+        "Allow movement and flexibility of the body / Membolehkan pergerakan dan kebolehlenturan tubuh",
+        "Protect the brain from injury / Melindungi otak daripada kecederaan",
+        "Support the body / Menyokong tubuh",
+        "Protect the internal organs / Melindungi organ dalaman",
+        "Give support and movement / Memberi sokongan dan pergerakan"
       ],
       "marks": 1
     },
     {
-      "q": "Mengapakah saiz peparu kiri lebih kecil berbanding saiz peparu kanan?",
+      "q": "Choose the correct pair of system and its function.\nPilih pasangan sistem yang betul dengan fungsinya.",
       "options": [
-        "Kerana jantung berada di sebelah kiri",
-        "Kerana jantung berada di sebelah kanan",
-        "Kerana luas permukaan lebih kecil di sebelah peparu kiri",
-        "Kerana luas permukaan lebih besar di sebelah peparu kiri",
-        "Kerana luas permukaan lebih besar di sebelah peparu kanan"
+        "Respiratory: protects the body and organs; Skeletal: inhales oxygen and exhales carbon dioxide / Pernafasan: melindungi tubuh dan organ; Rangka: menyedut oksigen dan menghembus karbon dioksida",
+        "Respiratory: inhales oxygen and exhales carbon dioxide; Skeletal: protects the body and organs / Pernafasan: menyedut oksigen dan menghembus karbon dioksida; Rangka: melindungi tubuh dan organ",
+        "Respiratory: supplies nutrients; Skeletal: protects the body and organs / Pernafasan: membekalkan nutrien; Rangka: melindungi tubuh dan organ",
+        "Respiratory: for growth; Skeletal: supplies nutrients / Pernafasan: untuk pertumbuhan; Rangka: membekalkan nutrien",
+        "Respiratory: for digestion; Skeletal: for excretion / Pernafasan: untuk pencernaan; Rangka: untuk perkumuhan"
       ],
       "marks": 1
     },
     {
-      "q": "Apakah fungsi peparu dan ginjal?",
+      "q": "Alicia has difficulty defecating because of constipation. In your opinion, what will happen if the products of excretion and defecation are not removed from the body?\nAlicia sukar membuang air besar kerana sembelit. Pada pendapat kamu, apakah yang akan berlaku sekiranya hasil perkumuhan dan penyahtinjaan tidak disingkirkan dari badan?",
       "options": [
-        "Peparu: menyingkirkan tinja; Ginjal: mengumuhkan peluh",
-        "Peparu: menghirup oksigen dan membebaskan karbon dioksida dan wap air; Ginjal: mengumuhkan air kencing",
-        "Peparu: mengumuhkan peluh; Ginjal: menghirup oksigen dan membebaskan karbon dioksida dan wap air",
-        "Peparu: menghirup karbon dioksida dan membebaskan oksigen dan wap air; Ginjal: mengumuhkan air kencing",
-        "Peparu: menyingkirkan tinja; Ginjal: mengumuhkan air kencing"
+        "They will accumulate and become neutral / Bahan itu akan terkumpul dan menjadi neutral",
+        "They will accumulate and become acidic / Bahan itu akan terkumpul dan menjadi berasid",
+        "They will accumulate and become toxic or poisonous / Bahan itu akan terkumpul dan menjadi toksik atau beracun",
+        "They will accumulate and nothing will happen / Bahan itu akan terkumpul dan tiada apa-apa berlaku",
+        "They will accumulate and become alkaline / Bahan itu akan terkumpul dan menjadi alkali"
       ],
       "marks": 1
     },
     {
-      "q": "Apakah fungsi sendi?",
+      "q": "How can heart failure disrupt other systems in the human body?\nBagaimanakah kegagalan jantung boleh mengganggu sistem lain dalam tubuh manusia?",
       "options": [
-        "Membolehkan pergerakan dan kebolehlenturan tubuh",
-        "Melindungi otak daripada kecederaan",
-        "Menyokong tubuh",
-        "Melindungi organ dalaman",
-        "Memberi sokongan dan pergerakan"
+        "Difficulty in breathing / Kesukaran untuk bernafas",
+        "The body will swell / Tubuh akan bengkak",
+        "Causes high cholesterol / Menyebabkan kolesterol tinggi",
+        "The body will become weak / Tubuh akan menjadi lemah",
+        "The blood circulatory system cannot deliver oxygen, nutrients and water to all parts of the body through the blood / Sistem peredaran darah tidak dapat menyalurkan oksigen, nutrien dan air ke seluruh bahagian tubuh melalui darah"
       ],
       "marks": 1
     },
     {
-      "q": "Pilih pasangan sistem yang betul dengan fungsinya.",
-      "options": [
-        "Sistem pernafasan: melindungi tubuh dan organ; Sistem rangka: menyedut oksigen dan menghembus karbon dioksida",
-        "Sistem pernafasan: menyedut oksigen dan menghembus karbon dioksida; Sistem rangka: melindungi tubuh dan organ",
-        "Sistem pernafasan: membekalkan nutrien; Sistem rangka: melindungi tubuh dan organ",
-        "Sistem pernafasan: untuk pertumbuhan; Sistem rangka: membekalkan nutrien",
-        "Sistem pernafasan: untuk pencernaan; Sistem rangka: untuk perkumuhan"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Alicia sukar membuang air besar kerana sembelit. Pada pendapat kamu, apakah yang akan berlaku sekiranya hasil perkumuhan dan penyahtinjaan tidak disingkirkan dari badan?",
-      "options": [
-        "Bahan itu akan terkumpul dan menjadi neutral",
-        "Bahan itu akan terkumpul dan menjadi berasid",
-        "Bahan itu akan terkumpul dan menjadi toksik atau beracun",
-        "Bahan itu akan terkumpul dan tiada apa-apa berlaku",
-        "Bahan itu akan terkumpul dan menjadi alkali"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Bagaimanakah kegagalan jantung boleh mengganggu sistem lain dalam tubuh manusia?",
-      "options": [
-        "Kesukaran untuk bernafas",
-        "Tubuh akan bengkak",
-        "Menyebabkan kolesterol tinggi",
-        "Tubuh akan menjadi lemah",
-        "Sistem peredaran darah tidak dapat menyalurkan oksigen, nutrien dan air ke seluruh bahagian tubuh melalui darah"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Berdasarkan situasi dalam rajah, sistem manakah yang terlibat? I. Sistem pernafasan II. Sistem rangka III. Sistem peredaran darah IV. Sistem pencernaan",
+      "q": "After lunch, Amir runs around the school field. He breathes quickly, his heart beats fast, his arms and legs move, and his stomach is still digesting his lunch. Which systems are involved in this situation?\nSelepas makan tengah hari, Amir berlari mengelilingi padang sekolah. Dia bernafas dengan laju, jantungnya berdegup kencang, tangan dan kakinya bergerak, dan perutnya masih mencernakan makanan. Sistem manakah yang terlibat dalam situasi ini?\nI. Respiratory system / Sistem pernafasan\nII. Skeletal system / Sistem rangka\nIII. Blood circulatory system / Sistem peredaran darah\nIV. Digestive system / Sistem pencernaan",
       "options": [
         "IV",
-        "I dan II",
-        "II dan III",
-        "I, III dan IV",
-        "I, II, III dan IV"
+        "I & II",
+        "II & III",
+        "I, III & IV",
+        "I, II, III & IV"
       ],
       "marks": 1
     },
     {
-      "q": "Norman secara tidak sengaja menyentuh pokok kaktus. Pilih urutan tindak balas yang betul. I. Melihat keadaan tangan II. Merawat kesakitan III. Menjerit kesakitan IV. Menarik tangan",
+      "q": "Norman accidentally touched a cactus plant. Choose the correct sequence of his reactions.\nNorman secara tidak sengaja menyentuh pokok kaktus. Pilih urutan tindak balas yang betul.\nI. Inspecting the hand / Melihat keadaan tangan\nII. Treating the pain / Merawat kesakitan\nIII. Screaming in pain / Menjerit kesakitan\nIV. Pulling the hand away / Menarik tangan",
       "options": [
         "I, III, IV, II",
         "III, IV, I, II",

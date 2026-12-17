@@ -68,6 +68,7 @@
       }
       if ((m = p.match(/^\s*(\d+)\./))) return { nama: 'Bab ' + m[1], susun: [1, 'Bab', +m[1]] };
       if (/^\s*Pemahaman/i.test(p)) return { nama: 'Pemahaman', susun: [2, 'Pemahaman', 0] };
+      if (/^\s*Kancil/i.test(p)) return { nama: 'Kancil Science', susun: [2, 'Kancil', 0] };
       return { nama: 'Lain-lain', susun: [9, '', 0] };
     }
     const k = t.match(/^Kangaroo\s+(?:Pre-Ecolier|Ecolier|Benjamin|Cadet|Junior|Student)\s+(.*)$/i);

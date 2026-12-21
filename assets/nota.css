@@ -85,3 +85,11 @@
 .n-say svg { width: 24px; height: 24px; }
 .n-inti .n-say { background: #fff; color: var(--c); }
 .n-say.on { background: var(--sun); color: var(--ink); }
+
+/* Nota dwibahasa Inggeris–BM */
+.n-en .en { font-weight: 800; font-size: 1.06rem; line-height: 1.45; }
+.n-en h2 .en { font-size: 1.22rem; font-weight: 600; }
+.n-en .n-row .ms, .n-en .n-uji .ms, .n-en .n-bayang .ms { margin-top: 5px; }
+.n-en .n-kata .en { display: block; line-height: 1.3; font-size: 1.02rem; }
+.no-en .en, .no-en .sen { visibility: hidden; }
+.no-en h2 .en, .no-en .n-inti .en { visibility: visible; }

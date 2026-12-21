@@ -1,0 +1,631 @@
+{
+  "id": "sejarah-tahun-6-unit-01",
+  "title": "Sejarah Tahun 6 (Unit 01)",
+  "createdAt": "2026-12-21T14:01:46.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "🎈 小明一家每年9月16日都庆祝马来西亚日。马来西亚是在哪一年成立的？",
+      "options": [
+        "1963年",
+        "1957年",
+        "1965年",
+        "1961年"
+      ],
+      "marks": 1,
+      "py": "xiǎo míng yì jiā měi nián yuè rì dōu qìng zhù mǎ lái xī yà rì mǎ lái xī yà shì zài nǎ yì nián chéng lì de",
+      "optionsPy": [
+        "nián",
+        "nián",
+        "nián",
+        "nián"
+      ],
+      "ms": "🎈 Keluarga Xiao Ming menyambut Hari Malaysia pada 16 September setiap tahun. Pada tahun berapakah Malaysia ditubuhkan?",
+      "en": "🎈 Xiao Ming's family celebrates Malaysia Day on 16 September every year. In which year was Malaysia formed?",
+      "optionsMs": [
+        "1963",
+        "1957",
+        "1965",
+        "1961"
+      ],
+      "optionsEn": [
+        "1963",
+        "1957",
+        "1965",
+        "1961"
+      ]
+    },
+    {
+      "q": "✍️ 《马来西亚协定》是在哪个城市签署的？",
+      "options": [
+        "新加坡",
+        "伦敦",
+        "古晋",
+        "吉隆坡"
+      ],
+      "marks": 1,
+      "py": "mǎ lái xī yà xié dìng shì zài nǎ ge chéng shì qiān shǔ de",
+      "optionsPy": [
+        "xīn jiā pō",
+        "lún dūn",
+        "gǔ jìn",
+        "jí lóng pō"
+      ],
+      "ms": "✍️ Di bandar manakah Perjanjian Malaysia ditandatangani?",
+      "en": "✍️ In which city was the Malaysia Agreement signed?",
+      "optionsMs": [
+        "Singapura",
+        "London",
+        "Kuching",
+        "Kuala Lumpur"
+      ],
+      "optionsEn": [
+        "Singapore",
+        "London",
+        "Kuching",
+        "Kuala Lumpur"
+      ]
+    },
+    {
+      "q": "🏨 1961年，东姑阿都拉曼在哪里提出成立马来西亚的概念？",
+      "options": [
+        "伦敦马尔伯勒大楼",
+        "新加坡艾德菲酒店",
+        "沙巴亚庇市政厅",
+        "吉隆坡默迪卡体育场"
+      ],
+      "marks": 1,
+      "py": "nián dōng gū ā dū lā màn zài nǎ lǐ tí chū chéng lì mǎ lái xī yà de gài niàn",
+      "optionsPy": [
+        "lún dūn mǎ ěr bó lēi dà lóu",
+        "xīn jiā pō ài dé fēi jiǔ diàn",
+        "shā bā yà bì shì zhèng tīng",
+        "jí lóng pō mò dí kǎ tǐ yù chǎng"
+      ],
+      "ms": "🏨 Pada tahun 1961, di manakah Tunku Abdul Rahman mengemukakan gagasan penubuhan Malaysia?",
+      "en": "🏨 In 1961, where did Tunku Abdul Rahman put forward the idea of forming Malaysia?",
+      "optionsMs": [
+        "Marlborough House, London",
+        "Hotel Adelphi, Singapura",
+        "Dewan Bandaran Kota Kinabalu, Sabah",
+        "Stadium Merdeka, Kuala Lumpur"
+      ],
+      "optionsEn": [
+        "Marlborough House, London",
+        "Adelphi Hotel, Singapore",
+        "Kota Kinabalu Town Hall, Sabah",
+        "Merdeka Stadium, Kuala Lumpur"
+      ]
+    },
+    {
+      "q": "💡 1955年，哪一位马来亚联合邦首席部长提出了联合的概念？",
+      "options": [
+        "敦阿都拉萨",
+        "李光耀",
+        "东姑阿都拉曼",
+        "布拉西勋爵"
+      ],
+      "marks": 1,
+      "py": "nián nǎ yí wèi mǎ lái yà lián hé bāng shǒu xí bù zhǎng tí chū le lián hé de gài niàn",
+      "optionsPy": [
+        "dūn ā dū lā sà",
+        "lǐ guāng yào",
+        "dōng gū ā dū lā màn",
+        "bù lā xī xūn jué"
+      ],
+      "ms": "💡 Pada tahun 1955, Ketua Menteri Persekutuan Tanah Melayu yang manakah mengemukakan gagasan penggabungan?",
+      "en": "💡 In 1955, which Chief Minister of the Federation of Malaya put forward the idea of a union?",
+      "optionsMs": [
+        "Tun Abdul Razak Hussein",
+        "Lee Kuan Yew",
+        "Tunku Abdul Rahman Putra Al-Haj",
+        "Lord Brassey"
+      ],
+      "optionsEn": [
+        "Tun Abdul Razak Hussein",
+        "Lee Kuan Yew",
+        "Tunku Abdul Rahman Putra Al-Haj",
+        "Lord Brassey"
+      ]
+    },
+    {
+      "q": "🗺️ 看看地图。图中哪一个地方最后拒绝加入马来西亚？",
+      "options": [
+        "沙巴",
+        "新加坡",
+        "汶莱",
+        "砂拉越"
+      ],
+      "marks": 1,
+      "py": "kàn kàn dì tú tú zhōng nǎ yí gè dì fāng zuì hòu jù jué jiā rù mǎ lái xī yà",
+      "optionsPy": [
+        "shā bā",
+        "xīn jiā pō",
+        "wèn lái",
+        "shā lā yuè"
+      ],
+      "ms": "🗺️ Lihat peta. Tempat manakah dalam peta yang akhirnya menolak untuk menyertai Malaysia?",
+      "en": "🗺️ Look at the map. Which place on the map finally refused to join Malaysia?",
+      "optionsMs": [
+        "Sabah",
+        "Singapura",
+        "Brunei",
+        "Sarawak"
+      ],
+      "optionsEn": [
+        "Sabah",
+        "Singapore",
+        "Brunei",
+        "Sarawak"
+      ],
+      "image": "img/sejarah-tahun-6-unit-01/Q5.png"
+    },
+    {
+      "q": "🚪 新加坡在哪一年退出马来西亚？",
+      "options": [
+        "1963年",
+        "1966年",
+        "1965年",
+        "1961年"
+      ],
+      "marks": 1,
+      "py": "xīn jiā pō zài nǎ yì nián tuì chū mǎ lái xī yà",
+      "optionsPy": [
+        "nián",
+        "nián",
+        "nián",
+        "nián"
+      ],
+      "ms": "🚪 Pada tahun berapakah Singapura keluar dari Malaysia?",
+      "en": "🚪 In which year did Singapore leave Malaysia?",
+      "optionsMs": [
+        "1963",
+        "1966",
+        "1965",
+        "1961"
+      ],
+      "optionsEn": [
+        "1963",
+        "1966",
+        "1965",
+        "1961"
+      ]
+    },
+    {
+      "q": "🎉 宣布马来西亚成立的大典上，东姑阿都拉曼高呼了几声“默迪卡”？",
+      "options": [
+        "九声",
+        "三声",
+        "五声",
+        "七声"
+      ],
+      "marks": 1,
+      "py": "xuān bù mǎ lái xī yà chéng lì de dà diǎn shàng dōng gū ā dū lā màn gāo hū le jǐ shēng mò dí kǎ",
+      "optionsPy": [
+        "jiǔ shēng",
+        "sān shēng",
+        "wǔ shēng",
+        "qī shēng"
+      ],
+      "ms": "🎉 Dalam upacara pengisytiharan penubuhan Malaysia, berapa kalikah Tunku Abdul Rahman melaungkan “Merdeka”?",
+      "en": "🎉 At the ceremony proclaiming the formation of Malaysia, how many times did Tunku Abdul Rahman shout “Merdeka”?",
+      "optionsMs": [
+        "Sembilan kali",
+        "Tiga kali",
+        "Lima kali",
+        "Tujuh kali"
+      ],
+      "optionsEn": [
+        "Nine times",
+        "Three times",
+        "Five times",
+        "Seven times"
+      ]
+    },
+    {
+      "q": "📰 1963年至1966年，印度尼西亚对马来西亚采取了什么政策？",
+      "options": [
+        "对抗政策",
+        "友好政策",
+        "合作政策",
+        "协商政策"
+      ],
+      "marks": 1,
+      "py": "nián zhì nián yìn dù ní xī yà duì mǎ lái xī yà cǎi qǔ le shén me zhèng cè",
+      "optionsPy": [
+        "duì kàng zhèng cè",
+        "yǒu hǎo zhèng cè",
+        "hé zuò zhèng cè",
+        "xié shāng zhèng cè"
+      ],
+      "ms": "📰 Dari tahun 1963 hingga 1966, apakah dasar yang diambil oleh Indonesia terhadap Malaysia?",
+      "en": "📰 From 1963 to 1966, what policy did Indonesia adopt towards Malaysia?",
+      "optionsMs": [
+        "Dasar Konfrontasi",
+        "Dasar persahabatan",
+        "Dasar kerjasama",
+        "Dasar perundingan"
+      ],
+      "optionsEn": [
+        "Confrontation policy",
+        "Friendship policy",
+        "Cooperation policy",
+        "Negotiation policy"
+      ]
+    },
+    {
+      "q": "📅 看看时间线。1962年1月17日发生了什么事？",
+      "options": [
+        "成立葛波委员会",
+        "新加坡举行公投",
+        "东姑访问砂拉越",
+        "联合国派调查团"
+      ],
+      "marks": 1,
+      "py": "kàn kàn shí jiān xiàn nián yuè rì fā shēng le shén me shì",
+      "optionsPy": [
+        "chéng lì gě bō wěi yuán huì",
+        "xīn jiā pō jǔ xíng gōng tóu",
+        "dōng gū fǎng wèn shā lā yuè",
+        "lián hé guó pài diào chá tuán"
+      ],
+      "ms": "📅 Lihat garis masa. Apakah peristiwa yang berlaku pada 17 Januari 1962?",
+      "en": "📅 Look at the timeline. What happened on 17 January 1962?",
+      "optionsMs": [
+        "Suruhanjaya Cobbold ditubuhkan",
+        "Singapura mengadakan referendum",
+        "Tunku melawat Sarawak",
+        "PBB menghantar misi penyiasatan"
+      ],
+      "optionsEn": [
+        "The Cobbold Commission was set up",
+        "Singapore held a referendum",
+        "Tunku visited Sarawak",
+        "The UN sent a fact-finding mission"
+      ],
+      "image": "img/sejarah-tahun-6-unit-01/Q9.png"
+    },
+    {
+      "q": "🔍 成立葛波委员会的目的是什么？",
+      "options": [
+        "对付印度尼西亚的对抗",
+        "制定砂拉越与沙巴宪法",
+        "收集砂拉越与沙巴民意",
+        "举行新加坡人民公投"
+      ],
+      "marks": 1,
+      "py": "chéng lì gě bō wěi yuán huì de mù dì shì shén me",
+      "optionsPy": [
+        "duì fù yìn dù ní xī yà de duì kàng",
+        "zhì dìng shā lā yuè yǔ shā bā xiàn fǎ",
+        "shōu jí shā lā yuè yǔ shā bā mín yì",
+        "jǔ xíng xīn jiā pō rén mín gōng tóu"
+      ],
+      "ms": "🔍 Apakah tujuan Suruhanjaya Cobbold ditubuhkan?",
+      "en": "🔍 What was the purpose of setting up the Cobbold Commission?",
+      "optionsMs": [
+        "Menghadapi konfrontasi Indonesia",
+        "Menggubal perlembagaan Sarawak dan Sabah",
+        "Mendapatkan pandangan rakyat Sarawak dan Sabah",
+        "Mengadakan referendum rakyat Singapura"
+      ],
+      "optionsEn": [
+        "To deal with Indonesia's confrontation",
+        "To draft a constitution for Sarawak and Sabah",
+        "To gather the views of the people of Sarawak and Sabah",
+        "To hold a referendum for Singaporeans"
+      ]
+    },
+    {
+      "q": "🛡️ 成立马来西亚可以“保障国家安全”，主要是为了抵御什么？",
+      "options": [
+        "菲律宾的控诉",
+        "共产党的威胁",
+        "海盗的威胁",
+        "汶莱的反对"
+      ],
+      "marks": 1,
+      "py": "chéng lì mǎ lái xī yà kě yǐ bǎo zhàng guó jiā ān quán zhǔ yào shì wèi le dǐ yù shén me",
+      "optionsPy": [
+        "fēi lǜ bīn de kòng sù",
+        "gòng chǎn dǎng de wēi xié",
+        "hǎi dào de wēi xié",
+        "wèn lái de fǎn duì"
+      ],
+      "ms": "🛡️ Penubuhan Malaysia dapat “menjamin keselamatan negara”. Ancaman apakah yang terutama ingin dihalang?",
+      "en": "🛡️ Forming Malaysia could “protect national security”. What threat was it mainly meant to resist?",
+      "optionsMs": [
+        "Tuntutan Filipina",
+        "Ancaman komunis",
+        "Ancaman lanun",
+        "Bantahan Brunei"
+      ],
+      "optionsEn": [
+        "The Philippines' claim",
+        "The communist threat",
+        "The threat of pirates",
+        "Brunei's objection"
+      ]
+    },
+    {
+      "q": "⚖️ 为什么除了新加坡，还要让砂拉越、沙巴和汶莱一起加入？",
+      "options": [
+        "反对对抗政策",
+        "增加旅游景点",
+        "方便签署协定",
+        "平衡族群结构"
+      ],
+      "marks": 1,
+      "py": "wèi shén me chú le xīn jiā pō hái yào ràng shā lā yuè shā bā hé wèn lái yì qǐ jiā rù",
+      "optionsPy": [
+        "fǎn duì duì kàng zhèng cè",
+        "zēng jiā lǚ yóu jǐng diǎn",
+        "fāng biàn qiān shǔ xié dìng",
+        "píng héng zú qún jié gòu"
+      ],
+      "ms": "⚖️ Mengapakah selain Singapura, Sarawak, Sabah dan Brunei juga diajak bergabung?",
+      "en": "⚖️ Why were Sarawak, Sabah and Brunei also invited to join, not just Singapore?",
+      "optionsMs": [
+        "Menentang dasar konfrontasi",
+        "Menambah tempat pelancongan",
+        "Memudahkan tandatangan perjanjian",
+        "Mengimbangi komposisi kaum"
+      ],
+      "optionsEn": [
+        "To oppose the confrontation policy",
+        "To add tourist spots",
+        "To make signing the agreement easier",
+        "To balance the ethnic composition"
+      ]
+    },
+    {
+      "q": "🎭 美美在“Hot Seat”活动扮演沙统 (USNO) 领袖，向沙巴人民解释成立马来西亚的缘由。她扮演谁？",
+      "options": [
+        "敦善班丹",
+        "敦拿督慕斯达法哈仑",
+        "李光耀",
+        "敦天猛公朱加巴里恩"
+      ],
+      "marks": 1,
+      "py": "měi měi zài huó dòng bàn yǎn shā tǒng lǐng xiù xiàng shā bā rén mín jiě shì chéng lì mǎ lái xī yà de yuán yóu tā bàn yǎn shuí",
+      "optionsPy": [
+        "dūn shàn bān dān",
+        "dūn ná dū mù sī dá fǎ hā lún",
+        "lǐ guāng yào",
+        "dūn tiān měng gōng zhū jiā bā lǐ ēn"
+      ],
+      "ms": "🎭 Dalam aktiviti “Hot Seat”, Mei Mei berlakon sebagai pemimpin USNO yang menerangkan sebab penubuhan Malaysia kepada rakyat Sabah. Siapakah watak lakonannya?",
+      "en": "🎭 In a “Hot Seat” activity, Mei Mei plays the USNO leader who explained the reasons for forming Malaysia to the people of Sabah. Who is she playing?",
+      "optionsMs": [
+        "Tun V. T. Sambanthan",
+        "Tun Datu Mustapha Datu Harun",
+        "Lee Kuan Yew",
+        "Tun Temenggung Jugah anak Barieng"
+      ],
+      "optionsEn": [
+        "Tun V. T. Sambanthan",
+        "Tun Datu Mustapha Datu Harun",
+        "Lee Kuan Yew",
+        "Tun Temenggung Jugah anak Barieng"
+      ]
+    },
+    {
+      "q": "⏳ 以下哪一件事是在签署《马来西亚协定》之后才发生的？",
+      "options": [
+        "新加坡举行公投",
+        "成立马来西亚忠诚委员会",
+        "成立葛波委员会",
+        "宣布马来西亚成立"
+      ],
+      "marks": 1,
+      "py": "yǐ xià nǎ yí jiàn shì shì zài qiān shǔ mǎ lái xī yà xié dìng zhī hòu cái fā shēng de",
+      "optionsPy": [
+        "xīn jiā pō jǔ xíng gōng tóu",
+        "chéng lì mǎ lái xī yà zhōng chéng wěi yuán huì",
+        "chéng lì gě bō wěi yuán huì",
+        "xuān bù mǎ lái xī yà chéng lì"
+      ],
+      "ms": "⏳ Peristiwa manakah yang berlaku selepas Perjanjian Malaysia ditandatangani?",
+      "en": "⏳ Which event happened after the Malaysia Agreement was signed?",
+      "optionsMs": [
+        "Referendum di Singapura",
+        "Penubuhan Jawatankuasa Setia Kawan Malaysia (JSKM)",
+        "Penubuhan Suruhanjaya Cobbold",
+        "Pengisytiharan penubuhan Malaysia"
+      ],
+      "optionsEn": [
+        "The referendum in Singapore",
+        "Setting up the Malaysia Solidarity Consultative Committee (JSKM)",
+        "Setting up the Cobbold Commission",
+        "The proclamation of Malaysia"
+      ]
+    },
+    {
+      "q": "📊 看看圆形图。葛波委员会的报告显示，砂拉越与沙巴有多少人民支持成立马来西亚？",
+      "options": [
+        "三分之二",
+        "三分之一",
+        "四分之一",
+        "二分之一"
+      ],
+      "marks": 1,
+      "py": "kàn kàn yuán xíng tú gě bō wěi yuán huì de bào gào xiǎn shì shā lā yuè yǔ shā bā yǒu duō shǎo rén mín zhī chí chéng lì mǎ lái xī yà",
+      "optionsPy": [
+        "sān fēn zhī èr",
+        "sān fēn zhī yī",
+        "sì fēn zhī yī",
+        "èr fēn zhī yī"
+      ],
+      "ms": "📊 Lihat carta pai. Laporan Suruhanjaya Cobbold menunjukkan berapa banyak rakyat Sarawak dan Sabah menyokong penubuhan Malaysia?",
+      "en": "📊 Look at the pie chart. According to the Cobbold Commission report, how many people in Sarawak and Sabah supported forming Malaysia?",
+      "optionsMs": [
+        "Dua pertiga",
+        "Satu pertiga",
+        "Satu perempat",
+        "Satu perdua (separuh)"
+      ],
+      "optionsEn": [
+        "Two thirds",
+        "One third",
+        "One quarter",
+        "One half"
+      ],
+      "image": "img/sejarah-tahun-6-unit-01/Q15.png"
+    },
+    {
+      "q": "🤝 成立马来西亚时，各方领袖主要靠什么方法取得成功？",
+      "options": [
+        "协商与合作",
+        "打仗比输赢",
+        "互相不理会",
+        "各自做决定"
+      ],
+      "marks": 1,
+      "py": "chéng lì mǎ lái xī yà shí gè fāng lǐng xiù zhǔ yào kào shén me fāng fǎ qǔ dé chéng gōng",
+      "optionsPy": [
+        "xié shāng yǔ hé zuò",
+        "dǎ zhàng bǐ shū yíng",
+        "hù xiāng bù lǐ huì",
+        "gè zì zuò jué dìng"
+      ],
+      "ms": "🤝 Semasa penubuhan Malaysia, apakah cara utama para pemimpin mencapai kejayaan?",
+      "en": "🤝 When Malaysia was formed, what was the main way the leaders succeeded?",
+      "optionsMs": [
+        "Berunding dan bekerjasama",
+        "Berperang untuk menang",
+        "Tidak mempedulikan satu sama lain",
+        "Membuat keputusan sendiri-sendiri"
+      ],
+      "optionsEn": [
+        "Negotiation and cooperation",
+        "Fighting to win",
+        "Ignoring one another",
+        "Each deciding alone"
+      ]
+    },
+    {
+      "q": "🎆 9月16日马来西亚日，你和家人可以怎样做来表示团结？",
+      "options": [
+        "在家睡一整天",
+        "只和同族朋友玩",
+        "不理会国家节日",
+        "和各族朋友庆祝"
+      ],
+      "marks": 1,
+      "py": "yuè rì mǎ lái xī yà rì nǐ hé jiā rén kě yǐ zěn yàng zuò lái biǎo shì tuán jié",
+      "optionsPy": [
+        "zài jiā shuì yì zhěng tiān",
+        "zhǐ hé tóng zú péng yǒu wán",
+        "bù lǐ huì guó jiā jié rì",
+        "hé gè zú péng yǒu qìng zhù"
+      ],
+      "ms": "🎆 Pada Hari Malaysia 16 September, apakah yang boleh kamu dan keluarga lakukan untuk menunjukkan perpaduan?",
+      "en": "🎆 On Malaysia Day, 16 September, what can you and your family do to show unity?",
+      "optionsMs": [
+        "Tidur di rumah sepanjang hari",
+        "Bermain dengan kawan sekaum sahaja",
+        "Tidak mempedulikan hari kebangsaan",
+        "Menyambut bersama kawan pelbagai kaum"
+      ],
+      "optionsEn": [
+        "Sleep at home all day",
+        "Play only with friends of the same race",
+        "Ignore the national day",
+        "Celebrate with friends of all races"
+      ]
+    },
+    {
+      "q": "📚 小组活动时大家意见不同，阿里想起成立马来西亚的历史教诲。他应该怎么做？",
+      "options": [
+        "马上退出小组",
+        "大声和组员吵架",
+        "耐心协商找共识",
+        "自己一个人决定"
+      ],
+      "marks": 1,
+      "py": "xiǎo zǔ huó dòng shí dà jiā yì jiàn bù tóng ā lǐ xiǎng qǐ chéng lì mǎ lái xī yà de lì shǐ jiào huì tā yīng gāi zěn me zuò",
+      "optionsPy": [
+        "mǎ shàng tuì chū xiǎo zǔ",
+        "dà shēng hé zǔ yuán chǎo jià",
+        "nài xīn xié shāng zhǎo gòng shí",
+        "zì jǐ yí gè rén jué dìng"
+      ],
+      "ms": "📚 Ahli kumpulan tidak sependapat semasa aktiviti. Ali teringat pengajaran sejarah penubuhan Malaysia. Apakah yang patut dia lakukan?",
+      "en": "📚 The group members disagree during an activity. Ali remembers the lesson from the formation of Malaysia. What should he do?",
+      "optionsMs": [
+        "Keluar dari kumpulan serta-merta",
+        "Bertengkar dengan ahli kumpulan",
+        "Berunding dengan sabar untuk mencapai kata sepakat",
+        "Membuat keputusan seorang diri"
+      ],
+      "optionsEn": [
+        "Quit the group right away",
+        "Argue loudly with the group",
+        "Discuss patiently to reach agreement",
+        "Decide everything alone"
+      ]
+    },
+    {
+      "q": "🌏 马来西亚与印度尼西亚、菲律宾的紧张关系最后得到缓解，这说明了什么？",
+      "options": [
+        "对抗才能解决问题",
+        "战争比协商有效",
+        "国家不需要邻国",
+        "国际合作带来稳定"
+      ],
+      "marks": 1,
+      "py": "mǎ lái xī yà yǔ yìn dù ní xī yà fēi lǜ bīn de jǐn zhāng guān xì zuì hòu dé dào huǎn jiě zhè shuō míng le shén me",
+      "optionsPy": [
+        "duì kàng cái néng jiě jué wèn tí",
+        "zhàn zhēng bǐ xié shāng yǒu xiào",
+        "guó jiā bù xū yào lín guó",
+        "guó jì hé zuò dài lái wěn dìng"
+      ],
+      "ms": "🌏 Ketegangan antara Malaysia dengan Indonesia dan Filipina akhirnya reda. Apakah yang ditunjukkan oleh perkara ini?",
+      "en": "🌏 Tension between Malaysia, Indonesia and the Philippines finally eased. What does this show?",
+      "optionsMs": [
+        "Konfrontasi sahaja menyelesaikan masalah",
+        "Perang lebih berkesan daripada berunding",
+        "Negara tidak memerlukan jiran",
+        "Kerjasama antarabangsa membawa kestabilan"
+      ],
+      "optionsEn": [
+        "Only confrontation solves problems",
+        "War works better than negotiation",
+        "A country does not need neighbours",
+        "International cooperation brings stability"
+      ]
+    },
+    {
+      "q": "🙏 身为马来西亚人，我们应该怎样对待促成马来西亚成立的功臣？",
+      "options": [
+        "批评他们的决定",
+        "珍惜他们的贡献",
+        "只记得一位领袖",
+        "忘记他们的名字"
+      ],
+      "marks": 1,
+      "py": "shēn wèi mǎ lái xī yà rén wǒ men yīng gāi zěn yàng duì dài cù chéng mǎ lái xī yà chéng lì de gōng chén",
+      "optionsPy": [
+        "pī píng tā men de jué dìng",
+        "zhēn xī tā men de gòng xiàn",
+        "zhǐ jì de yí wèi lǐng xiù",
+        "wàng jì tā men de míng zì"
+      ],
+      "ms": "🙏 Sebagai rakyat Malaysia, bagaimanakah kita patut melayan tokoh yang berjasa menubuhkan Malaysia?",
+      "en": "🙏 As Malaysians, how should we treat the leaders who helped form Malaysia?",
+      "optionsMs": [
+        "Mengkritik keputusan mereka",
+        "Menghargai sumbangan mereka",
+        "Mengingati seorang pemimpin sahaja",
+        "Melupakan nama mereka"
+      ],
+      "optionsEn": [
+        "Criticise their decisions",
+        "Appreciate their contributions",
+        "Remember only one leader",
+        "Forget their names"
+      ]
+    }
+  ]
+}

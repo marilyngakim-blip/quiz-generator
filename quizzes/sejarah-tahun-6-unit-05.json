@@ -1,0 +1,630 @@
+{
+  "id": "sejarah-tahun-6-unit-05",
+  "title": "Sejarah Tahun 6 (Unit 05)",
+  "createdAt": "2026-12-21T14:01:46.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "📖 伊斯兰教的圣典是什么？",
+      "options": [
+        "《道德经》",
+        "《圣经》",
+        "《吠陀经》",
+        "《古兰经》"
+      ],
+      "marks": 1,
+      "py": "yī sī lán jiào de shèng diǎn shì shén me",
+      "optionsPy": [
+        "dào dé jīng",
+        "shèng jīng",
+        "fèi tuó jīng",
+        "gǔ lán jīng"
+      ],
+      "ms": "📖 Apakah kitab suci agama Islam?",
+      "en": "📖 What is the holy book of Islam?",
+      "optionsMs": [
+        "Tao Te Ching (Daodejing)",
+        "Bible",
+        "Kitab Veda",
+        "Al-Quran"
+      ],
+      "optionsEn": [
+        "The Tao Te Ching",
+        "The Bible",
+        "The Vedas",
+        "The Quran"
+      ]
+    },
+    {
+      "q": "🙏 锡克教是由谁创立的？",
+      "options": [
+        "老子",
+        "悉达多·乔答摩",
+        "宗师纳纳克",
+        "孔子"
+      ],
+      "marks": 1,
+      "py": "xī kè jiào shì yóu shuí chuàng lì de",
+      "optionsPy": [
+        "lǎo zi",
+        "xī dá duō qiáo dá mó",
+        "zōng shī nà nà kè",
+        "kǒng zǐ"
+      ],
+      "ms": "🙏 Siapakah pengasas agama Sikh?",
+      "en": "🙏 Who founded Sikhism?",
+      "optionsMs": [
+        "Lao Tzu (Laozi)",
+        "Siddhartha Gautama",
+        "Guru Nanak",
+        "Confucius"
+      ],
+      "optionsEn": [
+        "Laozi",
+        "Siddhartha Gautama",
+        "Guru Nanak",
+        "Confucius"
+      ]
+    },
+    {
+      "q": "⛪ 基督教徒在哪里进行宗教活动？",
+      "options": [
+        "清真寺",
+        "兴都庙",
+        "教堂",
+        "谒师所"
+      ],
+      "marks": 1,
+      "py": "jī dū jiào tú zài nǎ lǐ jìn xíng zōng jiào huó dòng",
+      "optionsPy": [
+        "qīng zhēn sì",
+        "xīng dū miào",
+        "jiào táng",
+        "yè shī suǒ"
+      ],
+      "ms": "⛪ Di manakah penganut Kristian menjalankan aktiviti keagamaan?",
+      "en": "⛪ Where do Christians carry out religious activities?",
+      "optionsMs": [
+        "Masjid",
+        "Kuil Hindu",
+        "Gereja",
+        "Gurdwara"
+      ],
+      "optionsEn": [
+        "Mosque",
+        "Hindu temple",
+        "Church",
+        "Gurdwara"
+      ]
+    },
+    {
+      "q": "🏯 暹罗族的佛寺被称为什么？",
+      "options": [
+        "樾",
+        "清真寺",
+        "教堂",
+        "谒师所"
+      ],
+      "marks": 1,
+      "py": "xiān luó zú de fó sì bèi chēng wéi shén me",
+      "optionsPy": [
+        "yuè",
+        "qīng zhēn sì",
+        "jiào táng",
+        "yè shī suǒ"
+      ],
+      "ms": "🏯 Apakah nama tokong Buddha kaum Siam?",
+      "en": "🏯 What is a Siamese Buddhist temple called?",
+      "optionsMs": [
+        "Wat",
+        "Masjid",
+        "Gereja",
+        "Gurdwara"
+      ],
+      "optionsEn": [
+        "Wat",
+        "Mosque",
+        "Church",
+        "Gurdwara"
+      ]
+    },
+    {
+      "q": "☯️ 道教的经典是什么？",
+      "options": [
+        "《论语》",
+        "《圣训》",
+        "《道德经》",
+        "《大藏经》"
+      ],
+      "marks": 1,
+      "py": "dào jiào de jīng diǎn shì shén me",
+      "optionsPy": [
+        "lún yǔ",
+        "shèng xùn",
+        "dào dé jīng",
+        "dà zàng jīng"
+      ],
+      "ms": "☯️ Apakah kitab agama Tao?",
+      "en": "☯️ What is the scripture of Taoism?",
+      "optionsMs": [
+        "Analects (Lunyu)",
+        "Hadis",
+        "Tao Te Ching (Daodejing)",
+        "Tripitaka"
+      ],
+      "optionsEn": [
+        "The Analects",
+        "The Hadith",
+        "Tao Te Ching (Daodejing)",
+        "The Tripitaka"
+      ]
+    },
+    {
+      "q": "🕌 吉隆坡国家清真寺可以同时容纳多少名信徒？",
+      "options": [
+        "10000名",
+        "5000名",
+        "50000名",
+        "15000名"
+      ],
+      "marks": 1,
+      "py": "jí lóng pō guó jiā qīng zhēn sì kě yǐ tóng shí róng nà duō shǎo míng xìn tú",
+      "optionsPy": [
+        "míng",
+        "míng",
+        "míng",
+        "míng"
+      ],
+      "ms": "🕌 Masjid Negara, Kuala Lumpur boleh memuatkan berapa orang jemaah pada satu masa?",
+      "en": "🕌 How many worshippers can the National Mosque in Kuala Lumpur hold at one time?",
+      "optionsMs": [
+        "10 000 orang",
+        "5 000 orang",
+        "50 000 orang",
+        "15 000 orang"
+      ],
+      "optionsEn": [
+        "10,000",
+        "5,000",
+        "50,000",
+        "15,000"
+      ]
+    },
+    {
+      "q": "🪟 我国唯一一座玻璃兴都庙位于哪一个州？",
+      "options": [
+        "柔佛",
+        "马六甲",
+        "雪兰莪",
+        "槟城"
+      ],
+      "marks": 1,
+      "py": "wǒ guó wéi yī yī zuò bō lí xīng dū miào wèi yú nǎ yí gè zhōu",
+      "optionsPy": [
+        "róu fú",
+        "mǎ liù jiǎ",
+        "xuě lán é",
+        "bīn chéng"
+      ],
+      "ms": "🪟 Satu-satunya kuil Hindu kaca di negara kita terletak di negeri mana?",
+      "en": "🪟 Our country's only glass Hindu temple is in which state?",
+      "optionsMs": [
+        "Johor",
+        "Melaka",
+        "Selangor",
+        "Pulau Pinang"
+      ],
+      "optionsEn": [
+        "Johor",
+        "Malacca",
+        "Selangor",
+        "Penang"
+      ]
+    },
+    {
+      "q": "📜 伊斯兰教是联邦宗教，这列明在《联邦宪法》第几条？",
+      "options": [
+        "第三条",
+        "第十一条",
+        "第五条",
+        "第一条"
+      ],
+      "marks": 1,
+      "py": "yī sī lán jiào shì lián bāng zōng jiào zhè liè míng zài lián bāng xiàn fǎ dì jǐ tiáo",
+      "optionsPy": [
+        "dì sān tiáo",
+        "dì shí yī tiáo",
+        "dì wǔ tiáo",
+        "dì yī tiáo"
+      ],
+      "ms": "📜 Islam sebagai agama Persekutuan dinyatakan dalam Perkara berapa Perlembagaan Persekutuan?",
+      "en": "📜 Islam as the religion of the Federation is stated in which Article of the Federal Constitution?",
+      "optionsMs": [
+        "Perkara 3",
+        "Perkara 11",
+        "Perkara 5",
+        "Perkara 1"
+      ],
+      "optionsEn": [
+        "Article 3",
+        "Article 11",
+        "Article 5",
+        "Article 1"
+      ]
+    },
+    {
+      "q": "🕰️ 看看表格。哪一座宗教场所兴建得最早？",
+      "options": [
+        "沙巴圣迈哥勒教堂",
+        "槟城风车路锡克庙",
+        "马六甲青云亭",
+        "诗巫阿尔卡迪姆清真寺"
+      ],
+      "marks": 1,
+      "py": "kàn kàn biǎo gé nǎ yí zuò zōng jiào chǎng suǒ xīng jiàn de zuì zǎo",
+      "optionsPy": [
+        "shā bā shèng mài gē lēi jiào táng",
+        "bīn chéng fēng chē lù xī kè miào",
+        "mǎ liù jiǎ qīng yún tíng",
+        "shī wū ā ěr kǎ dí mǔ qīng zhēn sì"
+      ],
+      "ms": "🕰️ Lihat jadual. Rumah ibadat manakah yang paling awal dibina?",
+      "en": "🕰️ Look at the table. Which place of worship was built the earliest?",
+      "optionsMs": [
+        "Gereja St. Michael, Sandakan, Sabah",
+        "Wadda Gurdwara Sahib, Pulau Pinang",
+        "Tokong Cheng Hoon Teng, Melaka",
+        "Masjid Al-Qadim, Sibu"
+      ],
+      "optionsEn": [
+        "St. Michael's Church, Sandakan, Sabah",
+        "Wadda Gurdwara Sahib, Penang",
+        "Cheng Hoon Teng Temple, Malacca",
+        "Al-Qadim Mosque, Sibu"
+      ],
+      "image": "img/sejarah-tahun-6-unit-05/Q9.png"
+    },
+    {
+      "q": "🔍 看看图。锡克教徒的宗教场所“？”叫什么？",
+      "options": [
+        "庙",
+        "谒师所",
+        "教堂",
+        "樾"
+      ],
+      "marks": 1,
+      "py": "kàn kàn tú xī kè jiào tú de zōng jiào chǎng suǒ jiào shén me",
+      "optionsPy": [
+        "miào",
+        "yè shī suǒ",
+        "jiào táng",
+        "yuè"
+      ],
+      "ms": "🔍 Lihat gambar. Apakah nama rumah ibadat penganut Sikh yang bertanda “？”?",
+      "en": "🔍 Look at the picture. What is the Sikh place of worship marked “？” called?",
+      "optionsMs": [
+        "Tokong",
+        "Gurdwara",
+        "Gereja",
+        "Wat"
+      ],
+      "optionsEn": [
+        "Temple (tokong)",
+        "Gurdwara",
+        "Church",
+        "Wat"
+      ],
+      "image": "img/sejarah-tahun-6-unit-05/Q10.png"
+    },
+    {
+      "q": "⚖️ 兴都教徒相信“业报说”，意思是什么？",
+      "options": [
+        "要孝顺父母和守礼",
+        "只崇拜真主阿拉",
+        "生命只有一次就结束",
+        "善有善报，恶有恶报"
+      ],
+      "marks": 1,
+      "py": "xīng dū jiào tú xiāng xìn yè bào shuō yì si shì shén me",
+      "optionsPy": [
+        "yào xiào shùn fù mǔ hé shǒu lǐ",
+        "zhǐ chóng bài zhēn zhǔ ā lā",
+        "shēng mìng zhǐ yǒu yí cì jiù jié shù",
+        "shàn yǒu shàn bào è yǒu è bào"
+      ],
+      "ms": "⚖️ Penganut Hindu percaya kepada “karma”. Apakah maksudnya?",
+      "en": "⚖️ Hindus believe in “karma”. What does it mean?",
+      "optionsMs": [
+        "Taat kepada ibu bapa dan bersopan",
+        "Menyembah Allah SWT sahaja",
+        "Hidup hanya sekali dan terus berakhir",
+        "Perbuatan baik dibalas baik, perbuatan jahat dibalas jahat"
+      ],
+      "optionsEn": [
+        "Respect parents and good manners",
+        "Worship only Allah",
+        "Life happens only once and then ends",
+        "Good deeds bring good results, bad deeds bring bad results"
+      ]
+    },
+    {
+      "q": "☸️ 佛教徒要实现“四圣谛”，就必须遵循什么？",
+      "options": [
+        "业报说",
+        "六信",
+        "八正道",
+        "五功"
+      ],
+      "marks": 1,
+      "py": "fó jiào tú yào shí xiàn sì shèng dì jiù bì xū zūn xún shén me",
+      "optionsPy": [
+        "yè bào shuō",
+        "liù xìn",
+        "bā zhèng dào",
+        "wǔ gōng"
+      ],
+      "ms": "☸️ Untuk mencapai “Empat Kebenaran Mulia”, penganut Buddha mesti mengikut apa?",
+      "en": "☸️ To realise the “Four Noble Truths”, what must Buddhists follow?",
+      "optionsMs": [
+        "Karma",
+        "Rukun Iman",
+        "Jalan Lapan Lapis Mulia",
+        "Rukun Islam"
+      ],
+      "optionsEn": [
+        "Karma",
+        "The Six Articles of Faith",
+        "The Noble Eightfold Path",
+        "The Five Pillars of Islam"
+      ]
+    },
+    {
+      "q": "🌊 凯利岛上的玛美里族原住民为什么举行祭海仪式？",
+      "options": [
+        "为病人驱邪两夜",
+        "祈求海神保佑与宽恕",
+        "酬谢京诺罗兴岸",
+        "庆祝丰收节吃大餐"
+      ],
+      "marks": 1,
+      "py": "kǎi lì dǎo shàng de mǎ měi lǐ zú yuán zhù mín wèi shén me jǔ xíng jì hǎi yí shì",
+      "optionsPy": [
+        "wèi bìng rén qū xié liǎng yè",
+        "qí qiú hǎi shén bǎo yòu yǔ kuān shù",
+        "chóu xiè jīng nuò luó xīng àn",
+        "qìng zhù fēng shōu jié chī dà cān"
+      ],
+      "ms": "🌊 Mengapakah Orang Asli Mah Meri di Pulau Carey mengadakan upacara pemujaan laut?",
+      "en": "🌊 Why do the Mah Meri Orang Asli on Carey Island hold a sea ritual?",
+      "optionsMs": [
+        "Menghalau roh jahat pesakit dua malam",
+        "Memohon perlindungan dan keampunan semangat laut",
+        "Berterima kasih kepada Kinorohingan",
+        "Menyambut pesta menuai dengan jamuan"
+      ],
+      "optionsEn": [
+        "To drive evil from a sick person for two nights",
+        "To ask the sea spirit for protection and forgiveness",
+        "To thank Kinorohingan",
+        "To celebrate the harvest with a feast"
+      ]
+    },
+    {
+      "q": "🌙 比沙雅族为什么进行长达两夜的“塔马鲁克”仪式？",
+      "options": [
+        "酬谢稻神",
+        "为病人驱邪",
+        "祭祀祖先灵魂",
+        "宴请所有客人"
+      ],
+      "marks": 1,
+      "py": "bǐ shā yǎ zú wèi shén me jìn xíng cháng dá liǎng yè de tǎ mǎ lǔ kè yí shì",
+      "optionsPy": [
+        "chóu xiè dào shén",
+        "wèi bìng rén qū xié",
+        "jì sì zǔ xiān líng hún",
+        "yàn qǐng suǒ yǒu kè rén"
+      ],
+      "ms": "🌙 Mengapakah kaum Bisaya mengadakan upacara “Tamarok” selama dua malam?",
+      "en": "🌙 Why do the Bisaya hold the two-night “Tamarok” ritual?",
+      "optionsMs": [
+        "Berterima kasih kepada semangat padi",
+        "Menghalau roh jahat daripada pesakit",
+        "Memuja roh nenek moyang",
+        "Menjamu semua tetamu"
+      ],
+      "optionsEn": [
+        "To thank the rice spirit",
+        "To drive evil spirits away from the sick",
+        "To honour ancestors' spirits",
+        "To feast all the guests"
+      ]
+    },
+    {
+      "q": "👑 任何改变《联邦宪法》中伊斯兰教地位的事项，必须获得谁的御准？",
+      "options": [
+        "各宗教团体领袖",
+        "首相与全体国会议员",
+        "马来亚宪法委员会",
+        "国家元首和马来统治者"
+      ],
+      "marks": 1,
+      "py": "rèn hé gǎi biàn lián bāng xiàn fǎ zhōng yī sī lán jiào dì wèi de shì xiàng bì xū huò dé shéi de yù zhǔn",
+      "optionsPy": [
+        "gè zōng jiào tuán tǐ lǐng xiù",
+        "shǒu xiàng yǔ quán tǐ guó huì yì yuán",
+        "mǎ lái yà xiàn fǎ wěi yuán huì",
+        "guó jiā yuán shǒu hé mǎ lái tǒng zhì zhě"
+      ],
+      "ms": "👑 Sebarang perubahan kedudukan Islam dalam Perlembagaan Persekutuan mesti mendapat perkenan siapa?",
+      "en": "👑 Any change to the position of Islam in the Federal Constitution must get the consent of whom?",
+      "optionsMs": [
+        "Pemimpin kumpulan agama",
+        "Perdana Menteri dan semua Ahli Parlimen",
+        "Suruhanjaya Perlembagaan Tanah Melayu",
+        "Yang di-Pertuan Agong dan Raja-Raja Melayu"
+      ],
+      "optionsEn": [
+        "Leaders of religious groups",
+        "The Prime Minister and all MPs",
+        "The Malayan Constitutional Commission",
+        "The Yang di-Pertuan Agong and the Malay Rulers"
+      ]
+    },
+    {
+      "q": "📜 根据《联邦宪法》第十一条，莎莉和同学可以信奉不同的宗教。这表示什么？",
+      "options": [
+        "宗教必须全部相同",
+        "人人有权信奉宗教",
+        "只能信奉一种宗教",
+        "不可以在家祈祷"
+      ],
+      "marks": 1,
+      "py": "gēn jù lián bāng xiàn fǎ dì shí yī tiáo shā lì hé tóng xué kě yǐ xìn fèng bù tóng de zōng jiào zhè biǎo shì shén me",
+      "optionsPy": [
+        "zōng jiào bì xū quán bù xiāng tóng",
+        "rén rén yǒu quán xìn fèng zōng jiào",
+        "zhǐ néng xìn fèng yì zhǒng zōng jiào",
+        "bù kě yǐ zài jiā qí dǎo"
+      ],
+      "ms": "📜 Menurut Perkara 11 Perlembagaan Persekutuan, Sally dan rakan-rakannya boleh menganut agama berbeza. Apakah maksudnya?",
+      "en": "📜 Under Article 11 of the Federal Constitution, Sally and her classmates can follow different religions. What does this mean?",
+      "optionsMs": [
+        "Semua agama mesti sama",
+        "Setiap orang berhak menganut agama",
+        "Hanya boleh menganut satu agama",
+        "Tidak boleh berdoa di rumah"
+      ],
+      "optionsEn": [
+        "All religions must be the same",
+        "Everyone has the right to a religion",
+        "Only one religion is allowed",
+        "Praying at home is not allowed"
+      ]
+    },
+    {
+      "q": "👟 阿里跟家人参观黑风洞姆鲁甘神庙，他应该怎么做？",
+      "options": [
+        "遵守庙里的礼仪",
+        "随意攀爬拍照片",
+        "大声喧哗跑来跑去",
+        "把垃圾丢在地上"
+      ],
+      "marks": 1,
+      "py": "ā lǐ gēn jiā rén cān guān hēi fēng dòng mǔ lǔ gān shén miào tā yīng gāi zěn me zuò",
+      "optionsPy": [
+        "zūn shǒu miào lǐ de lǐ yí",
+        "suí yì pān pá pāi zhào piān",
+        "dà shēng xuān huá pǎo lái pǎo qù",
+        "bǎ lā jī diū zài dì shàng"
+      ],
+      "ms": "👟 Ali melawat Kuil Dewa Murugan di Batu Caves bersama keluarga. Apakah yang patut dia lakukan?",
+      "en": "👟 Ali visits the Murugan Temple at Batu Caves with his family. What should he do?",
+      "optionsMs": [
+        "Mematuhi adab di kuil",
+        "Memanjat sesuka hati untuk bergambar",
+        "Bising dan berlari ke sana sini",
+        "Membuang sampah di lantai"
+      ],
+      "optionsEn": [
+        "Follow the temple's manners and rules",
+        "Climb anywhere to take photos",
+        "Shout and run around",
+        "Throw rubbish on the ground"
+      ]
+    },
+    {
+      "q": "🤗 马来西亚人信奉不同的宗教，为什么还能和谐地生活？",
+      "options": [
+        "互相谅解与尊重",
+        "各族互不来往",
+        "大家都不信宗教",
+        "只有一种宗教"
+      ],
+      "marks": 1,
+      "py": "mǎ lái xī yà rén xìn fèng bù tóng de zōng jiào wèi shén me hái néng hé xié de shēng huó",
+      "optionsPy": [
+        "hù xiāng liàng jiě yǔ zūn zhòng",
+        "gè zú hù bù lái wǎng",
+        "dà jiā dōu bú xìn zōng jiào",
+        "zhǐ yǒu yì zhǒng zōng jiào"
+      ],
+      "ms": "🤗 Rakyat Malaysia menganut agama yang berbeza. Mengapakah mereka masih dapat hidup harmoni?",
+      "en": "🤗 Malaysians follow different religions. Why can they still live in harmony?",
+      "optionsMs": [
+        "Saling memahami dan menghormati",
+        "Kaum-kaum tidak bergaul",
+        "Semua orang tidak beragama",
+        "Hanya ada satu agama"
+      ],
+      "optionsEn": [
+        "Mutual understanding and respect",
+        "Groups do not mix",
+        "No one follows a religion",
+        "There is only one religion"
+      ]
+    },
+    {
+      "q": "💡 马来西亚人信奉的各种宗教与信仰，都教导信徒做什么？",
+      "options": [
+        "争吵比赛",
+        "只顾自己",
+        "看不起别人",
+        "行善"
+      ],
+      "marks": 1,
+      "py": "mǎ lái xī yà rén xìn fèng de gè zhǒng zōng jiào yǔ xìn yǎng dōu jiào dǎo xìn tú zuò shén me",
+      "optionsPy": [
+        "zhēng chǎo bǐ sài",
+        "zhǐ gù zì jǐ",
+        "kàn bù qǐ bié rén",
+        "xíng shàn"
+      ],
+      "ms": "💡 Semua agama dan kepercayaan rakyat Malaysia mengajar penganutnya melakukan apa?",
+      "en": "💡 All the religions and beliefs of Malaysians teach their followers to do what?",
+      "optionsMs": [
+        "Bertengkar dan bersaing",
+        "Mementingkan diri sendiri",
+        "Memandang rendah orang lain",
+        "Berbuat baik"
+      ],
+      "optionsEn": [
+        "Quarrel and compete",
+        "Think only of themselves",
+        "Look down on others",
+        "Do good"
+      ]
+    },
+    {
+      "q": "🌏 外国游客问你为什么马来西亚有这么多不同的宗教场所，你会怎么回答？",
+      "options": [
+        "政府规定要多建庙",
+        "我国人民有宗教自由",
+        "每人必须换宗教",
+        "大家都信同一个宗教"
+      ],
+      "marks": 1,
+      "py": "wài guó yóu kè wèn nǐ wèi shén me mǎ lái xī yà yǒu zhè me duō bù tóng de zōng jiào chǎng suǒ nǐ huì zěn me huí dá",
+      "optionsPy": [
+        "zhèng fǔ guī dìng yào duō jiàn miào",
+        "wǒ guó rén mín yǒu zōng jiào zì yóu",
+        "měi rén bì xū huàn zōng jiào",
+        "dà jiā dōu xìn tóng yí gè zōng jiào"
+      ],
+      "ms": "🌏 Seorang pelancong asing bertanya mengapa Malaysia ada begitu banyak jenis rumah ibadat. Apakah jawapan kamu?",
+      "en": "🌏 A foreign tourist asks why Malaysia has so many kinds of places of worship. How would you answer?",
+      "optionsMs": [
+        "Kerajaan mewajibkan banyak kuil dibina",
+        "Rakyat kita bebas beragama",
+        "Setiap orang mesti tukar agama",
+        "Semua orang menganut agama yang sama"
+      ],
+      "optionsEn": [
+        "The government orders many temples to be built",
+        "Our people have freedom of religion",
+        "Everyone must change religion",
+        "Everyone follows the same religion"
+      ]
+    }
+  ]
+}

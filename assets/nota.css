@@ -13,9 +13,9 @@
 .n-card > h2 .ms { font-size: 1rem; font-weight: 600; }
 .n-inti { background: var(--c); color: #fff; }
 .n-inti .zh .py, .n-inti .ms { color: #fff; }
-.n-row { display: grid; grid-template-columns: 36px minmax(0, 1fr) 44px; gap: 8px; align-items: start; padding: 10px 0; border-top: 1px solid var(--line); }
+.n-row { display: grid; grid-template-columns: 48px minmax(0, 1fr) 44px; gap: 8px; align-items: start; padding: 10px 0; border-top: 1px solid var(--line); }
 .n-row.plain { grid-template-columns: minmax(0, 1fr) 44px; border: 0; padding: 0; }
-.n-row > .e { font-size: 1.6rem; line-height: 1.3; }
+.n-row > .e { font-size: 1.8rem; line-height: 48px; text-align: center; border-radius: 14px; background: var(--cream); }
 .n-say { width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--cream); cursor: pointer; font-size: 1.1rem; }
 .n-say.on { background: var(--sun); }
 .n-fig { margin: 4px 0 12px; padding: 10px; border: 2px solid var(--line); border-radius: 18px; }
@@ -36,3 +36,11 @@
 .nota :focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
 @media print { .n-tools, .n-babs, .n-say, .n-links, footer, .hero-links { display: none !important; } .n-card { box-shadow: none; border: 1px solid var(--line); } .n-fig, .n-row { break-inside: avoid; } }
 .n-ikat { white-space: nowrap; }
+.no-py .spy, .no-ms .sms { visibility: hidden; }
+.n-card { scroll-margin-top: 64px; }
+.n-peta { padding: 16px 6px; }
+.n-peta > h2, .n-peta > p { padding: 0 10px; margin-bottom: 8px; }
+.n-peta .n-fig { border: 0; padding: 0; }
+.n-peta .n-fig svg { max-width: 560px; }
+.n-peta a:focus-visible rect { stroke-width: 5; }
+@media (max-width: 480px) { .n-fig { padding: 6px 2px; margin-left: -8px; margin-right: -8px; } .n-peta .n-fig { margin: 0; } }

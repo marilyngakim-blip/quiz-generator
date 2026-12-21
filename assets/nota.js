@@ -90,8 +90,16 @@
     app.append(babs, el('div', 'n-tools', toggle('Pinyin', 'no-py', 'nota.py'), toggle('BM', 'no-ms', 'nota.ms')));
     app.append(el('section', 'n-card n-inti', line(b.inti)));
 
-    b.s.forEach(s => {
+    if (b.peta) {
+      const f = el('div', 'n-fig');
+      f.innerHTML = b.peta;
+      app.append(el('section', 'n-card n-peta', el('h2', null, '🗺️ Peta minda ', zh({ zh: '思维导图', py: 'sī wéi dǎo tú' })), f,
+        el('p', 'muted', 'Tekan satu kotak untuk pergi ke bahagian itu.')));
+    }
+
+    b.s.forEach((s, i) => {
       const c = el('section', 'n-card', heading(s));
+      c.id = 's' + i;
       if (s.rajah) { const f = el('div', 'n-fig'); f.innerHTML = s.rajah; c.append(f); }
       s.b.forEach(x => c.append(el('div', 'n-row', el('span', 'e', x.e), pair(x), say(x))));
       if (s.bayang) c.append(el('div', 'n-bayang', el('b', null, '💭 Bayangkan…'), line(s.bayang)));
@@ -126,7 +134,7 @@
 
   decorateHero();
   if (canSay) speechSynthesis.getVoices();
-  fetch('nota/' + id + '.json?v=20261221').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
+  fetch('nota/' + id + '.json?v=20261221b').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
     if (e) console.error(e);
     document.getElementById('title').textContent = 'Nota tidak dijumpai';
     app.append(el('div', 'empty', 'Nota tidak dapat dimuatkan. Cuba muat semula.'));

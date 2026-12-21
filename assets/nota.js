@@ -48,7 +48,7 @@
     return i;
   }
   function scene(svg) { const f = el('div', 'n-scene'); f.innerHTML = svg; return f; }
-  const pair = d => el('div', null, utama(d), el('div', 'ms', d.ms));
+  const pair = d => el('div', null, utama(d), ...(d.ms && d.ms !== d.en ? [el('div', 'ms', d.ms)] : []));
 
   function speak(d, btn) {
     speechSynthesis.cancel();
@@ -124,6 +124,24 @@
       c.id = 's' + i;
       if (s.rajah) { const f = el('div', 'n-fig'); f.innerHTML = s.rajah; c.append(f); }
       s.b.forEach(x => c.append(el('div', 'n-row', el('div', 'n-kiri', scene(x.g), say(x)), pair(x))));
+      if (s.kira) s.kira.forEach((k, j) => {
+        const box = el('div', 'n-kira', el('b', 'n-kh', pic('abacus'), el('span', null, el('span', 'en', 'Let’s calculate ' + (j + 1) + ': ' + k.t.en), el('span', 'ms', 'Jom kira: ' + k.t.ms))), line(k.q),
+          el('div', 'n-rumus', ...k.f.map(x => el('div', null, x))));
+        const ol = el('ol', 'n-langkah');
+        k.l.forEach(x => ol.append(el('li', null, x)));
+        box.append(ol, el('div', 'n-jawab', line(k.a)));
+        c.append(box);
+      });
+      if (s.latih && s.latih.length) {
+        const box = el('div', 'n-kira n-latih', el('b', 'n-kh', pic('pencil'), el('span', null, el('span', 'en', 'Your turn'), el('span', 'ms', 'Giliran kamu'))));
+        s.latih.forEach((t, j) => {
+          const ol = el('ol', 'n-langkah');
+          t.l.forEach(x => ol.append(el('li', null, x)));
+          box.append(el('div', 'n-uji', el('div', 'n-qno', String(j + 1) + '.'), line(t.q),
+            el('details', null, el('summary', null, 'Tap for the working · Lihat jalan kira'), ol, el('div', 'n-jawab', el('span', 'en', '✅ ' + t.a)))));
+        });
+        c.append(box);
+      }
       if (s.bayang) c.append(el('div', 'n-bayang', el('b', 'n-h', pic('thought-balloon'), en ? 'Imagine… · Bayangkan…' : 'Bayangkan…'), line(s.bayang)));
       app.append(c);
     });
@@ -156,7 +174,7 @@
 
   decorateHero();
   if (canSay) speechSynthesis.getVoices();
-  fetch('nota/' + id + '.json?v=20261222b').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
+  fetch('nota/' + id + '.json?v=20261222c').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
     if (e) console.error(e);
     document.getElementById('title').textContent = 'Nota tidak dijumpai';
     app.append(el('div', 'empty', 'Nota tidak dapat dimuatkan. Cuba muat semula.'));

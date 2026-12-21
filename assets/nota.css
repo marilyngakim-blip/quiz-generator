@@ -93,3 +93,23 @@
 .n-en .n-kata .en { display: block; line-height: 1.3; font-size: 1.02rem; }
 .no-en .en, .no-en .sen { visibility: hidden; }
 .no-en h2 .en, .no-en .n-inti .en { visibility: visible; }
+
+/* Jom kira: contoh pengiraan */
+.n-kira { margin-top: 12px; padding: 12px 14px; border-radius: 16px; background: #fff; border: 2px dashed var(--c); }
+.n-kh { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; align-items: center; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.n-kh > img, .n-kh > span:first-child { width: 34px; height: 34px; }
+.n-kh .en { display: block; color: var(--c); font-size: 1.06rem; line-height: 1.3; }
+.n-kh .ms { display: block; margin-top: 2px; }
+.n-rumus { margin: 10px 0 6px; padding: 8px 12px; border-radius: 12px; background: var(--cream); border-left: 5px solid var(--c); font-weight: 800; color: var(--ink); line-height: 1.5; overflow-wrap: anywhere; }
+.n-langkah { margin: 6px 0 0; padding-left: 1.6em; font-size: 1.05rem; line-height: 1.6; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.n-langkah li::marker { color: var(--c); font-weight: 800; }
+.n-jawab { margin-top: 8px; padding: 8px 12px; border-radius: 12px; background: #e7f7ec; border: 2px solid #7fcf9a; }
+.n-jawab .en { font-weight: 800; }
+.n-latih { border-style: solid; background: #fffdf7; }
+.n-latih .n-uji { position: relative; padding-left: 26px; }
+.n-qno { position: absolute; left: 0; top: 0; font-weight: 800; color: var(--c); }
+
+/* BM: italic dan lebih kecil daripada English (nota dwibahasa) */
+.nota.n-en .ms, .nota.n-en h2 .ms, .nota.n-en .n-head h2 .ms, .nota.n-en .n-kata .ms { font-style: italic; font-size: .88rem; font-weight: 500; }
+.nota.n-en .n-inti .ms { font-size: .92rem; }
+.nota.n-en svg .sms { font-style: italic; }

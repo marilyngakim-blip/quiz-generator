@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modul PdPc 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fffdf8,#14100e);--ink:light-dark(#1d1613,#f6eee6);--mute:light-dark(#6b5d55,#b9aaa0);
+--red:light-dark(#8c1d2c,#5a1019);--red2:light-dark(#6d1522,#3f0b12);--sun:#ffc23d;--card:light-dark(#ffffff,#1f1815);--line:light-dark(#eadfd5,#3a2e28);--teal:light-dark(#0f6e6a,#5fd0c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;margin:0}
+a{color:inherit}
+button,input,select,textarea{font:inherit;font-size:16px}
+button{cursor:pointer;min-height:44px;border-radius:10px;border:0;padding:0 18px;font-weight:700}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+nav{background:var(--red2);color:#fff6ea}
+nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:Fraunces,Georgia,serif;font-size:20px}
+nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
+nav .sp{flex:1}
+.hero{background:var(--red);color:#fff6ea}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center;padding-block:clamp(28px,5vw,64px)}
+.hero h1{font-size:clamp(34px,5.4vw,54px)}
+.hero p{max-width:34em;opacity:.92;font-size:17px}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:22px}
+.stats div{font-size:14px;opacity:.9}.stats strong{display:block;font:700 34px/1 Fraunces,Georgia,serif;color:var(--sun)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.btn{background:var(--sun);color:#2a1a00}
+.btn2{background:transparent;color:inherit;border:2px solid currentColor}
+svg.shelf{width:100%;height:auto;display:block}
+.tools{background:var(--bg);border-bottom:1px solid var(--line)}
+.tools .wrap{display:flex;gap:10px;flex-wrap:wrap;padding-block:12px;align-items:center}
+.tools input,.tools select{min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:0 12px}
+#q{flex:1 1 220px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px}
+.chip{flex:none;background:var(--card);color:var(--ink);border:1px solid var(--line);font-weight:600;min-height:40px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+main .wrap{padding-block:28px 56px}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.head h2{font-size:clamp(26px,3.4vw,36px)}
+.head span{color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.spine{height:10px}
+.card .in{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.meta{display:flex;gap:6px;flex-wrap:wrap;font-size:13px}
+.meta span{background:light-dark(#f5ede6,#2b221e);border-radius:99px;padding:3px 10px}
+.card h3{font-size:20px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.acts a,.acts button{display:inline-flex;align-items:center;min-height:44px;border-radius:10px;padding:0 14px;font-weight:700;font-size:15px;text-decoration:none}
+.open{background:var(--red);color:#fff6ea}
+.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.empty{border:2px dashed var(--line);border-radius:16px;padding:40px 20px;text-align:center}
+.empty h3{font-size:26px;margin-bottom:8px}
+.empty p{color:var(--mute);max-width:36em;margin:0 auto 18px}
+.subj{background:var(--red2);color:#fff6ea}
+.subj .wrap{padding-block:clamp(28px,4vw,56px)}
+.subj h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:18px}
+.bars{display:grid;gap:10px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px}.cols h3{font-size:24px;margin-bottom:12px;color:var(--sun)}
+.bar{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 2.5em;font-size:15px;gap:12px;align-items:center}
+.bar b{display:block;height:18px;border-radius:6px;background:#ffffff1f;overflow:hidden}.bar i{display:block;height:18px;border-radius:6px;background:var(--sun)}
+.bar em{font-style:normal;text-align:right;font-weight:700}
+footer{background:var(--red2);color:#fff6ea;border-top:1px solid #ffffff22}
+footer .wrap{padding-block:22px;font-size:14px;opacity:.85;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+dialog{border:0;border-radius:16px;padding:0;width:min(560px,94vw);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#0008}
+form{padding:22px;display:grid;gap:12px}
+form h2{font-size:26px}
+label{display:grid;gap:4px;font-weight:600;font-size:14px}
+form input,form select,form textarea{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink);font-weight:400}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.hint{font-size:13px;color:var(--mute);font-weight:400}
+.row{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+#msg{font-size:14px;color:var(--teal);min-height:1.2em}
+#status{font-size:14px;color:var(--mute)}
+.rph{background:light-dark(#f7efe6,#1a1411)}
+.rph .wrap{padding-block:clamp(28px,4vw,56px)}
+.rph h2{font-size:clamp(26px,3.4vw,36px)}
+.vt{display:flex;gap:8px;margin-bottom:14px}
+.strip{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 10px}
+.wb{flex:none;scroll-snap-align:center;display:grid;gap:0;min-width:64px;min-height:56px;padding:6px 8px;background:var(--card);color:var(--ink);border:1px solid var(--line);font-weight:700;line-height:1.2;text-align:center}
+.wb small{font-weight:400;font-size:13px;color:var(--mute)}
+.wb.off{opacity:.55;border-style:dashed}.wb.risk{border-color:#e0a21a}
+.wb[aria-pressed=true]{background:var(--red);color:#fff6ea;border-color:var(--red)}.wb[aria-pressed=true] small{color:#fff6ea}
+.wb.now::after{content:"kini";font-size:12px;font-weight:700;color:var(--teal)}.wb[aria-pressed=true].now::after{color:var(--sun)}
+.wnav{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 16px}
+.wnav button{min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.wcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.wcols h3{font-size:22px;margin-bottom:6px}
+.note{border-radius:10px;padding:10px 14px;margin-bottom:10px;font-size:15px;background:light-dark(#fff3d1,#3a2e10)}
+.note.off{background:light-dark(#ece6e0,#2b2420)}
+.mdl{background:var(--bg)}.mdl .wrap{padding-block:clamp(28px,4vw,56px)}.mdl h2{font-size:clamp(26px,3.4vw,36px)}.mdl .lead{color:var(--mute);margin:6px 0 16px;max-width:60em}
+.mrow{display:flex;gap:16px;flex-wrap:wrap}
+.mbab{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:8px;margin-bottom:18px}
+.mbab button{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:center;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);padding:8px 12px;font-weight:600;font-size:15px;line-height:1.25}
+.mbab button b{font:700 18px/1 Fraunces,Georgia,serif;color:var(--red)}
+.mbab button[aria-pressed=true]{background:var(--red);color:#fff6ea;border-color:var(--red)}.mbab button[aria-pressed=true] b{color:var(--sun)}
+.mbab button:disabled{opacity:.5;cursor:default}
+.mhead{position:sticky;top:0;z-index:4;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.mhead h3{font-size:22px;flex:1 1 260px}
+.dlrow{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:10px}.dlrow[hidden]{display:none}
+.dl{min-height:44px;padding:0 16px;border-radius:10px;border:0;background:#8c1d2c;color:#fff;font:inherit;font-weight:600;cursor:pointer}.dl:disabled{opacity:.6;cursor:default}.dl:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.dlrow small{opacity:.85;font-size:14px}
+.mj{display:flex;gap:6px;flex-wrap:wrap}.mj button{min-height:40px;min-width:44px;padding:0 10px;background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.mod{background:#fff;color:#1d1613;color-scheme:light;border-radius:12px;padding:clamp(12px,3vw,28px);margin-top:12px;overflow-x:auto;font-size:16px;line-height:1.5}
+.mod table{border-collapse:collapse;width:100%;margin:10px 0}.mod th,.mod td{border:1px solid #d8ccc0;padding:6px 8px;vertical-align:top;text-align:left;font-weight:400}
+.mod table table th,.mod table table td{border-color:#eee}
+.mod img{max-width:100%;height:auto!important}.mod p{margin:6px 0}.mod .jenis{background:#8c1d2c;color:#fff;padding:8px 12px;border-radius:8px;margin-top:22px;scroll-margin-top:120px}
+.mod math{font-size:1.08em}
+body:not(.guru) .g-only{display:none!important}body.guru .m-only{display:none!important}
+.gnote{font-size:14px;background:#e6f3f1;color:#0b4f4b;border-radius:10px;padding:8px 12px;margin:10px 0}
+.pm{margin:6px 0 40px;scroll-margin-top:20px}.pm+.pm{border-top:1px dashed #d8ccc0;padding-top:26px}
+.pmt{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8c1d2c;margin-bottom:10px}
+.pmg{position:relative;display:grid;gap:14px;grid-template-areas:"m" "l" "r"}
+.pmg.wide{grid-template-columns:1fr minmax(170px,230px) 1fr;grid-template-areas:"l m r";column-gap:60px;align-items:center}
+.pml{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.pmc{display:flex;flex-direction:column;gap:14px;position:relative;z-index:1;min-width:0}.pmL{grid-area:l}.pmR{grid-area:r}
+.pmg:not(.wide) .pmc{padding-left:32px}
+.pmm{grid-area:m;position:relative;z-index:1;background:#8c1d2c;color:#fff;border-radius:20px;padding:18px 16px;text-align:center;font-size:18px;font-weight:700;line-height:1.3;box-shadow:0 6px 0 #6d1522}
+.pmm b{display:block;font-size:32px;color:#ffc23d;line-height:1.1}
+.pmn{background:color-mix(in srgb,var(--c) 7%,#fff);border:2px solid var(--c);border-radius:14px;padding:10px 14px}
+.pmn h5{margin:0 0 6px;color:var(--c);font-size:16.5px;line-height:1.3}
+.pmn ul{margin:0;padding-left:18px}.pmn li{margin:3px 0;font-size:15px;line-height:1.4}
+.pmn .fig{display:block;width:200px;max-width:100%;height:auto;color:var(--c);margin:2px 0 8px}
+.jb.pmgo{background:#0f6e6a;color:#fff;border-color:#0f6e6a}
+
+.sk-note{margin:0 0 12px;padding:10px 14px;border-radius:10px;background:light-dark(#fff3d1,#3a2e10);font-size:15px}
+.mb .lk{display:block;font-size:13px;font-weight:600;color:var(--mute)}.mb[aria-pressed=true] .lk{color:#fff6ea}
+.guru{margin:8px 0 18px;border:2px solid var(--teal);border-radius:14px;padding:4px 16px 14px;background:var(--card)}
+.guru summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;color:var(--teal)}
+.guru p{color:var(--mute);margin:4px 0 12px;font-size:15px}
+.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:8px;margin-bottom:14px}
+.gg h4{grid-column:1/-1;margin:6px 0 0;font:700 18px Fraunces,Georgia,serif}
+.gb{display:flex;justify-content:space-between;gap:10px;align-items:center;text-align:left;background:var(--bg);color:var(--ink);border:1px solid var(--line);font-weight:600;font-size:15px;padding:8px 12px}
+.gb em{font-style:normal;flex:none;border-radius:99px;padding:4px 10px;font-size:13px;background:light-dark(#ece6e0,#2b2420)}
+.gb[aria-pressed=true]{border-color:var(--teal)}.gb[aria-pressed=true] em{background:var(--teal);color:#fff}
+.locked{padding:28px 16px;text-align:center}.locked h4{font:700 22px Fraunces,Georgia,serif;margin:0 0 6px}
+.rmod,.rpm{background:var(--teal);color:#fff;justify-self:start}
+.rph .lead{color:var(--mute);margin:6px 0 20px;max-width:60em}
+.grp{margin-top:26px}.grp h3{font-size:22px;margin-bottom:10px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.grp h3 small{font:600 14px "Plus Jakarta Sans",sans-serif;color:var(--mute)}
+details.r{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+details.r summary{cursor:pointer;list-style:none;padding:12px 16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;min-height:56px}
+details.r summary::-webkit-details-marker{display:none}
+.rn{font:700 15px/1 Fraunces,Georgia,serif;background:var(--red);color:#fff6ea;border-radius:8px;padding:8px 10px;text-align:center;grid-row:span 2}
+.rt{font-weight:700}.rd{font-size:14px;color:var(--mute)}
+details.r[open] summary{border-bottom:1px solid var(--line)}
+.fl{padding:12px 16px 16px;display:grid;gap:12px}
+.f{display:grid;gap:4px}.f header{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--teal)}
+.f div{white-space:pre-line;font-size:15px}
+.cp{min-height:36px;padding:0 12px;font-size:14px;background:transparent;color:var(--ink);border:1px solid var(--line)}
+.cpall{background:var(--sun);color:#2a1a00;justify-self:start}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Modul PdPc 2027</b><span class="sp"></span><a href="#modul">Modul</a></div></nav>
+
+<header class="hero"><div class="wrap">
+<div>
+<h1>Modul Matematik Tingkatan 4 dan 5, sesi 2027</h1>
+<p class="m-only">Soalan modul dan peta minda Matematik KSSM Tingkatan 4 dan 5. Pilih tingkatan dan bab di bawah untuk mula belajar.</p>
+<div class="cta m-only"><a class="btn" href="#modul" style="display:inline-flex;align-items:center;min-height:44px;border-radius:10px;padding:0 18px;font-weight:700;text-decoration:none">Buka modul</a></div>
+</div>
+<svg class="shelf" viewBox="0 0 560 360" role="img" aria-label="Rak dua tingkat dengan fail bab Matematik Tingkatan 4 dan Tingkatan 5">
+<defs><linearGradient id="wd" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c98a52"/><stop offset="1" stop-color="#8e5a2f"/></linearGradient></defs>
+<ellipse cx="280" cy="342" rx="250" ry="12" fill="#00000033"/>
+<rect x="20" y="40" width="520" height="290" rx="10" fill="#4a0c14"/>
+<rect x="36" y="56" width="488" height="120" fill="#3a0910"/><rect x="36" y="196" width="488" height="120" fill="#3a0910"/>
+<rect x="20" y="176" width="520" height="20" fill="url(#wd)"/><rect x="20" y="316" width="520" height="16" rx="4" fill="url(#wd)"/><rect x="20" y="176" width="520" height="4" fill="#e3ab74"/>
+<g font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="12" fill="#4a0c14"><text x="40" y="192">Tingkatan 4</text><text x="40" y="329">Tingkatan 5</text></g>
+<g font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="13" fill="#fff">
+<rect x="52" y="70" width="50" height="106" rx="4" fill="#ffc23d"/><rect x="52" y="70" width="9" height="106" fill="#e0a21a"/><text transform="translate(85 166) rotate(-90)" fill="#3a2600">Kuadratik</text>
+<rect x="108" y="78" width="50" height="98" rx="4" fill="#2f8f88"/><rect x="108" y="78" width="9" height="98" fill="#22726c"/><text transform="translate(141 168) rotate(-90)">Asas Nombor</text>
+<rect x="164" y="74" width="44" height="102" rx="4" fill="#f4ece2"/><rect x="164" y="74" width="8" height="102" fill="#dccfbf"/><text transform="translate(194 160) rotate(-90)" fill="#5a1019">Logik</text>
+<rect x="214" y="84" width="44" height="92" rx="4" fill="#e2603f"/><rect x="214" y="84" width="8" height="92" fill="#c24c2e"/><text transform="translate(244 160) rotate(-90)">Set</text>
+<g transform="rotate(14 290 176)"><rect x="266" y="80" width="46" height="96" rx="4" fill="#5b6fd6"/><rect x="266" y="80" width="8" height="96" fill="#4658b8"/><text transform="translate(296 164) rotate(-90)">Graf</text></g>
+<rect x="380" y="132" width="120" height="16" rx="3" fill="#f4ece2"/><rect x="372" y="148" width="132" height="14" rx="3" fill="#ffc23d"/><rect x="384" y="162" width="114" height="14" rx="3" fill="#2f8f88"/>
+<rect x="52" y="210" width="46" height="106" rx="4" fill="#2f8f88"/><text transform="translate(82 300) rotate(-90)">Ubahan</text>
+<rect x="104" y="220" width="50" height="96" rx="4" fill="#ffc23d"/><text transform="translate(136 306) rotate(-90)" fill="#3a2600">Matriks</text>
+<rect x="160" y="206" width="48" height="110" rx="4" fill="#e2603f"/><text transform="translate(190 304) rotate(-90)">Insurans</text>
+<rect x="214" y="216" width="50" height="100" rx="4" fill="#f4ece2"/><text transform="translate(246 304) rotate(-90)" fill="#5a1019">Percukaian</text>
+<rect x="270" y="210" width="46" height="106" rx="4" fill="#5b6fd6"/><text transform="translate(300 304) rotate(-90)">Trigonometri</text>
+</g>
+<g transform="translate(400 206)"><rect x="0" y="16" width="100" height="92" rx="6" fill="#f4ece2"/><rect x="0" y="16" width="100" height="22" rx="6" fill="#ffc23d"/><text x="50" y="32" text-anchor="middle" font-family="Fraunces,serif" font-weight="700" font-size="14" fill="#3a2600">SPM 2027</text><text x="50" y="66" text-anchor="middle" font-family="Fraunces,serif" font-weight="700" font-size="20" fill="#5a1019">y = ax²</text><g stroke="#cdbfae" stroke-width="2"><path d="M14 82h72M14 94h50"/></g><circle cx="24" cy="16" r="5" fill="#5a1019"/><circle cx="76" cy="16" r="5" fill="#5a1019"/></g>
+</svg>
+</div></header>
+
+
+
+<section class="mdl" id="modul"><div class="wrap">
+<div class="head"><h2>Modul Matematik SPM 2027</h2><span id="mS">Pilih bab</span></div>
+<p class="lead">Modul ikut Buku Teks KSSM dan soalan Kertas 2 Percubaan SPM 2026, disusun ikut bab dan jenis soalan. Pilih tingkatan dan bab untuk membuka soalan. Skema jawapan diberikan oleh guru. Soalan setiap bab boleh dimuat turun untuk dicetak atau disimpan sebagai PDF. Pilih <b>Peta minda</b> untuk melihat setiap subtopik Tingkatan 4 secara menyeluruh.</p>
+<div class="mrow"><div class="vt" role="group" aria-label="Tingkatan modul"><button type="button" class="chip mt" data-t="t4" aria-pressed="true">Tingkatan 4</button><button type="button" class="chip mt" data-t="t5" aria-pressed="false">Tingkatan 5</button></div>
+<div class="vt" role="group" aria-label="Soalan atau peta minda"><button type="button" class="chip mk" data-k="soalan" aria-pressed="true">Soalan</button><button type="button" class="chip mk" data-k="peta" aria-pressed="false" id="pmChip">Peta minda</button></div></div>
+<p class="sk-note" id="skNote" hidden></p>
+<div class="mbab" id="mB"></div>
+<div id="mR" hidden><div class="mhead"><h3 id="mT"></h3><div class="mj" id="mJ"></div></div><div class="dlrow" id="mDR" hidden><button type="button" class="dl" id="mDL">Muat turun soalan untuk cetak / PDF</button><small id="mDN">Fail dibuka di pelayar. Tekan Cetak, kemudian pilih Simpan sebagai PDF.</small></div><div class="mod" id="mC"></div></div>
+</div></section>
+
+
+
+
+
+<footer><div class="wrap"><span>Modul PdPc 2027 · Matematik KSSM Tingkatan 4 dan 5</span></div></footer>
+<div hidden aria-hidden="true"><button id="addTop"></button><div id="bars"></div><button id="cancel"></button><div id="chips"></div><div id="dT"></div><dialog id="dlg"></dialog><select id="fO"></select><select id="fS"></select><select id="fT"></select><div id="fileNow"></div><form id="frm"></form><div id="gL"></div><div id="guru"></div><input id="iB"></input><select id="iBab"></select><textarea id="iD"></textarea><input id="iF"></input><select id="iJ"></select><select id="iL"></select><input id="iT"></input><input id="iU"></input><input id="iW"></input><div id="list"></div><div id="msg"></div><input id="q"></input><div id="rL"></div><div id="rS"></div><div id="rph"></div><div id="s4"></div><div id="s5"></div><div id="sB"></div><div id="sN"></div><div id="sR"></div><button id="save"></button><div id="status"></div><div id="wB"></div><div id="wS"></div><div id="wk"></div></div>
+
+
+<script>
+{
+const BAB={"Tingkatan 4":["Fungsi dan Persamaan Kuadratik dalam Satu Pemboleh Ubah","Asas Nombor","Penaakulan Logik","Operasi Set","Rangkaian dalam Teori Graf","Ketaksamaan Linear dalam Dua Pemboleh Ubah","Graf Gerakan","Sukatan Serakan Data Tak Terkumpul","Kebarangkalian Peristiwa Bergabung","Matematik Pengguna: Pengurusan Kewangan"],
+"Tingkatan 5":["Ubahan","Matriks","Matematik Pengguna: Insurans","Matematik Pengguna: Percukaian","Kekongruenan, Pembesaran dan Gabungan Transformasi","Nisbah dan Graf Fungsi Trigonometri","Sukatan Serakan Data Terkumpul","Pemodelan Matematik"]};
+const LV=Object.keys(BAB),TOTAL=18;
+const JENIS=["Modul","RPH","Lembaran kerja","Slaid","Kuiz","Ujian","Video","Lain-lain"];
+const COL=["#ffc23d","#2f8f88","#e2603f","#5b6fd6","#8c1d2c","#c98a52","#7aa83a","#b04fa0","#3a8fd0","#d9822b"];
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const babNo=r=>{const i=(BAB[r.tingkatan]||[]).indexOf(r.bab);return i<0?99:i+1};
+const babLabel=r=>r.bab?`Bab ${babNo(r)<99?babNo(r)+": ":""}${r.bab}`:"";
+const key=(t,b)=>t+"|"+b;
+let PETA={},MI={},mT="t4",mK="soalan",mBab=0,RPH=[],TK=[],wSel=1,wNow=1,view="w",rows=[],db=null,assets=null,jenis="",editId=null,curFile=null;
+
+$("#iJ").innerHTML=JENIS.map(l=>`<option>${l}</option>`).join("");
+$("#chips").innerHTML=["",...JENIS].map(j=>`<button type="button" class="chip" data-j="${esc(j)}" aria-pressed="${j===""}">${j||"Semua jenis"}</button>`).join("");
+const babOpts=(t,blank)=>(blank?`<option value="">${blank}</option>`:"")+(t?[t]:LV).map(l=>(t?"":`<optgroup label="${l}">`)+BAB[l].map((b,i)=>`<option value="${esc(key(l,b))}">Bab ${i+1}: ${esc(b)}</option>`).join("")+(t?"":"</optgroup>")).join("");
+const setBabFilter=()=>{const cur=$("#fS").value;$("#fS").innerHTML=babOpts($("#fT").value,"Semua bab");$("#fS").value=[...$("#fS").options].some(o=>o.value===cur)?cur:""};
+const setBabForm=v=>{$("#iBab").innerHTML=babOpts($("#iL").value);if(v)$("#iBab").value=v};
+setBabFilter();
+
+function render(){
+  $("#addTop").hidden=!assets;
+  const q=$("#q").value.trim().toLowerCase(),fb=$("#fS").value,ft=$("#fT").value,o=$("#fO").value;
+  const n4=rows.filter(r=>r.tingkatan==="Tingkatan 4").length,n5=rows.filter(r=>r.tingkatan==="Tingkatan 5").length;
+  const cnt={};rows.forEach(r=>{const k=key(r.tingkatan,r.bab);cnt[k]=(cnt[k]||0)+1});
+  $("#sN").textContent=rows.length;$("#s4").textContent=n4;$("#s5").textContent=n5;
+  $("#sB").textContent=LV.reduce((a,l)=>a+BAB[l].filter(b=>cnt[key(l,b)]).length,0)+"/"+TOTAL;
+  let v=rows.filter(r=>(!ft||r.tingkatan===ft)&&(!fb||key(r.tingkatan,r.bab)===fb)&&(!jenis||r.jenis===jenis)&&(!q||[r.tajuk,r.bab,r.topik,r.catatan].join(" ").toLowerCase().includes(q)));
+  const byBab=(a,b)=>a.tingkatan.localeCompare(b.tingkatan)||babNo(a)-babNo(b)||(a.minggu||99)-(b.minggu||99)||a.tajuk.localeCompare(b.tajuk);
+  v.sort(o==="az"?(a,b)=>a.tajuk.localeCompare(b.tajuk):o==="new"?(a,b)=>(b.dibuat||0)-(a.dibuat||0):o==="w"?(a,b)=>(a.minggu||99)-(b.minggu||99)||byBab(a,b):byBab);
+  const L=$("#list");
+  if(!rows.length){L.innerHTML=`<div class="empty" style="grid-column:1/-1"><h3>Rak masih kosong</h3><p>Tambah modul Matematik Tingkatan 4 atau 5 yang pertama: pilih bab, kemudian muat naik PDF atau gambar, atau tampal pautan Google Drive untuk fail Word dan PowerPoint.</p>${assets?'<button class="btn add" type="button">Tambah bahan pertama</button>':''}</div>`}
+  else if(!v.length){L.innerHTML=`<div class="empty" style="grid-column:1/-1"><h3>Tiada padanan</h3><p>Cuba kata kunci lain atau kosongkan penapis.</p></div>`}
+  else L.innerHTML=v.map(r=>{
+    const href=r.aset?"/_blob/"+encodeURIComponent(r.aset):(/^https:\/\//.test(r.pautan||"")?r.pautan:"");
+    const c=COL[(babNo(r)-1+(r.tingkatan==="Tingkatan 5"?5:0))%COL.length]||COL[0];
+    return `<article class="card"><div class="spine" style="background:${c}"></div><div class="in">
+    <div class="meta"><span>${esc(r.tingkatan)}</span><span>${esc(r.jenis)}</span>${r.minggu?`<span>Minggu ${esc(r.minggu)}</span>`:""}</div>
+    <h3>${esc(r.tajuk)}</h3><p><strong>${esc(babLabel(r))}</strong>${r.topik?" · "+esc(r.topik):""}</p>${r.catatan?`<p>${esc(r.catatan)}</p>`:""}
+    <div class="acts">${href?`<a class="open" href="${esc(href)}" target="_blank" rel="noopener">${r.aset?"Buka fail":"Buka pautan"}</a>`:""}${db&&assets?`<button class="ghost ed" data-id="${esc(r.id)}">Ubah</button><button class="ghost del" data-id="${esc(r.id)}">Padam</button>`:""}</div></div></article>`}).join("");
+  renderRPH(q,ft,fb);
+  const rc={};RPH.forEach(r=>{const k=key("Tingkatan "+r.t,BAB["Tingkatan "+r.t][r.bab-1]);rc[k]=(rc[k]||0)+1});
+  $("#sB").textContent=LV.reduce((a,l)=>a+BAB[l].filter(b=>cnt[key(l,b)]||rc[key(l,b)]).length,0)+"/"+TOTAL;
+  const mx=Math.max(1,...LV.flatMap(l=>BAB[l].map(b=>(cnt[key(l,b)]||0)+(rc[key(l,b)]||0))));
+  $("#bars").innerHTML=LV.map(l=>`<div><h3>${l}</h3><div class="bars">${BAB[l].map((b,i)=>{const k=key(l,b),r=rc[k]||0,n=cnt[k]||0;return `<div class="bar"><span>${i+1}. ${esc(b)}<br><small style="opacity:.8">${r} RPH · ${n} bahan</small></span><b><i style="width:${(r+n)/mx*100}%"></i></b><em>${r+n}</em></div>`}).join("")}</div></div>`).join("");
+  $("#status").textContent=rows.length?`${v.length} daripada ${rows.length} bahan`:"";
+}
+
+const FL=[["tajuk","Tema/Bidang/Tajuk"],["sk","Standard Kandungan (SK)"],["sp","Standard Pembelajaran (SP)"],["obj","Objektif"],["akt","Aktiviti PdPC"],["ref","Refleksi"]];
+const rCard=r=>{const i=RPH.indexOf(r);return `<details class="r" data-i="${i}"><summary><span class="rn">RPH ${r.n}</span><span class="rt">${esc(r.sp.split("\n")[0])}</span><span class="rd">Tingkatan ${r.t} · Bab ${r.bab} · ${esc(r.sk)}</span></summary><div class="fl"></div></details>`};
+const pd=s=>{const[d,m,y]=String(s).split("/").map(Number);return new Date(y,m-1,d)};
+const fmt=d=>String(d.getDate()).padStart(2,"0")+"/"+String(d.getMonth()+1).padStart(2,"0");
+function renderWeek(ft){
+  const w=TK.find(x=>x.m===wSel);if(!w)return;
+  const mon=pd(w.isnin),fri=new Date(mon);fri.setDate(fri.getDate()+4);
+  const lv=ft?[+ft.slice(-1)]:[4,5];
+  $("#wB").innerHTML=`<h3 style="font-size:26px;margin-bottom:12px">Minggu ${w.m} · ${fmt(mon)}–${fmt(fri)}/${mon.getFullYear()}</h3><div class="wcols">`+lv.map(t=>{
+    const a=RPH.filter(r=>r.t===t&&r.minggu===w.m),c=w["c"+t];
+    return `<div><h3>Tingkatan ${t}</h3>${c?`<div class="note${a.length?"":" off"}">${esc(c)}</div>`:""}${a.length?a.map(rCard).join(""):(c?"":`<div class="note off">Tiada RPH dijadualkan minggu ini.</div>`)}</div>`}).join("")+"</div>";
+  document.querySelectorAll(".wb").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.m===wSel));
+}
+function buildStrip(){
+  const t=new Date();t.setHours(0,0,0,0);
+  wNow=(TK.filter(x=>pd(x.isnin)<=t).pop()||TK[0]).m;wSel=wNow;
+  $("#wS").innerHTML=TK.map(x=>{const off=x.r4==="–"&&x.r5==="–",risk=/RISIKO/.test(x.c4+x.c5);
+    return `<button type="button" class="wb${off?" off":""}${risk?" risk":""}${x.m===wNow?" now":""}" data-m="${x.m}" aria-pressed="false" title="${esc(x.c4||x.c5||"")}">M${x.m}<small>${esc(x.isnin.slice(0,5))}</small></button>`}).join("");
+}
+const goWeek=m=>{wSel=Math.min(TK.length,Math.max(1,m));render();document.querySelector(`.wb[data-m="${wSel}"]`)?.scrollIntoView({inline:"center",block:"nearest"})};
+function renderModBtns(){
+  if(mT!=="t4"&&mK==="peta")mK="soalan";$("#pmChip").hidden=mT!=="t4";
+  const d=mK==="peta"?PETA:(MI[mT]||{}),L="Tingkatan "+mT.slice(1);
+  $("#mB").innerHTML=BAB[L].map((b,i)=>{const ok=d[i+1];if(mK==="peta")return `<button type="button" class="mb" data-b="${i+1}" aria-pressed="${mBab===i+1}"${ok?"":" disabled"}><b>${i+1}</b><span>${esc(b)}<span class="lk">${ok?"Subtopik "+ok.map(x=>x.id).join(" · "):"Belum tersedia"}</span></span></button>`;return `<button type="button" class="mb" data-b="${i+1}" aria-pressed="${mBab===i+1}"${ok?"":" disabled"}><b>${i+1}</b><span>${esc(b)}${ok?(mK==="skema"?`<span class="lk">${skKey(mT,i+1)?(BUKA[kid(mT,i+1)]?"Skema dibuka":"Skema dikunci · guru boleh lihat"):"Skema dikunci"}</span>`:""):"<br><small>Tiada dalam modul</small>"}</span></button>`}).join("");
+  $("#skNote").hidden=mK!=="skema";$("#skNote").textContent=guru?"Anda guru: semua skema boleh dilihat. Murid hanya boleh melihat skema bab yang dibuka dalam Kawalan skema.":"Skema jawapan hanya boleh dilihat selepas guru memberi kebenaran bagi bab itu.";
+  renderGuru();
+  document.querySelectorAll(".mt").forEach(b=>b.setAttribute("aria-pressed",b.dataset.t===mT));
+  document.querySelectorAll(".mk").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===mK));
+}
+let mReq=0,KUNCI={},BUKA={},guru=false,dlNS=null,modHtml="";
+const DL_NOTE="Fail dibuka di pelayar. Tekan Cetak, kemudian pilih Simpan sebagai PDF.";
+function showDL(){const on=!!dlNS&&mK==="soalan"&&!!modHtml&&!$("#mR").hidden;$("#mDR").hidden=!on;if(on){$("#mDL").disabled=false;$("#mDN").textContent=DL_NOTE}}
+function printDoc(t,b,html){const L="Tingkatan "+t.slice(1),nm=BAB[L][b-1];const ttl=`Modul Matematik SPM ${L} Bab ${b} - Soalan`;
+return `<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(ttl)}</title><style>@page{size:A4;margin:15mm 14mm 16mm}body{margin:0 auto;max-width:190mm;padding:12px;font:11pt/1.45 "Times New Roman",serif;color:#000;background:#fff}table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid #999;padding:4px 6px;vertical-align:top;text-align:left;font-weight:400}table table th,table table td{border-color:#ddd}tr,img{break-inside:avoid}img{max-width:100%;height:auto!important}p{margin:5px 0}a{color:inherit;text-decoration:none}math{font-size:1.05em}.jenis{background:#8c1d2c;color:#fff;padding:5px 9px;border-radius:5px;margin-top:16px;break-after:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}.cap{font:9pt sans-serif;color:#555;border-bottom:1px solid #ccc;padding-bottom:4px;margin-bottom:8px}.bar{font:15px/1.4 sans-serif;background:#fdf1e7;border:1px solid #e8c9b0;border-radius:10px;padding:12px 14px;margin-bottom:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}.bar button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border:0;border-radius:8px;background:#8c1d2c;color:#fff;cursor:pointer}@media print{.bar{display:none}body{padding:0;max-width:none}}</style></head><body><div class="bar"><button type="button" onclick="window.print()">Cetak / Simpan PDF</button><span>Pilih pencetak, atau pilih <b>Simpan sebagai PDF</b> untuk mendapat fail PDF.</span></div><div class="cap">Modul Matematik SPM · ${esc(L)} · Bab ${b}: ${esc(nm)} · Soalan</div>${html}</body></html>`}
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function dec(j,k){const key=await crypto.subtle.importKey("raw",b64(k),"AES-GCM",false,["decrypt"]);return new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b64(j.iv)},key,b64(j.ct)))}
+const kid=(t,b)=>t+"-b"+b;
+const skKey=(t,b)=>BUKA[kid(t,b)]||KUNCI[kid(t,b)];
+function renderGuru(){
+  $("#guru").hidden=!guru;if(!guru)return;
+  $("#gL").innerHTML=["t4","t5"].map(t=>{const L="Tingkatan "+t.slice(1);return `<div class="gg"><h4>${L}</h4>${Object.keys(MI[t]||{}).sort((a,b)=>a-b).map(b=>{const on=!!BUKA[kid(t,b)];return `<button type="button" class="gb" data-k="${kid(t,b)}" aria-pressed="${on}"><span>Bab ${b}: ${esc(BAB[L][b-1])}</span><em>${on?"Dibuka":"Dikunci"}</em></button>`}).join("")}</div>`}).join("");
+}
+
+const PMC=["#8c1d2c","#0f6e6a","#a35a00","#2f56a6","#6a3d9a","#2e7d32","#b0306a"];
+let fid=0;
+const sv=(w,h,x)=>`<svg class="fig" viewBox="0 0 ${w} ${h}" aria-hidden="true" fill="none" stroke="#3b302a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${x}</svg>`;
+const SH='fill="currentColor" fill-opacity=".35" stroke="none"';
+function venn(m){const id="pv"+(++fid),A='cx="58" cy="46" r="25"',B='cx="88" cy="46" r="25"';
+  let sh="";
+  if(m==="vInt")sh=`<clipPath id="${id}"><circle ${A}/></clipPath><circle ${B} ${SH} clip-path="url(#${id})"/>`;
+  if(m==="vUni")sh=`<g fill="currentColor" opacity=".35"><circle ${A}/><circle ${B}/></g>`;
+  if(m==="vIntC")sh=`<rect x="8" y="8" width="130" height="78" ${SH}/><clipPath id="${id}"><circle ${A}/></clipPath><circle ${B} fill="#fff" stroke="none" clip-path="url(#${id})"/>`;
+  if(m==="vUniC")sh=`<rect x="8" y="8" width="130" height="78" ${SH}/><circle ${A} fill="#fff" stroke="none"/><circle ${B} fill="#fff" stroke="none"/>`;
+  if(m==="vDis")return sv(146,94,`<rect x="8" y="8" width="130" height="78"/><circle cx="46" cy="47" r="22"/><circle cx="100" cy="47" r="22"/><text x="14" y="22" font-size="12" fill="#3b302a" stroke="none">ξ</text><text x="40" y="52" font-size="13" fill="#3b302a" stroke="none">A</text><text x="94" y="52" font-size="13" fill="#3b302a" stroke="none">B</text>`);
+  if(m==="v3"){const a='cx="58" cy="38" r="22"',b='cx="88" cy="38" r="22"',c='cx="73" cy="62" r="22"';
+    return sv(146,94,`<rect x="8" y="4" width="130" height="88"/><clipPath id="${id}"><circle ${b}/></clipPath><g fill="currentColor" opacity=".35"><circle ${a}/><circle ${c} clip-path="url(#${id})"/></g><circle ${a}/><circle ${b}/><circle ${c}/><text x="13" y="18" font-size="12" fill="#3b302a" stroke="none">ξ</text><text x="44" y="34" font-size="12" fill="#3b302a" stroke="none">A</text><text x="96" y="34" font-size="12" fill="#3b302a" stroke="none">B</text><text x="69" y="80" font-size="12" fill="#3b302a" stroke="none">C</text>`)}
+  return sv(146,94,`<rect x="8" y="8" width="130" height="78"/>${sh}<circle ${A}/><circle ${B}/><text x="14" y="22" font-size="12" fill="#3b302a" stroke="none">ξ</text><text x="42" y="50" font-size="13" fill="#3b302a" stroke="none">A</text><text x="96" y="50" font-size="13" fill="#3b302a" stroke="none">B</text>`)}
+const ax=(w,h)=>`<path d="M14 6V${h-14}H${w-6}"/>`;
+const T=(x,y,s,z=10)=>`<text x="${x}" y="${y}" font-size="${z}" fill="#3b302a" stroke="none">${s}</text>`;
+const FIG={
+ para:()=>sv(180,96,`<path d="M12 8Q42 104 72 8" stroke="currentColor" stroke-width="2.4"/>${T(20,78,"a &gt; 0",11)}${T(6,92,"titik minimum",10)}<path d="M104 64Q134 -32 164 64" stroke="currentColor" stroke-width="2.4"/>${T(114,78,"a &lt; 0",11)}${T(96,92,"titik maksimum",10)}`),
+ net:()=>{const P=[[20,20],[70,12],[120,30],[40,70],[100,76]],E=[[0,1],[1,2],[0,3],[1,3],[1,4],[2,4],[3,4]];return sv(140,90,E.map(([a,b])=>`<line x1="${P[a][0]}" y1="${P[a][1]}" x2="${P[b][0]}" y2="${P[b][1]}"/>`).join("")+P.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="currentColor" stroke="none"/>`).join(""))},
+ tree:()=>{const P=[[70,12],[35,44],[105,44],[15,78],[55,78],[105,78]],E=[[0,1],[0,2],[1,3],[1,4],[2,5]];return sv(140,90,E.map(([a,b])=>`<line x1="${P[a][0]}" y1="${P[a][1]}" x2="${P[b][0]}" y2="${P[b][1]}"/>`).join("")+P.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="currentColor" stroke="none"/>`).join("")+T(112,16,"pokok",9))},
+ reg:()=>sv(140,96,`<path d="M14 82L14 74L132 15L132 82Z" ${SH}/>${ax(140,96)}<line x1="14" y1="74" x2="132" y2="15" stroke="currentColor" stroke-width="2.2"/>${T(84,26,"y = x + 1",9)}${T(80,72,"y ≤ x + 1",10)}`),
+ sys:()=>sv(140,96,`<path d="M14 82L122 82L68 28Z" ${SH}/>${ax(140,96)}<line x1="14" y1="82" x2="90" y2="6" stroke="currentColor" stroke-width="2"/><line x1="122" y1="82" x2="46" y2="6" stroke="currentColor" stroke-width="2"/>${T(88,16,"y = x",9)}${T(6,16,"x + y = 6",9)}${T(50,94,"rantau R",9)}`),
+ dt:()=>sv(150,96,`${ax(150,96)}<path d="M14 82L56 30L92 30L138 82" stroke="currentColor" stroke-width="2.4"/>${T(2,12,"jarak",9)}${T(118,94,"masa",9)}${T(18,46,"bergerak",9)}${T(60,24,"pegun",9)}${T(100,48,"kembali",9)}`),
+ vt:()=>sv(180,96,`<path d="M14 82L50 30L96 30L138 82Z" ${SH}/>${ax(180,96)}<path d="M14 82L50 30L96 30L138 82" stroke="currentColor" stroke-width="2.4"/>${T(2,12,"laju",9)}${T(148,94,"masa",9)}${T(4,40,"pecutan",9)}${T(52,24,"laju seragam",9)}${T(122,46,"nyahpecutan",9)}${T(56,64,"luas = jarak",9)}`),
+ dot:()=>{let x="";[[1,1],[2,3],[3,4],[4,2],[5,1]].forEach(([c,n])=>{for(let i=0;i<n;i++)x+=`<circle cx="${10+c*24}" cy="${66-i*12}" r="4.5" fill="currentColor" stroke="none"/>`});return sv(150,90,`<line x1="10" y1="74" x2="140" y2="74"/>${[1,2,3,4,5].map(c=>T(7+c*24,88,c)).join("")}${x}`)},
+ box:()=>sv(160,70,`<line x1="12" y1="30" x2="44" y2="30"/><rect x="44" y="14" width="66" height="32" ${SH}/><rect x="44" y="14" width="66" height="32" stroke="currentColor" stroke-width="2"/><line x1="70" y1="14" x2="70" y2="46" stroke="currentColor" stroke-width="2.4"/><line x1="110" y1="30" x2="148" y2="30"/><line x1="12" y1="22" x2="12" y2="38"/><line x1="148" y1="22" x2="148" y2="38"/>${T(4,62,"min",9)}${T(38,62,"Q₁",9)}${T(62,62,"Q₂",9)}${T(104,62,"Q₃",9)}${T(132,62,"maks",9)}`),
+ ptree:()=>sv(196,96,`<path d="M10 48L58 22M10 48L58 74M72 22L116 8M72 22L116 36M72 74L116 60M72 74L116 88"/>${T(61,27,"M",12)}${T(61,79,"B",12)}${T(120,12,"M",11)}${T(120,40,"B",11)}${T(120,64,"M",11)}${T(120,92,"B",11)}${T(14,26,"3/5",10)}${T(14,80,"2/5",10)}${T(80,10,"2/4",9)}${T(80,42,"2/4",9)}${T(134,12,"P(MM) = 3/10",9)}${T(80,62,"3/4",9)}${T(80,92,"1/4",9)}`)
+};
+const fig=f=>!f?"":/^v[A-Z0-9]/.test(f)?venn(f):(FIG[f]?FIG[f]():"");
+function renderPeta(b){
+  const a=PETA[b];++mReq;$("#mR").hidden=false;
+  $("#mT").textContent=`Tingkatan 4 · Bab ${b}: ${BAB["Tingkatan 4"][b-1]} · Peta minda`;
+  if(!a){$("#mJ").innerHTML="";$("#mC").textContent="Peta minda bab ini belum tersedia.";return}
+  $("#mJ").innerHTML=a.map(s=>`<button type="button" class="jb" data-j="${s.id.replace(".","-")}">${s.id}</button>`).join("")+(MI.t4?.[b]?`<button type="button" class="jb pmgo" data-q="${b}">Buka soalan bab ini</button>`:"");
+  $("#mC").innerHTML=a.map(s=>{const n=s.b.map((x,i)=>`<div class="pmn" style="--c:${PMC[i%PMC.length]}"><h5>${esc(x.h)}</h5>${fig(x.f)}<ul>${x.c.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>`),h=Math.ceil(n.length/2);
+    return `<section class="pm" id="j-${s.id.replace(".","-")}"><div class="pmt">Subtopik ${s.id}</div><div class="pmg"><svg class="pml" aria-hidden="true"></svg><div class="pmc pmL">${n.slice(0,h).join("")}</div><div class="pmm"><b>${s.id}</b>${esc(s.t)}</div><div class="pmc pmR">${n.slice(h).join("")}</div></div></section>`}).join("");
+  $("#mS").textContent=`${a.length} subtopik`;drawPeta();
+}
+function drawPeta(){
+  document.querySelectorAll("#mC .pmg").forEach(g=>{
+    g.classList.toggle("wide",g.clientWidth>=760);const w=g.classList.contains("wide");
+    const o=g.getBoundingClientRect(),m=g.querySelector(".pmm").getBoundingClientRect(),R=r=>({l:r.left-o.left,r:r.right-o.left,t:r.top-o.top,b:r.bottom-o.top,y:(r.top+r.bottom)/2-o.top});
+    const M=R(m);let p="";
+    if(w){g.querySelectorAll(".pmn").forEach(n=>{const N=R(n.getBoundingClientRect()),c=n.style.getPropertyValue("--c"),L=n.closest(".pmL"),x0=L?M.l:M.r,x1=L?N.r:N.l,mx=(x0+x1)/2;
+      p+=`<path d="M${x0} ${M.y}C${mx} ${M.y} ${mx} ${N.y} ${x1} ${N.y}" stroke="${c}" stroke-width="3" fill="none"/>`})}
+    else{const ns=[...g.querySelectorAll(".pmn")].map(n=>[R(n.getBoundingClientRect()),n.style.getPropertyValue("--c")]),x=14;
+      if(ns.length)p+=`<path d="M${x} ${M.b}V${ns[ns.length-1][0].y}" stroke="#c9b8aa" stroke-width="3" fill="none"/>`;
+      ns.forEach(([N,c])=>{p+=`<path d="M${x} ${N.y}H${N.l}" stroke="${c}" stroke-width="3" fill="none"/><circle cx="${x}" cy="${N.y}" r="4" fill="${c}"/>`})}
+    g.querySelector(".pml").innerHTML=p;
+  });
+}
+new ResizeObserver(()=>{if(mK==="peta"&&!$("#mR").hidden)requestAnimationFrame(drawPeta)}).observe($("#mC"));
+async function openMod(t,b,k,j){
+  mT=t;mBab=b;if(k)mK=k;renderModBtns();modHtml="";$("#mDR").hidden=true;
+  if(mK==="peta"){renderPeta(b);return}
+  const e=MI[t]?.[b]?.[mK];if(!e)return;
+  if(mK==="skema"&&!skKey(t,b)){$("#mR").hidden=false;++mReq;$("#mT").textContent=`Tingkatan ${t.slice(1)} · Bab ${b} · Skema jawapan`;$("#mJ").innerHTML="";$("#mC").innerHTML=`<div class="locked"><h4>Skema belum dibuka</h4><p>Guru belum memberi kebenaran untuk melihat skema bab ini. Cuba lagi selepas guru membukanya.</p></div>`;$("#mS").textContent="Dikunci";return}
+  const my=++mReq;$("#mR").hidden=false;$("#mT").textContent=`Tingkatan ${t.slice(1)} · Bab ${b}: ${BAB["Tingkatan "+t.slice(1)][b-1]} · ${mK==="soalan"?"Soalan":"Skema jawapan"}`;
+  $("#mJ").innerHTML=e.jenis.map(x=>`<button type="button" class="jb" data-j="${x}">Jenis ${x}</button>`).join("");
+  $("#mC").textContent="Memuatkan modul…";$("#mS").textContent="Memuatkan…";
+  try{
+    const r=await fetch(e.f);const tot=e.kb*1024;let got=0,parts=[];const rd=r.body.getReader();
+    for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;if(my===mReq)$("#mC").textContent=`Memuatkan modul… ${Math.min(99,Math.round(got/tot*100))}%`}
+    if(my!==mReq)return;
+    let html=new TextDecoder().decode(await new Blob(parts).arrayBuffer());
+    if(mK==="skema"){const k=skKey(t,b);if(!k){$("#mC").innerHTML=`<div class="locked"><h4>Skema belum dibuka</h4><p>Guru belum memberi kebenaran untuk melihat skema bab ini.</p></div>`;$("#mJ").innerHTML="";$("#mS").textContent="Dikunci";return}
+      html=await dec(JSON.parse(html),k);if(my!==mReq)return}
+    $("#mC").innerHTML=html;if(mK==="soalan"){modHtml=html;showDL()}
+    $("#mS").textContent=`${e.jenis.length} jenis soalan`;
+    if(t==="t4"&&mK==="soalan"&&PETA[b])$("#mJ").insertAdjacentHTML("afterbegin",`<button type="button" class="jb pmgo" data-b="${b}">Peta minda bab ini</button>`);
+    (j?$("#mC").querySelector("#j-"+j):$("#mR"))?.scrollIntoView({block:"start"});
+  }catch{$("#mC").textContent="Modul tidak dapat dimuatkan. Cuba lagi.";$("#mS").textContent=""}
+}
+function renderRPH(q,ft,fb){
+  const L=$("#rL");if(!RPH.length)return;
+  $("#rph").hidden=!!jenis&&jenis!=="RPH";
+  const v2=(q||fb)?"b":view;$("#wk").hidden=v2!=="w";L.hidden=v2!=="b";
+  document.querySelectorAll(".vw").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v2));
+  if(v2==="w"){renderWeek(ft);$("#rS").textContent=`${RPH.length} RPH · 44 minggu`;return}
+  const v=RPH.filter(r=>{const l="Tingkatan "+r.t;return(!ft||l===ft)&&(!fb||key(l,BAB[l][r.bab-1])===fb)&&(!q||[r.tajuk,r.sk,r.sp,r.obj,r.akt,"m"+r.minggu,"rph "+r.n].join(" ").toLowerCase().includes(q))});
+  $("#rS").textContent=`${v.length} daripada ${RPH.length} RPH`;
+  if(!v.length){L.innerHTML=`<div class="empty"><h3>Tiada RPH sepadan</h3><p>Cuba kata kunci lain atau kosongkan penapis.</p></div>`;return}
+  const g={};v.forEach(r=>{(g[r.t+"|"+r.bab]=g[r.t+"|"+r.bab]||[]).push(r)});
+  L.innerHTML=Object.entries(g).map(([k,a])=>{const[t,b]=k.split("|"),ms=[...new Set(a.map(r=>r.minggu))];
+    return `<div class="grp"><h3>Tingkatan ${t} · Bab ${b}: ${esc(BAB["Tingkatan "+t][b-1])}<small>${a.length} RPH · Minggu ${ms[0]}${ms.length>1?"–"+ms[ms.length-1]:""}</small></h3>${a.map(r=>{const i=RPH.indexOf(r);
+    return rCard(r).replace("Tingkatan "+r.t+" · Bab "+r.bab,"Minggu "+r.minggu+" · "+esc(r.tarikh))}).join("")}</div>`}).join("");
+}
+document.addEventListener("toggle",e=>{const d=e.target;if(!d.matches?.("details.r")||!d.open)return;const fl=d.querySelector(".fl");if(fl.childElementCount)return;
+  const r=RPH[+d.dataset.i];fl.innerHTML=`<div class="f"><header>Minggu dan tarikh</header><div>M${esc(r.minggu)} · ${esc(r.tarikh)} · Tingkatan ${r.t} · Matematik · Bahasa: ${esc(r.bahasa)}</div></div>`+FL.map(([f,n])=>`<div class="f"><header><span>${n}</span><button type="button" class="cp" data-i="${d.dataset.i}" data-f="${f}">Salin</button></header><div>${esc(r[f])}</div></div>`).join("")+`<button type="button" class="cp cpall" data-i="${d.dataset.i}" data-f="*">Salin semua medan</button>`+[...new Set((r.akt.match(/Modul PdPc 2027 \(Jenis ([A-Z])/g)||[]).map(x=>x.slice(-1)))].filter(j=>MI["t"+r.t]?.[r.bab]).map(j=>`<button type="button" class="cp rmod" data-t="${r.t}" data-b="${r.bab}" data-j="${j}">Buka modul Bab ${r.bab}, Jenis ${j}</button>`).join("")+(r.t===4&&PETA[r.bab]?`<button type="button" class="cp rpm" data-b="${r.bab}" data-s="${esc(r.sk.split(" ")[0].replace(".","-"))}">Peta minda ${esc(r.sk.split(" ")[0])}</button>`:"")},true);
+async function copy(t,txt){const o=t.textContent;try{await navigator.clipboard.writeText(txt);t.textContent="Disalin"}catch{t.textContent="Tidak dapat salin"}setTimeout(()=>t.textContent=o,1600)}
+
+function openDlg(r){
+  editId=r?.id||null;curFile=r?.aset||null;
+  $("#dT").textContent=r?"Ubah bahan":"Tambah bahan";
+  $("#iT").value=r?.tajuk||"";$("#iL").value=r?.tingkatan||$("#fT").value||"Tingkatan 4";setBabForm(r?key(r.tingkatan,r.bab):$("#fS").value);$("#iJ").value=r?.jenis||"Modul";
+  $("#iW").value=r?.minggu||"";$("#iB").value=r?.topik||"";$("#iD").value=r?.catatan||"";$("#iU").value=r?.pautan||"";$("#iF").value="";
+  $("#fileNow").textContent=curFile?"Fail sedia ada disimpan. Pilih fail baru untuk menggantikannya.":"Had 32 MB.";
+  $("#iF").disabled=!assets;$("#msg").textContent="";$("#dlg").showModal();$("#iT").focus();
+}
+
+document.addEventListener("click",e=>{
+  const t=e.target.closest("button");if(!t)return;
+  if(t.id==="mDL"){if(!dlNS||!modHtml)return;const T=mT,B=mBab;t.disabled=true;$("#mDN").textContent="Menyediakan fail…";
+    dlNS.save({filename:`Modul Matematik SPM T${T.slice(1)} Bab ${B} - Soalan.html`,data:printDoc(T,B,modHtml)})
+      .then(()=>{$("#mDN").textContent="Fail disimpan. Buka fail itu, tekan Cetak / Simpan PDF."})
+      .catch(er=>{const c=er?.code;$("#mDN").textContent=c==="declined"?"Muat turun dibatalkan.":c==="rate_limited"?"Tunggu sebentar, kemudian cuba lagi.":c==="host_unavailable"?"Aplikasi ini tidak dapat menyimpan fail. Buka laman ini di pelayar komputer.":"Fail tidak dapat dimuat turun di sini."})
+      .finally(()=>{t.disabled=false});return}
+  if(t.classList.contains("mt")){mT=t.dataset.t;mBab=0;$("#mR").hidden=true;modHtml="";$("#mDR").hidden=true;renderModBtns();return}
+  if(t.classList.contains("mk")){mK=t.dataset.k;if(mBab)openMod(mT,mBab);else renderModBtns();return}
+  if(t.classList.contains("gb")){const k=t.dataset.k;t.disabled=true;(BUKA[k]?db.doc("buka/"+k).delete():db.doc("buka/"+k).set({k:KUNCI[k],at:Date.now()})).catch(er=>$("#mS").textContent="Tidak dapat mengubah kebenaran: "+er.message).finally(()=>{t.disabled=false});return}
+  if(t.classList.contains("mb")){openMod(mT,+t.dataset.b);return}
+  if(t.classList.contains("pmgo")){if(t.dataset.q)openMod("t4",+t.dataset.q,"soalan");else openMod("t4",+t.dataset.b,"peta");$("#mR").scrollIntoView({block:"start"});return}
+  if(t.classList.contains("rpm")){$("#modul").scrollIntoView();openMod("t4",+t.dataset.b,"peta");$("#mC").querySelector("#j-"+t.dataset.s)?.scrollIntoView({block:"start"});return}
+  if(t.classList.contains("jb")){$("#mC").querySelector("#j-"+t.dataset.j)?.scrollIntoView({block:"start"});return}
+  if(t.classList.contains("rmod")){$("#modul").scrollIntoView();openMod("t"+t.dataset.t,+t.dataset.b,"soalan",t.dataset.j);return}
+  if(t.classList.contains("wb")){goWeek(+t.dataset.m);return}
+  if(t.classList.contains("vw")){view=t.dataset.v;if(view==="w"){$("#q").value="";$("#fS").value=""}render();return}
+  if(t.id==="wP"){goWeek(wSel-1);return}if(t.id==="wN"){goWeek(wSel+1);return}if(t.id==="wNow"){goWeek(wNow);return}
+  if(t.classList.contains("cp")){const r=RPH[+t.dataset.i];copy(t,t.dataset.f==="*"?`RPH ${r.n} · Minggu ${r.minggu} · ${r.tarikh}\nTingkatan ${r.t} · Matematik\n\n`+FL.map(([f,n])=>n+":\n"+r[f]).join("\n\n"):r[t.dataset.f]);return}
+  if(t.classList.contains("add")){if(!db){$("#status").textContent="Simpanan belum sedia. Cuba lagi sebentar.";return}openDlg()}
+  else if(t.classList.contains("chip")){jenis=t.dataset.j;document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===t));render()}
+  else if(t.classList.contains("ed"))openDlg(rows.find(r=>r.id===t.dataset.id));
+  else if(t.classList.contains("del")){
+    if(t.dataset.sure){db.doc("modul/"+t.dataset.id).delete().catch(er=>$("#status").textContent="Gagal padam: "+er.message)}
+    else{t.dataset.sure=1;t.textContent="Pasti padam?";setTimeout(()=>{if(t.isConnected){delete t.dataset.sure;t.textContent="Padam"}},4000)}
+  }
+});
+$("#cancel").onclick=()=>$("#dlg").close();
+$("#iL").addEventListener("change",()=>setBabForm());
+$("#fT").addEventListener("change",()=>{setBabFilter();render()});
+["#q","#fS","#fO"].forEach(s=>$(s).addEventListener("input",render));
+
+$("#frm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const u=$("#iU").value.trim();
+  if(u&&!/^https:\/\//.test(u)){$("#msg").textContent="Pautan mesti bermula dengan https://";return}
+  const btn=$("#save");btn.disabled=true;
+  try{
+    let aset=curFile;const f=$("#iF").files[0];
+    if(f){$("#msg").textContent="Memuat naik fail…";const a=await assets.upload(f);aset=a.id}
+    const id=editId||("m"+Date.now().toString(36)+Math.random().toString(36).slice(2,6));
+    const old=rows.find(r=>r.id===id);
+    const [ting,bab]=$("#iBab").value.split("|");
+    await db.doc("modul/"+id).set({tajuk:$("#iT").value.trim(),subjek:"Matematik",tingkatan:ting,bab,jenis:$("#iJ").value,
+      minggu:+$("#iW").value||null,topik:$("#iB").value.trim(),catatan:$("#iD").value.trim(),pautan:u,aset:aset||null,dibuat:old?.dibuat||Date.now(),dikemas:Date.now()});
+    $("#dlg").close();
+  }catch(er){$("#msg").textContent="Tidak dapat simpan: "+(er?.message||er)}
+  finally{btn.disabled=false}
+});
+
+render();
+fetch("modul/peta-t4.json").then(r=>r.json()).then(d=>{PETA=d;renderModBtns()}).catch(()=>{});
+fetch("modul/index.json").then(r=>r.json()).then(d=>{MI=d;renderModBtns()}).catch(()=>$("#mS").textContent="Senarai modul tidak dapat dimuatkan.");
+(async()=>{
+  const c=window.claude;if(!c?.use){dlNS={save:async({filename,data})=>{const u=URL.createObjectURL(new Blob([data],{type:"text/html"}));const a=document.createElement("a");a.href=u;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)}};showDL();return}
+  c.use("assets").then(a=>{assets=a;render()}).catch(()=>{});
+  c.use("downloads").then(d=>{dlNS=d;showDL()}).catch(()=>{});
+  db=await c.use("db").catch(()=>null);
+  if(!db)return;
+  db.collection("buka").onSnapshot(s=>{const was=skKey(mT,mBab);BUKA={};s.docs.forEach(d=>{const k=d.data()?.k;if(typeof k==="string")BUKA[d.id]=k});renderModBtns();if(mK==="skema"&&mBab&&!!skKey(mT,mBab)!==!!was)openMod(mT,mBab)},()=>{});
+  db.collection("kunci").get().then(s=>{s.docs.forEach(d=>{const k=d.data()?.k;if(typeof k==="string")KUNCI[d.id]=k});guru=s.docs.length>0;document.body.classList.toggle("guru",guru);renderModBtns();if(guru&&mK==="skema"&&mBab)openMod(mT,mBab)}).catch(()=>{});
+  db.collection("modul").onSnapshot(s=>{clearTimeout(to);rows=s.docs.map(d=>({id:d.id,...d.data()}));render()},
+    er=>{clearTimeout(to);$("#status").textContent="Tidak dapat memuatkan bahan: "+er.message});
+})();
+}
+</script>
+</body>
+</html>

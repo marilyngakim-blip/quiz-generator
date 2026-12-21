@@ -227,3 +227,14 @@ setiap kali "Main lagi", perkataan dan grid berubah.
 - Kuiz nombor sahaja (cth Matematik) tidak sesuai dan akan memaparkan mesej.
 Pilih perkataan dengan menekan huruf pertama kemudian huruf terakhir, atau seret. Masa terbaik setiap anak
 disimpan dalam peranti.
+
+---
+
+## Modul PdPc 2027 (versi murid)
+
+Folder [`modul-pdpc/`](modul-pdpc/) ialah laman murid untuk Modul Matematik SPM Tingkatan 4 dan 5:
+soalan setiap bab (boleh dimuat turun untuk cetak / PDF) dan peta minda Tingkatan 4.
+
+- Pautan: `https://marilyngakim-blip.github.io/quiz-generator/modul-pdpc/`
+- RPH, rak bahan dan skema jawapan **tidak** dimasukkan di sini. Semuanya kekal di laman
+  Claude milik guru, termasuk butang kebenaran untuk membuka skema.

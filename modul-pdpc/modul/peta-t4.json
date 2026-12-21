@@ -1,0 +1,124 @@
+{
+"1":[{"id":"1.1","t":"Fungsi dan Persamaan Kuadratik","b":[
+ {"h":"Apa itu kuadratik?","c":["Ada x² (x kuasa dua)","Bentuknya: ax² + bx + c","a tidak boleh 0. Kalau a = 0, x² hilang!","Contoh: x² + 3x − 4"]},
+ {"h":"Graf senyum atau sedih","f":"para","c":["a positif → graf \"senyum\" ∪, ada titik paling bawah (minimum)","a negatif → graf \"sedih\" ∩, ada titik paling atas (maksimum)","c = tempat graf memotong paksi-y"]},
+ {"h":"Punca","c":["Punca = nilai x yang menjadikan ax² + bx + c = 0","Punca = tempat graf memotong paksi-x","Paling banyak 2 punca"]},
+ {"h":"Cari punca dengan faktor","c":["x² − 5x + 6 = 0","Cari dua nombor: darab = 6, tambah = −5 → −2 dan −3","(x − 2)(x − 3) = 0","x = 2 atau x = 3"]},
+ {"h":"Guna dalam hidup","c":["Luas tanah, lontaran bola","Panjang dapat nombor negatif? Buang jawapan itu!"]}
+]}],
+"2":[{"id":"2.1","t":"Asas Nombor","b":[
+ {"h":"Asas = berapa digit boleh guna","c":["Asas 10 (biasa): 0 hingga 9","Asas 2: 0 dan 1 sahaja","Asas 8: 0 hingga 7","Asas n: digit paling besar ialah n − 1"]},
+ {"h":"Nilai tempat","c":["Asas 10: 1, 10, 100, …","Asas 2: 1, 2, 4, 8, …","Asas 8: 1, 8, 64, …","Setiap tempat = asas × tempat sebelumnya"]},
+ {"h":"Tukar ke asas 10: darab & tambah","c":["1011₂ = 8 + 0 + 2 + 1 = 11","253₈ = 2×64 + 5×8 + 3 = 171"]},
+ {"h":"Tukar dari asas 10: bahagi & ambil baki","c":["11 ÷ 2 = 5 baki 1","5 ÷ 2 = 2 baki 1","2 ÷ 2 = 1 baki 0","1 ÷ 2 = 0 baki 1","Baca baki dari bawah ke atas → 1011₂"]},
+ {"h":"Jalan pintas asas 2 ↔ asas 8","c":["3 digit asas 2 = 1 digit asas 8","Kumpul dari kanan: 110 | 101₂","110 = 6, 101 = 5 → 65₈"]},
+ {"h":"Tambah: cukup, naik satu","c":["Asas 2: 1 + 1 = 10₂ (bukan 2!)","Jumlah cukup n → bawa 1 ke kiri","101₂ + 11₂ = 1000₂"]}
+]}],
+"3":[{"id":"3.1","t":"Pernyataan","b":[
+ {"h":"Pernyataan = ayat Benar atau Palsu","c":["\"2 + 3 = 5\" → pernyataan (Benar)","\"Tutup pintu!\" → bukan pernyataan","\"Awak sihat?\" → bukan pernyataan"]},
+ {"h":"Penafian: terbalikkan","c":["Tambah \"bukan\" atau \"tidak\"","Benar jadi Palsu, Palsu jadi Benar","7 ialah nombor perdana (B) → 7 bukan nombor perdana (P)"]},
+ {"h":"\"dan\" lawan \"atau\"","c":["\"dan\" → Benar hanya jika KEDUA-DUA benar","\"atau\" → Benar jika SATU pun benar"]},
+ {"h":"Jika p, maka q","c":["Palsu hanya bila p Benar tetapi q Palsu","Akas: Jika q, maka p","Songsangan: Jika bukan p, maka bukan q","Kontrapositif: Jika bukan q, maka bukan p (sentiasa sama nilai dengan asal)"]},
+ {"h":"Contoh penyangkal","c":["Satu contoh yang membuktikan ayat itu salah","\"Semua nombor perdana ialah ganjil\"","2 ialah nombor perdana tetapi genap → Palsu"]}
+]},
+{"id":"3.2","t":"Hujah","b":[
+ {"h":"Hujah = premis + kesimpulan","c":["Premis = maklumat yang diberi","Kesimpulan = apa yang kita dapat daripadanya"]},
+ {"h":"Deduktif: umum → khusus","c":["Semua kucing ada misai. Comel ialah kucing.","∴ Comel ada misai.","Sah = ikut bentuk yang betul","Munasabah = sah DAN semua premis serta kesimpulan benar"]},
+ {"h":"3 bentuk deduktif","c":["I: Semua A ialah B. C ialah A. ∴ C ialah B.","II: Jika p, maka q. p benar. ∴ q benar.","III: Jika p, maka q. Bukan q. ∴ Bukan p."]},
+ {"h":"Induktif: khusus → umum","c":["Lihat corak: 3, 5, 7, …","3 = 2(1) + 1, 5 = 2(2) + 1, 7 = 2(3) + 1","Kesimpulan: 2n + 1, n = 1, 2, 3, …"]},
+ {"h":"Kuat & meyakinkan","c":["Kuat = kesimpulan berkemungkinan besar benar (jika premis benar)","Meyakinkan = kuat DAN semua premis memang benar"]}
+]}],
+"4":[{"id":"4.1","t":"Persilangan Set","b":[
+ {"h":"∩ = yang sama (\"dan\")","f":"vInt","c":["Ambil unsur yang ada dalam KEDUA-DUA set","A = {1, 2, 3, 4}, B = {3, 4, 5}","A ∩ B = {3, 4}"]},
+ {"h":"Bayangkan","c":["A = murid suka bola sepak","B = murid suka badminton","A ∩ B = murid yang suka KEDUA-DUANYA"]},
+ {"h":"Pelengkap (A ∩ B)′","f":"vIntC","c":["Semua yang lain, di luar bahagian bertindih","n[(A ∩ B)′] = n(ξ) − n(A ∩ B)"]},
+ {"h":"Tip","c":["Dalam gambar rajah Venn, isi bahagian tengah dahulu"]}
+]},
+{"id":"4.2","t":"Kesatuan Set","b":[
+ {"h":"∪ = gabung semua (\"atau\")","f":"vUni","c":["Ambil semua unsur dalam A dan B","Unsur yang sama ditulis sekali sahaja","A ∪ B = {1, 2, 3, 4, 5}"]},
+ {"h":"Bayangkan","c":["A ∪ B = murid yang suka bola sepak ATAU badminton ATAU kedua-duanya"]},
+ {"h":"Pelengkap (A ∪ B)′","f":"vUniC","c":["Yang tiada dalam A dan tiada dalam B","n[(A ∪ B)′] = n(ξ) − n(A ∪ B)"]},
+ {"h":"Jangan kira dua kali!","c":["n(A ∪ B) = n(A) + n(B) − n(A ∩ B)","Bahagian tengah dikira dua kali, jadi tolak sekali"]}
+]},
+{"id":"4.3","t":"Gabungan Operasi Set","b":[
+ {"h":"Campur ∩ dan ∪","f":"v3","c":["Contoh: A ∪ (B ∩ C)","Rajah: A ∪ (B ∩ C) dilorek"]},
+ {"h":"Kurungan dahulu!","c":["Macam kira-kira biasa: buat ( ) dahulu","Kemudian buat operasi di luar kurungan"]},
+ {"h":"Cara lorek","c":["∩ → lorek bahagian yang bertindih","∪ → lorek semua","′ → lorek bahagian di luar"]},
+ {"h":"Isi gambar rajah Venn","c":["Mula dari tengah, kemudian ke luar","Jumlah semua bahagian = n(ξ)"]}
+]}],
+"5":[{"id":"5.1","t":"Rangkaian","b":[
+ {"h":"Graf = titik + garis","f":"net","c":["Titik = bucu","Garis = tepi","Macam peta: bandar (bucu) disambung jalan (tepi)"]},
+ {"h":"Darjah","c":["Berapa garis bertemu pada satu bucu","Gelung (garis balik ke bucu sendiri) dikira 2","Jumlah darjah = 2 × bilangan tepi"]},
+ {"h":"Jenis graf","c":["Terarah: ada anak panah (macam jalan sehala)","Tak terarah: tiada arah (jalan dua hala)","Berpemberat: ada nombor pada tepi (jarak, kos, masa)","Tak berpemberat: tiada nombor"]},
+ {"h":"Subgraf & pokok","f":"tree","c":["Subgraf = sebahagian daripada graf asal","Pokok = semua bucu bersambung, tiada litar (laluan berbentuk bulatan)","Pokok: bilangan tepi = bilangan bucu − 1"]},
+ {"h":"Guna dalam hidup","c":["Cari jalan paling pendek atau paling murah"]}
+]}],
+"6":[{"id":"6.1","t":"Ketaksamaan Linear dalam Dua Pemboleh Ubah","b":[
+ {"h":"Simbol & maksud","c":["≥ sekurang-kurangnya","≤ tidak melebihi / selebih-lebihnya","> lebih daripada","< kurang daripada"]},
+ {"h":"Ayat → ketaksamaan","c":["x batang pen (RM2 sebatang) dan y buah buku (RM3 sebuah)","Jumlah tidak melebihi RM20","2x + 3y ≤ 20"]},
+ {"h":"Garis padu atau putus-putus?","c":["≥ atau ≤ → garis padu (titik pada garis dikira)","> atau < → garis putus-putus (titik pada garis tidak dikira)"]},
+ {"h":"Lorek bahagian mana?","f":"reg","c":["y > … → atas garis","y < … → bawah garis","Tak pasti? Uji (0, 0) jika (0, 0) tiada pada garis","Rajah: y ≤ x + 1"]}
+]},
+{"id":"6.2","t":"Sistem Ketaksamaan Linear dalam Dua Pemboleh Ubah","b":[
+ {"h":"Sistem = beberapa syarat serentak","c":["Contoh: y ≥ 0, y ≤ x, x + y ≤ 6"]},
+ {"h":"Rantau penyelesaian","f":"sys","c":["Kawasan yang ikut SEMUA syarat","= kawasan yang bertindih"]},
+ {"h":"Langkah","c":["1. Lukis semua garis","2. Cari kawasan setiap syarat","3. Lorek kawasan yang bertindih sahaja"]},
+ {"h":"Titik mana boleh?","c":["Dalam rantau → boleh","Atas garis padu → boleh","Atas garis putus-putus → tidak boleh"]}
+]}],
+"7":[{"id":"7.1","t":"Graf Jarak-Masa","b":[
+ {"h":"Paksi","c":["Ke kanan: masa","Ke atas: jarak"]},
+ {"h":"Baca bentuk garis","f":"dt","c":["Naik → bergerak pergi","Mendatar → berhenti","Turun → balik ke arah tempat asal"]},
+ {"h":"Lebih curam = lebih laju","c":["Laju = kecerunan = jarak ÷ masa"]},
+ {"h":"Laju purata","c":["Jumlah jarak ÷ jumlah masa","Masa berhenti pun dikira!"]},
+ {"h":"Unit","c":["m/s atau km/j","60 minit = 1 jam"]}
+]},
+{"id":"7.2","t":"Graf Laju-Masa","b":[
+ {"h":"Paksi","c":["Ke kanan: masa","Ke atas: laju"]},
+ {"h":"Baca bentuk garis","f":"vt","c":["Naik → makin laju (pecutan)","Mendatar → laju tetap (laju seragam)","Turun → makin perlahan (nyahpecutan)"]},
+ {"h":"Kecerunan = pecutan","c":["Pecutan = perubahan laju ÷ masa","Unit: m/s²"]},
+ {"h":"Luas di bawah graf = jarak","c":["Pecahkan kepada segi tiga, segi empat tepat, trapezium","Trapezium = ½ × (a + b) × tinggi"]},
+ {"h":"Laju purata","c":["Jumlah luas ÷ jumlah masa"]}
+]}],
+"8":[{"id":"8.1","t":"Serakan","b":[
+ {"h":"Serakan = berapa tersebar","c":["Data rapat-rapat → serakan kecil (konsisten)","Data jauh-jauh → serakan besar"]},
+ {"h":"Bayangkan","c":["Ali: 8, 8, 9, 8 markah → konsisten","Abu: 2, 10, 5, 9 markah → tidak konsisten"]},
+ {"h":"Lihat dengan graf","f":"dot","c":["Plot titik","Plot batang-dan-daun"]},
+ {"h":"Bandingkan","c":["Set data yang lebih rapat → lebih konsisten"]}
+]},
+{"id":"8.2","t":"Sukatan Serakan","b":[
+ {"h":"Julat","c":["Paling besar − paling kecil","Mudah, tetapi terganggu oleh pencilan (nilai yang pelik)"]},
+ {"h":"Kuartil & JAK","f":"box","c":["Susun data dari kecil ke besar","Q₁ = suku pertama, Q₂ = median (tengah), Q₃ = suku ketiga","JAK = Q₃ − Q₁ (julat bagi separuh data di tengah)","Plot kotak: min, Q₁, Q₂, Q₃, maks"]},
+ {"h":"Varians & sisihan piawai","c":["Ukur sejauh mana data jauh daripada min","σ² = Σx² ÷ N − x̄²","σ = √varians","σ kecil → data lebih konsisten"]},
+ {"h":"Ubah data","c":["Tambah/tolak nombor yang sama → serakan TIDAK berubah","Darab dengan k (k > 0) → julat, JAK, σ jadi k kali; varians jadi k² kali"]}
+]}],
+"9":[{"id":"9.1","t":"Peristiwa Bergabung","b":[
+ {"h":"Peristiwa bergabung","c":["Dua perkara berlaku bersama","Contoh: lambung syiling DAN baling dadu"]},
+ {"h":"Ruang sampel","c":["Senarai semua kemungkinan","(G, 1), (G, 2), …, (A, 6)","G = gambar, A = angka","2 × 6 = 12 kemungkinan"]},
+ {"h":"Cara senarai","c":["Rajah pokok","Jadual"]}
+]},
+{"id":"9.2","t":"Peristiwa Bersandar dan Peristiwa Tak Bersandar","b":[
+ {"h":"Tak bersandar = tidak mengganggu","c":["Syiling tidak \"ingat\" dadu","Ambil guli, kemudian pulangkan semula","P(A dan B) = P(A) × P(B)"]},
+ {"h":"Bersandar = mengganggu","c":["Ambil guli dan TIDAK pulangkan","Peluang kali kedua berubah"]},
+ {"h":"Rajah pokok","f":"ptree","c":["Darab sepanjang cabang","Cabang dari satu titik, jumlahnya = 1"]},
+ {"h":"Contoh","c":["Beg: 3 merah, 2 biru. Ambil 2 biji.","Dengan pulang: 3/5 × 3/5 = 9/25","Tanpa pulang: 3/5 × 2/4 = 3/10"]}
+]},
+{"id":"9.3","t":"Peristiwa Saling Eksklusif dan Peristiwa Tidak Saling Eksklusif","b":[
+ {"h":"Saling eksklusif = tak boleh serentak","f":"vDis","c":["Baling dadu sekali: dapat 1 DAN 6? Mustahil!","P(A atau B) = P(A) + P(B)"]},
+ {"h":"Tidak saling eksklusif = boleh serentak","f":"vInt","c":["Genap DAN lebih daripada 4? Ya: 6","P(A atau B) = P(A) + P(B) − P(A dan B)","Tolak supaya tidak dikira dua kali"]},
+ {"h":"Contoh dadu","c":["Genap = {2, 4, 6}, lebih daripada 4 = {5, 6}","3/6 + 2/6 − 1/6 = 4/6 = 2/3"]},
+ {"h":"Peluang tidak berlaku","c":["P(bukan A) = 1 − P(A)"]}
+]},
+{"id":"9.4","t":"Aplikasi Kebarangkalian Peristiwa Bergabung","b":[
+ {"h":"Kata kunci","c":["\"dan\" → darab ×","\"atau\" → tambah + (tolak bahagian sepunya)","\"sekurang-kurangnya satu\" → 1 − P(tiada langsung)"]},
+ {"h":"Langkah","c":["1. Apa peristiwanya?","2. Bersandar? Saling eksklusif?","3. Pilih rumus","4. Kira"]},
+ {"h":"Semak jawapan","c":["Mesti antara 0 dan 1","Jumlah kebarangkalian semua kemungkinan = 1"]}
+]}],
+"10":[{"id":"10.1","t":"Perancangan dan Pengurusan Kewangan","b":[
+ {"h":"5 langkah urus duit","c":["1. Tetapkan matlamat","2. Lihat kedudukan kewangan sekarang","3. Buat pelan","4. Laksanakan pelan","5. Semak semula dan baiki"]},
+ {"h":"Matlamat SMART","c":["Spesifik: jelas apa yang hendak dicapai","Boleh diukur: berapa RM","Boleh dicapai","Realistik","Tempoh masa: bila"]},
+ {"h":"Duit masuk (pendapatan)","c":["Aktif: bekerja untuk dapat gaji, upah, komisen","Pasif: dapat tanpa bekerja setiap hari: sewa, dividen, faedah"]},
+ {"h":"Duit keluar (perbelanjaan)","c":["Tetap: sama setiap bulan: sewa, ansuran, insurans","Tidak tetap: berubah: makanan, bil elektrik, hiburan","Keperluan dahulu, kehendak kemudian"]},
+ {"h":"Simpan dahulu!","c":["Asingkan sekurang-kurangnya 10% pendapatan"]},
+ {"h":"Aliran tunai","c":["Pendapatan − (simpanan + perbelanjaan)","Positif → lebihan (bagus!)","Negatif → defisit (ubah pelan)"]}
+]}]
+}

@@ -1,0 +1,1068 @@
+{
+  "id": "sains-tahun-3-kancil-alpha-set-1",
+  "title": "Sains Tahun 3 (Kancil Alpha Set 1)",
+  "createdAt": "2026-12-21T23:36:36.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "在科学室里，下列哪一项是正确的行为？",
+      "options": [
+        "尝一尝不认识的化学品",
+        "在科学室里吃东西",
+        "活动后把仪器放回原处",
+        "在科学室里奔跑",
+        "没有老师的允许就触摸仪器"
+      ],
+      "marks": 1,
+      "py": "zài kē xué shì lǐ xià liè nǎ yí xiàng shì zhèng què de xíng wéi",
+      "optionsPy": [
+        "cháng yi cháng bú rèn shi de huà xué pǐn",
+        "zài kē xué shì lǐ chī dōng xi",
+        "huó dòng hòu bǎ yí qì fàng huí yuán chù",
+        "zài kē xué shì lǐ bēn pǎo",
+        "méi yǒu lǎo shī de yǔn xǔ jiù chù mō yí qì"
+      ],
+      "ms": "Antara berikut, yang manakah tingkah laku yang betul di dalam bilik sains?",
+      "en": "Which of the following is the correct behaviour in the science room?",
+      "optionsMs": [
+        "Merasa bahan kimia yang tidak dikenali",
+        "Makan di dalam bilik sains",
+        "Menyimpan semula radas di tempat asal selepas aktiviti",
+        "Berlari di dalam bilik sains",
+        "Menyentuh radas tanpa kebenaran guru"
+      ],
+      "optionsEn": [
+        "Taste a chemical you do not know",
+        "Eat in the science room",
+        "Put the apparatus back in its place after the activity",
+        "Run in the science room",
+        "Touch the apparatus without the teacher's permission"
+      ]
+    },
+    {
+      "q": "我们用哪一个器官来尝出食物的味道？",
+      "options": [
+        "眼睛",
+        "鼻子",
+        "皮肤",
+        "耳朵",
+        "舌头"
+      ],
+      "marks": 1,
+      "py": "wǒ men yòng nǎ yí gè qì guān lái cháng chū shí wù de wèi dào",
+      "optionsPy": [
+        "yǎn jing",
+        "bí zi",
+        "pí fū",
+        "ěr duo",
+        "shé tou"
+      ],
+      "ms": "Organ deria manakah yang kita gunakan untuk merasa makanan?",
+      "en": "Which sense organ do we use to taste food?",
+      "optionsMs": [
+        "Mata",
+        "Hidung",
+        "Kulit",
+        "Telinga",
+        "Lidah"
+      ],
+      "optionsEn": [
+        "Eyes",
+        "Nose",
+        "Skin",
+        "Ears",
+        "Tongue"
+      ]
+    },
+    {
+      "q": "阿明用手摸了三块布，发现红色的布最粗糙。阿明使用了哪一项科学过程技能？",
+      "options": [
+        "沟通",
+        "观察",
+        "预测",
+        "测量",
+        "分类"
+      ],
+      "marks": 1,
+      "py": "ā míng yòng shǒu mō le sān kuài bù fā xiàn hóng sè de bù zuì cū cāo ā míng shǐ yòng le nǎ yí xiàng kē xué guò chéng jì néng",
+      "optionsPy": [
+        "gōu tōng",
+        "guān chá",
+        "yù cè",
+        "cè liáng",
+        "fēn lèi"
+      ],
+      "ms": "Amin menyentuh tiga helai kain dengan tangannya dan mendapati kain merah paling kasar. Kemahiran proses sains manakah yang digunakan oleh Amin?",
+      "en": "Amin touched three pieces of cloth with his hand and found that the red cloth was the roughest. Which science process skill did Amin use?",
+      "optionsMs": [
+        "Berkomunikasi",
+        "Memerhati",
+        "Meramal",
+        "Mengukur",
+        "Mengelas"
+      ],
+      "optionsEn": [
+        "Communicating",
+        "Observing",
+        "Predicting",
+        "Measuring",
+        "Classifying"
+      ]
+    },
+    {
+      "q": "下列哪一项是生物？",
+      "options": [
+        "蘑菇",
+        "石头",
+        "汽车",
+        "云",
+        "机器人"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng shì shēng wù",
+      "optionsPy": [
+        "mó gu",
+        "shí tou",
+        "qì chē",
+        "yún",
+        "jī qì rén"
+      ],
+      "ms": "Antara berikut, yang manakah benda hidup?",
+      "en": "Which of the following is a living thing?",
+      "optionsMs": [
+        "Cendawan",
+        "Batu",
+        "Kereta",
+        "Awan",
+        "Robot"
+      ],
+      "optionsEn": [
+        "Mushroom",
+        "Stone",
+        "Car",
+        "Cloud",
+        "Robot"
+      ]
+    },
+    {
+      "q": "哪一种动物的身体覆盖着羽毛？",
+      "options": [
+        "猫",
+        "鳄鱼",
+        "青蛙",
+        "鸭子",
+        "鱼"
+      ],
+      "marks": 1,
+      "py": "nǎ yì zhǒng dòng wù de shēn tǐ fù gài zhe yǔ máo",
+      "optionsPy": [
+        "māo",
+        "è yú",
+        "qīng wā",
+        "yā zi",
+        "yú"
+      ],
+      "ms": "Haiwan manakah yang badannya diliputi bulu pelepah?",
+      "en": "Which animal has a body covered with feathers?",
+      "optionsMs": [
+        "Kucing",
+        "Buaya",
+        "Katak",
+        "Itik",
+        "Ikan"
+      ],
+      "optionsEn": [
+        "Cat",
+        "Crocodile",
+        "Frog",
+        "Duck",
+        "Fish"
+      ]
+    },
+    {
+      "q": "下列哪一种动物是生蛋的？",
+      "options": [
+        "乌龟",
+        "鲸鱼",
+        "兔子",
+        "猫",
+        "牛"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng dòng wù shì shēng dàn de",
+      "optionsPy": [
+        "wū guī",
+        "jīng yú",
+        "tù zi",
+        "māo",
+        "niú"
+      ],
+      "ms": "Antara haiwan berikut, yang manakah bertelur?",
+      "en": "Which of the following animals lays eggs?",
+      "optionsMs": [
+        "Penyu",
+        "Ikan paus",
+        "Arnab",
+        "Kucing",
+        "Lembu"
+      ],
+      "optionsEn": [
+        "Turtle",
+        "Whale",
+        "Rabbit",
+        "Cat",
+        "Cow"
+      ]
+    },
+    {
+      "q": "植物需要什么才能生长？\nI. 水\nII. 阳光\nIII. 空气\nIV. 糖果",
+      "options": [
+        "I 和 II",
+        "I 和 III",
+        "II 和 III",
+        "I、II 和 III",
+        "I、II、III 和 IV"
+      ],
+      "marks": 1,
+      "py": "zhí wù xū yào shén me cái néng shēng zhǎng shuǐ yáng guāng kōng qì táng guǒ",
+      "optionsPy": [
+        "hé",
+        "hé",
+        "hé",
+        "hé",
+        "hé"
+      ],
+      "ms": "Apakah yang diperlukan oleh tumbuhan untuk membesar? I. Air II. Cahaya matahari III. Udara IV. Gula-gula",
+      "en": "What do plants need to grow? I. Water II. Sunlight III. Air IV. Sweets",
+      "optionsMs": [
+        "I dan II",
+        "I dan III",
+        "II dan III",
+        "I, II dan III",
+        "I, II, III dan IV"
+      ],
+      "optionsEn": [
+        "I and II",
+        "I and III",
+        "II and III",
+        "I, II and III",
+        "I, II, III and IV"
+      ]
+    },
+    {
+      "q": "下列哪一个物体会被磁铁吸住？",
+      "options": [
+        "玻璃弹珠",
+        "木块",
+        "铁钉",
+        "橡皮擦",
+        "塑料尺"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí gè wù tǐ huì bèi cí tiě xī zhù",
+      "optionsPy": [
+        "bō li dàn zhū",
+        "mù kuài",
+        "tiě dīng",
+        "xiàng pí cā",
+        "sù liào chǐ"
+      ],
+      "ms": "Antara objek berikut, yang manakah akan ditarik oleh magnet?",
+      "en": "Which of the following objects will be attracted by a magnet?",
+      "optionsMs": [
+        "Guli kaca",
+        "Bongkah kayu",
+        "Paku besi",
+        "Pemadam",
+        "Pembaris plastik"
+      ],
+      "optionsEn": [
+        "Glass marble",
+        "Wooden block",
+        "Iron nail",
+        "Eraser",
+        "Plastic ruler"
+      ]
+    },
+    {
+      "q": "下雨时，我们穿雨衣。为什么雨衣能让我们的身体保持干爽？",
+      "options": [
+        "雨衣很重",
+        "雨衣会发光",
+        "雨衣的材料容易吸水",
+        "雨衣的材料不吸水",
+        "雨衣的颜色很鲜艳"
+      ],
+      "marks": 1,
+      "py": "xià yǔ shí wǒ men chuān yǔ yī wèi shén me yǔ yī néng ràng wǒ men de shēn tǐ bǎo chí gān shuǎng",
+      "optionsPy": [
+        "yǔ yī hěn zhòng",
+        "yǔ yī huì fā guāng",
+        "yǔ yī de cái liào róng yì xī shuǐ",
+        "yǔ yī de cái liào bù xī shuǐ",
+        "yǔ yī de yán sè hěn xiān yàn"
+      ],
+      "ms": "Kita memakai baju hujan ketika hujan. Mengapakah baju hujan dapat memastikan badan kita kekal kering?",
+      "en": "We wear a raincoat when it rains. Why does a raincoat keep our body dry?",
+      "optionsMs": [
+        "Baju hujan sangat berat",
+        "Baju hujan boleh bercahaya",
+        "Bahan baju hujan mudah menyerap air",
+        "Bahan baju hujan tidak menyerap air",
+        "Warna baju hujan sangat terang"
+      ],
+      "optionsEn": [
+        "The raincoat is very heavy",
+        "The raincoat can give out light",
+        "The raincoat material absorbs water easily",
+        "The raincoat material does not absorb water",
+        "The raincoat has a bright colour"
+      ]
+    },
+    {
+      "q": "下列哪一项显示我们正在成长？",
+      "options": [
+        "牙齿永远不会换",
+        "身高增加",
+        "手指的数量增加",
+        "体重一直不变",
+        "眼睛的颜色改变"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng xiǎn shì wǒ men zhèng zài chéng zhǎng",
+      "optionsPy": [
+        "yá chǐ yǒng yuǎn bú huì huàn",
+        "shēn gāo zēng jiā",
+        "shǒu zhǐ de shù liàng zēng jiā",
+        "tǐ zhòng yì zhí bú biàn",
+        "yǎn jing de yán sè gǎi biàn"
+      ],
+      "ms": "Antara berikut, yang manakah menunjukkan bahawa kita sedang membesar?",
+      "en": "Which of the following shows that we are growing?",
+      "optionsMs": [
+        "Gigi tidak pernah bertukar",
+        "Ketinggian bertambah",
+        "Bilangan jari bertambah",
+        "Berat badan sentiasa tidak berubah",
+        "Warna mata berubah"
+      ],
+      "optionsEn": [
+        "Our teeth never change",
+        "Our height increases",
+        "The number of fingers increases",
+        "Our weight always stays the same",
+        "The colour of our eyes changes"
+      ]
+    },
+    {
+      "q": "下列哪一种东西放进水里搅拌后会溶解？",
+      "options": [
+        "沙",
+        "食用油",
+        "糖",
+        "小石子",
+        "塑料珠"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng dōng xi fàng jìn shuǐ lǐ jiǎo bàn hòu huì róng jiě",
+      "optionsPy": [
+        "shā",
+        "shí yòng yóu",
+        "táng",
+        "xiǎo shí zǐ",
+        "sù liào zhū"
+      ],
+      "ms": "Antara bahan berikut, yang manakah akan larut selepas dimasukkan ke dalam air dan dikacau?",
+      "en": "Which of the following will dissolve after it is put into water and stirred?",
+      "optionsMs": [
+        "Pasir",
+        "Minyak masak",
+        "Gula",
+        "Batu kecil",
+        "Manik plastik"
+      ],
+      "optionsEn": [
+        "Sand",
+        "Cooking oil",
+        "Sugar",
+        "Small stones",
+        "Plastic beads"
+      ]
+    },
+    {
+      "q": "下列哪一种动物只吃植物？",
+      "options": [
+        "猫",
+        "鸡",
+        "牛",
+        "老虎",
+        "鳄鱼"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng dòng wù zhǐ chī zhí wù",
+      "optionsPy": [
+        "māo",
+        "jī",
+        "niú",
+        "lǎo hǔ",
+        "è yú"
+      ],
+      "ms": "Antara haiwan berikut, yang manakah makan tumbuhan sahaja?",
+      "en": "Which of the following animals eats only plants?",
+      "optionsMs": [
+        "Kucing",
+        "Ayam",
+        "Lembu",
+        "Harimau",
+        "Buaya"
+      ],
+      "optionsEn": [
+        "Cat",
+        "Chicken",
+        "Cow",
+        "Tiger",
+        "Crocodile"
+      ]
+    },
+    {
+      "q": "下图显示一棵植物。哪一个部分从泥土里吸收水分？",
+      "options": [
+        "P",
+        "Q",
+        "R",
+        "S",
+        "Q 和 S"
+      ],
+      "marks": 1,
+      "py": "xià tú xiǎn shì yì kē zhí wù nǎ yí gè bù fen cóng ní tǔ lǐ xī shōu shuǐ fèn",
+      "optionsPy": [
+        "",
+        "",
+        "",
+        "",
+        "hé"
+      ],
+      "ms": "Rajah di bawah menunjukkan sepohon tumbuhan. Bahagian manakah yang menyerap air dari tanah?",
+      "en": "The diagram below shows a plant. Which part absorbs water from the soil?",
+      "optionsMs": [
+        "P",
+        "Q",
+        "R",
+        "S",
+        "Q dan S"
+      ],
+      "optionsEn": [
+        "P",
+        "Q",
+        "R",
+        "S",
+        "Q and S"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-set-1/S1_Q13.png"
+    },
+    {
+      "q": "下图显示青蛙的生命周期。X 是什么？",
+      "options": [
+        "小鱼",
+        "蝌蚪",
+        "蛹",
+        "毛毛虫",
+        "小乌龟"
+      ],
+      "marks": 1,
+      "py": "xià tú xiǎn shì qīng wā de shēng mìng zhōu qī shì shén me",
+      "optionsPy": [
+        "xiǎo yú",
+        "kē dǒu",
+        "yǒng",
+        "máo mao chóng",
+        "xiǎo wū guī"
+      ],
+      "ms": "Rajah di bawah menunjukkan kitaran hidup katak. Apakah X?",
+      "en": "The diagram below shows the life cycle of a frog. What is X?",
+      "optionsMs": [
+        "Anak ikan",
+        "Berudu",
+        "Pupa",
+        "Ulat beluncas",
+        "Anak penyu"
+      ],
+      "optionsEn": [
+        "Young fish",
+        "Tadpole",
+        "Pupa",
+        "Caterpillar",
+        "Young turtle"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-set-1/S1_Q14.png"
+    },
+    {
+      "q": "下列哪一个是光源？",
+      "options": [
+        "镜子",
+        "玻璃窗",
+        "月亮",
+        "白纸",
+        "太阳"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí gè shì guāng yuán",
+      "optionsPy": [
+        "jìng zi",
+        "bō li chuāng",
+        "yuè liang",
+        "bái zhǐ",
+        "tài yáng"
+      ],
+      "ms": "Antara berikut, yang manakah sumber cahaya?",
+      "en": "Which of the following is a source of light?",
+      "optionsMs": [
+        "Cermin",
+        "Tingkap kaca",
+        "Bulan",
+        "Kertas putih",
+        "Matahari"
+      ],
+      "optionsEn": [
+        "Mirror",
+        "Glass window",
+        "Moon",
+        "White paper",
+        "Sun"
+      ]
+    },
+    {
+      "q": "美玲拨动吉他的弦，吉他发出了声音。声音是怎样产生的？",
+      "options": [
+        "弦变颜色了",
+        "弦在振动",
+        "弦断了",
+        "弦变长了",
+        "弦变热了"
+      ],
+      "marks": 1,
+      "py": "měi líng bō dòng jí tā de xián jí tā fā chū le shēng yīn shēng yīn shì zěn yàng chǎn shēng de",
+      "optionsPy": [
+        "xián biàn yán sè le",
+        "xián zài zhèn dòng",
+        "xián duàn le",
+        "xián biàn cháng le",
+        "xián biàn rè le"
+      ],
+      "ms": "Mei Ling memetik tali gitar dan gitar itu mengeluarkan bunyi. Bagaimanakah bunyi itu terhasil?",
+      "en": "Mei Ling plucked the strings of a guitar and the guitar made a sound. How was the sound produced?",
+      "optionsMs": [
+        "Tali bertukar warna",
+        "Tali bergetar",
+        "Tali putus",
+        "Tali menjadi panjang",
+        "Tali menjadi panas"
+      ],
+      "optionsEn": [
+        "The strings change colour",
+        "The strings vibrate",
+        "The strings break",
+        "The strings become longer",
+        "The strings become hot"
+      ]
+    },
+    {
+      "q": "古玛把同样多的水倒进三种泥土。哪一种泥土能保留最多的水？",
+      "options": [
+        "小石子",
+        "黏土",
+        "园土",
+        "沙土",
+        "三种泥土一样多"
+      ],
+      "marks": 1,
+      "py": "gǔ mǎ bǎ tóng yàng duō de shuǐ dào jìn sān zhǒng ní tǔ nǎ yì zhǒng ní tǔ néng bǎo liú zuì duō de shuǐ",
+      "optionsPy": [
+        "xiǎo shí zǐ",
+        "nián tǔ",
+        "yuán tǔ",
+        "shā tǔ",
+        "sān zhǒng ní tǔ yí yàng duō"
+      ],
+      "ms": "Kumar menuang air yang sama banyak ke dalam tiga jenis tanah. Tanah manakah yang dapat menyimpan air paling banyak?",
+      "en": "Kumar poured the same amount of water into three types of soil. Which soil can hold the most water?",
+      "optionsMs": [
+        "Batu kecil",
+        "Tanah liat",
+        "Tanah kebun",
+        "Tanah pasir",
+        "Ketiga-tiga tanah sama banyak"
+      ],
+      "optionsEn": [
+        "Small stones",
+        "Clay",
+        "Garden soil",
+        "Sandy soil",
+        "All three soils hold the same amount"
+      ]
+    },
+    {
+      "q": "美玲把五种材料各放进 50 ml 的水里一分钟。下图显示每种材料吸收的水量。美玲想擦干桌上打翻的水，哪一种材料最适合？",
+      "options": [
+        "塑料片",
+        "纸巾",
+        "铝箔纸",
+        "报纸",
+        "毛巾"
+      ],
+      "marks": 1,
+      "py": "měi líng bǎ wǔ zhǒng cái liào gè fàng jìn de shuǐ lǐ yì fēn zhōng xià tú xiǎn shì měi zhǒng cái liào xī shōu de shuǐ liàng měi líng xiǎng cā gān zhuō shàng dǎ fān de shuǐ nǎ yì zhǒng cái liào zuì shì hé",
+      "optionsPy": [
+        "sù liào piàn",
+        "zhǐ jīn",
+        "lǚ bó zhǐ",
+        "bào zhǐ",
+        "máo jīn"
+      ],
+      "ms": "Mei Ling memasukkan lima jenis bahan ke dalam 50 ml air selama satu minit. Rajah di bawah menunjukkan isi padu air yang diserap oleh setiap bahan. Mei Ling mahu mengelap air yang tertumpah di atas meja. Bahan manakah yang paling sesuai?",
+      "en": "Mei Ling put five materials into 50 ml of water for one minute each. The diagram below shows the amount of water absorbed by each material. Mei Ling wants to wipe up water spilt on the table. Which material is the most suitable?",
+      "optionsMs": [
+        "Kepingan plastik",
+        "Tisu",
+        "Kerajang aluminium",
+        "Surat khabar",
+        "Tuala"
+      ],
+      "optionsEn": [
+        "Plastic sheet",
+        "Tissue",
+        "Aluminium foil",
+        "Newspaper",
+        "Towel"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-set-1/S1_Q18.png"
+    },
+    {
+      "q": "下列是蝴蝶生命周期的阶段。请选出正确的顺序。\nI. 毛毛虫\nII. 卵\nIII. 蝴蝶\nIV. 蛹",
+      "options": [
+        "I → II → III → IV",
+        "II → I → IV → III",
+        "II → IV → I → III",
+        "IV → II → I → III",
+        "III → II → IV → I"
+      ],
+      "marks": 1,
+      "py": "xià liè shì hú dié shēng mìng zhōu qī de jiē duàn qǐng xuǎn chū zhèng què de shùn xù máo mao chóng luǎn hú dié yǒng",
+      "optionsPy": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "ms": "Berikut ialah peringkat kitaran hidup rama-rama. Pilih urutan yang betul. I. Ulat beluncas II. Telur III. Rama-rama IV. Pupa",
+      "en": "The following are the stages in the life cycle of a butterfly. Choose the correct order. I. Caterpillar II. Egg III. Butterfly IV. Pupa",
+      "optionsMs": [
+        "I → II → III → IV",
+        "II → I → IV → III",
+        "II → IV → I → III",
+        "IV → II → I → III",
+        "III → II → IV → I"
+      ],
+      "optionsEn": [
+        "I → II → III → IV",
+        "II → I → IV → III",
+        "II → IV → I → III",
+        "IV → II → I → III",
+        "III → II → IV → I"
+      ]
+    },
+    {
+      "q": "古玛用磁铁测试五个物体，结果记录在下表。根据结果，被磁铁吸住的物体都是用什么材料做成的？",
+      "options": [
+        "所有金属",
+        "木头",
+        "铝",
+        "铁",
+        "塑料"
+      ],
+      "marks": 1,
+      "py": "gǔ mǎ yòng cí tiě cè shì wǔ gè wù tǐ jié guǒ jì lù zài xià biǎo gēn jù jié guǒ bèi cí tiě xī zhù de wù tǐ dōu shì yòng shén me cái liào zuò chéng de",
+      "optionsPy": [
+        "suǒ yǒu jīn shǔ",
+        "mù tou",
+        "lǚ",
+        "tiě",
+        "sù liào"
+      ],
+      "ms": "Kumar menguji lima objek dengan magnet dan merekodkan keputusannya dalam jadual di bawah. Berdasarkan keputusan itu, objek yang ditarik oleh magnet diperbuat daripada bahan apa?",
+      "en": "Kumar tested five objects with a magnet and recorded the results in the table below. Based on the results, what material are the objects attracted by the magnet made of?",
+      "optionsMs": [
+        "Semua jenis logam",
+        "Kayu",
+        "Aluminium",
+        "Besi",
+        "Plastik"
+      ],
+      "optionsEn": [
+        "All kinds of metal",
+        "Wood",
+        "Aluminium",
+        "Iron",
+        "Plastic"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-set-1/S1_Q20.png"
+    },
+    {
+      "q": "阿里把四个物体放进一盆水里，结果如下图所示。下列哪一项分类是正确的？",
+      "options": [
+        "浮：乒乓球、铁钉；沉：木块、石头",
+        "浮：石头、铁钉；沉：乒乓球、木块",
+        "浮：乒乓球、石头；沉：铁钉、木块",
+        "浮：乒乓球、木块；沉：铁钉、石头",
+        "浮：铁钉、木块；沉：乒乓球、石头"
+      ],
+      "marks": 1,
+      "py": "ā lǐ bǎ sì gè wù tǐ fàng jìn yì pén shuǐ lǐ jié guǒ rú xià tú suǒ shì xià liè nǎ yí xiàng fēn lèi shì zhèng què de",
+      "optionsPy": [
+        "fú pīng pāng qiú tiě dīng chén mù kuài shí tou",
+        "fú shí tou tiě dīng chén pīng pāng qiú mù kuài",
+        "fú pīng pāng qiú shí tou chén tiě dīng mù kuài",
+        "fú pīng pāng qiú mù kuài chén tiě dīng shí tou",
+        "fú tiě dīng mù kuài chén pīng pāng qiú shí tou"
+      ],
+      "ms": "Ali memasukkan empat objek ke dalam sebesen air. Keputusannya ditunjukkan dalam rajah di bawah. Antara berikut, pengelasan manakah yang betul?",
+      "en": "Ali put four objects into a basin of water. The results are shown in the diagram below. Which of the following classifications is correct?",
+      "optionsMs": [
+        "Terapung: bola pingpong, paku besi; Tenggelam: bongkah kayu, batu",
+        "Terapung: batu, paku besi; Tenggelam: bola pingpong, bongkah kayu",
+        "Terapung: bola pingpong, batu; Tenggelam: paku besi, bongkah kayu",
+        "Terapung: bola pingpong, bongkah kayu; Tenggelam: paku besi, batu",
+        "Terapung: paku besi, bongkah kayu; Tenggelam: bola pingpong, batu"
+      ],
+      "optionsEn": [
+        "Float: ping-pong ball, iron nail; Sink: wooden block, stone",
+        "Float: stone, iron nail; Sink: ping-pong ball, wooden block",
+        "Float: ping-pong ball, stone; Sink: iron nail, wooden block",
+        "Float: ping-pong ball, wooden block; Sink: iron nail, stone",
+        "Float: iron nail, wooden block; Sink: ping-pong ball, stone"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-set-1/S1_Q21.png"
+    },
+    {
+      "q": "美玲把绿豆放进三个杯子里，三天后观察结果。下图显示三个杯子的情况。哪一个杯子里的绿豆会发芽？",
+      "options": [
+        "只有杯子 A",
+        "只有杯子 B",
+        "只有杯子 C",
+        "杯子 A 和 C",
+        "杯子 A、B 和 C"
+      ],
+      "marks": 1,
+      "py": "měi líng bǎ lǜ dòu fàng jìn sān gè bēi zi lǐ sān tiān hòu guān chá jié guǒ xià tú xiǎn shì sān gè bēi zi de qíng kuàng nǎ yí gè bēi zi lǐ de lǜ dòu huì fā yá",
+      "optionsPy": [
+        "zhǐ yǒu bēi zi",
+        "zhǐ yǒu bēi zi",
+        "zhǐ yǒu bēi zi",
+        "bēi zi hé",
+        "bēi zi hé"
+      ],
+      "ms": "Mei Ling memasukkan kacang hijau ke dalam tiga cawan dan memerhatikannya selepas tiga hari. Rajah di bawah menunjukkan keadaan ketiga-tiga cawan. Kacang hijau dalam cawan manakah yang akan bercambah?",
+      "en": "Mei Ling put green beans into three cups and observed them after three days. The diagram below shows the three cups. In which cup will the green beans germinate?",
+      "optionsMs": [
+        "Cawan A sahaja",
+        "Cawan B sahaja",
+        "Cawan C sahaja",
+        "Cawan A dan C",
+        "Cawan A, B dan C"
+      ],
+      "optionsEn": [
+        "Cup A only",
+        "Cup B only",
+        "Cup C only",
+        "Cups A and C",
+        "Cups A, B and C"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-set-1/S1_Q22.png"
+    },
+    {
+      "q": "根据下图，美玲比较杯子 A 和杯子 B，是为了研究种子发芽需要什么？",
+      "options": [
+        "适合的温度",
+        "泥土",
+        "阳光",
+        "空气",
+        "水"
+      ],
+      "marks": 1,
+      "py": "gēn jù xià tú měi líng bǐ jiào bēi zi hé bēi zi shì wèi le yán jiū zhǒng zi fā yá xū yào shén me",
+      "optionsPy": [
+        "shì hé de wēn dù",
+        "ní tǔ",
+        "yáng guāng",
+        "kōng qì",
+        "shuǐ"
+      ],
+      "ms": "Berdasarkan rajah di bawah, Mei Ling membandingkan cawan A dan cawan B untuk mengkaji apakah yang diperlukan oleh biji benih untuk bercambah?",
+      "en": "Based on the diagram below, Mei Ling compared cup A and cup B to find out what seeds need to germinate. What is it?",
+      "optionsMs": [
+        "Suhu yang sesuai",
+        "Tanah",
+        "Cahaya matahari",
+        "Udara",
+        "Air"
+      ],
+      "optionsEn": [
+        "A suitable temperature",
+        "Soil",
+        "Sunlight",
+        "Air",
+        "Water"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-set-1/S1_Q22.png"
+    },
+    {
+      "q": "阿里在学校的操场上竖了一根 1 m 长的木棍，并测量它在不同时间的影子长度。下图记录了结果。下列哪一项叙述是正确的？",
+      "options": [
+        "中午 12 点的影子最长",
+        "早上 8 点的影子最短",
+        "影子的长度一整天都一样",
+        "中午 12 点的影子最短",
+        "下午 2 点的影子比早上 10 点的长"
+      ],
+      "marks": 1,
+      "py": "ā lǐ zài xué xiào de cāo chǎng shàng shù le yì gēn cháng de mù gùn bìng cè liáng tā zài bù tóng shí jiān de yǐng zi cháng dù xià tú jì lù le jié guǒ xià liè nǎ yí xiàng xù shù shì zhèng què de",
+      "optionsPy": [
+        "zhōng wǔ diǎn de yǐng zi zuì cháng",
+        "zǎo shang diǎn de yǐng zi zuì duǎn",
+        "yǐng zi de cháng dù yì zhěng tiān dōu yí yàng",
+        "zhōng wǔ diǎn de yǐng zi zuì duǎn",
+        "xià wǔ diǎn de yǐng zi bǐ zǎo shang diǎn de cháng"
+      ],
+      "ms": "Ali memacakkan sebatang kayu sepanjang 1 m di padang sekolah dan mengukur panjang bayang-bayangnya pada masa yang berbeza. Rajah di bawah merekodkan keputusannya. Antara pernyataan berikut, yang manakah betul?",
+      "en": "Ali stood a 1 m stick in the school field and measured the length of its shadow at different times. The diagram below shows the results. Which of the following statements is correct?",
+      "optionsMs": [
+        "Bayang-bayang paling panjang pada pukul 12 tengah hari",
+        "Bayang-bayang paling pendek pada pukul 8 pagi",
+        "Panjang bayang-bayang sama sepanjang hari",
+        "Bayang-bayang paling pendek pada pukul 12 tengah hari",
+        "Bayang-bayang pada pukul 2 petang lebih panjang daripada pukul 10 pagi"
+      ],
+      "optionsEn": [
+        "The shadow is longest at 12 noon",
+        "The shadow is shortest at 8 a.m.",
+        "The shadow length is the same all day",
+        "The shadow is shortest at 12 noon",
+        "The shadow at 2 p.m. is longer than at 10 a.m."
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-set-1/S1_Q24.png"
+    },
+    {
+      "q": "根据下图，预测下午 4 点时木棍的影子大约有多长？",
+      "options": [
+        "170 cm",
+        "10 cm",
+        "60 cm",
+        "250 cm",
+        "120 cm"
+      ],
+      "marks": 1,
+      "py": "gēn jù xià tú yù cè xià wǔ diǎn shí mù gùn de yǐng zi dà yuē yǒu duō cháng",
+      "optionsPy": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "ms": "Berdasarkan rajah di bawah, ramalkan panjang bayang-bayang kayu itu pada pukul 4 petang.",
+      "en": "Based on the diagram below, predict the length of the stick's shadow at 4 p.m.",
+      "optionsMs": [
+        "170 cm",
+        "10 cm",
+        "60 cm",
+        "250 cm",
+        "120 cm"
+      ],
+      "optionsEn": [
+        "170 cm",
+        "10 cm",
+        "60 cm",
+        "250 cm",
+        "120 cm"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-set-1/S1_Q24.png"
+    },
+    {
+      "q": "下图显示小明从 6 岁到 8 岁的身高。如果小明继续以相同的速度长高，他 9 岁时的身高是多少？",
+      "options": [
+        "125 cm",
+        "110 cm",
+        "115 cm",
+        "140 cm",
+        "120 cm"
+      ],
+      "marks": 1,
+      "py": "xià tú xiǎn shì xiǎo míng cóng suì dào suì de shēn gāo rú guǒ xiǎo míng jì xù yǐ xiāng tóng de sù dù zhǎng gāo tā suì shí de shēn gāo shì duō shǎo",
+      "optionsPy": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "ms": "Rajah di bawah menunjukkan ketinggian Xiao Ming dari umur 6 hingga 8 tahun. Jika Xiao Ming terus membesar dengan kadar yang sama, berapakah ketinggiannya pada umur 9 tahun?",
+      "en": "The diagram below shows Xiao Ming's height from age 6 to age 8. If Xiao Ming keeps growing at the same rate, what will his height be at age 9?",
+      "optionsMs": [
+        "125 cm",
+        "110 cm",
+        "115 cm",
+        "140 cm",
+        "120 cm"
+      ],
+      "optionsEn": [
+        "125 cm",
+        "110 cm",
+        "115 cm",
+        "140 cm",
+        "120 cm"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-set-1/S1_Q26.png"
+    },
+    {
+      "q": "美玲常常牙痛。下列哪些习惯可以保护她的牙齿？\nI. 每天刷牙两次\nII. 少吃糖果\nIII. 定期看牙医\nIV. 吃完甜食后漱口",
+      "options": [
+        "I 和 II",
+        "I 和 III",
+        "II 和 IV",
+        "I、II 和 III",
+        "I、II、III 和 IV"
+      ],
+      "marks": 1,
+      "py": "měi líng cháng cháng yá tòng xià liè nǎ xiē xí guàn kě yǐ bǎo hù tā de yá chǐ měi tiān shuā yá liǎng cì shǎo chī táng guǒ dìng qī kàn yá yī chī wán tián shí hòu shù kǒu",
+      "optionsPy": [
+        "hé",
+        "hé",
+        "hé",
+        "hé",
+        "hé"
+      ],
+      "ms": "Mei Ling selalu sakit gigi. Antara tabiat berikut, yang manakah dapat melindungi giginya? I. Memberus gigi dua kali sehari II. Kurang makan gula-gula III. Berjumpa doktor gigi secara berkala IV. Berkumur selepas makan makanan manis",
+      "en": "Mei Ling often has toothaches. Which of the following habits can protect her teeth? I. Brush teeth twice a day II. Eat fewer sweets III. Visit the dentist regularly IV. Rinse the mouth after eating sweet food",
+      "optionsMs": [
+        "I dan II",
+        "I dan III",
+        "II dan IV",
+        "I, II dan III",
+        "I, II, III dan IV"
+      ],
+      "optionsEn": [
+        "I and II",
+        "I and III",
+        "II and IV",
+        "I, II and III",
+        "I, II, III and IV"
+      ]
+    },
+    {
+      "q": "妈妈把湿衣服晾在屋外。在哪一种天气里，衣服最快干？",
+      "options": [
+        "有雾的早上",
+        "下雨天",
+        "没有风的晚上",
+        "阴天而且没有风",
+        "晴天而且有风"
+      ],
+      "marks": 1,
+      "py": "mā ma bǎ shī yī fu liàng zài wū wài zài nǎ yì zhǒng tiān qì lǐ yī fu zuì kuài gān",
+      "optionsPy": [
+        "yǒu wù de zǎo shang",
+        "xià yǔ tiān",
+        "méi yǒu fēng de wǎn shang",
+        "yīn tiān ér qiě méi yǒu fēng",
+        "qíng tiān ér qiě yǒu fēng"
+      ],
+      "ms": "Ibu menyidai pakaian basah di luar rumah. Dalam keadaan cuaca yang manakah pakaian paling cepat kering?",
+      "en": "Mother hangs wet clothes outside the house. In which weather will the clothes dry the fastest?",
+      "optionsMs": [
+        "Pagi yang berkabus",
+        "Hari hujan",
+        "Malam yang tidak berangin",
+        "Hari mendung dan tidak berangin",
+        "Hari panas dan berangin"
+      ],
+      "optionsEn": [
+        "A foggy morning",
+        "A rainy day",
+        "A night with no wind",
+        "A cloudy day with no wind",
+        "A sunny and windy day"
+      ]
+    },
+    {
+      "q": "阿里把冰水倒进一个玻璃杯，放在桌上。几分钟后，杯子外面出现了小水珠。这些小水珠是从哪里来的？",
+      "options": [
+        "空气中的水蒸气",
+        "阿里的手",
+        "桌子",
+        "杯子里的冰水渗出来",
+        "玻璃杯本身"
+      ],
+      "marks": 1,
+      "py": "ā lǐ bǎ bīng shuǐ dào jìn yí gè bō li bēi fàng zài zhuō shàng jǐ fēn zhōng hòu bēi zi wài miàn chū xiàn le xiǎo shuǐ zhū zhè xiē xiǎo shuǐ zhū shì cóng nǎ lǐ lái de",
+      "optionsPy": [
+        "kōng qì zhōng de shuǐ zhēng qì",
+        "ā lǐ de shǒu",
+        "zhuō zi",
+        "bēi zi lǐ de bīng shuǐ shèn chū lái",
+        "bō li bēi běn shēn"
+      ],
+      "ms": "Ali menuang air sejuk berais ke dalam sebiji gelas dan meletakkannya di atas meja. Selepas beberapa minit, titisan air kecil muncul di luar gelas. Dari manakah titisan air itu datang?",
+      "en": "Ali poured ice water into a glass and put it on the table. After a few minutes, small water droplets appeared on the outside of the glass. Where did the water droplets come from?",
+      "optionsMs": [
+        "Wap air di udara",
+        "Tangan Ali",
+        "Meja",
+        "Air sejuk dalam gelas meresap keluar",
+        "Gelas itu sendiri"
+      ],
+      "optionsEn": [
+        "Water vapour in the air",
+        "Ali's hands",
+        "The table",
+        "The ice water leaked out of the glass",
+        "The glass itself"
+      ]
+    },
+    {
+      "q": "下列哪些物品可以循环再造？\nI. 旧报纸\nII. 铝罐\nIII. 塑料瓶\nIV. 吃剩的食物",
+      "options": [
+        "I 和 II",
+        "II 和 IV",
+        "I、II 和 III",
+        "I、III 和 IV",
+        "I、II、III 和 IV"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ xiē wù pǐn kě yǐ xún huán zài zào jiù bào zhǐ lǚ guàn sù liào píng chī shèng de shí wù",
+      "optionsPy": [
+        "hé",
+        "hé",
+        "hé",
+        "hé",
+        "hé"
+      ],
+      "ms": "Antara barang berikut, yang manakah boleh dikitar semula? I. Surat khabar lama II. Tin aluminium III. Botol plastik IV. Sisa makanan",
+      "en": "Which of the following items can be recycled? I. Old newspapers II. Aluminium cans III. Plastic bottles IV. Leftover food",
+      "optionsMs": [
+        "I dan II",
+        "II dan IV",
+        "I, II dan III",
+        "I, III dan IV",
+        "I, II, III dan IV"
+      ],
+      "optionsEn": [
+        "I and II",
+        "II and IV",
+        "I, II and III",
+        "I, III and IV",
+        "I, II, III and IV"
+      ]
+    }
+  ]
+}

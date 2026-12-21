@@ -44,3 +44,44 @@
 .n-peta .n-fig svg { max-width: 560px; }
 .n-peta a:focus-visible rect { stroke-width: 5; }
 @media (max-width: 480px) { .n-fig { padding: 6px 2px; margin-left: -8px; margin-right: -8px; } .n-peta .n-fig { margin: 0; } }
+
+/* ---------- Susun atur kemas (Dis 2026) ---------- */
+.nota .zh .rb { margin: 0 .07em 3px; min-width: 1.3em; }
+.nota .zh .py { font-size: .6em; color: var(--c); }
+.nota .ms { font-size: .98rem; line-height: 1.45; }
+.n-pic { width: 1.5em; height: 1.5em; vertical-align: middle; }
+.n-h { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.n-babs a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; width: 56px; height: 62px; padding: 4px; line-height: 1; font-size: .85rem; }
+.n-babs .n-pic { width: 32px; height: 32px; }
+.n-card { overflow: hidden; }
+.n-inti { padding: 0 16px 16px; }
+.n-hero { display: flex; justify-content: space-evenly; margin: 0 -16px 14px; padding: 14px 8px; background: rgba(255, 255, 255, .16); }
+.n-hero .n-pic { width: 58px; height: 58px; }
+.n-inti .ms { font-size: 1rem; }
+.n-sec { padding-top: 0; }
+.n-head { display: flex; gap: 12px; align-items: center; margin: 0 -16px 14px; padding: 12px 16px; background: var(--c); }
+.n-head h2, .n-head h2 .zh .py, .n-head h2 .ms { color: #fff; }
+.n-head h2 .zh { font-size: 1.3rem; }
+.n-head h2 .ms { font-size: .98rem; font-weight: 600; }
+.n-no { flex: none; width: 38px; height: 38px; border-radius: 50%; background: #fff; color: var(--c); display: grid; place-items: center; font: 600 1.25rem 'Fredoka', sans-serif; }
+.n-row { grid-template-columns: 92px minmax(0, 1fr); gap: 14px; padding: 14px 0; align-items: center; }
+.n-row.plain { gap: 8px; align-items: start; }
+.n-kiri { display: grid; gap: 6px; }
+.n-scene { border-radius: 18px; overflow: hidden; line-height: 0; }
+.n-scene svg { display: block; width: 100%; height: auto; }
+.n-say { display: grid; place-items: center; padding: 0; }
+.n-say .n-pic { width: 24px; height: 24px; }
+.n-kiri .n-say { width: 100%; height: 40px; border-radius: 14px; }
+.n-fig { border: 0; padding: 0; margin: 0 0 6px; background: none; }
+.n-bayang { border-left: 5px solid var(--c); }
+.n-kata { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); }
+.n-kata > * { border: 2px solid var(--line); border-radius: 18px; padding: 8px 8px 12px; text-align: center; background: #fff; }
+.n-kata .n-scene { width: 84px; margin: 0 auto 8px; }
+.n-kata .zh { font-size: 1.1rem; }
+@media (max-width: 480px) { .n-fig { margin: 0 -6px 6px; padding: 0; } .n-peta .n-fig { margin: 0; } }
+@media (min-width: 700px) { .n-row:not(.plain) { grid-template-columns: 120px minmax(0, 1fr); } .n-kata { grid-template-columns: repeat(4, 1fr); } }
+.nota .n-inti .zh .py, .n-inti .ms { color: #fff; }
+.n-say { background: var(--c); color: #fff; }
+.n-say svg { width: 24px; height: 24px; }
+.n-inti .n-say { background: #fff; color: var(--c); }
+.n-say.on { background: var(--sun); color: var(--ink); }

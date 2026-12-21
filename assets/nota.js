@@ -31,6 +31,15 @@
     }
     return s;
   }
+  // Ilustrasi: Fluent Emoji (Microsoft, MIT) dalam nota/img/.
+  function pic(name) {
+    const i = el('img', 'n-pic');
+    i.src = 'nota/img/' + name + '.webp';
+    i.alt = '';
+    i.decoding = 'async';
+    return i;
+  }
+  function scene(svg) { const f = el('div', 'n-scene'); f.innerHTML = svg; return f; }
   const pair = d => el('div', null, zh(d), el('div', 'ms', d.ms));
 
   function speak(text, btn) {
@@ -47,7 +56,8 @@
   }
   function say(d) {
     if (!canSay) return null;
-    const b = el('button', 'n-say', '🔊');
+    const b = el('button', 'n-say');
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.500L12 18.500v-13L7.500 9.500z" fill="currentColor"/><path d="M15 9a4 4 0 0 1 0 6M17.500 6.500a8 8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
     b.type = 'button';
     b.setAttribute('aria-label', 'Dengar: ' + d.zh);
     b.addEventListener('click', () => speak(d.zh, b));
@@ -75,46 +85,47 @@
     const b = data.bab.find(x => x.n === +q.get('bab')) || data.bab[0];
     const url = n => 'nota.html?id=' + id + '&bab=' + n;
     document.title = 'Nota ' + data.tajuk + ' – Bab ' + b.n + ' ' + b.zh;
-    document.getElementById('title').textContent = b.e + ' ' + b.zh;
+    document.getElementById('title').textContent = b.zh;
     document.getElementById('subtitle').textContent = 'Nota ' + data.tajuk + ' · Bab ' + b.n + ': ' + b.ms + ' (buku teks m.s. ' + b.hal + ')';
 
     const babs = el('nav', 'n-babs');
     babs.setAttribute('aria-label', 'Pilih bab');
     data.bab.forEach(x => {
-      const a = el('a', x === b ? 'active' : '', x.n + ' ' + x.e);
+      const a = el('a', x === b ? 'active' : '', pic(x.e), String(x.n));
       a.href = url(x.n);
       a.title = x.ms;
       if (x === b) a.setAttribute('aria-current', 'page');
       babs.append(a);
     });
     app.append(babs, el('div', 'n-tools', toggle('Pinyin', 'no-py', 'nota.py'), toggle('BM', 'no-ms', 'nota.ms')));
-    app.append(el('section', 'n-card n-inti', line(b.inti)));
+    app.append(el('section', 'n-card n-inti', el('div', 'n-hero', ...b.h.map(pic)), line(b.inti)));
 
     if (b.peta) {
       const f = el('div', 'n-fig');
       f.innerHTML = b.peta;
-      app.append(el('section', 'n-card n-peta', el('h2', null, '🗺️ Peta minda ', zh({ zh: '思维导图', py: 'sī wéi dǎo tú' })), f,
+      app.append(el('section', 'n-card n-peta', el('h2', 'n-h', pic('world-map'), 'Peta minda ', zh({ zh: '思维导图', py: 'sī wéi dǎo tú' })), f,
         el('p', 'muted', 'Tekan satu kotak untuk pergi ke bahagian itu.')));
     }
 
     b.s.forEach((s, i) => {
-      const c = el('section', 'n-card', heading(s));
+      const c = el('section', 'n-card n-sec', el('header', 'n-head', el('span', 'n-no', String(i + 1)), heading(s)));
+      c.style.setProperty('--c', s.c);
       c.id = 's' + i;
       if (s.rajah) { const f = el('div', 'n-fig'); f.innerHTML = s.rajah; c.append(f); }
-      s.b.forEach(x => c.append(el('div', 'n-row', el('span', 'e', x.e), pair(x), say(x))));
-      if (s.bayang) c.append(el('div', 'n-bayang', el('b', null, '💭 Bayangkan…'), line(s.bayang)));
+      s.b.forEach(x => c.append(el('div', 'n-row', el('div', 'n-kiri', scene(x.g), say(x)), pair(x))));
+      if (s.bayang) c.append(el('div', 'n-bayang', el('b', 'n-h', pic('thought-balloon'), 'Bayangkan…'), line(s.bayang)));
       app.append(c);
     });
 
     const grid = el('div', 'n-kata');
     b.kata.forEach(k => {
-      const t = el(canSay ? 'button' : 'div', null, zh(k), el('div', 'ms', k.ms));
+      const t = el(canSay ? 'button' : 'div', null, scene(k.g), zh(k), el('div', 'ms', k.ms));
       if (canSay) { t.type = 'button'; t.addEventListener('click', () => speak(k.zh, t)); }
       grid.append(t);
     });
-    app.append(el('section', 'n-card', el('h2', null, '🗝️ Kata kunci'), grid));
+    app.append(el('section', 'n-card', el('h2', 'n-h', pic('old-key'), 'Kata kunci'), grid));
 
-    const uji = el('section', 'n-card', el('h2', null, '🧠 Cuba jawab'));
+    const uji = el('section', 'n-card', el('h2', 'n-h', pic('brain'), 'Cuba jawab'));
     b.uji.forEach(u => uji.append(el('div', 'n-uji', line(u.q),
       el('details', null, el('summary', null, 'Tekan untuk lihat jawapan'), line(u.a)))));
     app.append(uji);
@@ -126,7 +137,7 @@
       links.append(a);
     });
     const next = data.bab.find(x => x.n === b.n + 1);
-    if (next) { const a = el('a', 'alt', 'Bab ' + next.n + ' ' + next.e + ' ➜'); a.href = url(next.n); links.append(a); }
+    if (next) { const a = el('a', 'alt', 'Bab ' + next.n + ' ➜'); a.href = url(next.n); links.append(a); }
     app.append(links);
     const act = babs.querySelector('.active');
     babs.scrollLeft = act.offsetLeft - babs.clientWidth / 2;
@@ -134,7 +145,7 @@
 
   decorateHero();
   if (canSay) speechSynthesis.getVoices();
-  fetch('nota/' + id + '.json?v=20261221b').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
+  fetch('nota/' + id + '.json?v=20261222').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
     if (e) console.error(e);
     document.getElementById('title').textContent = 'Nota tidak dijumpai';
     app.append(el('div', 'empty', 'Nota tidak dapat dimuatkan. Cuba muat semula.'));

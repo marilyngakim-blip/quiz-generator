@@ -1,0 +1,938 @@
+{
+  "id": "bahasa-cina-tingkatan-2-unit-2",
+  "title": "Bahasa Cina Tingkatan 2 (Unit 2)",
+  "createdAt": "2026-12-21T06:58:19.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "《秋天的怀念》的作者是谁？",
+      "options": [
+        "史铁生",
+        "席慕蓉",
+        "马德",
+        "许裕全"
+      ],
+      "marks": 1,
+      "py": "qiū tiān de huái niàn de zuò zhě shì shuí",
+      "optionsPy": [
+        "shǐ tiě shēng",
+        "xí mù róng",
+        "mǎ dé",
+        "xǔ yù quán"
+      ],
+      "ms": "Siapakah pengarang 《秋天的怀念》?",
+      "en": "Who is the author of 'Remembering Autumn'?",
+      "optionsMs": [
+        "Shi Tiesheng",
+        "Xi Murong",
+        "Ma De",
+        "Xu Yuquan"
+      ],
+      "optionsEn": [
+        "Shi Tiesheng",
+        "Xi Murong",
+        "Ma De",
+        "Xu Yuquan"
+      ]
+    },
+    {
+      "q": "在《秋天的怀念》中，母亲想推“我”去北海看什么花？",
+      "options": [
+        "兰花",
+        "大丽花",
+        "樱花",
+        "菊花"
+      ],
+      "marks": 1,
+      "py": "zài qiū tiān de huái niàn zhōng mǔ qīn xiǎng tuī wǒ qù běi hǎi kàn shén me huā",
+      "optionsPy": [
+        "lán huā",
+        "dà lì huā",
+        "yīng huā",
+        "jú huā"
+      ],
+      "ms": "Dalam 《秋天的怀念》, ibu mahu menolak “saya” ke Beihai untuk melihat bunga apa?",
+      "en": "In 'Remembering Autumn', what flowers did mother want to push the narrator to Beihai to see?",
+      "optionsMs": [
+        "bunga orkid",
+        "bunga dahlia",
+        "bunga sakura",
+        "bunga kekwa"
+      ],
+      "optionsEn": [
+        "orchids",
+        "dahlias",
+        "cherry blossoms",
+        "chrysanthemums"
+      ]
+    },
+    {
+      "q": "在《秋天的怀念》中，“诀别”的意思是什么？",
+      "options": [
+        "不易再见的离别",
+        "分别后重新相聚",
+        "热闹的欢送会",
+        "短暂的分开"
+      ],
+      "marks": 1,
+      "py": "zài qiū tiān de huái niàn zhōng jué bié de yì si shì shén me",
+      "optionsPy": [
+        "bú yì zài jiàn de lí bié",
+        "fēn bié hòu chóng xīn xiāng jù",
+        "rè nào de huān sòng huì",
+        "duǎn zàn de fēn kāi"
+      ],
+      "ms": "Dalam 《秋天的怀念》, apakah maksud “诀别”?",
+      "en": "In 'Remembering Autumn', what does “诀别” mean?",
+      "optionsMs": [
+        "perpisahan yang sukar berjumpa lagi",
+        "berjumpa semula selepas berpisah",
+        "majlis perpisahan yang meriah",
+        "berpisah sekejap"
+      ],
+      "optionsEn": [
+        "a parting with little chance of meeting again",
+        "reuniting after parting",
+        "a lively farewell party",
+        "a brief separation"
+      ]
+    },
+    {
+      "q": "在《涌泉跃鲤》中，“奉姑尤谨”的“姑”指的是谁？",
+      "options": [
+        "女儿",
+        "姑姑",
+        "妻子",
+        "婆婆"
+      ],
+      "marks": 1,
+      "py": "zài yǒng quán yuè lǐ zhōng fèng gū yóu jǐn de gū zhǐ de shì shuí",
+      "optionsPy": [
+        "nǚ ér",
+        "gū gū",
+        "qī zǐ",
+        "pó po"
+      ],
+      "ms": "Dalam 《涌泉跃鲤》, “姑” dalam “奉姑尤谨” merujuk kepada siapa?",
+      "en": "In 'The Gushing Spring and Leaping Carp', who is “姑” in “奉姑尤谨”?",
+      "optionsMs": [
+        "anak perempuan",
+        "mak cik (kakak bapa)",
+        "isteri",
+        "ibu mentua (ibu suami)"
+      ],
+      "optionsEn": [
+        "daughter",
+        "aunt (father's sister)",
+        "wife",
+        "mother-in-law (husband's mother)"
+      ]
+    },
+    {
+      "q": "在《涌泉跃鲤》中，“去舍六七里”的“去”是什么意思？",
+      "options": [
+        "前往",
+        "距离",
+        "离开",
+        "去掉"
+      ],
+      "marks": 1,
+      "py": "zài yǒng quán yuè lǐ zhōng qù shě liù qī lǐ de qù shì shén me yì si",
+      "optionsPy": [
+        "qián wǎng",
+        "jù lí",
+        "lí kāi",
+        "qù diào"
+      ],
+      "ms": "Dalam 《涌泉跃鲤》, apakah maksud “去” dalam “去舍六七里”?",
+      "en": "In 'The Gushing Spring and Leaping Carp', what does “去” mean in “去舍六七里”?",
+      "optionsMs": [
+        "pergi ke",
+        "jarak",
+        "meninggalkan",
+        "membuang"
+      ],
+      "optionsEn": [
+        "to go to",
+        "distance (to be away from)",
+        "to leave",
+        "to remove"
+      ]
+    },
+    {
+      "q": "《二十四孝》成书于哪一个朝代？",
+      "options": [
+        "汉朝",
+        "唐朝",
+        "元朝",
+        "清朝"
+      ],
+      "marks": 1,
+      "py": "èr shí sì xiào chéng shū yú nǎ yí gè cháo dài",
+      "optionsPy": [
+        "hàn cháo",
+        "táng cháo",
+        "yuán cháo",
+        "qīng cháo"
+      ],
+      "ms": "Buku 《二十四孝》 (24 Kisah Taat kepada Ibu Bapa) disusun pada dinasti apa?",
+      "en": "In which dynasty was 'The Twenty-four Filial Exemplars' compiled?",
+      "optionsMs": [
+        "Dinasti Han",
+        "Dinasti Tang",
+        "Dinasti Yuan",
+        "Dinasti Qing"
+      ],
+      "optionsEn": [
+        "Han dynasty",
+        "Tang dynasty",
+        "Yuan dynasty",
+        "Qing dynasty"
+      ]
+    },
+    {
+      "q": "在《无边的回忆》中，“我”穿了多年仍舍不得丢的是什么？",
+      "options": [
+        "一顶毛线帽子",
+        "一双旧皮鞋",
+        "一把旧扇子",
+        "一双塑料拖鞋"
+      ],
+      "marks": 1,
+      "py": "zài wú biān de huí yì zhōng wǒ chuān le duō nián réng shě bu de diū de shì shén me",
+      "optionsPy": [
+        "yì dǐng máo xiàn mào zi",
+        "yì shuāng jiù pí xié",
+        "yì bǎ jiù shàn zi",
+        "yì shuāng sù liào tuō xié"
+      ],
+      "ms": "Dalam 《无边的回忆》, apakah barang yang dipakai “saya” bertahun-tahun tetapi tidak sanggup dibuang?",
+      "en": "In 'Boundless Memories', what has the narrator worn for years but cannot bear to throw away?",
+      "optionsMs": [
+        "sebuah topi bulu",
+        "sepasang kasut kulit lama",
+        "sebuah kipas lama",
+        "sepasang selipar plastik"
+      ],
+      "optionsEn": [
+        "a woollen hat",
+        "a pair of old leather shoes",
+        "an old fan",
+        "a pair of plastic slippers"
+      ]
+    },
+    {
+      "q": "席慕蓉以什么作品著称于世？",
+      "options": [
+        "剧本",
+        "情诗",
+        "童话",
+        "武侠小说"
+      ],
+      "marks": 1,
+      "py": "xí mù róng yǐ shén me zuò pǐn zhù chēng yú shì",
+      "optionsPy": [
+        "jù běn",
+        "qíng shī",
+        "tóng huà",
+        "wǔ xiá xiǎo shuō"
+      ],
+      "ms": "Xi Murong terkenal dengan karya jenis apa?",
+      "en": "What kind of works is Xi Murong famous for?",
+      "optionsMs": [
+        "skrip drama",
+        "puisi cinta",
+        "cerita dongeng",
+        "novel silat"
+      ],
+      "optionsEn": [
+        "play scripts",
+        "love poems",
+        "fairy tales",
+        "martial-arts novels"
+      ]
+    },
+    {
+      "q": "“一个父亲的箴言”中，“箴言”的意思是什么？",
+      "options": [
+        "开玩笑的话",
+        "抱怨的话",
+        "赞美的话",
+        "劝诫的话"
+      ],
+      "marks": 1,
+      "py": "yí gè fù qīn de zhēn yán zhōng zhēn yán de yì si shì shén me",
+      "optionsPy": [
+        "kāi wán xiào de huà",
+        "bào yuàn de huà",
+        "zàn měi de huà",
+        "quàn jiè de huà"
+      ],
+      "ms": "Dalam tajuk “一个父亲的箴言”, apakah maksud “箴言”?",
+      "en": "In the title 'A Father's Maxims', what does “箴言” mean?",
+      "optionsMs": [
+        "kata-kata gurauan",
+        "kata-kata rungutan",
+        "kata-kata pujian",
+        "kata-kata nasihat"
+      ],
+      "optionsEn": [
+        "joking words",
+        "words of complaint",
+        "words of praise",
+        "words of advice / admonition"
+      ]
+    },
+    {
+      "q": "在《一个父亲的箴言》中，“窘迫”的意思是什么？",
+      "options": [
+        "非常害羞",
+        "非常富有",
+        "非常穷困",
+        "非常着急"
+      ],
+      "marks": 1,
+      "py": "zài yí gè fù qīn de zhēn yán zhōng jiǒng pò de yì si shì shén me",
+      "optionsPy": [
+        "fēi cháng hài xiū",
+        "fēi cháng fù yǒu",
+        "fēi cháng qióng kùn",
+        "fēi cháng zháo jí"
+      ],
+      "ms": "Dalam 《一个父亲的箴言》, apakah maksud “窘迫”?",
+      "en": "In 'A Father's Maxims', what does “窘迫” mean?",
+      "optionsMs": [
+        "sangat malu",
+        "sangat kaya",
+        "sangat miskin / susah",
+        "sangat tergesa-gesa"
+      ],
+      "optionsEn": [
+        "very shy",
+        "very rich",
+        "very poor / hard up",
+        "very anxious"
+      ]
+    },
+    {
+      "q": "下列哪一个是马来半岛华人四大主要方言群之一？",
+      "options": [
+        "兴化",
+        "客家",
+        "福州",
+        "福清"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí gè shì mǎ lái bàn dǎo huá rén sì dà zhǔ yào fāng yán qún zhī yī",
+      "optionsPy": [
+        "xīng huà",
+        "kè jiā",
+        "fú zhōu",
+        "fú qīng"
+      ],
+      "ms": "Antara berikut, yang manakah salah satu daripada empat kumpulan dialek utama Cina di Semenanjung Malaysia?",
+      "en": "Which of these is one of the four main Chinese dialect groups in Peninsular Malaysia?",
+      "optionsMs": [
+        "Hinghwa",
+        "Hakka",
+        "Foochow",
+        "Hokchia"
+      ],
+      "optionsEn": [
+        "Hinghwa",
+        "Hakka",
+        "Foochow",
+        "Hokchia"
+      ]
+    },
+    {
+      "q": "在《春望》中，“家书抵万金”的“抵”是什么意思？",
+      "options": [
+        "到达；来到",
+        "值；相当",
+        "寄出；送出",
+        "抵抗；反对"
+      ],
+      "marks": 1,
+      "py": "zài chūn wàng zhōng jiā shū dǐ wàn jīn de dǐ shì shén me yì si",
+      "optionsPy": [
+        "dào dá lái dào",
+        "zhí xiāng dāng",
+        "jì chū sòng chū",
+        "dǐ kàng fǎn duì"
+      ],
+      "ms": "Dalam 《春望》, apakah maksud “抵” dalam “家书抵万金”?",
+      "en": "In 'Spring View', what does “抵” mean in “家书抵万金”?",
+      "optionsMs": [
+        "sampai",
+        "bernilai; setanding",
+        "menghantar",
+        "menentang"
+      ],
+      "optionsEn": [
+        "to arrive",
+        "to be worth; equal to",
+        "to send out",
+        "to resist"
+      ]
+    },
+    {
+      "q": "在《秋天的怀念》第一段中，哪两个词最能表现“我”的暴怒无常？",
+      "options": [
+        "悄悄、偷偷",
+        "望着、听着",
+        "突然、猛地",
+        "好好、红红"
+      ],
+      "marks": 1,
+      "py": "zài qiū tiān de huái niàn dì yī duàn zhōng nǎ liǎng gè cí zuì néng biǎo xiàn wǒ de bào nù wú cháng",
+      "optionsPy": [
+        "qiāo qiāo tōu tōu",
+        "wàng zhe tīng zhe",
+        "tū rán měng dì",
+        "hǎo hǎo hóng hóng"
+      ],
+      "ms": "Dalam perenggan pertama 《秋天的怀念》, dua perkataan manakah paling menunjukkan kemarahan “saya” yang tidak menentu?",
+      "en": "In paragraph 1 of 'Remembering Autumn', which two words best show the narrator's unpredictable rage?",
+      "optionsMs": [
+        "senyap-senyap, diam-diam",
+        "memandang, mendengar",
+        "tiba-tiba, secara mendadak",
+        "baik-baik, merah-merah"
+      ],
+      "optionsEn": [
+        "quietly, secretly",
+        "gazing, listening",
+        "suddenly, abruptly",
+        "properly, reddish"
+      ]
+    },
+    {
+      "q": "在《从大丽花到兰花》中，“大丽花”和“兰花”指的是什么？",
+      "options": [
+        "父母最爱的花",
+        "医院病楼的名称",
+        "两家花店的名字",
+        "母亲种的两种花"
+      ],
+      "marks": 1,
+      "py": "zài cóng dà lì huā dào lán huā zhōng dà lì huā hé lán huā zhǐ de shì shén me",
+      "optionsPy": [
+        "fù mǔ zuì ài de huā",
+        "yī yuàn bìng lóu de míng chēng",
+        "liǎng jiā huā diàn de míng zì",
+        "mǔ qīn zhǒng de liǎng zhòng huā"
+      ],
+      "ms": "Dalam 《从大丽花到兰花》, apakah yang dimaksudkan dengan “大丽花” (dahlia) dan “兰花” (orkid)?",
+      "en": "In 'From Dahlia to Orchid', what do “Dahlia” and “Orchid” refer to?",
+      "optionsMs": [
+        "bunga kegemaran ibu bapa",
+        "nama blok wad hospital",
+        "nama dua kedai bunga",
+        "dua jenis bunga yang ditanam ibu"
+      ],
+      "optionsEn": [
+        "the parents' favourite flowers",
+        "names of hospital ward blocks",
+        "names of two flower shops",
+        "two flowers mother grew"
+      ]
+    },
+    {
+      "q": "在《秋天的怀念》中，母亲为什么“挡在窗前”？",
+      "options": [
+        "想挡住刺眼的阳光",
+        "怕儿子见落叶而伤感",
+        "想看窗外的风景",
+        "不想让儿子出门看花"
+      ],
+      "marks": 1,
+      "py": "zài qiū tiān de huái niàn zhōng mǔ qīn wèi shén me dǎng zài chuāng qián",
+      "optionsPy": [
+        "xiǎng dǎng zhù cì yǎn de yáng guāng",
+        "pà ér zi jiàn luò yè ér shāng gǎn",
+        "xiǎng kàn chuāng wài de fēng jǐng",
+        "bù xiǎng ràng ér zi chū mén kàn huā"
+      ],
+      "ms": "Dalam 《秋天的怀念》, mengapakah ibu “berdiri menghalang tingkap”?",
+      "en": "In 'Remembering Autumn', why did mother stand blocking the window?",
+      "optionsMs": [
+        "mahu menghalang cahaya matahari yang silau",
+        "takut anaknya sedih melihat daun gugur",
+        "mahu melihat pemandangan luar",
+        "tidak mahu anaknya keluar melihat bunga"
+      ],
+      "optionsEn": [
+        "to block the glaring sun",
+        "afraid her son would grieve at the falling leaves",
+        "to look at the view outside",
+        "didn't want her son to go out to see flowers"
+      ]
+    },
+    {
+      "q": "“黄色的花淡雅，白色的花高洁，紫红色的花热烈而深沉”运用了什么修辞手法？",
+      "options": [
+        "反问",
+        "设问",
+        "排比",
+        "夸张"
+      ],
+      "marks": 1,
+      "py": "huáng sè de huā dàn yǎ bái sè de huā gāo jié zǐ hóng sè de huā rè liè ér shēn chén yùn yòng le shén me xiū cí shǒu fǎ",
+      "optionsPy": [
+        "fǎn wèn",
+        "shè wèn",
+        "pái bǐ",
+        "kuā zhāng"
+      ],
+      "ms": "Ayat “Bunga kuning lembut anggun, bunga putih suci mulia, bunga ungu-merah bersemangat lagi mendalam” menggunakan gaya bahasa apa?",
+      "en": "“Yellow flowers elegant, white flowers pure, purple-red flowers passionate and deep” uses which rhetorical device?",
+      "optionsMs": [
+        "soalan retorik",
+        "soal jawab sendiri",
+        "penjajaran (ayat selari)",
+        "hiperbola"
+      ],
+      "optionsEn": [
+        "rhetorical question",
+        "self-answered question",
+        "parallelism",
+        "hyperbole"
+      ]
+    },
+    {
+      "q": "在《秋天的怀念》中，母亲说到“跑”和“踩”时忽然不说了，表现了什么？",
+      "options": [
+        "怕儿子听了伤心",
+        "母亲在生儿子的气",
+        "母亲突然身体不适",
+        "母亲忘了要说什么"
+      ],
+      "marks": 1,
+      "py": "zài qiū tiān de huái niàn zhōng mǔ qīn shuō dào pǎo hé cǎi shí hū rán bù shuō le biǎo xiàn le shén me",
+      "optionsPy": [
+        "pà ér zi tīng le shāng xīn",
+        "mǔ qīn zài shēng ér zi de qì",
+        "mǔ qīn tū rán shēn tǐ bú shì",
+        "mǔ qīn wàng le yào shuō shén me"
+      ],
+      "ms": "Dalam 《秋天的怀念》, ibu tiba-tiba berhenti bercakap apabila menyebut “lari” dan “pijak”. Ini menunjukkan apa?",
+      "en": "In 'Remembering Autumn', mother suddenly stopped after saying “run” and “step on”. What does this show?",
+      "optionsMs": [
+        "takut anaknya sedih mendengarnya",
+        "ibu marah kepada anaknya",
+        "ibu tiba-tiba tidak sihat",
+        "ibu terlupa apa mahu dikatakan"
+      ],
+      "optionsEn": [
+        "she feared her son would be hurt hearing it",
+        "mother was angry with her son",
+        "mother suddenly felt unwell",
+        "mother forgot what to say"
+      ]
+    },
+    {
+      "q": "在《涌泉跃鲤》中，姜诗夫妇为什么要“召邻母共食”？",
+      "options": [
+        "邻居常来讨鱼吃",
+        "鱼脍做得太多了",
+        "母亲不愿独自吃",
+        "姜诗想卖鱼脍赚钱"
+      ],
+      "marks": 1,
+      "py": "zài yǒng quán yuè lǐ zhōng jiāng shī fū fù wèi shén me yào zhào lín mǔ gòng shí",
+      "optionsPy": [
+        "lín jū cháng lái tǎo yú chī",
+        "yú kuài zuò de tài duō le",
+        "mǔ qīn bú yuàn dú zì chī",
+        "jiāng shī xiǎng mài yú kuài zhuàn qián"
+      ],
+      "ms": "Dalam 《涌泉跃鲤》, mengapakah suami isteri Jiang Shi menjemput ibu jiran makan bersama?",
+      "en": "In 'The Gushing Spring and Leaping Carp', why did Jiang Shi and his wife invite the neighbour's mother to eat together?",
+      "optionsMs": [
+        "jiran selalu datang minta ikan",
+        "masakan ikan terlalu banyak",
+        "ibu tidak mahu makan seorang diri",
+        "Jiang Shi mahu jual ikan untuk untung"
+      ],
+      "optionsEn": [
+        "the neighbour often begged for fish",
+        "they made too much fish",
+        "mother would not eat alone",
+        "Jiang Shi wanted to sell the fish"
+      ]
+    },
+    {
+      "q": "在《无边的回忆》中，“外婆手上的余温”代表什么？",
+      "options": [
+        "塑料拖鞋的材质",
+        "下午太阳的热",
+        "夏天炎热的天气",
+        "外婆的关爱之情"
+      ],
+      "marks": 1,
+      "py": "zài wú biān de huí yì zhōng wài pó shǒu shàng de yú wēn dài biǎo shén me",
+      "optionsPy": [
+        "sù liào tuō xié de cái zhì",
+        "xià wǔ tài yáng de rè",
+        "xià tiān yán rè de tiān qì",
+        "wài pó de guān ài zhī qíng"
+      ],
+      "ms": "Dalam 《无边的回忆》, “kehangatan yang tinggal di tangan nenek” melambangkan apa?",
+      "en": "In 'Boundless Memories', what does “the lingering warmth of grandmother's hands” symbolise?",
+      "optionsMs": [
+        "bahan plastik selipar",
+        "panas matahari petang",
+        "cuaca musim panas yang panas",
+        "kasih sayang nenek"
+      ],
+      "optionsEn": [
+        "the slippers' plastic material",
+        "the heat of the afternoon sun",
+        "hot summer weather",
+        "grandmother's love and care"
+      ]
+    },
+    {
+      "q": "《无边的回忆》借一双拖鞋写外婆，运用了什么写作手法？",
+      "options": [
+        "借景抒情",
+        "借物写人",
+        "寓言故事",
+        "说明事物"
+      ],
+      "marks": 1,
+      "py": "wú biān de huí yì jiè yì shuāng tuō xié xiě wài pó yùn yòng le shén me xiě zuò shǒu fǎ",
+      "optionsPy": [
+        "jiè jǐng shū qíng",
+        "jiè wù xiě rén",
+        "yù yán gù shì",
+        "shuō míng shì wù"
+      ],
+      "ms": "《无边的回忆》 menulis tentang nenek melalui sepasang selipar. Apakah teknik penulisan ini?",
+      "en": "'Boundless Memories' writes about grandmother through a pair of slippers. What technique is this?",
+      "optionsMs": [
+        "meluahkan perasaan melalui pemandangan",
+        "menggambarkan orang melalui objek",
+        "cerita teladan (fabel)",
+        "menerangkan sesuatu benda"
+      ],
+      "optionsEn": [
+        "expressing feelings through scenery",
+        "portraying a person through an object",
+        "a fable",
+        "explaining an object"
+      ]
+    },
+    {
+      "q": "“有时甚至给我放到床前”中的“甚至”起什么作用？",
+      "options": [
+        "表示假设关系",
+        "表示转折关系",
+        "表示因果关系",
+        "表示递进关系"
+      ],
+      "marks": 1,
+      "py": "yǒu shí shèn zhì gěi wǒ fàng dào chuáng qián zhōng de shèn zhì qǐ shén me zuò yòng",
+      "optionsPy": [
+        "biǎo shì jiǎ shè guān xì",
+        "biǎo shì zhuǎn zhé guān xì",
+        "biǎo shì yīn guǒ guān xì",
+        "biǎo shì dì jìn guān xì"
+      ],
+      "ms": "Dalam “kadang-kadang malah meletakkannya di depan katil saya”, apakah fungsi “甚至”?",
+      "en": "In “sometimes she even put them by my bed”, what is the function of “甚至”?",
+      "optionsMs": [
+        "menunjukkan andaian",
+        "menunjukkan pertentangan",
+        "menunjukkan sebab-akibat",
+        "menunjukkan hubungan peningkatan"
+      ],
+      "optionsEn": [
+        "shows a hypothesis",
+        "shows contrast",
+        "shows cause and effect",
+        "shows a progressive (even more) relation"
+      ]
+    },
+    {
+      "q": "“友情就像是这样一个精美的杯子”运用了什么修辞手法？",
+      "options": [
+        "拟人",
+        "比喻",
+        "排比",
+        "对比"
+      ],
+      "marks": 1,
+      "py": "yǒu qíng jiù xiàng shì zhè yàng yí gè jīng měi de bēi zi yùn yòng le shén me xiū cí shǒu fǎ",
+      "optionsPy": [
+        "nǐ rén",
+        "bǐ yù",
+        "pái bǐ",
+        "duì bǐ"
+      ],
+      "ms": "Ayat “Persahabatan bagaikan sebuah cawan yang indah” menggunakan gaya bahasa apa?",
+      "en": "“Friendship is like a delicate cup” uses which rhetorical device?",
+      "optionsMs": [
+        "personifikasi",
+        "perumpamaan / metafora",
+        "penjajaran",
+        "perbandingan kontras"
+      ],
+      "optionsEn": [
+        "personification",
+        "simile / metaphor",
+        "parallelism",
+        "contrast"
+      ]
+    },
+    {
+      "q": "《一个父亲的箴言》用“孩子，……你”来写，有什么作用？",
+      "options": [
+        "拉近距离，倍感亲切",
+        "显示出父亲十分严厉",
+        "描写乡村的景色",
+        "介绍爷爷的生平"
+      ],
+      "marks": 1,
+      "py": "yí gè fù qīn de zhēn yán yòng hái zi nǐ lái xiě yǒu shén me zuò yòng",
+      "optionsPy": [
+        "lā jìn jù lí bèi gǎn qīn qiè",
+        "xiǎn shì chū fù qīn shí fēn yán lì",
+        "miáo xiě xiāng cūn de jǐng sè",
+        "jiè shào yé yé de shēng píng"
+      ],
+      "ms": "《一个父亲的箴言》 ditulis dengan “Anakku, ... kamu”. Apakah kesannya?",
+      "en": "'A Father's Maxims' is written as “Child, ... you”. What is the effect?",
+      "optionsMs": [
+        "merapatkan jarak dan terasa mesra",
+        "menunjukkan bapa sangat tegas",
+        "menggambarkan pemandangan kampung",
+        "memperkenalkan riwayat hidup datuk"
+      ],
+      "optionsEn": [
+        "brings the reader closer and feels warm",
+        "shows the father is very strict",
+        "describes the countryside",
+        "introduces grandfather's life"
+      ]
+    },
+    {
+      "q": "在《一个父亲的箴言》中，爷爷为什么不肯挪用朋友的账包？",
+      "options": [
+        "怕被奶奶发现",
+        "那位朋友很快就会回来",
+        "坚守诚信，不负信任",
+        "钱的数目太少"
+      ],
+      "marks": 1,
+      "py": "zài yí gè fù qīn de zhēn yán zhōng yé yé wèi shén me bù kěn nuó yòng péng yǒu de zhàng bāo",
+      "optionsPy": [
+        "pà bèi nǎi nǎi fā xiàn",
+        "nà wèi péng yǒu hěn kuài jiù huì huí lái",
+        "jiān shǒu chéng xìn bú fù xìn rèn",
+        "qián de shù mù tài shǎo"
+      ],
+      "ms": "Dalam 《一个父亲的箴言》, mengapakah datuk enggan menggunakan bungkusan wang kawannya?",
+      "en": "In 'A Father's Maxims', why did grandfather refuse to use his friend's bundle of money?",
+      "optionsMs": [
+        "takut diketahui nenek",
+        "kawannya akan pulang segera",
+        "berpegang pada amanah, tidak mengkhianati kepercayaan",
+        "jumlah wang terlalu sedikit"
+      ],
+      "optionsEn": [
+        "afraid grandmother would find out",
+        "the friend would return soon",
+        "he kept his integrity and honoured the trust",
+        "the amount was too small"
+      ]
+    },
+    {
+      "q": "《秋天的怀念》的主题是什么？",
+      "options": [
+        "介绍北京仿膳的小吃",
+        "描写秋天的落叶",
+        "歌颂母爱，怀念母亲",
+        "赞美北海的菊花"
+      ],
+      "marks": 1,
+      "py": "qiū tiān de huái niàn de zhǔ tí shì shén me",
+      "optionsPy": [
+        "jiè shào běi jīng fǎng shàn de xiǎo chī",
+        "miáo xiě qiū tiān de luò yè",
+        "gē sòng mǔ ài huái niàn mǔ qīn",
+        "zàn měi běi hǎi de jú huā"
+      ],
+      "ms": "Apakah tema 《秋天的怀念》?",
+      "en": "What is the theme of 'Remembering Autumn'?",
+      "optionsMs": [
+        "memperkenalkan makanan Fangshan di Beijing",
+        "menggambarkan daun gugur musim luruh",
+        "memuji kasih ibu dan merindui ibu",
+        "memuji bunga kekwa Beihai"
+      ],
+      "optionsEn": [
+        "introducing Fangshan snacks in Beijing",
+        "describing autumn leaves",
+        "praising a mother's love and missing her",
+        "praising Beihai's chrysanthemums"
+      ]
+    },
+    {
+      "q": "“我懂得母亲没有说完的话”，母亲没说完的话是什么意思？",
+      "options": [
+        "希望孩子搬到别处住",
+        "希望孩子去仿膳吃饭",
+        "希望孩子去北海赏花",
+        "希望兄妹好好活下去"
+      ],
+      "marks": 1,
+      "py": "wǒ dǒng de mǔ qīn méi yǒu shuō wán de huà mǔ qīn méi shuō wán de huà shì shén me yì si",
+      "optionsPy": [
+        "xī wàng hái zi bān dào bié chù zhù",
+        "xī wàng hái zi qù fǎng shàn chī fàn",
+        "xī wàng hái zi qù běi hǎi shǎng huā",
+        "xī wàng xiōng mèi hǎo hǎo huó xià qù"
+      ],
+      "ms": "“Saya faham kata-kata ibu yang tidak habis diucapkan.” Apakah maksud kata-kata itu?",
+      "en": "“I understood what mother left unsaid.” What did she mean?",
+      "optionsMs": [
+        "berharap anak berpindah ke tempat lain",
+        "berharap anak makan di Fangshan",
+        "berharap anak pergi melihat bunga di Beihai",
+        "berharap adik-beradik itu terus hidup dengan baik"
+      ],
+      "optionsEn": [
+        "she hoped they'd move elsewhere",
+        "she hoped they'd eat at Fangshan",
+        "she hoped they'd see flowers at Beihai",
+        "she hoped the brother and sister would live on well"
+      ]
+    },
+    {
+      "q": "同学不小心弄坏你的笔。根据《一个父亲的箴言》，你最好怎么做？",
+      "options": [
+        "宽容对方，不斤斤计较",
+        "以后再也不理会他",
+        "把这件事告诉全班同学们",
+        "要求对方赔两支笔"
+      ],
+      "marks": 1,
+      "py": "tóng xué bù xiǎo xīn nòng huài nǐ de bǐ gēn jù yí gè fù qīn de zhēn yán nǐ zuì hǎo zěn me zuò",
+      "optionsPy": [
+        "kuān róng duì fāng bù jīn jīn jì jiào",
+        "yǐ hòu zài yě bù lǐ huì tā",
+        "bǎ zhè jiàn shì gào sù quán bān tóng xué men",
+        "yāo qiú duì fāng péi liǎng zhī bǐ"
+      ],
+      "ms": "Rakan sekelas tidak sengaja merosakkan pen kamu. Menurut 《一个父亲的箴言》, apakah tindakan terbaik?",
+      "en": "A classmate accidentally breaks your pen. According to 'A Father's Maxims', what is best to do?",
+      "optionsMs": [
+        "memaafkan dan tidak berkira",
+        "tidak mahu melayannya lagi",
+        "beritahu seluruh kelas",
+        "minta dia ganti dua batang pen"
+      ],
+      "optionsEn": [
+        "forgive and don't be petty",
+        "never talk to him again",
+        "tell the whole class",
+        "demand two pens back"
+      ]
+    },
+    {
+      "q": "《秋天的怀念》和《无边的回忆》有什么共同点？",
+      "options": [
+        "都怀念已故的亲人",
+        "都是文言文",
+        "都赞美朋友的友情",
+        "都描写战争的苦难"
+      ],
+      "marks": 1,
+      "py": "qiū tiān de huái niàn hé wú biān de huí yì yǒu shén me gòng tóng diǎn",
+      "optionsPy": [
+        "dōu huái niàn yǐ gù de qīn rén",
+        "dōu shì wén yán wén",
+        "dōu zàn měi péng yǒu de yǒu qíng",
+        "dōu miáo xiě zhàn zhēng de kǔ nàn"
+      ],
+      "ms": "Apakah persamaan antara 《秋天的怀念》 dan 《无边的回忆》?",
+      "en": "What do 'Remembering Autumn' and 'Boundless Memories' have in common?",
+      "optionsMs": [
+        "kedua-duanya merindui ahli keluarga yang telah meninggal",
+        "kedua-duanya teks Cina klasik",
+        "kedua-duanya memuji persahabatan",
+        "kedua-duanya kisah derita perang"
+      ],
+      "optionsEn": [
+        "both remember a family member who has died",
+        "both are in classical Chinese",
+        "both praise friendship",
+        "both describe the suffering of war"
+      ]
+    },
+    {
+      "q": "根据出处说明，我们应怎样看待《二十四孝》的故事？",
+      "options": [
+        "取其精华，去其糟粕",
+        "只看图画就好",
+        "每个故事都要照着去做",
+        "完全不必阅读"
+      ],
+      "marks": 1,
+      "py": "gēn jù chū chǔ shuō míng wǒ men yīng zěn yàng kàn dài èr shí sì xiào de gù shì",
+      "optionsPy": [
+        "qǔ qí jīng huá qù qí zāo pò",
+        "zhǐ kàn tú huà jiù hǎo",
+        "měi gè gù shì dōu yào zhào zhe qù zuò",
+        "wán quán bú bì yuè dú"
+      ],
+      "ms": "Menurut penerangan sumber, bagaimanakah kita patut melihat kisah-kisah 《二十四孝》?",
+      "en": "According to the source note, how should we view the stories in 'The Twenty-four Filial Exemplars'?",
+      "optionsMs": [
+        "ambil yang baik, buang yang buruk",
+        "lihat gambarnya sahaja",
+        "ikut setiap kisah bulat-bulat",
+        "tidak perlu dibaca langsung"
+      ],
+      "optionsEn": [
+        "keep the good, discard the bad",
+        "just look at the pictures",
+        "follow every story exactly",
+        "no need to read it at all"
+      ]
+    },
+    {
+      "q": "“烽火连三月，家书抵万金”反映了什么？",
+      "options": [
+        "战乱中亲人消息极珍贵",
+        "诗人很想发财致富",
+        "战争只打了三个月",
+        "当时书本的价格非常昂贵"
+      ],
+      "marks": 1,
+      "py": "fēng huǒ lián sān yuè jiā shū dǐ wàn jīn fǎn yìng le shén me",
+      "optionsPy": [
+        "zhàn luàn zhōng qīn rén xiāo xī jí zhēn guì",
+        "shī rén hěn xiǎng fā cái zhì fù",
+        "zhàn zhēng zhǐ dǎ le sān gè yuè",
+        "dāng shí shū běn de jià gé fēi cháng áng guì"
+      ],
+      "ms": "Apakah yang digambarkan oleh “Api perang berterusan berbulan-bulan, surat keluarga bernilai sepuluh ribu emas”?",
+      "en": "What does “War fires burned for months; a letter from home is worth ten thousand gold” reflect?",
+      "optionsMs": [
+        "berita keluarga sangat berharga ketika perang",
+        "penyair ingin menjadi kaya",
+        "perang hanya berlaku tiga bulan",
+        "harga buku sangat mahal ketika itu"
+      ],
+      "optionsEn": [
+        "news from family is precious in wartime",
+        "the poet wanted to get rich",
+        "the war lasted only three months",
+        "books were very expensive then"
+      ]
+    }
+  ]
+}

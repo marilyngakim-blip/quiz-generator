@@ -1,0 +1,938 @@
+{
+  "id": "bahasa-cina-tingkatan-2-unit-1",
+  "title": "Bahasa Cina Tingkatan 2 (Unit 1)",
+  "createdAt": "2026-12-21T06:58:19.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "《匆匆》的作者是谁？",
+      "options": [
+        "许地山",
+        "刘禹锡",
+        "贾平凹",
+        "朱自清"
+      ],
+      "marks": 1,
+      "py": "cōng cōng de zuò zhě shì shuí",
+      "optionsPy": [
+        "xǔ de shān",
+        "liú yǔ xī",
+        "jiǎ píng wā",
+        "zhū zì qīng"
+      ],
+      "ms": "Siapakah pengarang 《匆匆》(Tergesa-gesa)?",
+      "en": "Who is the author of 'Hurry' (《匆匆》)?",
+      "optionsMs": [
+        "Xu Dishan",
+        "Liu Yuxi",
+        "Jia Pingwa",
+        "Zhu Ziqing"
+      ],
+      "optionsEn": [
+        "Xu Dishan",
+        "Liu Yuxi",
+        "Jia Pingwa",
+        "Zhu Ziqing"
+      ]
+    },
+    {
+      "q": "在《匆匆》中，“确乎”的意思是什么？",
+      "options": [
+        "突然",
+        "也许",
+        "好像",
+        "的确"
+      ],
+      "marks": 1,
+      "py": "zài cōng cōng zhōng què hū de yì si shì shén me",
+      "optionsPy": [
+        "tū rán",
+        "yě xǔ",
+        "hǎo xiàng",
+        "dí què"
+      ],
+      "ms": "Dalam 《匆匆》, apakah maksud “确乎”?",
+      "en": "In 'Hurry', what does “确乎” mean?",
+      "optionsMs": [
+        "tiba-tiba",
+        "mungkin",
+        "seolah-olah",
+        "memang benar"
+      ],
+      "optionsEn": [
+        "suddenly",
+        "perhaps",
+        "as if",
+        "indeed / truly"
+      ]
+    },
+    {
+      "q": "在《匆匆》中，“挪移”的意思是什么？",
+      "options": [
+        "旋转",
+        "消失",
+        "停留",
+        "移动"
+      ],
+      "marks": 1,
+      "py": "zài cōng cōng zhōng nuó yí de yì si shì shén me",
+      "optionsPy": [
+        "xuán zhuǎn",
+        "xiāo shī",
+        "tíng liú",
+        "yí dòng"
+      ],
+      "ms": "Dalam 《匆匆》, apakah maksud “挪移”?",
+      "en": "In 'Hurry', what does “挪移” mean?",
+      "optionsMs": [
+        "berputar",
+        "hilang",
+        "berhenti / tinggal",
+        "bergerak / beralih"
+      ],
+      "optionsEn": [
+        "to rotate",
+        "to disappear",
+        "to stay",
+        "to move / shift"
+      ]
+    },
+    {
+      "q": "在《丑石》中，“掮”的意思是什么？",
+      "options": [
+        "用手推东西",
+        "用肩扛东西",
+        "用绳拉东西",
+        "用车运东西"
+      ],
+      "marks": 1,
+      "py": "zài chǒu shí zhōng qián de yì si shì shén me",
+      "optionsPy": [
+        "yòng shǒu tuī dōng xī",
+        "yòng jiān káng dōng xī",
+        "yòng shéng lā dōng xī",
+        "yòng chē yùn dōng xī"
+      ],
+      "ms": "Dalam 《丑石》, apakah maksud “掮”?",
+      "en": "In 'The Ugly Stone', what does “掮” mean?",
+      "optionsMs": [
+        "menolak barang dengan tangan",
+        "memikul barang di bahu",
+        "menarik barang dengan tali",
+        "mengangkut barang dengan kereta"
+      ],
+      "optionsEn": [
+        "push something by hand",
+        "carry something on the shoulder",
+        "pull something with a rope",
+        "transport something by cart"
+      ]
+    },
+    {
+      "q": "在《丑石》中，那块丑石原来是什么？",
+      "options": [
+        "一块汉白玉",
+        "一块大青石",
+        "一块陨石",
+        "一块磨刀石"
+      ],
+      "marks": 1,
+      "py": "zài chǒu shí zhōng nà kuài chǒu shí yuán lái shì shén me",
+      "optionsPy": [
+        "yí kuài hàn bái yù",
+        "yí kuài dà qīng shí",
+        "yí kuài yǔn shí",
+        "yí kuài mó dāo shí"
+      ],
+      "ms": "Dalam 《丑石》, batu hodoh itu sebenarnya apa?",
+      "en": "In 'The Ugly Stone', what was the ugly stone actually?",
+      "optionsMs": [
+        "sebongkah marmar putih",
+        "sebongkah batu biru besar",
+        "sebuah meteorit",
+        "sebiji batu pengasah"
+      ],
+      "optionsEn": [
+        "a piece of white marble",
+        "a large bluestone",
+        "a meteorite",
+        "a whetstone"
+      ]
+    },
+    {
+      "q": "在《丑石》中，是谁发现了丑石的真正价值？",
+      "options": [
+        "天文学家",
+        "奶奶",
+        "村里的石匠",
+        "伯父"
+      ],
+      "marks": 1,
+      "py": "zài chǒu shí zhōng shì shuí fā xiàn le chǒu shí de zhēn zhèng jià zhí",
+      "optionsPy": [
+        "tiān wén xué jiā",
+        "nǎi nǎi",
+        "cūn lǐ de shí jiàng",
+        "bó fù"
+      ],
+      "ms": "Dalam 《丑石》, siapakah yang menemui nilai sebenar batu hodoh itu?",
+      "en": "In 'The Ugly Stone', who discovered the true value of the stone?",
+      "optionsMs": [
+        "ahli astronomi",
+        "nenek",
+        "tukang batu kampung",
+        "pak cik (abang bapa)"
+      ],
+      "optionsEn": [
+        "an astronomer",
+        "grandmother",
+        "the village stonemason",
+        "the uncle (father's elder brother)"
+      ]
+    },
+    {
+      "q": "在《落花生》中，母亲建议把屋后的隙地辟来做什么？",
+      "options": [
+        "花生园",
+        "果树园",
+        "蔬菜园",
+        "花园"
+      ],
+      "marks": 1,
+      "py": "zài luò huā shēng zhōng mǔ qīn jiàn yì bǎ wū hòu de xì de pì lái zuò shén me",
+      "optionsPy": [
+        "huā shēng yuán",
+        "guǒ shù yuán",
+        "shū cài yuán",
+        "huā yuán"
+      ],
+      "ms": "Dalam 《落花生》, ibu mencadangkan tanah kosong di belakang rumah dijadikan apa?",
+      "en": "In 'Peanuts', what did mother suggest turning the empty land behind the house into?",
+      "optionsMs": [
+        "kebun kacang tanah",
+        "kebun buah-buahan",
+        "kebun sayur",
+        "taman bunga"
+      ],
+      "optionsEn": [
+        "a peanut garden",
+        "an orchard",
+        "a vegetable garden",
+        "a flower garden"
+      ]
+    },
+    {
+      "q": "许地山的笔名是什么？",
+      "options": [
+        "贾平娃",
+        "秋实",
+        "佩弦",
+        "落华生"
+      ],
+      "marks": 1,
+      "py": "xǔ de shān de bǐ míng shì shén me",
+      "optionsPy": [
+        "jiǎ píng wá",
+        "qiū shí",
+        "pèi xián",
+        "luò huá shēng"
+      ],
+      "ms": "Apakah nama pena 许地山 (Xu Dishan)?",
+      "en": "What is Xu Dishan's pen name?",
+      "optionsMs": [
+        "Jia Pingwa",
+        "Qiushi",
+        "Peixian",
+        "Luo Huasheng"
+      ],
+      "optionsEn": [
+        "Jia Pingwa",
+        "Qiushi",
+        "Peixian",
+        "Luo Huasheng"
+      ]
+    },
+    {
+      "q": "在《大师的学生》中，“擅长”的意思是什么？",
+      "options": [
+        "喜欢帮助别人",
+        "有某方面的特长",
+        "对某事物很陌生",
+        "做事情非常小心"
+      ],
+      "marks": 1,
+      "py": "zài dà shī de xué shēng zhōng shàn cháng de yì si shì shén me",
+      "optionsPy": [
+        "xǐ huān bāng zhù bié rén",
+        "yǒu mǒu fāng miàn de tè cháng",
+        "duì mǒu shì wù hěn mò shēng",
+        "zuò shì qíng fēi cháng xiǎo xīn"
+      ],
+      "ms": "Dalam 《大师的学生》, apakah maksud “擅长”?",
+      "en": "In 'The Master's Student', what does “擅长” mean?",
+      "optionsMs": [
+        "suka menolong orang",
+        "mahir dalam sesuatu bidang",
+        "tidak biasa dengan sesuatu",
+        "sangat berhati-hati"
+      ],
+      "optionsEn": [
+        "likes helping others",
+        "to be good at something",
+        "unfamiliar with something",
+        "very careful in doing things"
+      ]
+    },
+    {
+      "q": "在《匆匆》中，“我”说已有多少日子从手中溜去？",
+      "options": [
+        "五千多个",
+        "八千多个",
+        "三千多个",
+        "一万多个"
+      ],
+      "marks": 1,
+      "py": "zài cōng cōng zhōng wǒ shuō yǐ yǒu duō shǎo rì zi cóng shǒu zhōng liū qù",
+      "optionsPy": [
+        "wǔ qiān duō gè",
+        "bā qiān duō gè",
+        "sān qiān duō gè",
+        "yī wàn duō gè"
+      ],
+      "ms": "Dalam 《匆匆》, berapa hari yang dikatakan “saya” telah tergelincir dari tangannya?",
+      "en": "In 'Hurry', how many days does the narrator say have slipped away from his hands?",
+      "optionsMs": [
+        "lebih 5,000 hari",
+        "lebih 8,000 hari",
+        "lebih 3,000 hari",
+        "lebih 10,000 hari"
+      ],
+      "optionsEn": [
+        "more than 5,000",
+        "more than 8,000",
+        "more than 3,000",
+        "more than 10,000"
+      ]
+    },
+    {
+      "q": "根据趣味语文，亲属称谓是由什么组合而成的？",
+      "options": [
+        "关系和辈分",
+        "籍贯和方言",
+        "性别和职业",
+        "姓氏和年龄"
+      ],
+      "marks": 1,
+      "py": "gēn jù qù wèi yǔ wén qīn shǔ chēng wèi shì yóu shén me zǔ hé ér chéng de",
+      "optionsPy": [
+        "guān xì hé bèi fēn",
+        "jí guàn hé fāng yán",
+        "xìng bié hé zhí yè",
+        "xìng shì hé nián líng"
+      ],
+      "ms": "Menurut 趣味语文, panggilan kekeluargaan dibentuk daripada gabungan apa?",
+      "en": "According to the language corner, kinship terms are formed from a combination of what?",
+      "optionsMs": [
+        "hubungan dan generasi",
+        "asal-usul dan dialek",
+        "jantina dan pekerjaan",
+        "nama keluarga dan umur"
+      ],
+      "optionsEn": [
+        "relationship and generation",
+        "ancestral origin and dialect",
+        "gender and occupation",
+        "surname and age"
+      ]
+    },
+    {
+      "q": "在《浪淘沙》中，“迁客”指的是什么人？",
+      "options": [
+        "在他乡经商的富人",
+        "四处游山玩水的旅客",
+        "因罪而流徙他乡的人",
+        "远道来访的贵宾"
+      ],
+      "marks": 1,
+      "py": "zài làng táo shā zhōng qiān kè zhǐ de shì shén me rén",
+      "optionsPy": [
+        "zài tā xiāng jīng shāng de fù rén",
+        "sì chù yóu shān wán shuǐ de lǚ kè",
+        "yīn zuì ér liú xǐ tā xiāng de rén",
+        "yuǎn dào lái fǎng de guì bīn"
+      ],
+      "ms": "Dalam 《浪淘沙》, “迁客” merujuk kepada siapa?",
+      "en": "In 'Waves Washing Sand', who does “迁客” refer to?",
+      "optionsMs": [
+        "orang kaya yang berniaga di luar",
+        "pelancong yang mengembara",
+        "orang yang dibuang ke tempat lain kerana kesalahan",
+        "tetamu kehormat yang berkunjung"
+      ],
+      "optionsEn": [
+        "a rich merchant trading away from home",
+        "a traveller sightseeing everywhere",
+        "a person exiled far from home for an offence",
+        "a visiting honoured guest"
+      ]
+    },
+    {
+      "q": "“燕子去了，有再来的时候；杨柳枯了，有再青的时候”运用了什么修辞手法？",
+      "options": [
+        "排比",
+        "对比",
+        "设问",
+        "夸张"
+      ],
+      "marks": 1,
+      "py": "yàn zi qù le yǒu zài lái de shí hou yáng liǔ kū le yǒu zài qīng de shí hou yùn yòng le shén me xiū cí shǒu fǎ",
+      "optionsPy": [
+        "pái bǐ",
+        "duì bǐ",
+        "shè wèn",
+        "kuā zhāng"
+      ],
+      "ms": "Ayat “Burung layang-layang pergi, ada masanya kembali; pohon willow layu, ada masanya hijau semula” menggunakan gaya bahasa apa?",
+      "en": "“Swallows leave, yet return; willows wither, yet turn green again” uses which rhetorical device?",
+      "optionsMs": [
+        "penjajaran (ayat selari)",
+        "perbandingan kontras",
+        "soal jawab sendiri",
+        "hiperbola"
+      ],
+      "optionsEn": [
+        "parallelism",
+        "contrast",
+        "self-answered question",
+        "hyperbole"
+      ]
+    },
+    {
+      "q": "“太阳他有脚啊，轻轻悄悄地挪移了”运用了什么修辞手法？",
+      "options": [
+        "反问",
+        "拟人",
+        "排比",
+        "比喻"
+      ],
+      "marks": 1,
+      "py": "tài yáng tā yǒu jiǎo a qīng qīng qiāo qiāo de nuó yí le yùn yòng le shén me xiū cí shǒu fǎ",
+      "optionsPy": [
+        "fǎn wèn",
+        "nǐ rén",
+        "pái bǐ",
+        "bǐ yù"
+      ],
+      "ms": "Ayat “Matahari ada kaki, bergerak perlahan-lahan dengan senyap” menggunakan gaya bahasa apa?",
+      "en": "“The sun has feet, moving softly and quietly” uses which rhetorical device?",
+      "optionsMs": [
+        "soalan retorik",
+        "personifikasi",
+        "penjajaran",
+        "perumpamaan / metafora"
+      ],
+      "optionsEn": [
+        "rhetorical question",
+        "personification",
+        "parallelism",
+        "simile / metaphor"
+      ]
+    },
+    {
+      "q": "“过去的日子如轻烟，被微风吹散了”运用了什么修辞手法？",
+      "options": [
+        "比喻",
+        "对比",
+        "拟人",
+        "设问"
+      ],
+      "marks": 1,
+      "py": "guò qù de rì zi rú qīng yān bèi wēi fēng chuī sàn le yùn yòng le shén me xiū cí shǒu fǎ",
+      "optionsPy": [
+        "bǐ yù",
+        "duì bǐ",
+        "nǐ rén",
+        "shè wèn"
+      ],
+      "ms": "Ayat “Hari-hari yang lalu bagai asap nipis, ditiup angin hingga hilang” menggunakan gaya bahasa apa?",
+      "en": "“The past days are like light smoke, blown away by a breeze” uses which rhetorical device?",
+      "optionsMs": [
+        "perumpamaan / metafora",
+        "perbandingan kontras",
+        "personifikasi",
+        "soal jawab sendiri"
+      ],
+      "optionsEn": [
+        "simile / metaphor",
+        "contrast",
+        "personification",
+        "self-answered question"
+      ]
+    },
+    {
+      "q": "《匆匆》结尾重复开头的问句，有什么作用？",
+      "options": [
+        "交代故事的时代背景",
+        "介绍人物外貌",
+        "形成回环，引人深思",
+        "转换写作的对象"
+      ],
+      "marks": 1,
+      "py": "cōng cōng jié wěi chóng fù kāi tóu de wèn jù yǒu shén me zuò yòng",
+      "optionsPy": [
+        "jiāo dài gù shì de shí dài bèi jǐng",
+        "jiè shào rén wù wài mào",
+        "xíng chéng huí huán yǐn rén shēn sī",
+        "zhuǎn huàn xiě zuò de duì xiàng"
+      ],
+      "ms": "Apakah fungsi pengulangan soalan pembukaan di akhir 《匆匆》?",
+      "en": "What is the effect of repeating the opening question at the end of 'Hurry'?",
+      "optionsMs": [
+        "menerangkan latar cerita",
+        "memperkenalkan rupa watak",
+        "membentuk kitaran dan membuat pembaca berfikir",
+        "menukar subjek penulisan"
+      ],
+      "optionsEn": [
+        "explains the story's background",
+        "introduces a character's appearance",
+        "creates a circular structure and makes readers reflect",
+        "switches the subject of writing"
+      ]
+    },
+    {
+      "q": "在《丑石》中，作者写汉白玉和大青石，目的是什么？",
+      "options": [
+        "介绍村子的特产",
+        "赞美汉白玉的洁白细腻",
+        "反衬丑石的丑和无用",
+        "说明丑石从哪里来"
+      ],
+      "marks": 1,
+      "py": "zài chǒu shí zhōng zuò zhě xiě hàn bái yù hé dà qīng shí mù dì shì shén me",
+      "optionsPy": [
+        "jiè shào cūn zi de tè chǎn",
+        "zàn měi hàn bái yù de jié bái xì nì",
+        "fǎn chèn chǒu shí de chǒu hé wú yòng",
+        "shuō míng chǒu shí cóng nǎ lǐ lái"
+      ],
+      "ms": "Dalam 《丑石》, apakah tujuan penulis menyebut marmar putih dan batu biru besar?",
+      "en": "In 'The Ugly Stone', why does the author mention white marble and bluestone?",
+      "optionsMs": [
+        "memperkenalkan hasil istimewa kampung",
+        "memuji keindahan marmar putih",
+        "menonjolkan kehodohan dan ketidakgunaan batu itu secara kontras",
+        "menerangkan asal-usul batu hodoh"
+      ],
+      "optionsEn": [
+        "to introduce the village's specialties",
+        "to praise the beauty of white marble",
+        "to contrast and highlight the stone's ugliness and uselessness",
+        "to explain where the stone came from"
+      ]
+    },
+    {
+      "q": "《丑石》在写作上采用了哪一种方式？",
+      "options": [
+        "倒叙",
+        "先抑后扬",
+        "先扬后抑",
+        "插叙"
+      ],
+      "marks": 1,
+      "py": "chǒu shí zài xiě zuò shàng cǎi yòng le nǎ yì zhǒng fāng shì",
+      "optionsPy": [
+        "dào xù",
+        "xiān yì hòu yáng",
+        "xiān yáng hòu yì",
+        "chā xù"
+      ],
+      "ms": "Apakah teknik penulisan yang digunakan dalam 《丑石》?",
+      "en": "Which writing technique does 'The Ugly Stone' use?",
+      "optionsMs": [
+        "cerita bermula dari akhir",
+        "merendahkan dahulu, kemudian memuji",
+        "memuji dahulu, kemudian merendahkan",
+        "imbas kembali di tengah cerita"
+      ],
+      "optionsEn": [
+        "reverse chronological narration",
+        "first belittle, then praise",
+        "first praise, then belittle",
+        "inserted flashback"
+      ]
+    },
+    {
+      "q": "在《丑石》中，奶奶和“我”为什么脸红了？",
+      "options": [
+        "因为丑石被人运走",
+        "因为天气太热",
+        "因为被天文学家责骂了",
+        "为以貌取物感到惭愧"
+      ],
+      "marks": 1,
+      "py": "zài chǒu shí zhōng nǎi nǎi hé wǒ wèi shén me liǎn hóng le",
+      "optionsPy": [
+        "yīn wèi chǒu shí bèi rén yùn zǒu",
+        "yīn wèi tiān qì tài rè",
+        "yīn wèi bèi tiān wén xué jiā zé mà le",
+        "wèi yǐ mào qǔ wù gǎn dào cán kuì"
+      ],
+      "ms": "Dalam 《丑石》, mengapakah muka nenek dan “saya” menjadi merah?",
+      "en": "In 'The Ugly Stone', why did grandmother and the narrator blush?",
+      "optionsMs": [
+        "kerana batu itu dibawa pergi",
+        "kerana cuaca terlalu panas",
+        "kerana dimarahi ahli astronomi",
+        "malu kerana menilai sesuatu dari rupa"
+      ],
+      "optionsEn": [
+        "because the stone was taken away",
+        "because the weather was too hot",
+        "because the astronomer scolded them",
+        "ashamed of judging by appearance"
+      ]
+    },
+    {
+      "q": "在《落花生》中，父亲认为花生最可贵的是什么？",
+      "options": [
+        "可以制油",
+        "价钱便宜",
+        "把果实埋在地底",
+        "气味很美，很好吃"
+      ],
+      "marks": 1,
+      "py": "zài luò huā shēng zhōng fù qīn rèn wéi huā shēng zuì kě guì de shì shén me",
+      "optionsPy": [
+        "kě yǐ zhì yóu",
+        "jià qián pián yi",
+        "bǎ guǒ shí mái zài de dǐ",
+        "qì wèi hěn měi hěn hǎo chī"
+      ],
+      "ms": "Dalam 《落花生》, apakah yang dianggap bapa paling berharga tentang kacang tanah?",
+      "en": "In 'Peanuts', what does father consider most precious about peanuts?",
+      "optionsMs": [
+        "boleh dibuat minyak",
+        "harganya murah",
+        "menyembunyikan buahnya di dalam tanah",
+        "baunya enak dan sedap dimakan"
+      ],
+      "optionsEn": [
+        "it can be made into oil",
+        "it is cheap",
+        "it hides its fruit under the ground",
+        "it smells nice and tastes good"
+      ]
+    },
+    {
+      "q": "在《一片树叶》中，作者认为一片黄叶坠地有什么意义？",
+      "options": [
+        "说明秋天没有用处",
+        "表示整棵大树快要死了",
+        "换来大树的盎然生机",
+        "让院子变得很脏"
+      ],
+      "marks": 1,
+      "py": "zài yí piàn shù yè zhōng zuò zhě rèn wéi yí piàn huáng yè zhuì de yǒu shén me yì yì",
+      "optionsPy": [
+        "shuō míng qiū tiān méi yǒu yòng chǔ",
+        "biǎo shì zhěng kē dà shù kuài yào sǐ le",
+        "huàn lái dà shù de àng rán shēng jī",
+        "ràng yuàn zi biàn de hěn zāng"
+      ],
+      "ms": "Dalam 《一片树叶》, apakah makna sehelai daun kuning gugur menurut penulis?",
+      "en": "In 'A Leaf', what does the author think a falling yellow leaf means?",
+      "optionsMs": [
+        "musim luruh tidak berguna",
+        "pokok itu hampir mati",
+        "memberi kehidupan segar kepada seluruh pokok",
+        "halaman menjadi kotor"
+      ],
+      "optionsEn": [
+        "autumn is useless",
+        "the tree is about to die",
+        "it brings new vitality to the whole tree",
+        "the yard becomes dirty"
+      ]
+    },
+    {
+      "q": "在《大师的学生》中，第五至第七段用什么方式交代三个月的情况？",
+      "options": [
+        "插叙",
+        "设问",
+        "对比",
+        "顺叙"
+      ],
+      "marks": 1,
+      "py": "zài dà shī de xué shēng zhōng dì wǔ zhì dì qī duàn yòng shén me fāng shì jiāo dài sān gè yuè de qíng kuàng",
+      "optionsPy": [
+        "chā xù",
+        "shè wèn",
+        "duì bǐ",
+        "shùn xù"
+      ],
+      "ms": "Dalam 《大师的学生》, perenggan 5 hingga 7 menceritakan keadaan tiga bulan itu dengan cara apa?",
+      "en": "In 'The Master's Student', how do paragraphs 5-7 tell what happened over the three months?",
+      "optionsMs": [
+        "imbas kembali di tengah cerita",
+        "soal jawab sendiri",
+        "perbandingan kontras",
+        "penceritaan mengikut urutan masa"
+      ],
+      "optionsEn": [
+        "inserted flashback",
+        "self-answered question",
+        "contrast",
+        "chronological narration"
+      ]
+    },
+    {
+      "q": "在《大师的学生》中，三个月来学生的心情怎样变化？",
+      "options": [
+        "越来越轻松愉快",
+        "始终充满自信",
+        "越来越骄傲自满",
+        "越来越不安沮丧"
+      ],
+      "marks": 1,
+      "py": "zài dà shī de xué shēng zhōng sān gè yuè lái xué shēng de xīn qíng zěn yàng biàn huà",
+      "optionsPy": [
+        "yuè lái yuè qīng sōng yú kuài",
+        "shǐ zhōng chōng mǎn zì xìn",
+        "yuè lái yuè jiāo ào zì mǎn",
+        "yuè lái yuè bù ān jǔ sàng"
+      ],
+      "ms": "Dalam 《大师的学生》, bagaimanakah perasaan pelajar itu berubah dalam tiga bulan?",
+      "en": "In 'The Master's Student', how did the student's feelings change over three months?",
+      "optionsMs": [
+        "semakin tenang dan gembira",
+        "sentiasa penuh yakin",
+        "semakin sombong",
+        "semakin gelisah dan kecewa"
+      ],
+      "optionsEn": [
+        "increasingly relaxed and happy",
+        "always full of confidence",
+        "increasingly arrogant",
+        "increasingly uneasy and frustrated"
+      ]
+    },
+    {
+      "q": "“如果，我任由你表现最擅长的部分，可能你还在练习最早的那份乐谱”中，“如果”表示什么关系？",
+      "options": [
+        "假设关系",
+        "转折关系",
+        "并列关系",
+        "因果关系"
+      ],
+      "marks": 1,
+      "py": "rú guǒ wǒ rèn yóu nǐ biǎo xiàn zuì shàn cháng de bù fèn kě néng nǐ hái zài liàn xí zuì zǎo de nà fèn yuè pǔ zhōng rú guǒ biǎo shì shén me guān xì",
+      "optionsPy": [
+        "jiǎ shè guān xì",
+        "zhuǎn zhé guān xì",
+        "bìng liè guān xì",
+        "yīn guǒ guān xì"
+      ],
+      "ms": "Dalam ayat “Jika saya biarkan kamu tunjukkan bahagian yang paling kamu mahir, mungkin kamu masih berlatih skor muzik pertama”, “如果” menunjukkan hubungan apa?",
+      "en": "In “If I had let you show only what you are best at, you might still be practising the first score”, what relation does “如果” show?",
+      "optionsMs": [
+        "hubungan andaian",
+        "hubungan pertentangan",
+        "hubungan setara",
+        "hubungan sebab-akibat"
+      ],
+      "optionsEn": [
+        "hypothetical (conditional) relation",
+        "contrast (but)",
+        "coordination",
+        "cause and effect"
+      ]
+    },
+    {
+      "q": "《匆匆》主要想提醒读者什么？",
+      "options": [
+        "珍惜时光，珍惜生命",
+        "欣赏春天的美景",
+        "回忆童年的趣事",
+        "早睡早起身体才会好"
+      ],
+      "marks": 1,
+      "py": "cōng cōng zhǔ yào xiǎng tí xǐng dú zhě shén me",
+      "optionsPy": [
+        "zhēn xī shí guāng zhēn xī shēng mìng",
+        "xīn shǎng chūn tiān de měi jǐng",
+        "huí yì tóng nián de qù shì",
+        "zǎo shuì zǎo qǐ shēn tǐ cái huì hǎo"
+      ],
+      "ms": "Apakah yang ingin diingatkan oleh 《匆匆》 kepada pembaca?",
+      "en": "What does 'Hurry' mainly remind readers of?",
+      "optionsMs": [
+        "hargai masa dan nyawa",
+        "menikmati keindahan musim bunga",
+        "mengimbau kenangan zaman kanak-kanak",
+        "tidur awal bangun awal untuk kesihatan"
+      ],
+      "optionsEn": [
+        "treasure time and life",
+        "enjoy the beauty of spring",
+        "recall childhood fun",
+        "early to bed and early to rise"
+      ]
+    },
+    {
+      "q": "《丑石》给我们什么启示？",
+      "options": [
+        "要经常搬动家门前的石头",
+        "天文学比文学重要",
+        "认识事物不能只看外表",
+        "石头越丑越有用"
+      ],
+      "marks": 1,
+      "py": "chǒu shí gěi wǒ men shén me qǐ shì",
+      "optionsPy": [
+        "yào jīng cháng bān dòng jiā mén qián de shí tou",
+        "tiān wén xué bǐ wén xué zhòng yào",
+        "rèn shí shì wù bù néng zhǐ kàn wài biǎo",
+        "shí tou yuè chǒu yuè yǒu yòng"
+      ],
+      "ms": "Apakah pengajaran 《丑石》?",
+      "en": "What lesson does 'The Ugly Stone' teach?",
+      "optionsMs": [
+        "selalu alihkan batu di depan rumah",
+        "astronomi lebih penting daripada sastera",
+        "jangan menilai sesuatu dari luaran sahaja",
+        "batu yang lebih hodoh lebih berguna"
+      ],
+      "optionsEn": [
+        "often move the stones in front of the house",
+        "astronomy matters more than literature",
+        "don't judge things only by appearance",
+        "the uglier a stone, the more useful"
+      ]
+    },
+    {
+      "q": "小华常默默为班级打扫，从不炫耀。他的做法最符合哪一篇课文的道理？",
+      "options": [
+        "《大师的学生》",
+        "《丑石》",
+        "《匆匆》",
+        "《落花生》"
+      ],
+      "marks": 1,
+      "py": "xiǎo huá cháng mò mò wèi bān jí dǎ sǎo cóng bú xuàn yào tā de zuò fǎ zuì fú hé nǎ yì piān kè wén de dào lǐ",
+      "optionsPy": [
+        "dà shī de xué shēng",
+        "chǒu shí",
+        "cōng cōng",
+        "luò huā shēng"
+      ],
+      "ms": "Xiao Hua selalu membersihkan kelas secara senyap tanpa menunjuk-nunjuk. Tindakannya paling sesuai dengan pengajaran teks mana?",
+      "en": "Xiao Hua quietly cleans the classroom and never shows off. His behaviour best fits the message of which text?",
+      "optionsMs": [
+        "《大师的学生》 (Murid Sang Guru)",
+        "《丑石》 (Batu Hodoh)",
+        "《匆匆》 (Tergesa-gesa)",
+        "《落花生》 (Kacang Tanah)"
+      ],
+      "optionsEn": [
+        "'The Master's Student'",
+        "'The Ugly Stone'",
+        "'Hurry'",
+        "'Peanuts'"
+      ]
+    },
+    {
+      "q": "阿明只做自己会做的简单题目。根据《大师的学生》，他应该怎样做？",
+      "options": [
+        "抱怨老师出的题目太难",
+        "勇于挑战更难的题目",
+        "继续只做简单题",
+        "放弃学习这一科"
+      ],
+      "marks": 1,
+      "py": "ā míng zhǐ zuò zì jǐ huì zuò de jiǎn dān tí mù gēn jù dà shī de xué shēng tā yīng gāi zěn yàng zuò",
+      "optionsPy": [
+        "bào yuàn lǎo shī chū de tí mù tài nán",
+        "yǒng yú tiǎo zhàn gèng nán de tí mù",
+        "jì xù zhǐ zuò jiǎn dān tí",
+        "fàng qì xué xí zhè yì kē"
+      ],
+      "ms": "Ah Ming hanya membuat soalan mudah yang dia tahu. Menurut 《大师的学生》, apa patut dia buat?",
+      "en": "Ah Ming only does easy questions he already knows. According to 'The Master's Student', what should he do?",
+      "optionsMs": [
+        "merungut guru beri soalan susah",
+        "berani mencuba soalan yang lebih sukar",
+        "terus buat soalan mudah sahaja",
+        "berhenti belajar subjek itu"
+      ],
+      "optionsEn": [
+        "complain that the teacher's questions are too hard",
+        "dare to tackle harder questions",
+        "keep doing only easy ones",
+        "give up the subject"
+      ]
+    },
+    {
+      "q": "《丑石》和《落花生》在写法上有什么共同点？",
+      "options": [
+        "都写战争经历",
+        "都借物说理",
+        "都是古典诗歌",
+        "都运用插叙"
+      ],
+      "marks": 1,
+      "py": "chǒu shí hé luò huā shēng zài xiě fǎ shàng yǒu shén me gòng tóng diǎn",
+      "optionsPy": [
+        "dōu xiě zhàn zhēng jīng lì",
+        "dōu jiè wù shuō lǐ",
+        "dōu shì gǔ diǎn shī gē",
+        "dōu yùn yòng chā xù"
+      ],
+      "ms": "Apakah persamaan teknik penulisan 《丑石》 dan 《落花生》?",
+      "en": "What do 'The Ugly Stone' and 'Peanuts' have in common in technique?",
+      "optionsMs": [
+        "kedua-duanya kisah perang",
+        "kedua-duanya menggunakan objek untuk menyampaikan pengajaran",
+        "kedua-duanya puisi klasik",
+        "kedua-duanya guna imbas kembali"
+      ],
+      "optionsEn": [
+        "both describe war experiences",
+        "both use an object to convey a lesson",
+        "both are classical poems",
+        "both use inserted flashbacks"
+      ]
+    },
+    {
+      "q": "“千淘万漉虽辛苦，吹尽狂沙始到金”给我们什么启示？",
+      "options": [
+        "河里的沙子很多",
+        "历经磨难终会成功",
+        "淘金工作很辛苦",
+        "遇到挫折就应该放弃"
+      ],
+      "marks": 1,
+      "py": "qiān táo wàn lù suī xīn kǔ chuī jǐn kuáng shā shǐ dào jīn gěi wǒ men shén me qǐ shì",
+      "optionsPy": [
+        "hé lǐ de shā zi hěn duō",
+        "lì jīng mó nàn zhōng huì chéng gōng",
+        "táo jīn gōng zuò hěn xīn kǔ",
+        "yù dào cuò zhé jiù yīng gāi fàng qì"
+      ],
+      "ms": "Apakah pengajaran baris “Walau penat menapis beribu kali, setelah pasir ditiup pergi barulah emas ditemui”?",
+      "en": "What lesson does “Though sifting a thousand times is hard, only when the sand is blown away is gold found” teach?",
+      "optionsMs": [
+        "sungai banyak pasir",
+        "selepas melalui kesusahan, akhirnya berjaya",
+        "kerja mendulang emas sangat penat",
+        "berputus asa apabila gagal"
+      ],
+      "optionsEn": [
+        "rivers have a lot of sand",
+        "after hardships, one will finally succeed",
+        "gold panning is hard work",
+        "give up when facing setbacks"
+      ]
+    }
+  ]
+}

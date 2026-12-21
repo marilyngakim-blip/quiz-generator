@@ -1,0 +1,938 @@
+{
+  "id": "bahasa-cina-tingkatan-2-unit-4",
+  "title": "Bahasa Cina Tingkatan 2 (Unit 4)",
+  "createdAt": "2026-12-21T06:58:19.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "《读书与做人》的作者是谁？",
+      "options": [
+        "林海音",
+        "鲁迅",
+        "曹禺",
+        "巴金"
+      ],
+      "marks": 1,
+      "py": "dú shū yǔ zuò rén de zuò zhě shì shuí",
+      "optionsPy": [
+        "lín hǎi yīn",
+        "lǔ xùn",
+        "cáo yú",
+        "bā jīn"
+      ],
+      "ms": "Siapakah pengarang \"Membaca dan Menjadi Manusia\"?",
+      "en": "Who is the author of \"Reading and Being a Person\"?",
+      "optionsMs": [
+        "Lin Haiyin",
+        "Lu Xun",
+        "Cao Yu",
+        "Ba Jin"
+      ],
+      "optionsEn": [
+        "Lin Haiyin",
+        "Lu Xun",
+        "Cao Yu",
+        "Ba Jin"
+      ]
+    },
+    {
+      "q": "在《读书与做人》中，“要义”的意思是什么？",
+      "options": [
+        "笼统而空洞的意思",
+        "论述并加以解释",
+        "重要的内容或道理",
+        "道德的起源与发展"
+      ],
+      "marks": 1,
+      "py": "zài dú shū yǔ zuò rén zhōng yào yì de yì si shì shén me",
+      "optionsPy": [
+        "lǒng tǒng ér kōng dòng de yì si",
+        "lùn shù bìng jiā yǐ jiě shì",
+        "zhòng yào de nèi róng huò dào lǐ",
+        "dào dé de qǐ yuán yǔ fā zhǎn"
+      ],
+      "ms": "Dalam \"Membaca dan Menjadi Manusia\", apakah maksud \"要义\"?",
+      "en": "In \"Reading and Being a Person\", what does \"要义\" mean?",
+      "optionsMs": [
+        "Maksud yang umum dan kosong",
+        "Menghuraikan dan menerangkan",
+        "Isi atau prinsip yang penting",
+        "Asal usul dan perkembangan moral"
+      ],
+      "optionsEn": [
+        "A vague and empty meaning",
+        "To discuss and explain",
+        "Important content or principle",
+        "The origin and development of morality"
+      ]
+    },
+    {
+      "q": "在《读书与做人》中，巴金一直说真话，是受了谁的书的影响？",
+      "options": [
+        "卢梭",
+        "托尔斯泰",
+        "巴尔扎克",
+        "狄更斯"
+      ],
+      "marks": 1,
+      "py": "zài dú shū yǔ zuò rén zhōng bā jīn yì zhí shuō zhēn huà shì shòu le shéi de shū de yǐng xiǎng",
+      "optionsPy": [
+        "lú suō",
+        "tuō ěr sī tài",
+        "bā ěr zhā kè",
+        "dí gèng sī"
+      ],
+      "ms": "Dalam \"Membaca dan Menjadi Manusia\", Ba Jin sentiasa bercakap benar kerana dipengaruhi buku siapa?",
+      "en": "In \"Reading and Being a Person\", whose book influenced Ba Jin to always tell the truth?",
+      "optionsMs": [
+        "Rousseau",
+        "Tolstoy",
+        "Balzac",
+        "Dickens"
+      ],
+      "optionsEn": [
+        "Rousseau",
+        "Tolstoy",
+        "Balzac",
+        "Dickens"
+      ]
+    },
+    {
+      "q": "“学而时习之，不亦说乎？”中的“说”是什么意思？",
+      "options": [
+        "愉快",
+        "解释",
+        "说话",
+        "劝说"
+      ],
+      "marks": 1,
+      "py": "xué ér shí xí zhī bú yì yuè hū zhōng de shuō shì shén me yì si",
+      "optionsPy": [
+        "yú kuài",
+        "jiě shì",
+        "shuō huà",
+        "quàn shuō"
+      ],
+      "ms": "Dalam \"学而时习之，不亦说乎？\", apakah maksud \"说\"?",
+      "en": "In \"学而时习之，不亦说乎？\", what does \"说\" mean?",
+      "optionsMs": [
+        "Gembira",
+        "Menerangkan",
+        "Bercakap",
+        "Memujuk"
+      ],
+      "optionsEn": [
+        "Happy, delighted",
+        "To explain",
+        "To speak",
+        "To persuade"
+      ]
+    },
+    {
+      "q": "“人不知而不愠”中的“愠”是什么意思？",
+      "options": [
+        "教导",
+        "满足",
+        "温习",
+        "恼恨"
+      ],
+      "marks": 1,
+      "py": "rén bù zhī ér bú yùn zhōng de yùn shì shén me yì si",
+      "optionsPy": [
+        "jiào dǎo",
+        "mǎn zú",
+        "wēn xí",
+        "nǎo hèn"
+      ],
+      "ms": "Dalam \"人不知而不愠\", apakah maksud \"愠\"?",
+      "en": "In \"人不知而不愠\", what does \"愠\" mean?",
+      "optionsMs": [
+        "Mengajar",
+        "Berpuas hati",
+        "Mengulang kaji",
+        "Marah, kesal"
+      ],
+      "optionsEn": [
+        "To teach",
+        "Satisfied",
+        "To revise",
+        "Resentful, annoyed"
+      ]
+    },
+    {
+      "q": "根据课文，《论语》是谁的言行汇集本？",
+      "options": [
+        "孟子及其弟子",
+        "孔子及其弟子",
+        "曹禺和巴金",
+        "苏秦和孙敬"
+      ],
+      "marks": 1,
+      "py": "gēn jù kè wén lún yǔ shì shéi de yán xíng huì jí běn",
+      "optionsPy": [
+        "mèng zi jí qí dì zǐ",
+        "kǒng zi jí qí dì zǐ",
+        "cáo yú hé bā jīn",
+        "sū qín hé sūn jìng"
+      ],
+      "ms": "Menurut teks, \"Analek (Lun Yu)\" ialah himpunan kata-kata dan perbuatan siapa?",
+      "en": "According to the text, the \"Analects\" is a collection of whose words and deeds?",
+      "optionsMs": [
+        "Mencius dan murid-muridnya",
+        "Confucius dan murid-muridnya",
+        "Cao Yu dan Ba Jin",
+        "Su Qin dan Sun Jing"
+      ],
+      "optionsEn": [
+        "Mencius and his disciples",
+        "Confucius and his disciples",
+        "Cao Yu and Ba Jin",
+        "Su Qin and Sun Jing"
+      ]
+    },
+    {
+      "q": "根据“课文知识”，晋朝的车胤夏夜借着什么光亮读书？",
+      "options": [
+        "邻居的灯光",
+        "月亮的光",
+        "白雪的反光",
+        "萤火虫的光"
+      ],
+      "marks": 1,
+      "py": "gēn jù kè wén zhī shí jìn cháo de chē yìn xià yè jiè zhe shén me guāng liàng dú shū",
+      "optionsPy": [
+        "lín jū de dēng guāng",
+        "yuè liàng de guāng",
+        "bái xuě de fǎn guāng",
+        "yíng huǒ chóng de guāng"
+      ],
+      "ms": "Menurut \"Pengetahuan Teks\", Che Yin dari Dinasti Jin membaca pada malam musim panas dengan cahaya apa?",
+      "en": "According to \"Text Knowledge\", by what light did Che Yin of the Jin dynasty read on summer nights?",
+      "optionsMs": [
+        "Cahaya lampu jiran",
+        "Cahaya bulan",
+        "Pantulan cahaya salji",
+        "Cahaya kelip-kelip"
+      ],
+      "optionsEn": [
+        "The neighbour's lamplight",
+        "Moonlight",
+        "Light reflected off snow",
+        "Light from fireflies"
+      ]
+    },
+    {
+      "q": "根据“课文知识”，成语“凿壁偷光”讲的是谁的故事？",
+      "options": [
+        "匡衡",
+        "苏秦",
+        "孙康",
+        "孙敬"
+      ],
+      "marks": 1,
+      "py": "gēn jù kè wén zhī shí chéng yǔ záo bì tōu guāng jiǎng de shì shéi de gù shì",
+      "optionsPy": [
+        "kuāng héng",
+        "sū qín",
+        "sūn kāng",
+        "sūn jìng"
+      ],
+      "ms": "Menurut \"Pengetahuan Teks\", simpulan bahasa \"凿壁偷光\" (menebuk dinding mencuri cahaya) mengisahkan siapa?",
+      "en": "According to \"Text Knowledge\", the idiom \"凿壁偷光\" (bore through the wall to borrow light) tells whose story?",
+      "optionsMs": [
+        "Kuang Heng",
+        "Su Qin",
+        "Sun Kang",
+        "Sun Jing"
+      ],
+      "optionsEn": [
+        "Kuang Heng",
+        "Su Qin",
+        "Sun Kang",
+        "Sun Jing"
+      ]
+    },
+    {
+      "q": "在《阿加西斯教授的观察课》中，教授让“我”观察什么？",
+      "options": [
+        "实验室里的化石",
+        "玻璃瓶里的青蛙",
+        "泡在酒精里的鱼",
+        "标本架上的昆虫"
+      ],
+      "marks": 1,
+      "py": "zài ā jiā xī sī jiào shòu de guān chá kè zhōng jiào shòu ràng wǒ guān chá shén me",
+      "optionsPy": [
+        "shí yàn shì lǐ de huà shí",
+        "bō lí píng lǐ de qīng wā",
+        "pào zài jiǔ jīng lǐ de yú",
+        "biāo běn jià shàng de kūn chóng"
+      ],
+      "ms": "Dalam \"Kelas Pemerhatian Profesor Agassiz\", apakah yang disuruh profesor untuk \"saya\" perhatikan?",
+      "en": "In \"Professor Agassiz's Observation Lesson\", what did the professor ask the narrator to observe?",
+      "optionsMs": [
+        "Fosil di makmal",
+        "Katak dalam balang kaca",
+        "Seekor ikan yang direndam dalam alkohol",
+        "Serangga di rak spesimen"
+      ],
+      "optionsEn": [
+        "A fossil in the laboratory",
+        "A frog in a glass jar",
+        "A fish preserved in alcohol",
+        "An insect on the specimen shelf"
+      ]
+    },
+    {
+      "q": "在《窃读记》中，作者常去看书的书店紧邻哪一家店？",
+      "options": [
+        "三阳春",
+        "锡箔店",
+        "三味书屋",
+        "副食店"
+      ],
+      "marks": 1,
+      "py": "zài qiè dú jì zhōng zuò zhě cháng qù kàn shū de shū diàn jǐn lín nǎ yì jiā diàn",
+      "optionsPy": [
+        "sān yáng chūn",
+        "xī bó diàn",
+        "sān wèi shū wū",
+        "fù shí diàn"
+      ],
+      "ms": "Dalam \"Catatan Membaca Secara Curi-curi\", kedai buku yang selalu dikunjungi pengarang terletak bersebelahan dengan kedai apa?",
+      "en": "In \"Notes on Secret Reading\", the bookshop the author often visits is right next to which shop?",
+      "optionsMs": [
+        "San Yang Chun (sebuah restoran)",
+        "Kedai kertas kerajang timah",
+        "Bilik Darjah Tiga Rasa",
+        "Kedai makanan"
+      ],
+      "optionsEn": [
+        "San Yang Chun (a restaurant)",
+        "A tinfoil-paper shop",
+        "Three Flavours Study",
+        "A grocery shop"
+      ]
+    },
+    {
+      "q": "《从百草园到三味书屋》的作者是谁？",
+      "options": [
+        "斯卡德",
+        "鲁迅",
+        "林海音",
+        "曹禺"
+      ],
+      "marks": 1,
+      "py": "cóng bǎi cǎo yuán dào sān wèi shū wū de zuò zhě shì shuí",
+      "optionsPy": [
+        "sī kǎ dé",
+        "lǔ xùn",
+        "lín hǎi yīn",
+        "cáo yú"
+      ],
+      "ms": "Siapakah pengarang \"Dari Taman Seratus Herba ke Bilik Darjah Tiga Rasa\"?",
+      "en": "Who wrote \"From the Hundred-Herb Garden to the Three Flavours Study\"?",
+      "optionsMs": [
+        "Scudder",
+        "Lu Xun",
+        "Lin Haiyin",
+        "Cao Yu"
+      ],
+      "optionsEn": [
+        "Scudder",
+        "Lu Xun",
+        "Lin Haiyin",
+        "Cao Yu"
+      ]
+    },
+    {
+      "q": "《长歌行》中“少壮不努力”的下一句是什么？",
+      "options": [
+        "何时复西归",
+        "焜黄华叶衰",
+        "老大徒伤悲",
+        "万物生光辉"
+      ],
+      "marks": 1,
+      "py": "zhǎng gē xíng zhōng shào zhuàng bù nǔ lì de xià yí jù shì shén me",
+      "optionsPy": [
+        "hé shí fù xī guī",
+        "kūn huáng huá yè shuāi",
+        "lǎo dà tú shāng bēi",
+        "wàn wù shēng guāng huī"
+      ],
+      "ms": "Dalam \"Chang Ge Xing\", apakah baris selepas \"少壮不努力\" (semasa muda tidak berusaha)?",
+      "en": "In \"Chang Ge Xing\", what line follows \"少壮不努力\" (if you do not work hard when young)?",
+      "optionsMs": [
+        "何时复西归 (bila akan kembali ke barat)",
+        "焜黄华叶衰 (bunga dan daun layu kekuningan)",
+        "老大徒伤悲 (bila tua hanya sia-sia bersedih)",
+        "万物生光辉 (segala benda bersinar)"
+      ],
+      "optionsEn": [
+        "何时复西归 (when will they flow west again)",
+        "焜黄华叶衰 (flowers and leaves wither yellow)",
+        "老大徒伤悲 (in old age you will grieve in vain)",
+        "万物生光辉 (all things shine)"
+      ]
+    },
+    {
+      "q": "“一页，两页，我如饥饿的瘦狼，贪婪地吞读下去。”这个句子运用了什么修辞手法？",
+      "options": [
+        "排比",
+        "反问",
+        "设问",
+        "比喻"
+      ],
+      "marks": 1,
+      "py": "yí yè liǎng yè wǒ rú jī è de shòu láng tān lán de tūn dú xià qù zhè ge jù zi yùn yòng le shén me xiū cí shǒu fǎ",
+      "optionsPy": [
+        "pái bǐ",
+        "fǎn wèn",
+        "shè wèn",
+        "bǐ yù"
+      ],
+      "ms": "\"Satu halaman, dua halaman, saya seperti serigala kurus yang lapar, rakus membaca.\" Apakah gaya bahasa ayat ini?",
+      "en": "\"One page, two pages, like a hungry, thin wolf I greedily devoured them.\" Which rhetorical device does this sentence use?",
+      "optionsMs": [
+        "Paralelisme",
+        "Soalan retorik",
+        "Soalan dijawab sendiri",
+        "Simile/metafora (比喻)"
+      ],
+      "optionsEn": [
+        "Parallelism",
+        "Rhetorical question",
+        "Self-answered question",
+        "Simile/metaphor"
+      ]
+    },
+    {
+      "q": "“但我是偷窃了什么吗？我不过是一个无力购买而又渴望读到那本书的穷学生！”运用了什么修辞手法？",
+      "options": [
+        "设问",
+        "夸张",
+        "比喻",
+        "拟人"
+      ],
+      "marks": 1,
+      "py": "dàn wǒ shì tōu qiè le shén me ma wǒ bú guò shì yí gè wú lì gòu mǎi ér yòu kě wàng dú dào nà běn shū de qióng xué shēng yùn yòng le shén me xiū cí shǒu fǎ",
+      "optionsPy": [
+        "shè wèn",
+        "kuā zhāng",
+        "bǐ yù",
+        "nǐ rén"
+      ],
+      "ms": "\"Tetapi adakah saya mencuri sesuatu? Saya hanya pelajar miskin yang tidak mampu membeli tetapi ingin membaca buku itu!\" Apakah gaya bahasa ini?",
+      "en": "\"But did I steal anything? I was just a poor student who could not afford the book but longed to read it!\" Which rhetorical device is used?",
+      "optionsMs": [
+        "Soalan yang dijawab sendiri (设问)",
+        "Hiperbola",
+        "Simile/metafora",
+        "Personifikasi"
+      ],
+      "optionsEn": [
+        "Hypophora (asking and then answering)",
+        "Hyperbole",
+        "Simile/metaphor",
+        "Personification"
+      ]
+    },
+    {
+      "q": "“它……仍四平八稳地躺在书架上，专候我的光临。”这个句子运用了什么修辞手法？",
+      "options": [
+        "反问",
+        "设问",
+        "拟人",
+        "对比"
+      ],
+      "marks": 1,
+      "py": "tā réng sì píng bā wěn de tǎng zài shū jià shàng zhuān hòu wǒ de guāng lín zhè ge jù zi yùn yòng le shén me xiū cí shǒu fǎ",
+      "optionsPy": [
+        "fǎn wèn",
+        "shè wèn",
+        "nǐ rén",
+        "duì bǐ"
+      ],
+      "ms": "\"Buku itu... masih terbaring tenang di rak, khusus menunggu kedatangan saya.\" Apakah gaya bahasa ayat ini?",
+      "en": "\"It... still lay steadily on the shelf, waiting especially for my arrival.\" Which rhetorical device does this sentence use?",
+      "optionsMs": [
+        "Soalan retorik",
+        "Soalan dijawab sendiri",
+        "Personifikasi",
+        "Perbandingan kontras"
+      ],
+      "optionsEn": [
+        "Rhetorical question",
+        "Self-answered question",
+        "Personification",
+        "Contrast"
+      ]
+    },
+    {
+      "q": "在《窃读记》中，作者为什么最喜欢下雨天？",
+      "options": [
+        "雨声让她更专心",
+        "书店雨天会打折",
+        "有理由在书店多待",
+        "雨天老板不在店里"
+      ],
+      "marks": 1,
+      "py": "zài qiè dú jì zhōng zuò zhě wèi shén me zuì xǐ huān xià yǔ tiān",
+      "optionsPy": [
+        "yǔ shēng ràng tā gèng zhuān xīn",
+        "shū diàn yǔ tiān huì dǎ zhé",
+        "yǒu lǐ yóu zài shū diàn duō dài",
+        "yǔ tiān lǎo bǎn bú zài diàn lǐ"
+      ],
+      "ms": "Dalam \"Catatan Membaca Secara Curi-curi\", mengapakah pengarang paling suka hari hujan?",
+      "en": "In \"Notes on Secret Reading\", why does the author like rainy days best?",
+      "optionsMs": [
+        "Bunyi hujan membuatnya lebih fokus",
+        "Kedai buku memberi diskaun pada hari hujan",
+        "Ada alasan untuk berlama-lama di kedai buku",
+        "Tauke tiada di kedai pada hari hujan"
+      ],
+      "optionsEn": [
+        "The sound of rain helps her focus",
+        "The bookshop gives discounts on rainy days",
+        "She had an excuse to stay longer in the bookshop",
+        "The owner is away on rainy days"
+      ]
+    },
+    {
+      "q": "在《窃读记》中，“我很快乐，也很惧怕”，作者惧怕的是什么？",
+      "options": [
+        "回家太晚被父母骂",
+        "被同学嘲笑没有钱",
+        "书的内容太难看懂",
+        "被书店的人发现驱赶"
+      ],
+      "marks": 1,
+      "py": "zài qiè dú jì zhōng wǒ hěn kuài lè yě hěn jù pà zuò zhě jù pà de shì shén me",
+      "optionsPy": [
+        "huí jiā tài wǎn bèi fù mǔ mà",
+        "bèi tóng xué cháo xiào méi yǒu qián",
+        "shū de nèi róng tài nán kàn dǒng",
+        "bèi shū diàn de rén fā xiàn qū gǎn"
+      ],
+      "ms": "Dalam \"Catatan Membaca Secara Curi-curi\", \"saya sangat gembira, juga sangat takut\". Apakah yang ditakuti pengarang?",
+      "en": "In \"Notes on Secret Reading\", \"I was very happy and also very afraid.\" What was the author afraid of?",
+      "optionsMs": [
+        "Dimarahi ibu bapa kerana pulang lewat",
+        "Diejek rakan kerana tiada wang",
+        "Isi buku terlalu sukar difahami",
+        "Ditangkap dan dihalau oleh orang kedai buku"
+      ],
+      "optionsEn": [
+        "Being scolded for getting home late",
+        "Being mocked by classmates for having no money",
+        "The book being too hard to understand",
+        "Being caught and chased out by the shop staff"
+      ]
+    },
+    {
+      "q": "在《窃读记》中，耳朵上架着铅笔的店员做了什么，令作者十分感动？",
+      "options": [
+        "送了她一本新书",
+        "为她多留了一天书",
+        "请她吃排骨大面",
+        "给她搬来一张沙发"
+      ],
+      "marks": 1,
+      "py": "zài qiè dú jì zhōng ěr duǒ shàng jià zhe qiān bǐ de diàn yuán zuò le shén me lìng zuò zhě shí fēn gǎn dòng",
+      "optionsPy": [
+        "sòng le tā yì běn xīn shū",
+        "wèi tā duō liú le yì tiān shū",
+        "qǐng tā chī pái gǔ dà miàn",
+        "gěi tā bān lái yì zhāng shā fā"
+      ],
+      "ms": "Dalam \"Catatan Membaca Secara Curi-curi\", apakah yang dilakukan pekerja kedai yang menyelit pensel di telinga sehingga pengarang sangat terharu?",
+      "en": "In \"Notes on Secret Reading\", what did the shop assistant with a pencil behind his ear do that deeply moved the author?",
+      "optionsMs": [
+        "Memberinya sebuah buku baharu",
+        "Menyimpan buku itu sehari lagi untuknya",
+        "Belanja dia mi rusuk",
+        "Membawakan sofa untuknya"
+      ],
+      "optionsEn": [
+        "Gave her a new book",
+        "Kept the book unsold for an extra day for her",
+        "Treated her to pork-rib noodles",
+        "Brought her a sofa"
+      ]
+    },
+    {
+      "q": "在《阿加西斯教授的观察课》中，“十分钟”“半个小时”“一个小时”“又一个小时”的写法突显了什么？",
+      "options": [
+        "教授的工作十分忙碌",
+        "等待漫长，“我”很厌烦",
+        "“我”观察得非常快速",
+        "鱼的身体部位非常多"
+      ],
+      "marks": 1,
+      "py": "zài ā jiā xī sī jiào shòu de guān chá kè zhōng shí fēn zhōng bàn gè xiǎo shí yí gè xiǎo shí yòu yí gè xiǎo shí de xiě fǎ tū xiǎn le shén me",
+      "optionsPy": [
+        "jiào shòu de gōng zuò shí fēn máng lù",
+        "děng dài màn cháng wǒ hěn yàn fán",
+        "wǒ guān chá de fēi cháng kuài sù",
+        "yú de shēn tǐ bù wèi fēi cháng duō"
+      ],
+      "ms": "Dalam \"Kelas Pemerhatian Profesor Agassiz\", cara menulis \"sepuluh minit\", \"setengah jam\", \"sejam\", \"sejam lagi\" menonjolkan apa?",
+      "en": "In \"Professor Agassiz's Observation Lesson\", what does the sequence \"ten minutes, half an hour, an hour, another hour\" emphasise?",
+      "optionsMs": [
+        "Profesor sangat sibuk",
+        "Penantian yang lama dan rasa bosan \"saya\"",
+        "\"Saya\" memerhati dengan sangat pantas",
+        "Ikan itu mempunyai banyak bahagian"
+      ],
+      "optionsEn": [
+        "The professor was very busy",
+        "The long wait and the narrator's boredom",
+        "The narrator observed very quickly",
+        "The fish had many body parts"
+      ]
+    },
+    {
+      "q": "阿加西斯教授说“笔是最好的眼睛”，这句话的意思是什么？",
+      "options": [
+        "应该用笔代替放大镜",
+        "眼睛不好要多写字",
+        "写字比观察更重要",
+        "画下来能发现更多特征"
+      ],
+      "marks": 1,
+      "py": "ā jiā xī sī jiào shòu shuō bǐ shì zuì hǎo de yǎn jīng zhè jù huà de yì si shì shén me",
+      "optionsPy": [
+        "yīng gāi yòng bǐ dài tì fàng dà jìng",
+        "yǎn jīng bù hǎo yào duō xiě zì",
+        "xiě zì bǐ guān chá gèng zhòng yào",
+        "huà xià lái néng fā xiàn gèng duō tè zhēng"
+      ],
+      "ms": "Profesor Agassiz berkata \"pena ialah mata yang terbaik\". Apakah maksudnya?",
+      "en": "Professor Agassiz said \"The pencil is the best eye.\" What does this mean?",
+      "optionsMs": [
+        "Gunakan pena untuk menggantikan kanta pembesar",
+        "Jika mata lemah, banyakkan menulis",
+        "Menulis lebih penting daripada memerhati",
+        "Melukis membantu menemui lebih banyak ciri"
+      ],
+      "optionsEn": [
+        "Use a pen instead of a magnifying glass",
+        "If your eyes are weak, write more",
+        "Writing is more important than observing",
+        "Drawing helps you discover more features"
+      ]
+    },
+    {
+      "q": "在《读书与做人》中，“鲁迅先生的小说……像阳光照进来一样，世界亮了起来”运用了什么修辞手法？",
+      "options": [
+        "拟人",
+        "比喻",
+        "设问",
+        "排比"
+      ],
+      "marks": 1,
+      "py": "zài dú shū yǔ zuò rén zhōng lǔ xùn xiān shēng de xiǎo shuō xiàng yáng guāng zhào jìn lái yí yàng shì jiè liàng le qǐ lái yùn yòng le shén me xiū cí shǒu fǎ",
+      "optionsPy": [
+        "nǐ rén",
+        "bǐ yù",
+        "shè wèn",
+        "pái bǐ"
+      ],
+      "ms": "Dalam \"Membaca dan Menjadi Manusia\", \"novel Lu Xun... seperti cahaya matahari yang masuk, dunia menjadi terang\" menggunakan gaya bahasa apa?",
+      "en": "In \"Reading and Being a Person\", which device is used in \"Lu Xun's novels... like sunlight shining in, the world became bright\"?",
+      "optionsMs": [
+        "Personifikasi",
+        "Simile/metafora (比喻)",
+        "Soalan dijawab sendiri",
+        "Paralelisme"
+      ],
+      "optionsEn": [
+        "Personification",
+        "Simile/metaphor",
+        "Self-answered question",
+        "Parallelism"
+      ]
+    },
+    {
+      "q": "在《读书与做人》中，作者83岁时回想起来最懊悔的是什么？",
+      "options": [
+        "没有读过外国小说",
+        "读书没有读专",
+        "没有结识巴金",
+        "没有上过清华大学"
+      ],
+      "marks": 1,
+      "py": "zài dú shū yǔ zuò rén zhōng zuò zhě suì shí huí xiǎng qǐ lái zuì ào huǐ de shì shén me",
+      "optionsPy": [
+        "méi yǒu dú guò wài guó xiǎo shuō",
+        "dú shū méi yǒu dú zhuān",
+        "méi yǒu jié shí bā jīn",
+        "méi yǒu shàng guò qīng huá dà xué"
+      ],
+      "ms": "Dalam \"Membaca dan Menjadi Manusia\", apakah yang paling dikesali pengarang apabila mengenang kembali pada umur 83 tahun?",
+      "en": "In \"Reading and Being a Person\", looking back at 83, what does the author regret most?",
+      "optionsMs": [
+        "Tidak pernah membaca novel asing",
+        "Tidak membaca secara mendalam dalam satu bidang",
+        "Tidak berkenalan dengan Ba Jin",
+        "Tidak belajar di Universiti Tsinghua"
+      ],
+      "optionsEn": [
+        "Never reading foreign novels",
+        "Not reading in a focused, specialised way",
+        "Never getting to know Ba Jin",
+        "Not studying at Tsinghua University"
+      ]
+    },
+    {
+      "q": "“三人行，必有我师焉”说明了怎样的学习态度？",
+      "options": [
+        "只向老师学习",
+        "虚心向他人学习",
+        "学习要结伴同行",
+        "学习要独立思考"
+      ],
+      "marks": 1,
+      "py": "sān rén xíng bì yǒu wǒ shī yān shuō míng le zěn yàng de xué xí tài dù",
+      "optionsPy": [
+        "zhǐ xiàng lǎo shī xué xí",
+        "xū xīn xiàng tā rén xué xí",
+        "xué xí yào jié bàn tóng xíng",
+        "xué xí yào dú lì sī kǎo"
+      ],
+      "ms": "\"Apabila tiga orang berjalan bersama, pasti ada guru saya di antara mereka\" menunjukkan sikap belajar yang bagaimana?",
+      "en": "\"When three people walk together, one of them is surely my teacher\" shows what attitude to learning?",
+      "optionsMs": [
+        "Belajar daripada guru sahaja",
+        "Rendah hati belajar daripada orang lain",
+        "Belajar mesti berteman",
+        "Belajar mesti berfikir sendiri"
+      ],
+      "optionsEn": [
+        "Learning only from teachers",
+        "Humbly learning from others",
+        "Always studying with company",
+        "Learning must be done alone"
+      ]
+    },
+    {
+      "q": "在“人不知而不愠”中，“而”表示什么关系？",
+      "options": [
+        "修饰关系",
+        "并列关系",
+        "假设关系",
+        "转折关系"
+      ],
+      "marks": 1,
+      "py": "zài rén bù zhī ér bú yùn zhōng ér biǎo shì shén me guān xì",
+      "optionsPy": [
+        "xiū shì guān xì",
+        "bìng liè guān xì",
+        "jiǎ shè guān xì",
+        "zhuǎn zhé guān xì"
+      ],
+      "ms": "Dalam \"人不知而不愠\" (orang tidak memahami tetapi tidak marah), \"而\" menunjukkan hubungan apa?",
+      "en": "In \"人不知而不愠\" (others do not understand, yet one is not resentful), what relationship does \"而\" show?",
+      "optionsMs": [
+        "Hubungan cara (dengan ...-nya)",
+        "Hubungan setara (dan)",
+        "Hubungan andaian (jika)",
+        "Hubungan pertentangan (tetapi)"
+      ],
+      "optionsEn": [
+        "Manner (adverbial)",
+        "Coordination (and)",
+        "Condition (if)",
+        "Contrast (but, yet)"
+      ]
+    },
+    {
+      "q": "《阿加西斯教授的观察课》主要说明了什么道理？",
+      "options": [
+        "仔细观察是学习的关键",
+        "研究鱼类是最有趣的",
+        "老师应该时时陪着学生",
+        "学科学必须用精密仪器"
+      ],
+      "marks": 1,
+      "py": "ā jiā xī sī jiào shòu de guān chá kè zhǔ yào shuō míng le shén me dào lǐ",
+      "optionsPy": [
+        "zǐ xì guān chá shì xué xí de guān jiàn",
+        "yán jiū yú lèi shì zuì yǒu qù de",
+        "lǎo shī yīng gāi shí shí péi zhe xué shēng",
+        "xué kē xué bì xū yòng jīng mì yí qì"
+      ],
+      "ms": "Apakah pengajaran utama \"Kelas Pemerhatian Profesor Agassiz\"?",
+      "en": "What is the main lesson of \"Professor Agassiz's Observation Lesson\"?",
+      "optionsMs": [
+        "Pemerhatian yang teliti ialah kunci pembelajaran",
+        "Mengkaji ikan paling menarik",
+        "Guru mesti sentiasa menemani murid",
+        "Belajar sains mesti guna alat canggih"
+      ],
+      "optionsEn": [
+        "Careful observation is the key to learning",
+        "Studying fish is the most interesting",
+        "Teachers should always stay with students",
+        "Science needs precise instruments"
+      ]
+    },
+    {
+      "q": "《窃读记》结尾说“也是在爱里长大的”，这里的“爱”主要指什么？",
+      "options": [
+        "店员等好心人的关怀",
+        "作者对美食的喜爱",
+        "老师严格的要求",
+        "父母对作者的宠爱"
+      ],
+      "marks": 1,
+      "py": "qiè dú jì jié wěi shuō yě shì zài ài lǐ zhǎng dà de zhè lǐ de ài zhǔ yào zhǐ shén me",
+      "optionsPy": [
+        "diàn yuán děng hǎo xīn rén de guān huái",
+        "zuò zhě duì měi shí de xǐ ài",
+        "lǎo shī yán gé de yāo qiú",
+        "fù mǔ duì zuò zhě de chǒng ài"
+      ],
+      "ms": "Di akhir \"Catatan Membaca Secara Curi-curi\", \"juga membesar dalam kasih sayang\". \"Kasih sayang\" di sini terutamanya merujuk kepada apa?",
+      "en": "At the end of \"Notes on Secret Reading\", \"also grew up in love\". What does \"love\" mainly refer to here?",
+      "optionsMs": [
+        "Keprihatinan orang baik seperti pekerja kedai itu",
+        "Kegemaran pengarang terhadap makanan",
+        "Tuntutan guru yang tegas",
+        "Manja ibu bapa terhadap pengarang"
+      ],
+      "optionsEn": [
+        "The kindness of good people like the shop assistant",
+        "Her love of good food",
+        "A teacher's strict demands",
+        "Her parents spoiling her"
+      ]
+    },
+    {
+      "q": "《读书与做人》中，作者希望我们“做一个大写的人”，意思是什么？",
+      "options": [
+        "长成身材高大的人",
+        "做一个对社会有益的人",
+        "把“人”字写得大些",
+        "成为有名的大作家"
+      ],
+      "marks": 1,
+      "py": "dú shū yǔ zuò rén zhōng zuò zhě xī wàng wǒ men zuò yí gè dà xiě de rén yì si shì shén me",
+      "optionsPy": [
+        "zhǎng chéng shēn cái gāo dà de rén",
+        "zuò yí gè duì shè huì yǒu yì de rén",
+        "bǎ rén zì xiě de dà xiē",
+        "chéng wéi yǒu míng de dà zuò jiā"
+      ],
+      "ms": "Dalam \"Membaca dan Menjadi Manusia\", pengarang berharap kita \"menjadi manusia yang ditulis besar\". Apakah maksudnya?",
+      "en": "In \"Reading and Being a Person\", the author hopes we will \"be a capital-letter person\". What does this mean?",
+      "optionsMs": [
+        "Membesar menjadi orang yang tinggi",
+        "Menjadi insan yang memberi manfaat kepada masyarakat",
+        "Menulis aksara \"人\" dengan lebih besar",
+        "Menjadi penulis besar yang terkenal"
+      ],
+      "optionsEn": [
+        "To grow up tall",
+        "To be a person who benefits society",
+        "To write the character \"人\" bigger",
+        "To become a famous writer"
+      ]
+    },
+    {
+      "q": "小美平时从不复习，考试前才临时抱佛脚。她最需要学习《论语》中的哪一句？",
+      "options": [
+        "有朋自远方来",
+        "三人行，必有我师焉",
+        "人不知而不愠",
+        "学而时习之"
+      ],
+      "marks": 1,
+      "py": "xiǎo měi píng shí cóng bú fù xí kǎo shì qián cái lín shí bào fó jiǎo tā zuì xū yào xué xí lún yǔ zhōng de nǎ yí jù",
+      "optionsPy": [
+        "yǒu péng zì yuǎn fāng lái",
+        "sān rén xíng bì yǒu wǒ shī yān",
+        "rén bù zhī ér bú yùn",
+        "xué ér shí xí zhī"
+      ],
+      "ms": "Xiao Mei tidak pernah mengulang kaji dan hanya belajar saat-saat akhir sebelum peperiksaan. Kata-kata Analek yang mana paling perlu dipelajarinya?",
+      "en": "Xiao Mei never revises and only crams right before exams. Which line of the Analects does she most need to learn from?",
+      "optionsMs": [
+        "Kawan datang dari jauh",
+        "Antara tiga orang pasti ada guru saya",
+        "Orang tidak faham tetapi tidak marah",
+        "Belajar dan sentiasa mengulang kaji"
+      ],
+      "optionsEn": [
+        "A friend comes from afar",
+        "Among three people one is my teacher",
+        "Not resentful when others do not understand",
+        "Learn and review it regularly"
+      ]
+    },
+    {
+      "q": "李华写作文时常说没有材料可写。参考李贺和梅尧臣的故事，他应该怎么做？",
+      "options": [
+        "随时记下所见所感",
+        "请同学替他写作文",
+        "考试前背熟范文",
+        "抄写范文中的好句"
+      ],
+      "marks": 1,
+      "py": "lǐ huá xiě zuò wén shí cháng shuō méi yǒu cái liào kě xiě cān kǎo lǐ hè hé méi yáo chén de gù shì tā yīng gāi zěn me zuò",
+      "optionsPy": [
+        "suí shí jì xià suǒ jiàn suǒ gǎn",
+        "qǐng tóng xué tì tā xiě zuò wén",
+        "kǎo shì qián bèi shú fàn wén",
+        "chāo xiě fàn wén zhōng de hǎo jù"
+      ],
+      "ms": "Li Hua sering berkata dia tiada bahan untuk menulis karangan. Berdasarkan kisah Li He dan Mei Yaochen, apakah yang patut dilakukannya?",
+      "en": "Li Hua often says he has nothing to write about in compositions. Based on the stories of Li He and Mei Yaochen, what should he do?",
+      "optionsMs": [
+        "Mencatat apa yang dilihat dan dirasai pada bila-bila masa",
+        "Meminta rakan menulis untuknya",
+        "Menghafal karangan contoh sebelum peperiksaan",
+        "Menyalin ayat menarik daripada karangan contoh"
+      ],
+      "optionsEn": [
+        "Note down what he sees and feels at any time",
+        "Ask a classmate to write it for him",
+        "Memorise model essays before exams",
+        "Copy good sentences from model essays"
+      ]
+    },
+    {
+      "q": "《读书与做人》和《窃读记》共同表达了什么？",
+      "options": [
+        "只有小说才值得阅读",
+        "读书一定要读得很专",
+        "读书能带给人精神力量",
+        "买书比借书更有好处"
+      ],
+      "marks": 1,
+      "py": "dú shū yǔ zuò rén hé qiè dú jì gòng tóng biǎo dá le shén me",
+      "optionsPy": [
+        "zhǐ yǒu xiǎo shuō cái zhí de yuè dú",
+        "dú shū yí dìng yào dú de hěn zhuān",
+        "dú shū néng dài gěi rén jīng shén lì liàng",
+        "mǎi shū bǐ jiè shū gèng yǒu hǎo chù"
+      ],
+      "ms": "Apakah yang sama-sama disampaikan oleh \"Membaca dan Menjadi Manusia\" dan \"Catatan Membaca Secara Curi-curi\"?",
+      "en": "What do \"Reading and Being a Person\" and \"Notes on Secret Reading\" both express?",
+      "optionsMs": [
+        "Hanya novel yang patut dibaca",
+        "Membaca mesti dalam satu bidang",
+        "Membaca memberi kekuatan jiwa",
+        "Membeli buku lebih baik daripada meminjam"
+      ],
+      "optionsEn": [
+        "Only novels are worth reading",
+        "Reading must be specialised",
+        "Reading gives people spiritual strength",
+        "Buying books is better than borrowing"
+      ]
+    }
+  ]
+}

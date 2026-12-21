@@ -1,0 +1,631 @@
+{
+  "id": "bahasa-cina-tahun-3-unit-05",
+  "title": "Bahasa Cina Tahun 3 (Unit 05)",
+  "createdAt": "2026-12-21T13:03:38.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "🤒 《被子的大地》里，“我”为什么只好躺在床上？",
+      "options": [
+        "因为生病了",
+        "因为天黑了",
+        "因为下雨了",
+        "因为太累了"
+      ],
+      "marks": 1,
+      "py": "bèi zi de dà dì lǐ wǒ wèi shén me zhǐ hǎo tǎng zài chuáng shàng",
+      "optionsPy": [
+        "yīn wèi shēng bìng le",
+        "yīn wèi tiān hēi le",
+        "yīn wèi xià yǔ le",
+        "yīn wèi tài lèi le"
+      ],
+      "ms": "Dalam 《被子的大地》 (Bumi Selimut), kenapa \"saya\" terpaksa berbaring di atas katil?",
+      "en": "In \"The Land of Counterpane\", why does \"I\" have to lie in bed?",
+      "optionsMs": [
+        "Kerana sakit",
+        "Kerana hari sudah gelap",
+        "Kerana hujan turun",
+        "Kerana terlalu penat"
+      ],
+      "optionsEn": [
+        "Because he is sick",
+        "Because it is dark",
+        "Because it is raining",
+        "Because he is too tired"
+      ]
+    },
+    {
+      "q": "🧸 《被子的大地》里，什么东西都在“我”的身边？",
+      "options": [
+        "一只只小猫",
+        "一件件玩具",
+        "一个个同学",
+        "一本本漫画"
+      ],
+      "marks": 1,
+      "py": "bèi zi de dà dì lǐ shén me dōng xī dōu zài wǒ de shēn biān",
+      "optionsPy": [
+        "yì zhī zhī xiǎo māo",
+        "yí jiàn jiàn wán jù",
+        "yí gè gè tóng xué",
+        "yì běn běn màn huà"
+      ],
+      "ms": "Dalam 《被子的大地》, apakah yang ada di sisi \"saya\"?",
+      "en": "In \"The Land of Counterpane\", what is beside \"me\"?",
+      "optionsMs": [
+        "Banyak anak kucing",
+        "Banyak mainan",
+        "Ramai rakan sekelas",
+        "Banyak buku komik"
+      ],
+      "optionsEn": [
+        "Many kittens",
+        "Many toys",
+        "Many classmates",
+        "Many comic books"
+      ]
+    },
+    {
+      "q": "🚢 看图，《被子的大地》里，“我”的船队在哪里乘风破浪？",
+      "options": [
+        "浴缸的水里",
+        "雨后的水沟",
+        "床单的海洋",
+        "学校的池塘"
+      ],
+      "marks": 1,
+      "py": "kàn tú bèi zi de dà dì lǐ wǒ de chuán duì zài nǎ lǐ chéng fēng pò làng",
+      "optionsPy": [
+        "yù gāng de shuǐ lǐ",
+        "yǔ hòu de shuǐ gōu",
+        "chuáng dān de hǎi yáng",
+        "xué xiào de chí táng"
+      ],
+      "ms": "Lihat gambar. Dalam 《被子的大地》, di manakah armada kapal \"saya\" belayar mengharungi ombak?",
+      "en": "Look at the picture. In \"The Land of Counterpane\", where does my fleet of ships sail through the waves?",
+      "optionsMs": [
+        "Di dalam air tab mandi",
+        "Di longkang selepas hujan",
+        "Di lautan cadar katil",
+        "Di kolam sekolah"
+      ],
+      "optionsEn": [
+        "In the bathtub water",
+        "In the drain after rain",
+        "On the sea of bedsheets",
+        "In the school pond"
+      ],
+      "image": "img/bahasa-cina-tahun-3-unit-05/Q3.png"
+    },
+    {
+      "q": "💪 《被子的大地》最后一节，“我”把自己想象成什么？",
+      "options": [
+        "会飞的超人",
+        "勇敢的船长",
+        "超强的巨人",
+        "厉害的国王"
+      ],
+      "marks": 1,
+      "py": "bèi zi de dà dì zuì hòu yì jié wǒ bǎ zì jǐ xiǎng xiàng chéng shén me",
+      "optionsPy": [
+        "huì fēi de chāo rén",
+        "yǒng gǎn de chuán zhǎng",
+        "chāo qiáng de jù rén",
+        "lì hài de guó wáng"
+      ],
+      "ms": "Dalam rangkap terakhir 《被子的大地》, \"saya\" membayangkan diri sebagai apa?",
+      "en": "In the last verse of \"The Land of Counterpane\", what does \"I\" imagine himself to be?",
+      "optionsMs": [
+        "Adiwira yang boleh terbang",
+        "Kapten kapal yang berani",
+        "Gergasi yang sangat kuat",
+        "Raja yang hebat"
+      ],
+      "optionsEn": [
+        "A flying superhero",
+        "A brave ship captain",
+        "A super strong giant",
+        "A mighty king"
+      ]
+    },
+    {
+      "q": "☀️ 《月亮渴了》的故事发生在什么时候？",
+      "options": [
+        "凉快的秋天",
+        "寒冷的冬天",
+        "下雪的晚上",
+        "干旱的夏天"
+      ],
+      "marks": 1,
+      "py": "yuè liàng kě le de gù shì fā shēng zài shén me shí hou",
+      "optionsPy": [
+        "liáng kuài de qiū tiān",
+        "hán lěng de dōng tiān",
+        "xià xuě de wǎn shàng",
+        "gān hàn de xià tiān"
+      ],
+      "ms": "Bilakah cerita 《月亮渴了》 (Bulan Dahaga) berlaku?",
+      "en": "When does the story \"The Moon Is Thirsty\" take place?",
+      "optionsMs": [
+        "Musim luruh yang nyaman",
+        "Musim sejuk yang dingin",
+        "Malam yang bersalji",
+        "Musim panas yang kemarau"
+      ],
+      "optionsEn": [
+        "A cool autumn",
+        "A cold winter",
+        "A snowy night",
+        "A dry summer"
+      ]
+    },
+    {
+      "q": "🌞 《月亮渴了》里，谁是“好心肠”的？",
+      "options": [
+        "大海",
+        "星星",
+        "月亮",
+        "太阳"
+      ],
+      "marks": 1,
+      "py": "yuè liàng kě le lǐ shuí shì hǎo xīn cháng de",
+      "optionsPy": [
+        "dà hǎi",
+        "xīng xīng",
+        "yuè liàng",
+        "tài yáng"
+      ],
+      "ms": "Dalam 《月亮渴了》, siapakah yang \"baik hati\"?",
+      "en": "In \"The Moon Is Thirsty\", who is \"kind-hearted\"?",
+      "optionsMs": [
+        "Laut",
+        "Bintang",
+        "Bulan",
+        "Matahari"
+      ],
+      "optionsEn": [
+        "The sea",
+        "The stars",
+        "The moon",
+        "The sun"
+      ]
+    },
+    {
+      "q": "🤫 “我默默地望着面前的山谷”，“默默地”是什么意思？",
+      "options": [
+        "不出声地",
+        "生气地",
+        "很快地",
+        "大声地"
+      ],
+      "marks": 1,
+      "py": "wǒ mò mò de wàng zhe miàn qián de shān gǔ mò mò de shì shén me yì si",
+      "optionsPy": [
+        "bù chū shēng de",
+        "shēng qì de",
+        "hěn kuài de",
+        "dà shēng de"
+      ],
+      "ms": "\"Saya memandang lembah di hadapan dengan 默默地\". Apakah maksud \"默默地\"?",
+      "en": "\"I gazed silently at the valley in front of me.\" What does \"默默地\" mean?",
+      "optionsMs": [
+        "Dengan diam / senyap",
+        "Dengan marah",
+        "Dengan cepat",
+        "Dengan kuat"
+      ],
+      "optionsEn": [
+        "Silently",
+        "Angrily",
+        "Quickly",
+        "Loudly"
+      ]
+    },
+    {
+      "q": "🌧️ 下雨了，小朋友顿时欢呼起来。“顿时”的意思是什么？",
+      "options": [
+        "每一天",
+        "昨天晚上",
+        "马上",
+        "很久以后"
+      ],
+      "marks": 1,
+      "py": "xià yǔ le xiǎo péng yǒu dùn shí huān hū qǐ lái dùn shí de yì si shì shén me",
+      "optionsPy": [
+        "měi yì tiān",
+        "zuó tiān wǎn shàng",
+        "mǎ shàng",
+        "hěn jiǔ yǐ hòu"
+      ],
+      "ms": "Hujan turun, kanak-kanak 顿时 bersorak. Apakah maksud \"顿时\"?",
+      "en": "It rained and the children 顿时 cheered. What does \"顿时\" mean?",
+      "optionsMs": [
+        "Setiap hari",
+        "Semalam",
+        "Serta-merta",
+        "Lama kemudian"
+      ],
+      "optionsEn": [
+        "Every day",
+        "Last night",
+        "Immediately",
+        "Much later"
+      ]
+    },
+    {
+      "q": "🍎 美美带水果去医院看生病的同学，她应该说哪句有礼貌的话？",
+      "options": [
+        "你真是太弱了！",
+        "我不想来看你！",
+        "快把水果吃完！",
+        "祝你早日康复！"
+      ],
+      "marks": 1,
+      "py": "měi měi dài shuǐ guǒ qù yī yuàn kàn shēng bìng de tóng xué tā yīng gāi shuō nǎ jù yǒu lǐ mào de huà",
+      "optionsPy": [
+        "nǐ zhēn shì tài ruò le",
+        "wǒ bù xiǎng lái kàn nǐ",
+        "kuài bǎ shuǐ guǒ chī wán",
+        "zhù nǐ zǎo rì kāng fù"
+      ],
+      "ms": "Mei Mei membawa buah-buahan ke hospital untuk melawat rakan yang sakit. Ayat manakah yang patut dia katakan?",
+      "en": "Mei Mei brings fruit to the hospital to visit a sick classmate. What should she say?",
+      "optionsMs": [
+        "Kamu memang lemah!",
+        "Saya tidak mahu melawat kamu!",
+        "Cepat habiskan buah ini!",
+        "Semoga cepat sembuh!"
+      ],
+      "optionsEn": [
+        "You are so weak!",
+        "I don't want to visit you!",
+        "Finish the fruit quickly!",
+        "Get well soon!"
+      ],
+      "image": "img/bahasa-cina-tahun-3-unit-05/Q9.png"
+    },
+    {
+      "q": "🍬 阿里请小明吃糖，可是小明牙痛。小明怎样拒绝才有礼貌？",
+      "options": [
+        "走开，我不要吃！",
+        "你的糖真难吃！",
+        "谢谢，我不能吃。",
+        "我才不稀罕呢！"
+      ],
+      "marks": 1,
+      "py": "ā lǐ qǐng xiǎo míng chī táng kě shì xiǎo míng yá tòng xiǎo míng zěn yàng jù jué cái yǒu lǐ mào",
+      "optionsPy": [
+        "zǒu kāi wǒ bú yào chī",
+        "nǐ de táng zhēn nán chī",
+        "xiè xiè wǒ bù néng chī",
+        "wǒ cái bù xī hǎn ne"
+      ],
+      "ms": "Ali mempelawa Xiao Ming makan gula-gula, tetapi Xiao Ming sakit gigi. Bagaimanakah Xiao Ming menolak dengan sopan?",
+      "en": "Ali offers Xiao Ming a sweet, but Xiao Ming has a toothache. How can Xiao Ming refuse politely?",
+      "optionsMs": [
+        "Pergi, saya tak mahu makan!",
+        "Gula-gula kamu tak sedap!",
+        "Terima kasih, saya tidak boleh makan.",
+        "Saya tak hairan pun!"
+      ],
+      "optionsEn": [
+        "Go away, I don't want it!",
+        "Your sweets taste awful!",
+        "Thank you, but I can't eat it.",
+        "I don't care for it!"
+      ]
+    },
+    {
+      "q": "⛵ “我让我的船队在海洋上乘风破浪。”“乘风破浪”是什么意思？",
+      "options": [
+        "停在岸边不动",
+        "不怕风浪向前开",
+        "沉到海底去了",
+        "被大风吹翻了"
+      ],
+      "marks": 1,
+      "py": "wǒ ràng wǒ de chuán duì zài hǎi yáng shàng chéng fēng pò làng chéng fēng pò làng shì shén me yì si",
+      "optionsPy": [
+        "tíng zài àn biān bú dòng",
+        "bú pà fēng làng xiàng qián kāi",
+        "chén dào hǎi dǐ qù le",
+        "bèi dà fēng chuī fān le"
+      ],
+      "ms": "\"Saya biarkan armada saya 乘风破浪 di lautan.\" Apakah maksud \"乘风破浪\"?",
+      "en": "\"I let my fleet 乘风破浪 on the ocean.\" What does \"乘风破浪\" mean?",
+      "optionsMs": [
+        "Berhenti di tepi pantai",
+        "Belayar ke depan tanpa takut angin dan ombak",
+        "Tenggelam ke dasar laut",
+        "Terbalik ditiup angin kencang"
+      ],
+      "optionsEn": [
+        "Stopping at the shore",
+        "Sailing forward bravely through wind and waves",
+        "Sinking to the seabed",
+        "Overturned by strong wind"
+      ]
+    },
+    {
+      "q": "🌊 “汪洋大海”的“汪”有什么意思？",
+      "options": [
+        "小",
+        "大",
+        "冷",
+        "黑"
+      ],
+      "marks": 1,
+      "py": "wāng yáng dà hǎi de wāng yǒu shén me yì si",
+      "optionsPy": [
+        "xiǎo",
+        "dà",
+        "lěng",
+        "hēi"
+      ],
+      "ms": "Dalam \"汪洋大海\", apakah maksud perkataan \"汪\"?",
+      "en": "In \"汪洋大海\", what does \"汪\" mean?",
+      "optionsMs": [
+        "Kecil",
+        "Besar",
+        "Sejuk",
+        "Hitam"
+      ],
+      "optionsEn": [
+        "Small",
+        "Big / vast",
+        "Cold",
+        "Black"
+      ]
+    },
+    {
+      "q": "💧 看图，《月亮渴了》里，太阳“盛水”给天空喝，其实是什么现象？",
+      "options": [
+        "水分蒸发",
+        "刮起大风",
+        "河水结冰",
+        "打雷闪电"
+      ],
+      "marks": 1,
+      "py": "kàn tú yuè liàng kě le lǐ tài yáng shèng shuǐ gěi tiān kōng hē qí shí shì shén me xiàn xiàng",
+      "optionsPy": [
+        "shuǐ fèn zhēng fā",
+        "guā qǐ dà fēng",
+        "hé shuǐ jié bīng",
+        "dǎ léi shǎn diàn"
+      ],
+      "ms": "Lihat gambar. Dalam 《月亮渴了》, matahari \"menceduk air\" untuk langit. Sebenarnya ini fenomena apa?",
+      "en": "Look at the picture. In \"The Moon Is Thirsty\", the sun \"scoops water\" for the sky. What natural process is this really?",
+      "optionsMs": [
+        "Penyejatan air",
+        "Angin kencang bertiup",
+        "Air sungai membeku",
+        "Guruh dan kilat"
+      ],
+      "optionsEn": [
+        "Evaporation of water",
+        "Strong wind blowing",
+        "River water freezing",
+        "Thunder and lightning"
+      ],
+      "image": "img/bahasa-cina-tahun-3-unit-05/Q13.png"
+    },
+    {
+      "q": "🌦️ “雨丝从天上飘下来了”，“飘”可以用哪个字代替？",
+      "options": [
+        "落",
+        "跳",
+        "跑",
+        "爬"
+      ],
+      "marks": 1,
+      "py": "yǔ sī cóng tiān shàng piāo xià lái le piāo kě yǐ yòng nǎ ge zì dài tì",
+      "optionsPy": [
+        "luò",
+        "tiào",
+        "pǎo",
+        "pá"
+      ],
+      "ms": "\"Rintik hujan 飘 turun dari langit.\" Perkataan \"飘\" boleh diganti dengan perkataan apa?",
+      "en": "\"Raindrops 飘 down from the sky.\" Which word can replace \"飘\"?",
+      "optionsMs": [
+        "落 (jatuh)",
+        "跳 (lompat)",
+        "跑 (lari)",
+        "爬 (panjat)"
+      ],
+      "optionsEn": [
+        "落 (fall)",
+        "跳 (jump)",
+        "跑 (run)",
+        "爬 (climb)"
+      ]
+    },
+    {
+      "q": "🏙️ 《被子的大地》里，“我”在床上筑起一___高楼大厦。",
+      "options": [
+        "件",
+        "只",
+        "张",
+        "座"
+      ],
+      "marks": 1,
+      "py": "bèi zi de dà dì lǐ wǒ zài chuáng shàng zhù qǐ yī gāo lóu dà shà",
+      "optionsPy": [
+        "jiàn",
+        "zhǐ",
+        "zhāng",
+        "zuò"
+      ],
+      "ms": "Dalam 《被子的大地》, \"saya\" membina sebuah ___ bangunan tinggi di atas katil. Penjodoh bilangan manakah yang betul?",
+      "en": "In \"The Land of Counterpane\", \"I\" build a ___ tall building on the bed. Which measure word is correct?",
+      "optionsMs": [
+        "件 (untuk barang/baju)",
+        "只 (untuk haiwan)",
+        "张 (untuk kertas/meja)",
+        "座 (untuk bangunan/gunung)"
+      ],
+      "optionsEn": [
+        "件 (for items/clothes)",
+        "只 (for animals)",
+        "张 (for paper/tables)",
+        "座 (for buildings/mountains)"
+      ]
+    },
+    {
+      "q": "🌈 《被子的大地》告诉我们什么道理？",
+      "options": [
+        "生病时要一直哭闹",
+        "生病也要保持乐观",
+        "玩具比吃药重要",
+        "生病就可以不上学"
+      ],
+      "marks": 1,
+      "py": "bèi zi de dà dì gào su wǒ men shén me dào lǐ",
+      "optionsPy": [
+        "shēng bìng shí yào yì zhí kū nào",
+        "shēng bìng yě yào bǎo chí lè guān",
+        "wán jù bǐ chī yào zhòng yào",
+        "shēng bìng jiù kě yǐ bú shàng xué"
+      ],
+      "ms": "Apakah pengajaran daripada 《被子的大地》?",
+      "en": "What lesson does \"The Land of Counterpane\" teach us?",
+      "optionsMs": [
+        "Bila sakit, menangis saja",
+        "Walaupun sakit, tetap bersikap positif",
+        "Mainan lebih penting daripada ubat",
+        "Bila sakit boleh ponteng sekolah"
+      ],
+      "optionsEn": [
+        "Keep crying when sick",
+        "Stay cheerful even when sick",
+        "Toys are more important than medicine",
+        "Being sick means skipping school"
+      ]
+    },
+    {
+      "q": "🏠 下雨天不能出去玩，你可以学《被子的大地》里的“我”怎样做？",
+      "options": [
+        "整天发脾气",
+        "什么也不做",
+        "一直吵着要出去",
+        "发挥想象自己玩"
+      ],
+      "marks": 1,
+      "py": "xià yǔ tiān bù néng chū qù wán nǐ kě yǐ xué bèi zi de dà dì lǐ de wǒ zěn yàng zuò",
+      "optionsPy": [
+        "zhěng tiān fā pí qì",
+        "shén me yě bú zuò",
+        "yì zhí chǎo zhe yào chū qù",
+        "fā huī xiǎng xiàng zì jǐ wán"
+      ],
+      "ms": "Hari hujan dan tidak boleh keluar bermain. Apa yang boleh kamu tiru daripada \"saya\" dalam 《被子的大地》?",
+      "en": "It is raining and you can't go out to play. What can you learn from \"me\" in \"The Land of Counterpane\"?",
+      "optionsMs": [
+        "Merajuk sepanjang hari",
+        "Tidak buat apa-apa",
+        "Asyik merengek mahu keluar",
+        "Gunakan imaginasi dan bermain sendiri"
+      ],
+      "optionsEn": [
+        "Throw tantrums all day",
+        "Do nothing at all",
+        "Keep nagging to go out",
+        "Use imagination and play on my own"
+      ]
+    },
+    {
+      "q": "🔬 《月亮渴了》用有趣的想象，写出了什么科学知识？",
+      "options": [
+        "月亮为什么会圆",
+        "太阳为什么很热",
+        "雨是怎样形成的",
+        "星星为什么会亮"
+      ],
+      "marks": 1,
+      "py": "yuè liàng kě le yòng yǒu qù de xiǎng xiàng xiě chū le shén me kē xué zhī shí",
+      "optionsPy": [
+        "yuè liàng wèi shén me huì yuán",
+        "tài yáng wèi shén me hěn rè",
+        "yǔ shì zěn yàng xíng chéng de",
+        "xīng xīng wèi shén me huì liàng"
+      ],
+      "ms": "《月亮渴了》 menggunakan imaginasi yang menarik untuk menerangkan ilmu sains apa?",
+      "en": "\"The Moon Is Thirsty\" uses fun imagination to explain which science fact?",
+      "optionsMs": [
+        "Kenapa bulan bulat",
+        "Kenapa matahari panas",
+        "Bagaimana hujan terbentuk",
+        "Kenapa bintang bercahaya"
+      ],
+      "optionsEn": [
+        "Why the moon is round",
+        "Why the sun is hot",
+        "How rain is formed",
+        "Why stars shine"
+      ]
+    },
+    {
+      "q": "🏅 阿里在比赛中得了第一名，你应该怎样赞美他？",
+      "options": [
+        "你真棒，恭喜你！",
+        "这有什么了不起！",
+        "你一定是运气好！",
+        "下次你会输的！"
+      ],
+      "marks": 1,
+      "py": "ā lǐ zài bǐ sài zhōng de le dì yì míng nǐ yīng gāi zěn yàng zàn měi tā",
+      "optionsPy": [
+        "nǐ zhēn bàng gōng xǐ nǐ",
+        "zhè yǒu shén me liǎo bù qǐ",
+        "nǐ yí dìng shì yùn qì hǎo",
+        "xià cì nǐ huì shū de"
+      ],
+      "ms": "Ali mendapat tempat pertama dalam pertandingan. Bagaimanakah kamu patut memujinya?",
+      "en": "Ali won first place in a competition. How should you praise him?",
+      "optionsMs": [
+        "Kamu hebat, tahniah!",
+        "Apa yang hebat sangat!",
+        "Kamu mesti bernasib baik saja!",
+        "Lain kali kamu akan kalah!"
+      ],
+      "optionsEn": [
+        "You're great, congratulations!",
+        "What's so great about that!",
+        "You must have just been lucky!",
+        "You'll lose next time!"
+      ]
+    },
+    {
+      "q": "🤲 《月亮渴了》里，月亮和星星把喝剩的水还给大地，我们可以学到什么？",
+      "options": [
+        "只顾自己就好",
+        "懂得分享不浪费",
+        "要把水全喝光",
+        "多拿别人东西"
+      ],
+      "marks": 1,
+      "py": "yuè liàng kě le lǐ yuè liàng hé xīng xīng bǎ hē shèng de shuǐ huán gěi dà dì wǒ men kě yǐ xué dào shén me",
+      "optionsPy": [
+        "zhǐ gù zì jǐ jiù hǎo",
+        "dǒng de fēn xiǎng bú làng fèi",
+        "yào bǎ shuǐ quán hē guāng",
+        "duō ná bié rén dōng xī"
+      ],
+      "ms": "Dalam 《月亮渴了》, bulan dan bintang memulangkan baki air kepada bumi. Apakah yang boleh kita pelajari?",
+      "en": "In \"The Moon Is Thirsty\", the moon and stars return the leftover water to the earth. What can we learn?",
+      "optionsMs": [
+        "Fikir diri sendiri saja",
+        "Tahu berkongsi dan tidak membazir",
+        "Habiskan semua air",
+        "Ambil banyak barang orang lain"
+      ],
+      "optionsEn": [
+        "Only think of yourself",
+        "Share and don't waste",
+        "Drink up all the water",
+        "Take more of others' things"
+      ]
+    }
+  ]
+}

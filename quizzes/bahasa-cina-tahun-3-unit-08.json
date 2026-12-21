@@ -1,0 +1,631 @@
+{
+  "id": "bahasa-cina-tahun-3-unit-08",
+  "title": "Bahasa Cina Tahun 3 (Unit 08)",
+  "createdAt": "2026-12-21T13:03:38.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "📔 《神奇的三维打印》是一篇什么？",
+      "options": [
+        "书信",
+        "日记",
+        "童话",
+        "诗歌"
+      ],
+      "marks": 1,
+      "py": "shén qí de sān wéi dǎ yìn shì yì piān shí me",
+      "optionsPy": [
+        "shū xìn",
+        "rì jì",
+        "tóng huà",
+        "shī gē"
+      ],
+      "ms": "《神奇的三维打印》 (Cetakan 3D yang Ajaib) ialah sejenis tulisan apa?",
+      "en": "What type of writing is \"The Amazing 3D Printing\"?",
+      "optionsMs": [
+        "Surat",
+        "Diari",
+        "Cerita dongeng",
+        "Puisi"
+      ],
+      "optionsEn": [
+        "A letter",
+        "A diary",
+        "A fairy tale",
+        "A poem"
+      ]
+    },
+    {
+      "q": "🏠 作者在谁的家里看见三维打印机？",
+      "options": [
+        "老师",
+        "爷爷",
+        "同学",
+        "舅舅"
+      ],
+      "marks": 1,
+      "py": "zuò zhě zài shéi de jiā lǐ kàn jiàn sān wéi dǎ yìn jī",
+      "optionsPy": [
+        "lǎo shī",
+        "yé ye",
+        "tóng xué",
+        "jiù jiù"
+      ],
+      "ms": "Di rumah siapakah penulis melihat pencetak 3D?",
+      "en": "At whose house did the writer see the 3D printer?",
+      "optionsMs": [
+        "Guru",
+        "Datuk",
+        "Rakan sekelas",
+        "Bapa saudara (abang/adik ibu)"
+      ],
+      "optionsEn": [
+        "Teacher",
+        "Grandfather",
+        "Classmate",
+        "His uncle (mother's brother)"
+      ]
+    },
+    {
+      "q": "✈️ 作者第一次亲手打印了什么？",
+      "options": [
+        "机器人",
+        "袖珍飞机",
+        "小汽车",
+        "小房子"
+      ],
+      "marks": 1,
+      "py": "zuò zhě dì yī cì qīn shǒu dǎ yìn le shén me",
+      "optionsPy": [
+        "jī qì rén",
+        "xiù zhēn fēi jī",
+        "xiǎo qì chē",
+        "xiǎo fáng zi"
+      ],
+      "ms": "Apakah yang dicetak sendiri oleh penulis buat kali pertama?",
+      "en": "What did the writer print by himself for the first time?",
+      "optionsMs": [
+        "Robot",
+        "Kapal terbang mini",
+        "Kereta kecil",
+        "Rumah kecil"
+      ],
+      "optionsEn": [
+        "A robot",
+        "A mini aeroplane",
+        "A small car",
+        "A little house"
+      ]
+    },
+    {
+      "q": "☀️ 根据日记，5月12日那天的天气怎样？",
+      "options": [
+        "刮大风",
+        "阴天",
+        "下雨",
+        "晴天"
+      ],
+      "marks": 1,
+      "py": "gēn jù rì jì yuè rì nà tiān de tiān qì zěn yàng",
+      "optionsPy": [
+        "guā dà fēng",
+        "yīn tiān",
+        "xià yǔ",
+        "qíng tiān"
+      ],
+      "ms": "Berdasarkan diari, bagaimanakah cuaca pada 12 Mei?",
+      "en": "According to the diary, what was the weather on 12 May?",
+      "optionsMs": [
+        "Angin kencang",
+        "Mendung",
+        "Hujan",
+        "Cerah"
+      ],
+      "optionsEn": [
+        "Very windy",
+        "Cloudy",
+        "Rainy",
+        "Sunny"
+      ]
+    },
+    {
+      "q": "🤏 “袖珍飞机”的“袖珍”是什么意思？",
+      "options": [
+        "很贵的",
+        "很旧的",
+        "很小巧的",
+        "很巨大的"
+      ],
+      "marks": 1,
+      "py": "xiù zhēn fēi jī de xiù zhēn shì shén me yì si",
+      "optionsPy": [
+        "hěn guì de",
+        "hěn jiù de",
+        "hěn xiǎo qiǎo de",
+        "hěn jù dà de"
+      ],
+      "ms": "Dalam \"袖珍飞机\", apakah maksud \"袖珍\"?",
+      "en": "In \"袖珍飞机\", what does \"袖珍\" mean?",
+      "optionsMs": [
+        "Sangat mahal",
+        "Sangat lama/buruk",
+        "Kecil dan comel",
+        "Sangat besar"
+      ],
+      "optionsEn": [
+        "Very expensive",
+        "Very old",
+        "Tiny / pocket-sized",
+        "Huge"
+      ]
+    },
+    {
+      "q": "🦿 课文说，三维打印可以为残疾者打印什么？",
+      "options": [
+        "轮椅",
+        "义肢",
+        "眼镜",
+        "拐杖"
+      ],
+      "marks": 1,
+      "py": "kè wén shuō sān wéi dǎ yìn kě yǐ wèi cán jí zhě dǎ yìn shén me",
+      "optionsPy": [
+        "lún yǐ",
+        "yì zhī",
+        "yǎn jìng",
+        "guǎi zhàng"
+      ],
+      "ms": "Menurut teks, pencetak 3D boleh mencetak apa untuk orang kurang upaya?",
+      "en": "According to the text, what can 3D printing make for disabled people?",
+      "optionsMs": [
+        "Kerusi roda",
+        "Anggota palsu (kaki/tangan palsu)",
+        "Cermin mata",
+        "Tongkat"
+      ],
+      "optionsEn": [
+        "Wheelchairs",
+        "Prosthetic limbs",
+        "Glasses",
+        "Walking sticks"
+      ]
+    },
+    {
+      "q": "🗺️ 看图，以前人们用纸地图找路，现在多用什么？",
+      "options": [
+        "电风扇",
+        "收音机",
+        "望远镜",
+        "导航器"
+      ],
+      "marks": 1,
+      "py": "kàn tú yǐ qián rén men yòng zhǐ dì tú zhǎo lù xiàn zài duō yòng shén me",
+      "optionsPy": [
+        "diàn fēng shàn",
+        "shōu yīn jī",
+        "wàng yuǎn jìng",
+        "dǎo háng qì"
+      ],
+      "ms": "Lihat gambar. Dahulu orang mencari jalan dengan peta kertas. Sekarang kebanyakannya menggunakan apa?",
+      "en": "Look at the picture. In the past people used paper maps to find their way. What do they mostly use now?",
+      "optionsMs": [
+        "Kipas angin",
+        "Radio",
+        "Teropong",
+        "Alat navigasi (GPS)"
+      ],
+      "optionsEn": [
+        "An electric fan",
+        "A radio",
+        "Binoculars",
+        "A GPS navigator"
+      ],
+      "image": "img/bahasa-cina-tahun-3-unit-08/Q7.png"
+    },
+    {
+      "q": "🧊 “丝状材料冷却后形成薄片”，“冷却”的意思是什么？",
+      "options": [
+        "变湿",
+        "变冷",
+        "变软",
+        "变热"
+      ],
+      "marks": 1,
+      "py": "sī zhuàng cái liào lěng què hòu xíng chéng báo piàn lěng què de yì si shì shén me",
+      "optionsPy": [
+        "biàn shī",
+        "biàn lěng",
+        "biàn ruǎn",
+        "biàn rè"
+      ],
+      "ms": "\"Bahan berbentuk benang menjadi kepingan nipis selepas 冷却.\" Apakah maksud \"冷却\"?",
+      "en": "\"The thread-like material forms thin layers after 冷却.\" What does \"冷却\" mean?",
+      "optionsMs": [
+        "Menjadi basah",
+        "Menjadi sejuk",
+        "Menjadi lembut",
+        "Menjadi panas"
+      ],
+      "optionsEn": [
+        "To get wet",
+        "To cool down",
+        "To soften",
+        "To heat up"
+      ]
+    },
+    {
+      "q": "📓 看图，写日记时，第一行（问号的地方）要写什么？",
+      "options": [
+        "自己的名字和班级",
+        "今天做了什么事",
+        "日期、星期、天气",
+        "题目和作者名字"
+      ],
+      "marks": 1,
+      "py": "kàn tú xiě rì jì shí dì yī háng wèn hào de dì fāng yào xiě shén me",
+      "optionsPy": [
+        "zì jǐ de míng zì hé bān jí",
+        "jīn tiān zuò le shén me shì",
+        "rì qī xīng qī tiān qì",
+        "tí mù hé zuò zhě míng zì"
+      ],
+      "ms": "Lihat gambar. Semasa menulis diari, apakah yang perlu ditulis pada baris pertama (tempat tanda soal)?",
+      "en": "Look at the picture. When writing a diary, what goes on the first line (where the question marks are)?",
+      "optionsMs": [
+        "Nama sendiri dan kelas",
+        "Apa yang dibuat hari ini",
+        "Tarikh, hari dan cuaca",
+        "Tajuk dan nama penulis"
+      ],
+      "optionsEn": [
+        "Your name and class",
+        "What you did today",
+        "Date, day and weather",
+        "Title and author's name"
+      ],
+      "image": "img/bahasa-cina-tahun-3-unit-08/Q9.png"
+    },
+    {
+      "q": "🔗 看图，词语接龙：袖珍、珍珠、珠宝、宝物，接下来是什么？",
+      "options": [
+        "珍珠",
+        "品行",
+        "物品",
+        "宝贝"
+      ],
+      "marks": 1,
+      "py": "kàn tú cí yǔ jiē lóng xiù zhēn zhēn zhū zhū bǎo bǎo wù jiē xià lái shì shén me",
+      "optionsPy": [
+        "zhēn zhū",
+        "pǐn xíng",
+        "wù pǐn",
+        "bǎo bèi"
+      ],
+      "ms": "Lihat gambar. Sambung perkataan (词语接龙): 袖珍, 珍珠, 珠宝, 宝物, seterusnya apa?",
+      "en": "Look at the picture. Word chain: 袖珍, 珍珠, 珠宝, 宝物 — what comes next?",
+      "optionsMs": [
+        "珍珠 (mutiara)",
+        "品行 (kelakuan)",
+        "物品 (barang)",
+        "宝贝 (sayang/harta)"
+      ],
+      "optionsEn": [
+        "珍珠 (pearl)",
+        "品行 (conduct)",
+        "物品 (items)",
+        "宝贝 (treasure/darling)"
+      ],
+      "image": "img/bahasa-cina-tahun-3-unit-08/Q10.png"
+    },
+    {
+      "q": "🥴 “歪”是会意字，它的意思是什么？",
+      "options": [
+        "不正",
+        "很高",
+        "很新",
+        "很直"
+      ],
+      "marks": 1,
+      "py": "wāi shì huì yì zì tā de yì si shì shén me",
+      "optionsPy": [
+        "bú zhèng",
+        "hěn gāo",
+        "hěn xīn",
+        "hěn zhí"
+      ],
+      "ms": "\"歪\" ialah perkataan gabungan makna (会意字). Apakah maksudnya?",
+      "en": "\"歪\" is a compound-meaning character. What does it mean?",
+      "optionsMs": [
+        "Tidak lurus / senget",
+        "Sangat tinggi",
+        "Sangat baharu",
+        "Sangat lurus"
+      ],
+      "optionsEn": [
+        "Not straight / crooked",
+        "Very tall",
+        "Very new",
+        "Very straight"
+      ]
+    },
+    {
+      "q": "👥 三个“人”合起来，是哪个会意字？",
+      "options": [
+        "众",
+        "森",
+        "品",
+        "从"
+      ],
+      "marks": 1,
+      "py": "sān gè rén hé qǐ lái shì nǎ ge huì yì zì",
+      "optionsPy": [
+        "zhòng",
+        "sēn",
+        "pǐn",
+        "cóng"
+      ],
+      "ms": "Tiga perkataan \"人\" (orang) digabungkan menjadi perkataan 会意字 yang mana?",
+      "en": "Three \"人\" (person) combined make which compound-meaning character?",
+      "optionsMs": [
+        "众 (orang ramai)",
+        "森 (tiga pokok)",
+        "品 (tiga mulut)",
+        "从 (dua orang)"
+      ],
+      "optionsEn": [
+        "众 (crowd)",
+        "森 (three trees)",
+        "品 (three mouths)",
+        "从 (two people)"
+      ]
+    },
+    {
+      "q": "🏙️ “一座座高楼大厦”表示有多少座？",
+      "options": [
+        "刚好两座",
+        "只有一座",
+        "一座也没有",
+        "很多座"
+      ],
+      "marks": 1,
+      "py": "yí zuò zuò gāo lóu dà shà biǎo shì yǒu duō shǎo zuò",
+      "optionsPy": [
+        "gāng hǎo liǎng zuò",
+        "zhǐ yǒu yí zuò",
+        "yí zuò yě méi yǒu",
+        "hěn duō zuò"
+      ],
+      "ms": "\"一座座 bangunan tinggi\" menunjukkan berapa banyak bangunan?",
+      "en": "\"一座座 tall buildings\" means how many buildings?",
+      "optionsMs": [
+        "Tepat dua buah",
+        "Hanya sebuah",
+        "Tiada langsung",
+        "Banyak bangunan"
+      ],
+      "optionsEn": [
+        "Exactly two",
+        "Only one",
+        "None at all",
+        "Many buildings"
+      ]
+    },
+    {
+      "q": "🐯 哪个句子把老虎害怕的样子写得最生动？",
+      "options": [
+        "老虎很害怕。",
+        "老虎吓得不得了。",
+        "老虎吓得屁滚尿流。",
+        "老虎被吓到了。"
+      ],
+      "marks": 1,
+      "py": "nǎ ge jù zi bǎ lǎo hǔ hài pà de yàng zi xiě de zuì shēng dòng",
+      "optionsPy": [
+        "lǎo hǔ hěn hài pà",
+        "lǎo hǔ xià de bù de le",
+        "lǎo hǔ xià de pì gǔn niào liú",
+        "lǎo hǔ bèi xià dào le"
+      ],
+      "ms": "Ayat manakah paling hidup (jelas) menggambarkan harimau ketakutan?",
+      "en": "Which sentence describes the tiger's fear most vividly?",
+      "optionsMs": [
+        "Harimau sangat takut.",
+        "Harimau sangat takut sekali.",
+        "Harimau terlalu takut sehingga lintang-pukang.",
+        "Harimau terkejut."
+      ],
+      "optionsEn": [
+        "The tiger was very afraid.",
+        "The tiger was terribly scared.",
+        "The tiger was scared out of its wits.",
+        "The tiger got a fright."
+      ]
+    },
+    {
+      "q": "🌳 “茂密的山林”是指怎样的山林？",
+      "options": [
+        "树木又多又密",
+        "没有一棵树",
+        "树木都倒了",
+        "树木很少"
+      ],
+      "marks": 1,
+      "py": "mào mì de shān lín shì zhǐ zěn yàng de shān lín",
+      "optionsPy": [
+        "shù mù yòu duō yòu mì",
+        "méi yǒu yì kē shù",
+        "shù mù dōu dào le",
+        "shù mù hěn shǎo"
+      ],
+      "ms": "\"茂密的山林\" bermaksud hutan yang bagaimana?",
+      "en": "What kind of forest is \"茂密的山林\"?",
+      "optionsMs": [
+        "Pokoknya banyak dan rapat",
+        "Tiada sebatang pokok pun",
+        "Semua pokok tumbang",
+        "Pokoknya sedikit"
+      ],
+      "optionsEn": [
+        "Trees are many and thick",
+        "Not a single tree",
+        "All the trees have fallen",
+        "Few trees"
+      ]
+    },
+    {
+      "q": "👨 作者的舅舅是个怎样的人？",
+      "options": [
+        "很懒惰的人",
+        "乐意教导别人",
+        "很小气的人",
+        "不爱说话的人"
+      ],
+      "marks": 1,
+      "py": "zuò zhě de jiù jiù shì gè zěn yàng de rén",
+      "optionsPy": [
+        "hěn lǎn duò de rén",
+        "lè yì jiào dǎo bié rén",
+        "hěn xiǎo qì de rén",
+        "bú ài shuō huà de rén"
+      ],
+      "ms": "Bapa saudara penulis ialah orang yang bagaimana?",
+      "en": "What kind of person is the writer's uncle?",
+      "optionsMs": [
+        "Orang yang malas",
+        "Suka mengajar orang lain",
+        "Orang yang kedekut",
+        "Orang yang pendiam"
+      ],
+      "optionsEn": [
+        "A lazy person",
+        "Happy to teach others",
+        "A stingy person",
+        "A quiet person"
+      ]
+    },
+    {
+      "q": "🖨️ 三维打印机的发明，为我们的生活带来什么影响？",
+      "options": [
+        "让东西变贵",
+        "让大家变懒",
+        "让人不用上学",
+        "能打印所需物品"
+      ],
+      "marks": 1,
+      "py": "sān wéi dǎ yìn jī de fā míng wèi wǒ men de shēng huó dài lái shén me yǐng xiǎng",
+      "optionsPy": [
+        "ràng dōng xī biàn guì",
+        "ràng dà jiā biàn lǎn",
+        "ràng rén bú yòng shàng xué",
+        "néng dǎ yìn suǒ xū wù pǐn"
+      ],
+      "ms": "Ciptaan pencetak 3D membawa kesan apa kepada kehidupan kita?",
+      "en": "What impact does the invention of the 3D printer bring to our lives?",
+      "optionsMs": [
+        "Barang jadi mahal",
+        "Semua orang jadi malas",
+        "Orang tak perlu ke sekolah",
+        "Boleh mencetak barang yang diperlukan"
+      ],
+      "optionsEn": [
+        "Things become expensive",
+        "Everyone becomes lazy",
+        "People don't need school",
+        "We can print things we need"
+      ]
+    },
+    {
+      "q": "🐒 弟弟在游乐场爬上爬下，动作灵活得像什么？",
+      "options": [
+        "一只小猴子",
+        "一头大象",
+        "一只乌龟",
+        "一块石头"
+      ],
+      "marks": 1,
+      "py": "dì di zài yóu lè chǎng pá shàng pá xià dòng zuò líng huó de xiàng shén me",
+      "optionsPy": [
+        "yì zhī xiǎo hóu zi",
+        "yì tóu dà xiàng",
+        "yì zhī wū guī",
+        "yí kuài shí tou"
+      ],
+      "ms": "Adik memanjat naik turun di taman permainan. Pergerakannya yang lincah seperti apa?",
+      "en": "Little brother climbs up and down at the playground. His nimble moves are like what?",
+      "optionsMs": [
+        "Seekor monyet kecil",
+        "Seekor gajah",
+        "Seekor kura-kura",
+        "Seketul batu"
+      ],
+      "optionsEn": [
+        "A little monkey",
+        "An elephant",
+        "A tortoise",
+        "A stone"
+      ]
+    },
+    {
+      "q": "💡 如果你有一台三维打印机，哪个用法最有意义？",
+      "options": [
+        "打印很多垃圾",
+        "打印玩具枪吓人",
+        "为残疾者打印义肢",
+        "打印同学的作业"
+      ],
+      "marks": 1,
+      "py": "rú guǒ nǐ yǒu yì tái sān wéi dǎ yìn jī nǎ ge yòng fǎ zuì yǒu yì yì",
+      "optionsPy": [
+        "dǎ yìn hěn duō lā jī",
+        "dǎ yìn wán jù qiāng xià rén",
+        "wèi cán jí zhě dǎ yìn yì zhī",
+        "dǎ yìn tóng xué de zuò yè"
+      ],
+      "ms": "Jika kamu ada sebuah pencetak 3D, cara penggunaan manakah paling bermakna?",
+      "en": "If you had a 3D printer, which use would be most meaningful?",
+      "optionsMs": [
+        "Cetak banyak sampah",
+        "Cetak pistol mainan untuk menakutkan orang",
+        "Cetak kaki/tangan palsu untuk OKU",
+        "Cetak kerja rumah kawan"
+      ],
+      "optionsEn": [
+        "Print lots of rubbish",
+        "Print toy guns to scare people",
+        "Print prosthetic limbs for the disabled",
+        "Print a classmate's homework"
+      ]
+    },
+    {
+      "q": "📱 科技改变了世界，小朋友应该怎样使用平板电脑？",
+      "options": [
+        "用来学习不沉迷",
+        "整天都玩游戏",
+        "不睡觉一直看",
+        "吃饭时也要玩"
+      ],
+      "marks": 1,
+      "py": "kē jì gǎi biàn le shì jiè xiǎo péng yǒu yīng gāi zěn yàng shǐ yòng píng bǎn diàn nǎo",
+      "optionsPy": [
+        "yòng lái xué xí bù chén mí",
+        "zhěng tiān dōu wán yóu xì",
+        "bú shuì jiào yì zhí kàn",
+        "chī fàn shí yě yào wán"
+      ],
+      "ms": "Teknologi telah mengubah dunia. Bagaimanakah kanak-kanak patut menggunakan tablet?",
+      "en": "Technology has changed the world. How should children use tablets?",
+      "optionsMs": [
+        "Untuk belajar, tidak ketagih",
+        "Main permainan sepanjang hari",
+        "Tak tidur, asyik menonton",
+        "Main walaupun sedang makan"
+      ],
+      "optionsEn": [
+        "Use it to learn, don't get addicted",
+        "Play games all day",
+        "Keep watching instead of sleeping",
+        "Play even while eating"
+      ]
+    }
+  ]
+}

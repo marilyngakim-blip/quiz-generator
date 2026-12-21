@@ -1,0 +1,631 @@
+{
+  "id": "bahasa-cina-tahun-3-unit-03",
+  "title": "Bahasa Cina Tahun 3 (Unit 03)",
+  "createdAt": "2026-12-21T13:03:38.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "🐦 《鸟儿筑巢》中，鸟儿在哪里筑巢？",
+      "options": [
+        "椰子树上",
+        "芒果树上",
+        "九重葛树上",
+        "屋顶的角落"
+      ],
+      "marks": 1,
+      "py": "niǎo ér zhù cháo zhōng niǎo ér zài nǎ lǐ zhù cháo",
+      "optionsPy": [
+        "yē zi shù shàng",
+        "máng guǒ shù shàng",
+        "jiǔ chóng gé shù shàng",
+        "wū dǐng de jiǎo luò"
+      ],
+      "ms": "🐦 Dalam 《鸟儿筑巢》, di manakah burung membina sarang?",
+      "en": "🐦 In 《鸟儿筑巢》, where did the bird build its nest?",
+      "optionsMs": [
+        "Di atas pokok kelapa",
+        "Di atas pokok mangga",
+        "Di atas pokok bunga kertas",
+        "Di sudut bumbung"
+      ],
+      "optionsEn": [
+        "In a coconut tree",
+        "In a mango tree",
+        "In the bougainvillea tree",
+        "In a corner of the roof"
+      ]
+    },
+    {
+      "q": "🍂 《鸟儿筑巢》中，鸟儿用什么筑巢？",
+      "options": [
+        "枯叶和枯枝",
+        "钉子和绳子",
+        "石头和泥土",
+        "纸张和胶水"
+      ],
+      "marks": 1,
+      "py": "niǎo ér zhù cháo zhōng niǎo ér yòng shén me zhù cháo",
+      "optionsPy": [
+        "kū yè hé kū zhī",
+        "dīng zi hé shéng zi",
+        "shí tou huó ní tǔ",
+        "zhǐ zhāng hé jiāo shuǐ"
+      ],
+      "ms": "🍂 Dalam 《鸟儿筑巢》, burung membina sarang dengan menggunakan apa?",
+      "en": "🍂 In 《鸟儿筑巢》, what did the bird use to build its nest?",
+      "optionsMs": [
+        "Daun kering dan ranting kering",
+        "Paku dan tali",
+        "Batu dan tanah",
+        "Kertas dan gam"
+      ],
+      "optionsEn": [
+        "Dry leaves and dry twigs",
+        "Nails and string",
+        "Stones and soil",
+        "Paper and glue"
+      ]
+    },
+    {
+      "q": "🔨 《鸟儿筑巢》中，作者喜欢做什么？",
+      "options": [
+        "种花",
+        "做木工",
+        "画画",
+        "唱歌"
+      ],
+      "marks": 1,
+      "py": "niǎo ér zhù cháo zhōng zuò zhě xǐ huan zuò shén me",
+      "optionsPy": [
+        "zhòng huā",
+        "zuò mù gōng",
+        "huà huà",
+        "chàng gē"
+      ],
+      "ms": "🔨 Dalam 《鸟儿筑巢》, apakah yang penulis suka lakukan?",
+      "en": "🔨 In 《鸟儿筑巢》, what does the writer like doing?",
+      "optionsMs": [
+        "Menanam bunga",
+        "Membuat kerja kayu (pertukangan)",
+        "Melukis",
+        "Menyanyi"
+      ],
+      "optionsEn": [
+        "Planting flowers",
+        "Woodwork",
+        "Drawing",
+        "Singing"
+      ]
+    },
+    {
+      "q": "《鸟儿筑巢》中，作者为什么羡慕鸟儿？",
+      "options": [
+        "有很多漂亮的羽毛",
+        "不用工具也能筑巢",
+        "可以吃很多虫子",
+        "能在天空飞来飞去"
+      ],
+      "marks": 1,
+      "py": "niǎo ér zhù cháo zhōng zuò zhě wèi shén me xiàn mù niǎo ér",
+      "optionsPy": [
+        "yǒu hěn duō piào liàng de yǔ máo",
+        "bú yòng gōng jù yě néng zhù cháo",
+        "kě yǐ chī hěn duō chóng zi",
+        "néng zài tiān kōng fēi lái fēi qù"
+      ],
+      "ms": "Dalam 《鸟儿筑巢》, mengapakah penulis berasa cemburu (kagum) dengan burung?",
+      "en": "In 《鸟儿筑巢》, why does the writer envy the bird?",
+      "optionsMs": [
+        "Mempunyai banyak bulu yang cantik",
+        "Boleh membina sarang tanpa alat",
+        "Boleh makan banyak serangga",
+        "Boleh terbang ke sana sini"
+      ],
+      "optionsEn": [
+        "It has many pretty feathers",
+        "It can build a nest without tools",
+        "It can eat lots of insects",
+        "It can fly around in the sky"
+      ]
+    },
+    {
+      "q": "🪴 《鸟儿筑巢》中，小鸟飞走后，作者想把鸟巢当作什么？",
+      "options": [
+        "当作鸟笼",
+        "当作篮子",
+        "当作花盆",
+        "当作帽子"
+      ],
+      "marks": 1,
+      "py": "niǎo ér zhù cháo zhōng xiǎo niǎo fēi zǒu hòu zuò zhě xiǎng bǎ niǎo cháo dàng zuò shén me",
+      "optionsPy": [
+        "dàng zuò niǎo lóng",
+        "dàng zuò lán zi",
+        "dàng zuò huā pén",
+        "dàng zuò mào zi"
+      ],
+      "ms": "🪴 Dalam 《鸟儿筑巢》, selepas anak burung terbang pergi, penulis mahu menjadikan sarang itu apa?",
+      "en": "🪴 In 《鸟儿筑巢》, after the young birds fly away, what does the writer want to use the nest as?",
+      "optionsMs": [
+        "Sangkar burung",
+        "Bakul",
+        "Pasu bunga",
+        "Topi"
+      ],
+      "optionsEn": [
+        "A birdcage",
+        "A basket",
+        "A flowerpot",
+        "A hat"
+      ]
+    },
+    {
+      "q": "词语“坚实”是什么意思？",
+      "options": [
+        "又湿又滑",
+        "结实牢固",
+        "又细又长",
+        "又软又轻"
+      ],
+      "marks": 1,
+      "py": "cí yǔ jiān shí shì shén me yì si",
+      "optionsPy": [
+        "yòu shī yòu huá",
+        "jiē shí láo gù",
+        "yòu xì yòu cháng",
+        "yòu ruǎn yòu qīng"
+      ],
+      "ms": "Apakah maksud perkataan \"坚实\"?",
+      "en": "What does the word \"坚实\" mean?",
+      "optionsMs": [
+        "Basah dan licin",
+        "Kuat dan kukuh",
+        "Halus dan panjang",
+        "Lembut dan ringan"
+      ],
+      "optionsEn": [
+        "Wet and slippery",
+        "Strong and sturdy",
+        "Thin and long",
+        "Soft and light"
+      ]
+    },
+    {
+      "q": "🧩 猜字谜：“人可”是哪个字？",
+      "options": [
+        "河",
+        "们",
+        "何",
+        "可"
+      ],
+      "marks": 1,
+      "py": "cāi zì mí rén kě shì nǎ ge zì",
+      "optionsPy": [
+        "hé",
+        "men",
+        "hé",
+        "kě"
+      ],
+      "ms": "🧩 Teka aksara: \"Orang (亻) + 可\" ialah aksara yang mana?",
+      "en": "🧩 Character riddle: \"Person (亻) + 可\" – which character is it?",
+      "optionsMs": [
+        "河 (sungai)",
+        "们 (penanda jamak)",
+        "何 (bila/apa)",
+        "可 (boleh)"
+      ],
+      "optionsEn": [
+        "河 (river)",
+        "们 (plural marker)",
+        "何 (what/when)",
+        "可 (can)"
+      ]
+    },
+    {
+      "q": "✋ “撑、挑、掩”的部首都是手部，所以它们都和什么有关？",
+      "options": [
+        "脚的动作",
+        "嘴巴说话",
+        "心里的想法",
+        "手的动作"
+      ],
+      "marks": 1,
+      "py": "chēng tiāo yǎn de bù shǒu dū shì shǒu bù suǒ yǐ tā men dōu hé shén me yǒu guān",
+      "optionsPy": [
+        "jiǎo de dòng zuò",
+        "zuǐ bā shuō huà",
+        "xīn lǐ de xiǎng fǎ",
+        "shǒu de dòng zuò"
+      ],
+      "ms": "✋ Radikal bagi \"撑、挑、掩\" ialah radikal tangan. Jadi semuanya berkaitan dengan apa?",
+      "en": "✋ \"撑、挑、掩\" all have the hand radical. So what are they related to?",
+      "optionsMs": [
+        "Perbuatan kaki",
+        "Mulut bercakap",
+        "Fikiran dalam hati",
+        "Perbuatan tangan"
+      ],
+      "optionsEn": [
+        "Actions of the feet",
+        "Speaking with the mouth",
+        "Thoughts in the heart",
+        "Actions of the hand"
+      ]
+    },
+    {
+      "q": "🌞 看图，鸟儿为什么选有叶子遮掩的那一枝筑巢？",
+      "options": [
+        "避开猛烈的阳光",
+        "方便找到虫子",
+        "让巢更加漂亮",
+        "让人容易看见"
+      ],
+      "marks": 1,
+      "py": "kàn tú niǎo ér wèi shén me xuǎn yǒu yè zi zhē yǎn de nà yì zhī zhù cháo",
+      "optionsPy": [
+        "bì kāi měng liè de yáng guāng",
+        "fāng biàn zhǎo dào chóng zi",
+        "ràng cháo gèng jiā piào liàng",
+        "ràng rén róng yì kàn jiàn"
+      ],
+      "ms": "🌞 Lihat gambar. Mengapakah burung memilih dahan yang dilindungi daun untuk membina sarang?",
+      "en": "🌞 Look at the picture. Why did the bird choose the branch covered by leaves to build its nest?",
+      "optionsMs": [
+        "Mengelak cahaya matahari yang terik",
+        "Senang mencari serangga",
+        "Supaya sarang lebih cantik",
+        "Supaya mudah dilihat orang"
+      ],
+      "optionsEn": [
+        "To avoid the strong sunlight",
+        "To find insects easily",
+        "To make the nest prettier",
+        "So people can see it easily"
+      ],
+      "image": "img/bahasa-cina-tahun-3-unit-03/Q9.png"
+    },
+    {
+      "q": "《鸟儿筑巢》中，鸟儿为什么选九重葛筑巢？",
+      "options": [
+        "果子很好吃",
+        "枝干较坚实",
+        "树长得很高",
+        "花儿很美丽"
+      ],
+      "marks": 1,
+      "py": "niǎo ér zhù cháo zhōng niǎo ér wèi shén me xuǎn jiǔ chóng gé zhù cháo",
+      "optionsPy": [
+        "guǒ zi hěn hǎo chī",
+        "zhī gàn jiào jiān shí",
+        "shù zhǎng de hěn gāo",
+        "huā ér hěn měi lì"
+      ],
+      "ms": "Dalam 《鸟儿筑巢》, mengapakah burung memilih pokok bunga kertas untuk membina sarang?",
+      "en": "In 《鸟儿筑巢》, why did the bird choose the bougainvillea for its nest?",
+      "optionsMs": [
+        "Buahnya sedap",
+        "Dahannya lebih kukuh",
+        "Pokoknya sangat tinggi",
+        "Bunganya cantik"
+      ],
+      "optionsEn": [
+        "Its fruit is tasty",
+        "Its branches are sturdier",
+        "The tree is very tall",
+        "Its flowers are pretty"
+      ]
+    },
+    {
+      "q": "✏️ 莎莉看见美美的新铅笔盒很漂亮，心里很____。",
+      "options": [
+        "猛烈",
+        "精心",
+        "坚实",
+        "羡慕"
+      ],
+      "marks": 1,
+      "py": "shā lì kàn jiàn měi měi de xīn qiān bǐ hé hěn piào liàng xīn lǐ hěn",
+      "optionsPy": [
+        "měng liè",
+        "jīng xīn",
+        "jiān shí",
+        "xiàn mù"
+      ],
+      "ms": "✏️ Shali melihat kotak pensel baharu Meimei sangat cantik, hatinya berasa ____.",
+      "en": "✏️ Sally sees that Meimei's new pencil case is very pretty and feels ____.",
+      "optionsMs": [
+        "Terik/hebat",
+        "Teliti",
+        "Kukuh",
+        "Cemburu (ingin memiliki juga)"
+      ],
+      "optionsEn": [
+        "Fierce",
+        "Careful",
+        "Sturdy",
+        "Envious"
+      ]
+    },
+    {
+      "q": "🎂 妈妈____准备了一个生日蛋糕给我。",
+      "options": [
+        "猛烈",
+        "羡慕",
+        "坚实",
+        "精心"
+      ],
+      "marks": 1,
+      "py": "mā ma zhǔn bèi le yí gè shēng rì dàn gāo gěi wǒ",
+      "optionsPy": [
+        "měng liè",
+        "xiàn mù",
+        "jiān shí",
+        "jīng xīn"
+      ],
+      "ms": "🎂 Ibu ____ menyediakan sebiji kek hari jadi untuk saya.",
+      "en": "🎂 Mum ____ prepared a birthday cake for me.",
+      "optionsMs": [
+        "Terik/hebat",
+        "Cemburu",
+        "Kukuh",
+        "Dengan teliti dan penuh usaha"
+      ],
+      "optionsEn": [
+        "Fiercely",
+        "Enviously",
+        "Sturdily",
+        "Carefully (with great care)"
+      ]
+    },
+    {
+      "q": "🐣 看图，树下有一只还不会飞的小鸟。你想请教老师，哪个问题最合适？",
+      "options": [
+        "我该怎样帮助小鸟？",
+        "树上的叶子多不多？",
+        "小鸟的羽毛漂亮吗？",
+        "我能带小鸟回家玩吗？"
+      ],
+      "marks": 1,
+      "py": "kàn tú shù xià yǒu yì zhī hái bú huì fēi de xiǎo niǎo nǐ xiǎng qǐng jiào lǎo shī nǎ ge wèn tí zuì hé shì",
+      "optionsPy": [
+        "wǒ gāi zěn yàng bāng zhù xiǎo niǎo",
+        "shù shàng de yè zi duō bù duō",
+        "xiǎo niǎo de yǔ máo piào liàng ma",
+        "wǒ néng dài xiǎo niǎo huí jiā wán ma"
+      ],
+      "ms": "🐣 Lihat gambar. Ada seekor anak burung yang belum pandai terbang di bawah pokok. Kamu mahu bertanya kepada guru. Soalan manakah paling sesuai?",
+      "en": "🐣 Look at the picture. A baby bird that can't fly yet is under a tree. You want to ask your teacher. Which question is the most suitable?",
+      "optionsMs": [
+        "Bagaimanakah saya boleh membantu anak burung itu?",
+        "Adakah banyak daun di atas pokok?",
+        "Adakah bulu anak burung itu cantik?",
+        "Bolehkah saya bawa anak burung balik untuk bermain?"
+      ],
+      "optionsEn": [
+        "How should I help the baby bird?",
+        "Are there many leaves on the tree?",
+        "Are the bird's feathers pretty?",
+        "Can I take the bird home to play?"
+      ],
+      "image": "img/bahasa-cina-tahun-3-unit-03/Q13.png"
+    },
+    {
+      "q": "“鸟儿静悄悄地在我家的九重葛树筑起了鸟巢”中，“静悄悄”说明了什么？",
+      "options": [
+        "鸟儿筑巢没有声音",
+        "鸟儿很快就飞走",
+        "鸟巢筑得非常大",
+        "鸟儿筑巢很吵闹"
+      ],
+      "marks": 1,
+      "py": "niǎo ér jìng qiāo qiāo de zài wǒ jiā de jiǔ chóng gé shù zhù qǐ le niǎo cháo zhōng jìng qiāo qiāo shuō míng le shén me",
+      "optionsPy": [
+        "niǎo ér zhù cháo méi yǒu shēng yīn",
+        "niǎo ér hěn kuài jiù fēi zǒu",
+        "niǎo cháo zhù de fēi cháng dà",
+        "niǎo ér zhù cháo hěn chǎo nào"
+      ],
+      "ms": "Dalam ayat \"鸟儿静悄悄地……筑起了鸟巢\", perkataan \"静悄悄\" menunjukkan apa?",
+      "en": "In the sentence \"鸟儿静悄悄地……筑起了鸟巢\", what does \"静悄悄\" show?",
+      "optionsMs": [
+        "Burung membina sarang tanpa bunyi",
+        "Burung cepat terbang pergi",
+        "Sarang itu sangat besar",
+        "Burung membina sarang dengan bising"
+      ],
+      "optionsEn": [
+        "The bird built the nest without a sound",
+        "The bird flew away quickly",
+        "The nest was very big",
+        "The bird built it noisily"
+      ]
+    },
+    {
+      "q": "🌸 杜甫的《绝句》中，“迟日”指的是哪个季节？",
+      "options": [
+        "夏天",
+        "秋天",
+        "冬天",
+        "春天"
+      ],
+      "marks": 1,
+      "py": "dù fǔ de jué jù zhōng chí rì zhǐ de shì nǎ ge jì jié",
+      "optionsPy": [
+        "xià tiān",
+        "qiū tiān",
+        "dōng tiān",
+        "chūn tiān"
+      ],
+      "ms": "🌸 Dalam puisi 《绝句》 karya Du Fu, \"迟日\" merujuk kepada musim apa?",
+      "en": "🌸 In Du Fu's poem 《绝句》, which season does \"迟日\" refer to?",
+      "optionsMs": [
+        "Musim panas",
+        "Musim luruh",
+        "Musim sejuk",
+        "Musim bunga"
+      ],
+      "optionsEn": [
+        "Summer",
+        "Autumn",
+        "Winter",
+        "Spring"
+      ]
+    },
+    {
+      "q": "《鸟儿筑巢》告诉我们什么？",
+      "options": [
+        "鸟儿很喜欢吵闹",
+        "鸟巢可以随便拿",
+        "小动物也很有智慧",
+        "筑巢一定要用钉"
+      ],
+      "marks": 1,
+      "py": "niǎo ér zhù cháo gào su wǒ men shén me",
+      "optionsPy": [
+        "niǎo ér hěn xǐ huan chǎo nào",
+        "niǎo cháo kě yǐ suí biàn ná",
+        "xiǎo dòng wù yě hěn yǒu zhì huì",
+        "zhù cháo yí dìng yào yòng dīng"
+      ],
+      "ms": "Apakah yang ingin disampaikan oleh 《鸟儿筑巢》?",
+      "en": "What does 《鸟儿筑巢》 tell us?",
+      "optionsMs": [
+        "Burung suka membuat bising",
+        "Sarang burung boleh diambil sesuka hati",
+        "Haiwan kecil juga sangat bijak",
+        "Membina sarang mesti guna paku"
+      ],
+      "optionsEn": [
+        "Birds love making noise",
+        "We can take bird nests anytime",
+        "Small animals are clever too",
+        "Nests must be built with nails"
+      ]
+    },
+    {
+      "q": "👀 从哪里看出《鸟儿筑巢》的作者对鸟巢特有兴趣？",
+      "options": [
+        "每天抬头看鸟巢",
+        "每天给鸟巢拍照",
+        "把鸟巢拿回家",
+        "每天给鸟儿喂食"
+      ],
+      "marks": 1,
+      "py": "cóng nǎ lǐ kàn chū niǎo ér zhù cháo de zuò zhě duì niǎo cháo tè yǒu xìng qù",
+      "optionsPy": [
+        "měi tiān tái tóu kàn niǎo cháo",
+        "měi tiān gěi niǎo cháo pāi zhào",
+        "bǎ niǎo cháo ná huí jiā",
+        "měi tiān gěi niǎo ér wèi shí"
+      ],
+      "ms": "👀 Dari manakah kita tahu penulis 《鸟儿筑巢》 sangat berminat dengan sarang burung?",
+      "en": "👀 How do we know the writer of 《鸟儿筑巢》 is very interested in the nest?",
+      "optionsMs": [
+        "Setiap hari mendongak melihat sarang",
+        "Mengambil gambar sarang setiap hari",
+        "Membawa sarang pulang",
+        "Memberi burung makan setiap hari"
+      ],
+      "optionsEn": [
+        "Looks up at the nest every day",
+        "Photographs the nest every day",
+        "Takes the nest home",
+        "Feeds the bird every day"
+      ]
+    },
+    {
+      "q": "🌳 你在公园看见树上的鸟巢里有小鸟，你会怎样做？",
+      "options": [
+        "用石头扔鸟巢",
+        "静静地看不打扰",
+        "大声叫醒小鸟",
+        "把小鸟带回家"
+      ],
+      "marks": 1,
+      "py": "nǐ zài gōng yuán kàn jiàn shù shàng de niǎo cháo lǐ yǒu xiǎo niǎo nǐ huì zěn yàng zuò",
+      "optionsPy": [
+        "yòng shí tou rēng niǎo cháo",
+        "jìng jìng de kàn bù dǎ rǎo",
+        "dà shēng jiào xǐng xiǎo niǎo",
+        "bǎ xiǎo niǎo dài huí jiā"
+      ],
+      "ms": "🌳 Kamu nampak anak burung dalam sarang di atas pokok di taman. Apakah yang akan kamu lakukan?",
+      "en": "🌳 You see baby birds in a nest in a tree at the park. What will you do?",
+      "optionsMs": [
+        "Membaling batu ke sarang",
+        "Melihat dengan senyap tanpa mengganggu",
+        "Mengejutkan anak burung dengan kuat",
+        "Membawa anak burung pulang"
+      ],
+      "optionsEn": [
+        "Throw stones at the nest",
+        "Watch quietly without disturbing",
+        "Wake the birds up loudly",
+        "Take the baby birds home"
+      ]
+    },
+    {
+      "q": "🤔 鸟儿为什么要静悄悄地筑巢？",
+      "options": [
+        "想吓作者一跳",
+        "它在跟作者玩",
+        "因为它不会唱歌",
+        "不想被敌人发现"
+      ],
+      "marks": 1,
+      "py": "niǎo ér wèi shén me yào jìng qiāo qiāo de zhù cháo",
+      "optionsPy": [
+        "xiǎng xià zuò zhě yí tiào",
+        "tā zài gēn zuò zhě wán",
+        "yīn wèi tā bú huì chàng gē",
+        "bù xiǎng bèi dí rén fā xiàn"
+      ],
+      "ms": "🤔 Mengapakah burung membina sarang secara senyap-senyap?",
+      "en": "🤔 Why does the bird build its nest quietly?",
+      "optionsMs": [
+        "Mahu mengejutkan penulis",
+        "Ia sedang bermain dengan penulis",
+        "Kerana ia tidak pandai menyanyi",
+        "Tidak mahu ditemui oleh musuh"
+      ],
+      "optionsEn": [
+        "To surprise the writer",
+        "It is playing with the writer",
+        "Because it can't sing",
+        "It doesn't want enemies to find it"
+      ]
+    },
+    {
+      "q": "🐿️ 看图，松鼠在巢里垫羽毛和枯叶，是为了什么？",
+      "options": [
+        "让巢变得更重",
+        "当作食物来吃",
+        "让巢柔软又温暖",
+        "让巢更加漂亮"
+      ],
+      "marks": 1,
+      "py": "kàn tú sōng shǔ zài cháo lǐ diàn yǔ máo hé kū yè shì wèi le shén me",
+      "optionsPy": [
+        "ràng cháo biàn de gèng zhòng",
+        "dàng zuò shí wù lái chī",
+        "ràng cháo róu ruǎn yòu wēn nuǎn",
+        "ràng cháo gèng jiā piào liàng"
+      ],
+      "ms": "🐿️ Lihat gambar. Mengapakah tupai melapik sarangnya dengan bulu pelepah dan daun kering?",
+      "en": "🐿️ Look at the picture. Why does the squirrel line its nest with feathers and dry leaves?",
+      "optionsMs": [
+        "Supaya sarang lebih berat",
+        "Untuk dijadikan makanan",
+        "Supaya sarang lembut dan hangat",
+        "Supaya sarang lebih cantik"
+      ],
+      "optionsEn": [
+        "To make the nest heavier",
+        "To eat as food",
+        "To make the nest soft and warm",
+        "To make the nest prettier"
+      ],
+      "image": "img/bahasa-cina-tahun-3-unit-03/Q20.png"
+    }
+  ]
+}

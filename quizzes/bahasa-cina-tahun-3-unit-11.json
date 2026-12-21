@@ -1,0 +1,631 @@
+{
+  "id": "bahasa-cina-tahun-3-unit-11",
+  "title": "Bahasa Cina Tahun 3 (Unit 11)",
+  "createdAt": "2026-12-21T13:03:38.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "🎋 在《竹筒饭》中，爸爸在什么节日来临前载“我们”回乡？",
+      "options": [
+        "屠妖节",
+        "开斋节",
+        "中秋节",
+        "春节"
+      ],
+      "marks": 1,
+      "py": "zài zhú tǒng fàn zhōng bà ba zài shén me jié rì lái lín qián zài wǒ men huí xiāng",
+      "optionsPy": [
+        "tú yāo jié",
+        "kāi zhāi jié",
+        "zhōng qiū jié",
+        "chūn jié"
+      ],
+      "ms": "🎋 Dalam teks 'Lemang', sebelum perayaan apakah ayah membawa 'kami' pulang ke kampung?",
+      "en": "🎋 In 'Lemang', before which festival did Dad drive 'us' back to the hometown?",
+      "optionsMs": [
+        "Deepavali",
+        "Hari Raya Aidilfitri",
+        "Pesta Kuih Bulan",
+        "Tahun Baru Cina"
+      ],
+      "optionsEn": [
+        "Deepavali",
+        "Hari Raya Aidilfitri",
+        "Mid-Autumn Festival",
+        "Chinese New Year"
+      ]
+    },
+    {
+      "q": "🔥 根据《竹筒饭》，制作竹筒饭最好用什么来烧烤？",
+      "options": [
+        "微波炉",
+        "煤气",
+        "电炉",
+        "柴火"
+      ],
+      "marks": 1,
+      "py": "gēn jù zhú tǒng fàn zhì zuò zhú tǒng fàn zuì hǎo yòng shén me lái shāo kǎo",
+      "optionsPy": [
+        "wēi bō lú",
+        "méi qì",
+        "diàn lú",
+        "chái huǒ"
+      ],
+      "ms": "🔥 Berdasarkan teks 'Lemang', apakah yang paling sesuai digunakan untuk memanggang lemang?",
+      "en": "🔥 According to 'Lemang', what is best used to roast lemang?",
+      "optionsMs": [
+        "Ketuhar gelombang mikro",
+        "Gas",
+        "Dapur elektrik",
+        "Kayu api"
+      ],
+      "optionsEn": [
+        "Microwave",
+        "Gas",
+        "Electric stove",
+        "Firewood"
+      ]
+    },
+    {
+      "q": "🍃 看图，小贩为什么要在竹筒内围一圈香蕉叶？",
+      "options": [
+        "防止糯米饭粘住",
+        "让饭更快煮熟",
+        "让竹筒更好看",
+        "让饭变成绿色"
+      ],
+      "marks": 1,
+      "py": "kàn tú xiǎo fàn wèi shén me yào zài zhú tǒng nèi wéi yì quān xiāng jiāo yè",
+      "optionsPy": [
+        "fáng zhǐ nuò mǐ fàn zhān zhù",
+        "ràng fàn gèng kuài zhǔ shú",
+        "ràng zhú tǒng gèng hǎo kàn",
+        "ràng fàn biàn chéng lǜ sè"
+      ],
+      "ms": "🍃 Lihat gambar. Mengapakah peniaga melapik bahagian dalam buluh dengan daun pisang?",
+      "en": "🍃 Look at the picture. Why does the hawker line the inside of the bamboo with banana leaf?",
+      "optionsMs": [
+        "Supaya pulut tidak melekat",
+        "Supaya nasi cepat masak",
+        "Supaya buluh lebih cantik",
+        "Supaya nasi jadi hijau"
+      ],
+      "optionsEn": [
+        "So the rice does not stick",
+        "To cook the rice faster",
+        "To make the bamboo prettier",
+        "To make the rice green"
+      ],
+      "image": "img/bahasa-cina-tahun-3-unit-11/Q3.png"
+    },
+    {
+      "q": "根据《竹筒饭》，除了马来人，下面哪个民族也会制作竹筒饭？",
+      "options": [
+        "蒙古族",
+        "维吾尔族",
+        "卡达山族",
+        "因纽特族"
+      ],
+      "marks": 1,
+      "py": "gēn jù zhú tǒng fàn chú le mǎ lái rén xià miàn nǎ ge mín zú yě huì zhì zuò zhú tǒng fàn",
+      "optionsPy": [
+        "měng gǔ zú",
+        "wéi wú ěr zú",
+        "kǎ dá shān zú",
+        "yīn niǔ tè zú"
+      ],
+      "ms": "Berdasarkan teks 'Lemang', selain orang Melayu, kaum manakah juga membuat lemang?",
+      "en": "According to 'Lemang', besides the Malays, which of these groups also makes lemang?",
+      "optionsMs": [
+        "Kaum Mongol",
+        "Kaum Uighur",
+        "Kaum Kadazan",
+        "Kaum Inuit"
+      ],
+      "optionsEn": [
+        "The Mongols",
+        "The Uyghurs",
+        "The Kadazan",
+        "The Inuit"
+      ]
+    },
+    {
+      "q": "伊班族和卡达山族在什么时候会用竹筒饭招待宾客？",
+      "options": [
+        "端午和中秋",
+        "生日和新年",
+        "开学和考试",
+        "丰收节和婚宴"
+      ],
+      "marks": 1,
+      "py": "yī bān zú hé kǎ dá shān zú zài shén me shí hou huì yòng zhú tǒng fàn zhāo dài bīn kè",
+      "optionsPy": [
+        "duān wǔ hé zhōng qiū",
+        "shēng rì hé xīn nián",
+        "kāi xué hé kǎo shì",
+        "fēng shōu jié hé hūn yàn"
+      ],
+      "ms": "Bilakah kaum Iban dan Kadazan menjamu tetamu dengan lemang?",
+      "en": "When do the Iban and Kadazan serve lemang to their guests?",
+      "optionsMs": [
+        "Pesta Perahu Naga dan Kuih Bulan",
+        "Hari jadi dan tahun baru",
+        "Hari buka sekolah dan peperiksaan",
+        "Pesta menuai dan kenduri kahwin"
+      ],
+      "optionsEn": [
+        "Dragon Boat and Mid-Autumn festivals",
+        "Birthdays and New Year",
+        "School opening and exams",
+        "Harvest festival and wedding feasts"
+      ]
+    },
+    {
+      "q": "根据《竹筒饭》，竹筒饭烤熟后吃起来怎样？",
+      "options": [
+        "一定要配酱料",
+        "又苦又硬没味道",
+        "要加糖才好吃",
+        "不配酱料也很香"
+      ],
+      "marks": 1,
+      "py": "gēn jù zhú tǒng fàn zhú tǒng fàn kǎo shú hòu chī qǐ lái zěn yàng",
+      "optionsPy": [
+        "yí dìng yào pèi jiàng liào",
+        "yòu kǔ yòu yìng méi wèi dào",
+        "yào jiā táng cái hǎo chī",
+        "bú pèi jiàng liào yě hěn xiāng"
+      ],
+      "ms": "Berdasarkan teks 'Lemang', bagaimanakah rasa lemang selepas masak?",
+      "en": "According to 'Lemang', how does lemang taste after it is cooked?",
+      "optionsMs": [
+        "Mesti dimakan dengan kuah",
+        "Pahit, keras dan tawar",
+        "Perlu tambah gula baru sedap",
+        "Sedap walaupun tanpa kuah"
+      ],
+      "optionsEn": [
+        "Must be eaten with sauce",
+        "Bitter, hard and tasteless",
+        "Only tasty with sugar",
+        "Tasty even without sauce"
+      ]
+    },
+    {
+      "q": "🍙 在《九个小时》中，奶奶的粽子是从哪里捎来的？",
+      "options": [
+        "马六甲",
+        "槟城",
+        "怡保",
+        "诗巫"
+      ],
+      "marks": 1,
+      "py": "zài jiǔ gè xiǎo shí zhōng nǎi nai de zòng zi shì cóng nǎ lǐ shāo lái de",
+      "optionsPy": [
+        "mǎ liù jiǎ",
+        "bīn chéng",
+        "yí bǎo",
+        "shī wū"
+      ],
+      "ms": "🍙 Dalam teks 'Sembilan Jam', dari manakah bakcang nenek dikirim?",
+      "en": "🍙 In 'Nine Hours', where were Grandma's rice dumplings sent from?",
+      "optionsMs": [
+        "Melaka",
+        "Pulau Pinang",
+        "Ipoh",
+        "Sibu"
+      ],
+      "optionsEn": [
+        "Malacca",
+        "Penang",
+        "Ipoh",
+        "Sibu"
+      ]
+    },
+    {
+      "q": "在《九个小时》中，奶奶裹粽子时，糯米有没有先浸水？",
+      "options": [
+        "浸在椰奶里",
+        "浸一个晚上",
+        "没有浸水",
+        "浸九个小时"
+      ],
+      "marks": 1,
+      "py": "zài jiǔ gè xiǎo shí zhōng nǎi nai guǒ zòng zi shí nuò mǐ yǒu méi yǒu xiān jìn shuǐ",
+      "optionsPy": [
+        "jìn zài yē nǎi lǐ",
+        "jìn yí gè wǎn shàng",
+        "méi yǒu jìn shuǐ",
+        "jìn jiǔ gè xiǎo shí"
+      ],
+      "ms": "Dalam teks 'Sembilan Jam', adakah nenek merendam beras pulut dahulu semasa membalut bakcang?",
+      "en": "In 'Nine Hours', did Grandma soak the glutinous rice first when wrapping dumplings?",
+      "optionsMs": [
+        "Direndam dalam santan",
+        "Direndam semalaman",
+        "Tidak direndam",
+        "Direndam sembilan jam"
+      ],
+      "optionsEn": [
+        "Soaked in coconut milk",
+        "Soaked overnight",
+        "Not soaked",
+        "Soaked nine hours"
+      ]
+    },
+    {
+      "q": "🎋 看流程图，制作竹筒饭的第三步是什么？",
+      "options": [
+        "倒入糯米和椰奶",
+        "加入辣辣的咖喱",
+        "把竹子洗干净",
+        "放进冰箱冷冻"
+      ],
+      "marks": 1,
+      "py": "kàn liú chéng tú zhì zuò zhú tǒng fàn de dì sān bù shì shén me",
+      "optionsPy": [
+        "dào rù nuò mǐ hé yē nǎi",
+        "jiā rù là là de gā lí",
+        "bǎ zhú zi xǐ gān jìng",
+        "fàng jìn bīng xiāng lěng dòng"
+      ],
+      "ms": "🎋 Lihat carta alir. Apakah langkah ketiga membuat lemang?",
+      "en": "🎋 Look at the flow chart. What is the third step in making lemang?",
+      "optionsMs": [
+        "Masukkan pulut dan santan",
+        "Masukkan kari pedas",
+        "Basuh buluh",
+        "Bekukan dalam peti sejuk"
+      ],
+      "optionsEn": [
+        "Pour in glutinous rice and coconut milk",
+        "Add spicy curry",
+        "Wash the bamboo",
+        "Freeze it in the fridge"
+      ],
+      "image": "img/bahasa-cina-tahun-3-unit-11/Q9.png"
+    },
+    {
+      "q": "选出适当的关联词语：竹筒饭深受各族人民喜爱，______价钱合理。",
+      "options": [
+        "而且",
+        "但是",
+        "因为",
+        "如果"
+      ],
+      "marks": 1,
+      "py": "xuǎn chū shì dàng de guān lián cí yǔ zhú tǒng fàn shēn shòu gè zú rén mín xǐ ài jià qián hé lǐ",
+      "optionsPy": [
+        "ér qiě",
+        "dàn shì",
+        "yīn wèi",
+        "rú guǒ"
+      ],
+      "ms": "Pilih kata hubung yang sesuai: Lemang disukai semua kaum, ______ harganya berpatutan.",
+      "en": "Choose the suitable conjunction: Lemang is loved by all races, ______ its price is reasonable.",
+      "optionsMs": [
+        "malahan (而且)",
+        "tetapi (但是)",
+        "kerana (因为)",
+        "jika (如果)"
+      ],
+      "optionsEn": [
+        "and also (而且)",
+        "but",
+        "because",
+        "if"
+      ]
+    },
+    {
+      "q": "🍛 选出适当的词语：妈妈煮的咖喱面______，我的口水都流出来了。",
+      "options": [
+        "轻烟阵阵",
+        "浓香扑鼻",
+        "目不识丁",
+        "偷工减料"
+      ],
+      "marks": 1,
+      "py": "xuǎn chū shì dàng de cí yǔ mā ma zhǔ de gā lí miàn wǒ de kǒu shuǐ dōu liú chū lái le",
+      "optionsPy": [
+        "qīng yān zhèn zhèn",
+        "nóng xiāng pū bí",
+        "mù bù shí dīng",
+        "tōu gōng jiǎn liào"
+      ],
+      "ms": "🍛 Pilih perkataan yang sesuai: Mi kari yang dimasak ibu ______, air liur saya pun meleleh.",
+      "en": "🍛 Choose the suitable phrase: The curry noodles Mum cooked ______, and my mouth watered.",
+      "optionsMs": [
+        "Asap nipis berkepul-kepul",
+        "Harum semerbak menusuk hidung",
+        "Buta huruf",
+        "Membuat kerja sambil lewa"
+      ],
+      "optionsEn": [
+        "Wisps of smoke rising",
+        "Smell rich and fragrant",
+        "Illiterate",
+        "Cutting corners"
+      ]
+    },
+    {
+      "q": "“燃”和“煤”的部首都是“火”，它们的意思和什么有关？",
+      "options": [
+        "火",
+        "水",
+        "木",
+        "土"
+      ],
+      "marks": 1,
+      "py": "rán hé méi de bù shǒu dū shì huǒ tā men de yì si hé shén me yǒu guān",
+      "optionsPy": [
+        "huǒ",
+        "shuǐ",
+        "mù",
+        "tǔ"
+      ],
+      "ms": "Radikal '燃' (bakar) dan '煤' (arang batu) ialah '火'. Maksudnya berkaitan dengan apa?",
+      "en": "'燃' (burn) and '煤' (coal) both have the radical '火'. What are their meanings related to?",
+      "optionsMs": [
+        "Api",
+        "Air",
+        "Kayu",
+        "Tanah"
+      ],
+      "optionsEn": [
+        "Fire",
+        "Water",
+        "Wood",
+        "Earth"
+      ]
+    },
+    {
+      "q": "🧩 猜字谜：“长者戴草帽”，是哪一个字？",
+      "options": [
+        "煮",
+        "著",
+        "苦",
+        "者"
+      ],
+      "marks": 1,
+      "py": "cāi zì mí zhǎng zhě dài cǎo mào shì nǎ yí gè zì",
+      "optionsPy": [
+        "zhǔ",
+        "zhù",
+        "kǔ",
+        "zhě"
+      ],
+      "ms": "🧩 Teka aksara: 'Orang tua (者) memakai topi rumput (艹)'. Aksara yang manakah?",
+      "en": "🧩 Character riddle: 'An elder (者) wears a grass hat (艹)'. Which character is it?",
+      "optionsMs": [
+        "煮 (masak)",
+        "著 (terkenal)",
+        "苦 (pahit)",
+        "者 (orang)"
+      ],
+      "optionsEn": [
+        "煮 (cook)",
+        "著 (famous)",
+        "苦 (bitter)",
+        "者 (person)"
+      ]
+    },
+    {
+      "q": "在《九个小时》中，奶奶“目不识丁”，意思是奶奶怎样？",
+      "options": [
+        "眼睛看不见",
+        "不认识字",
+        "不爱说话",
+        "不会包粽子"
+      ],
+      "marks": 1,
+      "py": "zài jiǔ gè xiǎo shí zhōng nǎi nai mù bù shí dīng yì si shì nǎi nai zěn yàng",
+      "optionsPy": [
+        "yǎn jīng kàn bú jiàn",
+        "bú rèn shí zì",
+        "bú ài shuō huà",
+        "bú huì bāo zòng zi"
+      ],
+      "ms": "Dalam teks 'Sembilan Jam', nenek '目不识丁'. Apakah maksudnya?",
+      "en": "In 'Nine Hours', Grandma is '目不识丁'. What does it mean?",
+      "optionsMs": [
+        "Tidak dapat melihat",
+        "Tidak tahu membaca",
+        "Tidak suka bercakap",
+        "Tidak pandai membalut bakcang"
+      ],
+      "optionsEn": [
+        "Cannot see",
+        "Cannot read",
+        "Does not like to talk",
+        "Cannot wrap dumplings"
+      ]
+    },
+    {
+      "q": "“任何圆满的艺术，也都容不得偷工减料。”“偷工减料”是什么意思？",
+      "options": [
+        "做事细心又认真",
+        "偷别人的材料",
+        "工作减少一半",
+        "做事贪快不认真"
+      ],
+      "marks": 1,
+      "py": "rèn hé yuán mǎn de yì shù yě dōu róng bù de tōu gōng jiǎn liào tōu gōng jiǎn liào shì shén me yì si",
+      "optionsPy": [
+        "zuò shì xì xīn yòu rèn zhēn",
+        "tōu bié rén de cái liào",
+        "gōng zuò jiǎn shǎo yí bàn",
+        "zuò shì tān kuài bú rèn zhēn"
+      ],
+      "ms": "'Seni yang sempurna tidak boleh 偷工减料.' Apakah maksud '偷工减料'?",
+      "en": "'No perfect art allows 偷工减料.' What does '偷工减料' mean?",
+      "optionsMs": [
+        "Buat kerja dengan teliti",
+        "Mencuri bahan orang",
+        "Kerja dikurangkan separuh",
+        "Buat kerja ambil jalan pintas, tidak teliti"
+      ],
+      "optionsEn": [
+        "Working carefully",
+        "Stealing others' materials",
+        "Cutting the work by half",
+        "Cutting corners, being careless"
+      ]
+    },
+    {
+      "q": "从《九个小时》中奶奶裹粽子的事，我们学到什么？",
+      "options": [
+        "做事越快越好",
+        "粽子要买现成的",
+        "做事要用心坚持",
+        "老人不用做家务"
+      ],
+      "marks": 1,
+      "py": "cóng jiǔ gè xiǎo shí zhōng nǎi nai guǒ zòng zi de shì wǒ men xué dào shén me",
+      "optionsPy": [
+        "zuò shì yuè kuài yuè hǎo",
+        "zòng zi yào mǎi xiàn chéng de",
+        "zuò shì yào yòng xīn jiān chí",
+        "lǎo rén bú yòng zuò jiā wù"
+      ],
+      "ms": "Daripada kisah nenek membuat bakcang dalam 'Sembilan Jam', apakah yang kita pelajari?",
+      "en": "From Grandma making dumplings in 'Nine Hours', what do we learn?",
+      "optionsMs": [
+        "Lagi cepat lagi bagus",
+        "Beli bakcang siap",
+        "Buat kerja dengan tekun dan sabar",
+        "Orang tua tak perlu buat kerja rumah"
+      ],
+      "optionsEn": [
+        "The faster the better",
+        "Buy ready-made dumplings",
+        "Work with care and persistence",
+        "Old people need not do chores"
+      ]
+    },
+    {
+      "q": "为什么竹筒饭平时难见，大都在节日才大量制作？",
+      "options": [
+        "制作要花很多功夫",
+        "平时法律不准吃",
+        "平时大家不爱吃",
+        "竹子只在节日长"
+      ],
+      "marks": 1,
+      "py": "wèi shén me zhú tǒng fàn píng shí nán jiàn dà dū zài jié rì cái dà liàng zhì zuò",
+      "optionsPy": [
+        "zhì zuò yào huā hěn duō gōng fu",
+        "píng shí fǎ lǜ bù zhǔn chī",
+        "píng shí dà jiā bú ài chī",
+        "zhú zi zhǐ zài jié rì zhǎng"
+      ],
+      "ms": "Mengapakah lemang jarang dilihat pada hari biasa dan banyak dibuat hanya semasa perayaan?",
+      "en": "Why is lemang rarely seen on normal days and mostly made in large amounts during festivals?",
+      "optionsMs": [
+        "Membuatnya memerlukan banyak usaha",
+        "Undang-undang melarang",
+        "Orang tidak suka makan pada hari biasa",
+        "Buluh hanya tumbuh pada musim perayaan"
+      ],
+      "optionsEn": [
+        "It takes a lot of work to make",
+        "The law forbids it",
+        "People don't like it on normal days",
+        "Bamboo only grows at festival time"
+      ]
+    },
+    {
+      "q": "《九个小时》的作者接过粽子时，觉得“心也是沉甸甸的，满满的都是温暖的爱”。这说明作者怎样？",
+      "options": [
+        "粽子太重拿不动",
+        "不喜欢吃粽子",
+        "感受到奶奶的爱",
+        "心里很难过"
+      ],
+      "marks": 1,
+      "py": "jiǔ gè xiǎo shí de zuò zhě jiē guò zòng zi shí jué de xīn yě shì chén diàn diàn de mǎn mǎn de dōu shì wēn nuǎn de ài zhè shuō míng zuò zhě zěn yàng",
+      "optionsPy": [
+        "zòng zi tài zhòng ná bú dòng",
+        "bù xǐ huan chī zòng zi",
+        "gǎn shòu dào nǎi nai de ài",
+        "xīn lǐ hěn nán guò"
+      ],
+      "ms": "Dalam 'Sembilan Jam', apabila menerima bakcang, penulis rasa 'hatinya juga berat, penuh dengan kasih sayang yang hangat'. Apakah maksudnya?",
+      "en": "In 'Nine Hours', when receiving the dumplings, the writer felt 'my heart was heavy too, full of warm love'. What does this show?",
+      "optionsMs": [
+        "Bakcang terlalu berat",
+        "Penulis tidak suka bakcang",
+        "Penulis merasai kasih sayang nenek",
+        "Penulis sangat sedih"
+      ],
+      "optionsEn": [
+        "The dumplings were too heavy",
+        "The writer dislikes dumplings",
+        "The writer feels Grandma's love",
+        "The writer was very sad"
+      ]
+    },
+    {
+      "q": "🎁 阿里的奶奶每年都辛苦地为他包粽子。阿里可以怎么做？",
+      "options": [
+        "叫奶奶包更多",
+        "嫌粽子不好吃",
+        "吃完就跑去玩",
+        "谢谢奶奶并帮忙"
+      ],
+      "marks": 1,
+      "py": "ā lǐ de nǎi nai měi nián dōu xīn kǔ de wèi tā bāo zòng zi ā lǐ kě yǐ zěn me zuò",
+      "optionsPy": [
+        "jiào nǎi nai bāo gèng duō",
+        "xián zòng zi bù hǎo chī",
+        "chī wán jiù pǎo qù wán",
+        "xiè xiè nǎi nai bìng bāng máng"
+      ],
+      "ms": "🎁 Nenek Ali setiap tahun bersusah payah membuat bakcang untuknya. Apakah yang boleh Ali lakukan?",
+      "en": "🎁 Ali's grandma works hard every year to make dumplings for him. What can Ali do?",
+      "optionsMs": [
+        "Suruh nenek buat lebih banyak",
+        "Mengeluh bakcang tak sedap",
+        "Habis makan terus pergi main",
+        "Berterima kasih dan membantu nenek"
+      ],
+      "optionsEn": [
+        "Ask Grandma to make more",
+        "Complain that they taste bad",
+        "Run off to play after eating",
+        "Thank Grandma and help her"
+      ]
+    },
+    {
+      "q": "🎪 学校义卖会上，朋友的沙爹卖得不好，很伤心。你应该怎么说？",
+      "options": [
+        "谁叫你做得那么难吃",
+        "别灰心，下次会更好",
+        "那我去买别人的吧",
+        "我早就知道会失败"
+      ],
+      "marks": 1,
+      "py": "xué xiào yì mài huì shàng péng yǒu de shā diē mài de bù hǎo hěn shāng xīn nǐ yīng gāi zěn me shuō",
+      "optionsPy": [
+        "shuí jiào nǐ zuò de nà me nán chī",
+        "bié huī xīn xià cì huì gèng hǎo",
+        "nà wǒ qù mǎi bié rén de ba",
+        "wǒ zǎo jiù zhī dào huì shī bài"
+      ],
+      "ms": "🎪 Di jualan amal sekolah, sate kawan kamu kurang laku dan dia sedih. Apakah yang patut kamu katakan?",
+      "en": "🎪 At the school charity sale, your friend's satay is not selling well and they are sad. What should you say?",
+      "optionsMs": [
+        "Siapa suruh masak tak sedap",
+        "Jangan putus asa, lain kali lebih baik",
+        "Saya pergi beli di gerai lain",
+        "Saya dah tahu akan gagal"
+      ],
+      "optionsEn": [
+        "It's your fault it tastes bad",
+        "Don't give up, next time will be better",
+        "Then I'll buy from someone else",
+        "I knew you would fail"
+      ],
+      "image": "img/bahasa-cina-tahun-3-unit-11/Q20.png"
+    }
+  ]
+}

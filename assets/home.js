@@ -118,7 +118,7 @@
   /* ---------- Petak subjek ---------- */
   function renderSubjects() {
     const counts = new Map();
-    quizzes.filter(inLevel).forEach(q => { const s = itemSubject(q); counts.set(s.nama, (counts.get(s.nama) || 0) + 1); });
+    quizzes.filter(q => inLevel(q) && !q.folder).forEach(q => { const s = itemSubject(q); counts.set(s.nama, (counts.get(s.nama) || 0) + 1); });
     const list = subjectsForLevel();
     if (counts.get(LAIN.nama)) list.push(LAIN);
 
@@ -167,7 +167,7 @@
     shown.forEach(q => {
       const sub = itemSubject(q);
       const lv = itemLevel(q) || '';
-      const f = q.url ? { nama: 'Kad Imbas', susun: [0, '', 0] } : folderOf(q.title, q.id);
+      const f = q.url ? { nama: q.folder || 'Kad Imbas', susun: [0, '', 0] } : folderOf(q.title, q.id);
       const key = sub.nama + '|' + lv + '|' + f.nama;
       if (!groups.has(key)) groups.set(key, { sub, lv, f, items: [] });
       groups.get(key).items.push(q);
@@ -188,7 +188,7 @@
         .filter(Boolean).join(' · ');
       const sum = el('summary');
       sum.append(el('span', 'f-ico', '📁'), el('span', 'f-name', label),
-        el('span', 'f-count', g.items.length + ' kuiz' + (me && done ? ' · ✅ ' + done : '')));
+        el('span', 'f-count', g.items.length + (g.items[0].folder ? ' nota' : ' kuiz') + (me && done ? ' · ✅ ' + done : '')));
       det.append(sum);
       const inner = el('div', 'grid folder-items');
       g.items.sort(natural).forEach((q, i) => inner.append(card(q, me, i)));
@@ -214,7 +214,7 @@
         'Cubaan ' + r.attempt + ': ' + r.score + '/' + r.total + (fmtDate(r.at, true) ? ' · ' + fmtDate(r.at, true) : ''))));
       body.append(row);
     }
-    a.append(el('span', 'e', sub.emoji), body, el('span', 'go', '➜'));
+    a.append(el('span', 'e', q.emoji || sub.emoji), body, el('span', 'go', '➜'));
     return a;
   }
 
@@ -345,7 +345,7 @@
   $('searchClear').addEventListener('click', () => { $('search').value = ''; searchAllLevels = false; runSearch(); $('search').focus(); });
 
   function links() {
-    return (SITE.PAUTAN || []).map((p, i) => ({ id: 'pautan-' + i, title: p.tajuk, url: p.url, subjek: p.subjek, tahap: p.tahap, ket: p.ket }));
+    return (SITE.PAUTAN || []).map((p, i) => ({ id: 'pautan-' + i, title: p.tajuk, url: p.url, subjek: p.subjek, tahap: p.tahap, ket: p.ket, folder: p.folder, emoji: p.emoji }));
   }
 
   $('showAll').addEventListener('click', () => { subject = null; renderSubjects(); renderList(); });

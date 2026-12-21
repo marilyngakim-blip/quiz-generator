@@ -47,10 +47,31 @@ window.SITE = {
   // Aplikasi/latihan lain (bukan kuiz dari Google Sheet) yang dipaparkan sebagai kad kuiz.
   //  url   : halaman dalam repo ini (contoh folder aplikasi/) atau pautan https://…
   //  subjek: nama subjek di atas;  tahap: tahap yang dipaparkan
+  //  folder: (pilihan) 'Nota' untuk nota; jika tiada, masuk folder Kad Imbas
   PAUTAN: [
     { tajuk: '听写 Kad Imbas Tahun 5 (Ulang kaji)', url: 'aplikasi/tingxie-tahun5.html',
       subjek: 'Bahasa Cina', tahap: 'Tahun 6', ket: '200 perkataan · 20 sesi · Belajar, Kuiz, Tulis' },
     { tajuk: '听写 Kad Imbas Tahun 2 (Ulang kaji)', url: 'aplikasi/tingxie-tahun2.html',
-      subjek: 'Bahasa Cina', tahap: 'Tahun 3', ket: '240 perkataan · 24 sesi · Belajar, Kuiz, Tulis' }
+      subjek: 'Bahasa Cina', tahap: 'Tahun 3', ket: '240 perkataan · 24 sesi · Belajar, Kuiz, Tulis' },
+    { tajuk: 'Nota Bab 1: Kemahiran Saintifik 科学技能', url: 'nota.html?id=sains-tahun-3&bab=1',
+      subjek: 'Sains', tahap: 'Tahun 3', folder: 'Nota', emoji: '🔍', ket: 'Nota mudah · 中文 + pinyin + BM · 🔊' },
+    { tajuk: 'Nota Bab 2: Peraturan Bilik Sains 科学室规则', url: 'nota.html?id=sains-tahun-3&bab=2',
+      subjek: 'Sains', tahap: 'Tahun 3', folder: 'Nota', emoji: '🥼', ket: 'Nota mudah · 中文 + pinyin + BM · 🔊' },
+    { tajuk: 'Nota Bab 3: Manusia 人类', url: 'nota.html?id=sains-tahun-3&bab=3',
+      subjek: 'Sains', tahap: 'Tahun 3', folder: 'Nota', emoji: '🧒', ket: 'Nota mudah · 中文 + pinyin + BM · 🔊' },
+    { tajuk: 'Nota Bab 4: Haiwan 动物', url: 'nota.html?id=sains-tahun-3&bab=4',
+      subjek: 'Sains', tahap: 'Tahun 3', folder: 'Nota', emoji: '🦁', ket: 'Nota mudah · 中文 + pinyin + BM · 🔊' },
+    { tajuk: 'Nota Bab 5: Tumbuhan 植物', url: 'nota.html?id=sains-tahun-3&bab=5',
+      subjek: 'Sains', tahap: 'Tahun 3', folder: 'Nota', emoji: '🌱', ket: 'Nota mudah · 中文 + pinyin + BM · 🔊' },
+    { tajuk: 'Nota Bab 6: Pengukuran 测量', url: 'nota.html?id=sains-tahun-3&bab=6',
+      subjek: 'Sains', tahap: 'Tahun 3', folder: 'Nota', emoji: '📏', ket: 'Nota mudah · 中文 + pinyin + BM · 🔊' },
+    { tajuk: 'Nota Bab 7: Ketumpatan 密度', url: 'nota.html?id=sains-tahun-3&bab=7',
+      subjek: 'Sains', tahap: 'Tahun 3', folder: 'Nota', emoji: '🛟', ket: 'Nota mudah · 中文 + pinyin + BM · 🔊' },
+    { tajuk: 'Nota Bab 8: Asid dan Alkali 酸与碱', url: 'nota.html?id=sains-tahun-3&bab=8',
+      subjek: 'Sains', tahap: 'Tahun 3', folder: 'Nota', emoji: '🍋', ket: 'Nota mudah · 中文 + pinyin + BM · 🔊' },
+    { tajuk: 'Nota Bab 9: Sistem Suria 太阳系', url: 'nota.html?id=sains-tahun-3&bab=9',
+      subjek: 'Sains', tahap: 'Tahun 3', folder: 'Nota', emoji: '🪐', ket: 'Nota mudah · 中文 + pinyin + BM · 🔊' },
+    { tajuk: 'Nota Bab 10: Mesin 机械', url: 'nota.html?id=sains-tahun-3&bab=10',
+      subjek: 'Sains', tahap: 'Tahun 3', folder: 'Nota', emoji: '🏗️', ket: 'Nota mudah · 中文 + pinyin + BM · 🔊' }
   ]
 };

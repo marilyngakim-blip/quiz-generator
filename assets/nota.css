@@ -189,3 +189,16 @@ html { scroll-behavior: smooth; }
 .n-bm .n-langkah { font-weight: 600; }
 .n-kira .n-fig { margin: 8px 0; }
 @media (max-width: 480px) { .n-bz th, .n-bz td { padding: 7px 7px; } .n-bz .bm { font-size: .92rem; } .n-bz tbody th { width: 24%; } .n-bz.lebar th, .n-bz.lebar td { padding: 6px 4px; } .n-bz.lebar { table-layout: fixed; } .n-bz.lebar .bm { font-size: .765rem; } .n-bz.lebar tbody th { width: auto; } .n-bz.lebar thead th:first-child { width: 23.5%; } .n-bz.lebar th, .n-bz.lebar td { overflow-wrap: break-word; hyphens: auto; } .n-bz.lebar4 { min-width: 520px; } .n-kira .n-fig { margin: 8px -8px; } }
+
+/* ---------- Notasi matematik ---------- */
+.n-pec { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; line-height: 1.18; margin: 1px .18em; font-size: .94em; white-space: nowrap; }
+.n-pec > span:first-child { border-bottom: 2px solid currentColor; padding: 0 .22em 1px; }
+.n-pec > span:last-child { padding: 1px .22em 0; }
+.n-akar, .n-nw { white-space: nowrap; }
+.n-akar { letter-spacing: -.02em; }
+.n-akar > span { border-top: 2px solid currentColor; padding: 0 .12em; margin-left: -1px; }
+.n-vek { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; line-height: 1.12; margin: 0 .2em; padding: 0 .32em; border-left: 2px solid currentColor; border-right: 2px solid currentColor; border-radius: .55em; font-size: .92em; }
+.n-en .en .hl, .n-en .n-langkah .hl { color: var(--c); font-weight: 800; }
+.n-en .ms .hl { font-weight: 700; color: inherit; }
+.n-en .n-inti .hl { color: #fff; text-decoration: underline; text-decoration-color: rgba(255,255,255,.6); text-underline-offset: 3px; }
+.n-en .n-langkah li { padding: 2px 0; }

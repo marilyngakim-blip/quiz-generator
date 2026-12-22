@@ -17,19 +17,74 @@
   // Pinyin di atas setiap hanzi (sama seperti laman kuiz).
   // Nota dwibahasa Inggeris–BM (d.en) guna teks biasa.
   // **teks** = fakta penting (diserlahkan).
-  function tebal(t) {
-    const s = el('span', 'bm');
-    String(t).split(/\*\*(.+?)\*\*/).forEach((x, i) => { if (x) s.append(i % 2 ? el('b', 'hl', x) : x); });
-    return s;
+  // Notasi matematik: «a/b» pecahan bertingkat, √«x» punca kuasa dua, ⟨a;b⟩ vektor lajur.
+  function mat(p, t) {
+    t = String(t).replace(/([»⟩])\*\*([.,;:?!]+)/g, '$1$2**');
+    let buf = '', cur = p;
+    const flush = () => { if (buf) { cur.append(buf); buf = ''; } };
+    // Pecahan, punca dan vektor melekat pada tanda sebelum dan selepasnya.
+    const lekat = (nod, i) => {
+      const panjang = nod.textContent.length > 20; // terlalu panjang: biar baris pecah seperti biasa
+      const m = !panjang && /(?:(?:(?<![^\s(])[^\s(]{1,6}\s)?[=≈+−×÷<>]\s?|\()$/.exec(buf);
+      if (m) buf = buf.slice(0, m.index);
+      flush();
+      const z = !panjang && /^[.,;:?!)]+/.exec(t.slice(i + 1));
+      cur.append(m || z ? el('span', 'n-nw', m ? m[0] : '', nod, z ? z[0] : '') : nod);
+      return z ? i + z[0].length : i;
+    };
+    for (let i = 0; i < t.length; i++) {
+      const ch = t[i];
+      if (ch === '*' && t[i + 1] === '*') {
+        flush();
+        if (cur !== p) cur = p; else { cur = el('b', 'hl'); p.append(cur); }
+        i++;
+      } else if (ch === '(' && /^\([^()*]{0,9}«[^()«»]{1,16}»[^()«»*]{0,9}\)/.test(t.slice(i))) {
+        flush();
+        const j = t.indexOf(')', i);
+        cur.append(el('span', 'n-nw', '(', mat(el('span'), t.slice(i + 1, j)), ')'));
+        i = j;
+      } else if (ch === '«' || (ch === '√' && t[i + 1] === '«')) {
+        const akar = ch === '√';
+        let j = akar ? i + 1 : i, d = 0, garis = -1;
+        const a = j + 1;
+        for (; j < t.length; j++) {
+          if (t[j] === '«') d++;
+          else if (t[j] === '»' && --d === 0) break;
+          else if (t[j] === '/' && d === 1 && garis < 0) garis = j;
+        }
+        i = lekat(akar ? el('span', 'n-akar', '√', mat(el('span'), t.slice(a, j))) : el('span', 'n-pec', mat(el('span'), t.slice(a, garis)), mat(el('span'), t.slice(garis + 1, j))), j);
+      } else if (ch === '⟨') {
+        const j = t.indexOf('⟩', i);
+        i = lekat(el('span', 'n-vek', ...t.slice(i + 1, j).split(';').map(x => el('span', null, x))), j);
+      } else buf += ch;
+    }
+    flush();
+    return p;
   }
+  const tebal = t => mat(el('span', 'bm'), t);
   function utama(d) {
     if (BM) return tebal(d.ms);
     if (d.en == null) return zh(d);
-    const s = el('span', 'en', d.en);
+    const s = mat(el('span', 'en'), d.en);
     s.lang = 'en';
     return s;
   }
-  const teks = d => (BM ? String(d.ms).replace(/\*\*/g, '') : d.en == null ? d.zh : d.en);
+  const teks = d => (BM || d.en != null ? String(BM ? d.ms : d.en).replace(/\*\*/g, '') : d.zh);
+  // Bacaan English untuk matematik.
+  function cakap(t) {
+    let s = ' ' + t.replace(/\u2060/g, '').replace(/\u00a0/g, ' ').replace(/(\d) (?=\d{3}(?!\d))/g, '$1') + ' ', q;
+    s = s.replace(/⟨([^;⟩]+);([^⟩]+)⟩/g, ' the vector $1, $2 ').replace(/((?:vector|translation)(?: is)?)\s+the vector /gi, '$1 ').replace(/\(\+\)/g, ', plus,').replace(/\(−\)/g, ', minus,').replace(/′/g, ' prime ');
+    do { q = s; s = s.replace(/√«([^«»]+)»/g, ' the square root of $1 ').replace(/«([^«»\/]+)\/([^«»]+)»/g, ' $1 over $2 '); } while (q !== s);
+    return s.replace(/(\d) ([cm]?m)²/g, (m, a, u) => a + ' square ' + { m: 'metres', cm: 'centimetres', mm: 'millimetres' }[u])
+      .replace(/(\d) ([cm]?m)³/g, (m, a, u) => a + ' cubic ' + { m: 'metres', cm: 'centimetres', mm: 'millimetres' }[u])
+      .replace(/m\/s²/g, 'metres per second squared').replace(/km\/h\b/g, 'kilometres per hour').replace(/km\/min\b/g, 'kilometres per minute').replace(/\bm\/s\b/g, 'metres per second').replace(/\bm\/min\b/g, 'metres per minute')
+      .replace(/(\d) km\b/g, '$1 kilometres').replace(/(\d) cm\b/g, '$1 centimetres').replace(/(\d) mm\b/g, '$1 millimetres').replace(/(\d) m\b/g, '$1 metres')
+      .replace(/²/g, ' squared').replace(/³/g, ' cubed').replace(/√/g, ' the square root of ').replace(/½/g, ' a half ').replace(/¼/g, ' a quarter ')
+      .replace(/ − (?=\S)/g, ' minus ').replace(/−(?=[.,;)\s]|$)/g, ' minus ').replace(/−/g, ' negative ').replace(/×/g, ' times ').replace(/÷/g, ' divided by ').replace(/=/g, ' equals ').replace(/≠/g, ' is not equal to ').replace(/ \+ /g, ' plus ').replace(/(\d) : (\d)/g, '$1 to $2')
+      .replace(/°C/g, ' degrees Celsius').replace(/°/g, ' degrees').replace(/π/g, ' pi ').replace(/θ/g, ' theta ').replace(/∠/g, ' angle ').replace(/△/g, ' triangle ').replace(/→/g, ' becomes ')
+      .replace(/₁/g, ' 1').replace(/₂/g, ' 2').replace(/₃/g, ' 3').replace(/ₙ/g, ' n').replace(/([A-Z])'(?![a-z])/g, '$1 dash')
+      .replace(/RM(\d[\d.]*)/g, '$1 ringgit').replace(/[\u{1F000}-\u{1FAFF}\u2600-\u27BF\uFE0F]/gu, '').replace(/\s+/g, ' ').trim();
+  }
   function zh(d) {
     const s = el('span', 'zh');
     s.lang = 'zh-CN';
@@ -56,7 +111,7 @@
     return i;
   }
   function scene(svg) { const f = el('div', 'n-scene'); f.innerHTML = svg; return f; }
-  const pair = d => el('div', null, utama(d), ...(!BM && d.ms && d.ms !== d.en ? [el('div', 'ms', d.ms)] : []));
+  const pair = d => el('div', null, utama(d), ...(!BM && d.ms && d.ms !== d.en ? [mat(el('div', 'ms'), d.ms)] : []));
 
   // Bacaan BM: ribuan, wang, suhu, arah, unit, tahun Masihi, julat, anak panah dan emoji.
   function bacaan(t) {
@@ -75,7 +130,7 @@
     speechSynthesis.cancel();
     document.querySelectorAll('.on').forEach(b => b.classList.remove('on'));
     const en = d.en != null;
-    const u = new SpeechSynthesisUtterance(BM ? bacaan(teks(d)) : teks(d));
+    const u = new SpeechSynthesisUtterance(BM ? bacaan(teks(d)) : en ? cakap(teks(d)) : teks(d));
     const vs = speechSynthesis.getVoices();
     const v = BM ? (vs.find(x => /^ms/i.test(x.lang)) || vs.find(x => /^id/i.test(x.lang))) : vs.find(x => (en ? /^en[-_]GB/i : /^(zh|cmn)[-_](CN|Hans)/i).test(x.lang));
     u.lang = BM ? (v ? v.lang : 'ms-MY') : en ? 'en-GB' : 'zh-CN';
@@ -95,7 +150,7 @@
     return b;
   }
   const line = d => el('div', 'n-row plain', pair(d), say(d));
-  const heading = d => el('h2', null, utama(d), BM ? null : el('div', 'ms', d.ms));
+  const heading = d => el('h2', null, utama(d), BM ? null : mat(el('div', 'ms'), d.ms));
 
   function toggle(label, cls, key) {
     const b = el('button', 'chip-btn');
@@ -185,10 +240,10 @@
       if (s.banding) s.banding.forEach(x => c.append(banding(x)));
       if (s.masa) c.append(el('div', 'n-masa2', el('h3', 'n-kt', pic('spiral-calendar'), s.masaT || 'Garis masa'), garis(s.masa)));
       if (s.kira) s.kira.forEach((k, j) => {
-        const box = el('div', 'n-kira', el('b', 'n-kh', pic('abacus'), el('span', null, BM ? el('span', 'en', 'Jom kira ' + (j + 1) + ': ' + k.t.ms) : en ? el('span', 'en', 'Let’s calculate ' + (j + 1) + ': ' + k.t.en) : el('span', 'en', zh({ zh: '算一算：', py: 'suàn yi suàn' }), zh(k.t)), BM ? null : el('span', 'ms', 'Jom kira' + (k.t.ms ? ': ' + k.t.ms : ' ' + (j + 1))))), line(k.q), k.r ? rajah(k.r) : null,
-          el('div', 'n-rumus', ...k.f.map(x => el('div', null, x))));
+        const box = el('div', 'n-kira', el('b', 'n-kh', pic('abacus'), el('span', null, BM ? el('span', 'en', 'Jom kira ' + (j + 1) + ': ' + k.t.ms) : en ? mat(el('span', 'en'), 'Let’s calculate ' + (j + 1) + ': ' + k.t.en) : el('span', 'en', zh({ zh: '算一算：', py: 'suàn yi suàn' }), zh(k.t)), BM ? null : mat(el('span', 'ms'), 'Jom kira' + (k.t.ms ? ': ' + k.t.ms : ' ' + (j + 1))))), line(k.q), k.r ? rajah(k.r) : null,
+          el('div', 'n-rumus', ...k.f.map(x => mat(el('div'), x))));
         const ol = el('ol', 'n-langkah');
-        k.l.forEach(x => ol.append(el('li', null, x)));
+        k.l.forEach(x => ol.append(mat(el('li'), x)));
         box.append(ol, el('div', 'n-jawab', line(k.a)));
         c.append(box);
       });
@@ -197,9 +252,9 @@
         if (s.latihR) box.append(rajah(s.latihR));
         s.latih.forEach((t, j) => {
           const ol = el('ol', 'n-langkah');
-          t.l.forEach(x => ol.append(el('li', null, x)));
+          t.l.forEach(x => ol.append(mat(el('li'), x)));
           box.append(el('div', 'n-uji', el('div', 'n-qno', String(j + 1) + '.'), line(t.q),
-            el('details', null, el('summary', null, BM ? 'Tekan untuk lihat jalan kira' : en ? 'Tap for the working · Lihat jalan kira' : '看算法 · Lihat jalan kira'), ol, el('div', 'n-jawab', el('span', 'en', '✅ ' + t.a)))));
+            el('details', null, el('summary', null, BM ? 'Tekan untuk lihat jalan kira' : en ? 'Tap for the working · Lihat jalan kira' : '看算法 · Lihat jalan kira'), ol, el('div', 'n-jawab', mat(el('span', 'en'), '✅ ' + t.a)))));
         });
         c.append(box);
       }
@@ -214,7 +269,7 @@
 
     const grid = el('div', 'n-kata');
     b.kata.forEach(k => {
-      const t = el(canSay ? 'button' : 'div', null, scene(k.g), utama(k), el('div', 'ms', BM ? k.m : k.ms));
+      const t = el(canSay ? 'button' : 'div', null, scene(k.g), utama(k), mat(el('div', 'ms'), BM ? k.m : k.ms));
       if (canSay) { t.type = 'button'; t.addEventListener('click', () => speak(BM ? { ms: k.ms + '. ' + k.m } : k, t)); }
       grid.append(t);
     });
@@ -248,7 +303,7 @@
 
   decorateHero();
   if (canSay) speechSynthesis.getVoices();
-  fetch('nota/' + id + '.json?v=20261222m').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
+  fetch('nota/' + id + '.json?v=20261222p').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
     if (e) console.error(e);
     document.getElementById('title').textContent = 'Nota tidak dijumpai';
     app.append(el('div', 'empty', 'Nota tidak dapat dimuatkan. Cuba muat semula.'));

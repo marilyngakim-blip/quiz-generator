@@ -44,10 +44,18 @@
     .opts b { min-width: 1.4em; }
     /* Turutan saiz: hanzi > pinyin > BM / BI */
     .zh { font-size: 1.5em; line-height: 1.35; }
+    .zh .ikat { white-space: nowrap; }
     .zh .lat { font-size: .56em; }
     .zh .rb { display: inline-flex; flex-direction: column; align-items: center; vertical-align: bottom; margin: 0 .14em 2px; line-height: 1.2; }
     .zh .py { font-size: .64em; white-space: nowrap; line-height: 1.3; }
     .tr { display: block; font-size: .8em; color: #333; }
+    .petikan { border: 1.5px solid #000; border-radius: 8px; padding: 10px 12px; margin: 0 0 12px; }
+    .pt-tajuk { font-weight: 700; text-align: center; margin: 4px 0 8px; }
+    .pt-rangka { border-bottom: 1px dashed #999; margin-bottom: 10px; }
+    .pt-baris { display: grid; grid-template-columns: 7.5em 1fr; gap: 10px; margin-bottom: 4px; break-inside: avoid; }
+    .pt-label { font-weight: 700; }
+    .pt-p { margin-bottom: 12px; }
+    .pt-s { margin-bottom: 5px; break-inside: avoid; }
     .sheet { break-before: page; page-break-before: always; }
     .sheet h2 { font-size: 14pt; margin: 0 0 4px; }
     .grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-flow: column; gap: 9px 18px; margin-top: 14px; }
@@ -76,6 +84,6 @@
     <label><input type="checkbox" id="withSheet" checked> Sertakan kertas jawapan</label>
   </div>
   <main class="paper" id="paper"><p class="err">Memuatkan soalan…</p></main>
-  <script src="assets/print.js?v=20261222h"></script>
+  <script src="assets/print.js?v=20261222k"></script>
 </body>
 </html>

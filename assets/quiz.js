@@ -38,6 +38,11 @@
       if (HAN.test(ch) && k < toks.length) {
         if (buf) { addText(span, buf); buf = ''; }
         span.append(el('span', { class: 'rb' }, el('span', { class: 'py', text: toks[k++] }), el('span', { class: 'hz', text: ch })));
+      } else if (/[，。？！：；、”’）》]/.test(ch) && !buf && span.lastChild && /^(rb|ikat)$/.test(span.lastChild.className)) {
+        // Tanda baca melekat pada hanzi sebelumnya supaya tidak jatuh di awal baris.
+        let w = span.lastChild;
+        if (w.className === 'rb') { w = el('span', { class: 'ikat' }); w.append(span.lastChild); span.append(w); }
+        w.append(ch);
       } else buf += ch;
     }
     if (buf) addText(span, buf);
@@ -70,9 +75,53 @@
   const wordLink = document.getElementById('wordLink');
   if (wordLink) { wordLink.href = 'carikata.html?quiz=' + encodeURIComponent(quizId); wordLink.classList.remove('hidden'); }
 
-  fetch('quizzes/' + quizId + '.json', { cache: 'no-store' })
-    .then(r => { if (!r.ok) throw new Error(); return r.json(); })
-    .then(render)
+  /* Petikan pemahaman sebagai teks (quizzes/petikan/<id>.json), menggantikan gambar yang sama.
+     Fail berasingan supaya tidak hilang apabila kuiz diterbitkan semula. */
+  let petikan = null;
+  const adaPetikan = /^bahasa-cina-.*pemahaman/.test(quizId)
+    ? fetch('quizzes/petikan/' + quizId + '.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null)
+    : Promise.resolve(null);
+
+  function simpan(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function ingat(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function togolPetikan(teks, kelas) {
+    const b = el('button', { type: 'button', class: 'pt-tog', 'data-k': kelas, text: teks });
+    b.setAttribute('aria-pressed', !document.body.classList.contains(kelas));
+    b.addEventListener('click', () => {
+      const off = document.body.classList.toggle(kelas);
+      simpan('petikan.' + kelas, off ? '1' : '');
+      document.querySelectorAll('.pt-tog[data-k="' + kelas + '"]').forEach(x => x.setAttribute('aria-pressed', !off));
+    });
+    return b;
+  }
+  function kotakPetikan(p, i) {
+    const pair = (d, cls) => el('div', { class: cls || 'pt-s' }, d.py ? zh(d.zh, d.py) : el('span', { class: 'zh', text: d.zh }), d.ms ? el('div', { class: 'pt-ms', text: d.ms }) : null);
+    const isi = el('div', { class: 'pt-isi' }, el('div', { class: 'pt-togs' }, togolPetikan('Pinyin', 'pt-no-py'), togolPetikan('BM', 'pt-no-ms')));
+    if (p.tajuk) isi.append(pair(p.tajuk, 'pt-tajuk'));
+    (p.dialog || []).forEach(d => isi.append(pair(d, 'pt-dialog')));
+    if (p.rangka) {
+      const r = el('div', { class: 'pt-rangka' });
+      if (p.rangka.tajuk) r.append(pair(p.rangka.tajuk, 'pt-tajuk kecil'));
+      p.rangka.baris.forEach(b => r.append(el('div', { class: 'pt-baris' }, pair(b.label, 'pt-label'), el('div', {}, ...b.isi.map(d => pair(d))))));
+      isi.append(r);
+    }
+    if (p.sub) isi.append(pair(p.sub, 'pt-tajuk kecil'));
+    (p.perenggan || []).forEach((ayat, n) => isi.append(el('div', { class: 'pt-p' }, p.nombor ? el('span', { class: 'pt-no', text: '[' + (n + 1) + ']' }) : null, ...ayat.map(d => pair(d)))));
+    const box = el('details', { class: 'q-petikan' }, el('summary', { text: p.perenggan.length ? '📖 Petikan' : '📖 Rangka karangan' }), isi);
+    const tutup = el('button', { type: 'button', class: 'pt-tutup', text: '▲ Tutup petikan dan jawab soalan' });
+    tutup.addEventListener('click', () => { box.open = false; box.closest('.q-card').scrollIntoView({ block: 'start' }); });
+    isi.append(tutup);
+    box.open = i === 0 || !p.perenggan.length || matchMedia('(min-width: 1100px)').matches;
+    return box;
+  }
+
+  Promise.all([fetch('quizzes/' + quizId + '.json', { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error(); return r.json(); }), adaPetikan])
+    .then(([quiz, p]) => {
+      petikan = p;
+      if (p) ['pt-no-py', 'pt-no-ms'].forEach(k => { if (ingat('petikan.' + k)) document.body.classList.add(k); });
+      render(quiz);
+    })
     .catch(() => showError('Kuiz tidak dijumpai.'));
 
   function render(quiz) {
@@ -100,7 +149,8 @@
     quiz.questions.forEach((q, i) => {
       const card = el('div', { class: 'card q-card', id: 'q' + (i + 1) });
       card.append(el('div', { class: 'q-no', text: 'Soalan ' + (i + 1) }), el('div', { class: 'q-text' + (q.py ? ' has-py' : '') }, zh(q.q, q.py)), trLines(q.ms, q.en));
-      if (q.image) card.append(el('img', { class: 'q-img', src: 'quizzes/' + q.image, alt: 'Rajah soalan ' + (i + 1) }));
+      if (q.image && petikan && q.image === petikan.gambar) card.append(kotakPetikan(petikan, i));
+      else if (q.image) card.append(el('img', { class: 'q-img', src: 'quizzes/' + q.image, alt: 'Rajah soalan ' + (i + 1) }));
       q.options.forEach((opt, j) => {
         const input = el('input', { type: 'radio', name: 'q' + i, value: LETTERS[j] });
         const oPy = (q.optionsPy || [])[j];

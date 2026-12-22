@@ -34,6 +34,11 @@
         const r = el('span', 'rb');
         r.append(el('span', 'py', toks[k++]), el('span', 'hz', ch));
         n.append(r);
+      } else if (/[，。？！：；、”’）》]/.test(ch) && !buf && n.lastChild && /^(rb|ikat)$/.test(n.lastChild.className)) {
+        // Tanda baca melekat pada hanzi sebelumnya supaya tidak jatuh di awal baris.
+        let w = n.lastChild;
+        if (w.className === 'rb') { w = el('span', 'ikat'); w.append(n.lastChild); n.append(w); }
+        w.append(ch);
       } else buf += ch;
     }
     if (buf) addText(n, buf);
@@ -51,9 +56,30 @@
   }
   document.getElementById('back').href = 'quiz.html?id=' + encodeURIComponent(quizId);
 
-  fetch('quizzes/' + quizId + '.json', { cache: 'no-store' })
-    .then(r => { if (!r.ok) throw new Error(); return r.json(); })
-    .then(render)
+  // Petikan pemahaman sebagai teks: dicetak sekali sahaja sebelum soalan.
+  let petikan = null;
+  const adaPetikan = /^bahasa-cina-.*pemahaman/.test(quizId)
+    ? fetch('quizzes/petikan/' + quizId + '.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null)
+    : Promise.resolve(null);
+  function kotakPetikan(p) {
+    const pair = (d, cls) => { const n = el('div', cls || 'pt-s'); n.append(zh(null, d.zh, d.py)); if (d.ms) n.append(el('div', 'tr', d.ms)); return n; };
+    const box = el('section', 'petikan');
+    if (p.tajuk) box.append(pair(p.tajuk, 'pt-tajuk'));
+    (p.dialog || []).forEach(d => box.append(pair(d)));
+    if (p.rangka) {
+      const r = el('div', 'pt-rangka');
+      if (p.rangka.tajuk) r.append(pair(p.rangka.tajuk, 'pt-tajuk'));
+      p.rangka.baris.forEach(b => { const w = el('div', 'pt-baris'), c = el('div'); b.isi.forEach(d => c.append(pair(d))); w.append(pair(b.label, 'pt-label'), c); r.append(w); });
+      box.append(r);
+    }
+    if (p.sub) box.append(pair(p.sub, 'pt-tajuk'));
+    p.perenggan.forEach((ayat, n) => { const w = el('div', 'pt-p'); if (p.nombor) w.append(el('b', null, '[' + (n + 1) + ']')); ayat.forEach(d => w.append(pair(d))); box.append(w); });
+    return box;
+  }
+
+  Promise.all([fetch('quizzes/' + quizId + '.json', { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error(); return r.json(); }), adaPetikan])
+    .then(([quiz, p]) => { petikan = p; render(quiz); })
     .catch(() => { paper.innerHTML = '<p class="err">Kuiz tidak dijumpai.</p>'; });
 
   function infoRow(a, b) {
@@ -77,6 +103,8 @@
       el('p', 'arahan', 'Arahan: Jawab semua soalan. Bulatkan jawapan yang betul, atau hitamkan bulatan di Kertas Jawapan.'));
     paper.append(head);
 
+    if (petikan && petikan.perenggan.length) paper.append(kotakPetikan(petikan));
+
     // Soalan
     const list = el('ol', 'qs');
     qs.forEach((q, i) => {
@@ -88,7 +116,9 @@
       body.lastChild.append(qText);
       if (q.ms) body.append(el('div', 'tr', 'BM: ' + q.ms));
       if (q.en) body.append(el('div', 'tr', 'BI: ' + q.en));
-      if (q.image) {
+      if (q.image && petikan && q.image === petikan.gambar) {
+        if (!petikan.perenggan.length) body.append(kotakPetikan(petikan));
+      } else if (q.image) {
         const img = el('img');
         img.src = 'quizzes/' + q.image;
         img.alt = 'Rajah soalan ' + (i + 1);

@@ -1,0 +1,119 @@
+{
+ "gambar": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
+ "dialog": [
+  {
+   "zh": "佑旭：“这游戏真好玩！好刺激啊！晚一点睡也无妨啦。”",
+   "py": "yòu xù zhè yóu xì zhēn hǎo wán hǎo cì jī a wǎn yì diǎn shuì yě wú fáng la",
+   "ms": "You Xu: \"Permainan ini sungguh seronok! Mendebarkan! Tidur lewat sedikit pun tidak mengapa.\""
+  }
+ ],
+ "rangka": {
+  "tajuk": {
+   "zh": "拟定提纲",
+   "py": "nǐ dìng tí gāng",
+   "ms": "Rangka karangan"
+  },
+  "baris": [
+   {
+    "label": {
+     "zh": "开头",
+     "py": "kāi tóu",
+     "ms": "Permulaan"
+    },
+    "isi": [
+     {
+      "zh": "说明佑旭的问题。",
+      "py": "shuō míng yòu xù de wèn tí",
+      "ms": "Menerangkan masalah You Xu."
+     }
+    ]
+   },
+   {
+    "label": {
+     "zh": "内容",
+     "py": "nèi róng",
+     "ms": "Isi"
+    },
+    "isi": [
+     {
+      "zh": "说明有关问题所带来的影响。",
+      "py": "shuō míng yǒu guān wèn tí suǒ dài lái de yǐng xiǎng",
+      "ms": "Menerangkan kesan yang dibawa oleh masalah itu."
+     }
+    ]
+   },
+   {
+    "label": {
+     "zh": "结尾",
+     "py": "jié wěi",
+     "ms": "Penutup"
+    },
+    "isi": [
+     {
+      "zh": "说明有关问题的危害。",
+      "py": "shuō míng yǒu guān wèn tí de wēi hài",
+      "ms": "Menerangkan bahaya masalah itu."
+     }
+    ]
+   }
+  ]
+ },
+ "sub": {
+  "zh": "构思佳作",
+  "py": "gòu sī jiā zuò",
+  "ms": "Karangan contoh"
+ },
+ "nombor": true,
+ "perenggan": [
+  [
+   {
+    "zh": "佑旭是非常痴迷于手机游戏的孩子。",
+    "py": "yòu xù shì fēi cháng chī mí yú shǒu jī yóu xì de hái zi",
+    "ms": "You Xu ialah anak yang sangat ketagih permainan telefon."
+   },
+   {
+    "zh": "虽然已经夜深了，可他仍然废寝忘食地盯着屏幕玩游戏。",
+    "py": "suī rán yǐ jīng yè shēn le kě tā réng rán fèi qǐn wàng shí de dīng zhe píng mù wán yóu xì",
+    "ms": "Walaupun sudah larut malam, dia masih merenung skrin dan bermain sehingga lupa makan dan tidur."
+   }
+  ],
+  [
+   {
+    "zh": "当母亲问他是否已经完成功课，并提醒他早一点休息时，他没有如实回答，而只顾着玩游戏。",
+    "py": "dāng mǔ qīn wèn tā shì fǒu yǐ jīng wán chéng gōng kè bìng tí xǐng tā zǎo yì diǎn xiū xī shí tā méi yǒu rú shí huí dá ér zhǐ gù zhe wán yóu xì",
+    "ms": "Apabila ibu bertanya sama ada dia sudah menyiapkan kerja sekolah dan mengingatkannya supaya berehat awal, dia tidak menjawab dengan jujur dan hanya asyik bermain."
+   },
+   {
+    "zh": "这显示他已过度沉迷于手机游戏。",
+    "py": "zhè xiǎn shì tā yǐ guò dù chén mí yú shǒu jī yóu xì",
+    "ms": "Ini menunjukkan dia sudah terlalu ketagih permainan telefon."
+   }
+  ],
+  [
+   {
+    "zh": "佑旭这样不但耽误了学习，同时也打乱了正常的生活作息。",
+    "py": "yòu xù zhè yàng bú dàn dān wù le xué xí tóng shí yě dǎ luàn le zhèng cháng de shēng huó zuò xī",
+    "ms": "Perbuatan You Xu ini bukan sahaja menjejaskan pelajaran, malah mengganggu rutin harian yang normal."
+   },
+   {
+    "zh": "如果他继续沉迷于手机游戏，忽略学业，他的学业成绩就会下滑，无形中也耽误了自己的前程。",
+    "py": "rú guǒ tā jì xù chén mí yú shǒu jī yóu xì hū lüè xué yè tā de xué yè chéng jì jiù huì xià huá wú xíng zhōng yě dān wù le zì jǐ de qián chéng",
+    "ms": "Jika dia terus ketagih permainan telefon dan mengabaikan pelajaran, prestasi pelajarannya akan merosot. Tanpa disedari, masa depannya juga terjejas."
+   }
+  ],
+  [
+   {
+    "zh": "另外，佑旭以敷衍的态度回应妈妈，这也将造成他与父母之间的隔阂，影响亲子关系。",
+    "py": "lìng wài yòu xù yǐ fū yǎn de tài dù huí yìng mā mā zhè yě jiāng zào chéng tā yǔ fù mǔ zhī jiān de gé hé yǐng xiǎng qīn zǐ guān xì",
+    "ms": "Selain itu, You Xu menjawab ibunya dengan sikap sambil lewa. Ini juga akan mewujudkan jurang antara dia dengan ibu bapanya serta menjejaskan hubungan mereka."
+   }
+  ],
+  [
+   {
+    "zh": "总而言之，沉迷于手机游戏所带来的负面影响是很大的，佑旭应该及时醒悟，否则后果将不堪设想。",
+    "py": "zǒng ér yán zhī chén mí yú shǒu jī yóu xì suǒ dài lái de fù miàn yǐng xiǎng shì hěn dà de yòu xù yīng gāi jí shí xǐng wù fǒu zé hòu guǒ jiāng bù kān shè xiǎng",
+    "ms": "Kesimpulannya, kesan negatif ketagihan permainan telefon sangat besar. You Xu patut segera sedar, jika tidak, akibatnya sangat teruk sehingga tidak dapat dibayangkan."
+   }
+  ]
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "gambar": "img/bahasa-cina-tingkatan-2-pemahaman-jadual-hujung-minggu/S1_Q1.png",
+ "tajuk": {
+  "zh": "周末作息表",
+  "py": "zhōu mò zuò xī biǎo",
+  "ms": "Jadual aktiviti hujung minggu"
+ },
+ "rangka": {
+  "tajuk": null,
+  "baris": [
+   {
+    "label": {
+     "zh": "早上",
+     "py": "zǎo shàng",
+     "ms": "Pagi"
+    },
+    "isi": [
+     {
+      "zh": "阅读书刊",
+      "py": "yuè dú shū kān",
+      "ms": "Membaca buku dan majalah"
+     },
+     {
+      "zh": "做家务",
+      "py": "zuò jiā wù",
+      "ms": "Membuat kerja rumah"
+     }
+    ]
+   },
+   {
+    "label": {
+     "zh": "午间",
+     "py": "wǔ jiān",
+     "ms": "Tengah hari / petang"
+    },
+    "isi": [
+     {
+      "zh": "温习功课",
+      "py": "wēn xí gōng kè",
+      "ms": "Mengulang kaji pelajaran"
+     },
+     {
+      "zh": "和家人一起做运动",
+      "py": "hé jiā rén yì qǐ zuò yùn dòng",
+      "ms": "Bersenam bersama keluarga"
+     }
+    ]
+   },
+   {
+    "label": {
+     "zh": "晚间",
+     "py": "wǎn jiān",
+     "ms": "Malam"
+    },
+    "isi": [
+     {
+      "zh": "观赏电视节目",
+      "py": "guān shǎng diàn shì jié mù",
+      "ms": "Menonton rancangan televisyen"
+     },
+     {
+      "zh": "睡前写日记",
+      "py": "shuì qián xiě rì jì",
+      "ms": "Menulis diari sebelum tidur"
+     }
+    ]
+   },
+   {
+    "label": {
+     "zh": "审题立意",
+     "py": "shěn tí lì yì",
+     "ms": "Memahami kehendak tajuk"
+    },
+    "isi": [
+     {
+      "zh": "一一列出一整天的活动，最后写出感受。",
+      "py": "yī yī liè chū yì zhěng tiān de huó dòng zuì hòu xiě chū gǎn shòu",
+      "ms": "Senaraikan aktiviti sepanjang hari satu demi satu, kemudian tulis perasaan."
+     }
+    ]
+   }
+  ]
+ },
+ "sub": {
+  "zh": "构思佳作",
+  "py": "gòu sī jiā zuò",
+  "ms": "Karangan contoh"
+ },
+ "nombor": true,
+ "perenggan": [
+  [
+   {
+    "zh": "今天，我吃了早餐，便在客厅看书刊。",
+    "py": "jīn tiān wǒ chī le zǎo cān biàn zài kè tīng kàn shū kān",
+    "ms": "Hari ini, selepas bersarapan, saya membaca buku dan majalah di ruang tamu."
+   },
+   {
+    "zh": "之后，我就会帮妈妈做家务如扫地、洗碗、洗衣等，直到中午时分。",
+    "py": "zhī hòu wǒ jiù huì bāng mā mā zuò jiā wù rú sǎo dì xǐ wǎn xǐ yī děng zhí dào zhōng wǔ shí fēn",
+    "ms": "Selepas itu, saya membantu ibu membuat kerja rumah seperti menyapu lantai, mencuci pinggan dan mencuci baju sehingga tengah hari."
+   }
+  ],
+  [
+   {
+    "zh": "吃了午餐后，妈妈会督促我温习老师在网课所教的内容。",
+    "py": "chī le wǔ cān hòu mā mā huì dū cù wǒ wēn xí lǎo shī zài wǎng kè suǒ jiāo de nèi róng",
+    "ms": "Selepas makan tengah hari, ibu mengawasi dan menggesa saya mengulang kaji pelajaran yang diajar oleh guru dalam kelas dalam talian."
+   },
+   {
+    "zh": "结束温习，我就和家人一块儿做运动，松松筋骨，流流汗。",
+    "py": "jié shù wēn xí wǒ jiù hé jiā rén yí kuài ér zuò yùn dòng sōng sōng jīn gǔ liú liú hàn",
+    "ms": "Selepas mengulang kaji, saya bersenam bersama keluarga untuk melegakan otot dan mengeluarkan peluh."
+   }
+  ],
+  [
+   {
+    "zh": "吃了晚餐，我坐在电视机前观赏电视节目。",
+    "py": "chī le wǎn cān wǒ zuò zài diàn shì jī qián guān shǎng diàn shì jié mù",
+    "ms": "Selepas makan malam, saya duduk di depan televisyen dan menonton rancangan."
+   },
+   {
+    "zh": "大约两小时后，我回到房里写日记，并准备睡觉。",
+    "py": "dà yuē liǎng xiǎo shí hòu wǒ huí dào fáng lǐ xiě rì jì bìng zhǔn bèi shuì jiào",
+    "ms": "Lebih kurang dua jam kemudian, saya kembali ke bilik untuk menulis diari dan bersedia untuk tidur."
+   }
+  ],
+  [
+   {
+    "zh": "我觉得我的周末生活虽然悠闲，却过得很充实。",
+    "py": "wǒ jué de wǒ de zhōu mò shēng huó suī rán yōu xián què guò de hěn chōng shí",
+    "ms": "Saya berasa hujung minggu saya santai, tetapi penuh berisi."
+   },
+   {
+    "zh": "临睡前，妈妈还夸奖我把作息时间安排得很好呢！真开心！",
+    "py": "lín shuì qián mā mā hái kuā jiǎng wǒ bǎ zuò xī shí jiān ān pái de hěn hǎo ne zhēn kāi xīn",
+    "ms": "Sebelum tidur, ibu memuji saya kerana mengatur jadual harian dengan baik! Gembiranya saya!"
+   }
+  ]
+ ]
+}

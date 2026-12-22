@@ -391,3 +391,34 @@ footer b { font-family: 'Fredoka', sans-serif; color: var(--orange); font-weight
 }
 @media (min-width: 1500px) { html { font-size: 20px; } }
 :fullscreen body, body:fullscreen { overflow-y: auto; }
+
+
+.zh .ikat { white-space: nowrap; }
+/* ---------- Petikan pemahaman (teks, bukan gambar) ---------- */
+.q-petikan { border: 2px solid #000; border-radius: 16px; margin: 6px 0 12px; background: #fffdf6; overflow: hidden; }
+.q-petikan > summary { cursor: pointer; padding: 12px 14px; font-weight: 800; min-height: 48px; background: var(--cream); }
+.pt-isi { padding: 12px 14px 14px; }
+.pt-togs { display: flex; gap: 8px; margin-bottom: 10px; }
+.pt-tog { min-height: 44px; padding: 6px 18px; border-radius: 999px; border: 2px solid var(--teal-d); background: #fff; color: var(--teal-d); font-weight: 800; cursor: pointer; }
+.pt-tog[aria-pressed=true] { background: var(--teal-d); color: #fff; }
+.q-petikan .zh { font-size: 1.6rem; line-height: 1.4; }
+.pt-ms { font-size: .88rem; line-height: 1.45; color: #6b5344; margin-top: 2px; }
+.pt-s { margin-bottom: 12px; }
+.pt-tajuk { font-weight: 700; text-align: center; margin: 4px 0 12px; }
+.pt-dialog { background: #eaf1f7; border-radius: 12px; padding: 10px 12px; margin-bottom: 12px; }
+.pt-rangka { background: #edf3fb; border-radius: 12px; padding: 10px 12px; margin-bottom: 16px; }
+.pt-baris { padding: 8px 0 0; border-top: 1px solid #c9d6e4; }
+.pt-label { font-weight: 800; margin-bottom: 6px; }
+.pt-p { padding: 10px 0 2px; border-top: 1px dashed #c9b9a6; }
+.pt-no { display: block; font-weight: 800; color: var(--muted); }
+.pt-tutup { width: 100%; min-height: 48px; margin-top: 6px; border: 2px solid #000; border-radius: 999px; background: #fff; font-weight: 800; cursor: pointer; }
+.pt-no-py .q-petikan .py, .pt-no-ms .pt-ms { display: none; }
+@media (min-width: 700px) { .pt-baris { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 12px; } }
+@media (min-width: 1100px) {
+  .q-card:has(.q-petikan) { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: 28px; grid-auto-flow: row dense; align-items: start; }
+  .q-card:has(.q-petikan) > * { grid-column: 1 / -1; }
+  .q-card:has(.q-petikan) > .q-petikan { grid-column: 1; grid-row: span 6; }
+  .q-card:has(.q-petikan) > .opt { grid-column: 2; }
+  .pt-isi { max-height: 66vh; overflow-y: auto; }
+  .pt-tutup { display: none; }
+}

@@ -115,7 +115,9 @@
 
   // Bacaan BM: ribuan, wang, suhu, arah, unit, tahun Masihi, julat, anak panah dan emoji.
   function bacaan(t) {
-    return ' ' + t.replace(/\u00a0/g, ' ').replace(/(\d) (?=\d{3}(?!\d))/g, '$1')
+    return ' ' + t.replace(/\u00ad/g, '').replace(/\u00a0/g, ' ').replace(/([A-Za-z])_(?=[A-Za-z])/g, '$1 ')
+      .replace(/(\d) (Ω|kV|mA|V|A|W)(?![A-Za-z])/g, (m, d, u) => d + ' ' + { 'Ω': 'ohm', kV: 'kilovolt', mA: 'miliampere', V: 'volt', A: 'ampere', W: 'watt' }[u]).replace(/ \((Ω|V|A|W)\)/g, '')
+      .replace(/(\d) (?=\d{3}(?!\d))/g, '$1')
       .replace(/RM\s?([\d.,]+) (juta|bilion)/g, '$1 $2 ringgit').replace(/RM\s?(\d+)\.00/g, '$1 ringgit').replace(/RM\s?0\.(\d\d)/g, '$1 sen').replace(/RM\s?(\d+)\.(\d\d)/g, '$1 ringgit $2 sen').replace(/RM\s?([\d.,]+)/g, '$1 ringgit')
       .replace(/\bRG (\d{4,6})\b/g, (m, d) => 'R G ' + d.split('').join(' '))
       .replace(/½/g, ' setengah').replace(/¼/g, ' suku')
@@ -196,14 +198,15 @@
   }
   const rajah = svg => { const f = el('div', 'n-fig'); f.innerHTML = svg; return f; };
   function render(data) {
+    const label = x => x.no ? 'Unit ' + x.no : 'Bab ' + x.n; // RBT menggunakan nombor unit 1.1, 1.2 …
     const b = data.bab.find(x => x.n === +q.get('bab')) || data.bab[0];
     const en = data.bahasa === 'en';
     BM = data.bahasa === 'ms';
     const url = n => 'nota.html?id=' + id + '&bab=' + n;
-    document.title = 'Nota ' + data.tajuk + ' – Bab ' + b.n + ' ' + teks(b);
+    document.title = 'Nota ' + data.tajuk + ' – ' + label(b) + ' ' + teks(b);
     document.getElementById('title').textContent = teks(b);
-    document.getElementById('subtitle').textContent = BM ? 'Nota ' + data.tajuk + ' · Bab ' + b.n + ' · buku teks m.s. ' + b.hal
-      : 'Nota ' + data.tajuk + ' · Bab ' + b.n + ': ' + b.ms + ' (buku teks m.s. ' + b.hal + ')';
+    document.getElementById('subtitle').textContent = BM ? 'Nota ' + data.tajuk + ' · ' + label(b) + ' · buku teks m.s. ' + b.hal
+      : 'Nota ' + data.tajuk + ' · ' + label(b) + ': ' + b.ms + ' (buku teks m.s. ' + b.hal + ')';
 
     app.classList.toggle('n-en', en);
     app.classList.toggle('n-bm', BM);
@@ -211,7 +214,7 @@
     const babs = el('nav', 'n-babs');
     babs.setAttribute('aria-label', 'Pilih bab');
     data.bab.forEach(x => {
-      const a = el('a', x === b ? 'active' : '', pic(x.e), String(x.n));
+      const a = el('a', x === b ? 'active' : '', pic(x.e), String(x.no || x.n));
       a.href = url(x.n);
       a.title = x.ms;
       if (x === b) a.setAttribute('aria-current', 'page');
@@ -296,7 +299,7 @@
       links.append(a);
     });
     const next = data.bab.find(x => x.n === b.n + 1);
-    if (next) { const a = el('a', 'alt', 'Bab ' + next.n + ' ➜'); a.href = url(next.n); links.append(a); }
+    if (next) { const a = el('a', 'alt', label(next) + ' ➜'); a.href = url(next.n); links.append(a); }
     app.append(links);
     const act = babs.querySelector('.active');
     babs.scrollLeft = act.offsetLeft - babs.clientWidth / 2;
@@ -304,7 +307,7 @@
 
   decorateHero();
   if (canSay) speechSynthesis.getVoices();
-  fetch('nota/' + id + '.json?v=20261222p').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
+  fetch('nota/' + id + '.json?v=20261222s').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
     if (e) console.error(e);
     document.getElementById('title').textContent = 'Nota tidak dijumpai';
     app.append(el('div', 'empty', 'Nota tidak dapat dimuatkan. Cuba muat semula.'));

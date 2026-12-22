@@ -10,12 +10,13 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⭐</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261217">
-  <link rel="stylesheet" href="assets/nota.css?v=20261222e">
+  <link rel="stylesheet" href="assets/style.css?v=20261222g">
+  <link rel="stylesheet" href="assets/nota.css?v=20261222g">
 </head>
 <body>
   <header class="hero small">
-    <div class="hero-links"><a class="back" href="index.html">← Semua kuiz</a></div>
+    <div class="hero-links"><a class="back" href="index.html">← Semua kuiz</a>
+      <button type="button" class="back fs-btn hidden" id="fsBtn" aria-pressed="false">⛶ Skrin penuh</button></div>
     <h1 id="title">Memuatkan…</h1>
     <p class="sub" id="subtitle"></p>
   </header>
@@ -25,5 +26,21 @@
   <script src="config.js?v=20261217"></script>
   <script src="assets/common.js?v=20261217"></script>
   <script src="assets/nota.js?v=20261222e"></script>
+<script>
+(function () {
+  var b = document.getElementById('fsBtn'), d = document.documentElement;
+  if (!b || !(d.requestFullscreen || d.webkitRequestFullscreen)) return;
+  b.classList.remove('hidden');
+  function on() { return document.fullscreenElement || document.webkitFullscreenElement; }
+  function upd() { var f = !!on(); b.textContent = f ? '✕ Keluar skrin penuh' : '⛶ Skrin penuh'; b.setAttribute('aria-pressed', f); }
+  b.addEventListener('click', function () {
+    try {
+      if (on()) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      else (d.requestFullscreen || d.webkitRequestFullscreen).call(d);
+    } catch (e) {}
+  });
+  document.addEventListener('fullscreenchange', upd); document.addEventListener('webkitfullscreenchange', upd);
+})();
+</script>
 </body>
 </html>

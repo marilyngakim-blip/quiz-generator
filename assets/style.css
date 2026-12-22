@@ -368,3 +368,19 @@ footer b { font-family: 'Fredoka', sans-serif; color: var(--orange); font-weight
   border: 2px solid var(--wc); box-shadow: var(--shadow);
 }
 .ck-word.done { background: var(--wc); text-decoration: line-through; opacity: .75; }
+
+/* ---------- Paparan besar (komputer / TV) ---------- */
+.fs-btn { border: 0; cursor: pointer; }
+@media (min-width: 900px) {
+  html { font-size: 18px; }
+  .narrow { max-width: min(1240px, 94vw); }
+  .q-img { display: block; max-height: 66vh; width: auto; max-width: 100%; margin: 8px auto 12px; }
+}
+@media (min-width: 1100px) {
+  .q-card:has(.q-img) { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: 28px; grid-auto-flow: row dense; align-items: start; }
+  .q-card:has(.q-img) > * { grid-column: 1 / -1; }
+  .q-card:has(.q-img) > .q-img { grid-column: 1; grid-row: span 6; margin: 4px 0 12px; max-height: 70vh; }
+  .q-card:has(.q-img) > .opt { grid-column: 2; }
+}
+@media (min-width: 1500px) { html { font-size: 20px; } }
+:fullscreen body, body:fullscreen { overflow-y: auto; }

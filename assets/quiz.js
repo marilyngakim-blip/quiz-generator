@@ -36,7 +36,7 @@
     return span;
   }
   function trLines(ms, en) {
-    if (!ms && !en) return null;
+    if (!ms && !en) return '';
     const box = el('div', { class: 'q-tr' });
     if (ms) box.append(el('div', {}, el('b', { text: 'BM: ' }), ms));
     if (en) box.append(el('div', {}, el('b', { text: 'BI: ' }), en));

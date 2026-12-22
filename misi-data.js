@@ -37,8 +37,8 @@
       { bintang: 30,  emoji: '🍝', nama: 'Pilih menu makan malam' },
       { bintang: 80,  emoji: '🎬', nama: 'Pilih filem malam keluarga' },
       { bintang: 150, emoji: '🍽️', nama: 'Pilih tempat makan hujung minggu' },
-      { bintang: 250, emoji: '🎁', nama: 'Hadiah kecil pilihan sendiri' },
-      { bintang: 400, emoji: '🏆', nama: 'Hadiah besar, bincang dengan ibu' }
+      { bintang: 250, emoji: '🎁', nama: 'Hadiah kecil pilihan sendiri (hingga RM20)' },
+      { bintang: 400, emoji: '🏆', nama: 'Hadiah besar pilihan sendiri (hingga RM50)' }
     ],
 
     // Pelan Kangaroo: sasaran purata mengikut tempoh ('dari' = tarikh mula fasa).

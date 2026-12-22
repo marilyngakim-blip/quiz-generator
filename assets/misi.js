@@ -76,15 +76,25 @@
   }
 
   /* ---------- Kira misi satu hari ---------- */
+  const kolamSubjek = n => (kuiz || []).filter(q => subjectOf(q.title).nama === n && levelOf(q.title) === currentKid().tahap);
+  // Semua kuiz subjek ini (yang terbit sebelum hari itu) sudah dijawab sebelum hari itu?
+  function habis(n, hari) {
+    const sudah = new Set(sejarah.filter(r => r.hari && r.hari < hari).map(r => r.quizId));
+    return kolamSubjek(n).filter(q => !q.createdAt || kunciHari(q.createdAt) < hari).every(q => sudah.has(q.id));
+  }
   function misiHari(hari) {
     const j = ((C.JADUAL || {})[currentKid().nama] || {})[namaHari(hari)];
     if (!j) return null;
     const hariItu = sejarah.filter(r => r.hari === hari);
     const senarai = [j[0], j[1]].map(n => {
-      const cuba = hariItu.filter(r => r.subjek === n);
+      const semuaCuba = hariItu.filter(r => r.subjek === n);
+      // Bintang hanya untuk cubaan pertama. Jika tiada lagi kuiz baharu, ulangan dikira tetapi 1 bintang sahaja.
+      const ulang = habis(n, hari) && !semuaCuba.some(r => r.pertama);
+      const cuba = ulang ? semuaCuba : semuaCuba.filter(r => r.pertama);
       const terbaik = cuba.slice().sort((a, b) => b.pct - a.pct)[0] || null;
       const siap = !!terbaik && terbaik.pct >= C.SELESAI_MIN;
-      return { jenis: 'kuiz', nama: n, terbaik, siap, bintang: siap ? (terbaik.pct >= C.SASARAN ? 2 : 1) : 0, maks: 2 };
+      return { jenis: 'kuiz', nama: n, terbaik, siap, ulang, latihan: !ulang && !cuba.length && semuaCuba.length > 0,
+        bintang: siap ? (!ulang && terbaik.pct >= C.SASARAN ? 2 : 1) : 0, maks: ulang ? 1 : 2 };
     });
     const t = tanda[hari] || '';
     senarai.push({ jenis: 'tanda', huruf: 'p', emoji: '🎹', nama: 'Piano', siap: t.includes('p'), bintang: t.includes('p') ? 1 : 0, maks: 1 },
@@ -106,10 +116,9 @@
   }
 
   /* ---------- Cadangan kuiz ---------- */
-  function cadang(namaSubjek) {
-    const tahap = currentKid().tahap;
+  function cadang(namaSubjek, ulang) {
     const susun = q => { const f = folderOf(q.title, q.id); return f.nama === 'Simulasi' ? [4, '', 0] : f.susun; };
-    const kolam = kuiz.filter(q => subjectOf(q.title).nama === namaSubjek && levelOf(q.title) === tahap)
+    const kolam = kolamSubjek(namaSubjek)
       .map(q => ({ q, s: susun(q) }))
       .sort((a, b) => a.s[0] - b.s[0] || String(a.s[1]).localeCompare(String(b.s[1])) || a.s[2] - b.s[2] ||
         a.q.title.localeCompare(b.q.title, 'ms', { numeric: true })).map(x => x.q);
@@ -121,8 +130,8 @@
     const baharu = kolam.find(q => !akhir.has(q.id));
     const out = [];
     if (baharu) out.push([baharu, 'Kuiz baharu, ' + baharu.questionCount + ' soalan']);
-    if (lemah) out.push([lemah, 'Baiki markah ' + akhir.get(lemah.id).pct + '%']);
-    if (!out.length && kolam.length) out.push([kolam.slice().sort((a, b) => String((akhir.get(a.id) || {}).at || '').localeCompare(String((akhir.get(b.id) || {}).at || '')))[0], 'Ulang kaji']);
+    if (lemah) out.push([lemah, 'Baiki markah ' + akhir.get(lemah.id).pct + '%' + (ulang ? '' : ' (latihan, tiada bintang)')]);
+    if (!out.length && kolam.length) out.push([kolam.slice().sort((a, b) => String((akhir.get(a.id) || {}).at || '').localeCompare(String((akhir.get(b.id) || {}).at || '')))[0], 'Ulang kaji' + (ulang ? '' : ' (latihan, tiada bintang)')]);
     return out;
   }
 
@@ -187,9 +196,10 @@
       const a = el('div', 'tg-atas'), nm = el('div', 'tg-n');
       let ket;
       if (t.jenis === 'tanda') ket = t.siap ? 'Siap' : 'Tanda selepas siap';
-      else if (t.siap) ket = 'Siap, ' + t.terbaik.pct + '%' + (t.terbaik.pct < C.SASARAN ? '. Capai ' + C.SASARAN + '% untuk satu lagi ⭐' : '');
-      else if (t.terbaik) ket = 'Markah ' + t.terbaik.pct + '%. Cuba lagi, perlu sekurang-kurangnya ' + C.SELESAI_MIN + '%';
-      else ket = pilih < kini ? 'Tidak dibuat' : 'Jawab satu kuiz';
+      else if (t.siap) ket = 'Siap, ' + t.terbaik.pct + '%' + (t.ulang ? ' (ulangan)' : t.terbaik.pct < C.SASARAN ? '. Capai ' + C.SASARAN + '% dalam kuiz baharu lain untuk satu lagi ⭐' : '');
+      else if (t.terbaik) ket = 'Markah ' + t.terbaik.pct + '%. Perlu ' + C.SELESAI_MIN + '%, cuba kuiz ' + (t.ulang ? 'sekali lagi' : 'baharu lain');
+      else if (t.latihan) ket = 'Ulangan tidak dikira. Jawab kuiz baharu';
+      else ket = pilih < kini ? 'Tidak dibuat' : t.ulang ? 'Tiada kuiz baharu, ulang satu kuiz' : 'Jawab satu kuiz baharu';
       nm.append(el('b', null, t.nama), el('span', null, ket));
       a.append(el('span', 'tg-e', t.jenis === 'kuiz' ? subjek(t.nama).emoji : t.emoji), nm);
       if (t.jenis === 'kuiz') a.append(el('span', 'tg-b', t.bintang ? '⭐'.repeat(t.bintang) : ''));
@@ -202,9 +212,9 @@
         a.append(b);
       }
       d.append(a);
-      if (t.jenis === 'kuiz' && pilih === kini && t.bintang < 2) {
+      if (t.jenis === 'kuiz' && pilih === kini && t.bintang < t.maks) {
         const k = el('div', 'tg-k');
-        const c = cadang(t.nama);
+        const c = cadang(t.nama, t.ulang);
         c.forEach(([q, ket2]) => {
           const l = el('a', null, q.title);
           l.href = 'quiz.html?id=' + encodeURIComponent(q.id);
@@ -272,7 +282,8 @@
   }
 
   $('cara').append(...['Siapkan kuiz subjek hari itu dengan markah ' + C.SELESAI_MIN + '% ke atas: 1 ⭐',
-    'Capai ' + C.SASARAN + '% ke atas pada kuiz itu: tambah 1 ⭐', 'Piano: 1 ⭐', 'Baca buku: 1 ⭐',
+    'Capai ' + C.SASARAN + '% ke atas pada kuiz itu: tambah 1 ⭐', 'Hanya cubaan pertama setiap kuiz dikira untuk bintang. Cubaan 2 dan seterusnya untuk latihan.',
+    'Jika semua kuiz subjek itu sudah dijawab, ulangan dikira 1 ⭐', 'Piano: 1 ⭐', 'Baca buku: 1 ⭐',
     'Siap keempat-empat misi: bonus 2 ⭐ (paling banyak 8 ⭐ sehari)', 'Kuiz mesti dijawab pada hari itu dan guna nama kamu sendiri.'].map(t => el('li', null, t)));
 
   async function muat(senyap) {
@@ -288,6 +299,10 @@
     sumber = h.source;
     sejarah = h.items.map(r => ({ quizId: r.quizId, title: r.title, attempt: r.attempt, at: r.at, pct: pctOf(r),
       hari: isNaN(new Date(r.at)) ? '' : kunciHari(r.at), subjek: subjectOf(r.title).nama, tahap: levelOf(r.title) }));
+    // Cubaan pertama = rekod paling awal bagi kuiz itu.
+    const awal = new Map();
+    sejarah.forEach(r => { if (!awal.has(r.quizId) || new Date(r.at) < new Date(awal.get(r.quizId).at)) awal.set(r.quizId, r); });
+    awal.forEach(r => { r.pertama = true; });
     render();
   }
   muat();

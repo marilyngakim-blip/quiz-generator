@@ -1,0 +1,473 @@
+{
+  "id": "bahasa-cina-tingkatan-2-pemahaman-pencemaran-alam-sekitar",
+  "title": "Bahasa Cina Tingkatan 2 (Pemahaman Pencemaran Alam Sekitar)",
+  "createdAt": "2026-12-22T07:16:58.000Z",
+  "questions": [
+    {
+      "q": "根据范文，自然环境在什么时候就已存在？",
+      "options": [
+        "人类出现之前",
+        "工厂建成之后",
+        "战争发生之后",
+        "人类出现之后"
+      ],
+      "marks": 1,
+      "py": "gēn jù fàn wén zì rán huán jìng zài shén me shí hou jiù yǐ cún zài",
+      "optionsPy": [
+        "rén lèi chū xiàn zhī qián",
+        "gōng chǎng jiàn chéng zhī hòu",
+        "zhàn zhēng fā shēng zhī hòu",
+        "rén lèi chū xiàn zhī hòu"
+      ],
+      "ms": "Berdasarkan karangan, bilakah alam sekitar semula jadi sudah wujud?",
+      "en": "According to the essay, when did the natural environment already exist?",
+      "optionsMs": [
+        "Sebelum manusia wujud",
+        "Selepas kilang dibina",
+        "Selepas perang berlaku",
+        "Selepas manusia wujud"
+      ],
+      "optionsEn": [
+        "Before humans appeared",
+        "After factories were built",
+        "After wars happened",
+        "After humans appeared"
+      ]
+    },
+    {
+      "q": "造成环境污染的原因主要是什么？",
+      "options": [
+        "人为因素",
+        "自然因素",
+        "天气变化",
+        "动物活动"
+      ],
+      "marks": 1,
+      "py": "zào chéng huán jìng wū rǎn de yuán yīn zhǔ yào shì shén me",
+      "optionsPy": [
+        "rén wéi yīn sù",
+        "zì rán yīn sù",
+        "tiān qì biàn huà",
+        "dòng wù huó dòng"
+      ],
+      "ms": "Apakah punca utama pencemaran alam sekitar?",
+      "en": "What is the main cause of environmental pollution?",
+      "optionsMs": [
+        "Faktor manusia",
+        "Faktor semula jadi",
+        "Perubahan cuaca",
+        "Aktiviti haiwan"
+      ],
+      "optionsEn": [
+        "Human factors",
+        "Natural factors",
+        "Weather changes",
+        "Animal activities"
+      ]
+    },
+    {
+      "q": "下列哪一项是范文中提到的自然环境的一部分？",
+      "options": [
+        "汽车",
+        "武器",
+        "工厂",
+        "岩石"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng shì fàn wén zhōng tí dào de zì rán huán jìng de yí bù fen",
+      "optionsPy": [
+        "qì chē",
+        "wǔ qì",
+        "gōng chǎng",
+        "yán shí"
+      ],
+      "ms": "Yang manakah sebahagian daripada alam sekitar semula jadi yang disebut dalam karangan?",
+      "en": "Which of these is part of the natural environment mentioned in the essay?",
+      "optionsMs": [
+        "Kereta",
+        "Senjata",
+        "Kilang",
+        "Batu"
+      ],
+      "optionsEn": [
+        "Cars",
+        "Weapons",
+        "Factories",
+        "Rocks"
+      ]
+    },
+    {
+      "q": "战争时所使用的武器会产生大量的什么？",
+      "options": [
+        "氧气",
+        "阳光",
+        "雨水",
+        "辐射"
+      ],
+      "marks": 1,
+      "py": "zhàn zhēng shí suǒ shǐ yòng de wǔ qì huì chǎn shēng dà liàng de shén me",
+      "optionsPy": [
+        "yǎng qì",
+        "yáng guāng",
+        "yǔ shuǐ",
+        "fú shè"
+      ],
+      "ms": "Senjata yang digunakan semasa perang menghasilkan banyak apa?",
+      "en": "Weapons used in war produce large amounts of what?",
+      "optionsMs": [
+        "Oksigen",
+        "Cahaya matahari",
+        "Air hujan",
+        "Radiasi"
+      ],
+      "optionsEn": [
+        "Oxygen",
+        "Sunlight",
+        "Rainwater",
+        "Radiation"
+      ]
+    },
+    {
+      "q": "范文中提到的哪一种现象是因环境污染而衍生出来的？",
+      "options": [
+        "酸雨",
+        "彩虹",
+        "潮汐",
+        "日出"
+      ],
+      "marks": 1,
+      "py": "fàn wén zhōng tí dào de nǎ yì zhǒng xiàn xiàng shì yīn huán jìng wū rǎn ér yǎn shēng chū lái de",
+      "optionsPy": [
+        "suān yǔ",
+        "cǎi hóng",
+        "cháo xī",
+        "rì chū"
+      ],
+      "ms": "Fenomena manakah yang disebut dalam karangan berpunca daripada pencemaran alam sekitar?",
+      "en": "Which phenomenon mentioned in the essay arises from environmental pollution?",
+      "optionsMs": [
+        "Hujan asid",
+        "Pelangi",
+        "Pasang surut",
+        "Matahari terbit"
+      ],
+      "optionsEn": [
+        "Acid rain",
+        "Rainbow",
+        "Tides",
+        "Sunrise"
+      ]
+    },
+    {
+      "q": "“环保意识”中的“环保”是指什么？",
+      "options": [
+        "环境变化",
+        "保护环境",
+        "环游世界",
+        "保护身体"
+      ],
+      "marks": 1,
+      "py": "huán bǎo yì shí zhōng de huán bǎo shì zhǐ shén me",
+      "optionsPy": [
+        "huán jìng biàn huà",
+        "bǎo hù huán jìng",
+        "huán yóu shì jiè",
+        "bǎo hù shēn tǐ"
+      ],
+      "ms": "Dalam frasa “环保意识”, apakah maksud “环保”?",
+      "en": "In the phrase “环保意识”, what does “环保” mean?",
+      "optionsMs": [
+        "Perubahan alam sekitar",
+        "Melindungi alam sekitar",
+        "Mengembara keliling dunia",
+        "Menjaga badan"
+      ],
+      "optionsEn": [
+        "Environmental change",
+        "Protecting the environment",
+        "Travelling around the world",
+        "Protecting the body"
+      ]
+    },
+    {
+      "q": "范文中，哪些行为都称为“环境污染”？",
+      "options": [
+        "保护动植物生存的行为",
+        "对人群或生物造成危害的行为",
+        "帮助社会进步的行为",
+        "让人们生活更方便的行为"
+      ],
+      "marks": 1,
+      "py": "fàn wén zhōng nǎ xiē xíng wéi dōu chēng wéi huán jìng wū rǎn",
+      "optionsPy": [
+        "bǎo hù dòng zhí wù shēng cún de xíng wéi",
+        "duì rén qún huò shēng wù zào chéng wēi hài de xíng wéi",
+        "bāng zhù shè huì jìn bù de xíng wéi",
+        "ràng rén men shēng huó gèng fāng biàn de xíng wéi"
+      ],
+      "ms": "Menurut karangan, tindakan yang bagaimanakah dipanggil “pencemaran alam sekitar”?",
+      "en": "According to the essay, which actions are all called “environmental pollution”?",
+      "optionsMs": [
+        "Tindakan yang melindungi flora dan fauna",
+        "Tindakan yang membahayakan manusia atau hidupan",
+        "Tindakan yang membantu kemajuan masyarakat",
+        "Tindakan yang memudahkan hidup manusia"
+      ],
+      "optionsEn": [
+        "Actions that protect plants and animals",
+        "Actions that harm people or living things",
+        "Actions that help society progress",
+        "Actions that make life more convenient"
+      ]
+    },
+    {
+      "q": "战争使土地含有毒质，会带来什么后果？",
+      "options": [
+        "植物长得更快",
+        "土地变得更肥沃",
+        "河水变得更清澈",
+        "植物无法生长"
+      ],
+      "marks": 1,
+      "py": "zhàn zhēng shǐ tǔ dì hán yǒu dú zhì huì dài lái shén me hòu guǒ",
+      "optionsPy": [
+        "zhí wù zhǎng de gèng kuài",
+        "tǔ dì biàn de gèng féi wò",
+        "hé shuǐ biàn de gèng qīng chè",
+        "zhí wù wú fǎ shēng zhǎng"
+      ],
+      "ms": "Perang menyebabkan tanah mengandungi racun. Apakah akibatnya?",
+      "en": "War makes the land poisonous. What is the result?",
+      "optionsMs": [
+        "Tumbuhan tumbuh lebih cepat",
+        "Tanah menjadi lebih subur",
+        "Air sungai menjadi lebih jernih",
+        "Tumbuhan tidak dapat tumbuh"
+      ],
+      "optionsEn": [
+        "Plants grow faster",
+        "The land becomes more fertile",
+        "River water becomes clearer",
+        "Plants cannot grow"
+      ]
+    },
+    {
+      "q": "下列哪些是范文中提到的污染来源？ I. 工厂未经处理的废弃物 II. 焚烧垃圾 III. 种植树木 IV. 森林大火",
+      "options": [
+        "II 和 III",
+        "I、III 和 IV",
+        "I、II 和 IV",
+        "I 和 III"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ xiē shì fàn wén zhōng tí dào de wū rǎn lái yuán gōng chǎng wèi jīng chǔ lǐ de fèi qì wù fén shāo lā jī zhòng zhí shù mù sēn lín dà huǒ",
+      "optionsPy": [
+        "hé",
+        "hé",
+        "hé",
+        "hé"
+      ],
+      "ms": "Antara berikut, yang manakah punca pencemaran yang disebut dalam karangan? I. Sisa kilang yang tidak dirawat II. Pembakaran sampah III. Menanam pokok IV. Kebakaran hutan",
+      "en": "Which of these sources of pollution are mentioned in the essay? I. Untreated factory waste II. Burning rubbish III. Planting trees IV. Forest fires",
+      "optionsMs": [
+        "II dan III",
+        "I, III dan IV",
+        "I, II dan IV",
+        "I dan III"
+      ],
+      "optionsEn": [
+        "II and III",
+        "I, III and IV",
+        "I, II and IV",
+        "I and III"
+      ]
+    },
+    {
+      "q": "物理、化学等有害因素进入环境后，会怎样？",
+      "options": [
+        "让动植物生长更好",
+        "使空气变得更清新",
+        "扰乱环境的生态平衡",
+        "增加地球上的水资源"
+      ],
+      "marks": 1,
+      "py": "wù lǐ huà xué děng yǒu hài yīn sù jìn rù huán jìng hòu huì zěn yàng",
+      "optionsPy": [
+        "ràng dòng zhí wù shēng zhǎng gèng hǎo",
+        "shǐ kōng qì biàn de gèng qīng xīn",
+        "rǎo luàn huán jìng de shēng tài píng héng",
+        "zēng jiā dì qiú shàng de shuǐ zī yuán"
+      ],
+      "ms": "Apakah yang berlaku apabila faktor berbahaya fizikal dan kimia memasuki alam sekitar?",
+      "en": "What happens when harmful physical and chemical factors enter the environment?",
+      "optionsMs": [
+        "Flora dan fauna tumbuh lebih baik",
+        "Udara menjadi lebih segar",
+        "Mengganggu keseimbangan ekologi",
+        "Menambah sumber air di bumi"
+      ],
+      "optionsEn": [
+        "Plants and animals grow better",
+        "The air becomes fresher",
+        "It disturbs the ecological balance",
+        "It increases Earth's water resources"
+      ]
+    },
+    {
+      "q": "范文第三段说，环境污染会影响人们的哪些方面？",
+      "options": [
+        "学习成绩、兴趣爱好和朋友关系",
+        "生活质量、身体健康和生产活动",
+        "交通规则、语言和传统文化",
+        "衣服款式、发型和穿着打扮"
+      ],
+      "marks": 1,
+      "py": "fàn wén dì sān duàn shuō huán jìng wū rǎn huì yǐng xiǎng rén men de nǎ xiē fāng miàn",
+      "optionsPy": [
+        "xué xí chéng jì xìng qù ài hào hé péng you guān xì",
+        "shēng huó zhì liàng shēn tǐ jiàn kāng hé shēng chǎn huó dòng",
+        "jiāo tōng guī zé yǔ yán hé chuán tǒng wén huà",
+        "yī fu kuǎn shì fà xíng hé chuān zhuó dǎ bàn"
+      ],
+      "ms": "Menurut perenggan ketiga, aspek kehidupan manusia yang manakah terjejas akibat pencemaran?",
+      "en": "According to paragraph 3, which aspects of people's lives does pollution affect?",
+      "optionsMs": [
+        "Pencapaian akademik, hobi dan persahabatan",
+        "Kualiti hidup, kesihatan dan aktiviti pengeluaran",
+        "Peraturan lalu lintas, bahasa dan budaya",
+        "Fesyen pakaian, gaya rambut dan penampilan"
+      ],
+      "optionsEn": [
+        "School results, hobbies and friendships",
+        "Quality of life, health and production",
+        "Traffic rules, language and culture",
+        "Clothing style, hairstyle and dress"
+      ]
+    },
+    {
+      "q": "词语“加剧”的意思是什么？",
+      "options": [
+        "保持不变",
+        "变得更加严重",
+        "慢慢地减少",
+        "完全地消失"
+      ],
+      "marks": 1,
+      "py": "cí yǔ jiā jù de yì si shì shén me",
+      "optionsPy": [
+        "bǎo chí bú biàn",
+        "biàn de gèng jiā yán zhòng",
+        "màn màn de jiǎn shǎo",
+        "wán quán de xiāo shī"
+      ],
+      "ms": "Apakah maksud perkataan “加剧”?",
+      "en": "What does the word “加剧” mean?",
+      "optionsMs": [
+        "Kekal tidak berubah",
+        "Menjadi semakin teruk",
+        "Berkurang perlahan-lahan",
+        "Hilang sepenuhnya"
+      ],
+      "optionsEn": [
+        "To stay the same",
+        "To become more serious",
+        "To decrease slowly",
+        "To disappear completely"
+      ]
+    },
+    {
+      "q": "根据范文，为什么人们的环保意识必须提高？",
+      "options": [
+        "为了尽力防止环境再遭受污染",
+        "为了让工厂生产更多的产品",
+        "为了建造更多的大都市",
+        "为了让人们更常开车出门"
+      ],
+      "marks": 1,
+      "py": "gēn jù fàn wén wèi shén me rén men de huán bǎo yì shí bì xū tí gāo",
+      "optionsPy": [
+        "wèi le jìn lì fáng zhǐ huán jìng zài zāo shòu wū rǎn",
+        "wèi le ràng gōng chǎng shēng chǎn gèng duō de chǎn pǐn",
+        "wèi le jiàn zào gèng duō de dà dū shì",
+        "wèi le ràng rén men gèng cháng kāi chē chū mén"
+      ],
+      "ms": "Berdasarkan karangan, mengapakah kesedaran manusia tentang alam sekitar mesti ditingkatkan?",
+      "en": "According to the essay, why must people's environmental awareness be raised?",
+      "optionsMs": [
+        "Supaya berusaha mengelakkan alam sekitar dicemari lagi",
+        "Supaya kilang menghasilkan lebih banyak produk",
+        "Supaya lebih banyak bandar raya dibina",
+        "Supaya orang lebih kerap memandu keluar"
+      ],
+      "optionsEn": [
+        "To do our best to stop the environment being polluted again",
+        "So factories can make more products",
+        "To build more big cities",
+        "So people drive out more often"
+      ]
+    },
+    {
+      "q": "为了减少环境污染，下列哪一项做法最恰当？",
+      "options": [
+        "每天都开私家车出门",
+        "把工厂废弃物直接倒入河中",
+        "不焚烧垃圾，多乘搭公共交通",
+        "砍伐森林来建造更多工厂"
+      ],
+      "marks": 1,
+      "py": "wèi le jiǎn shǎo huán jìng wū rǎn xià liè nǎ yí xiàng zuò fǎ zuì qià dàng",
+      "optionsPy": [
+        "měi tiān dōu kāi sī jiā chē chū mén",
+        "bǎ gōng chǎng fèi qì wù zhí jiē dào rù hé zhōng",
+        "bù fén shāo lā jī duō chéng dā gōng gòng jiāo tōng",
+        "kǎn fá sēn lín lái jiàn zào gèng duō gōng chǎng"
+      ],
+      "ms": "Untuk mengurangkan pencemaran alam sekitar, tindakan manakah paling sesuai?",
+      "en": "To reduce environmental pollution, which action is the most suitable?",
+      "optionsMs": [
+        "Memandu kereta sendiri setiap hari",
+        "Membuang sisa kilang terus ke dalam sungai",
+        "Tidak membakar sampah dan lebih kerap menaiki pengangkutan awam",
+        "Menebang hutan untuk membina lebih banyak kilang"
+      ],
+      "optionsEn": [
+        "Driving a private car every day",
+        "Dumping factory waste straight into rivers",
+        "Not burning rubbish and using public transport more",
+        "Cutting down forests to build more factories"
+      ]
+    },
+    {
+      "q": "阿明家附近有一间工厂，常把废水排进河里。根据范文，这会带来什么影响？",
+      "options": [
+        "附近的农作物长得更好",
+        "河里的鱼类数量会增加",
+        "河流受污染，危害人和生物",
+        "河水会变得更清澈干净"
+      ],
+      "marks": 1,
+      "py": "ā míng jiā fù jìn yǒu yì jiān gōng chǎng cháng bǎ fèi shuǐ pái jìn hé lǐ gēn jù fàn wén zhè huì dài lái shén me yǐng xiǎng",
+      "optionsPy": [
+        "fù jìn de nóng zuò wù zhǎng de gèng hǎo",
+        "hé lǐ de yú lèi shù liàng huì zēng jiā",
+        "hé liú shòu wū rǎn wēi hài rén hé shēng wù",
+        "hé shuǐ huì biàn de gèng qīng chè gān jìng"
+      ],
+      "ms": "Sebuah kilang berhampiran rumah Ah Ming selalu membuang air sisa ke sungai. Berdasarkan karangan, apakah kesannya?",
+      "en": "A factory near Ah Ming's house often dumps waste water into the river. According to the essay, what will happen?",
+      "optionsMs": [
+        "Tanaman berhampiran tumbuh lebih baik",
+        "Bilangan ikan di sungai bertambah",
+        "Sungai tercemar dan membahayakan manusia serta hidupan",
+        "Air sungai menjadi lebih jernih dan bersih"
+      ],
+      "optionsEn": [
+        "Nearby crops grow better",
+        "The number of fish in the river increases",
+        "The river is polluted, harming people and living things",
+        "The river water becomes clearer and cleaner"
+      ]
+    }
+  ],
+  "pinyin": true
+}

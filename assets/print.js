@@ -14,21 +14,29 @@
 
   const HAN = /[\u3400-\u9fff]/;
   // Pinyin di atas aksara Cina, jika kuiz ada medan py / optionsPy.
+  // Perkataan rumi di celah hanzi (cth "Pukul Lima") kekal kecil; angka dan I/II/III sama besar dengan hanzi.
+  const LATIN = /([A-Za-z\u00c0-\u024f]{3,}(?:[ ’'][A-Za-z\u00c0-\u024f]+)*)/;
+  function addText(node, text) {
+    for (const part of text.split(LATIN)) {
+      if (!part) continue;
+      node.append(LATIN.test(part) && !/^[IVX]+$/.test(part) ? el('span', 'lat', part) : part);
+    }
+  }
   function zh(cls, text, py) {
     const n = el('span', cls);
     const toks = String(py || '').split(/\s+/).filter(Boolean);
-    if (!toks.length) { n.textContent = text; return n; }
+    if (!toks.length && !HAN.test(text)) { n.textContent = text; return n; }
     n.classList.add('zh');
     let k = 0, buf = '';
     for (const ch of String(text)) {
       if (HAN.test(ch) && k < toks.length) {
-        if (buf) { n.append(buf); buf = ''; }
+        if (buf) { addText(n, buf); buf = ''; }
         const r = el('span', 'rb');
         r.append(el('span', 'py', toks[k++]), el('span', 'hz', ch));
         n.append(r);
       } else buf += ch;
     }
-    if (buf) n.append(buf);
+    if (buf) addText(n, buf);
     return n;
   }
 

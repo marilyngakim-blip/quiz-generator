@@ -20,19 +20,27 @@
   // Pinyin di atas aksara Cina (q.py / q.optionsPy: satu suku kata bagi setiap aksara, ikut urutan)
   // dan terjemahan BM / BI (q.ms, q.en, q.optionsMs, q.optionsEn). Semua medan ini pilihan.
   const HAN = /[\u3400-\u9fff]/;
+  // Perkataan rumi di celah hanzi (cth "Pukul Lima") kekal kecil; angka dan I/II/III sama besar dengan hanzi.
+  const LATIN = /([A-Za-z\u00c0-\u024f]{3,}(?:[ ’'][A-Za-z\u00c0-\u024f]+)*)/;
+  function addText(node, text) {
+    for (const part of text.split(LATIN)) {
+      if (!part) continue;
+      node.append(LATIN.test(part) && !/^[IVX]+$/.test(part) ? el('span', { class: 'lat', text: part }) : part);
+    }
+  }
   function zh(text, py) {
     const span = el('span');
     const toks = String(py || '').split(/\s+/).filter(Boolean);
-    if (!toks.length) { span.textContent = text; return span; }
+    if (!toks.length && !HAN.test(text)) { span.textContent = text; return span; }
     span.className = 'zh';
     let k = 0, buf = '';
     for (const ch of String(text)) {
       if (HAN.test(ch) && k < toks.length) {
-        if (buf) { span.append(buf); buf = ''; }
+        if (buf) { addText(span, buf); buf = ''; }
         span.append(el('span', { class: 'rb' }, el('span', { class: 'py', text: toks[k++] }), el('span', { class: 'hz', text: ch })));
       } else buf += ch;
     }
-    if (buf) span.append(buf);
+    if (buf) addText(span, buf);
     return span;
   }
   function trLines(ms, en) {

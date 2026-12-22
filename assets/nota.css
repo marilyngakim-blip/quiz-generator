@@ -143,6 +143,7 @@ html { scroll-behavior: smooth; }
 .n-kt { display: flex; align-items: center; gap: 8px; margin: 16px 0 8px; font-size: 1.05rem; color: var(--c); }
 .n-kt .n-pic { width: 28px; height: 28px; }
 /* Kad ringkasan */
+.n-kad > .n-kt { grid-column: 1 / -1; margin: 8px 0 -2px; }
 .n-kad { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 10px; }
 .n-kc { border: 2px solid var(--line); border-top: 5px solid var(--c); border-radius: 16px; padding: 8px 12px 10px; background: #fffdf8; }
 .n-kc header { display: flex; align-items: center; gap: 6px; min-height: 44px; }
@@ -166,3 +167,25 @@ html { scroll-behavior: smooth; }
 .n-masa2 { margin-top: 6px; }
 @media (max-width: 480px) { .n-tl li { grid-template-columns: 84px minmax(0, 1fr) 40px; gap: 6px; } .n-y { min-width: 84px; font-size: .9rem; padding: 6px 4px; } .n-tl::before { left: 40px; } .n-tlb { padding: 6px 8px; } .n-tlb .n-pic { width: 26px; height: 26px; } }
 @media (min-width: 900px) { .n-tl li { grid-template-columns: 120px minmax(0, 1fr) 44px; } .n-y { min-width: 120px; } .n-tl::before { left: 58px; } }
+
+/* ---------- Jadual banding beza dan Jom kira BM (Geografi) ---------- */
+.n-bzw { margin-top: 14px; }
+.n-bzw > header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.n-bzw > header .n-kt { margin: 6px 0; }
+.n-bzw > header .n-say { width: 38px; height: 38px; flex: none; }
+.n-bzs { overflow-x: auto; border: 2px solid var(--line); border-radius: 16px; }
+.n-bz { width: 100%; border-collapse: collapse; background: #fff; }
+.n-bz th, .n-bz td { padding: 8px 10px; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
+.n-bz td + td, .n-bz thead th + th { border-left: 1px solid var(--line); }
+.n-bz thead th { border-top: 0; background: var(--c); }
+.n-bz thead .bm, .n-bz thead .bm .hl { color: #fff; font: 600 1.02rem/1.25 'Fredoka', sans-serif; }
+.n-bz tbody th { width: 26%; background: var(--cream); }
+.n-bz th, .n-bz td { font-size: .8rem; line-height: 1.4; }
+.n-bz .bm { font-size: .96rem; font-weight: 600; line-height: 1.4; }
+.n-bz tbody th .bm { font-weight: 800; }
+.n-bz.lebar4 { min-width: 600px; }
+.n-bz.lebar4 tbody th, .n-bz.lebar4 thead th:first-child { position: sticky; left: 0; z-index: 1; width: 17%; }
+.n-bm .n-kh .en { font-weight: 700; }
+.n-bm .n-langkah { font-weight: 600; }
+.n-kira .n-fig { margin: 8px 0; }
+@media (max-width: 480px) { .n-bz th, .n-bz td { padding: 7px 7px; } .n-bz .bm { font-size: .92rem; } .n-bz tbody th { width: 24%; } .n-bz.lebar th, .n-bz.lebar td { padding: 6px 4px; } .n-bz.lebar { table-layout: fixed; } .n-bz.lebar .bm { font-size: .765rem; } .n-bz.lebar tbody th { width: auto; } .n-bz.lebar thead th:first-child { width: 23.5%; } .n-bz.lebar th, .n-bz.lebar td { overflow-wrap: break-word; hyphens: auto; } .n-bz.lebar4 { min-width: 520px; } .n-kira .n-fig { margin: 8px -8px; } }

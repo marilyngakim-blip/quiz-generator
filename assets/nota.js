@@ -58,9 +58,17 @@
   function scene(svg) { const f = el('div', 'n-scene'); f.innerHTML = svg; return f; }
   const pair = d => el('div', null, utama(d), ...(!BM && d.ms && d.ms !== d.en ? [el('div', 'ms', d.ms)] : []));
 
-  // Bacaan BM: tahun Masihi, julat, anak panah dan emoji.
+  // Bacaan BM: ribuan, wang, suhu, arah, unit, tahun Masihi, julat, anak panah dan emoji.
   function bacaan(t) {
-    return ' ' + t.replace(/(\d)\s?M\b/g, '$1 Masihi').replace(/(\d)\s?[–-]\s?(\d)/g, '$1 hingga $2').replace(/[→➜]/g, ', ')
+    return ' ' + t.replace(/\u00a0/g, ' ').replace(/(\d) (?=\d{3}(?!\d))/g, '$1')
+      .replace(/RM\s?([\d.,]+) (juta|bilion)/g, '$1 $2 ringgit').replace(/RM\s?(\d+)\.00/g, '$1 ringgit').replace(/RM\s?0\.(\d\d)/g, '$1 sen').replace(/RM\s?(\d+)\.(\d\d)/g, '$1 ringgit $2 sen').replace(/RM\s?([\d.,]+)/g, '$1 ringgit')
+      .replace(/\bRG (\d{4,6})\b/g, (m, d) => 'R G ' + d.split('').join(' '))
+      .replace(/½/g, ' setengah').replace(/¼/g, ' suku')
+      .replace(/ − (?=\S)/g, ' tolak ').replace(/−(?=\d)/g, 'negatif ')
+      .replace(/ × /g, ' darab ').replace(/ ÷ /g, ' bahagi ').replace(/ = /g, ' sama dengan ').replace(/ \+ /g, ' tambah ').replace(/(\d) : (\d)/g, '$1 nisbah $2')
+      .replace(/°\s?C\b/g, ' darjah Celsius').replace(/°\s?([USTB])\b/g, (m, a) => ' darjah ' + { U: 'utara', S: 'selatan', T: 'timur', B: 'barat' }[a]).replace(/°/g, ' darjah')
+      .replace(/(\d) km\/j\b/g, '$1 kilometer sejam').replace(/(\d) km\b/g, '$1 kilometer').replace(/(\d) cm\b/g, '$1 sentimeter').replace(/(\d) mm\b/g, '$1 milimeter').replace(/(\d) m\b/g, '$1 meter').replace(/(\d)%/g, '$1 peratus').replace(/₂/g, ' 2').replace(/₄/g, ' 4')
+      .replace(/(\d)\s?M\b/g, '$1 Masihi').replace(/(\d)\s?[–-]\s?(\d)/g, '$1 hingga $2').replace(/[→➜]/g, ', ')
       .replace(/&/g, ' dan ').replace(/\bSM\b/g, 'Sebelum Masihi').replace(/[\u{1F000}-\u{1FAFF}\u2600-\u27BF\uFE0F]/gu, '').replace(/[“”"]/g, '').replace(/\s+/g, ' ').trim();
   }
   function speak(d, btn) {
@@ -114,12 +122,24 @@
   function kad(list) {
     const g = el('div', 'n-kad');
     list.forEach(k => {
+      if (k.hd) { g.append(el('h3', 'n-kt', k.hd)); return; }
       const ul = el('ul');
       k.l.forEach(x => ul.append(el('li', null, tebal(x))));
       g.append(el('div', 'n-kc', el('header', null, ...k.g.split('+').map(pic), el('b', null, k.t), say({ ms: k.t + '. ' + k.l.join('. ') })), ul));
     });
     return g;
   }
+  // Banding beza: {t: tajuk, k: [lajur], b: [[label, sel, sel…]]}
+  function banding(d) {
+    const tb = el('table', 'n-bz' + (d.k.length > 3 ? ' lebar4' : d.k.length > 2 ? ' lebar' : ''));
+    tb.append(el('thead', null, el('tr', null, el('th'), ...d.k.map(x => { const h = el('th', null, tebal(x)); h.scope = 'col'; return h; }))));
+    const body = el('tbody');
+    d.b.forEach(r => { const h = el('th', null, tebal(r[0])); h.scope = 'row'; body.append(el('tr', null, h, ...r.slice(1).map(x => el('td', null, tebal(x))))); });
+    tb.append(body);
+    const baca = d.b.map(r => r[0] + ': ' + r.slice(1).map((x, i) => d.k[i] + ', ' + x).join('; ')).join('. ');
+    return el('div', 'n-bzw', el('header', null, el('h3', 'n-kt', pic('balance-scale'), d.t), say({ ms: d.t + '. ' + baca })), el('div', 'n-bzs', tb));
+  }
+  const rajah = svg => { const f = el('div', 'n-fig'); f.innerHTML = svg; return f; };
   function render(data) {
     const b = data.bab.find(x => x.n === +q.get('bab')) || data.bab[0];
     const en = data.bahasa === 'en';
@@ -159,12 +179,13 @@
       const c = el('section', 'n-card n-sec', el('header', 'n-head', el('span', 'n-no', String(i + 1)), heading(s)));
       c.style.setProperty('--c', s.c);
       c.id = 's' + i;
-      if (s.rajah) { const f = el('div', 'n-fig'); f.innerHTML = s.rajah; c.append(f); }
+      [].concat(s.rajah || []).forEach(x => c.append(rajah(x)));
       s.b.forEach(x => c.append(el('div', 'n-row', el('div', 'n-kiri', scene(x.g), say(x)), pair(x))));
       if (s.kad) c.append(el('div', 'n-kadw', s.kadT ? el('h3', 'n-kt', s.kadT) : null, kad(s.kad)));
+      if (s.banding) s.banding.forEach(x => c.append(banding(x)));
       if (s.masa) c.append(el('div', 'n-masa2', el('h3', 'n-kt', pic('spiral-calendar'), s.masaT || 'Garis masa'), garis(s.masa)));
       if (s.kira) s.kira.forEach((k, j) => {
-        const box = el('div', 'n-kira', el('b', 'n-kh', pic('abacus'), el('span', null, en ? el('span', 'en', 'Let’s calculate ' + (j + 1) + ': ' + k.t.en) : el('span', 'en', zh({ zh: '算一算：', py: 'suàn yi suàn' }), zh(k.t)), el('span', 'ms', 'Jom kira' + (k.t.ms ? ': ' + k.t.ms : ' ' + (j + 1))))), line(k.q),
+        const box = el('div', 'n-kira', el('b', 'n-kh', pic('abacus'), el('span', null, BM ? el('span', 'en', 'Jom kira ' + (j + 1) + ': ' + k.t.ms) : en ? el('span', 'en', 'Let’s calculate ' + (j + 1) + ': ' + k.t.en) : el('span', 'en', zh({ zh: '算一算：', py: 'suàn yi suàn' }), zh(k.t)), BM ? null : el('span', 'ms', 'Jom kira' + (k.t.ms ? ': ' + k.t.ms : ' ' + (j + 1))))), line(k.q), k.r ? rajah(k.r) : null,
           el('div', 'n-rumus', ...k.f.map(x => el('div', null, x))));
         const ol = el('ol', 'n-langkah');
         k.l.forEach(x => ol.append(el('li', null, x)));
@@ -172,12 +193,13 @@
         c.append(box);
       });
       if (s.latih && s.latih.length) {
-        const box = el('div', 'n-kira n-latih', el('b', 'n-kh', pic('pencil'), el('span', null, en ? el('span', 'en', 'Your turn') : el('span', 'en', zh({ zh: '试一试', py: 'shì yi shì' })), el('span', 'ms', 'Giliran kamu'))));
+        const box = el('div', 'n-kira n-latih', el('b', 'n-kh', pic('pencil'), el('span', null, BM ? el('span', 'en', 'Giliran kamu') : en ? el('span', 'en', 'Your turn') : el('span', 'en', zh({ zh: '试一试', py: 'shì yi shì' })), BM ? null : el('span', 'ms', 'Giliran kamu'))));
+        if (s.latihR) box.append(rajah(s.latihR));
         s.latih.forEach((t, j) => {
           const ol = el('ol', 'n-langkah');
           t.l.forEach(x => ol.append(el('li', null, x)));
           box.append(el('div', 'n-uji', el('div', 'n-qno', String(j + 1) + '.'), line(t.q),
-            el('details', null, el('summary', null, en ? 'Tap for the working · Lihat jalan kira' : '看算法 · Lihat jalan kira'), ol, el('div', 'n-jawab', el('span', 'en', '✅ ' + t.a)))));
+            el('details', null, el('summary', null, BM ? 'Tekan untuk lihat jalan kira' : en ? 'Tap for the working · Lihat jalan kira' : '看算法 · Lihat jalan kira'), ol, el('div', 'n-jawab', el('span', 'en', '✅ ' + t.a)))));
         });
         c.append(box);
       }
@@ -226,7 +248,7 @@
 
   decorateHero();
   if (canSay) speechSynthesis.getVoices();
-  fetch('nota/' + id + '.json?v=20261222h').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
+  fetch('nota/' + id + '.json?v=20261222m').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
     if (e) console.error(e);
     document.getElementById('title').textContent = 'Nota tidak dijumpai';
     app.append(el('div', 'empty', 'Nota tidak dapat dimuatkan. Cuba muat semula.'));

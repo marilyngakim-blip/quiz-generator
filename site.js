@@ -124,6 +124,26 @@ window.SITE = {
     { tajuk: "Nota Chapter 12: Solar System (Sistem Suria)", url: 'nota.html?id=science-tingkatan-2&bab=12',
       subjek: 'Sains', tahap: 'Tingkatan 2', folder: 'Nota', emoji: '🪐', ket: 'English + BM · peta minda · 🔊' },
     { tajuk: "Nota Chapter 13: Meteoroid, Asteroid, Comet (Meteoroid, Asteroid, Komet)", url: 'nota.html?id=science-tingkatan-2&bab=13',
-      subjek: 'Sains', tahap: 'Tingkatan 2', folder: 'Nota', emoji: '☄️', ket: 'English + BM · peta minda · 🔊' }
+      subjek: 'Sains', tahap: 'Tingkatan 2', folder: 'Nota', emoji: '☄️', ket: 'English + BM · peta minda · 🔊' },
+    { tajuk: 'Nota Bab 1: Kerajaan Alam Melayu', url: 'nota.html?id=sejarah-tingkatan-2&bab=1',
+      subjek: 'Sejarah', tahap: 'Tingkatan 2', folder: 'Nota', emoji: '🗺️', ket: 'Nota mudah BM · peta minda · garis masa · 🔊' },
+    { tajuk: 'Nota Bab 2: Sistem Pemerintahan dan Kegiatan Ekonomi Masyarakat Kerajaan Alam Melayu', url: 'nota.html?id=sejarah-tingkatan-2&bab=2',
+      subjek: 'Sejarah', tahap: 'Tingkatan 2', folder: 'Nota', emoji: '👑', ket: 'Nota mudah BM · peta minda · garis masa · 🔊' },
+    { tajuk: 'Nota Bab 3: Sosiobudaya Masyarakat Kerajaan Alam Melayu', url: 'nota.html?id=sejarah-tingkatan-2&bab=3',
+      subjek: 'Sejarah', tahap: 'Tingkatan 2', folder: 'Nota', emoji: '📜', ket: 'Nota mudah BM · peta minda · garis masa · 🔊' },
+    { tajuk: 'Nota Bab 4: Agama, Kepercayaan dan Keunikan Warisan Masyarakat Kerajaan Alam Melayu', url: 'nota.html?id=sejarah-tingkatan-2&bab=4',
+      subjek: 'Sejarah', tahap: 'Tingkatan 2', folder: 'Nota', emoji: '🛕', ket: 'Nota mudah BM · peta minda · garis masa · 🔊' },
+    { tajuk: 'Nota Bab 5: Kesultanan Melayu Melaka', url: 'nota.html?id=sejarah-tingkatan-2&bab=5',
+      subjek: 'Sejarah', tahap: 'Tingkatan 2', folder: 'Nota', emoji: '⛵', ket: 'Nota mudah BM · peta minda · garis masa · 🔊' },
+    { tajuk: 'Nota Bab 6: Kesultanan Johor Riau', url: 'nota.html?id=sejarah-tingkatan-2&bab=6',
+      subjek: 'Sejarah', tahap: 'Tingkatan 2', folder: 'Nota', emoji: '🏯', ket: 'Nota mudah BM · peta minda · garis masa · 🔊' },
+    { tajuk: 'Nota Bab 7: Kesultanan Melayu Pahang, Perak, Terengganu dan Selangor', url: 'nota.html?id=sejarah-tingkatan-2&bab=7',
+      subjek: 'Sejarah', tahap: 'Tingkatan 2', folder: 'Nota', emoji: '🏰', ket: 'Nota mudah BM · peta minda · garis masa · 🔊' },
+    { tajuk: 'Nota Bab 8: Kerajaan Kedah, Kelantan, Negeri Sembilan dan Perlis', url: 'nota.html?id=sejarah-tingkatan-2&bab=8',
+      subjek: 'Sejarah', tahap: 'Tingkatan 2', folder: 'Nota', emoji: '🕌', ket: 'Nota mudah BM · peta minda · garis masa · 🔊' },
+    { tajuk: 'Nota Bab 9: Warisan Kerajaan Kedah, Kelantan, Negeri Sembilan dan Perlis', url: 'nota.html?id=sejarah-tingkatan-2&bab=9',
+      subjek: 'Sejarah', tahap: 'Tingkatan 2', folder: 'Nota', emoji: '🪁', ket: 'Nota mudah BM · peta minda · garis masa · 🔊' },
+    { tajuk: 'Nota Bab 10: Sarawak dan Sabah', url: 'nota.html?id=sejarah-tingkatan-2&bab=10',
+      subjek: 'Sejarah', tahap: 'Tingkatan 2', folder: 'Nota', emoji: '🛶', ket: 'Nota mudah BM · peta minda · garis masa · 🔊' }
   ]
 };

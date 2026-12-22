@@ -6,6 +6,7 @@
   const app = document.getElementById('app');
   const HAN = /[\u3400-\u9fff]/;
   const canSay = 'speechSynthesis' in window;
+  let BM = false; // nota BM sahaja (contoh Sejarah): data.bahasa === 'ms'
 
   function el(tag, cls, ...kids) {
     const n = document.createElement(tag);
@@ -15,13 +16,20 @@
   }
   // Pinyin di atas setiap hanzi (sama seperti laman kuiz).
   // Nota dwibahasa Inggeris–BM (d.en) guna teks biasa.
+  // **teks** = fakta penting (diserlahkan).
+  function tebal(t) {
+    const s = el('span', 'bm');
+    String(t).split(/\*\*(.+?)\*\*/).forEach((x, i) => { if (x) s.append(i % 2 ? el('b', 'hl', x) : x); });
+    return s;
+  }
   function utama(d) {
+    if (BM) return tebal(d.ms);
     if (d.en == null) return zh(d);
     const s = el('span', 'en', d.en);
     s.lang = 'en';
     return s;
   }
-  const teks = d => (d.en == null ? d.zh : d.en);
+  const teks = d => (BM ? String(d.ms).replace(/\*\*/g, '') : d.en == null ? d.zh : d.en);
   function zh(d) {
     const s = el('span', 'zh');
     s.lang = 'zh-CN';
@@ -48,16 +56,22 @@
     return i;
   }
   function scene(svg) { const f = el('div', 'n-scene'); f.innerHTML = svg; return f; }
-  const pair = d => el('div', null, utama(d), ...(d.ms && d.ms !== d.en ? [el('div', 'ms', d.ms)] : []));
+  const pair = d => el('div', null, utama(d), ...(!BM && d.ms && d.ms !== d.en ? [el('div', 'ms', d.ms)] : []));
 
+  // Bacaan BM: tahun Masihi, julat, anak panah dan emoji.
+  function bacaan(t) {
+    return ' ' + t.replace(/(\d)\s?M\b/g, '$1 Masihi').replace(/(\d)\s?[–-]\s?(\d)/g, '$1 hingga $2').replace(/[→➜]/g, ', ')
+      .replace(/&/g, ' dan ').replace(/\bSM\b/g, 'Sebelum Masihi').replace(/[\u{1F000}-\u{1FAFF}\u2600-\u27BF\uFE0F]/gu, '').replace(/[“”"]/g, '').replace(/\s+/g, ' ').trim();
+  }
   function speak(d, btn) {
     speechSynthesis.cancel();
     document.querySelectorAll('.on').forEach(b => b.classList.remove('on'));
     const en = d.en != null;
-    const u = new SpeechSynthesisUtterance(teks(d));
-    u.lang = en ? 'en-GB' : 'zh-CN';
-    u.rate = en ? 0.85 : 0.75;
-    const v = speechSynthesis.getVoices().find(x => (en ? /^en[-_]GB/i : /^(zh|cmn)[-_](CN|Hans)/i).test(x.lang));
+    const u = new SpeechSynthesisUtterance(BM ? bacaan(teks(d)) : teks(d));
+    const vs = speechSynthesis.getVoices();
+    const v = BM ? (vs.find(x => /^ms/i.test(x.lang)) || vs.find(x => /^id/i.test(x.lang))) : vs.find(x => (en ? /^en[-_]GB/i : /^(zh|cmn)[-_](CN|Hans)/i).test(x.lang));
+    u.lang = BM ? (v ? v.lang : 'ms-MY') : en ? 'en-GB' : 'zh-CN';
+    u.rate = BM ? 0.95 : en ? 0.85 : 0.75;
     if (v) u.voice = v;
     btn.classList.add('on');
     u.onend = u.onerror = () => btn.classList.remove('on');
@@ -73,7 +87,7 @@
     return b;
   }
   const line = d => el('div', 'n-row plain', pair(d), say(d));
-  const heading = d => el('h2', null, utama(d), el('div', 'ms', d.ms));
+  const heading = d => el('h2', null, utama(d), BM ? null : el('div', 'ms', d.ms));
 
   function toggle(label, cls, key) {
     const b = el('button', 'chip-btn');
@@ -90,15 +104,34 @@
     return b;
   }
 
+  // Garis masa: [{y: tahun, g: gambar, t: peristiwa}]
+  function garis(list) {
+    const ol = el('ol', 'n-tl');
+    list.forEach(m => ol.append(el('li', null, el('span', 'n-y', m.y), el('div', 'n-tlb', pic(m.g), tebal(m.t)), say({ ms: m.y + '. ' + m.t }))));
+    return ol;
+  }
+  // Kad ringkasan: [{g: 'a+b', t: tajuk, l: [baris]}]
+  function kad(list) {
+    const g = el('div', 'n-kad');
+    list.forEach(k => {
+      const ul = el('ul');
+      k.l.forEach(x => ul.append(el('li', null, tebal(x))));
+      g.append(el('div', 'n-kc', el('header', null, ...k.g.split('+').map(pic), el('b', null, k.t), say({ ms: k.t + '. ' + k.l.join('. ') })), ul));
+    });
+    return g;
+  }
   function render(data) {
     const b = data.bab.find(x => x.n === +q.get('bab')) || data.bab[0];
     const en = data.bahasa === 'en';
+    BM = data.bahasa === 'ms';
     const url = n => 'nota.html?id=' + id + '&bab=' + n;
     document.title = 'Nota ' + data.tajuk + ' – Bab ' + b.n + ' ' + teks(b);
     document.getElementById('title').textContent = teks(b);
-    document.getElementById('subtitle').textContent = 'Nota ' + data.tajuk + ' · Bab ' + b.n + ': ' + b.ms + ' (buku teks m.s. ' + b.hal + ')';
+    document.getElementById('subtitle').textContent = BM ? 'Nota ' + data.tajuk + ' · Bab ' + b.n + ' · buku teks m.s. ' + b.hal
+      : 'Nota ' + data.tajuk + ' · Bab ' + b.n + ': ' + b.ms + ' (buku teks m.s. ' + b.hal + ')';
 
     app.classList.toggle('n-en', en);
+    app.classList.toggle('n-bm', BM);
     const babs = el('nav', 'n-babs');
     babs.setAttribute('aria-label', 'Pilih bab');
     data.bab.forEach(x => {
@@ -108,17 +141,19 @@
       if (x === b) a.setAttribute('aria-current', 'page');
       babs.append(a);
     });
-    app.append(babs, el('div', 'n-tools', en ? toggle('English', 'no-en', 'nota.en') : toggle('Pinyin', 'no-py', 'nota.py'), toggle('BM', 'no-ms', 'nota.ms')));
+    app.append(babs);
+    if (!BM) app.append(el('div', 'n-tools', en ? toggle('English', 'no-en', 'nota.en') : toggle('Pinyin', 'no-py', 'nota.py'), toggle('BM', 'no-ms', 'nota.ms')));
     app.append(el('section', 'n-card n-inti', el('div', 'n-hero', ...b.h.map(pic)), line(b.inti)));
 
     if (b.peta) {
       const f = el('div', 'n-fig');
       f.innerHTML = b.peta;
-      const pc = el('section', 'n-card n-peta', el('h2', 'n-h', pic('world-map'), 'Peta minda ', en ? el('span', 'en', 'Mind map') : zh({ zh: '思维导图', py: 'sī wéi dǎo tú' })), f,
+      const pc = el('section', 'n-card n-peta', el('h2', 'n-h', pic('world-map'), 'Peta minda ', BM ? null : en ? el('span', 'en', 'Mind map') : zh({ zh: '思维导图', py: 'sī wéi dǎo tú' })), f,
         el('p', 'muted', 'Tekan satu kotak untuk pergi ke bahagian itu.'));
       pc.id = 'peta';
       app.append(pc);
     }
+    if (b.masa) app.append(el('section', 'n-card n-masa', el('h2', 'n-h', pic('spiral-calendar'), b.masaT || 'Garis masa'), garis(b.masa)));
 
     b.s.forEach((s, i) => {
       const c = el('section', 'n-card n-sec', el('header', 'n-head', el('span', 'n-no', String(i + 1)), heading(s)));
@@ -126,6 +161,8 @@
       c.id = 's' + i;
       if (s.rajah) { const f = el('div', 'n-fig'); f.innerHTML = s.rajah; c.append(f); }
       s.b.forEach(x => c.append(el('div', 'n-row', el('div', 'n-kiri', scene(x.g), say(x)), pair(x))));
+      if (s.kad) c.append(el('div', 'n-kadw', s.kadT ? el('h3', 'n-kt', s.kadT) : null, kad(s.kad)));
+      if (s.masa) c.append(el('div', 'n-masa2', el('h3', 'n-kt', pic('spiral-calendar'), s.masaT || 'Garis masa'), garis(s.masa)));
       if (s.kira) s.kira.forEach((k, j) => {
         const box = el('div', 'n-kira', el('b', 'n-kh', pic('abacus'), el('span', null, en ? el('span', 'en', 'Let’s calculate ' + (j + 1) + ': ' + k.t.en) : el('span', 'en', zh({ zh: '算一算：', py: 'suàn yi suàn' }), zh(k.t)), el('span', 'ms', 'Jom kira' + (k.t.ms ? ': ' + k.t.ms : ' ' + (j + 1))))), line(k.q),
           el('div', 'n-rumus', ...k.f.map(x => el('div', null, x))));
@@ -146,7 +183,7 @@
       }
       if (s.bayang) c.append(el('div', 'n-bayang', el('b', 'n-h', pic('thought-balloon'), en ? 'Imagine… · Bayangkan…' : 'Bayangkan…'), line(s.bayang)));
       if (b.peta) {
-        const back = el('a', 'n-balik', '⬆️ ', en ? el('span', 'en', 'Back to mind map') : zh({ zh: '回到思维导图', py: 'huí dào sī wéi dǎo tú' }), el('span', 'ms', 'Kembali ke peta minda'));
+        const back = BM ? el('a', 'n-balik', '⬆️ Kembali ke peta minda') : el('a', 'n-balik', '⬆️ ', en ? el('span', 'en', 'Back to mind map') : zh({ zh: '回到思维导图', py: 'huí dào sī wéi dǎo tú' }), el('span', 'ms', 'Kembali ke peta minda'));
         back.href = '#peta';
         c.append(back);
       }
@@ -155,8 +192,8 @@
 
     const grid = el('div', 'n-kata');
     b.kata.forEach(k => {
-      const t = el(canSay ? 'button' : 'div', null, scene(k.g), utama(k), el('div', 'ms', k.ms));
-      if (canSay) { t.type = 'button'; t.addEventListener('click', () => speak(k, t)); }
+      const t = el(canSay ? 'button' : 'div', null, scene(k.g), utama(k), el('div', 'ms', BM ? k.m : k.ms));
+      if (canSay) { t.type = 'button'; t.addEventListener('click', () => speak(BM ? { ms: k.ms + '. ' + k.m } : k, t)); }
       grid.append(t);
     });
     app.append(el('section', 'n-card', el('h2', 'n-h', pic('old-key'), en ? 'Key words · Kata kunci' : 'Kata kunci'), grid));
@@ -176,8 +213,8 @@
 
     const links = el('div', 'n-links');
     b.kuiz.forEach(k => {
-      const a = el('a', null, '✏️ Jom kuiz ' + (en ? 'Set ' : '') + k.split('-').pop());
-      a.href = 'quiz.html?id=' + encodeURIComponent(k);
+      const a = el('a', null, '✏️ Jom kuiz ' + (k.t || ((en ? 'Set ' : '') + k.split('-').pop())));
+      a.href = 'quiz.html?id=' + encodeURIComponent(k.id || k);
       links.append(a);
     });
     const next = data.bab.find(x => x.n === b.n + 1);
@@ -189,7 +226,7 @@
 
   decorateHero();
   if (canSay) speechSynthesis.getVoices();
-  fetch('nota/' + id + '.json?v=20261222e').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
+  fetch('nota/' + id + '.json?v=20261222h').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
     if (e) console.error(e);
     document.getElementById('title').textContent = 'Nota tidak dijumpai';
     app.append(el('div', 'empty', 'Nota tidak dapat dimuatkan. Cuba muat semula.'));

@@ -247,3 +247,5 @@ html { scroll-behavior: smooth; }
 .n-puisi > header .n-kt { margin: 0; }
 .n-zh .n-row > div, .n-zh .n-alir li > div, .n-zh .n-kosa .zh { text-wrap: pretty; }
 @media (max-width: 480px) { .n-puisi { padding: 10px 8px; } .n-zh .n-puisi .n-row .zh { font-size: 1.3rem; } .n-puisi .n-row.plain { grid-template-columns: minmax(0, 1fr) 38px; gap: 4px; } .n-puisi .n-row .n-say { width: 38px; height: 38px; } }
+.n-alir b.hl { color: color-mix(in srgb, var(--a) 82%, #000); }
+.nota .zh .py { font-family: 'Nunito', 'Noto Sans', sans-serif; }

@@ -122,7 +122,7 @@
 
   // Bacaan BM: ribuan, wang, suhu, arah, unit, tahun Masihi, julat, anak panah dan emoji.
   function bacaan(t) {
-    return ' ' + t.replace(/\u00ad/g, '').replace(/\u00a0/g, ' ').replace(/([A-Za-z])_(?=[A-Za-z])/g, '$1 ')
+    return ' ' + t.replace(/\u00ad/g, '').replace(/_{2,}/g, ', titik-titik, ').replace(/\u00a0/g, ' ').replace(/([A-Za-z])_(?=[A-Za-z])/g, '$1 ')
       .replace(/(\d) (Ω|kV|mA|V|A|W)(?![A-Za-z])/g, (m, d, u) => d + ' ' + { 'Ω': 'ohm', kV: 'kilovolt', mA: 'miliampere', V: 'volt', A: 'ampere', W: 'watt' }[u]).replace(/ \((Ω|V|A|W)\)/g, '')
       .replace(/(\d) (?=\d{3}(?!\d))/g, '$1')
       .replace(/RM\s?([\d.,]+) (juta|bilion)/g, '$1 $2 ringgit').replace(/RM\s?(\d+)\.00/g, '$1 ringgit').replace(/RM\s?0\.(\d\d)/g, '$1 sen').replace(/RM\s?(\d+)\.(\d\d)/g, '$1 ringgit $2 sen').replace(/RM\s?([\d.,]+)/g, '$1 ringgit')
@@ -281,7 +281,7 @@
       if (s.masa) c.append(el('div', 'n-masa2', el('h3', 'n-kt', pic('spiral-calendar'), s.masaT || 'Garis masa'), garis(s.masa)));
       if (s.kira) s.kira.forEach((k, j) => {
         const box = el('div', 'n-kira', el('b', 'n-kh', pic('abacus'), el('span', null, BM ? el('span', 'en', 'Jom kira ' + (j + 1) + ': ' + k.t.ms) : en ? mat(el('span', 'en'), 'Let’s calculate ' + (j + 1) + ': ' + k.t.en) : el('span', 'en', zh({ zh: '算一算：', py: 'suàn yi suàn' }), zh(k.t)), BM ? null : mat(el('span', 'ms'), 'Jom kira' + (k.t.ms ? ': ' + k.t.ms : ' ' + (j + 1))))), line(k.q), k.r ? rajah(k.r) : null,
-          el('div', 'n-rumus', ...k.f.map(x => mat(el('div'), x))));
+          k.f.length ? el('div', 'n-rumus', ...k.f.map(x => mat(el('div'), x))) : null);
         const ol = el('ol', 'n-langkah');
         k.l.forEach(x => ol.append(mat(el('li'), x)));
         box.append(ol, el('div', 'n-jawab', line(k.a)));
@@ -294,7 +294,7 @@
           const ol = el('ol', 'n-langkah');
           t.l.forEach(x => ol.append(mat(el('li'), x)));
           box.append(el('div', 'n-uji', el('div', 'n-qno', String(j + 1) + '.'), line(t.q),
-            el('details', null, el('summary', null, BM ? 'Tekan untuk lihat jalan kira' : en ? 'Tap for the working · Lihat jalan kira' : '看算法 · Lihat jalan kira'), ol, el('div', 'n-jawab', mat(el('span', 'en'), '✅ ' + t.a)))));
+            el('details', null, el('summary', null, BM ? (/^bahasa/.test(id) ? 'Tekan untuk lihat jawapan' : 'Tekan untuk lihat jalan kira') : en ? 'Tap for the working · Lihat jalan kira' : '看算法 · Lihat jalan kira'), ol, el('div', 'n-jawab', mat(el('span', 'en'), '✅ ' + t.a)))));
         });
         c.append(box);
       }
@@ -343,7 +343,7 @@
 
   decorateHero();
   if (canSay) speechSynthesis.getVoices();
-  fetch('nota/' + id + '.json?v=20261222t').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
+  fetch('nota/' + id + '.json?v=20261222u').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
     if (e) console.error(e);
     document.getElementById('title').textContent = 'Nota tidak dijumpai';
     app.append(el('div', 'empty', 'Nota tidak dapat dimuatkan. Cuba muat semula.'));

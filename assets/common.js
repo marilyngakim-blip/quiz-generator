@@ -30,6 +30,10 @@
   // Subjek kuiz: tajuk bermula dengan salah satu awalan subjek (diikuti ruang/tanda, bukan huruf).
   function subjectOf(title) {
     const t = String(title || '').toLowerCase().trim();
+    // Subjek pertandingan yang dikenali daripada kurungan, cth "Sains Tahun 3 (Kancil Alpha Set 1)" → Kancil Science.
+    const p = ((t.match(/\(([^)]*)\)\s*$/) || [])[1] || '').trim();
+    const khas = p && (SITE.SUBJEK || []).find(s => (s.kurungan || []).some(k => p.startsWith(k.toLowerCase())));
+    if (khas) return khas;
     return (SITE.SUBJEK || []).find(s => (s.awalan || [s.nama]).some(a => {
       a = a.toLowerCase();
       return t.startsWith(a) && !/[a-z]/.test(t.charAt(a.length));
@@ -68,6 +72,7 @@
       }
       if ((m = p.match(/^\s*(\d+)\./))) return { nama: 'Bab ' + m[1], susun: [1, 'Bab', +m[1]] };
       if (/^\s*Pemahaman/i.test(p)) return { nama: 'Pemahaman', susun: [2, 'Pemahaman', 0] };
+      if ((m = p.match(/^\s*Kancil\s+([a-z]+)/i))) return { nama: m[1], susun: [2, m[1], 0] }; // Alpha, Beta…
       if (/^\s*Kancil/i.test(p)) return { nama: 'Kancil Science', susun: [2, 'Kancil', 0] };
       return { nama: 'Lain-lain', susun: [9, '', 0] };
     }

@@ -19,6 +19,7 @@ window.SITE = {
   //  nama  : nama yang dipaparkan
   //  awalan: awal tajuk kuiz yang dikira sebagai subjek ini (huruf besar/kecil tidak penting)
   //  tahap : tahap yang ada subjek ini
+  //  kurungan: (pilihan) awal teks dalam kurungan tajuk, cth "Sains Tahun 3 (Kancil Alpha Set 1)" → Kancil Science
   SUBJEK: [
     { nama: 'Matematik',      awalan: ['Mathematics', 'Matematik'],  emoji: '🔢', warna: '#ff8a3d', tahap: ['Tingkatan 2', 'Tahun 6', 'Tahun 3'] },
     { nama: 'Sains',          awalan: ['Science', 'Sains'],          emoji: '🔬', warna: '#2bb3a3', tahap: ['Tingkatan 2', 'Tahun 6', 'Tahun 3'] },
@@ -28,7 +29,8 @@ window.SITE = {
     { nama: 'Sejarah',        awalan: ['Sejarah'],                   emoji: '🏛️', warna: '#c47f3a', tahap: ['Tingkatan 2', 'Tahun 6'] },
     { nama: 'Geografi',       awalan: ['Geografi'],                  emoji: '🌏', warna: '#3fae5a', tahap: ['Tingkatan 2'] },
     { nama: 'RBT',            awalan: ['RBT', 'Reka Bentuk'],        emoji: '🛠️', warna: '#8e6cd8', tahap: ['Tingkatan 2', 'Tahun 6'] },
-    { nama: 'Kangaroo Math',  awalan: ['Kangaroo'],                  emoji: '🦘', warna: '#e0a800', tahap: ['Tingkatan 2', 'Tahun 6', 'Tahun 3'] }
+    { nama: 'Kangaroo Math',  awalan: ['Kangaroo'],                  emoji: '🦘', warna: '#e0a800', tahap: ['Tingkatan 2', 'Tahun 6', 'Tahun 3'] },
+    { nama: 'Kancil Science', awalan: ['Kancil'], kurungan: ['Kancil'], emoji: '🦌', warna: '#a8683a', tahap: ['Tahun 6', 'Tahun 3'] }
   ],
 
   // Folder khas: id kuiz → nama folder (mengatasi folder automatik daripada tajuk).

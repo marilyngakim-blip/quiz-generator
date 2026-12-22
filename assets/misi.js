@@ -1,0 +1,302 @@
+// Papan Misi: jadual harian, bintang dan kemajuan ke sasaran.
+// Misi kuiz siap secara automatik daripada tab Markah. Piano dan baca buku ditanda sendiri dan disimpan
+// dalam tab Draf (QuizId "papan-misi"), supaya sama di semua peranti.
+(function () {
+  const { SITE, LAIN, decorateHero, subjectOf, levelOf, folderOf, store, currentKid, api, getHistory, byQuiz, pctOf } = window.KUIZ;
+  const C = window.MISI;
+  const $ = id => document.getElementById(id);
+  const HARI = ['Ahad', 'Isnin', 'Selasa', 'Rabu', 'Khamis', 'Jumaat', 'Sabtu'];
+  const ID_TANDA = 'papan-misi';
+  const MAIN_MAIN = 15;            // bawah peratus ini dianggap tidak dijawab betul-betul; tidak masuk purata
+  let kuiz = null, sejarah = [], sumber = '', tanda = {}, awan = true, pilih = '', urutan = 0;
+
+  decorateHero();
+  function el(tag, cls, text) {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+  /* ---------- Tarikh (waktu Malaysia, UTC+8) ---------- */
+  const kunciHari = t => new Date(new Date(t).getTime() + 8 * 36e5).toISOString().slice(0, 10);
+  const hariIni = () => kunciHari(Date.now());
+  const tambah = (k, n) => new Date(Date.parse(k + 'T00:00:00Z') + n * 864e5).toISOString().slice(0, 10);
+  const namaHari = k => HARI[new Date(k + 'T00:00:00Z').getUTCDay()];
+  const isnin = k => tambah(k, -((new Date(k + 'T00:00:00Z').getUTCDay() + 6) % 7));
+  const subjek = n => (SITE.SUBJEK || []).find(s => s.nama === n) || LAIN;
+
+  /* ---------- Tanda piano/buku ---------- */
+  const kSimpan = n => 'misi.' + n.toLowerCase(), kTunggu = n => 'misiTunggu.' + n.toLowerCase();
+  const bacaJ = (k, lalai) => { try { return JSON.parse(store.get(k)) || lalai; } catch (e) { return lalai; } };
+  function guna(t, ops) {
+    ops.forEach(([hari, huruf, ada]) => {
+      const s = new Set(t[hari] || '');
+      if (ada) s.add(huruf); else s.delete(huruf);
+      if (s.size) t[hari] = [...s].sort().join(''); else delete t[hari];
+    });
+    return t;
+  }
+  let giliran = Promise.resolve();
+  // Baca tanda dari Sheet, tambah perubahan yang belum dihantar, kemudian simpan semula.
+  function segerak(nama) {
+    const kerja = async () => {
+      const ops = bacaJ(kTunggu(nama), []);
+      let t;
+      try {
+        const r = await api({ action: 'loadDraft', quizId: ID_TANDA, nama: nama });
+        if (!r.ok) throw new Error(r.error);
+        let d = {};
+        try { d = JSON.parse(r.data || '{}').d || {}; } catch (e) { /* data rosak: mula semula */ }
+        t = guna(d, ops);
+        if (ops.length) {
+          const s = await api({ action: 'saveDraft', quizId: ID_TANDA, nama: nama, data: JSON.stringify({ d: t }) });
+          if (!s.ok) throw new Error(s.error);
+          store.set(kTunggu(nama), JSON.stringify(bacaJ(kTunggu(nama), []).slice(ops.length)));
+        }
+        awan = true;
+        t = guna(t, bacaJ(kTunggu(nama), []));
+        store.set(kSimpan(nama), JSON.stringify(t));
+      } catch (e) {
+        awan = false;
+        t = bacaJ(kSimpan(nama), {});
+      }
+      if ((currentKid() || {}).nama === nama) tanda = t;
+    };
+    giliran = giliran.then(kerja, kerja);
+    return giliran;
+  }
+  function togol(hari, huruf) {
+    const nama = currentKid().nama;
+    const ada = !(tanda[hari] || '').includes(huruf);
+    guna(tanda, [[hari, huruf, ada]]);
+    store.set(kSimpan(nama), JSON.stringify(tanda));
+    store.set(kTunggu(nama), JSON.stringify(bacaJ(kTunggu(nama), []).concat([[hari, huruf, ada]])));
+    render();
+    segerak(nama).then(() => { if ((currentKid() || {}).nama === nama) render(); });
+  }
+
+  /* ---------- Kira misi satu hari ---------- */
+  function misiHari(hari) {
+    const j = ((C.JADUAL || {})[currentKid().nama] || {})[namaHari(hari)];
+    if (!j) return null;
+    const hariItu = sejarah.filter(r => r.hari === hari);
+    const senarai = [j[0], j[1]].map(n => {
+      const cuba = hariItu.filter(r => r.subjek === n);
+      const terbaik = cuba.slice().sort((a, b) => b.pct - a.pct)[0] || null;
+      const siap = !!terbaik && terbaik.pct >= C.SELESAI_MIN;
+      return { jenis: 'kuiz', nama: n, terbaik, siap, bintang: siap ? (terbaik.pct >= C.SASARAN ? 2 : 1) : 0, maks: 2 };
+    });
+    const t = tanda[hari] || '';
+    senarai.push({ jenis: 'tanda', huruf: 'p', emoji: '🎹', nama: 'Piano', siap: t.includes('p'), bintang: t.includes('p') ? 1 : 0, maks: 1 },
+      { jenis: 'tanda', huruf: 'b', emoji: '📖', nama: 'Baca ' + j[2], siap: t.includes('b'), bintang: t.includes('b') ? 1 : 0, maks: 1 });
+    const siap = senarai.filter(m => m.siap).length;
+    const semua = siap === senarai.length;
+    return { senarai, siap, semua, bintang: senarai.reduce((n, m) => n + m.bintang, 0) + (semua ? 2 : 0) };
+  }
+  function jumlah() {
+    let n = 0, runtun = 0;
+    const kini = hariIni();
+    for (let h = C.MULA; h <= kini; h = tambah(h, 1)) {
+      const m = misiHari(h);
+      if (!m) continue;
+      n += m.bintang;
+      if (m.semua) runtun++; else if (h !== kini) runtun = 0;   // hari ini belum tamat: jangan putuskan runtun
+    }
+    return { n, runtun };
+  }
+
+  /* ---------- Cadangan kuiz ---------- */
+  function cadang(namaSubjek) {
+    const tahap = currentKid().tahap;
+    const susun = q => { const f = folderOf(q.title, q.id); return f.nama === 'Simulasi' ? [4, '', 0] : f.susun; };
+    const kolam = kuiz.filter(q => subjectOf(q.title).nama === namaSubjek && levelOf(q.title) === tahap)
+      .map(q => ({ q, s: susun(q) }))
+      .sort((a, b) => a.s[0] - b.s[0] || String(a.s[1]).localeCompare(String(b.s[1])) || a.s[2] - b.s[2] ||
+        a.q.title.localeCompare(b.q.title, 'ms', { numeric: true })).map(x => x.q);
+    const akhir = new Map();
+    byQuiz(sejarah).forEach((a, id) => akhir.set(id, a[a.length - 1]));
+    const hari = hariIni();
+    const lemah = kolam.filter(q => akhir.has(q.id) && akhir.get(q.id).pct < C.SASARAN)
+      .sort((a, b) => (akhir.get(b.id).hari === hari) - (akhir.get(a.id).hari === hari) || akhir.get(a.id).pct - akhir.get(b.id).pct)[0];
+    const baharu = kolam.find(q => !akhir.has(q.id));
+    const out = [];
+    if (baharu) out.push([baharu, 'Kuiz baharu, ' + baharu.questionCount + ' soalan']);
+    if (lemah) out.push([lemah, 'Baiki markah ' + akhir.get(lemah.id).pct + '%']);
+    if (!out.length && kolam.length) out.push([kolam.slice().sort((a, b) => String((akhir.get(a.id) || {}).at || '').localeCompare(String((akhir.get(b.id) || {}).at || '')))[0], 'Ulang kaji']);
+    return out;
+  }
+
+  /* ---------- Paparan ---------- */
+  function renderKids() {
+    const me = currentKid(), box = $('kids');
+    box.innerHTML = '';
+    (SITE.ANAK || []).forEach(k => {
+      const b = el('button', 'kid' + (me && me.nama === k.nama ? ' active' : ''));
+      b.type = 'button';
+      b.setAttribute('aria-pressed', !!(me && me.nama === k.nama));
+      b.append(el('span', 'e', k.emoji || '🙂'), el('b', null, k.nama), el('small', null, k.tahap || ''));
+      b.addEventListener('click', () => { store.set('anak', k.nama); pilih = ''; muat(); });
+      box.append(b);
+    });
+    $('sapa').textContent = me ? 'Jom siapkan misi, ' + me.nama + '!' : 'Siapa yang ada misi hari ini?';
+  }
+
+  function render() {
+    const kini = hariIni();
+    if (!pilih) pilih = kini;
+    const m = misiHari(kini);
+    if (!m) { $('isi').classList.add('hidden'); $('tunggu').classList.remove('hidden'); $('tunggu').textContent = 'Belum ada jadual untuk nama ini dalam misi-data.js.'; return; }
+    const { n, runtun } = jumlah();
+    $('tunggu').classList.add('hidden');
+    $('isi').classList.remove('hidden');
+    $('ring').style.setProperty('--p', m.siap / m.senarai.length * 100);
+    $('siap').textContent = m.siap + '/' + m.senarai.length;
+    $('bintang').textContent = '⭐ ' + n;
+    $('runtun').textContent = runtun ? '🔥 ' + runtun + ' hari penuh berturut-turut' : 'Siapkan 4 misi untuk mula 🔥';
+    const nota = [];
+    if (sumber === 'local') nota.push('Google Sheet tidak dapat dihubungi, jadi markah kuiz mungkin belum terkini.');
+    if (!awan) nota.push('Tanda piano dan buku disimpan dalam peranti ini dahulu.');
+    $('nota').textContent = nota.join(' ');
+    $('nota').classList.toggle('hidden', !nota.length);
+
+    const w = $('minggu');
+    w.innerHTML = '';
+    for (let i = 0; i < 7; i++) {
+      const h = tambah(isnin(kini), i), x = misiHari(h), depan = h > kini, dikira = h >= C.MULA;
+      const b = el('button', 'hari' + (dikira && x.semua ? ' penuh' : '') + (h === kini ? ' kini' : '') + (h === pilih ? ' pilih' : ''));
+      b.type = 'button';
+      b.append(namaHari(h).slice(0, 3), el('b', null, depan || !dikira ? '·' : x.semua ? '⭐' : String(x.siap)), el('small', null, depan || !dikira ? '' : x.siap + '/4'));
+      b.setAttribute('aria-label', namaHari(h) + (depan ? ', belum tiba' : dikira ? ', ' + x.siap + ' daripada 4 misi siap' : ''));
+      b.setAttribute('aria-pressed', h === pilih);
+      b.addEventListener('click', () => { pilih = h; render(); });
+      w.append(b);
+    }
+    renderMisi(kini);
+    renderHadiah(n);
+    renderSasaran(kini);
+    if (m.semua && store.get('misiRaikan.' + currentKid().nama) !== kini) { store.set('misiRaikan.' + currentKid().nama, kini); konfeti(); }
+  }
+
+  function renderMisi(kini) {
+    const m = misiHari(pilih), depan = pilih > kini, sebelum = pilih < C.MULA, box = $('misi');
+    $('tajukHari').textContent = pilih === kini ? 'Misi hari ini, ' + namaHari(pilih) : 'Misi ' + namaHari(pilih);
+    box.innerHTML = '';
+    if (m.semua && !depan) box.append(el('p', 'm-nota', 'Semua misi siap! Bonus ⭐⭐ sudah ditambah.'));
+    m.senarai.forEach(t => {
+      const d = el('div', 'tugas' + (t.siap ? ' siap' : ''));
+      const a = el('div', 'tg-atas'), nm = el('div', 'tg-n');
+      let ket;
+      if (t.jenis === 'tanda') ket = t.siap ? 'Siap' : 'Tanda selepas siap';
+      else if (t.siap) ket = 'Siap, ' + t.terbaik.pct + '%' + (t.terbaik.pct < C.SASARAN ? '. Capai ' + C.SASARAN + '% untuk satu lagi ⭐' : '');
+      else if (t.terbaik) ket = 'Markah ' + t.terbaik.pct + '%. Cuba lagi, perlu sekurang-kurangnya ' + C.SELESAI_MIN + '%';
+      else ket = pilih < kini ? 'Tidak dibuat' : 'Jawab satu kuiz';
+      nm.append(el('b', null, t.nama), el('span', null, ket));
+      a.append(el('span', 'tg-e', t.jenis === 'kuiz' ? subjek(t.nama).emoji : t.emoji), nm);
+      if (t.jenis === 'kuiz') a.append(el('span', 'tg-b', t.bintang ? '⭐'.repeat(t.bintang) : ''));
+      else {
+        const b = el('button', 'tanda', t.siap ? 'Batal' : 'Dah siap');
+        b.type = 'button';
+        b.setAttribute('aria-label', (t.siap ? 'Batalkan tanda ' : 'Tanda siap ') + t.nama);
+        b.disabled = depan || sebelum;
+        b.addEventListener('click', () => togol(pilih, t.huruf));
+        a.append(b);
+      }
+      d.append(a);
+      if (t.jenis === 'kuiz' && pilih === kini && t.bintang < 2) {
+        const k = el('div', 'tg-k');
+        const c = cadang(t.nama);
+        c.forEach(([q, ket2]) => {
+          const l = el('a', null, q.title);
+          l.href = 'quiz.html?id=' + encodeURIComponent(q.id);
+          l.append(el('small', null, ket2));
+          k.append(l);
+        });
+        if (!c.length) k.append(el('span', 'muted', 'Belum ada kuiz untuk subjek ini.'));
+        d.append(k);
+      }
+      box.append(d);
+    });
+  }
+
+  function baris(kiri, kanan, p, garis, bawah) {
+    const d = el('div', 'brs'), a = el('div', 'brs-a'), t = el('div', 'trek' + (p >= (garis || 100) ? ' cukup' : '')), i = el('i');
+    a.append(el('span', null, kiri), el('span', null, kanan));
+    i.style.width = Math.min(100, p) + '%';
+    t.append(i);
+    if (garis) { const u = el('u'); u.style.left = garis + '%'; t.append(u); }
+    d.append(a, t, el('small', null, bawah));
+    return d;
+  }
+
+  function renderHadiah(n) {
+    const box = $('hadiah');
+    box.innerHTML = '';
+    let sudah = false;
+    (C.HADIAH || []).forEach(h => {
+      const buka = n >= h.bintang;
+      if (!buka && sudah) { box.append(baris('🔒 ' + h.nama, h.bintang + ' ⭐', 0, 0, '')); return; }
+      if (!buka) sudah = true;
+      box.append(baris(h.emoji + ' ' + h.nama, h.bintang + ' ⭐', n / h.bintang * 100, 0,
+        buka ? 'Sudah dibuka! Tunjukkan pada ibu.' : 'Lagi ' + (h.bintang - n) + ' bintang'));
+    });
+  }
+
+  function renderSasaran(kini) {
+    const box = $('sasaran');
+    box.innerHTML = '';
+    const j = C.JADUAL[currentKid().nama], nama = [...new Set(Object.values(j).flatMap(x => [x[0], x[1]]))];
+    const tahap = currentKid().tahap;
+    const purata = s => {
+      const a = [...byQuiz(sejarah.filter(r => r.subjek === s && r.tahap === tahap && r.pct >= MAIN_MAIN)).values()].map(x => x[x.length - 1].pct);
+      return a.length ? { p: Math.round(a.reduce((x, y) => x + y, 0) / a.length), n: a.length } : null;
+    };
+    const fasa = (C.KANGAROO || []).filter(f => f.dari <= kini).pop();
+    nama.map(s => ({ s, r: purata(s), kang: s === 'Kangaroo Math' })).sort((a, b) => a.kang - b.kang || (a.r ? a.r.p : 101) - (b.r ? b.r.p : 101)).forEach(({ s, r, kang }) => {
+      const g = kang && fasa ? fasa.sasaran : C.SASARAN;
+      const label = subjek(s).emoji + ' ' + s + (kang ? ' (sasaran GOLD)' : '');
+      const beza = r ? (r.p >= g ? 'Sasaran ' + g + '% tercapai' : 'Lagi ' + (g - r.p) + '% ke sasaran ' + g + '%') + ' · ' + r.n + ' kuiz' : 'Belum ada kuiz dijawab';
+      box.append(baris(label, r ? r.p + '%' : '–', r ? r.p : 0, g, (kang && fasa ? fasa.nama + ' · ' : '') + beza));
+    });
+    box.append(el('p', 'muted', 'Purata markah cubaan terkini setiap kuiz.'));
+  }
+
+  function konfeti() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const w = ['#ff8a3d', '#ffc145', '#2bb3a3', '#5b8def', '#ff6b6b'];
+    for (let i = 0; i < 70; i++) {
+      const c = el('span', 'confetti');
+      c.style.cssText = 'left:' + Math.random() * 100 + 'vw;background:' + w[i % 5] + ';animation-duration:' + (2.2 + Math.random() * 2) + 's;animation-delay:' + Math.random() * .6 + 's';
+      document.body.append(c);
+      setTimeout(() => c.remove(), 5000);
+    }
+  }
+
+  $('cara').append(...['Siapkan kuiz subjek hari itu dengan markah ' + C.SELESAI_MIN + '% ke atas: 1 ⭐',
+    'Capai ' + C.SASARAN + '% ke atas pada kuiz itu: tambah 1 ⭐', 'Piano: 1 ⭐', 'Baca buku: 1 ⭐',
+    'Siap keempat-empat misi: bonus 2 ⭐ (paling banyak 8 ⭐ sehari)', 'Kuiz mesti dijawab pada hari itu dan guna nama kamu sendiri.'].map(t => el('li', null, t)));
+
+  async function muat(senyap) {
+    renderKids();
+    const me = currentKid();
+    if (!me) return;
+    const no = ++urutan;
+    if (!senyap) { $('isi').classList.add('hidden'); $('tunggu').classList.remove('hidden'); $('tunggu').textContent = '⏳ Memuatkan misi ' + me.nama + '…'; }
+    const [h] = await Promise.all([getHistory(me.nama), segerak(me.nama),
+      kuiz ? null : fetch('quizzes/index.json', { cache: 'no-store' }).then(r => r.json()).then(x => { kuiz = x.filter(q => q.id !== 'contoh'); }).catch(() => {})]);
+    if (no !== urutan) return;       // anak lain sudah dipilih
+    if (!kuiz) { $('tunggu').textContent = 'Senarai kuiz tidak dapat dimuatkan. Semak internet dan muat semula laman.'; return; }
+    sumber = h.source;
+    sejarah = h.items.map(r => ({ quizId: r.quizId, title: r.title, attempt: r.attempt, at: r.at, pct: pctOf(r),
+      hari: isNaN(new Date(r.at)) ? '' : kunciHari(r.at), subjek: subjectOf(r.title).nama, tahap: levelOf(r.title) }));
+    render();
+  }
+  muat();
+  // Kembali dari kuiz atau buka semula telefon: kemas kini misi.
+  window.addEventListener('pageshow', e => { if (e.persisted) muat(true); });
+  let tarikh = hariIni();
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) return;
+    if (tarikh !== hariIni()) { tarikh = hariIni(); pilih = ''; }
+    muat(true);
+  });
+})();

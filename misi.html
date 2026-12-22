@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Papan Misi</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+  <meta name="theme-color" content="#ff9f43">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=20261223m">
+  <link rel="stylesheet" href="assets/misi.css?v=20261223a">
+</head>
+<body>
+  <header class="hero small">
+    <a class="back" href="index.html">⬅ Muka depan</a>
+    <h1>Papan Misi</h1>
+    <p class="sub" id="sapa"></p>
+  </header>
+  <main class="wrap narrow">
+    <section class="who"><div class="kids" id="kids"></div></section>
+    <p class="card" id="tunggu" role="status">Pilih nama kamu di atas.</p>
+    <div id="isi" class="hidden">
+      <section class="m-atas">
+        <div class="m-ring" id="ring"><div><b id="siap"></b><small>misi siap</small></div></div>
+        <div class="m-bintang"><b id="bintang"></b><span id="runtun"></span></div>
+      </section>
+      <p class="m-nota hidden" id="nota"></p>
+      <h2 class="m-h">Minggu ini</h2>
+      <div class="minggu" id="minggu"></div>
+      <h2 class="m-h" id="tajukHari"></h2>
+      <section id="misi"></section>
+      <h2 class="m-h">Hadiah</h2>
+      <section class="card" id="hadiah"></section>
+      <h2 class="m-h">Menuju sasaran</h2>
+      <section class="card" id="sasaran"></section>
+      <details class="card m-cara"><summary>Cara kumpul bintang</summary><ul id="cara"></ul></details>
+    </div>
+  </main>
+  <footer></footer>
+  <script src="site.js?v=20261223a"></script>
+  <script src="misi-data.js?v=20261223a"></script>
+  <script src="config.js?v=20261217"></script>
+  <script src="assets/common.js?v=20261222w"></script>
+  <script src="assets/misi.js?v=20261223a"></script>
+</body>
+</html>

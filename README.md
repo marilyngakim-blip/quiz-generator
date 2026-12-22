@@ -138,6 +138,14 @@ selepas mengemas kini `Code.gs`). Jika Sheet tidak dapat dihubungi, rekod dalam 
 Tab **Markah**: masa, kuiz, nama, kelas, nombor cubaan, markah, peratus dan jawapan murid.
 Lajur **Cubaan** menunjukkan jika murid menjawab lebih daripada sekali.
 
+## Papan Misi (`misi.html`)
+
+Empat misi setiap hari mengikut jadual anak: dua kuiz subjek, piano dan baca buku.
+- Misi kuiz siap sendiri apabila anak menjawab kuiz subjek itu pada hari yang sama (40% ke atas).
+- Piano dan baca buku ditanda oleh anak. Tanda disimpan dalam tab **Draf** (QuizId `papan-misi`); **jangan padam baris itu**.
+- Bintang dikira semula daripada tab Markah dan tanda itu, bermula dari tarikh `MULA`.
+- Jadual, hadiah, bilangan bintang dan fasa Kangaroo: ubah dalam [`misi-data.js`](misi-data.js).
+
 ## Analisis Kelemahan (`analisis.html`)
 
 Laman untuk guru/ibu bapa: subtopik paling lemah setiap murid dan seluruh kelas, soalan yang dijawab salah,

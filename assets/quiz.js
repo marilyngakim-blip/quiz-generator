@@ -632,7 +632,8 @@
       el('p', { class: 'muted', text: 'Tatal ke bawah untuk semak jawapan.' }),
       el('div', { class: 'actions' },
         el('a', { class: 'btn teal', href: location.href, text: '🔁 Cuba lagi' }),
-        el('a', { class: 'btn', href: 'index.html', text: '🏠 Kuiz lain' })));
+        el('a', { class: 'btn', href: 'index.html', text: '🏠 Kuiz lain' }),
+        el('a', { class: 'btn ghost', href: 'misi.html', text: '🎯 Papan Misi' })));
     app.prepend(summary);
     app.children[1].classList.remove('lift');
     window.scrollTo({ top: 0, behavior: 'smooth' });

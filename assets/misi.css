@@ -1,0 +1,44 @@
+/* Papan Misi */
+.m-h { font-size: 1.3rem; margin: 24px 0 10px; }
+.m-atas { display: flex; align-items: center; justify-content: center; gap: 22px; margin: 16px 0 4px; }
+.m-ring { --p: 0; width: 116px; height: 116px; border-radius: 50%; flex: none; display: grid; place-items: center;
+  background: conic-gradient(var(--teal) calc(var(--p) * 1%), var(--line) 0); }
+.m-ring > div { width: 90px; height: 90px; border-radius: 50%; background: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.m-ring b { font-family: 'Fredoka', sans-serif; font-size: 1.8rem; line-height: 1; }
+.m-ring small { color: var(--muted); font-weight: 700; }
+.m-bintang b { display: block; font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 2.3rem; line-height: 1.1; }
+.m-bintang span { font-weight: 700; color: var(--muted); }
+.m-nota { background: var(--cream); border-radius: 14px; padding: 10px 14px; font-weight: 700; }
+.minggu { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+.hari { border: 2px solid var(--line); background: #fff; color: var(--ink); border-radius: 14px; padding: 8px 0 6px; min-height: 64px; cursor: pointer; font-weight: 800; font-size: .85rem; text-align: center; }
+.hari b { display: block; font-size: 1.15rem; line-height: 1.4; }
+.hari small { color: var(--muted); }
+.hari.penuh { background: var(--ok-bg); border-color: var(--ok); }
+.hari.kini { border-color: var(--orange); }
+.hari.pilih { background: var(--ink); border-color: var(--ink); color: #fff; }
+.hari.pilih small { color: #fff; }
+.tugas { background: #fff; border-radius: 20px; padding: 14px; margin: 10px 0; border: 2px solid var(--line); }
+.tugas.siap { background: var(--ok-bg); border-color: var(--ok); }
+.tg-atas { display: flex; align-items: center; gap: 12px; }
+.tg-e { font-size: 1.9rem; flex: none; width: 44px; text-align: center; }
+.tg-n { flex: 1; min-width: 0; }
+.tg-n b { display: block; font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 1.12rem; }
+.tg-n span { color: var(--muted); font-weight: 700; font-size: .92rem; }
+.siap .tg-n span { color: #1f6b3f; }
+.tg-b { flex: none; font-weight: 800; }
+.tg-k { display: grid; gap: 8px; margin-top: 12px; }
+.tg-k a { display: block; text-decoration: none; color: var(--ink); background: var(--cream); border-radius: 14px; padding: 11px 14px; font-weight: 800; overflow-wrap: anywhere; }
+.tg-k a small { display: block; color: var(--muted); font-weight: 700; }
+.tanda { flex: none; min-height: 44px; border: 0; border-radius: 999px; padding: 8px 16px; background: var(--teal-d); color: #fff; font-weight: 800; cursor: pointer; }
+.siap .tanda { background: #fff; color: var(--ink); border: 2px solid var(--ok); }
+.tanda:disabled { opacity: .5; cursor: default; }
+.brs + .brs { margin-top: 14px; }
+.brs-a { display: flex; justify-content: space-between; gap: 10px; font-weight: 800; }
+.brs-a span:last-child { white-space: nowrap; }
+.brs small { color: var(--muted); font-weight: 700; }
+.trek { position: relative; height: 12px; border-radius: 9px; background: var(--cream); margin: 6px 0 4px; }
+.trek i { display: block; height: 100%; border-radius: 9px; background: #e0a020; }
+.trek.cukup i { background: var(--ok); }
+.trek u { position: absolute; top: -3px; bottom: -3px; width: 3px; border-radius: 2px; background: var(--ink); }
+.m-cara summary { cursor: pointer; font-weight: 800; }
+.m-cara ul { padding-left: 20px; margin-bottom: 0; }

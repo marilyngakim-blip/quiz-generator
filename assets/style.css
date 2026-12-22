@@ -424,3 +424,6 @@ footer b { font-family: 'Fredoka', sans-serif; color: var(--orange); font-weight
   .pt-isi { max-height: 66vh; overflow-y: auto; }
   .pt-tutup { display: none; }
 }
+
+/* Butang Papan Misi di muka depan */
+.misi-btn { display: inline-block; margin-top: 14px; text-decoration: none; }

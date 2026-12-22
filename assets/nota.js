@@ -127,7 +127,7 @@
       if (s.rajah) { const f = el('div', 'n-fig'); f.innerHTML = s.rajah; c.append(f); }
       s.b.forEach(x => c.append(el('div', 'n-row', el('div', 'n-kiri', scene(x.g), say(x)), pair(x))));
       if (s.kira) s.kira.forEach((k, j) => {
-        const box = el('div', 'n-kira', el('b', 'n-kh', pic('abacus'), el('span', null, el('span', 'en', 'Let’s calculate ' + (j + 1) + ': ' + k.t.en), el('span', 'ms', 'Jom kira: ' + k.t.ms))), line(k.q),
+        const box = el('div', 'n-kira', el('b', 'n-kh', pic('abacus'), el('span', null, en ? el('span', 'en', 'Let’s calculate ' + (j + 1) + ': ' + k.t.en) : el('span', 'en', zh({ zh: '算一算：', py: 'suàn yi suàn' }), zh(k.t)), el('span', 'ms', 'Jom kira' + (k.t.ms ? ': ' + k.t.ms : ' ' + (j + 1))))), line(k.q),
           el('div', 'n-rumus', ...k.f.map(x => el('div', null, x))));
         const ol = el('ol', 'n-langkah');
         k.l.forEach(x => ol.append(el('li', null, x)));
@@ -135,12 +135,12 @@
         c.append(box);
       });
       if (s.latih && s.latih.length) {
-        const box = el('div', 'n-kira n-latih', el('b', 'n-kh', pic('pencil'), el('span', null, el('span', 'en', 'Your turn'), el('span', 'ms', 'Giliran kamu'))));
+        const box = el('div', 'n-kira n-latih', el('b', 'n-kh', pic('pencil'), el('span', null, en ? el('span', 'en', 'Your turn') : el('span', 'en', zh({ zh: '试一试', py: 'shì yi shì' })), el('span', 'ms', 'Giliran kamu'))));
         s.latih.forEach((t, j) => {
           const ol = el('ol', 'n-langkah');
           t.l.forEach(x => ol.append(el('li', null, x)));
           box.append(el('div', 'n-uji', el('div', 'n-qno', String(j + 1) + '.'), line(t.q),
-            el('details', null, el('summary', null, 'Tap for the working · Lihat jalan kira'), ol, el('div', 'n-jawab', el('span', 'en', '✅ ' + t.a)))));
+            el('details', null, el('summary', null, en ? 'Tap for the working · Lihat jalan kira' : '看算法 · Lihat jalan kira'), ol, el('div', 'n-jawab', el('span', 'en', '✅ ' + t.a)))));
         });
         c.append(box);
       }
@@ -189,7 +189,7 @@
 
   decorateHero();
   if (canSay) speechSynthesis.getVoices();
-  fetch('nota/' + id + '.json?v=20261222d').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
+  fetch('nota/' + id + '.json?v=20261222e').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
     if (e) console.error(e);
     document.getElementById('title').textContent = 'Nota tidak dijumpai';
     app.append(el('div', 'empty', 'Nota tidak dapat dimuatkan. Cuba muat semula.'));

@@ -138,6 +138,25 @@ selepas mengemas kini `Code.gs`). Jika Sheet tidak dapat dihubungi, rekod dalam 
 Tab **Markah**: masa, kuiz, nama, kelas, nombor cubaan, markah, peratus dan jawapan murid.
 Lajur **Cubaan** menunjukkan jika murid menjawab lebih daripada sekali.
 
+## Analisis Kelemahan (`analisis.html`)
+
+Laman untuk guru/ibu bapa: subtopik paling lemah setiap murid dan seluruh kelas, soalan yang dijawab salah,
+serta pautan ke kuiz dan nota topik itu. Data dibaca dari tab **Markah** dan **Kunci**, dan dilindungi PIN.
+
+Persediaan (sekali sahaja):
+1. Apps Script: ganti kod dengan [`apps-script/Code.gs`](apps-script/Code.gs) terkini → Save.
+2. **Deploy → Manage deployments → ✏️ Edit → Version: New version → Deploy** (URL kekal sama).
+3. Muat semula Sheet → **KUIZ WEB → Tetapkan PIN Analisis** (sekurang-kurangnya 6 aksara).
+
+Sebelum langkah ini siap, laman hanya boleh dibuka dalam **mod ringkas** (markah setiap kuiz, tanpa soalan).
+
+- *Lemah* < 60%, *Sederhana* 60–79%, *Kuasai* ≥ 80%. Kurang daripada 5 soalan ditanda "data sedikit".
+- Cubaan yang separuh atau lebih soalannya kosong tidak dikira.
+- Cubaan pada versi lama kuiz (kunci sudah berubah) dikira sebagai markah keseluruhan sahaja, tanpa butiran soalan.
+- Subtopik diambil daripada tajuk kuiz. Kuiz yang bercampur subtopik ditanda soalan demi soalan dalam
+  `quizzes/topik.json`, dijana oleh `alat/tag_topik.py`. Jika kuiz itu diterbitkan semula, semak tag dalam skrip
+  dan jalankan semula; sementara itu laman kembali menggunakan tajuk kuiz.
+
 ## Mahu Google Form juga?
 
 Salin baris soalan dari tab Input Kuiz (A7:G…) dan tampal ke Sheet Quiz Generator di A7, set

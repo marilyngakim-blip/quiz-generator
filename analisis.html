@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Analisis Kelemahan</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=20261222k">
+  <link rel="stylesheet" href="assets/analisis.css?v=20261223a">
+</head>
+<body>
+  <header class="hero small">
+    <a class="hello" href="index.html">⬅ Muka depan</a>
+    <h1>Analisis Kelemahan</h1>
+    <p class="sub">Subtopik mana yang perlu diulang kaji dahulu</p>
+  </header>
+
+  <main class="wrap narrow">
+    <form class="card lift hidden" id="pinForm" autocomplete="off">
+      <h2>Masukkan PIN guru</h2>
+      <p class="muted">PIN ditetapkan di Google Sheet: KUIZ WEB → Tetapkan PIN Analisis.</p>
+      <label class="pin-label" for="pin">PIN</label>
+      <div class="pin-row"><input type="password" id="pin" autocomplete="off" required><button class="btn" type="submit" id="masuk">Buka</button></div>
+      <label class="ingat"><input type="checkbox" id="ingat"> Ingat PIN dalam peranti ini</label>
+      <p class="error" id="pinRalat" role="alert"></p>
+      <button type="button" class="chip-btn" id="ringkas">Buka mod ringkas tanpa PIN</button>
+      <p class="muted kecil">Mod ringkas menunjukkan markah setiap kuiz sahaja, tanpa soalan yang salah.</p>
+    </form>
+
+    <div class="card lift hidden" id="tunggu" role="status">⏳ Memuatkan data…</div>
+
+    <div id="isi" class="hidden">
+      <section class="card lift">
+        <h2 class="kecil-h">Murid</h2>
+        <div class="tapis" id="murid"></div>
+        <h2 class="kecil-h">Subjek</h2>
+        <div class="tapis" id="subjek"></div>
+        <div class="pilih">
+          <label>Cubaan <select id="cubaan"><option value="akhir">Terkini setiap kuiz</option><option value="awal">Pertama setiap kuiz</option><option value="semua">Semua cubaan</option></select></label>
+          <label>Tempoh <select id="tempoh"><option value="0">Semua</option><option value="30">30 hari lepas</option><option value="7">7 hari lepas</option></select></label>
+        </div>
+      </section>
+      <p class="nota-mod hidden" id="notaMod"></p>
+      <section id="ringkasan" class="ringkasan"></section>
+      <div class="list-head"><h2 id="tajukSenarai">Subtopik</h2><button class="chip-btn" id="salin" type="button">Salin ringkasan</button></div>
+      <section id="senarai"></section>
+      <p class="muted kecil" id="kaki"></p>
+      <button class="chip-btn hidden" id="keluar" type="button">Lupakan PIN</button>
+    </div>
+  </main>
+  <footer></footer>
+
+  <script src="site.js?v=20261223a"></script>
+  <script src="config.js?v=20261217"></script>
+  <script src="assets/common.js?v=20261222w"></script>
+  <script src="assets/analisis.js?v=20261223a"></script>
+</body>
+</html>

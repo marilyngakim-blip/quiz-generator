@@ -1,0 +1,38 @@
+/* Laman Analisis Kelemahan */
+a.hello { text-decoration: none; color: var(--ink); }
+.pin-label, .pilih label { font-weight: 800; }
+.pin-row { display: flex; gap: 10px; margin: 6px 0 10px; }
+.pin-row input { flex: 1; min-width: 0; padding: 10px 14px; border: 2px solid var(--line); border-radius: 14px; font-size: 1.1rem; }
+.ingat { display: flex; gap: 8px; align-items: center; min-height: 32px; }
+.kecil { font-size: .88rem; }
+.kecil-h { font-size: 1.05rem; margin: 4px 0 8px; }
+.tapis { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.pilih { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+.pilih select { font: inherit; font-weight: 700; display: block; margin-top: 4px; padding: 8px 10px; border: 2px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink); }
+.nota-mod { background: var(--cream); border-radius: 14px; padding: 10px 14px; }
+.ringkasan { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.kira { background: #fff; border-radius: 18px; padding: 12px; text-align: center; border: 2px solid var(--line); }
+.kira b { display: block; font-family: 'Fredoka', sans-serif; font-size: 1.8rem; line-height: 1.1; }
+.kira.lemah b { color: #b8322f; } .kira.sederhana b { color: #8a5a00; } .kira.kuasai b { color: #1f7443; }
+.topik { background: #fff; border: 2px solid var(--line); border-radius: 18px; margin: 10px 0; }
+.topik > summary { list-style: none; cursor: pointer; padding: 14px 16px; }
+.topik > summary::-webkit-details-marker { display: none; }
+.topik > summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; border-radius: 16px; }
+.t-atas { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.t-nama { font-weight: 800; font-size: 1.05rem; overflow-wrap: anywhere; }
+.t-pct { font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 1.25rem; font-variant-numeric: tabular-nums; }
+.t-sub { color: var(--muted); font-size: .88rem; }
+.bar { height: 10px; border-radius: 9px; background: var(--cream); overflow: hidden; margin: 8px 0 6px; }
+.bar i { display: block; height: 100%; border-radius: 9px; }
+.lemah .bar i { background: #e0524f; } .sederhana .bar i { background: #e0a020; } .kuasai .bar i { background: #2e9b5b; }
+.lemah .t-pct { color: #b8322f; } .sederhana .t-pct { color: #8a5a00; } .kuasai .t-pct { color: #1f7443; }
+.t-isi { padding: 0 16px 16px; }
+.t-aksi { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.t-aksi a { text-decoration: none; display: inline-block; }
+.salah { border-top: 2px solid var(--line); padding: 12px 0; }
+.salah p { margin: 0 0 4px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.salah .ms { color: var(--muted); }
+.salah img { max-width: 100%; max-height: 240px; border-radius: 10px; margin: 4px 0; display: block; }
+.j-betul { color: #1f7443; font-weight: 700; } .j-salah { color: #b8322f; font-weight: 700; }
+.murid-baris { display: flex; justify-content: space-between; gap: 10px; padding: 6px 0; }
+@media (max-width: 420px) { .kira { padding: 10px 6px; } .kira span { font-size: .85rem; } }

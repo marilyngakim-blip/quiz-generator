@@ -44,6 +44,7 @@ function onOpen() {
     .addItem('Import dari Google Form', 'importDariForm')
     .addItem('Terbitkan Kuiz ke GitHub', 'terbitkanKuiz')
     .addSeparator()
+    .addItem('Tetapkan PIN Analisis', 'tetapkanPinAnalisis')
     .addItem('Sediakan Sheet (kali pertama)', 'sediakanSheet')
     .addToUi();
 }
@@ -547,6 +548,7 @@ function doPost(e) {
     if (req.action === 'loadDraft') return json_(ambilDraf_(req));
     if (req.action === 'clearDraft') return json_(padamDrafReq_(req));
     if (req.action === 'history') return json_(sejarah_(req));
+    if (req.action === 'analisis') return json_(analisis_(req));
     return json_({ ok: false, error: 'Tindakan tidak sah.' });
   } catch (err) {
     return json_({ ok: false, error: 'Ralat pelayan: ' + err.message });
@@ -619,6 +621,70 @@ function sejarah_(req) {
       at: r[0] instanceof Date ? r[0].toISOString() : String(r[0])
     }));
   return { ok: true, items: items };
+}
+
+/* ------------------------------------------------------------------ */
+/* Web App: data Analisis Kelemahan (guru sahaja, perlu PIN)           */
+/* ------------------------------------------------------------------ */
+
+const PIN_MIN = 6;
+const PIN_CUBA_MAKS = 10;      // cubaan PIN salah sebelum dikunci
+const PIN_KUNCI_SAAT = 15 * 60;
+
+// Menu KUIZ WEB → Tetapkan PIN Analisis. PIN disimpan dalam Script properties, bukan di GitHub.
+function tetapkanPinAnalisis() {
+  const ui = SpreadsheetApp.getUi();
+  const res = ui.prompt('PIN Analisis',
+    'Taip PIN baharu untuk laman Analisis Kelemahan (sekurang-kurangnya ' + PIN_MIN + ' aksara). Jangan kongsi dengan murid.',
+    ui.ButtonSet.OK_CANCEL);
+  if (res.getSelectedButton() !== ui.Button.OK) return;
+  const pin = res.getResponseText().trim();
+  if (pin.length < PIN_MIN) { ui.alert('PIN terlalu pendek. PIN lama (jika ada) kekal.'); return; }
+  PropertiesService.getScriptProperties().setProperty('ANALISIS_PIN', pin);
+  CacheService.getScriptCache().remove('pinSalah');
+  ui.alert('PIN disimpan. Buka ' + pagesUrl_() + 'analisis.html dan masukkan PIN ini.');
+}
+
+function semakPin_(pin) {
+  const betul = PropertiesService.getScriptProperties().getProperty('ANALISIS_PIN');
+  if (!betul) return { ok: false, kod: 'tiada-pin', error: 'PIN belum ditetapkan. Di Google Sheet: KUIZ WEB → Tetapkan PIN Analisis.' };
+  const cache = CacheService.getScriptCache();
+  const salah = Number(cache.get('pinSalah')) || 0;
+  if (salah >= PIN_CUBA_MAKS) return { ok: false, kod: 'kunci', error: 'Terlalu banyak cubaan PIN salah. Cuba lagi selepas 15 minit.' };
+  if (String(pin || '') !== betul) {
+    cache.put('pinSalah', String(salah + 1), PIN_KUNCI_SAAT);
+    return { ok: false, kod: 'pin', error: 'PIN salah.' };
+  }
+  return { ok: true };
+}
+
+// Semua cubaan semua murid + kunci bagi kuiz yang pernah dijawab. Kunci tidak dihantar tanpa PIN.
+function analisis_(req) {
+  const p = semakPin_(req.pin);
+  if (!p.ok) return p;
+  const ss = SpreadsheetApp.getActive();
+  const sh = ss.getSheetByName(TAB_MARKAH);
+  const last = sh ? sh.getLastRow() : 0;
+  if (last < 2) return { ok: true, items: [], kunci: {} };
+  const perlu = {};
+  const items = sh.getRange(2, 1, last - 1, 10).getValues().filter(r => r[1] && r[3]).map(r => {
+    perlu[r[1]] = [];
+    return {
+      at: r[0] instanceof Date ? r[0].toISOString() : String(r[0]),
+      quizId: String(r[1]), title: String(r[2]), nama: String(r[3]), kelas: String(r[4]),
+      attempt: Number(r[5]) || 1, score: Number(r[6]) || 0, total: Number(r[7]) || 0,
+      jawapan: String(r[9]).replace(/\s+/g, '')
+    };
+  });
+  const ks = ss.getSheetByName(TAB_KUNCI);
+  ks.getRange(1, 1, ks.getLastRow(), 4).getValues().slice(1).forEach(r => {
+    if (perlu[r[0]]) perlu[r[0]].push([Number(r[2]), String(r[3]).toUpperCase()]);
+  });
+  const kunci = {};
+  Object.keys(perlu).forEach(id => {
+    kunci[id] = perlu[id].sort((a, b) => a[0] - b[0]).map(x => x[1]).join('');
+  });
+  return { ok: true, items: items, kunci: kunci };
 }
 
 /* ------------------------------------------------------------------ */

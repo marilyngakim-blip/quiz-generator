@@ -2,6 +2,7 @@
   "id": "matematik-tahun-6-4.1-4.2",
   "title": "Matematik Tahun 6 (4.1-4.2)",
   "createdAt": "2026-11-10T06:46:08.964Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "为了克服不同区域时间上的混乱，国际规定全球划分为多少个时区？",
@@ -11,7 +12,28 @@
         "48 个",
         "12 个"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wèi le kè fú bù tóng qū yù shí jiān shàng de hùn luàn guó jì guī dìng quán qiú huà fēn wéi duō shǎo gè shí qū",
+      "ms": "Untuk mengatasi kekeliruan masa antara kawasan berlainan, dunia dibahagikan kepada berapa zon masa?",
+      "en": "To avoid confusion over time in different regions, how many time zones is the world divided into?",
+      "optionsPy": [
+        "gè",
+        "gè",
+        "gè",
+        "gè"
+      ],
+      "optionsMs": [
+        "360",
+        "24",
+        "48",
+        "12"
+      ],
+      "optionsEn": [
+        "360",
+        "24",
+        "48",
+        "12"
+      ]
     },
     {
       "q": "每个时区代表多少时间？",
@@ -21,7 +43,28 @@
         "30 分钟",
         "1 小时"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "měi gè shí qū dài biǎo duō shǎo shí jiān",
+      "ms": "Berapakah masa yang diwakili oleh setiap zon masa?",
+      "en": "How much time does each time zone represent?",
+      "optionsPy": [
+        "xiǎo shí",
+        "xiǎo shí",
+        "fēn zhōng",
+        "xiǎo shí"
+      ],
+      "optionsMs": [
+        "24 jam",
+        "2 jam",
+        "30 minit",
+        "1 jam"
+      ],
+      "optionsEn": [
+        "24 hours",
+        "2 hours",
+        "30 minutes",
+        "1 hour"
+      ]
     },
     {
       "q": "在时区图上往右移一个时区，时间会怎样？",
@@ -31,7 +74,28 @@
         "不变",
         "迟 1 小时"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zài shí qū tú shàng wǎng yòu yí yí gè shí qū shí jiān huì zěn yàng",
+      "ms": "Pada peta zon masa, apakah yang berlaku kepada masa apabila bergerak satu zon ke kanan?",
+      "en": "On a time zone map, what happens to the time when you move one zone to the right?",
+      "optionsPy": [
+        "zǎo xiǎo shí",
+        "zǎo fēn zhōng",
+        "bú biàn",
+        "chí xiǎo shí"
+      ],
+      "optionsMs": [
+        "Lebih awal 1 jam",
+        "Lebih awal 30 minit",
+        "Tidak berubah",
+        "Lebih lewat 1 jam"
+      ],
+      "optionsEn": [
+        "1 hour ahead",
+        "30 minutes ahead",
+        "No change",
+        "1 hour behind"
+      ]
     },
     {
       "q": "马来西亚的领土横跨 “+7” 和 “+8” 的时区。我国统一采用哪个时区？",
@@ -41,7 +105,28 @@
         "“0” 时区",
         "“+7” 时区"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "mǎ lái xī yà de lǐng tǔ héng kuà hé de shí qū wǒ guó tǒng yī cǎi yòng nǎ ge shí qū",
+      "ms": "Wilayah Malaysia merentangi zon masa \"+7\" dan \"+8\". Zon masa yang manakah digunakan di seluruh negara kita?",
+      "en": "Malaysia lies across the \"+7\" and \"+8\" time zones. Which time zone does the whole country use?",
+      "optionsPy": [
+        "shí qū",
+        "shí qū",
+        "shí qū",
+        "shí qū"
+      ],
+      "optionsMs": [
+        "Zon masa \"+8\"",
+        "Zon masa \"+9\"",
+        "Zon masa \"0\"",
+        "Zon masa \"+7\""
+      ],
+      "optionsEn": [
+        "Time zone \"+8\"",
+        "Time zone \"+9\"",
+        "Time zone \"0\"",
+        "Time zone \"+7\""
+      ]
     },
     {
       "q": "两个不同时区的地区之间产生的时间差距称为什么？",
@@ -51,7 +136,28 @@
         "时差",
         "时区"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "liǎng gè bù tóng shí qū de dì qū zhī jiān chǎn shēng de shí jiān chà jù chēng wéi shén me",
+      "ms": "Apakah nama bagi perbezaan masa antara dua kawasan yang berada di zon masa berlainan?",
+      "en": "What do we call the difference in time between two places in different time zones?",
+      "optionsPy": [
+        "rùn nián",
+        "shí kè",
+        "shí chà",
+        "shí qū"
+      ],
+      "optionsMs": [
+        "Tahun lompat",
+        "Detik masa",
+        "Beza masa",
+        "Zon masa"
+      ],
+      "optionsEn": [
+        "Leap year",
+        "Moment in time",
+        "Time difference",
+        "Time zone"
+      ]
     },
     {
       "q": "吉隆坡与悉尼的时差是 2 小时。吉隆坡是 4:20 p.m. 时，悉尼是几点？",
@@ -61,7 +167,10 @@
         "6:20 a.m.",
         "4:20 a.m."
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jí lóng pō yǔ xī ní de shí chà shì xiǎo shí jí lóng pō shì shí xī ní shì jǐ diǎn",
+      "ms": "Beza masa antara Kuala Lumpur dengan Sydney ialah 2 jam. Apabila di Kuala Lumpur pukul 4:20 p.m., pukul berapakah di Sydney?",
+      "en": "The time difference between Kuala Lumpur and Sydney is 2 hours. When it is 4:20 p.m. in Kuala Lumpur, what time is it in Sydney?"
     },
     {
       "q": "伦敦位于 “0” 时区。我国（“+8” 时区）的时间比伦敦怎样？",
@@ -71,7 +180,28 @@
         "一样",
         "迟 8 小时"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "lún dūn wèi yú shí qū wǒ guó shí qū de shí jiān bǐ lún dūn zěn yàng",
+      "ms": "London berada di zon masa \"0\". Bagaimanakah masa di negara kita (zon masa \"+8\") berbanding dengan London?",
+      "en": "London is in time zone \"0\". How does the time in our country (time zone \"+8\") compare with London?",
+      "optionsPy": [
+        "zǎo xiǎo shí",
+        "zǎo xiǎo shí",
+        "yí yàng",
+        "chí xiǎo shí"
+      ],
+      "optionsMs": [
+        "16 jam lebih awal",
+        "8 jam lebih awal",
+        "Sama",
+        "8 jam lebih lewat"
+      ],
+      "optionsEn": [
+        "16 hours ahead",
+        "8 hours ahead",
+        "The same",
+        "8 hours behind"
+      ]
     },
     {
       "q": "把全球划分为时区的目的是什么？",
@@ -81,7 +211,28 @@
         "方便商家征收服务税",
         "让全球使用相同的时间"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ quán qiú huà fēn wéi shí qū de mù dì shì shén me",
+      "ms": "Apakah tujuan dunia dibahagikan kepada zon masa?",
+      "en": "Why is the world divided into time zones?",
+      "optionsPy": [
+        "zēng jiā yì tiān de shí jiān",
+        "kè fú bù tóng qū yù shí jiān shàng de hùn luàn",
+        "fāng biàn shāng jiā zhēng shōu fú wù shuì",
+        "ràng quán qiú shǐ yòng xiāng tóng de shí jiān"
+      ],
+      "optionsMs": [
+        "Menambah masa dalam sehari",
+        "Mengatasi kekeliruan masa antara kawasan berlainan",
+        "Memudahkan peniaga mengutip cukai perkhidmatan",
+        "Supaya seluruh dunia menggunakan masa yang sama"
+      ],
+      "optionsEn": [
+        "To add more time to a day",
+        "To avoid confusion over time in different regions",
+        "To help sellers collect service tax",
+        "To make the whole world use the same time"
+      ]
     },
     {
       "q": "根据时区表，吉隆坡与东京的时差是多少？",
@@ -92,7 +243,28 @@
         "8 小时"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S9_Q9.png"
+      "image": "img/matematik-tahun-6/S9_Q9.png",
+      "py": "gēn jù shí qū biǎo jí lóng pō yǔ dōng jīng de shí chà shì duō shǎo",
+      "ms": "Berdasarkan jadual zon masa, berapakah beza masa antara Kuala Lumpur dengan Tokyo?",
+      "en": "Based on the time zone table, what is the time difference between Kuala Lumpur and Tokyo?",
+      "optionsPy": [
+        "xiǎo shí",
+        "xiǎo shí",
+        "xiǎo shí",
+        "xiǎo shí"
+      ],
+      "optionsMs": [
+        "17 jam",
+        "9 jam",
+        "1 jam",
+        "8 jam"
+      ],
+      "optionsEn": [
+        "17 hours",
+        "9 hours",
+        "1 hour",
+        "8 hours"
+      ]
     },
     {
       "q": "根据时区表，吉隆坡是中午 12:00 时，悉尼是几点？",
@@ -103,7 +275,10 @@
         "12:00 a.m."
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S9_Q9.png"
+      "image": "img/matematik-tahun-6/S9_Q9.png",
+      "py": "gēn jù shí qū biǎo jí lóng pō shì zhōng wǔ shí xī ní shì jǐ diǎn",
+      "ms": "Berdasarkan jadual zon masa, apabila di Kuala Lumpur pukul 12:00 tengah hari, pukul berapakah di Sydney?",
+      "en": "Based on the time zone table, when it is 12:00 noon in Kuala Lumpur, what time is it in Sydney?"
     },
     {
       "q": "根据时区表，吉隆坡与纽约的时差是多少？",
@@ -114,7 +289,28 @@
         "5 小时"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S9_Q9.png"
+      "image": "img/matematik-tahun-6/S9_Q9.png",
+      "py": "gēn jù shí qū biǎo jí lóng pō yǔ niǔ yuē de shí chà shì duō shǎo",
+      "ms": "Berdasarkan jadual zon masa, berapakah beza masa antara Kuala Lumpur dengan New York?",
+      "en": "Based on the time zone table, what is the time difference between Kuala Lumpur and New York?",
+      "optionsPy": [
+        "xiǎo shí",
+        "xiǎo shí",
+        "xiǎo shí",
+        "xiǎo shí"
+      ],
+      "optionsMs": [
+        "13 jam",
+        "8 jam",
+        "3 jam",
+        "5 jam"
+      ],
+      "optionsEn": [
+        "13 hours",
+        "8 hours",
+        "3 hours",
+        "5 hours"
+      ]
     },
     {
       "q": "根据时区表，哪个城市的时间最早？",
@@ -125,7 +321,28 @@
         "惠灵顿"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S9_Q9.png"
+      "image": "img/matematik-tahun-6/S9_Q9.png",
+      "py": "gēn jù shí qū biǎo nǎ ge chéng shì de shí jiān zuì zǎo",
+      "ms": "Berdasarkan jadual zon masa, bandar manakah yang masanya paling awal (paling di hadapan)?",
+      "en": "Based on the time zone table, which city's time is the furthest ahead?",
+      "optionsPy": [
+        "lún dūn",
+        "jí lóng pō",
+        "niǔ yuē",
+        "huì líng dùn"
+      ],
+      "optionsMs": [
+        "London",
+        "Kuala Lumpur",
+        "New York",
+        "Wellington"
+      ],
+      "optionsEn": [
+        "London",
+        "Kuala Lumpur",
+        "New York",
+        "Wellington"
+      ]
     },
     {
       "q": "吉隆坡时间 5 月 2 日 9:30 p.m. 时，利雅得是同一天的 4:30 p.m.。两地的时差是多少？",
@@ -135,7 +352,28 @@
         "4 小时",
         "5 小时"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jí lóng pō shí jiān yuè rì shí lì yǎ dé shì tóng yì tiān de liǎng dì de shí chà shì duō shǎo",
+      "ms": "Apabila di Kuala Lumpur pukul 9:30 p.m. pada 2 Mei, di Riyadh pukul 4:30 p.m. pada hari yang sama. Berapakah beza masa antara kedua-dua tempat itu?",
+      "en": "When it is 9:30 p.m. on 2 May in Kuala Lumpur, it is 4:30 p.m. on the same day in Riyadh. What is the time difference between the two places?",
+      "optionsPy": [
+        "xiǎo shí",
+        "xiǎo shí",
+        "xiǎo shí",
+        "xiǎo shí"
+      ],
+      "optionsMs": [
+        "13 jam",
+        "6 jam",
+        "4 jam",
+        "5 jam"
+      ],
+      "optionsEn": [
+        "13 hours",
+        "6 hours",
+        "4 hours",
+        "5 hours"
+      ]
     },
     {
       "q": "东京（“+9”）是 10:00 a.m. 时，伦敦（“0”）是几点？",
@@ -145,7 +383,10 @@
         "1:00 p.m.",
         "11:00 a.m."
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dōng jīng shì shí lún dūn shì jǐ diǎn",
+      "ms": "Apabila di Tokyo (\"+9\") pukul 10:00 a.m., pukul berapakah di London (\"0\")?",
+      "en": "When it is 10:00 a.m. in Tokyo (\"+9\"), what time is it in London (\"0\")?"
     },
     {
       "q": "妈妈在吉隆坡晚上 8:00 p.m. 拨视频电话给在伦敦的哥哥。伦敦当时是几点？",
@@ -155,7 +396,10 @@
         "4:00 a.m.",
         "12:00 p.m."
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "mā mā zài jí lóng pō wǎn shàng bō shì pín diàn huà gěi zài lún dūn de gē gē lún dūn dāng shí shì jǐ diǎn",
+      "ms": "Emak di Kuala Lumpur membuat panggilan video pada pukul 8:00 p.m. kepada abang di London. Pukul berapakah di London ketika itu?",
+      "en": "Mother in Kuala Lumpur makes a video call at 8:00 p.m. to the elder brother in London. What time is it in London then?"
     },
     {
       "q": "丽莎从利雅得回到吉隆坡，发现手表仍使用利雅得时间 8:45 p.m.。她应把手表调整至几点？",
@@ -165,7 +409,28 @@
         "1:45 p.m.",
         "8:45 a.m."
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "lì shā cóng lì yǎ dé huí dào jí lóng pō fā xiàn shǒu biǎo réng shǐ yòng lì yǎ dé shí jiān tā yīng bǎ shǒu biǎo tiáo zhěng zhì jǐ diǎn",
+      "ms": "Lisa pulang dari Riyadh ke Kuala Lumpur dan mendapati jam tangannya masih menunjukkan waktu Riyadh, 8:45 p.m. Dia perlu melaraskan jam tangannya kepada pukul berapa?",
+      "en": "Lisa returns from Riyadh to Kuala Lumpur and finds her watch still shows Riyadh time, 8:45 p.m. What time should she set her watch to?",
+      "optionsPy": [
+        "yì rì",
+        "",
+        "",
+        ""
+      ],
+      "optionsMs": [
+        "1:45 a.m. keesokan harinya",
+        "3:45 p.m.",
+        "1:45 p.m.",
+        "8:45 a.m."
+      ],
+      "optionsEn": [
+        "1:45 a.m. the next day",
+        "3:45 p.m.",
+        "1:45 p.m.",
+        "8:45 a.m."
+      ]
     },
     {
       "q": "根据航班资料，航班抵达东京时，吉隆坡时间是几点？",
@@ -176,7 +441,10 @@
         "4:30 p.m."
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S9_Q17.png"
+      "image": "img/matematik-tahun-6/S9_Q17.png",
+      "py": "gēn jù háng bān zī liào háng bān dǐ dá dōng jīng shí jí lóng pō shí jiān shì jǐ diǎn",
+      "ms": "Berdasarkan maklumat penerbangan, apabila pesawat tiba di Tokyo, pukul berapakah waktu Kuala Lumpur?",
+      "en": "Based on the flight information, what is the time in Kuala Lumpur when the flight arrives in Tokyo?"
     },
     {
       "q": "根据航班资料，航班抵达时，东京的当地时间是几点？",
@@ -187,7 +455,10 @@
         "1:30 a.m."
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S9_Q17.png"
+      "image": "img/matematik-tahun-6/S9_Q17.png",
+      "py": "gēn jù háng bān zī liào háng bān dǐ dá shí dōng jīng de dāng dì shí jiān shì jǐ diǎn",
+      "ms": "Berdasarkan maklumat penerbangan, pukul berapakah waktu tempatan Tokyo semasa pesawat tiba?",
+      "en": "Based on the flight information, what is the local time in Tokyo when the flight arrives?"
     },
     {
       "q": "一场足球赛在伦敦晚上 8:00 p.m. 直播。马来西亚的球迷需要在本地时间几点收看？",
@@ -197,7 +468,28 @@
         "翌日 4:00 a.m.",
         "同日 4:00 p.m."
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì cháng zú qiú sài zài lún dūn wǎn shàng zhí bō mǎ lái xī yà de qiú mí xū yào zài běn dì shí jiān jǐ diǎn shōu kàn",
+      "ms": "Satu perlawanan bola sepak disiarkan secara langsung di London pada pukul 8:00 p.m. Pukul berapakah waktu tempatan peminat di Malaysia perlu menontonnya?",
+      "en": "A football match is shown live in London at 8:00 p.m. At what local time must fans in Malaysia watch it?",
+      "optionsPy": [
+        "yì rì",
+        "tóng rì",
+        "yì rì",
+        "tóng rì"
+      ],
+      "optionsMs": [
+        "2:00 a.m. keesokan harinya",
+        "12:00 p.m. hari yang sama",
+        "4:00 a.m. keesokan harinya",
+        "4:00 p.m. hari yang sama"
+      ],
+      "optionsEn": [
+        "2:00 a.m. the next day",
+        "12:00 p.m. the same day",
+        "4:00 a.m. the next day",
+        "4:00 p.m. the same day"
+      ]
     },
     {
       "q": "惠灵顿（“+12”）在 1 月 1 日 12:00 a.m. 迎接新年时，吉隆坡是什么时间？",
@@ -207,7 +499,28 @@
         "12 月 31 日 8:00 p.m.",
         "12 月 31 日 12:00 p.m."
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "huì líng dùn zài yuè rì yíng jiē xīn nián shí jí lóng pō shì shén me shí jiān",
+      "ms": "Apabila Wellington (\"+12\") menyambut tahun baharu pada 12:00 a.m., 1 Januari, apakah waktu di Kuala Lumpur?",
+      "en": "When Wellington (\"+12\") welcomes the new year at 12:00 a.m. on 1 January, what is the time in Kuala Lumpur?",
+      "optionsPy": [
+        "yuè rì",
+        "yuè rì",
+        "yuè rì",
+        "yuè rì"
+      ],
+      "optionsMs": [
+        "8:00 p.m., 1 Januari",
+        "4:00 a.m., 1 Januari",
+        "8:00 p.m., 31 Disember",
+        "12:00 p.m., 31 Disember"
+      ],
+      "optionsEn": [
+        "8:00 p.m., 1 January",
+        "4:00 a.m., 1 January",
+        "8:00 p.m., 31 December",
+        "12:00 p.m., 31 December"
+      ]
     }
   ]
 }

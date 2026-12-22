@@ -2,6 +2,7 @@
   "id": "matematik-tahun-6-7.3-7.4",
   "title": "Matematik Tahun 6 (7.3-7.4)",
   "createdAt": "2026-11-10T06:48:26.611Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "按照 1 : 4 的比例，1 颗糖果对应 4 颗花生。5 颗糖果对应多少颗花生？",
@@ -11,7 +12,28 @@
         "16 颗",
         "20 颗"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "àn zhào de bǐ lì kē táng guǒ duì yìng kē huā shēng kē táng guǒ duì yìng duō shǎo kē huā shēng",
+      "ms": "Mengikut nisbah 1 : 4, 1 biji gula-gula sepadan dengan 4 biji kacang tanah. 5 biji gula-gula sepadan dengan berapa biji kacang tanah?",
+      "en": "At a ratio of 1 : 4, 1 sweet goes with 4 peanuts. How many peanuts go with 5 sweets?",
+      "optionsPy": [
+        "kē",
+        "kē",
+        "kē",
+        "kē"
+      ],
+      "optionsMs": [
+        "9 biji",
+        "25 biji",
+        "16 biji",
+        "20 biji"
+      ],
+      "optionsEn": [
+        "9 peanuts",
+        "25 peanuts",
+        "16 peanuts",
+        "20 peanuts"
+      ]
     },
     {
       "q": "80 名学生中，男生与女生人数的比是 3 : 2。男生有多少人？",
@@ -21,7 +43,28 @@
         "54 人",
         "32 人"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "míng xué shēng zhōng nán shēng yǔ nǚ shēng rén shù de bǐ shì nán shēng yǒu duō shǎo rén",
+      "ms": "Dalam kalangan 80 orang murid, nisbah murid lelaki kepada murid perempuan ialah 3 : 2. Berapakah bilangan murid lelaki?",
+      "en": "Among 80 pupils, the ratio of boys to girls is 3 : 2. How many boys are there?",
+      "optionsPy": [
+        "rén",
+        "rén",
+        "rén",
+        "rén"
+      ],
+      "optionsMs": [
+        "48 orang",
+        "30 orang",
+        "54 orang",
+        "32 orang"
+      ],
+      "optionsEn": [
+        "48 people",
+        "30 people",
+        "54 people",
+        "32 people"
+      ]
     },
     {
       "q": "红绳与蓝绳长度的比是 2 : 5。红绳长 4 m，蓝绳长多少？",
@@ -31,7 +74,10 @@
         "7 m",
         "8 m"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "hóng shéng yǔ lán shéng cháng dù de bǐ shì hóng shéng cháng lán shéng cháng duō shǎo",
+      "ms": "Nisbah panjang tali merah kepada tali biru ialah 2 : 5. Panjang tali merah ialah 4 m. Berapakah panjang tali biru?",
+      "en": "The ratio of the length of the red rope to the blue rope is 2 : 5. The red rope is 4 m long. How long is the blue rope?"
     },
     {
       "q": "食谱中 2 杯面粉需要配 3 汤匙糖。用 6 杯面粉需要多少汤匙糖？",
@@ -41,7 +87,28 @@
         "7 汤匙",
         "18 汤匙"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shí pǔ zhōng bēi miàn fěn xū yào pèi tāng chí táng yòng bēi miàn fěn xū yào duō shǎo tāng chí táng",
+      "ms": "Dalam satu resipi, 2 cawan tepung memerlukan 3 sudu besar gula. Berapa sudu besar gulakah yang diperlukan untuk 6 cawan tepung?",
+      "en": "In a recipe, 2 cups of flour need 3 tablespoons of sugar. How many tablespoons of sugar are needed for 6 cups of flour?",
+      "optionsPy": [
+        "tāng chí",
+        "tāng chí",
+        "tāng chí",
+        "tāng chí"
+      ],
+      "optionsMs": [
+        "4 sudu besar",
+        "9 sudu besar",
+        "7 sudu besar",
+        "18 sudu besar"
+      ],
+      "optionsEn": [
+        "4 tablespoons",
+        "9 tablespoons",
+        "7 tablespoons",
+        "18 tablespoons"
+      ]
     },
     {
       "q": "把比 3 : 2 的两项同时乘以 16，得到什么比？",
@@ -51,7 +118,10 @@
         "48 : 32",
         "3 : 32"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ bǐ de liǎng xiàng tóng shí chéng yǐ dé dào shén me bǐ",
+      "ms": "Darabkan kedua-dua sebutan nisbah 3 : 2 dengan 16. Apakah nisbah yang diperoleh?",
+      "en": "Multiply both terms of the ratio 3 : 2 by 16. What ratio do you get?"
     },
     {
       "q": "一辆车 2 小时行驶 160 km。按相同的速度，1 小时行驶多少？",
@@ -61,7 +131,10 @@
         "60 km",
         "320 km"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí liàng chē xiǎo shí xíng shǐ àn xiāng tóng de sù dù xiǎo shí xíng shǐ duō shǎo",
+      "ms": "Sebuah kereta bergerak 160 km dalam 2 jam. Pada kelajuan yang sama, berapa jauhkah dalam 1 jam?",
+      "en": "A car travels 160 km in 2 hours. At the same speed, how far does it travel in 1 hour?"
     },
     {
       "q": "班上男生与女生的比是 1 : 1，全班共 60 人。男生有多少人？",
@@ -71,7 +144,28 @@
         "15 人",
         "60 人"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bān shàng nán shēng yǔ nǚ shēng de bǐ shì quán bān gòng rén nán shēng yǒu duō shǎo rén",
+      "ms": "Nisbah murid lelaki kepada murid perempuan dalam kelas ialah 1 : 1. Jumlah murid ialah 60 orang. Berapakah bilangan murid lelaki?",
+      "en": "The ratio of boys to girls in a class is 1 : 1. There are 60 pupils altogether. How many boys are there?",
+      "optionsPy": [
+        "rén",
+        "rén",
+        "rén",
+        "rén"
+      ],
+      "optionsMs": [
+        "20 orang",
+        "30 orang",
+        "15 orang",
+        "60 orang"
+      ],
+      "optionsEn": [
+        "20 people",
+        "30 people",
+        "15 people",
+        "60 people"
+      ]
     },
     {
       "q": "5 本簿子的价格是 RM6。10 本同样的簿子需要多少钱？",
@@ -81,7 +175,10 @@
         "RM11",
         "RM30"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "běn bù zi de jià gé shì běn tóng yàng de bù zi xū yào duō shǎo qián",
+      "ms": "Harga 5 buah buku latihan ialah RM6. Berapakah harga 10 buah buku latihan yang sama?",
+      "en": "5 exercise books cost RM6. How much do 10 of the same books cost?"
     },
     {
       "q": "根据表，用了 12 份蓝色颜料，需要多少份黄色颜料？",
@@ -92,7 +189,28 @@
         "9 份"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S14_Q9.png"
+      "image": "img/matematik-tahun-6/S14_Q9.png",
+      "py": "gēn jù biǎo yòng le fèn lán sè yán liào xū yào duō shǎo fèn huáng sè yán liào",
+      "ms": "Berdasarkan jadual, jika 12 bahagian warna biru digunakan, berapa bahagiankah warna kuning yang diperlukan?",
+      "en": "Based on the table, if 12 parts of blue paint are used, how many parts of yellow paint are needed?",
+      "optionsPy": [
+        "fèn",
+        "fèn",
+        "fèn",
+        "fèn"
+      ],
+      "optionsMs": [
+        "7 bahagian",
+        "13 bahagian",
+        "16 bahagian",
+        "9 bahagian"
+      ],
+      "optionsEn": [
+        "7 parts",
+        "13 parts",
+        "16 parts",
+        "9 parts"
+      ]
     },
     {
       "q": "根据表，要调出 21 份绿色颜料，需要多少份蓝色颜料？",
@@ -103,7 +221,28 @@
         "18 份"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S14_Q9.png"
+      "image": "img/matematik-tahun-6/S14_Q9.png",
+      "py": "gēn jù biǎo yào diào chū fèn lǜ sè yán liào xū yào duō shǎo fèn lán sè yán liào",
+      "ms": "Berdasarkan jadual, untuk mendapat 21 bahagian warna hijau, berapa bahagiankah warna biru yang diperlukan?",
+      "en": "Based on the table, to mix 21 parts of green paint, how many parts of blue paint are needed?",
+      "optionsPy": [
+        "fèn",
+        "fèn",
+        "fèn",
+        "fèn"
+      ],
+      "optionsMs": [
+        "12 bahagian",
+        "9 bahagian",
+        "3 bahagian",
+        "18 bahagian"
+      ],
+      "optionsEn": [
+        "12 parts",
+        "9 parts",
+        "3 parts",
+        "18 parts"
+      ]
     },
     {
       "q": "80 人的旅行团中，男生与女生的比是 3 : 2。后来增加了 12 名男生和数名女生，比变成 1 : 1。增加了多少名女生？",
@@ -113,7 +252,28 @@
         "20 名",
         "12 名"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "rén de lǚ xíng tuán zhōng nán shēng yǔ nǚ shēng de bǐ shì hòu lái zēng jiā le míng nán shēng hé shù míng nǚ shēng bǐ biàn chéng zēng jiā le duō shǎo míng nǚ shēng",
+      "ms": "Dalam rombongan 80 orang, nisbah lelaki kepada perempuan ialah 3 : 2. Kemudian 12 orang lelaki dan beberapa orang perempuan menyertai rombongan, lalu nisbah menjadi 1 : 1. Berapa orangkah perempuan yang baru menyertai?",
+      "en": "In a tour group of 80 people, the ratio of males to females is 3 : 2. Later 12 more males and some females join, and the ratio becomes 1 : 1. How many females joined?",
+      "optionsPy": [
+        "míng",
+        "míng",
+        "míng",
+        "míng"
+      ],
+      "optionsMs": [
+        "16 orang",
+        "28 orang",
+        "20 orang",
+        "12 orang"
+      ],
+      "optionsEn": [
+        "16 females",
+        "28 females",
+        "20 females",
+        "12 females"
+      ]
     },
     {
       "q": "地图上两地相距 4 cm。比例尺是 1 cm 代表 5 km。两地的实际距离是多少？",
@@ -123,7 +283,10 @@
         "5 km",
         "45 km"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dì tú shàng liǎng dì xiāng jù bǐ lì chǐ shì dài biǎo liǎng dì de shí jì jù lí shì duō shǎo",
+      "ms": "Jarak dua tempat pada peta ialah 4 cm. Skala ialah 1 cm mewakili 5 km. Berapakah jarak sebenar antara dua tempat itu?",
+      "en": "Two places are 4 cm apart on a map. The scale is 1 cm to 5 km. What is the actual distance between them?"
     },
     {
       "q": "爸爸与儿子的年龄比是 7 : 2。两人的年龄总和是 45 岁。儿子几岁？",
@@ -133,7 +296,28 @@
         "10 岁",
         "35 岁"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bà bà yǔ ér zi de nián líng bǐ shì liǎng rén de nián líng zǒng hé shì suì ér zi jǐ suì",
+      "ms": "Nisbah umur ayah kepada anak lelakinya ialah 7 : 2. Jumlah umur mereka ialah 45 tahun. Berapakah umur anak itu?",
+      "en": "The ratio of a father's age to his son's is 7 : 2. Their ages add up to 45. How old is the son?",
+      "optionsPy": [
+        "suì",
+        "suì",
+        "suì",
+        "suì"
+      ],
+      "optionsMs": [
+        "9 tahun",
+        "14 tahun",
+        "10 tahun",
+        "35 tahun"
+      ],
+      "optionsEn": [
+        "9 years old",
+        "14 years old",
+        "10 years old",
+        "35 years old"
+      ]
     },
     {
       "q": "一项工程的费用由甲、乙两家公司按 5 : 4 分担。总费用是 RM1 800。乙公司分担多少？",
@@ -143,7 +327,10 @@
         "RM800",
         "RM900"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí xiàng gōng chéng de fèi yòng yóu jiǎ yǐ liǎng jiā gōng sī àn fēn dān zǒng fèi yòng shì yǐ gōng sī fēn dān duō shǎo",
+      "ms": "Kos satu projek ditanggung oleh Syarikat A dan Syarikat B mengikut nisbah 5 : 4. Jumlah kos ialah RM1 800. Berapakah yang ditanggung oleh Syarikat B?",
+      "en": "Company A and Company B share the cost of a project in the ratio 5 : 4. The total cost is RM1 800. How much does Company B pay?"
     },
     {
       "q": "2.4 l 果汁按 1 : 2 的比例分装进小瓶和大瓶。大瓶装了多少果汁？",
@@ -153,7 +340,10 @@
         "0.8 l",
         "1.6 l"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "guǒ zhī àn de bǐ lì fēn zhuāng jìn xiǎo píng hé dà píng dà píng zhuāng le duō shǎo guǒ zhī",
+      "ms": "2.4 l jus diisi ke dalam botol kecil dan botol besar mengikut nisbah 1 : 2. Berapakah jus dalam botol besar?",
+      "en": "2.4 l of juice is poured into a small bottle and a large bottle in the ratio 1 : 2. How much juice is in the large bottle?"
     },
     {
       "q": "3 支笔的价格是 RM4.20。7 支同样的笔需要多少钱？",
@@ -163,7 +353,10 @@
         "RM9.80",
         "RM1.40"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhī bǐ de jià gé shì zhī tóng yàng de bǐ xū yào duō shǎo qián",
+      "ms": "Harga 3 batang pen ialah RM4.20. Berapakah harga 7 batang pen yang sama?",
+      "en": "3 pens cost RM4.20. How much do 7 of the same pens cost?"
     },
     {
       "q": "根据地图，码头与灯塔的横向实际距离是多少？",
@@ -174,7 +367,10 @@
         "8 km"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S14_Q17.png"
+      "image": "img/matematik-tahun-6/S14_Q17.png",
+      "py": "gēn jù dì tú mǎ tóu yǔ dēng tǎ de héng xiàng shí jì jù lí shì duō shǎo",
+      "ms": "Berdasarkan peta, berapakah jarak mengufuk sebenar antara jeti dengan rumah api?",
+      "en": "Based on the map, what is the actual horizontal distance between the jetty and the lighthouse?"
     },
     {
       "q": "根据地图，码头与灯塔的直向实际距离是多少？",
@@ -185,7 +381,10 @@
         "6 km"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S14_Q17.png"
+      "image": "img/matematik-tahun-6/S14_Q17.png",
+      "py": "gēn jù dì tú mǎ tóu yǔ dēng tǎ de zhí xiàng shí jì jù lí shì duō shǎo",
+      "ms": "Berdasarkan peta, berapakah jarak mencancang sebenar antara jeti dengan rumah api?",
+      "en": "Based on the map, what is the actual vertical distance between the jetty and the lighthouse?"
     },
     {
       "q": "根据地图，一艘船先横向再直向从码头驶到灯塔。它共行驶了多少？",
@@ -196,7 +395,10 @@
         "16 km"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S14_Q17.png"
+      "image": "img/matematik-tahun-6/S14_Q17.png",
+      "py": "gēn jù dì tú yì sōu chuán xiān héng xiàng zài zhí xiàng cóng mǎ tóu shǐ dào dēng tǎ tā gòng xíng shǐ le duō shǎo",
+      "ms": "Berdasarkan peta, sebuah kapal belayar dari jeti ke rumah api secara mengufuk dahulu, kemudian mencancang. Berapakah jumlah jarak pelayarannya?",
+      "en": "Based on the map, a ship sails from the jetty to the lighthouse, horizontally first and then vertically. How far does it travel altogether?"
     },
     {
       "q": "旅行团有 80 人，男生与女生的比是 3 : 2。若再加入 10 名女生，新的男女比是多少？",
@@ -206,7 +408,10 @@
         "6 : 5",
         "8 : 7"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "lǚ xíng tuán yǒu rén nán shēng yǔ nǚ shēng de bǐ shì ruò zài jiā rù míng nǚ shēng xīn de nán nǚ bǐ shì duō shǎo",
+      "ms": "Sebuah rombongan mempunyai 80 orang. Nisbah lelaki kepada perempuan ialah 3 : 2. Jika 10 orang perempuan lagi menyertainya, apakah nisbah baharu lelaki kepada perempuan?",
+      "en": "A tour group has 80 people. The ratio of males to females is 3 : 2. If 10 more females join, what is the new ratio of males to females?"
     }
   ]
 }

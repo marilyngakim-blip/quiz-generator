@@ -2,6 +2,7 @@
   "id": "matematik-tahun-6-3.1-bahagian-2",
   "title": "Matematik Tahun 6 (3.1 Bahagian 2)",
   "createdAt": "2026-11-10T06:44:31.149Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "商家售卖物品或提供服务后，通知消费者需缴纳金额的单子称为什么？",
@@ -11,7 +12,28 @@
         "账单",
         "回扣"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shāng jiā shòu mài wù pǐn huò tí gōng fú wù hòu tōng zhī xiāo fèi zhě xū jiǎo nà jīn é de dān zi chēng wéi shén me",
+      "ms": "Selepas peniaga menjual barang atau memberikan perkhidmatan, apakah nama dokumen yang memberitahu pengguna jumlah yang perlu dibayar?",
+      "en": "After a seller sells goods or provides a service, what do we call the paper that tells the customer the amount to pay?",
+      "optionsPy": [
+        "lǐ quàn",
+        "zī chǎn",
+        "zhàng dān",
+        "huí kòu"
+      ],
+      "optionsMs": [
+        "Baucar",
+        "Aset",
+        "Bil",
+        "Rebat"
+      ],
+      "optionsEn": [
+        "Voucher",
+        "Asset",
+        "Bill",
+        "Rebate"
+      ]
     },
     {
       "q": "根据课本，我国政府对须缴税的服务征收的服务税，税率是多少？",
@@ -21,7 +43,10 @@
         "12%",
         "5%"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gēn jù kè běn wǒ guó zhèng fǔ duì xū jiǎo shuì de fú wù zhēng shōu de fú wù shuì shuì lǜ shì duō shǎo",
+      "ms": "Berdasarkan buku teks, berapakah kadar cukai perkhidmatan yang dikenakan oleh kerajaan negara kita?",
+      "en": "According to the textbook, what is the service tax rate charged by our government on taxable services?"
     },
     {
       "q": "因存款或借贷而获得的本金以外的资金称为什么？",
@@ -31,7 +56,28 @@
         "利息",
         "股息"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yīn cún kuǎn huò jiè dài ér huò dé de běn jīn yǐ wài de zī jīn chēng wéi shén me",
+      "ms": "Apakah nama bagi wang tambahan selain wang pokok yang diperoleh daripada simpanan atau pinjaman?",
+      "en": "What do we call the money, other than the principal, that comes from savings or loans?",
+      "optionsPy": [
+        "fù zhài",
+        "huí kòu",
+        "lì xī",
+        "gǔ xī"
+      ],
+      "optionsMs": [
+        "Liabiliti",
+        "Rebat",
+        "Faedah",
+        "Dividen"
+      ],
+      "optionsEn": [
+        "Liability",
+        "Rebate",
+        "Interest",
+        "Dividend"
+      ]
     },
     {
       "q": "企业或股份公司分给投资者与股东的回酬称为什么？",
@@ -41,7 +87,28 @@
         "折扣",
         "利息"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "qǐ yè huò gǔ fèn gōng sī fēn gěi tóu zī zhě yǔ gǔ dōng de huí chóu chēng wéi shén me",
+      "ms": "Apakah nama bagi pulangan yang diberikan oleh syarikat kepada pelabur dan pemegang saham?",
+      "en": "What do we call the returns a company gives to its investors and shareholders?",
+      "optionsPy": [
+        "gǔ xī",
+        "bǎo fèi",
+        "zhé kòu",
+        "lì xī"
+      ],
+      "optionsMs": [
+        "Dividen",
+        "Premium",
+        "Diskaun",
+        "Faedah"
+      ],
+      "optionsEn": [
+        "Dividend",
+        "Premium",
+        "Discount",
+        "Interest"
+      ]
     },
     {
       "q": "属于你的财富称为什么？",
@@ -51,7 +118,28 @@
         "负债",
         "资产"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shǔ yú nǐ de cái fù chēng wéi shén me",
+      "ms": "Apakah nama bagi harta yang menjadi milik kamu?",
+      "en": "What do we call the wealth that belongs to you?",
+      "optionsPy": [
+        "fā piào",
+        "zhàng dān",
+        "fù zhài",
+        "zī chǎn"
+      ],
+      "optionsMs": [
+        "Invois",
+        "Bil",
+        "Liabiliti",
+        "Aset"
+      ],
+      "optionsEn": [
+        "Invoice",
+        "Bill",
+        "Liability",
+        "Asset"
+      ]
     },
     {
       "q": "你所欠下的财务称为什么？",
@@ -61,7 +149,28 @@
         "负债",
         "礼券"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǐ suǒ qiàn xià de cái wù chēng wéi shén me",
+      "ms": "Apakah nama bagi hutang yang perlu kamu bayar?",
+      "en": "What do we call the money that you owe?",
+      "optionsPy": [
+        "zī chǎn",
+        "yíng lì",
+        "fù zhài",
+        "lǐ quàn"
+      ],
+      "optionsMs": [
+        "Aset",
+        "Untung",
+        "Liabiliti",
+        "Baucar"
+      ],
+      "optionsEn": [
+        "Asset",
+        "Profit",
+        "Liability",
+        "Voucher"
+      ]
     },
     {
       "q": "下列哪项是资产？",
@@ -71,7 +180,28 @@
         "信用卡欠款",
         "贷学金"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ xiàng shì zī chǎn",
+      "ms": "Antara berikut, yang manakah aset?",
+      "en": "Which of the following is an asset?",
+      "optionsPy": [
+        "yín háng cún kuǎn",
+        "qì chē dài kuǎn",
+        "xìn yòng kǎ qiàn kuǎn",
+        "dài xué jīn"
+      ],
+      "optionsMs": [
+        "Simpanan bank",
+        "Pinjaman kereta",
+        "Hutang kad kredit",
+        "Pinjaman pendidikan"
+      ],
+      "optionsEn": [
+        "Bank savings",
+        "Car loan",
+        "Credit card debt",
+        "Study loan"
+      ]
     },
     {
       "q": "下列哪项是负债？",
@@ -81,7 +211,28 @@
         "房屋",
         "房屋贷款"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ xiàng shì fù zhài",
+      "ms": "Antara berikut, yang manakah liabiliti?",
+      "en": "Which of the following is a liability?",
+      "optionsPy": [
+        "xiàn jīn",
+        "gōng jī jīn cún kuǎn",
+        "fáng wū",
+        "fáng wū dài kuǎn"
+      ],
+      "optionsMs": [
+        "Wang tunai",
+        "Simpanan KWSP",
+        "Rumah",
+        "Pinjaman perumahan"
+      ],
+      "optionsEn": [
+        "Cash",
+        "EPF savings",
+        "House",
+        "Housing loan"
+      ]
     },
     {
       "q": "根据账单，总计是多少？",
@@ -92,7 +243,10 @@
         "RM73.50"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S6_Q9.png"
+      "image": "img/matematik-tahun-6/S6_Q9.png",
+      "py": "gēn jù zhàng dān zǒng jì shì duō shǎo",
+      "ms": "Berdasarkan bil, berapakah jumlah keseluruhannya?",
+      "en": "Based on the bill, what is the total?"
     },
     {
       "q": "根据账单，如果只买 1 个铅笔盒和 1 把尺子，需付多少钱？",
@@ -103,7 +257,10 @@
         "RM11.80"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S6_Q9.png"
+      "image": "img/matematik-tahun-6/S6_Q9.png",
+      "py": "gēn jù zhàng dān rú guǒ zhǐ mǎi gè qiān bǐ hé hé bǎ chǐ zi xū fù duō shǎo qián",
+      "ms": "Berdasarkan bil, jika hanya 1 kotak pensel dan 1 pembaris dibeli, berapakah yang perlu dibayar?",
+      "en": "Based on the bill, how much must be paid for only 1 pencil case and 1 ruler?"
     },
     {
       "q": "餐厅的账单是 RM45，须加上 6% 的服务税。服务税是多少？",
@@ -113,7 +270,10 @@
         "RM27.00",
         "RM0.27"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "cān tīng de zhàng dān shì xū jiā shàng de fú wù shuì fú wù shuì shì duō shǎo",
+      "ms": "Bil sebuah restoran ialah RM45 dan ditambah cukai perkhidmatan 6%. Berapakah cukai perkhidmatan itu?",
+      "en": "A restaurant bill is RM45, plus 6% service tax. How much is the service tax?"
     },
     {
       "q": "根据发票，这张发票的总计是多少？",
@@ -124,7 +284,10 @@
         "RM108.12"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S6_Q12.png"
+      "image": "img/matematik-tahun-6/S6_Q12.png",
+      "py": "gēn jù fā piào zhè zhāng fā piào de zǒng jì shì duō shǎo",
+      "ms": "Berdasarkan invois, berapakah jumlah keseluruhan invois ini?",
+      "en": "Based on the invoice, what is the total of this invoice?"
     },
     {
       "q": "爸爸在银行存款 RM5 000，年利率是 3%。一年的利息是多少？",
@@ -134,7 +297,10 @@
         "RM150",
         "RM300"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bà bà zài yín háng cún kuǎn nián lì lǜ shì yì nián de lì xī shì duō shǎo",
+      "ms": "Ayah menyimpan RM5 000 di bank dengan kadar faedah 3% setahun. Berapakah faedah setahun?",
+      "en": "Father saves RM5 000 in a bank at 3% interest a year. How much interest does he get in one year?"
     },
     {
       "q": "哥哥存款 RM2 400，年利率 4%。两年的利息共多少？",
@@ -144,7 +310,10 @@
         "RM240",
         "RM960"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gē gē cún kuǎn nián lì lǜ liǎng nián de lì xī gòng duō shǎo",
+      "ms": "Abang menyimpan RM2 400 dengan kadar faedah 4% setahun. Berapakah jumlah faedah untuk dua tahun?",
+      "en": "The elder brother saves RM2 400 at 4% interest a year. What is the total interest for two years?"
     },
     {
       "q": "下列哪些是资产？ I. 房屋 II. 汽车贷款 III. 现金 IV. 信用卡欠款",
@@ -154,7 +323,28 @@
         "II 和 IV",
         "I、III 和 IV"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ xiē shì zī chǎn fáng wū qì chē dài kuǎn xiàn jīn xìn yòng kǎ qiàn kuǎn",
+      "ms": "Antara berikut, yang manakah aset? I. Rumah II. Pinjaman kereta III. Wang tunai IV. Hutang kad kredit",
+      "en": "Which of the following are assets? I. House II. Car loan III. Cash IV. Credit card debt",
+      "optionsPy": [
+        "hé",
+        "hé",
+        "hé",
+        "hé"
+      ],
+      "optionsMs": [
+        "I dan III",
+        "I, II dan III",
+        "II dan IV",
+        "I, III dan IV"
+      ],
+      "optionsEn": [
+        "I and III",
+        "I, II and III",
+        "II and IV",
+        "I, III and IV"
+      ]
     },
     {
       "q": "根据课本，下列关于服务税的叙述，哪项正确？",
@@ -164,7 +354,28 @@
         "由政府征收，税率为 6%",
         "由商家征收，税率为 10%"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gēn jù kè běn xià liè guān yú fú wù shuì de xù shù nǎ xiàng zhèng què",
+      "ms": "Berdasarkan buku teks, pernyataan manakah yang betul tentang cukai perkhidmatan?",
+      "en": "According to the textbook, which statement about service tax is correct?",
+      "optionsPy": [
+        "shì shāng jiā huí kuì xiāo fèi zhě de yōu huì",
+        "shì yín háng jǐ yǔ cún hù de huí chóu",
+        "yóu zhèng fǔ zhēng shōu shuì lǜ wéi",
+        "yóu shāng jiā zhēng shōu shuì lǜ wéi"
+      ],
+      "optionsMs": [
+        "Tawaran yang dipulangkan oleh peniaga kepada pengguna",
+        "Pulangan yang diberikan oleh bank kepada penyimpan",
+        "Dikutip oleh kerajaan pada kadar 6%",
+        "Dikutip oleh peniaga pada kadar 10%"
+      ],
+      "optionsEn": [
+        "An offer returned by sellers to customers",
+        "A return given by banks to savers",
+        "Collected by the government at a rate of 6%",
+        "Collected by sellers at a rate of 10%"
+      ]
     },
     {
       "q": "妈妈的资产有现金 RM3 200、银行存款 RM12 500 和金饰 RM4 800。她的负债是信用卡欠款 RM2 300。她的资产总值比负债多多少？",
@@ -174,7 +385,10 @@
         "RM18 020",
         "RM18 200"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "mā mā de zī chǎn yǒu xiàn jīn yín háng cún kuǎn hé jīn shì tā de fù zhài shì xìn yòng kǎ qiàn kuǎn tā de zī chǎn zǒng zhí bǐ fù zhài duō duō shǎo",
+      "ms": "Aset emak ialah wang tunai RM3 200, simpanan bank RM12 500 dan barang kemas RM4 800. Liabilitinya ialah hutang kad kredit RM2 300. Berapakah lebihan jumlah asetnya berbanding dengan liabiliti?",
+      "en": "Mother's assets are RM3 200 cash, RM12 500 bank savings and RM4 800 of gold jewellery. Her liability is a RM2 300 credit card debt. How much more are her assets than her liability?"
     },
     {
       "q": "哥哥存款 RM8 000，年利率 3.5%。一年后他取出全部存款和利息，共取回多少钱？",
@@ -184,7 +398,10 @@
         "RM8 028",
         "RM280"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gē gē cún kuǎn nián lì lǜ yì nián hòu tā qǔ chū quán bù cún kuǎn hé lì xī gòng qǔ huí duō shǎo qián",
+      "ms": "Abang menyimpan RM8 000 dengan kadar faedah 3.5% setahun. Selepas setahun, dia mengeluarkan semua simpanan dan faedah. Berapakah jumlah yang diterimanya?",
+      "en": "The elder brother saves RM8 000 at 3.5% interest a year. After one year he withdraws all the savings and interest. How much does he get back?"
     },
     {
       "q": "根据维修发票，服务税是多少？",
@@ -195,7 +412,10 @@
         "RM14.10"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S6_Q19.png"
+      "image": "img/matematik-tahun-6/S6_Q19.png",
+      "py": "gēn jù wéi xiū fā piào fú wù shuì shì duō shǎo",
+      "ms": "Berdasarkan invois pembaikan, berapakah cukai perkhidmatannya?",
+      "en": "Based on the repair invoice, how much is the service tax?"
     },
     {
       "q": "根据维修发票，发票的总计是多少？",
@@ -206,7 +426,10 @@
         "RM249.01"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S6_Q19.png"
+      "image": "img/matematik-tahun-6/S6_Q19.png",
+      "py": "gēn jù wéi xiū fā piào fā piào de zǒng jì shì duō shǎo",
+      "ms": "Berdasarkan invois pembaikan, berapakah jumlah keseluruhan invois itu?",
+      "en": "Based on the repair invoice, what is the total of the invoice?"
     }
   ]
 }

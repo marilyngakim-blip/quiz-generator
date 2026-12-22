@@ -2,6 +2,7 @@
   "id": "matematik-tahun-6-2.4",
   "title": "Matematik Tahun 6 (2.4)",
   "createdAt": "2026-11-10T06:43:13.553Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "3 × ½ ÷ 4 =",
@@ -132,7 +133,10 @@
         "2 700 m"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S3_Q13.png"
+      "image": "img/matematik-tahun-6/S3_Q13.png",
+      "py": "gēn jù tú qīng nián lǚ shè dào hūn shā bó wù guǎn de jù lí shì duō shǎo",
+      "ms": "Berdasarkan rajah, berapakah jarak dari hostel belia ke Muzium Gaun Pengantin?",
+      "en": "Based on the diagram, what is the distance from the youth hostel to the Wedding Dress Museum?"
     },
     {
       "q": "根据图，行驶全程需要 0.9 l 汽油。从艺术馆到青年旅舍需要多少汽油？",
@@ -143,7 +147,10 @@
         "0.09 l"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S3_Q13.png"
+      "image": "img/matematik-tahun-6/S3_Q13.png",
+      "py": "gēn jù tú xíng shǐ quán chéng xū yào qì yóu cóng yì shù guǎn dào qīng nián lǚ shè xū yào duō shǎo qì yóu",
+      "ms": "Berdasarkan rajah, seluruh perjalanan memerlukan 0.9 l petrol. Berapakah petrol yang diperlukan dari balai seni ke hostel belia?",
+      "en": "Based on the diagram, the whole journey needs 0.9 l of petrol. How much petrol is needed from the art gallery to the youth hostel?"
     },
     {
       "q": "(100% − 20%) × 50 =",
@@ -174,7 +181,10 @@
         "44"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S3_Q17.png"
+      "image": "img/matematik-tahun-6/S3_Q17.png",
+      "py": "gēn jù biǎo shèng xià de huáng yóu kě yǐ zuò duō shǎo gè dàn gāo",
+      "ms": "Berdasarkan jadual, berapa biji kekkah yang boleh dibuat dengan baki mentega?",
+      "en": "Based on the table, how many cakes can be made with the remaining butter?"
     },
     {
       "q": "根据表，每个蛋糕以 RM8.50 卖出。全部蛋糕卖出后共得多少钱？",
@@ -185,7 +195,10 @@
         "RM297.50"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S3_Q17.png"
+      "image": "img/matematik-tahun-6/S3_Q17.png",
+      "py": "gēn jù biǎo měi gè dàn gāo yǐ mài chū quán bù dàn gāo mài chū hòu gòng dé duō shǎo qián",
+      "ms": "Berdasarkan jadual, setiap kek dijual dengan harga RM8.50. Berapakah jumlah wang yang diperoleh selepas semua kek dijual?",
+      "en": "Based on the table, each cake is sold for RM8.50. How much money is collected after all the cakes are sold?"
     },
     {
       "q": "一盒饼干重 2½ kg。3 盒饼干平均分给 5 户人家，每户得到多少 kg 的饼干？",
@@ -195,7 +208,10 @@
         "1½ kg",
         "7½ kg"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì hé bǐng gān zhòng hé bǐng gān píng jūn fēn gěi hù rén jiā měi hù dé dào duō shǎo de bǐng gān",
+      "ms": "Jisim sekotak biskut ialah 2½ kg. 3 kotak biskut dibahagikan sama rata kepada 5 keluarga. Berapa kg biskutkah yang diterima oleh setiap keluarga?",
+      "en": "A box of biscuits weighs 2½ kg. 3 boxes are shared equally among 5 families. How many kg of biscuits does each family get?"
     },
     {
       "q": "妈妈买了 4 m 布。她先用去全长的 ⅜，再用去 1.5 m。剩下多少布？",
@@ -205,7 +221,10 @@
         "0.5 m",
         "2.5 m"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "mā mā mǎi le bù tā xiān yòng qù quán cháng de zài yòng qù shèng xià duō shǎo bù",
+      "ms": "Emak membeli 4 m kain. Mula-mula dia menggunakan ⅜ daripada panjang kain, kemudian 1.5 m lagi. Berapakah baki kain?",
+      "en": "Mother bought 4 m of cloth. She first used ⅜ of the length, then another 1.5 m. How much cloth is left?"
     }
   ]
 }

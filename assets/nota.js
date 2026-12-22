@@ -207,6 +207,7 @@
 
     app.classList.toggle('n-en', en);
     app.classList.toggle('n-bm', BM);
+    app.classList.toggle('n-zh', !en && !BM);
     const babs = el('nav', 'n-babs');
     babs.setAttribute('aria-label', 'Pilih bab');
     data.bab.forEach(x => {

@@ -2,6 +2,7 @@
   "id": "matematik-tahun-6-6.1",
   "title": "Matematik Tahun 6 (6.1)",
   "createdAt": "2026-11-10T06:47:03.437Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "用来测量角度的工具是什么？",
@@ -11,7 +12,28 @@
         "天平",
         "圆规"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yòng lái cè liáng jiǎo dù de gōng jù shì shén me",
+      "ms": "Apakah alat yang digunakan untuk mengukur sudut?",
+      "en": "What tool is used to measure angles?",
+      "optionsPy": [
+        "zhí chǐ",
+        "liáng jiǎo qì",
+        "tiān píng",
+        "yuán guī"
+      ],
+      "optionsMs": [
+        "Pembaris",
+        "Protraktor",
+        "Penimbang",
+        "Jangka lukis"
+      ],
+      "optionsEn": [
+        "Ruler",
+        "Protractor",
+        "Balance scale",
+        "Compasses"
+      ]
     },
     {
       "q": "三角形的内角总和是多少？",
@@ -21,7 +43,10 @@
         "360°",
         "270°"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "sān jiǎo xíng de nèi jiǎo zǒng hé shì duō shǎo",
+      "ms": "Berapakah jumlah sudut pedalaman sebuah segi tiga?",
+      "en": "What is the sum of the interior angles of a triangle?"
     },
     {
       "q": "正多边形的特征是什么？",
@@ -31,7 +56,28 @@
         "所有角都是 90°",
         "每个内角和每条边长都相等"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhèng duō biān xíng de tè zhēng shì shén me",
+      "ms": "Apakah ciri poligon sekata?",
+      "en": "What is a feature of a regular polygon?",
+      "optionsPy": [
+        "zhǐ yǒu biān cháng xiàng děng",
+        "zhǐ yǒu nèi jiǎo xiāng děng",
+        "suǒ yǒu jiǎo dōu shì",
+        "měi gè nèi jiǎo hé měi tiáo biān cháng dōu xiāng děng"
+      ],
+      "optionsMs": [
+        "Hanya panjang sisinya sama",
+        "Hanya sudut pedalamannya sama",
+        "Semua sudutnya 90°",
+        "Semua sudut pedalaman dan semua sisinya sama"
+      ],
+      "optionsEn": [
+        "Only its sides are equal",
+        "Only its interior angles are equal",
+        "All its angles are 90°",
+        "All its interior angles and all its sides are equal"
+      ]
     },
     {
       "q": "使用量角器画角度时，第一个步骤是什么？",
@@ -41,7 +87,28 @@
         "用尺连接记号",
         "画一条横线"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shǐ yòng liáng jiǎo qì huà jiǎo dù shí dì yī gè bù zhòu shì shén me",
+      "ms": "Apabila melukis sudut dengan protraktor, apakah langkah pertama?",
+      "en": "When drawing an angle with a protractor, what is the first step?",
+      "optionsPy": [
+        "biāo chū jiǎo dù",
+        "zài kè dù shàng biāo jì hào",
+        "yòng chǐ lián jiē jì hào",
+        "huà yì tiáo héng xiàn"
+      ],
+      "optionsMs": [
+        "Labelkan sudut",
+        "Tandakan pada skala",
+        "Sambungkan tanda dengan pembaris",
+        "Lukis satu garis mengufuk"
+      ],
+      "optionsEn": [
+        "Label the angle",
+        "Make a mark at the scale",
+        "Join the marks with a ruler",
+        "Draw a horizontal line"
+      ]
     },
     {
       "q": "正方形的每个内角是多少？",
@@ -51,7 +118,10 @@
         "100°",
         "60°"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhèng fāng xíng de měi gè nèi jiǎo shì duō shǎo",
+      "ms": "Berapakah setiap sudut pedalaman segi empat sama?",
+      "en": "What is each interior angle of a square?"
     },
     {
       "q": "等边三角形的每个内角是多少？",
@@ -61,7 +131,10 @@
         "90°",
         "60°"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "děng biān sān jiǎo xíng de měi gè nèi jiǎo shì duō shǎo",
+      "ms": "Berapakah setiap sudut pedalaman segi tiga sama sisi?",
+      "en": "What is each interior angle of an equilateral triangle?"
     },
     {
       "q": "直角三角形中，一个角是 90°，另一个角是 45°。第三个角是多少？",
@@ -71,7 +144,10 @@
         "90°",
         "45°"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhí jiǎo sān jiǎo xíng zhōng yí gè jiǎo shì lìng yí gè jiǎo shì dì sān gè jiǎo shì duō shǎo",
+      "ms": "Dalam sebuah segi tiga bersudut tegak, satu sudut ialah 90° dan satu lagi 45°. Berapakah sudut ketiga?",
+      "en": "In a right-angled triangle, one angle is 90° and another is 45°. What is the third angle?"
     },
     {
       "q": "下列哪个是正多边形？",
@@ -81,7 +157,28 @@
         "正六边形",
         "长方形"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ ge shì zhèng duō biān xíng",
+      "ms": "Antara berikut, yang manakah poligon sekata?",
+      "en": "Which of the following is a regular polygon?",
+      "optionsPy": [
+        "tī xíng",
+        "zhí jiǎo sān jiǎo xíng",
+        "zhèng liù biān xíng",
+        "cháng fāng xíng"
+      ],
+      "optionsMs": [
+        "Trapezium",
+        "Segi tiga bersudut tegak",
+        "Heksagon sekata",
+        "Segi empat tepat"
+      ],
+      "optionsEn": [
+        "Trapezium",
+        "Right-angled triangle",
+        "Regular hexagon",
+        "Rectangle"
+      ]
     },
     {
       "q": "根据图，x 的角度是多少？",
@@ -92,7 +189,10 @@
         "100°"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S11_Q9.png"
+      "image": "img/matematik-tahun-6/S11_Q9.png",
+      "py": "gēn jù tú de jiǎo dù shì duō shǎo",
+      "ms": "Berdasarkan rajah, berapakah sudut x?",
+      "en": "Based on the diagram, what is angle x?"
     },
     {
       "q": "根据图，y 的角度是多少？",
@@ -103,7 +203,10 @@
         "90°"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S11_Q9.png"
+      "image": "img/matematik-tahun-6/S11_Q9.png",
+      "py": "gēn jù tú de jiǎo dù shì duō shǎo",
+      "ms": "Berdasarkan rajah, berapakah sudut y?",
+      "en": "Based on the diagram, what is angle y?"
     },
     {
       "q": "正六边形的每个内角是多少？",
@@ -113,7 +216,10 @@
         "120°",
         "90°"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhèng liù biān xíng de měi gè nèi jiǎo shì duō shǎo",
+      "ms": "Berapakah setiap sudut pedalaman heksagon sekata?",
+      "en": "What is each interior angle of a regular hexagon?"
     },
     {
       "q": "哪个正多边形的每个内角是 90°？",
@@ -123,7 +229,28 @@
         "正六边形",
         "正五边形"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "nǎ ge zhèng duō biān xíng de měi gè nèi jiǎo shì",
+      "ms": "Poligon sekata yang manakah setiap sudut pedalamannya 90°?",
+      "en": "Which regular polygon has interior angles of 90° each?",
+      "optionsPy": [
+        "zhèng fāng xíng",
+        "zhèng sān jiǎo xíng",
+        "zhèng liù biān xíng",
+        "zhèng wǔ biān xíng"
+      ],
+      "optionsMs": [
+        "Segi empat sama",
+        "Segi tiga sama sisi",
+        "Heksagon sekata",
+        "Pentagon sekata"
+      ],
+      "optionsEn": [
+        "Square",
+        "Equilateral triangle",
+        "Regular hexagon",
+        "Regular pentagon"
+      ]
     },
     {
       "q": "根据图，量角器显示的角度是多少？",
@@ -134,7 +261,10 @@
         "145°"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S11_Q13.png"
+      "image": "img/matematik-tahun-6/S11_Q13.png",
+      "py": "gēn jù tú liáng jiǎo qì xiǎn shì de jiǎo dù shì duō shǎo",
+      "ms": "Berdasarkan rajah, berapakah sudut yang ditunjukkan oleh protraktor?",
+      "en": "Based on the diagram, what angle does the protractor show?"
     },
     {
       "q": "根据图，若要画出比图中角度大 45° 的角，应画多少度？",
@@ -145,7 +275,10 @@
         "190°"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S11_Q13.png"
+      "image": "img/matematik-tahun-6/S11_Q13.png",
+      "py": "gēn jù tú ruò yào huà chū bǐ tú zhōng jiǎo dù dà de jiǎo yīng huà duō shǎo dù",
+      "ms": "Berdasarkan rajah, jika hendak melukis sudut yang 45° lebih besar daripada sudut dalam rajah, berapa darjahkah yang perlu dilukis?",
+      "en": "Based on the diagram, to draw an angle 45° larger than the one shown, how many degrees should be drawn?"
     },
     {
       "q": "用量角器画出 90° 的角后，把它平分成两个相等的角。每个角是多少？",
@@ -155,7 +288,10 @@
         "45°",
         "60°"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yòng liáng jiǎo qì huà chū de jiǎo hòu bǎ tā píng fēn chéng liǎng gè xiāng děng de jiǎo měi gè jiǎo shì duō shǎo",
+      "ms": "Selepas melukis sudut 90° dengan protraktor, sudut itu dibahagikan kepada dua sudut yang sama besar. Berapakah setiap sudut?",
+      "en": "After drawing a 90° angle with a protractor, it is divided into two equal angles. What is each angle?"
     },
     {
       "q": "下列哪些叙述是正确的？ I. 正多边形每条边一样长 II. 正多边形每个内角相等 III. 正方形是正多边形 IV. 长方形是正多边形",
@@ -165,7 +301,28 @@
         "I、II 和 III",
         "I、II、III 和 IV"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ xiē xù shù shì zhèng què de zhèng duō biān xíng měi tiáo biān yí yàng cháng zhèng duō biān xíng měi gè nèi jiǎo xiāng děng zhèng fāng xíng shì zhèng duō biān xíng cháng fāng xíng shì zhèng duō biān xíng",
+      "ms": "Antara pernyataan berikut, yang manakah betul? I. Semua sisi poligon sekata sama panjang II. Semua sudut pedalaman poligon sekata sama III. Segi empat sama ialah poligon sekata IV. Segi empat tepat ialah poligon sekata",
+      "en": "Which statements are correct? I. All sides of a regular polygon are equal II. All interior angles of a regular polygon are equal III. A square is a regular polygon IV. A rectangle is a regular polygon",
+      "optionsPy": [
+        "hé",
+        "hé",
+        "hé",
+        "hé"
+      ],
+      "optionsMs": [
+        "II, III dan IV",
+        "I dan II",
+        "I, II dan III",
+        "I, II, III dan IV"
+      ],
+      "optionsEn": [
+        "II, III and IV",
+        "I and II",
+        "I, II and III",
+        "I, II, III and IV"
+      ]
     },
     {
       "q": "根据图，等腰三角形中 x 的角度是多少？",
@@ -176,7 +333,10 @@
         "40°"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S11_Q17.png"
+      "image": "img/matematik-tahun-6/S11_Q17.png",
+      "py": "gēn jù tú děng yāo sān jiǎo xíng zhōng de jiǎo dù shì duō shǎo",
+      "ms": "Berdasarkan rajah, berapakah sudut x dalam segi tiga sama kaki itu?",
+      "en": "Based on the diagram, what is angle x in the isosceles triangle?"
     },
     {
       "q": "根据图，x 与 y 的角度总和是多少？",
@@ -187,7 +347,10 @@
         "70°"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S11_Q17.png"
+      "image": "img/matematik-tahun-6/S11_Q17.png",
+      "py": "gēn jù tú yǔ de jiǎo dù zǒng hé shì duō shǎo",
+      "ms": "Berdasarkan rajah, berapakah jumlah sudut x dan y?",
+      "en": "Based on the diagram, what is the sum of angles x and y?"
     },
     {
       "q": "一个正五边形的内角总和是 540°。每个内角是多少？",
@@ -197,7 +360,10 @@
         "120°",
         "90°"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí gè zhèng wǔ biān xíng de nèi jiǎo zǒng hé shì měi gè nèi jiǎo shì duō shǎo",
+      "ms": "Jumlah sudut pedalaman pentagon sekata ialah 540°. Berapakah setiap sudut pedalamannya?",
+      "en": "The sum of the interior angles of a regular pentagon is 540°. What is each interior angle?"
     },
     {
       "q": "时钟显示 3:00 时，时针与分针之间形成的角度是多少？",
@@ -207,7 +373,10 @@
         "120°",
         "90°"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shí zhōng xiǎn shì shí shí zhēn yǔ fēn zhēn zhī jiān xíng chéng de jiǎo dù shì duō shǎo",
+      "ms": "Apabila jam menunjukkan pukul 3:00, berapakah sudut antara jarum jam dengan jarum minit?",
+      "en": "When a clock shows 3:00, what is the angle between the hour hand and the minute hand?"
     }
   ]
 }

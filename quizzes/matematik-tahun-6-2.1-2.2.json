@@ -2,6 +2,7 @@
   "id": "matematik-tahun-6-2.1-2.2",
   "title": "Matematik Tahun 6 (2.1-2.2)",
   "createdAt": "2026-11-10T06:41:42.676Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "5 的倒数是多少？",
@@ -11,7 +12,10 @@
         "0.5",
         "⅒"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de dào shù shì duō shǎo",
+      "ms": "Apakah salingan bagi 5?",
+      "en": "What is the reciprocal of 5?"
     },
     {
       "q": "½ ÷ 2 =",
@@ -101,7 +105,10 @@
         "20",
         "15"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "měi gè tián tián quān de jià gé shì yòng kě yǐ mǎi duō shǎo gè tián tián quān",
+      "ms": "Harga sebiji donat ialah RM0.75. Berapa bijikah donat yang boleh dibeli dengan RM15?",
+      "en": "A doughnut costs RM0.75. How many doughnuts can be bought with RM15?"
     },
     {
       "q": "根据表，1 m 电缆的质量是多少？",
@@ -112,7 +119,10 @@
         "0.8 kg"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S1_Q11.png"
+      "image": "img/matematik-tahun-6/S1_Q11.png",
+      "py": "gēn jù biǎo diàn lǎn de zhì liàng shì duō shǎo",
+      "ms": "Berdasarkan jadual, berapakah jisim 1 m kabel elektrik?",
+      "en": "Based on the table, what is the mass of 1 m of electric cable?"
     },
     {
       "q": "根据表，3.5 m 绳子的质量是多少？",
@@ -123,7 +133,10 @@
         "1.5 kg"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S1_Q11.png"
+      "image": "img/matematik-tahun-6/S1_Q11.png",
+      "py": "gēn jù biǎo shéng zi de zhì liàng shì duō shǎo",
+      "ms": "Berdasarkan jadual, berapakah jisim 3.5 m tali?",
+      "en": "Based on the table, what is the mass of 3.5 m of rope?"
     },
     {
       "q": "450 ÷ ⅖ =",
@@ -163,7 +176,10 @@
         "1.38",
         "3.105"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "jiǎ shù shì yǐ shù shì jiǎ shù de bèi yǐ shù shì duō shǎo",
+      "ms": "Nombor A ialah 2.07. Nombor B ialah 1.5 kali nombor A. Berapakah nombor B?",
+      "en": "Number A is 2.07. Number B is 1.5 times number A. What is number B?"
     },
     {
       "q": "把 62½ kg 的面粉分装成每包 2½ kg 的小包。一共可以分装成多少包？",
@@ -173,7 +189,10 @@
         "31",
         "25"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ de miàn fěn fēn zhuāng chéng měi bāo de xiǎo bāo yí gòng kě yǐ fēn zhuāng chéng duō shǎo bāo",
+      "ms": "62½ kg tepung dibungkus dalam bungkusan kecil 2½ kg setiap satu. Berapa bungkuskah semuanya?",
+      "en": "62½ kg of flour is packed into small packs of 2½ kg each. How many packs are there altogether?"
     },
     {
       "q": "博尔特跑 100 米需要 9.58 秒，是猎豹所需时间的 1.6 倍。猎豹跑 100 米需要多少秒？",
@@ -183,7 +202,28 @@
         "7.98 秒",
         "15.328 秒"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bó ěr tè pǎo mǐ xū yào miǎo shì liè bào suǒ xū shí jiān de bèi liè bào pǎo mǐ xū yào duō shǎo miǎo",
+      "ms": "Bolt mengambil 9.58 saat untuk berlari 100 meter, iaitu 1.6 kali masa yang diambil oleh cheetah. Berapa saatkah yang diperlukan oleh cheetah untuk berlari 100 meter?",
+      "en": "Bolt takes 9.58 seconds to run 100 metres, which is 1.6 times the time a cheetah takes. How many seconds does a cheetah take to run 100 metres?",
+      "optionsPy": [
+        "miǎo",
+        "miǎo",
+        "miǎo",
+        "miǎo"
+      ],
+      "optionsMs": [
+        "5.9875 saat",
+        "4.79 saat",
+        "7.98 saat",
+        "15.328 saat"
+      ],
+      "optionsEn": [
+        "5.9875 seconds",
+        "4.79 seconds",
+        "7.98 seconds",
+        "15.328 seconds"
+      ]
     },
     {
       "q": "根据销售记录，计算器的数量是多少个？",
@@ -194,7 +234,10 @@
         "3"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S1_Q19.png"
+      "image": "img/matematik-tahun-6/S1_Q19.png",
+      "py": "gēn jù xiāo shòu jì lù jì suàn qì de shù liàng shì duō shǎo gè",
+      "ms": "Berdasarkan rekod jualan, berapakah bilangan kalkulator?",
+      "en": "Based on the sales record, how many calculators are there?"
     },
     {
       "q": "根据销售记录，顾客付 RM100 购买 2 个铅笔盒和 5 本笔记本，应找回多少钱？",
@@ -205,7 +248,10 @@
         "RM57.05"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S1_Q19.png"
+      "image": "img/matematik-tahun-6/S1_Q19.png",
+      "py": "gēn jù xiāo shòu jì lù gù kè fù gòu mǎi gè qiān bǐ hé hé běn bǐ jì běn yīng zhǎo huí duō shǎo qián",
+      "ms": "Berdasarkan rekod jualan, seorang pelanggan membayar RM100 untuk membeli 2 kotak pensel dan 5 buah buku nota. Berapakah wang bakinya?",
+      "en": "Based on the sales record, a customer pays RM100 for 2 pencil cases and 5 notebooks. How much change should the customer get?"
     }
   ]
 }

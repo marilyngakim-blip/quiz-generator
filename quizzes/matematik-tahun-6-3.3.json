@@ -2,6 +2,7 @@
   "id": "matematik-tahun-6-3.3",
   "title": "Matematik Tahun 6 (3.3)",
   "createdAt": "2026-11-10T06:45:30.594Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "商家卖出 8 台咖啡机，共获得 RM2 312 的盈利。每台咖啡机的盈利是多少？",
@@ -11,7 +12,10 @@
         "RM298",
         "RM189"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shāng jiā mài chū tái kā fēi jī gòng huò dé de yíng lì měi tái kā fēi jī de yíng lì shì duō shǎo",
+      "ms": "Seorang peniaga menjual 8 buah mesin kopi dan mendapat untung RM2 312. Berapakah untung bagi setiap mesin kopi?",
+      "en": "A seller sells 8 coffee machines and makes a profit of RM2 312. What is the profit on each machine?"
     },
     {
       "q": "一台咖啡机的售价是 RM819，盈利是 RM289。成本是多少？",
@@ -21,7 +25,10 @@
         "RM630",
         "RM530"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì tái kā fēi jī de shòu jià shì yíng lì shì chéng běn shì duō shǎo",
+      "ms": "Harga jual sebuah mesin kopi ialah RM819 dan untungnya RM289. Berapakah kosnya?",
+      "en": "A coffee machine sells for RM819 with a profit of RM289. What is the cost?"
     },
     {
       "q": "一本书的原价是 RM45，折扣 20%。顾客实际需付多少？",
@@ -31,7 +38,10 @@
         "RM36",
         "RM40"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì běn shū de yuán jià shì zhé kòu gù kè shí jì xū fù duō shǎo",
+      "ms": "Harga asal sebuah buku ialah RM45, diskaun 20%. Berapakah yang perlu dibayar oleh pelanggan?",
+      "en": "The original price of a book is RM45, with a 20% discount. How much must the customer actually pay?"
     },
     {
       "q": "存款 RM1 000，年利率 2%。一年的利息是多少？",
@@ -41,7 +51,10 @@
         "RM1 020",
         "RM20"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "cún kuǎn nián lì lǜ yì nián de lì xī shì duō shǎo",
+      "ms": "Simpanan RM1 000 dengan kadar faedah 2% setahun. Berapakah faedah setahun?",
+      "en": "RM1 000 is saved at 2% interest a year. How much is the interest for one year?"
     },
     {
       "q": "莉莉付了 RM50，找回 RM12.35。她买的物品的价格是多少？",
@@ -51,7 +64,10 @@
         "RM62.35",
         "RM38.65"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "lì lì fù le zhǎo huí tā mǎi de wù pǐn de jià gé shì duō shǎo",
+      "ms": "Lily membayar RM50 dan menerima baki RM12.35. Berapakah harga barang yang dibelinya?",
+      "en": "Lily paid RM50 and got RM12.35 change. What was the price of the things she bought?"
     },
     {
       "q": "3 支笔的价格是 RM7.50。1 支笔的价格是多少？",
@@ -61,7 +77,10 @@
         "RM2.05",
         "RM2.50"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhī bǐ de jià gé shì zhī bǐ de jià gé shì duō shǎo",
+      "ms": "Harga 3 batang pen ialah RM7.50. Berapakah harga 1 batang pen?",
+      "en": "3 pens cost RM7.50. How much does 1 pen cost?"
     },
     {
       "q": "一项 RM200 的服务需缴 6% 服务税。服务税是多少？",
@@ -71,7 +90,10 @@
         "RM12",
         "RM1.20"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí xiàng de fú wù xū jiǎo fú wù shuì fú wù shuì shì duō shǎo",
+      "ms": "Suatu perkhidmatan berharga RM200 dikenakan cukai perkhidmatan 6%. Berapakah cukai perkhidmatan itu?",
+      "en": "A service costing RM200 has a 6% service tax. How much is the service tax?"
     },
     {
       "q": "爸爸的月薪是 RM4 500。他每月储蓄月薪的 10%。他每月储蓄多少？",
@@ -81,7 +103,10 @@
         "RM450",
         "RM45"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bà bà de yuè xīn shì tā měi yuè chǔ xù yuè xīn de tā měi yuè chǔ xù duō shǎo",
+      "ms": "Gaji bulanan ayah ialah RM4 500. Dia menyimpan 10% daripada gajinya setiap bulan. Berapakah simpanannya setiap bulan?",
+      "en": "Father's monthly salary is RM4 500. He saves 10% of it every month. How much does he save each month?"
     },
     {
       "q": "根据表，卖出一个蓝牙耳机的盈利是多少？",
@@ -92,7 +117,10 @@
         "RM153"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S8_Q9.png"
+      "image": "img/matematik-tahun-6/S8_Q9.png",
+      "py": "gēn jù biǎo mài chū yí gè lán yá ěr jī de yíng lì shì duō shǎo",
+      "ms": "Berdasarkan jadual, berapakah untung daripada jualan sebuah fon telinga Bluetooth?",
+      "en": "Based on the table, what is the profit from selling one Bluetooth earphone?"
     },
     {
       "q": "根据表，卖出一只手表，商家会怎样？",
@@ -103,7 +131,28 @@
         "盈利 RM222"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S8_Q9.png"
+      "image": "img/matematik-tahun-6/S8_Q9.png",
+      "py": "gēn jù biǎo mài chū yì zhī shǒu biǎo shāng jiā huì zěn yàng",
+      "ms": "Berdasarkan jadual, apakah yang berlaku kepada peniaga apabila menjual seutas jam tangan?",
+      "en": "Based on the table, what happens to the seller when one watch is sold?",
+      "optionsPy": [
+        "kuī sǔn",
+        "yíng lì",
+        "kuī sǔn",
+        "yíng lì"
+      ],
+      "optionsMs": [
+        "Rugi RM22",
+        "Untung RM18",
+        "Rugi RM18",
+        "Untung RM222"
+      ],
+      "optionsEn": [
+        "A loss of RM22",
+        "A profit of RM18",
+        "A loss of RM18",
+        "A profit of RM222"
+      ]
     },
     {
       "q": "一打（12 个）鸡蛋的成本是 RM7.20。每个鸡蛋以 RM0.80 卖出。卖完一打鸡蛋的盈利是多少？",
@@ -113,7 +162,10 @@
         "RM2.04",
         "RM0.20"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì dǎ gè jī dàn de chéng běn shì měi gè jī dàn yǐ mài chū mài wán yì dǎ jī dàn de yíng lì shì duō shǎo",
+      "ms": "Kos sedozen (12 biji) telur ialah RM7.20. Setiap biji telur dijual dengan harga RM0.80. Berapakah untung selepas sedozen telur dijual?",
+      "en": "A dozen (12) eggs cost RM7.20. Each egg is sold for RM0.80. What is the profit after selling the dozen?"
     },
     {
       "q": "商家以 RM275 买入 50 kg 红豆，以每公斤 RM7 全部卖出。盈利是多少？",
@@ -123,7 +175,10 @@
         "RM57",
         "RM75"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shāng jiā yǐ mǎi rù hóng dòu yǐ měi gōng jīn quán bù mài chū yíng lì shì duō shǎo",
+      "ms": "Seorang peniaga membeli 50 kg kacang merah dengan harga RM275, lalu menjual semuanya dengan harga RM7 sekilogram. Berapakah untungnya?",
+      "en": "A seller buys 50 kg of red beans for RM275 and sells them all at RM7 per kilogram. What is the profit?"
     },
     {
       "q": "会员卡年费 RM60，每次购物可节省 RM5。阿姨一年购物 15 次。扣除年费后她共节省多少？",
@@ -133,7 +188,10 @@
         "RM75",
         "RM60"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "huì yuán kǎ nián fèi měi cì gòu wù kě jié shěng ā yí yì nián gòu wù cì kòu chú nián fèi hòu tā gòng jié shěng duō shǎo",
+      "ms": "Yuran tahunan kad keahlian ialah RM60. Setiap kali membeli-belah, RM5 dapat dijimatkan. Mak cik membeli-belah 15 kali setahun. Selepas ditolak yuran tahunan, berapakah jumlah penjimatannya?",
+      "en": "A membership card costs RM60 a year and saves RM5 on each shopping trip. Auntie shops 15 times a year. After taking away the yearly fee, how much does she save?"
     },
     {
       "q": "哥哥以 RM12 000 买摩托车，首期付 25%。他还需要贷款多少？",
@@ -143,7 +201,10 @@
         "RM9 000",
         "RM10 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gē gē yǐ mǎi mó tuō chē shǒu qī fù tā hái xū yào dài kuǎn duō shǎo",
+      "ms": "Abang membeli motosikal berharga RM12 000 dan membayar deposit 25%. Berapakah pinjaman yang masih diperlukan?",
+      "en": "The elder brother buys a motorcycle for RM12 000 and pays a 25% down payment. How much does he still need to borrow?"
     },
     {
       "q": "四月的电费账单是 RM87.60。五月的账单比四月多 RM23.85。五月的账单是多少？",
@@ -153,7 +214,10 @@
         "RM111.54",
         "RM101.45"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "sì yuè de diàn fèi zhàng dān shì wǔ yuè de zhàng dān bǐ sì yuè duō wǔ yuè de zhàng dān shì duō shǎo",
+      "ms": "Bil elektrik bulan April ialah RM87.60. Bil bulan Mei lebih RM23.85 daripada bulan April. Berapakah bil bulan Mei?",
+      "en": "The April electricity bill is RM87.60. The May bill is RM23.85 more than April's. How much is the May bill?"
     },
     {
       "q": "促销：买 3 送 1，每盒 RM9.90。要得到 8 盒，需付多少钱？",
@@ -163,7 +227,10 @@
         "RM49.50",
         "RM79.20"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "cù xiāo mǎi sòng měi hé yào dé dào hé xū fù duō shǎo qián",
+      "ms": "Promosi: beli 3 percuma 1, sekotak RM9.90. Untuk mendapat 8 kotak, berapakah yang perlu dibayar?",
+      "en": "Promotion: buy 3 get 1 free, RM9.90 a box. How much must be paid to get 8 boxes?"
     },
     {
       "q": "根据表，贷款的金额是多少？",
@@ -174,7 +241,10 @@
         "RM50 530"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S8_Q17.png"
+      "image": "img/matematik-tahun-6/S8_Q17.png",
+      "py": "gēn jù biǎo dài kuǎn de jīn é shì duō shǎo",
+      "ms": "Berdasarkan jadual, berapakah jumlah pinjaman?",
+      "en": "Based on the table, what is the loan amount?"
     },
     {
       "q": "根据表，5 年的利息总额是多少？",
@@ -185,7 +255,10 @@
         "RM1 819.08"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S8_Q17.png"
+      "image": "img/matematik-tahun-6/S8_Q17.png",
+      "py": "gēn jù biǎo nián de lì xī zǒng é shì duō shǎo",
+      "ms": "Berdasarkan jadual, berapakah jumlah faedah untuk 5 tahun?",
+      "en": "Based on the table, what is the total interest for 5 years?"
     },
     {
       "q": "根据表，每月须缴付多少车贷？",
@@ -196,7 +269,10 @@
         "RM909.54"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S8_Q17.png"
+      "image": "img/matematik-tahun-6/S8_Q17.png",
+      "py": "gēn jù biǎo měi yuè xū jiǎo fù duō shǎo chē dài",
+      "ms": "Berdasarkan jadual, berapakah bayaran ansuran kereta setiap bulan?",
+      "en": "Based on the table, how much is the monthly car loan payment?"
     },
     {
       "q": "商家卖出 8 台咖啡机获利 RM2 312，每台售价 RM819。他向厂商再订购 3 台，须付多少钱？",
@@ -206,7 +282,10 @@
         "RM867",
         "RM1 509"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shāng jiā mài chū tái kā fēi jī huò lì měi tái shòu jià tā xiàng chǎng shāng zài dìng gòu tái xū fù duō shǎo qián",
+      "ms": "Seorang peniaga menjual 8 buah mesin kopi dan mendapat untung RM2 312. Harga jual sebuah ialah RM819. Dia memesan 3 buah lagi daripada pengilang. Berapakah yang perlu dibayarnya?",
+      "en": "A seller sold 8 coffee machines for a profit of RM2 312. Each sells for RM819. He orders 3 more from the manufacturer. How much must he pay?"
     }
   ]
 }

@@ -2,6 +2,7 @@
   "id": "matematik-tahun-6-2.3",
   "title": "Matematik Tahun 6 (2.3)",
   "createdAt": "2026-11-10T06:42:09.271Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "把 1.2 化为百分比。",
@@ -11,7 +12,10 @@
         "1.2%",
         "120%"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ huà wéi bǎi fēn bǐ",
+      "ms": "Tukarkan 1.2 kepada peratus.",
+      "en": "Convert 1.2 to a percentage."
     },
     {
       "q": "把 150% 化为小数。",
@@ -21,7 +25,10 @@
         "150",
         "15"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ huà wéi xiǎo shù",
+      "ms": "Tukarkan 150% kepada perpuluhan.",
+      "en": "Convert 150% to a decimal."
     },
     {
       "q": "把 0.45 化为百分比。",
@@ -31,7 +38,10 @@
         "450%",
         "45%"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ huà wéi bǎi fēn bǐ",
+      "ms": "Tukarkan 0.45 kepada peratus.",
+      "en": "Convert 0.45 to a percentage."
     },
     {
       "q": "把 225% 化为小数。",
@@ -41,7 +51,10 @@
         "0.225",
         "2.25"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ huà wéi xiǎo shù",
+      "ms": "Tukarkan 225% kepada perpuluhan.",
+      "en": "Convert 225% to a decimal."
     },
     {
       "q": "100% 等于多少？",
@@ -51,7 +64,10 @@
         "100",
         "10"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "děng yú duō shǎo",
+      "ms": "100% sama dengan berapa?",
+      "en": "What is 100% equal to?"
     },
     {
       "q": "把 3.08 化为百分比。",
@@ -61,7 +77,10 @@
         "30.8%",
         "38%"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ huà wéi bǎi fēn bǐ",
+      "ms": "Tukarkan 3.08 kepada peratus.",
+      "en": "Convert 3.08 to a percentage."
     },
     {
       "q": "1.4 的 30% 是多少？",
@@ -71,7 +90,10 @@
         "0.042",
         "4.2"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de shì duō shǎo",
+      "ms": "Berapakah 30% daripada 1.4?",
+      "en": "What is 30% of 1.4?"
     },
     {
       "q": "把 249.5% 化为小数。",
@@ -81,7 +103,10 @@
         "249.5",
         "24.95"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ huà wéi xiǎo shù",
+      "ms": "Tukarkan 249.5% kepada perpuluhan.",
+      "en": "Convert 249.5% to a decimal."
     },
     {
       "q": "三月份的订单是 1.95 百万份。四月份的订单是三月份的 86%。四月份的订单是多少百万份？",
@@ -91,7 +116,28 @@
         "1.677 百万",
         "1.767 百万"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "sān yuè fèn de dìng dān shì bǎi wàn fèn sì yuè fèn de dìng dān shì sān yuè fèn de sì yuè fèn de dìng dān shì duō shǎo bǎi wàn fèn",
+      "ms": "Pesanan pada bulan Mac ialah 1.95 juta. Pesanan pada bulan April ialah 86% daripada pesanan bulan Mac. Berapa jutakah pesanan pada bulan April?",
+      "en": "There were 1.95 million orders in March. The April orders were 86% of the March orders. How many million orders were there in April?",
+      "optionsPy": [
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn"
+      ],
+      "optionsMs": [
+        "0.677 juta",
+        "1.0 juta",
+        "1.677 juta",
+        "1.767 juta"
+      ],
+      "optionsEn": [
+        "0.677 million",
+        "1.0 million",
+        "1.677 million",
+        "1.767 million"
+      ]
     },
     {
       "q": "某数的 220% 是 60.5。该数是多少？",
@@ -101,7 +147,10 @@
         "27.5",
         "2.75"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "mǒu shù de shì gāi shù shì duō shǎo",
+      "ms": "220% daripada suatu nombor ialah 60.5. Berapakah nombor itu?",
+      "en": "220% of a number is 60.5. What is the number?"
     },
     {
       "q": "2.5 × 270% =",
@@ -122,7 +171,10 @@
         "150%"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S2_Q12.png"
+      "image": "img/matematik-tahun-6/S2_Q12.png",
+      "py": "gēn jù biǎo dì di hē de shuǐ liàng shì gē gē de bǎi fēn zhī jǐ",
+      "ms": "Berdasarkan jadual, berapa peratuskah air yang diminum oleh adik lelaki berbanding dengan abang?",
+      "en": "Based on the table, what percentage of the elder brother's water intake did the younger brother drink?"
     },
     {
       "q": "根据表，哥哥喝的水量是弟弟的百分之几？",
@@ -133,7 +185,10 @@
         "62.5%"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S2_Q12.png"
+      "image": "img/matematik-tahun-6/S2_Q12.png",
+      "py": "gēn jù biǎo gē gē hē de shuǐ liàng shì dì di de bǎi fēn zhī jǐ",
+      "ms": "Berdasarkan jadual, berapa peratuskah air yang diminum oleh abang berbanding dengan adik lelaki?",
+      "en": "Based on the table, what percentage of the younger brother's water intake did the elder brother drink?"
     },
     {
       "q": "8.5 是 1.25 的百分之几？",
@@ -143,7 +198,10 @@
         "850%",
         "68%"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shì de bǎi fēn zhī jǐ",
+      "ms": "8.5 ialah berapa peratus daripada 1.25?",
+      "en": "What percentage of 1.25 is 8.5?"
     },
     {
       "q": "(205% − 20%) × 12 =",
@@ -163,7 +221,10 @@
         "168",
         "160"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǐ duō de shù shì duō shǎo",
+      "ms": "Apakah nombor yang 110% lebih daripada 80?",
+      "en": "What number is 110% more than 80?"
     },
     {
       "q": "维伦平日每天喝 300 ml 的水。今天他多喝了 25% 的水。他今天喝了多少水？",
@@ -173,7 +234,10 @@
         "325 ml",
         "75 ml"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "wéi lún píng rì měi tiān hē de shuǐ jīn tiān tā duō hē le de shuǐ tā jīn tiān hē le duō shǎo shuǐ",
+      "ms": "Biasanya Wei Lun minum 300 ml air setiap hari. Hari ini dia minum 25% lebih banyak. Berapakah air yang diminumnya hari ini?",
+      "en": "Wei Lun usually drinks 300 ml of water a day. Today he drank 25% more. How much water did he drink today?"
     },
     {
       "q": "昨天维健跑步 3.5 km。今天跑步的距离比昨天多 30%。他这两天跑步的距离的总和是多少？",
@@ -183,7 +247,10 @@
         "4.55 km",
         "8.5 km"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zuó tiān wéi jiàn pǎo bù jīn tiān pǎo bù de jù lí bǐ zuó tiān duō tā zhè liǎng tiān pǎo bù de jù lí de zǒng hé shì duō shǎo",
+      "ms": "Semalam Wei Jian berlari 3.5 km. Hari ini dia berlari 30% lebih jauh daripada semalam. Berapakah jumlah jarak lariannya dalam dua hari ini?",
+      "en": "Wei Jian ran 3.5 km yesterday. Today he ran 30% farther than yesterday. What is the total distance he ran in these two days?"
     },
     {
       "q": "根据表，果园五月的收成是多少？",
@@ -194,7 +261,10 @@
         "1 085 kg"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S2_Q19.png"
+      "image": "img/matematik-tahun-6/S2_Q19.png",
+      "py": "gēn jù biǎo guǒ yuán wǔ yuè de shōu chéng shì duō shǎo",
+      "ms": "Berdasarkan jadual, berapakah hasil kebun pada bulan Mei?",
+      "en": "Based on the table, what was the orchard's harvest in May?"
     },
     {
       "q": "根据表，果园四月与五月的总收成是多少？",
@@ -205,7 +275,10 @@
         "1 935 kg"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S2_Q19.png"
+      "image": "img/matematik-tahun-6/S2_Q19.png",
+      "py": "gēn jù biǎo guǒ yuán sì yuè yǔ wǔ yuè de zǒng shōu chéng shì duō shǎo",
+      "ms": "Berdasarkan jadual, berapakah jumlah hasil kebun pada bulan April dan Mei?",
+      "en": "Based on the table, what was the orchard's total harvest in April and May?"
     }
   ]
 }

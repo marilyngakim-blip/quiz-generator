@@ -2,6 +2,7 @@
   "id": "matematik-tahun-6-5.1",
   "title": "Matematik Tahun 6 (5.1)",
   "createdAt": "2026-11-10T06:46:30.064Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "3.5 m = ? cm",
@@ -41,7 +42,10 @@
         "0.4 kg",
         "2.5 kg"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de wǎng luò xiàn lǎn de zhì liàng shì xiàn lǎn de zhì liàng shì duō shǎo",
+      "ms": "Jisim 80 m kabel rangkaian ialah 3.2 kg. Berapakah jisim 1 m kabel?",
+      "en": "80 m of network cable has a mass of 3.2 kg. What is the mass of 1 m of cable?"
     },
     {
       "q": "一条铁线长 1.2 m，剪成每段 30 cm 的小段。可以剪成多少段？",
@@ -51,7 +55,28 @@
         "40 段",
         "4 段"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì tiáo tiě xiàn cháng jiǎn chéng měi duàn de xiǎo duàn kě yǐ jiǎn chéng duō shǎo duàn",
+      "ms": "Seutas dawai sepanjang 1.2 m dipotong kepada keratan kecil 30 cm setiap satu. Berapa keratankah yang diperoleh?",
+      "en": "A wire 1.2 m long is cut into short pieces of 30 cm each. How many pieces are there?",
+      "optionsPy": [
+        "duàn",
+        "duàn",
+        "duàn",
+        "duàn"
+      ],
+      "optionsMs": [
+        "3 keratan",
+        "36 keratan",
+        "40 keratan",
+        "4 keratan"
+      ],
+      "optionsEn": [
+        "3 pieces",
+        "36 pieces",
+        "40 pieces",
+        "4 pieces"
+      ]
     },
     {
       "q": "把 2.5 kg 的糖平均分装成 5 包。每包糖重多少 g？",
@@ -61,7 +86,10 @@
         "5 g",
         "250 g"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ de táng píng jūn fēn zhuāng chéng bāo měi bāo táng zhòng duō shǎo",
+      "ms": "2.5 kg gula dibahagikan sama rata kepada 5 bungkus. Berapa g jisim gula dalam setiap bungkus?",
+      "en": "2.5 kg of sugar is packed equally into 5 packs. How many g of sugar are in each pack?"
     },
     {
       "q": "每瓶果汁的容量是 1.5 l。8 瓶果汁共有多少？",
@@ -71,7 +99,10 @@
         "1.2 l",
         "12 l"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "měi píng guǒ zhī de róng liàng shì píng guǒ zhī gòng yǒu duō shǎo",
+      "ms": "Isi padu sebotol jus ialah 1.5 l. Berapakah jumlah 8 botol jus?",
+      "en": "A bottle holds 1.5 l of juice. How much juice is there in 8 bottles?"
     },
     {
       "q": "哥哥的身高是 1.62 m。弟弟比哥哥矮 15 cm。弟弟的身高是多少？",
@@ -81,7 +112,10 @@
         "0.12 m",
         "1.47 m"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gē gē de shēn gāo shì dì di bǐ gē gē ǎi dì di de shēn gāo shì duō shǎo",
+      "ms": "Tinggi abang ialah 1.62 m. Adik lelaki 15 cm lebih rendah daripada abang. Berapakah tinggi adik?",
+      "en": "The elder brother is 1.62 m tall. The younger brother is 15 cm shorter. How tall is the younger brother?"
     },
     {
       "q": "根据表，一楼线缆的长度是多少？",
@@ -92,7 +126,10 @@
         "80.75 m"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S10_Q9.png"
+      "image": "img/matematik-tahun-6/S10_Q9.png",
+      "py": "gēn jù biǎo yì lóu xiàn lǎn de cháng dù shì duō shǎo",
+      "ms": "Berdasarkan jadual, berapakah panjang kabel di tingkat satu?",
+      "en": "Based on the table, what is the length of the cable on the first floor?"
     },
     {
       "q": "根据表，一楼线缆的质量是多少？",
@@ -103,7 +140,10 @@
         "3.2 kg"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S10_Q9.png"
+      "image": "img/matematik-tahun-6/S10_Q9.png",
+      "py": "gēn jù biǎo yì lóu xiàn lǎn de zhì liàng shì duō shǎo",
+      "ms": "Berdasarkan jadual, berapakah jisim kabel di tingkat satu?",
+      "en": "Based on the table, what is the mass of the cable on the first floor?"
     },
     {
       "q": "0.4 kg 的面粉可以做 8 块饼干。做 50 块饼干需要多少面粉？",
@@ -113,7 +153,10 @@
         "0.25 kg",
         "2.5 kg"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de miàn fěn kě yǐ zuò kuài bǐng gān zuò kuài bǐng gān xū yào duō shǎo miàn fěn",
+      "ms": "0.4 kg tepung boleh menghasilkan 8 keping biskut. Berapakah tepung yang diperlukan untuk 50 keping biskut?",
+      "en": "0.4 kg of flour makes 8 biscuits. How much flour is needed for 50 biscuits?"
     },
     {
       "q": "一辆货车行驶 30 km 需要 1.35 l 柴油。行驶 1 km 需要多少柴油？",
@@ -123,7 +166,10 @@
         "0.054 l",
         "4.5 l"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí liàng huò chē xíng shǐ xū yào chái yóu xíng shǐ xū yào duō shǎo chái yóu",
+      "ms": "Sebuah lori memerlukan 1.35 l diesel untuk 30 km. Berapakah diesel yang diperlukan untuk 1 km?",
+      "en": "A lorry needs 1.35 l of diesel for 30 km. How much diesel does it need for 1 km?"
     },
     {
       "q": "丝带每 2.5 m 的价格是 RM4。买 10 m 的丝带需要多少钱？",
@@ -133,7 +179,10 @@
         "RM10",
         "RM25"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "sī dài měi de jià gé shì mǎi de sī dài xū yào duō shǎo qián",
+      "ms": "Harga reben ialah RM4 bagi setiap 2.5 m. Berapakah harga 10 m reben?",
+      "en": "Ribbon costs RM4 for every 2.5 m. How much does 10 m of ribbon cost?"
     },
     {
       "q": "一桶水有 36 l。每次取出 1.5 l，可以取多少次？",
@@ -143,7 +192,28 @@
         "24 次",
         "34 次"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì tǒng shuǐ yǒu měi cì qǔ chū kě yǐ qǔ duō shǎo cì",
+      "ms": "Sebuah baldi mengandungi 36 l air. Jika 1.5 l diambil setiap kali, berapa kalikah air boleh diambil?",
+      "en": "A bucket holds 36 l of water. If 1.5 l is taken out each time, how many times can water be taken?",
+      "optionsPy": [
+        "cì",
+        "cì",
+        "cì",
+        "cì"
+      ],
+      "optionsMs": [
+        "12 kali",
+        "240 kali",
+        "24 kali",
+        "34 kali"
+      ],
+      "optionsEn": [
+        "12 times",
+        "240 times",
+        "24 times",
+        "34 times"
+      ]
     },
     {
       "q": "3 包面粉共重 4.5 kg。7 包同样的面粉共重多少？",
@@ -153,7 +223,10 @@
         "10.5 kg",
         "9.45 kg"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bāo miàn fěn gòng zhòng bāo tóng yàng de miàn fěn gòng zhòng duō shǎo",
+      "ms": "Jisim 3 bungkus tepung ialah 4.5 kg. Berapakah jisim 7 bungkus tepung yang sama?",
+      "en": "3 packs of flour have a total mass of 4.5 kg. What is the mass of 7 of the same packs?"
     },
     {
       "q": "水管每分钟流出 8.4 l 的水。装满 126 l 的水箱需要多少分钟？",
@@ -163,7 +236,28 @@
         "25 分钟",
         "150 分钟"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shuǐ guǎn měi fēn zhōng liú chū de shuǐ zhuāng mǎn de shuǐ xiāng xū yào duō shǎo fēn zhōng",
+      "ms": "Sebatang paip mengalirkan 8.4 l air seminit. Berapa minitkah yang diperlukan untuk memenuhkan tangki 126 l?",
+      "en": "A pipe gives 8.4 l of water every minute. How many minutes does it take to fill a 126 l tank?",
+      "optionsPy": [
+        "fēn zhōng",
+        "fēn zhōng",
+        "fēn zhōng",
+        "fēn zhōng"
+      ],
+      "optionsMs": [
+        "10 minit",
+        "15 minit",
+        "25 minit",
+        "150 minit"
+      ],
+      "optionsEn": [
+        "10 minutes",
+        "15 minutes",
+        "25 minutes",
+        "150 minutes"
+      ]
     },
     {
       "q": "根据图，宋家面厂至 C 餐厅的距离是多少？",
@@ -174,7 +268,10 @@
         "24 km"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S10_Q17.png"
+      "image": "img/matematik-tahun-6/S10_Q17.png",
+      "py": "gēn jù tú sòng jiā miàn chǎng zhì cān tīng de jù lí shì duō shǎo",
+      "ms": "Berdasarkan rajah, berapakah jarak dari Kilang Mi Song ke Restoran C?",
+      "en": "Based on the diagram, what is the distance from Song's Noodle Factory to Restaurant C?"
     },
     {
       "q": "根据图，货车从面厂先送货到 C 餐厅，折返面厂后再送到 D 面馆。全程是多少？",
@@ -185,7 +282,10 @@
         "48 km"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S10_Q17.png"
+      "image": "img/matematik-tahun-6/S10_Q17.png",
+      "py": "gēn jù tú huò chē cóng miàn chǎng xiān sòng huò dào cān tīng zhé fǎn miàn chǎng hòu zài sòng dào miàn guǎn quán chéng shì duō shǎo",
+      "ms": "Berdasarkan rajah, sebuah lori menghantar barang dari kilang mi ke Restoran C dahulu, balik ke kilang mi, kemudian ke Kedai Mi D. Berapakah jarak keseluruhan perjalanan?",
+      "en": "Based on the diagram, a lorry goes from the noodle factory to Restaurant C first, returns to the factory, then goes to Noodle Shop D. What is the total distance?"
     },
     {
       "q": "根据图，货车每行驶 30 km 需要 1.35 l 柴油。行驶全程 66 km 需要多少柴油？",
@@ -196,7 +296,10 @@
         "2.97 l"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S10_Q17.png"
+      "image": "img/matematik-tahun-6/S10_Q17.png",
+      "py": "gēn jù tú huò chē měi xíng shǐ xū yào chái yóu xíng shǐ quán chéng xū yào duō shǎo chái yóu",
+      "ms": "Berdasarkan rajah, lori itu memerlukan 1.35 l diesel bagi setiap 30 km. Berapakah diesel yang diperlukan untuk keseluruhan 66 km?",
+      "en": "Based on the diagram, the lorry needs 1.35 l of diesel for every 30 km. How much diesel is needed for the whole 66 km?"
     },
     {
       "q": "二楼的线缆长 80 m，质量是 3.2 kg。三楼的线缆比二楼的长 1.8 m。三楼线缆的质量是多少？",
@@ -206,7 +309,10 @@
         "3.227 kg",
         "3.072 kg"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "èr lóu de xiàn lǎn cháng zhì liàng shì sān lóu de xiàn lǎn bǐ èr lóu de cháng sān lóu xiàn lǎn de zhì liàng shì duō shǎo",
+      "ms": "Kabel di tingkat dua panjangnya 80 m dan jisimnya 3.2 kg. Kabel di tingkat tiga 1.8 m lebih panjang daripada kabel di tingkat dua. Berapakah jisim kabel di tingkat tiga?",
+      "en": "The cable on the second floor is 80 m long with a mass of 3.2 kg. The cable on the third floor is 1.8 m longer. What is the mass of the third-floor cable?"
     }
   ]
 }

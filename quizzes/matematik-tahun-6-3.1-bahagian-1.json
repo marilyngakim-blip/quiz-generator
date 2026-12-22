@@ -2,6 +2,7 @@
   "id": "matematik-tahun-6-3.1-bahagian-1",
   "title": "Matematik Tahun 6 (3.1 Bahagian 1)",
   "createdAt": "2026-11-10T06:44:09.854Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "商家售卖物品时，售价高过成本所多出的钱称为什么？",
@@ -11,7 +12,28 @@
         "回扣",
         "成本"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shāng jiā shòu mài wù pǐn shí shòu jià gāo guò chéng běn suǒ duō chū de qián chēng wéi shén me",
+      "ms": "Apabila peniaga menjual barang, apakah nama bagi lebihan harga jual daripada harga kos?",
+      "en": "When a seller sells goods, what do we call the amount by which the selling price is more than the cost?",
+      "optionsPy": [
+        "kuī sǔn",
+        "yíng lì",
+        "huí kòu",
+        "chéng běn"
+      ],
+      "optionsMs": [
+        "Rugi",
+        "Untung",
+        "Rebat",
+        "Kos"
+      ],
+      "optionsEn": [
+        "Loss",
+        "Profit",
+        "Rebate",
+        "Cost"
+      ]
     },
     {
       "q": "售价等于什么？",
@@ -21,7 +43,28 @@
         "盈利 − 成本",
         "成本 − 盈利"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shòu jià děng yú shén me",
+      "ms": "Harga jual sama dengan apa?",
+      "en": "What is the selling price equal to?",
+      "optionsPy": [
+        "chéng běn yíng lì",
+        "chéng běn yíng lì",
+        "yíng lì chéng běn",
+        "chéng běn yíng lì"
+      ],
+      "optionsMs": [
+        "Kos + untung",
+        "Kos × untung",
+        "Untung − kos",
+        "Kos − untung"
+      ],
+      "optionsEn": [
+        "Cost + profit",
+        "Cost × profit",
+        "Profit − cost",
+        "Cost − profit"
+      ]
     },
     {
       "q": "当售价低于成本时，商家会怎样？",
@@ -31,7 +74,28 @@
         "亏损",
         "盈利"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dāng shòu jià dī yú chéng běn shí shāng jiā huì zěn yàng",
+      "ms": "Apabila harga jual lebih rendah daripada kos, apakah yang berlaku kepada peniaga?",
+      "en": "When the selling price is lower than the cost, what happens to the seller?",
+      "optionsPy": [
+        "shōu qǔ fú wù shuì",
+        "huò dé lǐ quàn",
+        "kuī sǔn",
+        "yíng lì"
+      ],
+      "optionsMs": [
+        "Mengutip cukai perkhidmatan",
+        "Mendapat baucar",
+        "Rugi",
+        "Untung"
+      ],
+      "optionsEn": [
+        "Collects service tax",
+        "Gets a voucher",
+        "Makes a loss",
+        "Makes a profit"
+      ]
     },
     {
       "q": "商家在售卖商品前，按百分比或数额降低商品的售价。这种优惠称为什么？",
@@ -41,7 +105,28 @@
         "礼券",
         "折扣"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shāng jiā zài shòu mài shāng pǐn qián àn bǎi fēn bǐ huò shù é jiàng dī shāng pǐn de shòu jià zhè zhǒng yōu huì chēng wéi shén me",
+      "ms": "Sebelum menjual barang, peniaga menurunkan harga jual mengikut peratus atau jumlah tertentu. Apakah nama tawaran ini?",
+      "en": "Before selling goods, the seller lowers the price by a percentage or an amount. What is this offer called?",
+      "optionsPy": [
+        "huí kòu",
+        "lì xī",
+        "lǐ quàn",
+        "zhé kòu"
+      ],
+      "optionsMs": [
+        "Rebat",
+        "Faedah",
+        "Baucar",
+        "Diskaun"
+      ],
+      "optionsEn": [
+        "Rebate",
+        "Interest",
+        "Voucher",
+        "Discount"
+      ]
     },
     {
       "q": "商家从消费者已支付的商品款项中回馈消费者的优惠称为什么？",
@@ -51,7 +136,28 @@
         "回扣",
         "股息"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shāng jiā cóng xiāo fèi zhě yǐ zhī fù de shāng pǐn kuǎn xiàng zhōng huí kuì xiāo fèi zhě de yōu huì chēng wéi shén me",
+      "ms": "Apakah nama bagi tawaran apabila peniaga memulangkan sebahagian bayaran yang telah dibuat oleh pengguna?",
+      "en": "What do we call the offer in which the seller gives back part of what the customer has already paid?",
+      "optionsPy": [
+        "chéng běn",
+        "zhé kòu",
+        "huí kòu",
+        "gǔ xī"
+      ],
+      "optionsMs": [
+        "Kos",
+        "Diskaun",
+        "Rebat",
+        "Dividen"
+      ],
+      "optionsEn": [
+        "Cost",
+        "Discount",
+        "Rebate",
+        "Dividend"
+      ]
     },
     {
       "q": "一本书的成本是 RM15，以 RM19 卖出。盈利是多少？",
@@ -61,7 +167,10 @@
         "RM15",
         "RM34"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì běn shū de chéng běn shì yǐ mài chū yíng lì shì duō shǎo",
+      "ms": "Kos sebuah buku ialah RM15 dan dijual dengan harga RM19. Berapakah untungnya?",
+      "en": "A book costs RM15 and is sold for RM19. What is the profit?"
     },
     {
       "q": "一台风扇的成本是 RM80，以 RM68 卖出。商家亏损多少？",
@@ -71,7 +180,10 @@
         "RM22",
         "RM68"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì tái fēng shàn de chéng běn shì yǐ mài chū shāng jiā kuī sǔn duō shǎo",
+      "ms": "Kos sebuah kipas ialah RM80 dan dijual dengan harga RM68. Berapakah kerugian peniaga?",
+      "en": "A fan costs RM80 and is sold for RM68. How much does the seller lose?"
     },
     {
       "q": "可以代替现金或礼物，在下次购物时兑换相应金额或物品的凭证称为什么？",
@@ -81,7 +193,28 @@
         "礼券",
         "发票"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "kě yǐ dài tì xiàn jīn huò lǐ wù zài xià cì gòu wù shí duì huàn xiāng yìng jīn é huò wù pǐn de píng zhèng chēng wéi shén me",
+      "ms": "Apakah nama bagi dokumen yang menggantikan wang tunai atau hadiah, dan boleh ditebus untuk jumlah atau barang tertentu pada pembelian akan datang?",
+      "en": "What do we call something used in place of cash or a gift, which can be redeemed for an amount or an item on the next purchase?",
+      "optionsPy": [
+        "zhàng dān",
+        "huí kòu",
+        "lǐ quàn",
+        "fā piào"
+      ],
+      "optionsMs": [
+        "Bil",
+        "Rebat",
+        "Baucar",
+        "Invois"
+      ],
+      "optionsEn": [
+        "Bill",
+        "Rebate",
+        "Voucher",
+        "Invoice"
+      ]
     },
     {
       "q": "一件衣服的原价是 RM60，折扣 30%。顾客需付多少钱？",
@@ -91,7 +224,10 @@
         "RM18",
         "RM30"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí jiàn yī fú de yuán jià shì zhé kòu gù kè xū fù duō shǎo qián",
+      "ms": "Harga asal sehelai baju ialah RM60, diskaun 30%. Berapakah yang perlu dibayar oleh pelanggan?",
+      "en": "The original price of a shirt is RM60, with a 30% discount. How much must the customer pay?"
     },
     {
       "q": "一张机票的价格是 RM1 060。使用积分可获得 RM50 的回扣。实际需付多少钱？",
@@ -101,7 +237,10 @@
         "RM50",
         "RM1 060"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì zhāng jī piào de jià gé shì shǐ yòng jī fēn kě huò dé de huí kòu shí jì xū fù duō shǎo qián",
+      "ms": "Harga sekeping tiket kapal terbang ialah RM1 060. Rebat RM50 diperoleh dengan menggunakan mata ganjaran. Berapakah yang perlu dibayar?",
+      "en": "A flight ticket costs RM1 060. Using reward points gives a RM50 rebate. How much must actually be paid?"
     },
     {
       "q": "根据促销海报，电风扇的折扣额是多少？",
@@ -112,7 +251,10 @@
         "RM90"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S5_Q11.png"
+      "image": "img/matematik-tahun-6/S5_Q11.png",
+      "py": "gēn jù cù xiāo hǎi bào diàn fēng shàn de zhé kòu é shì duō shǎo",
+      "ms": "Berdasarkan poster promosi, berapakah jumlah diskaun bagi kipas elektrik?",
+      "en": "Based on the promotion poster, how much is the discount on the electric fan?"
     },
     {
       "q": "根据促销海报，购买一个电饭锅实际需付多少钱？",
@@ -123,7 +265,10 @@
         "RM219"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S5_Q11.png"
+      "image": "img/matematik-tahun-6/S5_Q11.png",
+      "py": "gēn jù cù xiāo hǎi bào gòu mǎi yí gè diàn fàn guō shí jì xū fù duō shǎo qián",
+      "ms": "Berdasarkan poster promosi, berapakah yang perlu dibayar untuk membeli sebuah periuk nasi elektrik?",
+      "en": "Based on the promotion poster, how much must actually be paid for one rice cooker?"
     },
     {
       "q": "一辆脚踏车的成本是 RM250。盈利是成本的 20%。售价是多少？",
@@ -133,7 +278,10 @@
         "RM50",
         "RM300"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí liàng jiǎo tà chē de chéng běn shì yíng lì shì chéng běn de shòu jià shì duō shǎo",
+      "ms": "Kos sebuah basikal ialah RM250. Untungnya ialah 20% daripada kos. Berapakah harga jualnya?",
+      "en": "A bicycle costs RM250. The profit is 20% of the cost. What is the selling price?"
     },
     {
       "q": "一台智能电视的售价 RM1 260 是成本的 120%。成本是多少？",
@@ -143,7 +291,10 @@
         "RM1 160",
         "RM1 050"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì tái zhì néng diàn shì de shòu jià shì chéng běn de chéng běn shì duō shǎo",
+      "ms": "Harga jual sebuah TV pintar, RM1 260, ialah 120% daripada kos. Berapakah kosnya?",
+      "en": "The selling price of a smart TV, RM1 260, is 120% of its cost. What is the cost?"
     },
     {
       "q": "水果商以每公斤 RM4.50 买入 50 kg 芒果，以 RM270 全部卖出。每公斤芒果的盈利是多少？",
@@ -153,7 +304,10 @@
         "RM5.40",
         "RM0.90"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shuǐ guǒ shāng yǐ měi gōng jīn mǎi rù máng guǒ yǐ quán bù mài chū měi gōng jīn máng guǒ de yíng lì shì duō shǎo",
+      "ms": "Seorang peniaga buah membeli 50 kg mangga dengan harga RM4.50 sekilogram, lalu menjual semuanya dengan harga RM270. Berapakah untung bagi setiap kilogram mangga?",
+      "en": "A fruit seller buys 50 kg of mangoes at RM4.50 per kilogram and sells them all for RM270. What is the profit per kilogram?"
     },
     {
       "q": "下列哪些是商家的促销方式？ I. 折扣 II. 回扣 III. 礼券 IV. 服务税",
@@ -163,7 +317,28 @@
         "I、II 和 III",
         "I、II、III 和 IV"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ xiē shì shāng jiā de cù xiāo fāng shì zhé kòu huí kòu lǐ quàn fú wù shuì",
+      "ms": "Antara berikut, yang manakah cara promosi peniaga? I. Diskaun II. Rebat III. Baucar IV. Cukai perkhidmatan",
+      "en": "Which of the following are ways sellers promote sales? I. Discount II. Rebate III. Voucher IV. Service tax",
+      "optionsPy": [
+        "hé",
+        "hé",
+        "hé",
+        "hé"
+      ],
+      "optionsMs": [
+        "I dan II",
+        "II, III dan IV",
+        "I, II dan III",
+        "I, II, III dan IV"
+      ],
+      "optionsEn": [
+        "I and II",
+        "II, III and IV",
+        "I, II and III",
+        "I, II, III and IV"
+      ]
     },
     {
       "q": "根据图，这件商品的成本是多少？",
@@ -174,7 +349,10 @@
         "RM450"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S5_Q17.png"
+      "image": "img/matematik-tahun-6/S5_Q17.png",
+      "py": "gēn jù tú zhè jiàn shāng pǐn de chéng běn shì duō shǎo",
+      "ms": "Berdasarkan rajah, berapakah kos barang ini?",
+      "en": "Based on the diagram, what is the cost of this item?"
     },
     {
       "q": "根据图，商家卖出这件商品的盈利是多少？",
@@ -185,7 +363,10 @@
         "RM100"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S5_Q17.png"
+      "image": "img/matematik-tahun-6/S5_Q17.png",
+      "py": "gēn jù tú shāng jiā mài chū zhè jiàn shāng pǐn de yíng lì shì duō shǎo",
+      "ms": "Berdasarkan rajah, berapakah untung peniaga apabila menjual barang ini?",
+      "en": "Based on the diagram, how much profit does the seller make on this item?"
     },
     {
       "q": "商家以 RM35 买入一个蛋糕，原本以 RM50 出售。周末时他给予 10% 的折扣卖出蛋糕。他的盈利是多少？",
@@ -195,7 +376,10 @@
         "RM5",
         "RM45"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shāng jiā yǐ mǎi rù yí gè dàn gāo yuán běn yǐ chū shòu zhōu mò shí tā jǐ yǔ de zhé kòu mài chū dàn gāo tā de yíng lì shì duō shǎo",
+      "ms": "Seorang peniaga membeli sebiji kek dengan harga RM35 dan asalnya menjualnya pada harga RM50. Pada hujung minggu, dia menjual kek itu dengan diskaun 10%. Berapakah untungnya?",
+      "en": "A seller buys a cake for RM35 and first prices it at RM50. At the weekend he sells it with a 10% discount. What is his profit?"
     },
     {
       "q": "促销活动：购物满 RM500 可获得 RM100 回扣。苏菲亚买了 RM650 的电器。她实际付了多少钱？",
@@ -205,7 +389,10 @@
         "RM750",
         "RM650"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "cù xiāo huó dòng gòu wù mǎn kě huò dé huí kòu sū fēi yà mǎi le de diàn qì tā shí jì fù le duō shǎo qián",
+      "ms": "Promosi: rebat RM100 diberikan bagi pembelian RM500 dan ke atas. Sofea membeli barang elektrik bernilai RM650. Berapakah yang dibayarnya?",
+      "en": "Promotion: get a RM100 rebate when you spend RM500 or more. Sofea bought electrical goods worth RM650. How much did she actually pay?"
     }
   ]
 }

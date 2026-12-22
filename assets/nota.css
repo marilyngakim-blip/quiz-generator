@@ -202,3 +202,16 @@ html { scroll-behavior: smooth; }
 .n-en .ms .hl { font-weight: 700; color: inherit; }
 .n-en .n-inti .hl { color: #fff; text-decoration: underline; text-decoration-color: rgba(255,255,255,.6); text-underline-offset: 3px; }
 .n-en .n-langkah li { padding: 2px 0; }
+
+/* ---------- Nota tiga tulisan (Sains SJKC): hanzi > pinyin > BM ---------- */
+.nota.n-zh .zh { font-size: 1.5rem; line-height: 1.4; }
+.nota.n-zh .zh .py { font-size: .64em; }
+.nota.n-zh .ms { font-size: .86rem; }
+.nota.n-zh .n-inti .ms, .nota.n-zh .n-head h2 .ms { font-size: .9rem; }
+.nota.n-zh .n-head h2 .zh { font-size: 1.6rem; }
+.nota.n-zh .n-kata .zh { font-size: 1.4rem; }
+.nota.n-zh .n-kata .ms { font-size: .84rem; }
+.nota.n-zh .n-balik .zh { font-size: 1.35rem; }
+.nota.n-zh .n-balik .ms { font-size: .8rem; }
+.nota.n-zh svg .sms { font-size: 11px; }
+.nota.n-zh svg .sms[font-size="14"] { font-size: 12px; }

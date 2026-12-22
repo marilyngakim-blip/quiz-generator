@@ -2,6 +2,7 @@
   "id": "matematik-tahun-6-2.5",
   "title": "Matematik Tahun 6 (2.5)",
   "createdAt": "2026-11-10T06:43:34.499Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "一条绳子长 12.6 m，被平均剪成 7 段。每段绳子长多少？",
@@ -11,7 +12,10 @@
         "1.6 m",
         "0.18 m"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì tiáo shéng zi cháng bèi píng jūn jiǎn chéng duàn měi duàn shéng zi cháng duō shǎo",
+      "ms": "Seutas tali sepanjang 12.6 m dipotong sama panjang kepada 7 keratan. Berapakah panjang setiap keratan?",
+      "en": "A rope 12.6 m long is cut equally into 7 pieces. How long is each piece?"
     },
     {
       "q": "每本故事书的价格是 RM8.90。买 3 本共需多少钱？",
@@ -21,7 +25,10 @@
         "RM26.07",
         "RM2.67"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "měi běn gù shì shū de jià gé shì mǎi běn gòng xū duō shǎo qián",
+      "ms": "Harga sebuah buku cerita ialah RM8.90. Berapakah harga 3 buah?",
+      "en": "A storybook costs RM8.90. How much do 3 books cost?"
     },
     {
       "q": "妈妈买了 2.4 kg 糖，用去 ¼。她用去多少糖？",
@@ -31,7 +38,10 @@
         "1.8 kg",
         "0.6 kg"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "mā mā mǎi le táng yòng qù tā yòng qù duō shǎo táng",
+      "ms": "Emak membeli 2.4 kg gula dan menggunakan ¼ daripadanya. Berapakah gula yang digunakan?",
+      "en": "Mother bought 2.4 kg of sugar and used ¼ of it. How much sugar did she use?"
     },
     {
       "q": "一瓶水的容量是 1.25 l。6 瓶水共有多少？",
@@ -41,7 +51,10 @@
         "75 l",
         "0.75 l"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì píng shuǐ de róng liàng shì píng shuǐ gòng yǒu duō shǎo",
+      "ms": "Isi padu sebotol air ialah 1.25 l. Berapakah jumlah 6 botol air?",
+      "en": "A bottle holds 1.25 l of water. How much water is there in 6 bottles?"
     },
     {
       "q": "50 的 20% 是多少？",
@@ -51,7 +64,10 @@
         "10",
         "100"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "de shì duō shǎo",
+      "ms": "Berapakah 20% daripada 50?",
+      "en": "What is 20% of 50?"
     },
     {
       "q": "把 ¾ kg 的豆子平均分成 3 包。每包豆子重多少？",
@@ -61,7 +77,10 @@
         "2¼ kg",
         "¼ kg"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎ de dòu zi píng jūn fēn chéng bāo měi bāo dòu zi zhòng duō shǎo",
+      "ms": "¾ kg kacang dibahagikan sama rata kepada 3 bungkus. Berapakah jisim setiap bungkus?",
+      "en": "¾ kg of beans is shared equally into 3 packs. What is the mass of each pack?"
     },
     {
       "q": "每个面包的价格是 RM0.65。买 10 个面包共需多少钱？",
@@ -71,7 +90,10 @@
         "RM6.05",
         "RM5.60"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "měi gè miàn bāo de jià gé shì mǎi gè miàn bāo gòng xū duō shǎo qián",
+      "ms": "Harga sebiji roti ialah RM0.65. Berapakah harga 10 biji roti?",
+      "en": "A bun costs RM0.65. How much do 10 buns cost?"
     },
     {
       "q": "哥哥的储蓄是 RM240。弟弟的储蓄是哥哥的 50%。弟弟的储蓄是多少？",
@@ -81,7 +103,10 @@
         "RM190",
         "RM12"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gē gē de chǔ xù shì dì di de chǔ xù shì gē gē de dì di de chǔ xù shì duō shǎo",
+      "ms": "Simpanan abang ialah RM240. Simpanan adik lelaki ialah 50% daripada simpanan abang. Berapakah simpanan adik?",
+      "en": "The elder brother's savings are RM240. The younger brother's savings are 50% of the elder brother's. How much are the younger brother's savings?"
     },
     {
       "q": "根据价格表，买 2 支钢笔和 1 盒彩色笔共需多少钱？",
@@ -92,7 +117,10 @@
         "RM17.70"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S4_Q9.png"
+      "image": "img/matematik-tahun-6/S4_Q9.png",
+      "py": "gēn jù jià gé biǎo mǎi zhī gāng bǐ hé hé cǎi sè bǐ gòng xū duō shǎo qián",
+      "ms": "Berdasarkan senarai harga, berapakah harga 2 batang pen dan 1 kotak pensel warna?",
+      "en": "Based on the price list, how much do 2 fountain pens and 1 box of coloured pencils cost?"
     },
     {
       "q": "根据价格表，用 RM50 买 3 本笔记本，应找回多少钱？",
@@ -103,7 +131,10 @@
         "RM39.05"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S4_Q9.png"
+      "image": "img/matematik-tahun-6/S4_Q9.png",
+      "py": "gēn jù jià gé biǎo yòng mǎi běn bǐ jì běn yīng zhǎo huí duō shǎo qián",
+      "ms": "Berdasarkan senarai harga, 3 buah buku nota dibeli dengan RM50. Berapakah wang baki?",
+      "en": "Based on the price list, 3 notebooks are bought with RM50. How much change is given?"
     },
     {
       "q": "一桶漆有 4.5 l。粉刷围墙用去了 ⅔。剩下多少漆？",
@@ -113,7 +144,10 @@
         "3 l",
         "2.5 l"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yì tǒng qī yǒu fěn shuā wéi qiáng yòng qù le shèng xià duō shǎo qī",
+      "ms": "Setong cat mengandungi 4.5 l. ⅔ digunakan untuk mengecat pagar tembok. Berapakah baki cat?",
+      "en": "A tin of paint holds 4.5 l. ⅔ of it is used to paint a wall. How much paint is left?"
     },
     {
       "q": "蛋糕店星期六卖出 135 个杯子蛋糕。星期日卖出的是星期六的 1.2 倍。星期日卖出多少个？",
@@ -123,7 +157,10 @@
         "162",
         "112"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dàn gāo diàn xīng qī liù mài chū gè bēi zi dàn gāo xīng qī rì mài chū de shì xīng qī liù de bèi xīng qī rì mài chū duō shǎo gè",
+      "ms": "Kedai kek menjual 135 biji kek cawan pada hari Sabtu. Jualan hari Ahad ialah 1.2 kali jualan hari Sabtu. Berapa bijikah yang dijual pada hari Ahad?",
+      "en": "A cake shop sold 135 cupcakes on Saturday. Sunday's sales were 1.2 times Saturday's. How many were sold on Sunday?"
     },
     {
       "q": "爸爸的体重是 80 kg。阿里的体重比爸爸轻 60%。阿里的体重是多少？",
@@ -133,7 +170,10 @@
         "20 kg",
         "128 kg"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bà bà de tǐ zhòng shì ā lǐ de tǐ zhòng bǐ bà bà qīng ā lǐ de tǐ zhòng shì duō shǎo",
+      "ms": "Berat badan ayah ialah 80 kg. Berat badan Ali 60% kurang daripada ayah. Berapakah berat badan Ali?",
+      "en": "Father weighs 80 kg. Ali weighs 60% less than his father. What is Ali's weight?"
     },
     {
       "q": "一段路长 2.4 km。小芳已走了全程的 75%。她还剩多少 m 未走？",
@@ -143,7 +183,10 @@
         "2 325 m",
         "1 800 m"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí duàn lù cháng xiǎo fāng yǐ zǒu le quán chéng de tā hái shèng duō shǎo wèi zǒu",
+      "ms": "Panjang sebatang jalan ialah 2.4 km. Xiao Fang telah berjalan 75% daripada jarak itu. Berapa m lagikah yang belum dilaluinya?",
+      "en": "A road is 2.4 km long. Xiao Fang has walked 75% of the way. How many m does she have left?"
     },
     {
       "q": "丽娜每月储蓄 RM45.50。她一年共储蓄多少钱？",
@@ -153,7 +196,10 @@
         "RM91",
         "RM546"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "lì nà měi yuè chǔ xù tā yì nián gòng chǔ xù duō shǎo qián",
+      "ms": "Lina menyimpan RM45.50 setiap bulan. Berapakah jumlah simpanannya dalam setahun?",
+      "en": "Lina saves RM45.50 every month. How much does she save in a year?"
     },
     {
       "q": "下列哪项运算的答案最大？",
@@ -163,7 +209,10 @@
         "2 × 0.5",
         "2 − 0.5"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ xiàng yùn suàn de dá àn zuì dà",
+      "ms": "Antara operasi berikut, yang manakah memberi jawapan terbesar?",
+      "en": "Which of the following calculations gives the largest answer?"
     },
     {
       "q": "根据表，五月回收了多少纸张？",
@@ -174,7 +223,10 @@
         "710 kg"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S4_Q17.png"
+      "image": "img/matematik-tahun-6/S4_Q17.png",
+      "py": "gēn jù biǎo wǔ yuè huí shōu le duō shǎo zhǐ zhāng",
+      "ms": "Berdasarkan jadual, berapakah kertas yang dikitar semula pada bulan Mei?",
+      "en": "Based on the table, how much paper was recycled in May?"
     },
     {
       "q": "根据表，四月与五月共回收多少纸张？",
@@ -185,7 +237,10 @@
         "1 156 kg"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S4_Q17.png"
+      "image": "img/matematik-tahun-6/S4_Q17.png",
+      "py": "gēn jù biǎo sì yuè yǔ wǔ yuè gòng huí shōu duō shǎo zhǐ zhāng",
+      "ms": "Berdasarkan jadual, berapakah jumlah kertas yang dikitar semula pada bulan April dan Mei?",
+      "en": "Based on the table, how much paper was recycled in April and May altogether?"
     },
     {
       "q": "一块布长 25 m。做一件衬衫需要 1.5 m 布。做了 12 件衬衫后，剩下的布被平均分成 4 段。每段布长多少？",
@@ -195,7 +250,10 @@
         "7 m",
         "1.75 m"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí kuài bù cháng zuò yí jiàn chèn shān xū yào bù zuò le jiàn chèn shān hòu shèng xià de bù bèi píng jūn fēn chéng duàn měi duàn bù cháng duō shǎo",
+      "ms": "Sehelai kain panjangnya 25 m. Sehelai kemeja memerlukan 1.5 m kain. Selepas 12 helai kemeja dibuat, baki kain dibahagikan sama rata kepada 4 keratan. Berapakah panjang setiap keratan?",
+      "en": "A piece of cloth is 25 m long. One shirt needs 1.5 m of cloth. After making 12 shirts, the rest is divided equally into 4 pieces. How long is each piece?"
     },
     {
       "q": "哥哥有 RM58.40。姐姐的钱是哥哥的 1.5 倍。弟弟的钱比姐姐少 RM12.80。弟弟有多少钱？",
@@ -205,7 +263,10 @@
         "RM87.60",
         "RM74.80"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "gē gē yǒu jiě jiě de qián shì gē gē de bèi dì di de qián bǐ jiě jiě shǎo dì di yǒu duō shǎo qián",
+      "ms": "Abang ada RM58.40. Wang kakak ialah 1.5 kali wang abang. Wang adik lelaki kurang RM12.80 daripada wang kakak. Berapakah wang adik?",
+      "en": "The elder brother has RM58.40. The elder sister has 1.5 times as much. The younger brother has RM12.80 less than the elder sister. How much does the younger brother have?"
     }
   ]
 }

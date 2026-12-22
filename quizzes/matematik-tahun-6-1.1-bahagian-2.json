@@ -2,6 +2,7 @@
   "id": "matematik-tahun-6-1.1-bahagian-2",
   "title": "Matematik Tahun 6 (1.1 Bahagian 2)",
   "createdAt": "2026-11-10T01:24:12.142Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "500 000 换算成百万单位的分数是多少？",
@@ -11,7 +12,28 @@
         "½ 百万",
         "5 百万"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "huàn suàn chéng bǎi wàn dān wèi de fēn shù shì duō shǎo",
+      "ms": "Tukarkan 500 000 kepada pecahan dalam juta.",
+      "en": "Convert 500 000 to a fraction of a million.",
+      "optionsPy": [
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn"
+      ],
+      "optionsMs": [
+        "¼ juta",
+        "⅕ juta",
+        "½ juta",
+        "5 juta"
+      ],
+      "optionsEn": [
+        "¼ million",
+        "⅕ million",
+        "½ million",
+        "5 million"
+      ]
     },
     {
       "q": "¼ 百万换算成整数是多少？",
@@ -21,7 +43,10 @@
         "25 000",
         "400 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎi wàn huàn suàn chéng zhěng shù shì duō shǎo",
+      "ms": "Tukarkan ¼ juta kepada nombor bulat.",
+      "en": "Convert ¼ million to a whole number."
     },
     {
       "q": "3.4 百万换算成整数是多少？",
@@ -31,7 +56,10 @@
         "34 000 000",
         "3 040 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎi wàn huàn suàn chéng zhěng shù shì duō shǎo",
+      "ms": "Tukarkan 3.4 juta kepada nombor bulat.",
+      "en": "Convert 3.4 million to a whole number."
     },
     {
       "q": "325 000 换算成百万单位的小数是多少？",
@@ -41,7 +69,28 @@
         "32.5 百万",
         "0.325 百万"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "huàn suàn chéng bǎi wàn dān wèi de xiǎo shù shì duō shǎo",
+      "ms": "Tukarkan 325 000 kepada perpuluhan dalam juta.",
+      "en": "Convert 325 000 to a decimal in millions.",
+      "optionsPy": [
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn"
+      ],
+      "optionsMs": [
+        "0.0325 juta",
+        "3.25 juta",
+        "32.5 juta",
+        "0.325 juta"
+      ],
+      "optionsEn": [
+        "0.0325 million",
+        "3.25 million",
+        "32.5 million",
+        "0.325 million"
+      ]
     },
     {
       "q": "5 670 000 换算成百万单位的小数是多少？",
@@ -51,7 +100,28 @@
         "5.67 百万",
         "0.567 百万"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "huàn suàn chéng bǎi wàn dān wèi de xiǎo shù shì duō shǎo",
+      "ms": "Tukarkan 5 670 000 kepada perpuluhan dalam juta.",
+      "en": "Convert 5 670 000 to a decimal in millions.",
+      "optionsPy": [
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn"
+      ],
+      "optionsMs": [
+        "5.067 juta",
+        "56.7 juta",
+        "5.67 juta",
+        "0.567 juta"
+      ],
+      "optionsEn": [
+        "5.067 million",
+        "56.7 million",
+        "5.67 million",
+        "0.567 million"
+      ]
     },
     {
       "q": "2⅗ 百万换算成整数是多少？",
@@ -61,7 +131,10 @@
         "2 600 000",
         "2 500 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎi wàn huàn suàn chéng zhěng shù shì duō shǎo",
+      "ms": "Tukarkan 2⅗ juta kepada nombor bulat.",
+      "en": "Convert 2⅗ million to a whole number."
     },
     {
       "q": "1 700 000 换算成百万单位的分数是多少？",
@@ -71,7 +144,28 @@
         "17 百万",
         "1⁷⁄₁₀ 百万"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "huàn suàn chéng bǎi wàn dān wèi de fēn shù shì duō shǎo",
+      "ms": "Tukarkan 1 700 000 kepada pecahan dalam juta.",
+      "en": "Convert 1 700 000 to a fraction in millions.",
+      "optionsPy": [
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn"
+      ],
+      "optionsMs": [
+        "1⁷⁄₁₀₀ juta",
+        "1⅐ juta",
+        "17 juta",
+        "1⁷⁄₁₀ juta"
+      ],
+      "optionsEn": [
+        "1⁷⁄₁₀₀ million",
+        "1⅐ million",
+        "17 million",
+        "1⁷⁄₁₀ million"
+      ]
     },
     {
       "q": "¾ 百万换算成整数是多少？",
@@ -81,7 +175,10 @@
         "340 000",
         "700 500"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎi wàn huàn suàn chéng zhěng shù shì duō shǎo",
+      "ms": "Tukarkan ¾ juta kepada nombor bulat.",
+      "en": "Convert ¾ million to a whole number."
     },
     {
       "q": "根据下图，涂色部分代表多少百万？",
@@ -92,7 +189,28 @@
         "0.7 百万"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6-unit-1/S2_Q16.png"
+      "image": "img/matematik-tahun-6-unit-1/S2_Q16.png",
+      "py": "gēn jù xià tú tú sè bù fèn dài biǎo duō shǎo bǎi wàn",
+      "ms": "Berdasarkan rajah di bawah, berapa jutakah yang diwakili oleh bahagian berlorek?",
+      "en": "Based on the diagram below, how many million does the shaded part represent?",
+      "optionsPy": [
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn"
+      ],
+      "optionsMs": [
+        "0.07 juta",
+        "7 juta",
+        "0.3 juta",
+        "0.7 juta"
+      ],
+      "optionsEn": [
+        "0.07 million",
+        "7 million",
+        "0.3 million",
+        "0.7 million"
+      ]
     },
     {
       "q": "根据下图，没有涂色的部分是多少（写成整数）？",
@@ -103,7 +221,10 @@
         "30 000"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6-unit-1/S2_Q16.png"
+      "image": "img/matematik-tahun-6-unit-1/S2_Q16.png",
+      "py": "gēn jù xià tú méi yǒu tú sè de bù fèn shì duō shǎo xiě chéng zhěng shù",
+      "ms": "Berdasarkan rajah di bawah, berapakah bahagian yang tidak berlorek (tulis dalam nombor bulat)?",
+      "en": "Based on the diagram below, how much is the unshaded part (as a whole number)?"
     },
     {
       "q": "根据下表，这个数目换算成百万单位的小数是多少？",
@@ -114,7 +235,28 @@
         "0.2412 百万"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6-unit-1/S2_Q18.png"
+      "image": "img/matematik-tahun-6-unit-1/S2_Q18.png",
+      "py": "gēn jù xià biǎo zhè ge shù mù huàn suàn chéng bǎi wàn dān wèi de xiǎo shù shì duō shǎo",
+      "ms": "Berdasarkan jadual di bawah, tukarkan nombor itu kepada perpuluhan dalam juta.",
+      "en": "Based on the table below, convert the number to a decimal in millions.",
+      "optionsPy": [
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn"
+      ],
+      "optionsMs": [
+        "24.12 juta",
+        "2.412 juta",
+        "2.41 juta",
+        "0.2412 juta"
+      ],
+      "optionsEn": [
+        "24.12 million",
+        "2.412 million",
+        "2.41 million",
+        "0.2412 million"
+      ]
     },
     {
       "q": "4⅜ 百万换算成整数是多少？",
@@ -124,7 +266,10 @@
         "4 038 000",
         "4 375 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bǎi wàn huàn suàn chéng zhěng shù shì duō shǎo",
+      "ms": "Tukarkan 4⅜ juta kepada nombor bulat.",
+      "en": "Convert 4⅜ million to a whole number."
     },
     {
       "q": "下列哪一个和 1.75 百万相等？",
@@ -134,7 +279,28 @@
         "1⅗ 百万",
         "1⅞ 百万"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ yí gè hé bǎi wàn xiāng děng",
+      "ms": "Antara berikut, yang manakah sama dengan 1.75 juta?",
+      "en": "Which of the following is equal to 1.75 million?",
+      "optionsPy": [
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn"
+      ],
+      "optionsMs": [
+        "1⅓ juta",
+        "1¾ juta",
+        "1⅗ juta",
+        "1⅞ juta"
+      ],
+      "optionsEn": [
+        "1⅓ million",
+        "1¾ million",
+        "1⅗ million",
+        "1⅞ million"
+      ]
     },
     {
       "q": "根据下图，箭头所指的数目是多少？",
@@ -145,7 +311,10 @@
         "400 000"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6-unit-1/S2_Q25.png"
+      "image": "img/matematik-tahun-6-unit-1/S2_Q25.png",
+      "py": "gēn jù xià tú jiàn tóu suǒ zhǐ de shù mù shì duō shǎo",
+      "ms": "Berdasarkan rajah di bawah, apakah nombor yang ditunjukkan oleh anak panah?",
+      "en": "Based on the diagram below, what number does the arrow point to?"
     },
     {
       "q": "根据下图，箭头所指的数目写成最简分数是多少百万？",
@@ -156,7 +325,28 @@
         "⅙ 百万"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6-unit-1/S2_Q25.png"
+      "image": "img/matematik-tahun-6-unit-1/S2_Q25.png",
+      "py": "gēn jù xià tú jiàn tóu suǒ zhǐ de shù mù xiě chéng zuì jiǎn fēn shù shì duō shǎo bǎi wàn",
+      "ms": "Berdasarkan rajah di bawah, nyatakan nombor yang ditunjukkan oleh anak panah sebagai pecahan termudah dalam juta.",
+      "en": "Based on the diagram below, what is the number shown by the arrow, as a fraction of a million in simplest form?",
+      "optionsPy": [
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn"
+      ],
+      "optionsMs": [
+        "⅔ juta",
+        "⅖ juta",
+        "⅗ juta",
+        "⅙ juta"
+      ],
+      "optionsEn": [
+        "⅔ million",
+        "⅖ million",
+        "⅗ million",
+        "⅙ million"
+      ]
     },
     {
       "q": "报章报道：援助金将惠及近 4.28 百万名受惠者。这个数目写成整数是多少？",
@@ -166,7 +356,10 @@
         "428 000",
         "4 028 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bào zhāng bào dào yuán zhù jīn jiāng huì jí jìn bǎi wàn míng shòu huì zhě zhè ge shù mù xiě chéng zhěng shù shì duō shǎo",
+      "ms": "Laporan akhbar: Wang bantuan akan memanfaatkan hampir 4.28 juta penerima. Tulis nombor itu dalam nombor bulat.",
+      "en": "Newspaper report: The aid will benefit nearly 4.28 million recipients. What is this number as a whole number?"
     },
     {
       "q": "根据下图，总数是多少百万？",
@@ -177,7 +370,28 @@
         "2.5 百万"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6-unit-1/S2_Q31.png"
+      "image": "img/matematik-tahun-6-unit-1/S2_Q31.png",
+      "py": "gēn jù xià tú zǒng shù shì duō shǎo bǎi wàn",
+      "ms": "Berdasarkan rajah di bawah, berapakah jumlahnya dalam juta?",
+      "en": "Based on the diagram below, what is the total in millions?",
+      "optionsPy": [
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn",
+        "bǎi wàn"
+      ],
+      "optionsMs": [
+        "25 juta",
+        "2.05 juta",
+        "7 juta",
+        "2.5 juta"
+      ],
+      "optionsEn": [
+        "25 million",
+        "2.05 million",
+        "7 million",
+        "2.5 million"
+      ]
     },
     {
       "q": "阿里有 ⅗ 百万令吉，伟明有 0.55 百万令吉。谁的钱比较多？多多少？",
@@ -187,7 +401,28 @@
         "阿里，多 RM50 000",
         "伟明，多 RM50 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "ā lǐ yǒu bǎi wàn lìng jí wěi míng yǒu bǎi wàn lìng jí shéi de qián bǐ jiào duō duō duō shǎo",
+      "ms": "Ali ada ⅗ juta ringgit dan Wei Ming ada 0.55 juta ringgit. Siapakah yang mempunyai lebih banyak wang? Berapakah lebihnya?",
+      "en": "Ali has ⅗ million ringgit and Wei Ming has 0.55 million ringgit. Who has more money? How much more?",
+      "optionsPy": [
+        "ā lǐ duō",
+        "wěi míng duō",
+        "ā lǐ duō",
+        "wěi míng duō"
+      ],
+      "optionsMs": [
+        "Ali, lebih RM5 000",
+        "Wei Ming, lebih RM5 000",
+        "Ali, lebih RM50 000",
+        "Wei Ming, lebih RM50 000"
+      ],
+      "optionsEn": [
+        "Ali, RM5 000 more",
+        "Wei Ming, RM5 000 more",
+        "Ali, RM50 000 more",
+        "Wei Ming, RM50 000 more"
+      ]
     },
     {
       "q": "下列哪一组的三个数值都相等？",
@@ -197,7 +432,28 @@
         "¼ 百万、0.4 百万、400 000",
         "¾ 百万、0.34 百万、340 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ yì zǔ de sān gè shù zhí dōu xiāng děng",
+      "ms": "Antara kumpulan berikut, yang manakah mempunyai tiga nilai yang sama?",
+      "en": "In which group are all three values equal?",
+      "optionsPy": [
+        "bǎi wàn bǎi wàn",
+        "bǎi wàn bǎi wàn",
+        "bǎi wàn bǎi wàn",
+        "bǎi wàn bǎi wàn"
+      ],
+      "optionsMs": [
+        "½ juta, 0.5 juta, 500 000",
+        "⅕ juta, 0.5 juta, 500 000",
+        "¼ juta, 0.4 juta, 400 000",
+        "¾ juta, 0.34 juta, 340 000"
+      ],
+      "optionsEn": [
+        "½ million, 0.5 million, 500 000",
+        "⅕ million, 0.5 million, 500 000",
+        "¼ million, 0.4 million, 400 000",
+        "¾ million, 0.34 million, 340 000"
+      ]
     },
     {
       "q": "美玲把 1 984 000 换算成“19.84 百万”。她的答案对吗？",
@@ -207,7 +463,28 @@
         "不对，正确答案是 0.1984 百万",
         "对，她的答案是正确的"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "měi líng bǎ huàn suàn chéng bǎi wàn tā de dá àn duì ma",
+      "ms": "Mei Ling menukarkan 1 984 000 kepada \"19.84 juta\". Adakah jawapannya betul?",
+      "en": "Mei Ling converted 1 984 000 to \"19.84 million\". Is her answer correct?",
+      "optionsPy": [
+        "bú duì zhèng què dá àn shì bǎi wàn",
+        "bú duì zhèng què dá àn shì bǎi wàn",
+        "bú duì zhèng què dá àn shì bǎi wàn",
+        "duì tā de dá àn shì zhèng què de"
+      ],
+      "optionsMs": [
+        "Tidak, jawapan yang betul ialah 1.984 juta",
+        "Tidak, jawapan yang betul ialah 198.4 juta",
+        "Tidak, jawapan yang betul ialah 0.1984 juta",
+        "Ya, jawapannya betul"
+      ],
+      "optionsEn": [
+        "No, the correct answer is 1.984 million",
+        "No, the correct answer is 198.4 million",
+        "No, the correct answer is 0.1984 million",
+        "Yes, her answer is correct"
+      ]
     }
   ]
 }

@@ -2,6 +2,7 @@
   "id": "matematik-tahun-6-8.1-8.2",
   "title": "Matematik Tahun 6 (8.1-8.2)",
   "createdAt": "2026-11-10T06:49:00.403Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "用圆形的扇区来表示数据的统计图称为什么？",
@@ -11,7 +12,28 @@
         "折线图",
         "象形图"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yòng yuán xíng de shàn qū lái biǎo shì shù jù de tǒng jì tú chēng wéi shén me",
+      "ms": "Apakah nama carta yang menggunakan sektor bulatan untuk menunjukkan data?",
+      "en": "What do we call a chart that uses sectors of a circle to show data?",
+      "optionsPy": [
+        "bǐng fēn tú",
+        "bàng xíng tú",
+        "zhé xiàn tú",
+        "xiàng xíng tú"
+      ],
+      "optionsMs": [
+        "Carta pai",
+        "Carta palang",
+        "Graf garis",
+        "Piktograf"
+      ],
+      "optionsEn": [
+        "Pie chart",
+        "Bar chart",
+        "Line graph",
+        "Pictograph"
+      ]
     },
     {
       "q": "一个完整的圆的角度是多少？",
@@ -21,7 +43,10 @@
         "100°",
         "180°"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí gè wán zhěng de yuán de jiǎo dù shì duō shǎo",
+      "ms": "Berapakah sudut sebuah bulatan penuh?",
+      "en": "What is the angle of a full circle?"
     },
     {
       "q": "整个饼分图代表什么？",
@@ -31,7 +56,28 @@
         "最大的数据",
         "最小的数据"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhěng gè bǐng fēn tú dài biǎo shén me",
+      "ms": "Keseluruhan carta pai mewakili apa?",
+      "en": "What does the whole pie chart represent?",
+      "optionsPy": [
+        "zǒng shù",
+        "líng",
+        "zuì dà de shù jù",
+        "zuì xiǎo de shù jù"
+      ],
+      "optionsMs": [
+        "Jumlah",
+        "Sifar",
+        "Data terbesar",
+        "Data terkecil"
+      ],
+      "optionsEn": [
+        "The total",
+        "Zero",
+        "The largest data",
+        "The smallest data"
+      ]
     },
     {
       "q": "占整个圆的 ⅛ 的扇区角度是多少？",
@@ -41,7 +87,10 @@
         "30°",
         "45°"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zhàn zhěng gè yuán de de shàn qū jiǎo dù shì duō shǎo",
+      "ms": "Berapakah sudut sektor yang meliputi ⅛ daripada bulatan?",
+      "en": "What is the angle of a sector that is ⅛ of a circle?"
     },
     {
       "q": "事件发生的概率称为什么？",
@@ -51,7 +100,28 @@
         "比例",
         "时差"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shì jiàn fā shēng de gài lǜ chēng wéi shén me",
+      "ms": "Apakah nama bagi peluang sesuatu peristiwa berlaku?",
+      "en": "What do we call the chance of an event happening?",
+      "optionsPy": [
+        "píng jūn shù",
+        "kě néng xìng",
+        "bǐ lì",
+        "shí chà"
+      ],
+      "optionsMs": [
+        "Purata",
+        "Kebolehjadian",
+        "Kadaran",
+        "Beza masa"
+      ],
+      "optionsEn": [
+        "Average",
+        "Likelihood",
+        "Proportion",
+        "Time difference"
+      ]
     },
     {
       "q": "可能性可以分为多少类？",
@@ -61,7 +131,28 @@
         "5 类",
         "3 类"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "kě néng xìng kě yǐ fēn wéi duō shǎo lèi",
+      "ms": "Kebolehjadian boleh dibahagikan kepada berapa jenis?",
+      "en": "How many categories of likelihood are there?",
+      "optionsPy": [
+        "lèi",
+        "lèi",
+        "lèi",
+        "lèi"
+      ],
+      "optionsMs": [
+        "2 jenis",
+        "4 jenis",
+        "5 jenis",
+        "3 jenis"
+      ],
+      "optionsEn": [
+        "2 categories",
+        "4 categories",
+        "5 categories",
+        "3 categories"
+      ]
     },
     {
       "q": "太阳从东方升起。这个事件的可能性是什么？",
@@ -71,7 +162,28 @@
         "可能性相同",
         "可能性小"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "tài yáng cóng dōng fāng shēng qǐ zhè ge shì jiàn de kě néng xìng shì shén me",
+      "ms": "Matahari terbit dari timur. Apakah kebolehjadian peristiwa ini?",
+      "en": "The sun rises in the east. What is the likelihood of this event?",
+      "optionsPy": [
+        "kěn dìng",
+        "bù kě néng",
+        "kě néng xìng xiāng tóng",
+        "kě néng xìng xiǎo"
+      ],
+      "optionsMs": [
+        "Pasti",
+        "Mustahil",
+        "Sama kemungkinan",
+        "Kecil kemungkinan"
+      ],
+      "optionsEn": [
+        "Certain",
+        "Impossible",
+        "Equally likely",
+        "Less likely"
+      ]
     },
     {
       "q": "罐子里没有红色糖果。抽出红色糖果的可能性是什么？",
@@ -81,7 +193,28 @@
         "肯定",
         "可能性大"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "guàn zi lǐ méi yǒu hóng sè táng guǒ chōu chū hóng sè táng guǒ de kě néng xìng shì shén me",
+      "ms": "Tiada gula-gula merah di dalam balang. Apakah kebolehjadian mendapat gula-gula merah?",
+      "en": "There are no red sweets in the jar. What is the likelihood of picking a red sweet?",
+      "optionsPy": [
+        "kě néng xìng xiāng tóng",
+        "bù kě néng",
+        "kěn dìng",
+        "kě néng xìng dà"
+      ],
+      "optionsMs": [
+        "Sama kemungkinan",
+        "Mustahil",
+        "Pasti",
+        "Besar kemungkinan"
+      ],
+      "optionsEn": [
+        "Equally likely",
+        "Impossible",
+        "Certain",
+        "More likely"
+      ]
     },
     {
       "q": "根据饼分图，喜爱科幻电影的学生占总数的几分之几？",
@@ -92,7 +225,10 @@
         "¾"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S15_Q9.png"
+      "image": "img/matematik-tahun-6/S15_Q9.png",
+      "py": "gēn jù bǐng fēn tú xǐ ài kē huàn diàn yǐng de xué shēng zhàn zǒng shù de jǐ fēn zhī jǐ",
+      "ms": "Berdasarkan carta pai, berapakah pecahan murid yang menggemari filem sains fiksyen daripada jumlah murid?",
+      "en": "Based on the pie chart, what fraction of the pupils like science fiction films?"
     },
     {
       "q": "根据饼分图，喜爱动作电影的扇区角度是多少？",
@@ -103,7 +239,10 @@
         "90°"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S15_Q9.png"
+      "image": "img/matematik-tahun-6/S15_Q9.png",
+      "py": "gēn jù bǐng fēn tú xǐ ài dòng zuò diàn yǐng de shàn qū jiǎo dù shì duō shǎo",
+      "ms": "Berdasarkan carta pai, berapakah sudut sektor bagi filem aksi?",
+      "en": "Based on the pie chart, what is the sector angle for action films?"
     },
     {
       "q": "根据饼分图，喜爱动画电影的学生有多少人？",
@@ -114,7 +253,28 @@
         "40 人"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S15_Q9.png"
+      "image": "img/matematik-tahun-6/S15_Q9.png",
+      "py": "gēn jù bǐng fēn tú xǐ ài dòng huà diàn yǐng de xué shēng yǒu duō shǎo rén",
+      "ms": "Berdasarkan carta pai, berapa orangkah murid yang menggemari filem animasi?",
+      "en": "Based on the pie chart, how many pupils like animated films?",
+      "optionsPy": [
+        "rén",
+        "rén",
+        "rén",
+        "rén"
+      ],
+      "optionsMs": [
+        "10 orang",
+        "20 orang",
+        "80 orang",
+        "40 orang"
+      ],
+      "optionsEn": [
+        "10 people",
+        "20 people",
+        "80 people",
+        "40 people"
+      ]
     },
     {
       "q": "罐子里红色糖果比黄色糖果多。抽出红色糖果的可能性是什么？",
@@ -124,7 +284,28 @@
         "肯定",
         "可能性大"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "guàn zi lǐ hóng sè táng guǒ bǐ huáng sè táng guǒ duō chōu chū hóng sè táng guǒ de kě néng xìng shì shén me",
+      "ms": "Dalam balang, gula-gula merah lebih banyak daripada gula-gula kuning. Apakah kebolehjadian mendapat gula-gula merah?",
+      "en": "There are more red sweets than yellow sweets in the jar. What is the likelihood of picking a red sweet?",
+      "optionsPy": [
+        "kě néng xìng xiǎo",
+        "bù kě néng",
+        "kěn dìng",
+        "kě néng xìng dà"
+      ],
+      "optionsMs": [
+        "Kecil kemungkinan",
+        "Mustahil",
+        "Pasti",
+        "Besar kemungkinan"
+      ],
+      "optionsEn": [
+        "Less likely",
+        "Impossible",
+        "Certain",
+        "More likely"
+      ]
     },
     {
       "q": "罐子里红色和黄色糖果的数量相同。抽出红色糖果的可能性是什么？",
@@ -134,7 +315,28 @@
         "可能性相同",
         "不可能"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "guàn zi lǐ hóng sè hé huáng sè táng guǒ de shù liàng xiāng tóng chōu chū hóng sè táng guǒ de kě néng xìng shì shén me",
+      "ms": "Bilangan gula-gula merah dan kuning dalam balang adalah sama. Apakah kebolehjadian mendapat gula-gula merah?",
+      "en": "The jar has equal numbers of red and yellow sweets. What is the likelihood of picking a red sweet?",
+      "optionsPy": [
+        "kěn dìng",
+        "kě néng xìng dà",
+        "kě néng xìng xiāng tóng",
+        "bù kě néng"
+      ],
+      "optionsMs": [
+        "Pasti",
+        "Besar kemungkinan",
+        "Sama kemungkinan",
+        "Mustahil"
+      ],
+      "optionsEn": [
+        "Certain",
+        "More likely",
+        "Equally likely",
+        "Impossible"
+      ]
     },
     {
       "q": "数目卡：3、8、17、12、2、9、31、19。抽中质数的可能性是什么？",
@@ -144,7 +346,28 @@
         "可能性大",
         "可能性小"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shù mù kǎ chōu zhōng zhì shù de kě néng xìng shì shén me",
+      "ms": "Kad nombor: 3, 8, 17, 12, 2, 9, 31, 19. Apakah kebolehjadian mendapat nombor perdana?",
+      "en": "Number cards: 3, 8, 17, 12, 2, 9, 31, 19. What is the likelihood of picking a prime number?",
+      "optionsPy": [
+        "bù kě néng",
+        "kěn dìng",
+        "kě néng xìng dà",
+        "kě néng xìng xiǎo"
+      ],
+      "optionsMs": [
+        "Mustahil",
+        "Pasti",
+        "Besar kemungkinan",
+        "Kecil kemungkinan"
+      ],
+      "optionsEn": [
+        "Impossible",
+        "Certain",
+        "More likely",
+        "Less likely"
+      ]
     },
     {
       "q": "用两个大小不同的直角三角形拼出正五边形。这个事件的可能性是什么？",
@@ -154,7 +377,28 @@
         "肯定",
         "不可能"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yòng liǎng gè dà xiǎo bù tóng de zhí jiǎo sān jiǎo xíng pīn chū zhèng wǔ biān xíng zhè ge shì jiàn de kě néng xìng shì shén me",
+      "ms": "Membentuk pentagon sekata dengan dua buah segi tiga bersudut tegak yang berlainan saiz. Apakah kebolehjadian peristiwa ini?",
+      "en": "Forming a regular pentagon from two right-angled triangles of different sizes. What is the likelihood of this event?",
+      "optionsPy": [
+        "kě néng xìng dà",
+        "kě néng xìng xiāng tóng",
+        "kěn dìng",
+        "bù kě néng"
+      ],
+      "optionsMs": [
+        "Besar kemungkinan",
+        "Sama kemungkinan",
+        "Pasti",
+        "Mustahil"
+      ],
+      "optionsEn": [
+        "More likely",
+        "Equally likely",
+        "Certain",
+        "Impossible"
+      ]
     },
     {
       "q": "下列哪个事件是“肯定”发生的？",
@@ -164,7 +408,28 @@
         "每年的一月有 31 天",
         "太阳从西方升起"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xià liè nǎ ge shì jiàn shì kěn dìng fā shēng de",
+      "ms": "Antara peristiwa berikut, yang manakah \"pasti\" berlaku?",
+      "en": "Which of the following events is \"certain\" to happen?",
+      "optionsPy": [
+        "yú zài lù dì shàng shēng huó",
+        "zhì tóu zi dé dào",
+        "měi nián de yī yuè yǒu tiān",
+        "tài yáng cóng xī fāng shēng qǐ"
+      ],
+      "optionsMs": [
+        "Ikan hidup di darat",
+        "Mendapat 6 apabila melambung dadu",
+        "Bulan Januari setiap tahun mempunyai 31 hari",
+        "Matahari terbit dari barat"
+      ],
+      "optionsEn": [
+        "Fish live on land",
+        "Rolling a 6 on a dice",
+        "January has 31 days every year",
+        "The sun rises in the west"
+      ]
     },
     {
       "q": "根据饼分图，羽毛球的扇区角度是多少？",
@@ -175,7 +440,10 @@
         "45°"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S15_Q17.png"
+      "image": "img/matematik-tahun-6/S15_Q17.png",
+      "py": "gēn jù bǐng fēn tú yǔ máo qiú de shàn qū jiǎo dù shì duō shǎo",
+      "ms": "Berdasarkan carta pai, berapakah sudut sektor bagi badminton?",
+      "en": "Based on the pie chart, what is the sector angle for badminton?"
     },
     {
       "q": "根据饼分图，全班有 40 人。报名羽毛球的学生有多少人？",
@@ -186,7 +454,28 @@
         "20 人"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6/S15_Q17.png"
+      "image": "img/matematik-tahun-6/S15_Q17.png",
+      "py": "gēn jù bǐng fēn tú quán bān yǒu rén bào míng yǔ máo qiú de xué shēng yǒu duō shǎo rén",
+      "ms": "Berdasarkan carta pai, ada 40 orang murid dalam kelas. Berapa orangkah yang mendaftar untuk badminton?",
+      "en": "Based on the pie chart, there are 40 pupils in the class. How many signed up for badminton?",
+      "optionsPy": [
+        "rén",
+        "rén",
+        "rén",
+        "rén"
+      ],
+      "optionsMs": [
+        "40 orang",
+        "10 orang",
+        "5 orang",
+        "20 orang"
+      ],
+      "optionsEn": [
+        "40 people",
+        "10 people",
+        "5 people",
+        "20 people"
+      ]
     },
     {
       "q": "一个饼分图中，某项数据占总数的 ⅜。它的扇区角度是多少？",
@@ -196,7 +485,10 @@
         "120°",
         "45°"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí gè bǐng fēn tú zhōng mǒu xiàng shù jù zhàn zǒng shù de tā de shàn qū jiǎo dù shì duō shǎo",
+      "ms": "Dalam sebuah carta pai, satu data meliputi ⅜ daripada jumlah. Berapakah sudut sektornya?",
+      "en": "In a pie chart, one item takes up ⅜ of the total. What is its sector angle?"
     },
     {
       "q": "袋子里有 8 颗蓝色弹珠和 2 颗绿色弹珠。要使抽出绿色弹珠变成“肯定”，应该怎么做？",
@@ -206,7 +498,28 @@
         "取出所有绿色弹珠",
         "取出所有蓝色弹珠"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dài zi lǐ yǒu kē lán sè dàn zhū hé kē lǜ sè dàn zhū yào shǐ chōu chū lǜ sè dàn zhū biàn chéng kěn dìng yīng gāi zěn me zuò",
+      "ms": "Dalam sebuah beg ada 8 biji guli biru dan 2 biji guli hijau. Apakah yang perlu dilakukan supaya \"pasti\" mendapat guli hijau?",
+      "en": "A bag has 8 blue marbles and 2 green marbles. What should be done to make picking a green marble \"certain\"?",
+      "optionsPy": [
+        "jiā rù gèng duō lán sè dàn zhū",
+        "yáo dòng dài zi",
+        "qǔ chū suǒ yǒu lǜ sè dàn zhū",
+        "qǔ chū suǒ yǒu lán sè dàn zhū"
+      ],
+      "optionsMs": [
+        "Tambahkan lebih banyak guli biru",
+        "Goncangkan beg",
+        "Keluarkan semua guli hijau",
+        "Keluarkan semua guli biru"
+      ],
+      "optionsEn": [
+        "Add more blue marbles",
+        "Shake the bag",
+        "Take out all the green marbles",
+        "Take out all the blue marbles"
+      ]
     }
   ]
 }

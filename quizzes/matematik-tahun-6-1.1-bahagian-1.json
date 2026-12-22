@@ -2,6 +2,7 @@
   "id": "matematik-tahun-6-1.1-bahagian-1",
   "title": "Matematik Tahun 6 (1.1 Bahagian 1)",
   "createdAt": "2026-11-10T01:23:39.598Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "1 177 648 读作什么？",
@@ -11,7 +12,28 @@
         "十一万七千七百六十四",
         "一百一十七万六千七百四十八"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "dú zuò shén me",
+      "ms": "Bagaimanakah 1 177 648 dibaca?",
+      "en": "How is 1 177 648 read?",
+      "optionsPy": [
+        "yì qiān yì bǎi qī shí qī wàn liù qiān sì bǎi bā",
+        "yì bǎi yī shí qī wàn qī qiān liù bǎi sì shí bā",
+        "shí yī wàn qī qiān qī bǎi liù shí sì",
+        "yì bǎi yī shí qī wàn liù qiān qī bǎi sì shí bā"
+      ],
+      "optionsMs": [
+        "sebelas juta tujuh ratus tujuh puluh enam ribu empat ratus lapan",
+        "satu juta seratus tujuh puluh tujuh ribu enam ratus empat puluh lapan",
+        "seratus tujuh belas ribu tujuh ratus enam puluh empat",
+        "satu juta seratus tujuh puluh enam ribu tujuh ratus empat puluh lapan"
+      ],
+      "optionsEn": [
+        "eleven million seven hundred and seventy-six thousand four hundred and eight",
+        "one million one hundred and seventy-seven thousand six hundred and forty-eight",
+        "one hundred and seventeen thousand seven hundred and sixty-four",
+        "one million one hundred and seventy-six thousand seven hundred and forty-eight"
+      ]
     },
     {
       "q": "“二百七十二万零三百二十六”写成数字是多少？",
@@ -21,7 +43,10 @@
         "272 326",
         "2 723 260"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "èr bǎi qī shí èr wàn líng sān bǎi èr shí liù xiě chéng shù zì shì duō shǎo",
+      "ms": "Tulis \"dua juta tujuh ratus dua puluh ribu tiga ratus dua puluh enam\" dalam angka.",
+      "en": "Write \"two million seven hundred and twenty thousand three hundred and twenty-six\" in numerals."
     },
     {
       "q": "“八百五十九万二千零一十一”写成数字是多少？",
@@ -31,7 +56,10 @@
         "8 592 011",
         "8 590 211"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "bā bǎi wǔ shí jiǔ wàn èr qiān líng yī shí yī xiě chéng shù zì shì duō shǎo",
+      "ms": "Tulis \"lapan juta lima ratus sembilan puluh dua ribu sebelas\" dalam angka.",
+      "en": "Write \"eight million five hundred and ninety-two thousand and eleven\" in numerals."
     },
     {
       "q": "2 034 899 里，数字 3 在哪个数位？",
@@ -41,7 +69,28 @@
         "千位",
         "万位"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "lǐ shù zì zài nǎ ge shù wèi",
+      "ms": "Dalam 2 034 899, apakah nilai tempat bagi digit 3?",
+      "en": "In 2 034 899, what is the place value of the digit 3?",
+      "optionsPy": [
+        "shí wàn wèi",
+        "bǎi wàn wèi",
+        "qiān wèi",
+        "wàn wèi"
+      ],
+      "optionsMs": [
+        "ratus ribu",
+        "juta",
+        "ribu",
+        "puluh ribu"
+      ],
+      "optionsEn": [
+        "hundred thousands",
+        "millions",
+        "thousands",
+        "ten thousands"
+      ]
     },
     {
       "q": "6 385 104 里，数字 8 的数值是多少？",
@@ -51,7 +100,10 @@
         "8 000",
         "800 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "lǐ shù zì de shù zhí shì duō shǎo",
+      "ms": "Dalam 6 385 104, apakah nilai digit bagi digit 8?",
+      "en": "In 6 385 104, what is the digit value of the digit 8?"
     },
     {
       "q": "最大的七位数是多少？",
@@ -61,7 +113,10 @@
         "10 000 000",
         "9 999 999"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "zuì dà de qī wèi shù shì duō shǎo",
+      "ms": "Apakah nombor tujuh digit yang terbesar?",
+      "en": "What is the largest seven-digit number?"
     },
     {
       "q": "数列 2 450 000，2 550 000，2 650 000，2 750 000 的规律是什么？",
@@ -71,7 +126,28 @@
         "重复地加 10 000",
         "重复地减 100 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shù liè de guī lǜ shì shén me",
+      "ms": "Apakah pola bagi rangkaian nombor 2 450 000, 2 550 000, 2 650 000, 2 750 000?",
+      "en": "What is the pattern of the number sequence 2 450 000, 2 550 000, 2 650 000, 2 750 000?",
+      "optionsPy": [
+        "chóng fù de jiā",
+        "chóng fù de chéng",
+        "chóng fù de jiā",
+        "chóng fù de jiǎn"
+      ],
+      "optionsMs": [
+        "Tambah 100 000 berulang kali",
+        "Darab 2 berulang kali",
+        "Tambah 10 000 berulang kali",
+        "Tolak 100 000 berulang kali"
+      ],
+      "optionsEn": [
+        "Add 100 000 repeatedly",
+        "Multiply by 2 repeatedly",
+        "Add 10 000 repeatedly",
+        "Subtract 100 000 repeatedly"
+      ]
     },
     {
       "q": "数列 5 275 200，5 025 200，4 775 200，____ 的下一个数目是多少？",
@@ -81,7 +157,10 @@
         "4 525 200",
         "4 500 200"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shù liè de xià yí gè shù mù shì duō shǎo",
+      "ms": "Apakah nombor seterusnya dalam rangkaian 5 275 200, 5 025 200, 4 775 200, ____?",
+      "en": "What is the next number in the sequence 5 275 200, 5 025 200, 4 775 200, ____?"
     },
     {
       "q": "根据下表，哪个国家的接种剂次最多？",
@@ -92,7 +171,28 @@
         "新加坡"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6-unit-1/S1_Q16.png"
+      "image": "img/matematik-tahun-6-unit-1/S1_Q16.png",
+      "py": "gēn jù xià biǎo nǎ ge guó jiā de jiē zhǒng jì cì zuì duō",
+      "ms": "Berdasarkan jadual di bawah, negara manakah yang mempunyai dos vaksinasi paling banyak?",
+      "en": "Based on the table below, which country has the most vaccination doses?",
+      "optionsPy": [
+        "miǎn diān",
+        "mǎ lái xī yà",
+        "fēi lǜ bīn",
+        "xīn jiā pō"
+      ],
+      "optionsMs": [
+        "Myanmar",
+        "Malaysia",
+        "Filipina",
+        "Singapura"
+      ],
+      "optionsEn": [
+        "Myanmar",
+        "Malaysia",
+        "Philippines",
+        "Singapore"
+      ]
     },
     {
       "q": "根据下表，泰国的接种剂次里，数字 6 的数值是多少？",
@@ -103,7 +203,10 @@
         "60 000"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6-unit-1/S1_Q16.png"
+      "image": "img/matematik-tahun-6-unit-1/S1_Q16.png",
+      "py": "gēn jù xià biǎo tài guó de jiē zhǒng jì cì lǐ shù zì de shù zhí shì duō shǎo",
+      "ms": "Berdasarkan jadual di bawah, apakah nilai digit 6 dalam bilangan dos vaksinasi Thailand?",
+      "en": "Based on the table below, what is the value of the digit 6 in Thailand's number of vaccination doses?"
     },
     {
       "q": "根据下图，数列的下一个数目是多少？",
@@ -114,7 +217,10 @@
         "1 350 000"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6-unit-1/S1_Q20.png"
+      "image": "img/matematik-tahun-6-unit-1/S1_Q20.png",
+      "py": "gēn jù xià tú shù liè de xià yí gè shù mù shì duō shǎo",
+      "ms": "Berdasarkan rajah di bawah, apakah nombor seterusnya dalam rangkaian itu?",
+      "en": "Based on the diagram below, what is the next number in the sequence?"
     },
     {
       "q": "数列 1 620 000，540 000，180 000，____ 的下一个数目是多少？",
@@ -124,7 +230,10 @@
         "20 000",
         "90 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shù liè de xià yí gè shù mù shì duō shǎo",
+      "ms": "Apakah nombor seterusnya dalam rangkaian 1 620 000, 540 000, 180 000, ____?",
+      "en": "What is the next number in the sequence 1 620 000, 540 000, 180 000, ____?"
     },
     {
       "q": "数列 3 348 890，3 381 890，3 414 890，3 447 890 的规律是什么？",
@@ -134,7 +243,28 @@
         "重复地加 30 000",
         "重复地加 3 300"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shù liè de guī lǜ shì shén me",
+      "ms": "Apakah pola bagi rangkaian nombor 3 348 890, 3 381 890, 3 414 890, 3 447 890?",
+      "en": "What is the pattern of the number sequence 3 348 890, 3 381 890, 3 414 890, 3 447 890?",
+      "optionsPy": [
+        "chóng fù de jiā",
+        "chóng fù de jiā",
+        "chóng fù de jiā",
+        "chóng fù de jiā"
+      ],
+      "optionsMs": [
+        "Tambah 33 000 berulang kali",
+        "Tambah 330 000 berulang kali",
+        "Tambah 30 000 berulang kali",
+        "Tambah 3 300 berulang kali"
+      ],
+      "optionsEn": [
+        "Add 33 000 repeatedly",
+        "Add 330 000 repeatedly",
+        "Add 30 000 repeatedly",
+        "Add 3 300 repeatedly"
+      ]
     },
     {
       "q": "根据下表，表格表示的数目是多少？",
@@ -145,7 +275,10 @@
         "4 072 500"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6-unit-1/S1_Q25.png"
+      "image": "img/matematik-tahun-6-unit-1/S1_Q25.png",
+      "py": "gēn jù xià biǎo biǎo gé biǎo shì de shù mù shì duō shǎo",
+      "ms": "Berdasarkan jadual di bawah, apakah nombor yang diwakili oleh jadual itu?",
+      "en": "Based on the table below, what number does the table represent?"
     },
     {
       "q": "拍卖会上，第一个价格是 RM2 450 000，之后每次增加 RM100 000。第 5 个价格是多少？",
@@ -155,7 +288,10 @@
         "RM2 850 000",
         "RM2 750 000"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "pāi mài huì shàng dì yī gè jià gé shì zhī hòu měi cì zēng jiā dì gè jià gé shì duō shǎo",
+      "ms": "Dalam satu lelongan, harga pertama ialah RM2 450 000. Selepas itu, harga bertambah RM100 000 setiap kali. Berapakah harga kelima?",
+      "en": "At an auction, the first price is RM2 450 000. After that, it rises by RM100 000 each time. What is the 5th price?"
     },
     {
       "q": "根据下图，旅游网站会员人数增加的规律是什么？",
@@ -166,7 +302,28 @@
         "每年的人数是前一年的 3 倍"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6-unit-1/S1_Q30.png"
+      "image": "img/matematik-tahun-6-unit-1/S1_Q30.png",
+      "py": "gēn jù xià tú lǚ yóu wǎng zhàn huì yuán rén shù zēng jiā de guī lǜ shì shén me",
+      "ms": "Berdasarkan rajah di bawah, apakah pola pertambahan bilangan ahli laman web pelancongan itu?",
+      "en": "Based on the diagram below, what is the pattern of increase in the travel website's members?",
+      "optionsPy": [
+        "měi nián zēng jiā rén",
+        "měi nián zēng jiā rén",
+        "měi nián de rén shù shì qián yì nián de bèi",
+        "měi nián de rén shù shì qián yì nián de bèi"
+      ],
+      "optionsMs": [
+        "Bertambah 800 000 orang setiap tahun",
+        "Bertambah 400 000 orang setiap tahun",
+        "Bilangan setiap tahun ialah 2 kali ganda tahun sebelumnya",
+        "Bilangan setiap tahun ialah 3 kali ganda tahun sebelumnya"
+      ],
+      "optionsEn": [
+        "Increases by 800 000 people each year",
+        "Increases by 400 000 people each year",
+        "Each year's number is 2 times the previous year's",
+        "Each year's number is 3 times the previous year's"
+      ]
     },
     {
       "q": "根据下图，如果规律不变，第五年的会员人数是多少？",
@@ -177,7 +334,10 @@
         "4 800 000"
       ],
       "marks": 1,
-      "image": "img/matematik-tahun-6-unit-1/S1_Q30.png"
+      "image": "img/matematik-tahun-6-unit-1/S1_Q30.png",
+      "py": "gēn jù xià tú rú guǒ guī lǜ bú biàn dì wǔ nián de huì yuán rén shù shì duō shǎo",
+      "ms": "Berdasarkan rajah di bawah, jika pola tidak berubah, berapakah bilangan ahli pada tahun kelima?",
+      "en": "Based on the diagram below, if the pattern stays the same, how many members will there be in the fifth year?"
     },
     {
       "q": "用数字卡 0、2、5、7、8、1、3 组成最大的七位数。这个数目是多少？",
@@ -187,7 +347,10 @@
         "1 023 578",
         "8 753 210"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yòng shù zì kǎ zǔ chéng zuì dà de qī wèi shù zhè ge shù mù shì duō shǎo",
+      "ms": "Gunakan kad angka 0, 2, 5, 7, 8, 1, 3 untuk membentuk nombor tujuh digit yang terbesar. Apakah nombor itu?",
+      "en": "Use the digit cards 0, 2, 5, 7, 8, 1, 3 to form the largest seven-digit number. What is the number?"
     },
     {
       "q": "一个数列的规律是重复地减 125 000。第 3 个数目是 7 425 220，第 1 个数目是多少？",
@@ -197,7 +360,10 @@
         "7 175 220",
         "7 300 220"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "yí gè shù liè de guī lǜ shì chóng fù de jiǎn dì gè shù mù shì dì gè shù mù shì duō shǎo",
+      "ms": "Pola suatu rangkaian nombor ialah tolak 125 000 berulang kali. Nombor ke-3 ialah 7 425 220. Apakah nombor pertama?",
+      "en": "The pattern of a sequence is to subtract 125 000 repeatedly. The 3rd number is 7 425 220. What is the 1st number?"
     },
     {
       "q": "数列 1 000 000，1 250 000，1 500 000，… 里，第几个数目是 2 500 000？",
@@ -207,7 +373,28 @@
         "第 7 个",
         "第 10 个"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shù liè lǐ dì jǐ gè shù mù shì",
+      "ms": "Dalam rangkaian 1 000 000, 1 250 000, 1 500 000, …, nombor ke berapakah 2 500 000?",
+      "en": "In the sequence 1 000 000, 1 250 000, 1 500 000, …, which term is 2 500 000?",
+      "optionsPy": [
+        "dì gè",
+        "dì gè",
+        "dì gè",
+        "dì gè"
+      ],
+      "optionsMs": [
+        "nombor ke-6",
+        "nombor ke-8",
+        "nombor ke-7",
+        "nombor ke-10"
+      ],
+      "optionsEn": [
+        "the 6th number",
+        "the 8th number",
+        "the 7th number",
+        "the 10th number"
+      ]
     }
   ]
 }

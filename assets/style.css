@@ -286,6 +286,8 @@ footer b { font-family: 'Fredoka', sans-serif; color: var(--orange); font-weight
 .quiz-top .progress-label { text-align: left; font-weight: 800; color: var(--ink); font-size: 1.05rem; margin: 0 0 8px; }
 .quiz-top .progress { max-width: none; margin: 0 0 6px; }
 .save-label { font-size: .85rem; color: var(--muted); font-weight: 700; }
+.masa { margin-top: 8px; display: inline-block; padding: 6px 14px; border-radius: 999px; background: #fff; border: 2px solid var(--teal); font-weight: 800; }
+.masa.habis { border-color: #c62828; color: #c62828; }
 .list-btn { width: 100%; margin: 4px 0; }
 .q-grid {
   display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 8px;

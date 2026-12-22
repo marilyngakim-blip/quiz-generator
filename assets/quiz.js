@@ -240,8 +240,34 @@
     }
 
     let cloudPending = null; // draf yang menunggu untuk dihantar ke Google Sheet
+    /* ---------- Pemasa simulasi (pilihan) ----------
+       "minit" dalam fail kuiz, cth 60. Bermula apabila soalan pertama dijawab, disimpan dalam
+       peranti supaya tidak hilang jika laman ditutup. Masa tamat hanya memberi amaran. */
+    const masaKey = 'masa.' + quiz.id;
+    let masaSelesai = false; // sudah dihantar
+    const masa = quiz.minit ? el('div', { class: 'masa', role: 'timer' }) : null;
+    if (masa) {
+      form.querySelector('.quiz-top').append(masa);
+      const id = setInterval(() => (masa.isConnected ? tikMasa() : clearInterval(id)), 1000);
+    }
+    function tikMasa() {
+      const tamat = +store.get(masaKey) || 0;
+      const baki = tamat ? Math.ceil((tamat - Date.now()) / 1000) : quiz.minit * 60;
+      masa.textContent = !tamat ? '⏱️ ' + quiz.minit + ' minit · bermula apabila soalan pertama dijawab'
+        : baki > 0 ? '⏱️ ' + Math.floor(baki / 60) + ':' + String(baki % 60).padStart(2, '0')
+        : '⏰ Masa tamat! Hantar jawapan sekarang.';
+      masa.classList.toggle('habis', !!tamat && baki <= 300);
+    }
+    function urusMasa(done) {
+      if (!masa || masaSelesai) return;
+      if (!done) store.del(masaKey);
+      else if (!store.get(masaKey)) store.set(masaKey, String(Date.now() + quiz.minit * 60000));
+      tikMasa();
+    }
+
     function updateProgress() {
       const done = form.querySelectorAll('input[type=radio]:checked').length;
+      urusMasa(done);
       bar.style.width = (done / N * 100) + '%';
       barLabel.textContent = 'Soalan ' + (cur + 1) + ' / ' + N + ' · ' + done + ' dijawab';
       saveLabel.textContent = !done ? 'Belum menjawab'
@@ -446,6 +472,8 @@
           ? gradeLocally(quiz, answers)
           // Lajur "Kelas" di Google Sheet diisi dengan tahap kuiz (contoh Tingkatan 2).
           : await gradeOnServer(quiz, answers, nama.value.trim(), levelOf(quiz.title) || '-');
+        masaSelesai = true;
+        store.del(masaKey);
         store.del(keyFor(draftName)); // sudah dihantar: draf tidak diperlukan lagi
         // Sheet memadam draf semasa menyemak; padam sekali lagi sekiranya simpanan lewat tiba selepas itu.
         if (cloud && draftName) postJSON({ action: 'clearDraft', quizId: quiz.id, nama: draftName }).catch(() => {});

@@ -37,7 +37,7 @@
       { bintang: 30,  emoji: '🍝', nama: 'Pilih menu makan malam' },
       { bintang: 80,  emoji: '🎬', nama: 'Pilih filem malam keluarga' },
       { bintang: 150, emoji: '🍽️', nama: 'Pilih tempat makan hujung minggu' },
-      { bintang: 250, emoji: '🎁', nama: 'Hadiah kecil pilihan sendiri (hingga RM5)' },
+      { bintang: 250, emoji: '🎁', nama: 'Hadiah kecil pilihan sendiri (hingga RM10)' },
       { bintang: 400, emoji: '🏆', nama: 'Hadiah besar pilihan sendiri (hingga RM20)' }
     ],
 

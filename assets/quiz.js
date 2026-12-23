@@ -122,7 +122,8 @@
       if (p) ['pt-no-py', 'pt-no-ms'].forEach(k => { if (ingat('petikan.' + k)) document.body.classList.add(k); });
       render(quiz);
     })
-    .catch(() => showError('Kuiz tidak dijumpai.'));
+    .catch(() => showError(navigator.onLine ? 'Kuiz tidak dijumpai.'
+      : 'Tiada internet. Kuiz ini perlu dibuka sekali semasa ada internet dahulu.'));
 
   function render(quiz) {
     const sub = subjectOf(quiz.title);
@@ -487,7 +488,9 @@
         }
         showResult(quiz, form, result, nama);
       } catch (e) {
-        msg.textContent = e.message || 'Jawapan tidak dapat dihantar. Cuba lagi.';
+        msg.textContent = !navigator.onLine || e instanceof TypeError
+          ? 'Tiada internet. Jawapan kamu masih disimpan. Sambung internet, kemudian tekan Hantar sekali lagi.'
+          : e.message || 'Jawapan tidak dapat dihantar. Cuba lagi.';
         setBusy(false);
       }
     });

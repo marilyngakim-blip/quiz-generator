@@ -206,6 +206,7 @@ Di tab **Markah**, lajur *Kelas* kini mengandungi tahap kuiz.
 | `quiz.html`, `assets/quiz.js` | Laman menjawab kuiz (markah, bintang, konfeti) |
 | `assets/style.css`, `assets/common.js` | Reka bentuk dan fungsi dikongsi |
 | `site.js` | Tetapan muka depan (tahap, anak, subjek, pautan aplikasi) |
+| `manifest.webmanifest`, `sw.js`, `assets/pasang.js` | App "Jom Kuiz!": nama dan ikon, simpanan luar talian, butang Pasang app |
 | `aplikasi/tingxie-tahun5.html`, `aplikasi/tingxie-tahun2.html` | Kad imbas 听写 Bahasa Cina Tahun 5 dan Tahun 2 |
 | `aplikasi/tingxie-tahun5-data.js`, `aplikasi/tingxie-tahun2-data.js` | Senarai perkataan kad imbas – edit di sini (satu perkataan satu baris) |
 | `quizzes/*.json` | Soalan setiap kuiz (tanpa jawapan) – dijana oleh Sheet |

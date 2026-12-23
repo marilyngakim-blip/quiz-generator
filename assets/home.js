@@ -167,7 +167,7 @@
     shown.forEach(q => {
       const sub = itemSubject(q);
       const lv = itemLevel(q) || '';
-      const f = q.url ? { nama: q.folder || 'Kad Imbas', susun: [0, '', 0] } : folderOf(q.title, q.id);
+      const f = q.url ? folderPautan(q.folder) : folderOf(q.title, q.id);
       const key = sub.nama + '|' + lv + '|' + f.nama;
       if (!groups.has(key)) groups.set(key, { sub, lv, f, items: [] });
       groups.get(key).items.push(q);
@@ -187,15 +187,31 @@
       const label = [!subject ? g.sub.emoji + ' ' + g.sub.nama : null, !level && g.lv ? g.lv : null, g.f.nama]
         .filter(Boolean).join(' · ');
       const sum = el('summary');
-      sum.append(el('span', 'f-ico', '📁'), el('span', 'f-name', label),
-        el('span', 'f-count', g.items.length + (g.items[0].folder ? ' nota' : ' kuiz') + (me && done ? ' · ✅ ' + done : '')));
+      const name = el('span', 'f-name', label);
+      const unit = (g.items.find(q => q.unit) || {}).unit;
+      if (unit) name.append(el('small', null, unit));
+      const nota = g.items.filter(q => q.url && q.hari).length;
+      sum.append(el('span', 'f-ico', '📁'), name,
+        el('span', 'f-count', (nota ? nota + ' nota · ' + (g.items.length - nota) + ' kuiz' : g.items.length + (g.items[0].folder ? ' nota' : ' kuiz')) + (me && done ? ' · ✅ ' + done : '')));
       det.append(sum);
       const inner = el('div', 'grid folder-items');
-      g.items.sort(natural).forEach((q, i) => inner.append(card(q, me, i)));
+      let hari = 0;
+      g.items.sort((a, b) => hariOf(a) - hariOf(b) || !a.url - !b.url || natural(a, b)).forEach((q, i) => {
+        if (hariOf(q) !== hari) { hari = hariOf(q); inner.append(el('div', 'f-hari', '📅 Hari ' + hari)); }
+        inner.append(card(q, me, i));
+      });
       det.append(inner);
       box.append(det);
     });
   }
+
+  // Folder nota: "Unit 1" bercampur dengan kuiz Unit 1; nama lain (Nota, Kad Imbas) di atas senarai.
+  function folderPautan(n) {
+    const m = /^(Unit|Bab)\s+(\d+)$/.exec(n || '');
+    return m ? { nama: n, susun: [1, m[1], +m[2]] } : { nama: n || 'Kad Imbas', susun: [0, '', 0] };
+  }
+  // Unit yang dibahagi ikut hari: nota (q.hari) dan kuiz "(Unit 01 Hari 2)". 0 = tiada hari.
+  const hariOf = q => q.hari || +((/\bHari (\d)\)\s*$/.exec(q.title) || [])[1] || 0);
 
   function card(q, me, i) {
     const sub = itemSubject(q);
@@ -344,8 +360,13 @@
   $('search').addEventListener('keydown', e => { if (e.key === 'Enter') { clearTimeout(searchTimer); runSearch(); e.target.blur(); } });
   $('searchClear').addEventListener('click', () => { $('search').value = ''; searchAllLevels = false; runSearch(); $('search').focus(); });
 
+  // p.hari = [topik Hari 1, Hari 2, …]: satu kad nota bagi setiap hari, dalam folder unit bersama kuiznya.
   function links() {
-    return (SITE.PAUTAN || []).map((p, i) => ({ id: 'pautan-' + i, title: p.tajuk, url: p.url, subjek: p.subjek, tahap: p.tahap, ket: p.ket, folder: p.folder, emoji: p.emoji }));
+    return (SITE.PAUTAN || []).flatMap((p, i) => {
+      const q = { id: 'pautan-' + i, title: p.tajuk, url: p.url, subjek: p.subjek, tahap: p.tahap, ket: p.ket, folder: p.folder, emoji: p.emoji };
+      return !p.hari ? [q] : p.hari.map((t, h) => ({ ...q, id: q.id + '-' + (h + 1), title: 'Nota Hari ' + (h + 1), url: p.url + '&hari=' + (h + 1), ket: t, hari: h + 1,
+        unit: p.tajuk.replace(/^Nota (Unit|Bab) \d+:\s*/, '') }));
+    });
   }
 
   $('showAll').addEventListener('click', () => { subject = null; renderSubjects(); renderList(); });

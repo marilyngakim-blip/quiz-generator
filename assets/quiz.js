@@ -1,5 +1,5 @@
 (function () {
-  const { decorateHero, subjectOf, levelOf, store, currentKid, bestKey, getHistory, addLocalHistory, pctOf, fmtDate } = window.KUIZ;
+  const { decorateHero, subjectOf, levelOf, store, currentKid, bestKey, getHistory, addLocalHistory, pctOf, fmtDate, notaHari } = window.KUIZ;
   const app = document.getElementById('app');
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
   const quizId = new URLSearchParams(location.search).get('id');
@@ -71,6 +71,9 @@
   // Butang cetak: kertas soalan untuk murid yang menjawab secara offline.
   const printLink = document.getElementById('printLink');
   if (printLink) { printLink.href = 'print.html?id=' + encodeURIComponent(quizId); printLink.classList.remove('hidden'); }
+  // Nota hari yang sama (kuiz Bahasa Cina ikut hari).
+  const nh = notaHari(quizId);
+  if (nh && printLink) printLink.before(el('a', { class: 'back', href: nh.url, text: '📖 Nota Hari ' + nh.hari }));
   // Permainan Cari Kata daripada perkataan kuiz ini.
   const wordLink = document.getElementById('wordLink');
   if (wordLink) { wordLink.href = 'carikata.html?quiz=' + encodeURIComponent(quizId); wordLink.classList.remove('hidden'); }

@@ -238,6 +238,13 @@ Di muka depan, kuiz dikumpul dalam folder yang boleh dibuka/tutup, dijana automa
 `(Pemahaman …)` → **Pemahaman**; Kangaroo: `2021 Set 2` → **Kertas 2021**, serta **Diagnostik**, **Topikal**,
 **Berperingkat**, **Simulasi**. Tajuk lain masuk **Lain-lain**, kecuali ditetapkan dalam `FOLDER` di `site.js` (id kuiz → folder). Kuiz dalam folder disusun ikut nombor.
 
+### Bahasa Cina Tahun 3 dan Tahun 6: 1 unit = 3 hari
+
+- Setiap unit ada 3 kuiz: `bahasa-cina-tahun-3-unit-01-hari-1`, `…-hari-2`, `…-hari-3`. Tahun 3: 10 soalan setiap kuiz. Tahun 6: 20 soalan.
+- Nota juga 3 bahagian. Dalam `nota/bahasa-cina-tahun-3.json` dan `-6.json`, medan `"hari"` setiap unit menetapkan bahagian (`s`), kata kunci (`k`) dan "Cuba jawab" (`u`) bagi setiap hari. Pautan: `nota.html?id=bahasa-cina-tahun-3&bab=1&hari=2` (`hari=semua` untuk semua).
+- Di `site.js`, `hari: [topik 1, topik 2, topik 3]` meletakkan kad nota dalam folder unit yang sama dengan kuiznya.
+- Kuiz lama satu unit (`…-unit-01.json`, 20 soalan) tidak lagi disenaraikan, tetapi failnya masih ada.
+
 ## Carian soalan
 
 Kotak **🔍 Cari soalan** di muka depan mencari dalam teks soalan dan pilihan jawapan (semua perkataan mesti ada,

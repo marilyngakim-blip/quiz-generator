@@ -1,6 +1,6 @@
 // Laman nota: nota.html?id=sains-tahun-3&bab=1 → data nota/<id>.json
 (function () {
-  const { decorateHero, store } = window.KUIZ;
+  const { decorateHero, store, currentKid, bestKey } = window.KUIZ;
   const q = new URLSearchParams(location.search);
   const id = (q.get('id') || 'sains-tahun-3').replace(/[^a-z0-9.-]/g, '');
   const app = document.getElementById('app');
@@ -248,11 +248,16 @@
     const b = data.bab.find(x => x.n === +q.get('bab')) || data.bab[0];
     const en = data.bahasa === 'en';
     BM = data.bahasa === 'ms';
-    const url = n => 'nota.html?id=' + id + '&bab=' + n;
-    document.title = 'Nota ' + data.tajuk + ' – ' + label(b) + ' ' + teks(b);
+    const url = (n, h) => 'nota.html?id=' + id + '&bab=' + n + (h ? '&hari=' + h : '');
+    // Nota ikut hari: b.hari = [{ s: [seksyen], k: [kata kunci], u: [cuba jawab] }, …]. ?hari=1|2|3|semua (0 = semua).
+    const H = b.hari || [];
+    const hari = !H.length || q.get('hari') === 'semua' ? 0 : Math.min(H.length, Math.max(1, parseInt(q.get('hari'), 10) || 1));
+    const hr = hari ? H[hari - 1] : null;
+    const ikut = (kunci, list) => hr ? hr[kunci].map(i => list[i]) : list;
+    document.title = 'Nota ' + data.tajuk + ' – ' + label(b) + (hari ? ' Hari ' + hari : '') + ' ' + teks(b);
     document.getElementById('title').textContent = teks(b);
     document.getElementById('subtitle').textContent = BM ? 'Nota ' + data.tajuk + ' · ' + label(b) + ' · buku teks m.s. ' + b.hal
-      : 'Nota ' + data.tajuk + ' · ' + label(b) + ': ' + b.ms + ' (buku teks m.s. ' + b.hal + ')';
+      : 'Nota ' + data.tajuk + ' · ' + label(b) + (hari ? ' Hari ' + hari : '') + ': ' + b.ms + ' (buku teks m.s. ' + b.hal + ')';
 
     app.classList.toggle('n-en', en);
     app.classList.toggle('n-bm', BM);
@@ -267,20 +272,42 @@
       babs.append(a);
     });
     app.append(babs);
+    if (H.length) {
+      const nav = el('nav', 'n-hari'), anak = currentKid();
+      nav.setAttribute('aria-label', 'Pilih hari');
+      [...H, null].forEach((d, i) => {
+        const h = d ? i + 1 : 0, siap = d && anak && store.get(bestKey(b.kuiz[i].id, anak.nama)) != null; // kuiz hari itu sudah dijawab
+        const a = el('a', h === hari ? 'active' : '', d ? 'Hari ' + h : 'Semua', siap ? ' ✅' : null);
+        a.href = url(b.n, h || 'semua');
+        if (h === hari) a.setAttribute('aria-current', 'page');
+        nav.append(a);
+      });
+      app.append(nav);
+    }
     if (!BM) app.append(el('div', 'n-tools', en ? toggle('English', 'no-en', 'nota.en') : toggle('Pinyin', 'no-py', 'nota.py'), toggle('BM', 'no-ms', 'nota.ms')));
-    app.append(el('section', 'n-card n-inti', el('div', 'n-hero', ...b.h.map(pic)), line(b.inti)));
+    if (hari < 2) app.append(el('section', 'n-card n-inti', el('div', 'n-hero', ...b.h.map(pic)), line(b.inti)));
+    else app.append(el('section', 'n-card n-kini', el('h2', 'n-h', pic('spiral-calendar'), 'Hari ini kita belajar'),
+      ...hr.s.map(i => { const a = el('a', null, el('span', 'n-no', String(i + 1)), pair(b.s[i])); a.href = '#s' + i; a.style.setProperty('--c', b.s[i].c); return a; })));
 
     if (b.peta) {
       const f = el('div', 'n-fig');
       f.innerHTML = b.peta;
-      const pc = el('section', 'n-card n-peta', el('h2', 'n-h', pic('world-map'), 'Peta minda ', BM ? null : en ? el('span', 'en', 'Mind map') : zh({ zh: '思维导图', py: 'sī wéi dǎo tú' })), f,
-        el('p', 'muted', 'Tekan satu kotak untuk pergi ke bahagian itu.'));
+      // Kotak bahagian hari lain dipudarkan dan membuka nota hari itu.
+      if (hr) f.querySelectorAll('a[href^="#s"]').forEach(a => {
+        const i = +a.getAttribute('href').slice(2), h = H.findIndex(x => x.s.includes(i)) + 1;
+        if (h !== hari) { a.setAttribute('href', url(b.n, h) + '#s' + i); a.classList.add('n-lain'); }
+      });
+      const tp = [pic('world-map'), 'Peta minda ', BM ? null : en ? el('span', 'en', 'Mind map') : zh({ zh: '思维导图', py: 'sī wéi dǎo tú' })];
+      const kaki = el('p', 'muted', hr ? 'Kotak yang terang ialah nota Hari ' + hari + '. Tekan kotak pudar untuk hari lain.' : 'Tekan satu kotak untuk pergi ke bahagian itu.');
+      const pc = hari > 1 ? el('section', 'n-card n-peta', el('details', null, el('summary', 'n-h', ...tp), f, kaki)) : el('section', 'n-card n-peta', el('h2', 'n-h', ...tp), f, kaki);
       pc.id = 'peta';
       app.append(pc);
     }
     if (b.masa) app.append(el('section', 'n-card n-masa', el('h2', 'n-h', pic('spiral-calendar'), b.masaT || 'Garis masa'), garis(b.masa)));
 
+    const bukaPeta = () => { const d = document.querySelector('#peta details'); if (d) d.open = true; };
     b.s.forEach((s, i) => {
+      if (hr && !hr.s.includes(i)) return;
       const c = el('section', 'n-card n-sec', el('header', 'n-head', el('span', 'n-no', String(i + 1)), heading(s)));
       c.style.setProperty('--c', s.c);
       c.id = 's' + i;
@@ -316,13 +343,14 @@
       if (b.peta) {
         const back = BM ? el('a', 'n-balik', '⬆️ Kembali ke peta minda') : el('a', 'n-balik', '⬆️ ', en ? el('span', 'en', 'Back to mind map') : zh({ zh: '回到思维导图', py: 'huí dào sī wéi dǎo tú' }), el('span', 'ms', 'Kembali ke peta minda'));
         back.href = '#peta';
+        back.addEventListener('click', bukaPeta);
         c.append(back);
       }
       app.append(c);
     });
 
     const grid = el('div', 'n-kata');
-    b.kata.forEach(k => {
+    ikut('k', b.kata).forEach(k => {
       const t = el(canSay ? 'button' : 'div', null, scene(k.g), utama(k), mat(el('div', 'ms'), BM ? k.m : k.ms));
       if (canSay) { t.type = 'button'; t.addEventListener('click', () => speak(BM ? { ms: k.ms + '. ' + k.m } : k, t)); }
       grid.append(t);
@@ -330,12 +358,13 @@
     app.append(el('section', 'n-card', el('h2', 'n-h', pic('old-key'), en ? 'Key words · Kata kunci' : 'Kata kunci'), grid));
 
     const uji = el('section', 'n-card', el('h2', 'n-h', pic('brain'), en ? 'Try this · Cuba jawab' : 'Cuba jawab'));
-    b.uji.forEach(u => uji.append(el('div', 'n-uji', line(u.q),
+    ikut('u', b.uji).forEach(u => uji.append(el('div', 'n-uji', line(u.q),
       el('details', null, el('summary', null, en ? 'Tap for the answer · Lihat jawapan' : 'Tekan untuk lihat jawapan'), line(u.a)))));
     app.append(uji);
 
     const atas = el('a', 'n-atas', '⬆️');
     atas.href = '#peta';
+    atas.addEventListener('click', bukaPeta);
     atas.setAttribute('aria-label', 'Kembali ke peta minda');
     atas.title = 'Kembali ke peta minda';
     document.body.append(atas);
@@ -343,16 +372,19 @@
     addEventListener('scroll', kira, { passive: true }); kira();
 
     const links = el('div', 'n-links');
-    b.kuiz.forEach(k => {
+    (hr ? [b.kuiz[hari - 1]] : b.kuiz).forEach(k => {
       const a = el('a', null, '✏️ Jom kuiz ' + (k.t || ((en ? 'Set ' : '') + k.split('-').pop())));
       a.href = 'quiz.html?id=' + encodeURIComponent(k.id || k);
       links.append(a);
     });
     const next = data.bab.find(x => x.n === b.n + 1);
-    if (next) { const a = el('a', 'alt', label(next) + ' ➜'); a.href = url(next.n); links.append(a); }
+    if (hr && hari < H.length) { const a = el('a', 'alt', 'Nota Hari ' + (hari + 1) + ' ➜'); a.href = url(b.n, hari + 1); links.append(a); }
+    else if (next) { const a = el('a', 'alt', label(next) + ' ➜'); a.href = url(next.n); links.append(a); }
     app.append(links);
     const act = babs.querySelector('.active');
     babs.scrollLeft = act.offsetLeft - babs.clientWidth / 2;
+    // Pautan terus ke satu bahagian (cth dari peta minda hari lain).
+    if (/^#s\d+$/.test(location.hash)) requestAnimationFrame(() => { const t = document.querySelector(location.hash); if (t) t.scrollIntoView(); });
   }
 
   decorateHero();
@@ -360,7 +392,7 @@
   const skrip = src => new Promise(ok => { const x = document.createElement('script'); x.src = src; x.onload = x.onerror = ok; document.head.append(x); });
   // Nota yang ada animasi: tambah id di sini selepas membuat nota/animasi/<id>.js.
   const ANIM = ['sains-tahun-3'].includes(id) ? skrip('assets/animasi.js?v=20261223d').then(() => skrip('nota/animasi/' + id + '.js?v=20261223d')) : null;
-  Promise.all([fetch('nota/' + id + '.json?v=20261223a').then(r => { if (!r.ok) throw 0; return r.json(); }), ANIM]).then(x => render(x[0])).catch(e => {
+  Promise.all([fetch('nota/' + id + '.json?v=20261223p').then(r => { if (!r.ok) throw 0; return r.json(); }), ANIM]).then(x => render(x[0])).catch(e => {
     if (e) console.error(e);
     document.getElementById('title').textContent = 'Nota tidak dijumpai';
     app.append(el('div', 'empty', 'Nota tidak dapat dimuatkan. Cuba muat semula.'));

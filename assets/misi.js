@@ -2,7 +2,7 @@
 // Misi kuiz siap secara automatik daripada tab Markah. Piano dan baca buku ditanda sendiri dan disimpan
 // dalam tab Draf (QuizId "papan-misi"), supaya sama di semua peranti.
 (function () {
-  const { SITE, LAIN, decorateHero, subjectOf, levelOf, folderOf, store, currentKid, api, getHistory, byQuiz, pctOf } = window.KUIZ;
+  const { SITE, LAIN, decorateHero, subjectOf, levelOf, folderOf, store, currentKid, api, getHistory, byQuiz, pctOf, notaHari } = window.KUIZ;
   const C = window.MISI;
   const $ = id => document.getElementById(id);
   const HARI = ['Ahad', 'Isnin', 'Selasa', 'Rabu', 'Khamis', 'Jumaat', 'Sabtu'];
@@ -216,9 +216,14 @@
         const k = el('div', 'tg-k');
         const c = cadang(t.nama, t.ulang);
         c.forEach(([q, ket2]) => {
-          const l = el('a', null, q.title);
+          const l = el('a', null, q.title), nh = notaHari(q.id);
           l.href = 'quiz.html?id=' + encodeURIComponent(q.id);
           l.append(el('small', null, ket2));
+          if (nh) {
+            const b = el('a', 'tg-nota', '📖 Baca Nota Hari ' + nh.hari + ' dahulu');
+            b.href = nh.url;
+            k.append(b);
+          }
           k.append(l);
         });
         if (!c.length) k.append(el('span', 'muted', 'Belum ada kuiz untuk subjek ini.'));

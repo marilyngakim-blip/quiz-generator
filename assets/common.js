@@ -88,6 +88,12 @@
     return { nama: 'Lain-lain', susun: [9, '', 0] };
   }
 
+  // Kuiz Bahasa Cina ikut hari: "bahasa-cina-tahun-3-unit-01-hari-2" → nota Unit 1 Hari 2. null jika bukan.
+  function notaHari(id) {
+    const m = /^(bahasa-cina-tahun-[36])-unit-(\d+)-hari-(\d)$/.exec(id || '');
+    return m ? { url: 'nota.html?id=' + m[1] + '&bab=' + +m[2] + '&hari=' + m[3], hari: +m[3] } : null;
+  }
+
   // Simpanan pelayar: hanya untuk kemudahan (anak dipilih, markah terbaik).
   const store = {
     get(k) { try { return localStorage.getItem('kuiz.' + k); } catch (e) { return null; } },
@@ -155,5 +161,5 @@
   }
 
   window.KUIZ = { SITE, LAIN, decorateHero, subjectOf, levelOf, store, currentKid, bestKey,
-    api, getHistory, addLocalHistory, byQuiz, pctOf, fmtDate, folderOf };
+    api, getHistory, addLocalHistory, byQuiz, pctOf, fmtDate, folderOf, notaHari };
 })();

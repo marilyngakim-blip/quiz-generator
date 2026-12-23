@@ -278,3 +278,19 @@ html { scroll-behavior: smooth; }
 @media (max-width: 480px) { .n-anim { margin-left: -8px; margin-right: -8px; } .n-anim > .n-kt { margin-left: 8px; } }
 @media (min-width: 700px) { .a-kotak { max-width: 640px; margin: 0 auto; } }
 @media print { .n-anim { display: none; } }
+
+/* ---------- Nota ikut hari (Bahasa Cina Tahun 3 dan 6) ---------- */
+.n-hari { display: flex; gap: 8px; margin: 0 0 8px; }
+.n-hari a { flex: 1; min-height: 50px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 4px 6px; border-radius: 16px; background: #fff; border: 2px solid var(--line); color: var(--ink); font: 600 1.05rem 'Fredoka', 'Nunito', sans-serif; text-decoration: none; }
+.n-hari a.active { background: var(--c); border-color: var(--c); color: #fff; }
+.n-kini > a { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 10px 0; border-top: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.n-kini .n-no { background: var(--c); color: #fff; }
+.n-peta summary { min-height: 44px; padding: 0 10px; flex-wrap: nowrap; cursor: pointer; list-style: none; color: var(--c); font: 600 1.25rem 'Fredoka', 'Nunito', sans-serif; }
+.n-peta summary::-webkit-details-marker { display: none; }
+.n-peta summary::after { content: '▸'; margin-left: auto; transition: transform .15s; }
+.n-peta details[open] > summary::after { transform: rotate(90deg); }
+.n-peta details[open] > summary { margin-bottom: 8px; }
+.n-peta details > p { padding: 0 10px; }
+.n-peta .n-lain { opacity: .38; }
+.n-peta .n-lain:hover, .n-peta .n-lain:focus-visible { opacity: .8; }
+@media print { .n-hari { display: none; } }

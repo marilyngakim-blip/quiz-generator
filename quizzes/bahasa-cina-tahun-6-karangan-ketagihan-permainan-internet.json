@@ -2,6 +2,7 @@
   "id": "bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet",
   "title": "Bahasa Cina Tahun 6 (Karangan Ketagihan Permainan Internet)",
   "createdAt": "2026-12-23T02:49:22.908Z",
+  "pinyin": true,
   "questions": [
     {
       "q": "根据下图，图中的孩童正在做什么？",
@@ -12,7 +13,28 @@
         "在图书馆里看书"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q1.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q1.png",
+      "py": "gēn jù xià tú tú zhōng de hái tóng zhèng zài zuò shén me",
+      "optionsPy": [
+        "zài cāo chǎng shàng tī zú qiú",
+        "dī tóu wán diàn zǐ chǎn pǐn",
+        "bāng mā ma dǎ sǎo kè tīng",
+        "zài tú shū guǎn lǐ kàn shū"
+      ],
+      "ms": "Berdasarkan gambar, apakah yang sedang dilakukan oleh kanak-kanak itu?",
+      "en": "Based on the picture, what are the children doing?",
+      "optionsMs": [
+        "Bermain bola sepak di padang",
+        "Menunduk bermain alat elektronik",
+        "Membantu ibu mengemas ruang tamu",
+        "Membaca buku di perpustakaan"
+      ],
+      "optionsEn": [
+        "Playing football on the field",
+        "Looking down at electronic devices",
+        "Helping mother clean the living room",
+        "Reading in the library"
+      ]
     },
     {
       "q": "图中一共有几个孩童？",
@@ -23,7 +45,28 @@
         "五个"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q1.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q1.png",
+      "py": "tú zhōng yí gòng yǒu jǐ gè hái tóng",
+      "optionsPy": [
+        "sì gè",
+        "liǎng gè",
+        "sān gè",
+        "wǔ gè"
+      ],
+      "ms": "Berapakah jumlah kanak-kanak dalam gambar?",
+      "en": "How many children are in the picture altogether?",
+      "optionsMs": [
+        "Empat orang",
+        "Dua orang",
+        "Tiga orang",
+        "Lima orang"
+      ],
+      "optionsEn": [
+        "Four",
+        "Two",
+        "Three",
+        "Five"
+      ]
     },
     {
       "q": "根据图意，这些孩童沉迷于什么？",
@@ -34,7 +77,28 @@
         "电视节目"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q1.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q1.png",
+      "py": "gēn jù tú yì zhè xiē hái tóng chén mí yú shén me",
+      "optionsPy": [
+        "hù wài yùn dòng",
+        "kè wài dú wù",
+        "wǎng luò yóu xì",
+        "diàn shì jié mù"
+      ],
+      "ms": "Berdasarkan gambar, kanak-kanak ini ketagih akan apa?",
+      "en": "Based on the picture, what are these children addicted to?",
+      "optionsMs": [
+        "Sukan luar",
+        "Buku bacaan tambahan",
+        "Permainan dalam talian",
+        "Rancangan televisyen"
+      ],
+      "optionsEn": [
+        "Outdoor sports",
+        "Extra reading books",
+        "Online games",
+        "Television programmes"
+      ]
     },
     {
       "q": "根据图中的提示，长时间玩网络游戏会使眼睛怎样？",
@@ -45,7 +109,28 @@
         "明亮"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q1.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q1.png",
+      "py": "gēn jù tú zhōng de tí shì cháng shí jiān wán wǎng luò yóu xì huì shǐ yǎn jing zěn yàng",
+      "optionsPy": [
+        "gān sè",
+        "fā suān",
+        "jiāng yìng",
+        "míng liàng"
+      ],
+      "ms": "Berdasarkan petunjuk dalam gambar, bagaimanakah keadaan mata jika lama bermain permainan dalam talian?",
+      "en": "According to the hints, what happens to the eyes after playing online games for a long time?",
+      "optionsMs": [
+        "Kering dan pedih",
+        "Lenguh",
+        "Kaku",
+        "Bersinar terang"
+      ],
+      "optionsEn": [
+        "Dry and sore",
+        "Aching",
+        "Stiff",
+        "Bright"
+      ]
     },
     {
       "q": "根据图中的提示，谁应该通力合作，把孩童导回正途？",
@@ -56,7 +141,28 @@
         "司机"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q1.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q1.png",
+      "py": "gēn jù tú zhōng de tí shì shuí yīng gāi tōng lì hé zuò bǎ hái tóng dǎo huí zhèng tú",
+      "optionsPy": [
+        "shī zhǎng",
+        "yóu chāi",
+        "diàn zhǔ",
+        "sī jī"
+      ],
+      "ms": "Berdasarkan petunjuk, siapakah yang patut bekerjasama membawa kanak-kanak kembali ke jalan yang betul?",
+      "en": "According to the hints, who should work together to guide the children back to the right path?",
+      "optionsMs": [
+        "Guru dan orang tua",
+        "Posmen",
+        "Pemilik kedai",
+        "Pemandu"
+      ],
+      "optionsEn": [
+        "Teachers and elders",
+        "Postmen",
+        "Shopkeepers",
+        "Drivers"
+      ]
     },
     {
       "q": "根据短文，心理学家把沉迷网络的情况叫作什么？",
@@ -67,7 +173,28 @@
         "网络学习新计划"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png",
+      "py": "gēn jù duǎn wén xīn lǐ xué jiā bǎ chén mí wǎng luò de qíng kuàng jiào zuò shén me",
+      "optionsPy": [
+        "wǎng luò ān quán xiǎo cháng shí",
+        "wǎng luò chéng yǐn zōng hé zhèng",
+        "wǎng luò jiāo yǒu jù lè bù",
+        "wǎng luò xué xí xīn jì huà"
+      ],
+      "ms": "Berdasarkan petikan, apakah nama yang diberi oleh ahli psikologi bagi keadaan ketagih internet?",
+      "en": "According to the passage, what do psychologists call addiction to the internet?",
+      "optionsMs": [
+        "Pengetahuan am keselamatan internet",
+        "Sindrom ketagihan internet",
+        "Kelab berkawan dalam talian",
+        "Rancangan baharu belajar dalam talian"
+      ],
+      "optionsEn": [
+        "Internet safety tips",
+        "Internet addiction syndrome",
+        "Online friendship club",
+        "New online learning plan"
+      ]
     },
     {
       "q": "“难以自拔”的意思是什么？",
@@ -78,7 +205,28 @@
         "不愿意跟别人一起玩"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png",
+      "py": "nán yǐ zì bá de yì si shì shén me",
+      "optionsPy": [
+        "hěn róng yì jiù bǎ shì qing zuò hǎo",
+        "zì jǐ dòng shǒu bǎ cǎo bá qǐ lái",
+        "hěn nán ràng zì jǐ bǎi tuō chū lái",
+        "bú yuàn yì gēn bié rén yì qǐ wán"
+      ],
+      "ms": "Apakah maksud “难以自拔”?",
+      "en": "What does “难以自拔” mean?",
+      "optionsMs": [
+        "Mudah menyiapkan sesuatu perkara",
+        "Mencabut rumput dengan tangan sendiri",
+        "Sukar melepaskan diri",
+        "Tidak mahu bermain bersama orang lain"
+      ],
+      "optionsEn": [
+        "Easily getting things done",
+        "Pulling up grass by oneself",
+        "Very hard to free oneself",
+        "Unwilling to play with others"
+      ]
     },
     {
       "q": "“精神倦怠”中，“倦怠”的近义词是什么？",
@@ -89,7 +237,28 @@
         "活泼"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png",
+      "py": "jīng shén juàn dài zhōng juàn dài de jìn yì cí shì shén me",
+      "optionsPy": [
+        "xīng fèn",
+        "qín láo",
+        "pí juàn",
+        "huó pō"
+      ],
+      "ms": "Apakah kata seerti bagi “倦怠” dalam “精神倦怠”?",
+      "en": "What is a synonym of “倦怠” in “精神倦怠”?",
+      "optionsMs": [
+        "Teruja",
+        "Rajin",
+        "Letih",
+        "Lincah"
+      ],
+      "optionsEn": [
+        "Excited",
+        "Hardworking",
+        "Tired",
+        "Lively"
+      ]
     },
     {
       "q": "“依赖”的反义词是什么？",
@@ -100,7 +269,28 @@
         "独立"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png",
+      "py": "yī lài de fǎn yì cí shì shén me",
+      "optionsPy": [
+        "yī kào",
+        "xǐ ài",
+        "xìn rèn",
+        "dú lì"
+      ],
+      "ms": "Apakah kata berlawan bagi “依赖”?",
+      "en": "What is the antonym of “依赖”?",
+      "optionsMs": [
+        "Bergantung",
+        "Suka",
+        "Percaya",
+        "Berdikari"
+      ],
+      "optionsEn": [
+        "Rely on",
+        "Like",
+        "Trust",
+        "Independent"
+      ]
     },
     {
       "q": "“通力合作”的意思是什么？",
@@ -111,7 +301,28 @@
         "把自己的工作交给别人做"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png",
+      "py": "tōng lì hé zuò de yì si shì shén me",
+      "optionsPy": [
+        "dà jiā hù xiāng bǐ sài zhēng qǔ dì yī",
+        "dà jiā yì qǐ chū lì hù xiāng pèi hé",
+        "yí gè rén dú zì wán chéng suǒ yǒu gōng zuò",
+        "bǎ zì jǐ de gōng zuò jiāo gěi bié rén zuò"
+      ],
+      "ms": "Apakah maksud “通力合作”?",
+      "en": "What does “通力合作” mean?",
+      "optionsMs": [
+        "Saling bertanding merebut tempat pertama",
+        "Semua berusaha bersama dan saling membantu",
+        "Seorang diri menyiapkan semua kerja",
+        "Menyerahkan kerja sendiri kepada orang lain"
+      ],
+      "optionsEn": [
+        "Competing with each other for first place",
+        "Everyone puts in effort and cooperates",
+        "One person does all the work alone",
+        "Handing one's own work to others"
+      ]
     },
     {
       "q": "根据拟定提纲，“玩游戏使手腕发酸”应该写在作文的哪一部分？",
@@ -122,7 +333,28 @@
         "题目"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q1.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q1.png",
+      "py": "gēn jù nǐ dìng tí gāng wán yóu xì shǐ shǒu wàn fā suān yīng gāi xiě zài zuò wén de nǎ yí bù fen",
+      "optionsPy": [
+        "jié wěi",
+        "kāi tóu",
+        "nèi róng",
+        "tí mù"
+      ],
+      "ms": "Berdasarkan rangka karangan, “bermain permainan menyebabkan pergelangan tangan lenguh” patut ditulis di bahagian mana?",
+      "en": "Based on the outline, in which part should “playing games makes the wrists ache” be written?",
+      "optionsMs": [
+        "Penutup",
+        "Permulaan",
+        "Isi",
+        "Tajuk"
+      ],
+      "optionsEn": [
+        "Conclusion",
+        "Introduction",
+        "Body",
+        "Title"
+      ]
     },
     {
       "q": "根据短文，孩童为什么容易沉迷网络游戏？",
@@ -133,7 +365,28 @@
         "心智不成熟，自制力较弱"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png",
+      "py": "gēn jù duǎn wén hái tóng wèi shén me róng yì chén mí wǎng luò yóu xì",
+      "optionsPy": [
+        "fù mǔ yāo qiú tā men tiān tiān shàng wǎng",
+        "xué xiào de gōng kè shí zài tài shǎo le",
+        "lǎo shī gǔ lì tā men duō wán yóu xì",
+        "xīn zhì bù chéng shú zì zhì lì jiào ruò"
+      ],
+      "ms": "Berdasarkan petikan, mengapakah kanak-kanak mudah ketagih permainan dalam talian?",
+      "en": "According to the passage, why do children easily become addicted to online games?",
+      "optionsMs": [
+        "Ibu bapa menyuruh mereka melayari internet setiap hari",
+        "Kerja sekolah terlalu sedikit",
+        "Guru menggalakkan mereka bermain lebih banyak",
+        "Pemikiran belum matang dan kawalan diri lemah"
+      ],
+      "optionsEn": [
+        "Parents ask them to go online every day",
+        "There is too little homework",
+        "Teachers encourage them to play more games",
+        "Immature minds and weak self-control"
+      ]
     },
     {
       "q": "选出适当的词语填空：弟弟连续打了三个小时的字，手腕开始____。",
@@ -143,7 +396,28 @@
         "沉迷",
         "普遍"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xuǎn chū shì dàng de cí yǔ tián kòng dì di lián xù dǎ le sān gè xiǎo shí de zì shǒu wàn kāi shǐ",
+      "optionsPy": [
+        "fā suān",
+        "gān sè",
+        "chén mí",
+        "pǔ biàn"
+      ],
+      "ms": "Pilih perkataan yang sesuai: Adik menaip selama tiga jam berturut-turut, pergelangan tangannya mula ____.",
+      "en": "Choose the suitable word: My younger brother typed for three hours non-stop, and his wrists began to ____.",
+      "optionsMs": [
+        "Lenguh",
+        "Kering",
+        "Ketagih",
+        "Meluas"
+      ],
+      "optionsEn": [
+        "Ache",
+        "Be dry",
+        "Be addicted",
+        "Be common"
+      ]
     },
     {
       "q": "选出适当的关联词填空：____孩童每天长时间玩网络游戏，视力____会变差。",
@@ -153,7 +427,28 @@
         "宁可……也不……",
         "如果……就……"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xuǎn chū shì dàng de guān lián cí tián kòng hái tóng měi tiān cháng shí jiān wán wǎng luò yóu xì shì lì huì biàn chà",
+      "optionsPy": [
+        "bú shì ér shì",
+        "suī rán dàn shì",
+        "nìng kě yě bù",
+        "rú guǒ jiù"
+      ],
+      "ms": "Pilih kata hubung yang sesuai: ____ kanak-kanak bermain permainan dalam talian lama setiap hari, penglihatan mereka ____ akan merosot.",
+      "en": "Choose the suitable conjunctions: ____ children play online games for long hours every day, their eyesight ____ will get worse.",
+      "optionsMs": [
+        "Bukan… sebaliknya…",
+        "Walaupun… tetapi…",
+        "Lebih rela… daripada…",
+        "Jika… maka…"
+      ],
+      "optionsEn": [
+        "Not… but…",
+        "Although… but…",
+        "Would rather… than…",
+        "If… then…"
+      ]
     },
     {
       "q": "下列哪一项不是短文提到的危害？",
@@ -164,7 +459,28 @@
         "听力慢慢下降"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png",
+      "py": "xià liè nǎ yí xiàng bú shì duǎn wén tí dào de wēi hài",
+      "optionsPy": [
+        "bú yuàn yì qù xué xí",
+        "shǒu zhǐ biàn de jiāng yìng",
+        "yǎn jing gǎn dào gān sè",
+        "tīng lì màn màn xià jiàng"
+      ],
+      "ms": "Yang manakah BUKAN keburukan yang disebut dalam petikan?",
+      "en": "Which of the following is NOT a harm mentioned in the passage?",
+      "optionsMs": [
+        "Tidak mahu belajar",
+        "Jari menjadi kaku",
+        "Mata terasa kering",
+        "Pendengaran semakin merosot"
+      ],
+      "optionsEn": [
+        "Unwilling to study",
+        "Fingers become stiff",
+        "Eyes feel dry",
+        "Hearing slowly gets worse"
+      ]
     },
     {
       "q": "根据短文，下列哪些叙述是正确的？ I. 孩童玩得越久，对网络的依赖就越强。 II. 长时间盯着屏幕会使眼睛干涩。 III. 沉迷网络游戏的问题已经解决了。 IV. 父母和师长应该通力合作。",
@@ -175,7 +491,28 @@
         "II、III 和 IV"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png",
+      "py": "gēn jù duǎn wén xià liè nǎ xiē xù shù shì zhèng què de hái tóng wán de yuè jiǔ duì wǎng luò de yī lài jiù yuè qiáng cháng shí jiān dīng zhe píng mù huì shǐ yǎn jing gān sè chén mí wǎng luò yóu xì de wèn tí yǐ jīng jiě jué le fù mǔ hé shī zhǎng yīng gāi tōng lì hé zuò",
+      "optionsPy": [
+        "hé",
+        "hé",
+        "hé",
+        "hé"
+      ],
+      "ms": "Berdasarkan petikan, pernyataan manakah yang betul? I. Semakin lama kanak-kanak bermain, semakin kuat pergantungan pada internet. II. Lama merenung skrin menyebabkan mata kering. III. Masalah ketagihan permainan dalam talian sudah selesai. IV. Ibu bapa dan guru patut bekerjasama.",
+      "en": "According to the passage, which statements are correct? I. The longer children play, the more they depend on the internet. II. Staring at a screen for long makes the eyes dry. III. The problem of online game addiction has been solved. IV. Parents and teachers should work together.",
+      "optionsMs": [
+        "I, II dan IV",
+        "I, II dan III",
+        "I, III dan IV",
+        "II, III dan IV"
+      ],
+      "optionsEn": [
+        "I, II and IV",
+        "I, II and III",
+        "I, III and IV",
+        "II, III and IV"
+      ]
     },
     {
       "q": "下列哪一个题目最适合这篇短文？",
@@ -186,7 +523,28 @@
         "电脑和手机的发明过程"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q6.png",
+      "py": "xià liè nǎ yí gè tí mù zuì shì hé zhè piān duǎn wén",
+      "optionsPy": [
+        "chén mí wǎng luò yóu xì de hài chù",
+        "wǒ zuì xǐ huan wán de wǎng luò yóu xì",
+        "zěn yàng zài wǎng luò yóu xì zhōng qǔ shèng",
+        "diàn nǎo hé shǒu jī de fā míng guò chéng"
+      ],
+      "ms": "Tajuk manakah paling sesuai untuk petikan ini?",
+      "en": "Which title best suits this passage?",
+      "optionsMs": [
+        "Keburukan ketagih permainan dalam talian",
+        "Permainan dalam talian kegemaran saya",
+        "Cara menang dalam permainan dalam talian",
+        "Proses penciptaan komputer dan telefon"
+      ],
+      "optionsEn": [
+        "The harms of online game addiction",
+        "My favourite online game",
+        "How to win in online games",
+        "How computers and phones were invented"
+      ]
     },
     {
       "q": "小明放学后天天玩网络游戏，功课都没做。他的父母怎样做最恰当？",
@@ -196,7 +554,28 @@
         "替他把功课做完，让他安心玩游戏",
         "和他约定上网时间，并陪他多做运动"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "xiǎo míng fàng xué hòu tiān tiān wán wǎng luò yóu xì gōng kè dōu méi zuò tā de fù mǔ zěn yàng zuò zuì qià dàng",
+      "optionsPy": [
+        "gěi tā mǎi xīn shǒu jī ràng tā kě yǐ wán de gèng jiǔ",
+        "zhuāng zuò méi kàn jiàn děng tā zhǎng dà hòu zì jǐ gǎi zhèng",
+        "tì tā bǎ gōng kè zuò wán ràng tā ān xīn wán yóu xì",
+        "hé tā yuē dìng shàng wǎng shí jiān bìng péi tā duō zuò yùn dòng"
+      ],
+      "ms": "Xiao Ming bermain permainan dalam talian setiap hari selepas sekolah dan tidak membuat kerja sekolah. Apakah tindakan paling sesuai oleh ibu bapanya?",
+      "en": "Xiao Ming plays online games every day after school and never does his homework. What is the best thing for his parents to do?",
+      "optionsMs": [
+        "Membeli telefon baharu supaya dia boleh bermain lebih lama",
+        "Buat tidak nampak dan tunggu dia berubah sendiri apabila dewasa",
+        "Menyiapkan kerja sekolahnya supaya dia tenang bermain",
+        "Menetapkan masa internet bersamanya dan menemaninya bersenam"
+      ],
+      "optionsEn": [
+        "Buy him a new phone so he can play longer",
+        "Pretend not to see and wait for him to change when he grows up",
+        "Finish his homework for him so he can play in peace",
+        "Agree on online hours with him and exercise with him more"
+      ]
     },
     {
       "q": "下列哪一句最适合用来作这篇作文的结尾？",
@@ -207,7 +586,28 @@
         "首先，长时间玩网络游戏会使我们的手指变僵硬。"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q1.png"
+      "image": "img/bahasa-cina-tahun-6-karangan-ketagihan-permainan-internet/S1_Q1.png",
+      "py": "xià liè nǎ yí jù zuì shì hé yòng lái zuò zhè piān zuò wén de jié wěi",
+      "optionsPy": [
+        "yǒu yì tiān wǒ hé gē ge dào shāng diàn qù mǎi le yì tái zhǎn xīn de diàn nǎo",
+        "ràng wǒ men xié shǒu hé zuò bāng zhù hái tóng yuǎn lí wǎng yǐn jiàn kāng chéng zhǎng",
+        "suí zhe kē jì jìn bù yuè lái yuè duō de hái tóng kāi shǐ jiē chù dào wǎng luò",
+        "shǒu xiān cháng shí jiān wán wǎng luò yóu xì huì shǐ wǒ men de shǒu zhǐ biàn jiāng yìng"
+      ],
+      "ms": "Ayat manakah paling sesuai sebagai penutup karangan ini?",
+      "en": "Which sentence is the best ending for this composition?",
+      "optionsMs": [
+        "Pada suatu hari, saya dan abang pergi ke kedai membeli sebuah komputer baharu.",
+        "Marilah kita bekerjasama membantu kanak-kanak menjauhi ketagihan internet dan membesar dengan sihat.",
+        "Seiring kemajuan teknologi, semakin ramai kanak-kanak mula mengenali internet.",
+        "Pertama, lama bermain permainan dalam talian menyebabkan jari kita kaku."
+      ],
+      "optionsEn": [
+        "One day, my brother and I went to the shop to buy a brand-new computer.",
+        "Let us join hands to help children stay away from internet addiction and grow up healthily.",
+        "As technology advances, more and more children come into contact with the internet.",
+        "Firstly, playing online games for long makes our fingers stiff."
+      ]
     },
     {
       "q": "“适度上网有益，沉迷上网有害。”下列哪一位同学的做法符合这句话？",
@@ -217,7 +617,28 @@
         "小强半夜躲在被窝里，偷偷地玩游戏。",
         "小丽为了玩网络游戏，常常不吃晚饭。"
       ],
-      "marks": 1
+      "marks": 1,
+      "py": "shì dù shàng wǎng yǒu yì chén mí shàng wǎng yǒu hài xià liè nǎ yí wèi tóng xué de zuò fǎ fú hé zhè jù huà",
+      "optionsPy": [
+        "xiǎo wěi shàng kè shí bù tīng jiǎng dī tóu yòng shǒu jī liáo tiān",
+        "xiǎo huá zuò wán gōng kè hòu shàng wǎng bàn xiǎo shí chá zhǎo zī liào",
+        "xiǎo qiáng bàn yè duǒ zài bèi wō lǐ tōu tōu de wán yóu xì",
+        "xiǎo lì wèi le wán wǎng luò yóu xì cháng cháng bù chī wǎn fàn"
+      ],
+      "ms": "“Melayari internet secara sederhana berfaedah, ketagih internet memudaratkan.” Perbuatan murid manakah menepati ayat ini?",
+      "en": "“Moderate internet use is beneficial; addiction is harmful.” Which pupil's behaviour matches this sentence?",
+      "optionsMs": [
+        "Xiao Wei tidak mendengar pengajaran dan bersembang dengan telefon.",
+        "Xiao Hua mencari maklumat di internet selama setengah jam selepas siap kerja sekolah.",
+        "Xiao Qiang bersembunyi dalam selimut pada tengah malam dan bermain secara senyap-senyap.",
+        "Xiao Li kerap tidak makan malam kerana bermain permainan dalam talian."
+      ],
+      "optionsEn": [
+        "Xiao Wei ignores the lesson and chats on his phone.",
+        "Xiao Hua goes online for half an hour to look up information after finishing homework.",
+        "Xiao Qiang hides under his blanket at midnight and secretly plays games.",
+        "Xiao Li often skips dinner to play online games."
+      ]
     }
   ]
 }

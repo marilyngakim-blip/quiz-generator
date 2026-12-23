@@ -1,0 +1,360 @@
+{
+  "id": "sains-tahun-3-kancil-alpha-topikal-4-asid-dan-alkali",
+  "title": "Sains Tahun 3 (Kancil Alpha Topikal 4 Asid dan Alkali)",
+  "createdAt": "2026-12-23T09:46:06.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "下列哪一种食物是酸性的？",
+      "options": [
+        "苦瓜",
+        "白糖",
+        "酸柑",
+        "盐",
+        "食用油"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng shí wù shì suān xìng de",
+      "optionsPy": [
+        "kǔ guā",
+        "bái táng",
+        "suān gān",
+        "yán",
+        "shí yòng yóu"
+      ],
+      "ms": "Antara makanan berikut, yang manakah berasid?",
+      "en": "Which of these foods is acidic?",
+      "optionsMs": [
+        "Peria",
+        "Gula putih",
+        "Limau nipis",
+        "Garam",
+        "Minyak masak"
+      ],
+      "optionsEn": [
+        "Bitter gourd",
+        "White sugar",
+        "Lime",
+        "Salt",
+        "Cooking oil"
+      ]
+    },
+    {
+      "q": "酸性物质通常有什么味道？",
+      "options": [
+        "咸味",
+        "没有味道",
+        "酸味",
+        "甜味",
+        "苦味"
+      ],
+      "marks": 1,
+      "py": "suān xìng wù zhì tōng cháng yǒu shén me wèi dào",
+      "optionsPy": [
+        "xián wèi",
+        "méi yǒu wèi dào",
+        "suān wèi",
+        "tián wèi",
+        "kǔ wèi"
+      ],
+      "ms": "Apakah rasa biasa bahan berasid?",
+      "en": "What do acidic foods usually taste like?",
+      "optionsMs": [
+        "Masin",
+        "Tiada rasa",
+        "Masam",
+        "Manis",
+        "Pahit"
+      ],
+      "optionsEn": [
+        "Salty",
+        "No taste",
+        "Sour",
+        "Sweet",
+        "Bitter"
+      ]
+    },
+    {
+      "q": "哪一种工具可以用来测试物质的酸碱性？",
+      "options": [
+        "放大镜",
+        "石蕊试纸",
+        "尺",
+        "温度计",
+        "磁铁"
+      ],
+      "marks": 1,
+      "py": "nǎ yì zhǒng gōng jù kě yǐ yòng lái cè shì wù zhì de suān jiǎn xìng",
+      "optionsPy": [
+        "fàng dà jìng",
+        "shí ruǐ shì zhǐ",
+        "chǐ",
+        "wēn dù jì",
+        "cí tiě"
+      ],
+      "ms": "Alat manakah yang digunakan untuk menguji sama ada bahan berasid atau beralkali?",
+      "en": "What is used to test whether a substance is acidic or alkaline?",
+      "optionsMs": [
+        "Kanta tangan",
+        "Kertas litmus",
+        "Pembaris",
+        "Termometer",
+        "Magnet"
+      ],
+      "optionsEn": [
+        "Magnifying glass",
+        "Litmus paper",
+        "Ruler",
+        "Thermometer",
+        "Magnet"
+      ]
+    },
+    {
+      "q": "肥皂水是碱性的。它会使红色石蕊试纸变成什么颜色？",
+      "options": [
+        "黑色",
+        "绿色",
+        "黄色",
+        "蓝色",
+        "仍然是红色"
+      ],
+      "marks": 1,
+      "py": "féi zào shuǐ shì jiǎn xìng de tā huì shǐ hóng sè shí ruǐ shì zhǐ biàn chéng shén me yán sè",
+      "optionsPy": [
+        "hēi sè",
+        "lǜ sè",
+        "huáng sè",
+        "lán sè",
+        "réng rán shì hóng sè"
+      ],
+      "ms": "Air sabun bersifat alkali. Apakah warna kertas litmus merah selepas terkena air sabun?",
+      "en": "Soapy water is alkaline. What colour does it turn red litmus paper?",
+      "optionsMs": [
+        "Hitam",
+        "Hijau",
+        "Kuning",
+        "Biru",
+        "Kekal merah"
+      ],
+      "optionsEn": [
+        "Black",
+        "Green",
+        "Yellow",
+        "Blue",
+        "It stays red"
+      ]
+    },
+    {
+      "q": "根据下表，哪一种物质是酸性的？",
+      "options": [
+        "P",
+        "P 和 Q",
+        "Q",
+        "R",
+        "Q 和 R"
+      ],
+      "marks": 1,
+      "py": "gēn jù xià biǎo nǎ yì zhǒng wù zhì shì suān xìng de",
+      "optionsPy": [
+        "",
+        "hé",
+        "",
+        "",
+        "hé"
+      ],
+      "ms": "Berdasarkan jadual di bawah, bahan manakah yang berasid?",
+      "en": "Based on the table below, which substance is acidic?",
+      "optionsMs": [
+        "P",
+        "P dan Q",
+        "Q",
+        "R",
+        "Q dan R"
+      ],
+      "optionsEn": [
+        "P",
+        "P and Q",
+        "Q",
+        "R",
+        "Q and R"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-topikal-4-asid-dan-alkali/litmus.png"
+    },
+    {
+      "q": "根据下表，哪一种物质是中性的？",
+      "options": [
+        "R",
+        "P 和 Q",
+        "P",
+        "P 和 R",
+        "Q"
+      ],
+      "marks": 1,
+      "py": "gēn jù xià biǎo nǎ yì zhǒng wù zhì shì zhōng xìng de",
+      "optionsPy": [
+        "",
+        "hé",
+        "",
+        "hé",
+        ""
+      ],
+      "ms": "Berdasarkan jadual di bawah, bahan manakah yang neutral?",
+      "en": "Based on the table below, which substance is neutral?",
+      "optionsMs": [
+        "R",
+        "P dan Q",
+        "P",
+        "P dan R",
+        "Q"
+      ],
+      "optionsEn": [
+        "R",
+        "P and Q",
+        "P",
+        "P and R",
+        "Q"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-topikal-4-asid-dan-alkali/litmus.png"
+    },
+    {
+      "q": "下列哪一组都是碱性物质？",
+      "options": [
+        "醋、酸奶、橙子",
+        "牙膏、醋、盐水",
+        "盐水、糖水、白开水",
+        "肥皂、牙膏、苏打粉",
+        "醋、酸柑、肥皂"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zǔ dōu shì jiǎn xìng wù zhì",
+      "optionsPy": [
+        "cù suān nǎi chéng zi",
+        "yá gāo cù yán shuǐ",
+        "yán shuǐ táng shuǐ bái kāi shuǐ",
+        "féi zào yá gāo sū dá fěn",
+        "cù suān gān féi zào"
+      ],
+      "ms": "Kumpulan manakah yang semuanya beralkali?",
+      "en": "In which group are all the substances alkaline?",
+      "optionsMs": [
+        "Cuka, yogurt, oren",
+        "Ubat gigi, cuka, air garam",
+        "Air garam, air gula, air kosong",
+        "Sabun, ubat gigi, serbuk soda bikarbonat",
+        "Cuka, limau nipis, sabun"
+      ],
+      "optionsEn": [
+        "Vinegar, yoghurt, orange",
+        "Toothpaste, vinegar, salt water",
+        "Salt water, sugar water, plain water",
+        "Soap, toothpaste, baking soda",
+        "Vinegar, lime, soap"
+      ]
+    },
+    {
+      "q": "口腔里的细菌会产生酸，使牙齿蛀坏。为什么刷牙时用牙膏？",
+      "options": [
+        "牙膏是甜的，能喂饱细菌",
+        "牙膏是碱性的，能减少酸",
+        "牙膏是中性的，不会改变酸",
+        "牙膏能让牙齿变大",
+        "牙膏是酸性的，能增加酸"
+      ],
+      "marks": 1,
+      "py": "kǒu qiāng lǐ de xì jūn huì chǎn shēng suān shǐ yá chǐ zhù huài wèi shén me shuā yá shí yòng yá gāo",
+      "optionsPy": [
+        "yá gāo shì tián de néng wèi bǎo xì jūn",
+        "yá gāo shì jiǎn xìng de néng jiǎn shǎo suān",
+        "yá gāo shì zhōng xìng de bú huì gǎi biàn suān",
+        "yá gāo néng ràng yá chǐ biàn dà",
+        "yá gāo shì suān xìng de néng zēng jiā suān"
+      ],
+      "ms": "Bakteria dalam mulut menghasilkan asid yang merosakkan gigi. Mengapakah kita menggunakan ubat gigi?",
+      "en": "Bacteria in the mouth make acid that damages teeth. Why do we use toothpaste?",
+      "optionsMs": [
+        "Ubat gigi manis dan memberi makan bakteria",
+        "Ubat gigi beralkali dan mengurangkan asid",
+        "Ubat gigi neutral dan tidak mengubah asid",
+        "Ubat gigi membesarkan gigi",
+        "Ubat gigi berasid dan menambahkan asid"
+      ],
+      "optionsEn": [
+        "Toothpaste is sweet and feeds the bacteria",
+        "Toothpaste is alkaline and reduces the acid",
+        "Toothpaste is neutral and does not change the acid",
+        "Toothpaste makes the teeth bigger",
+        "Toothpaste is acidic and adds more acid"
+      ]
+    },
+    {
+      "q": "一种清洁剂使红色石蕊试纸变蓝，蓝色石蕊试纸不变。下列哪一项是正确的？",
+      "options": [
+        "它又酸又碱",
+        "石蕊试纸坏了",
+        "它是中性的",
+        "它是酸性的",
+        "它是碱性的"
+      ],
+      "marks": 1,
+      "py": "yì zhǒng qīng jié jì shǐ hóng sè shí ruǐ shì zhǐ biàn lán lán sè shí ruǐ shì zhǐ bú biàn xià liè nǎ yí xiàng shì zhèng què de",
+      "optionsPy": [
+        "tā yòu suān yòu jiǎn",
+        "shí ruǐ shì zhǐ huài le",
+        "tā shì zhōng xìng de",
+        "tā shì suān xìng de",
+        "tā shì jiǎn xìng de"
+      ],
+      "ms": "Sejenis bahan pencuci menukarkan litmus merah kepada biru, tetapi litmus biru tidak berubah. Yang manakah betul?",
+      "en": "A cleaner turns red litmus blue but does not change blue litmus. Which is correct?",
+      "optionsMs": [
+        "Bahan itu berasid dan beralkali",
+        "Kertas litmus itu rosak",
+        "Bahan itu neutral",
+        "Bahan itu berasid",
+        "Bahan itu beralkali"
+      ],
+      "optionsEn": [
+        "It is both acidic and alkaline",
+        "The litmus paper is spoilt",
+        "It is neutral",
+        "It is acidic",
+        "It is alkaline"
+      ]
+    },
+    {
+      "q": "小强有三杯透明的液体，分别是醋、盐水和肥皂水。他只有蓝色石蕊试纸。他一定能认出哪一杯？",
+      "options": [
+        "一杯都不能",
+        "只有肥皂水",
+        "三杯都能",
+        "只有盐水",
+        "只有醋"
+      ],
+      "marks": 1,
+      "py": "xiǎo qiáng yǒu sān bēi tòu míng de yè tǐ fēn bié shì cù yán shuǐ hé féi zào shuǐ tā zhǐ yǒu lán sè shí ruǐ shì zhǐ tā yí dìng néng rèn chū nǎ yì bēi",
+      "optionsPy": [
+        "yì bēi dōu bù néng",
+        "zhǐ yǒu féi zào shuǐ",
+        "sān bēi dōu néng",
+        "zhǐ yǒu yán shuǐ",
+        "zhǐ yǒu cù"
+      ],
+      "ms": "Xiao Qiang ada tiga cawan cecair jernih: cuka, air garam dan air sabun. Dia hanya ada kertas litmus biru. Cecair manakah yang pasti dapat dikenal pasti?",
+      "en": "Xiao Qiang has three cups of clear liquid: vinegar, salt water and soapy water. He has only blue litmus paper. Which one can he identify for sure?",
+      "optionsMs": [
+        "Tiada satu pun",
+        "Air sabun sahaja",
+        "Ketiga-tiga cawan",
+        "Air garam sahaja",
+        "Cuka sahaja"
+      ],
+      "optionsEn": [
+        "None of them",
+        "Soapy water only",
+        "All three cups",
+        "Salt water only",
+        "Vinegar only"
+      ]
+    }
+  ]
+}

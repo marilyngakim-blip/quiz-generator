@@ -1,0 +1,360 @@
+{
+  "id": "sains-tahun-3-kancil-alpha-topikal-7-bumi-air-dan-sistem-suria",
+  "title": "Sains Tahun 3 (Kancil Alpha Topikal 7 Bumi, Air dan Sistem Suria)",
+  "createdAt": "2026-12-23T09:46:09.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "太阳系的中心是什么？",
+      "options": [
+        "木星",
+        "地球",
+        "火星",
+        "月球",
+        "太阳"
+      ],
+      "marks": 1,
+      "py": "tài yáng xì de zhōng xīn shì shén me",
+      "optionsPy": [
+        "mù xīng",
+        "dì qiú",
+        "huǒ xīng",
+        "yuè qiú",
+        "tài yáng"
+      ],
+      "ms": "Apakah yang berada di pusat Sistem Suria?",
+      "en": "What is at the centre of the Solar System?",
+      "optionsMs": [
+        "Musytari",
+        "Bumi",
+        "Marikh",
+        "Bulan",
+        "Matahari"
+      ],
+      "optionsEn": [
+        "Jupiter",
+        "The Earth",
+        "Mars",
+        "The Moon",
+        "The Sun"
+      ]
+    },
+    {
+      "q": "哪一颗行星最靠近太阳？",
+      "options": [
+        "海王星",
+        "金星",
+        "土星",
+        "水星",
+        "地球"
+      ],
+      "marks": 1,
+      "py": "nǎ yì kē xíng xīng zuì kào jìn tài yáng",
+      "optionsPy": [
+        "hǎi wáng xīng",
+        "jīn xīng",
+        "tǔ xīng",
+        "shuǐ xīng",
+        "dì qiú"
+      ],
+      "ms": "Planet manakah yang paling dekat dengan Matahari?",
+      "en": "Which planet is closest to the Sun?",
+      "optionsMs": [
+        "Neptun",
+        "Zuhrah",
+        "Zuhal",
+        "Utarid",
+        "Bumi"
+      ],
+      "optionsEn": [
+        "Neptune",
+        "Venus",
+        "Saturn",
+        "Mercury",
+        "Earth"
+      ]
+    },
+    {
+      "q": "下列哪一个是天然的水源？",
+      "options": [
+        "湖泊",
+        "游泳池",
+        "水瓶",
+        "水龙头",
+        "水桶"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí gè shì tiān rán de shuǐ yuán",
+      "optionsPy": [
+        "hú pō",
+        "yóu yǒng chí",
+        "shuǐ píng",
+        "shuǐ lóng tóu",
+        "shuǐ tǒng"
+      ],
+      "ms": "Antara berikut, yang manakah sumber air semula jadi?",
+      "en": "Which of these is a natural source of water?",
+      "optionsMs": [
+        "Tasik",
+        "Kolam renang",
+        "Botol air",
+        "Paip air",
+        "Baldi"
+      ],
+      "optionsEn": [
+        "Lake",
+        "Swimming pool",
+        "Water bottle",
+        "Tap",
+        "Bucket"
+      ]
+    },
+    {
+      "q": "哪一种土壤摸起来又黏又滑，适合做陶器？",
+      "options": [
+        "碎石",
+        "黏土",
+        "花园土",
+        "海沙",
+        "沙土"
+      ],
+      "marks": 1,
+      "py": "nǎ yì zhǒng tǔ rǎng mō qǐ lái yòu nián yòu huá shì hé zuò táo qì",
+      "optionsPy": [
+        "suì shí",
+        "nián tǔ",
+        "huā yuán tǔ",
+        "hǎi shā",
+        "shā tǔ"
+      ],
+      "ms": "Tanah manakah yang melekit dan sesuai untuk membuat tembikar?",
+      "en": "Which soil feels sticky and is suitable for making pottery?",
+      "optionsMs": [
+        "Batu kerikil",
+        "Tanah liat",
+        "Tanah kebun",
+        "Pasir pantai",
+        "Tanah pasir"
+      ],
+      "optionsEn": [
+        "Gravel",
+        "Clay soil",
+        "Garden soil",
+        "Beach sand",
+        "Sandy soil"
+      ]
+    },
+    {
+      "q": "根据下图，行星 X 是哪一颗？",
+      "options": [
+        "土星",
+        "木星",
+        "水星",
+        "火星",
+        "金星"
+      ],
+      "marks": 1,
+      "py": "gēn jù xià tú xíng xīng shì nǎ yì kē",
+      "optionsPy": [
+        "tǔ xīng",
+        "mù xīng",
+        "shuǐ xīng",
+        "huǒ xīng",
+        "jīn xīng"
+      ],
+      "ms": "Berdasarkan rajah di bawah, planet manakah X?",
+      "en": "Based on the diagram below, which planet is X?",
+      "optionsMs": [
+        "Zuhal",
+        "Musytari",
+        "Utarid",
+        "Marikh",
+        "Zuhrah"
+      ],
+      "optionsEn": [
+        "Saturn",
+        "Jupiter",
+        "Mercury",
+        "Mars",
+        "Venus"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-topikal-7-bumi-air-dan-sistem-suria/suria.png"
+    },
+    {
+      "q": "哪一颗行星绕太阳一圈需要的时间最长？",
+      "options": [
+        "水星",
+        "地球",
+        "木星",
+        "火星",
+        "海王星"
+      ],
+      "marks": 1,
+      "py": "nǎ yì kē xíng xīng rào tài yáng yì quān xū yào de shí jiān zuì cháng",
+      "optionsPy": [
+        "shuǐ xīng",
+        "dì qiú",
+        "mù xīng",
+        "huǒ xīng",
+        "hǎi wáng xīng"
+      ],
+      "ms": "Planet manakah yang mengambil masa paling lama untuk mengelilingi Matahari?",
+      "en": "Which planet takes the longest time to go around the Sun?",
+      "optionsMs": [
+        "Utarid",
+        "Bumi",
+        "Musytari",
+        "Marikh",
+        "Neptun"
+      ],
+      "optionsEn": [
+        "Mercury",
+        "Earth",
+        "Jupiter",
+        "Mars",
+        "Neptune"
+      ]
+    },
+    {
+      "q": "下列哪些做法可以节约用水？\nI. 刷牙时关上水龙头\nII. 用雨水浇花\nIII. 开着水龙头洗车\nIV. 修理漏水的水管",
+      "options": [
+        "I、II、III 和 IV",
+        "I、II 和 III",
+        "I、II 和 IV",
+        "I 和 III",
+        "I、III 和 IV"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ xiē zuò fǎ kě yǐ jié yuē yòng shuǐ shuā yá shí guān shàng shuǐ lóng tóu yòng yǔ shuǐ jiāo huā kāi zhe shuǐ lóng tóu xǐ chē xiū lǐ lòu shuǐ de shuǐ guǎn",
+      "optionsPy": [
+        "hé",
+        "hé",
+        "hé",
+        "hé",
+        "hé"
+      ],
+      "ms": "Antara berikut, amalan manakah yang menjimatkan air? I. Menutup paip semasa memberus gigi II. Menyiram pokok dengan air hujan III. Membiarkan paip terbuka semasa membasuh kereta IV. Membaiki paip bocor",
+      "en": "Which actions save water? I. Turning off the tap while brushing teeth II. Watering plants with rainwater III. Leaving the tap running while washing the car IV. Repairing leaking pipes",
+      "optionsMs": [
+        "I, II, III dan IV",
+        "I, II dan III",
+        "I, II dan IV",
+        "I dan III",
+        "I, III dan IV"
+      ],
+      "optionsEn": [
+        "I, II, III and IV",
+        "I, II and III",
+        "I, II and IV",
+        "I and III",
+        "I, III and IV"
+      ]
+    },
+    {
+      "q": "根据下图，把同样多的水倒进三种土壤。哪一种土壤让水流得最快？",
+      "options": [
+        "三种都一样",
+        "花园土",
+        "沙土",
+        "黏土",
+        "黏土和花园土"
+      ],
+      "marks": 1,
+      "py": "gēn jù xià tú bǎ tóng yàng duō de shuǐ dào jìn sān zhǒng tǔ rǎng nǎ yì zhǒng tǔ rǎng ràng shuǐ liú de zuì kuài",
+      "optionsPy": [
+        "sān zhǒng dōu yí yàng",
+        "huā yuán tǔ",
+        "shā tǔ",
+        "nián tǔ",
+        "nián tǔ hé huā yuán tǔ"
+      ],
+      "ms": "Rajah di bawah menunjukkan air yang sama banyak dituang ke dalam tiga jenis tanah. Tanah manakah yang membenarkan air mengalir paling cepat?",
+      "en": "The same amount of water is poured into three types of soil, as shown below. Which soil lets water through the fastest?",
+      "optionsMs": [
+        "Ketiga-tiganya sama",
+        "Tanah kebun",
+        "Tanah pasir",
+        "Tanah liat",
+        "Tanah liat dan tanah kebun"
+      ],
+      "optionsEn": [
+        "All three are the same",
+        "Garden soil",
+        "Sandy soil",
+        "Clay soil",
+        "Clay soil and garden soil"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-topikal-7-bumi-air-dan-sistem-suria/tanah.png"
+    },
+    {
+      "q": "为什么花园土最适合种菜？",
+      "options": [
+        "它有腐殖质，也能保留适量的水",
+        "它又硬又干，根长不进去",
+        "它让所有的水马上流走",
+        "它没有水，也没有空气",
+        "它只有大块的石头"
+      ],
+      "marks": 1,
+      "py": "wèi shén me huā yuán tǔ zuì shì hé zhòng cài",
+      "optionsPy": [
+        "tā yǒu fǔ zhí zhì yě néng bǎo liú shì liàng de shuǐ",
+        "tā yòu yìng yòu gān gēn zhǎng bú jìn qù",
+        "tā ràng suǒ yǒu de shuǐ mǎ shàng liú zǒu",
+        "tā méi yǒu shuǐ yě méi yǒu kōng qì",
+        "tā zhǐ yǒu dà kuài de shí tou"
+      ],
+      "ms": "Mengapakah tanah kebun paling sesuai untuk menanam sayur?",
+      "en": "Why is garden soil the best for growing vegetables?",
+      "optionsMs": [
+        "Ia ada humus dan menyimpan air yang secukupnya",
+        "Ia keras dan kering, akar tidak dapat masuk",
+        "Ia membuang semua air dengan serta-merta",
+        "Ia tiada air dan tiada udara",
+        "Ia hanya ada batu besar"
+      ],
+      "optionsEn": [
+        "It has humus and holds the right amount of water",
+        "It is hard and dry, so roots cannot grow in",
+        "It lets all the water drain away at once",
+        "It has no water and no air",
+        "It has only big stones"
+      ]
+    },
+    {
+      "q": "如果地球离太阳像海王星那么远，最可能发生什么事？",
+      "options": [
+        "地球会变成一颗恒星",
+        "地球会非常冷，水会结冰",
+        "地球会非常热，水会烧干",
+        "什么都不会改变",
+        "白天会变得更亮"
+      ],
+      "marks": 1,
+      "py": "rú guǒ dì qiú lí tài yáng xiàng hǎi wáng xīng nà me yuǎn zuì kě néng fā shēng shén me shì",
+      "optionsPy": [
+        "dì qiú huì biàn chéng yì kē héng xīng",
+        "dì qiú huì fēi cháng lěng shuǐ huì jié bīng",
+        "dì qiú huì fēi cháng rè shuǐ huì shāo gān",
+        "shén me dōu bú huì gǎi biàn",
+        "bái tiān huì biàn de gèng liàng"
+      ],
+      "ms": "Jika Bumi berada sejauh Neptun dari Matahari, apakah yang paling mungkin berlaku?",
+      "en": "If the Earth were as far from the Sun as Neptune, what would most likely happen?",
+      "optionsMs": [
+        "Bumi menjadi bintang",
+        "Bumi sangat sejuk dan air membeku",
+        "Bumi sangat panas dan air kering",
+        "Tiada apa-apa yang berubah",
+        "Waktu siang menjadi lebih terang"
+      ],
+      "optionsEn": [
+        "The Earth would become a star",
+        "The Earth would be very cold and water would freeze",
+        "The Earth would be very hot and water would dry up",
+        "Nothing would change",
+        "Daytime would be brighter"
+      ]
+    }
+  ]
+}

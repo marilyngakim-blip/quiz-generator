@@ -1,0 +1,360 @@
+{
+  "id": "sains-tahun-3-kancil-alpha-topikal-3-tumbuhan",
+  "title": "Sains Tahun 3 (Kancil Alpha Topikal 3 Tumbuhan)",
+  "createdAt": "2026-12-23T09:46:05.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "植物的哪一部分制造食物？",
+      "options": [
+        "花",
+        "种子",
+        "叶子",
+        "根",
+        "果皮"
+      ],
+      "marks": 1,
+      "py": "zhí wù de nǎ yí bù fèn zhì zào shí wù",
+      "optionsPy": [
+        "huā",
+        "zhǒng zi",
+        "yè zi",
+        "gēn",
+        "guǒ pí"
+      ],
+      "ms": "Bahagian tumbuhan manakah yang membuat makanan?",
+      "en": "Which part of a plant makes food?",
+      "optionsMs": [
+        "Bunga",
+        "Biji benih",
+        "Daun",
+        "Akar",
+        "Kulit buah"
+      ],
+      "optionsEn": [
+        "Flower",
+        "Seeds",
+        "Leaves",
+        "Roots",
+        "Fruit skin"
+      ]
+    },
+    {
+      "q": "哪一种植物用茎繁殖？",
+      "options": [
+        "木瓜",
+        "木薯",
+        "玉米",
+        "落地生根",
+        "西瓜"
+      ],
+      "marks": 1,
+      "py": "nǎ yì zhǒng zhí wù yòng jīng fán zhí",
+      "optionsPy": [
+        "mù guā",
+        "mù shǔ",
+        "yù mǐ",
+        "luò dì shēng gēn",
+        "xī guā"
+      ],
+      "ms": "Tumbuhan manakah yang membiak melalui keratan batang?",
+      "en": "Which plant reproduces by stem cutting?",
+      "optionsMs": [
+        "Betik",
+        "Ubi kayu",
+        "Jagung",
+        "Setawar",
+        "Tembikai"
+      ],
+      "optionsEn": [
+        "Papaya",
+        "Tapioca (cassava)",
+        "Maize",
+        "Bryophyllum",
+        "Watermelon"
+      ]
+    },
+    {
+      "q": "种子发芽时，通常哪一部分最先长出来？",
+      "options": [
+        "果实",
+        "花",
+        "树枝",
+        "叶子",
+        "幼根"
+      ],
+      "marks": 1,
+      "py": "zhǒng zi fā yá shí tōng cháng nǎ yí bù fèn zuì xiān zhǎng chū lái",
+      "optionsPy": [
+        "guǒ shí",
+        "huā",
+        "shù zhī",
+        "yè zi",
+        "yòu gēn"
+      ],
+      "ms": "Semasa biji benih bercambah, bahagian manakah yang biasanya keluar dahulu?",
+      "en": "When a seed germinates, which part usually comes out first?",
+      "optionsMs": [
+        "Buah",
+        "Bunga",
+        "Dahan",
+        "Daun",
+        "Akar kecil"
+      ],
+      "optionsEn": [
+        "Fruit",
+        "Flower",
+        "Branch",
+        "Leaves",
+        "Young root"
+      ]
+    },
+    {
+      "q": "花的主要功能是什么？",
+      "options": [
+        "帮助植物繁殖",
+        "吸收水分",
+        "储存水分",
+        "支撑植物",
+        "固定植物"
+      ],
+      "marks": 1,
+      "py": "huā de zhǔ yào gōng néng shì shén me",
+      "optionsPy": [
+        "bāng zhù zhí wù fán zhí",
+        "xī shōu shuǐ fèn",
+        "chǔ cún shuǐ fèn",
+        "zhī chēng zhí wù",
+        "gù dìng zhí wù"
+      ],
+      "ms": "Apakah fungsi utama bunga?",
+      "en": "What is the main function of a flower?",
+      "optionsMs": [
+        "Membantu tumbuhan membiak",
+        "Menyerap air",
+        "Menyimpan air",
+        "Menyokong tumbuhan",
+        "Mencengkam tumbuhan pada tanah"
+      ],
+      "optionsEn": [
+        "Helping the plant reproduce",
+        "Absorbing water",
+        "Storing water",
+        "Supporting the plant",
+        "Holding the plant in the soil"
+      ]
+    },
+    {
+      "q": "根据下图，哪一个部分把水从根运送到叶子？",
+      "options": [
+        "S",
+        "P 和 S",
+        "R",
+        "Q",
+        "P"
+      ],
+      "marks": 1,
+      "py": "gēn jù xià tú nǎ yí gè bù fèn bǎ shuǐ cóng gēn yùn sòng dào yè zi",
+      "optionsPy": [
+        "",
+        "hé",
+        "",
+        "",
+        ""
+      ],
+      "ms": "Berdasarkan rajah di bawah, bahagian manakah yang mengangkut air dari akar ke daun?",
+      "en": "Based on the diagram below, which part carries water from the roots to the leaves?",
+      "optionsMs": [
+        "S",
+        "P dan S",
+        "R",
+        "Q",
+        "P"
+      ],
+      "optionsEn": [
+        "S",
+        "P and S",
+        "R",
+        "Q",
+        "P"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-topikal-3-tumbuhan/pokok.png"
+    },
+    {
+      "q": "小华把种子放在干燥的棉花上，种子没有发芽。为什么？",
+      "options": [
+        "种子没有叶子",
+        "种子没有泥土",
+        "种子没有肥料",
+        "种子没有水",
+        "棉花太白了"
+      ],
+      "marks": 1,
+      "py": "xiǎo huá bǎ zhǒng zi fàng zài gān zào de mián huā shàng zhǒng zi méi yǒu fā yá wèi shén me",
+      "optionsPy": [
+        "zhǒng zi méi yǒu yè zi",
+        "zhǒng zi méi yǒu ní tǔ",
+        "zhǒng zi méi yǒu féi liào",
+        "zhǒng zi méi yǒu shuǐ",
+        "mián huā tài bái le"
+      ],
+      "ms": "Xiao Hua meletakkan biji benih di atas kapas yang kering dan biji benih itu tidak bercambah. Mengapa?",
+      "en": "Xiao Hua put seeds on dry cotton wool and they did not germinate. Why?",
+      "optionsMs": [
+        "Biji benih tiada daun",
+        "Biji benih tiada tanah",
+        "Biji benih tiada baja",
+        "Biji benih tiada air",
+        "Kapas terlalu putih"
+      ],
+      "optionsEn": [
+        "The seeds had no leaves",
+        "The seeds had no soil",
+        "The seeds had no fertiliser",
+        "The seeds had no water",
+        "The cotton wool was too white"
+      ]
+    },
+    {
+      "q": "蜜蜂飞到花上时，会帮助花做什么？",
+      "options": [
+        "把种子埋进土里",
+        "给花制造食物",
+        "把水送到叶子",
+        "把花粉传到柱头",
+        "让根长得更长"
+      ],
+      "marks": 1,
+      "py": "mì fēng fēi dào huā shàng shí huì bāng zhù huā zuò shén me",
+      "optionsPy": [
+        "bǎ zhǒng zi mái jìn tǔ lǐ",
+        "gěi huā zhì zào shí wù",
+        "bǎ shuǐ sòng dào yè zi",
+        "bǎ huā fěn chuán dào zhù tóu",
+        "ràng gēn zhǎng de gèng cháng"
+      ],
+      "ms": "Apabila lebah hinggap dari bunga ke bunga, apakah yang dibantunya?",
+      "en": "When bees fly from flower to flower, what do they help with?",
+      "optionsMs": [
+        "Menanam biji benih dalam tanah",
+        "Membuat makanan untuk bunga",
+        "Menghantar air ke daun",
+        "Memindahkan debunga ke stigma",
+        "Memanjangkan akar"
+      ],
+      "optionsEn": [
+        "Burying seeds in the soil",
+        "Making food for the flower",
+        "Sending water to the leaves",
+        "Moving pollen to the stigma",
+        "Making the roots longer"
+      ]
+    },
+    {
+      "q": "请排列植物生长的正确顺序。 I. 开花 II. 种子发芽 III. 结果 IV. 长出叶子",
+      "options": [
+        "IV → II → I → III",
+        "II → I → IV → III",
+        "I → II → III → IV",
+        "II → IV → III → I",
+        "II → IV → I → III"
+      ],
+      "marks": 1,
+      "py": "qǐng pái liè zhí wù shēng zhǎng de zhèng què shùn xù kāi huā zhǒng zi fā yá jiē guǒ zhǎng chū yè zi",
+      "optionsPy": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "ms": "Susun pertumbuhan tumbuhan mengikut urutan yang betul. I. Berbunga II. Biji benih bercambah III. Berbuah IV. Daun tumbuh",
+      "en": "Arrange the growth of a plant in the correct order. I. Flowers bloom II. Seed germinates III. Fruits form IV. Leaves grow",
+      "optionsMs": [
+        "IV → II → I → III",
+        "II → I → IV → III",
+        "I → II → III → IV",
+        "II → IV → III → I",
+        "II → IV → I → III"
+      ],
+      "optionsEn": [
+        "IV → II → I → III",
+        "II → I → IV → III",
+        "I → II → III → IV",
+        "II → IV → III → I",
+        "II → IV → I → III"
+      ]
+    },
+    {
+      "q": "小丽把一枝白花插在红色的水里。第二天，花瓣变红了。这个实验证明什么？",
+      "options": [
+        "花能制造红色",
+        "茎能运送水分",
+        "花不需要水",
+        "叶子能吸收颜色",
+        "根是红色的"
+      ],
+      "marks": 1,
+      "py": "xiǎo lì bǎ yì zhī bái huā chā zài hóng sè de shuǐ lǐ dì èr tiān huā bàn biàn hóng le zhè ge shí yàn zhèng míng shén me",
+      "optionsPy": [
+        "huā néng zhì zào hóng sè",
+        "jīng néng yùn sòng shuǐ fèn",
+        "huā bù xū yào shuǐ",
+        "yè zi néng xī shōu yán sè",
+        "gēn shì hóng sè de"
+      ],
+      "ms": "Xiao Li mencucuk setangkai bunga putih ke dalam air berwarna merah. Keesokan harinya, kelopak bunga menjadi merah. Apakah yang dibuktikan?",
+      "en": "Xiao Li put a white flower in red-coloured water. The next day its petals turned red. What does this show?",
+      "optionsMs": [
+        "Bunga boleh membuat warna merah",
+        "Batang boleh mengangkut air",
+        "Bunga tidak memerlukan air",
+        "Daun boleh menyerap warna",
+        "Akar berwarna merah"
+      ],
+      "optionsEn": [
+        "The flower can make red colour",
+        "The stem can carry water",
+        "The flower does not need water",
+        "The leaves can absorb colour",
+        "The roots are red"
+      ]
+    },
+    {
+      "q": "根据下表，哪一盆植物长得最健康？",
+      "options": [
+        "盆 C",
+        "盆 B",
+        "盆 A 和盆 D",
+        "盆 A",
+        "盆 D"
+      ],
+      "marks": 1,
+      "py": "gēn jù xià biǎo nǎ yì pén zhí wù zhǎng de zuì jiàn kāng",
+      "optionsPy": [
+        "pén",
+        "pén",
+        "pén hé pén",
+        "pén",
+        "pén"
+      ],
+      "ms": "Berdasarkan jadual di bawah, pokok dalam pasu manakah yang akan tumbuh paling sihat?",
+      "en": "Based on the table below, which pot will have the healthiest plant?",
+      "optionsMs": [
+        "Pasu C",
+        "Pasu B",
+        "Pasu A dan pasu D",
+        "Pasu A",
+        "Pasu D"
+      ],
+      "optionsEn": [
+        "Pot C",
+        "Pot B",
+        "Pot A and pot D",
+        "Pot A",
+        "Pot D"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-topikal-3-tumbuhan/pasu.png"
+    }
+  ]
+}

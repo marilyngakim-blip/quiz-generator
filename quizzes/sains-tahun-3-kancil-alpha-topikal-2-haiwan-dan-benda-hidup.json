@@ -1,0 +1,360 @@
+{
+  "id": "sains-tahun-3-kancil-alpha-topikal-2-haiwan-dan-benda-hidup",
+  "title": "Sains Tahun 3 (Kancil Alpha Topikal 2 Haiwan dan Benda Hidup)",
+  "createdAt": "2026-12-23T09:46:04.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "下列哪一个是生物？",
+      "options": [
+        "云",
+        "汽车",
+        "机器人",
+        "蘑菇",
+        "河流"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí gè shì shēng wù",
+      "optionsPy": [
+        "yún",
+        "qì chē",
+        "jī qì rén",
+        "mó gū",
+        "hé liú"
+      ],
+      "ms": "Antara berikut, yang manakah benda hidup?",
+      "en": "Which of the following is a living thing?",
+      "optionsMs": [
+        "Awan",
+        "Kereta",
+        "Robot",
+        "Cendawan",
+        "Sungai"
+      ],
+      "optionsEn": [
+        "Cloud",
+        "Car",
+        "Robot",
+        "Mushroom",
+        "River"
+      ]
+    },
+    {
+      "q": "下列哪一种动物只吃肉？",
+      "options": [
+        "鸡",
+        "山羊",
+        "兔子",
+        "老虎",
+        "大象"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng dòng wù zhǐ chī ròu",
+      "optionsPy": [
+        "jī",
+        "shān yáng",
+        "tù zi",
+        "lǎo hǔ",
+        "dà xiàng"
+      ],
+      "ms": "Antara haiwan berikut, yang manakah makan daging sahaja?",
+      "en": "Which animal eats only meat?",
+      "optionsMs": [
+        "Ayam",
+        "Kambing",
+        "Arnab",
+        "Harimau",
+        "Gajah"
+      ],
+      "optionsEn": [
+        "Chicken",
+        "Goat",
+        "Rabbit",
+        "Tiger",
+        "Elephant"
+      ]
+    },
+    {
+      "q": "下列哪一种动物是胎生的？",
+      "options": [
+        "企鹅",
+        "青蛙",
+        "鲸鱼",
+        "鳄鱼",
+        "乌龟"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yì zhǒng dòng wù shì tāi shēng de",
+      "optionsPy": [
+        "qǐ é",
+        "qīng wā",
+        "jīng yú",
+        "è yú",
+        "wū guī"
+      ],
+      "ms": "Antara haiwan berikut, yang manakah melahirkan anak?",
+      "en": "Which animal gives birth to its young?",
+      "optionsMs": [
+        "Penguin",
+        "Katak",
+        "Paus",
+        "Buaya",
+        "Kura-kura"
+      ],
+      "optionsEn": [
+        "Penguin",
+        "Frog",
+        "Whale",
+        "Crocodile",
+        "Tortoise"
+      ]
+    },
+    {
+      "q": "蛇的身体表面有什么？",
+      "options": [
+        "鳞片",
+        "羽毛",
+        "湿润的皮肤",
+        "毛",
+        "硬壳"
+      ],
+      "marks": 1,
+      "py": "shé de shēn tǐ biǎo miàn yǒu shén me",
+      "optionsPy": [
+        "lín piàn",
+        "yǔ máo",
+        "shī rùn de pí fū",
+        "máo",
+        "yìng ké"
+      ],
+      "ms": "Apakah yang menutupi badan ular?",
+      "en": "What covers the body of a snake?",
+      "optionsMs": [
+        "Sisik",
+        "Bulu pelepah",
+        "Kulit lembap",
+        "Bulu",
+        "Cangkerang"
+      ],
+      "optionsEn": [
+        "Scales",
+        "Feathers",
+        "Moist skin",
+        "Fur",
+        "Hard shell"
+      ]
+    },
+    {
+      "q": "下图显示蚊子的生命周期。X 是什么？",
+      "options": [
+        "茧",
+        "蛹",
+        "小鸡",
+        "毛毛虫",
+        "蝌蚪"
+      ],
+      "marks": 1,
+      "py": "xià tú xiǎn shì wén zi de shēng mìng zhōu qī shì shén me",
+      "optionsPy": [
+        "jiǎn",
+        "yǒng",
+        "xiǎo jī",
+        "máo máo chóng",
+        "kē dǒu"
+      ],
+      "ms": "Rajah di bawah menunjukkan kitar hidup nyamuk. Apakah X?",
+      "en": "The diagram below shows the life cycle of a mosquito. What is X?",
+      "optionsMs": [
+        "Kokun",
+        "Pupa",
+        "Anak ayam",
+        "Ulat beluncas",
+        "Berudu"
+      ],
+      "optionsEn": [
+        "Cocoon",
+        "Pupa",
+        "Chick",
+        "Caterpillar",
+        "Tadpole"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-topikal-2-haiwan-dan-benda-hidup/nyamuk.png"
+    },
+    {
+      "q": "哪一种动物的幼体和父母长得不一样？",
+      "options": [
+        "羊",
+        "马",
+        "猫",
+        "牛",
+        "蝴蝶"
+      ],
+      "marks": 1,
+      "py": "nǎ yì zhǒng dòng wù de yòu tǐ hé fù mǔ zhǎng de bù yí yàng",
+      "optionsPy": [
+        "yáng",
+        "mǎ",
+        "māo",
+        "niú",
+        "hú dié"
+      ],
+      "ms": "Haiwan manakah yang anaknya tidak menyerupai induknya?",
+      "en": "Which animal has young that do not look like their parents?",
+      "optionsMs": [
+        "Biri-biri",
+        "Kuda",
+        "Kucing",
+        "Lembu",
+        "Rama-rama"
+      ],
+      "optionsEn": [
+        "Sheep",
+        "Horse",
+        "Cat",
+        "Cow",
+        "Butterfly"
+      ]
+    },
+    {
+      "q": "根据下表，动物 P、Q、R 各属于哪一类？",
+      "options": [
+        "P 草食，Q 肉食，R 杂食",
+        "P 草食，Q 杂食，R 肉食",
+        "P 肉食，Q 草食，R 杂食",
+        "P 杂食，Q 肉食，R 草食",
+        "P 肉食，Q 杂食，R 草食"
+      ],
+      "marks": 1,
+      "py": "gēn jù xià biǎo dòng wù gè shǔ yú nǎ yí lèi",
+      "optionsPy": [
+        "cǎo shí ròu shí zá shí",
+        "cǎo shí zá shí ròu shí",
+        "ròu shí cǎo shí zá shí",
+        "zá shí ròu shí cǎo shí",
+        "ròu shí zá shí cǎo shí"
+      ],
+      "ms": "Berdasarkan jadual di bawah, haiwan P, Q dan R ialah jenis yang manakah?",
+      "en": "Based on the table below, what type is each of animals P, Q and R?",
+      "optionsMs": [
+        "P herbivor, Q karnivor, R omnivor",
+        "P herbivor, Q omnivor, R karnivor",
+        "P karnivor, Q herbivor, R omnivor",
+        "P omnivor, Q karnivor, R herbivor",
+        "P karnivor, Q omnivor, R herbivor"
+      ],
+      "optionsEn": [
+        "P herbivore, Q carnivore, R omnivore",
+        "P herbivore, Q omnivore, R carnivore",
+        "P carnivore, Q herbivore, R omnivore",
+        "P omnivore, Q carnivore, R herbivore",
+        "P carnivore, Q omnivore, R herbivore"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-topikal-2-haiwan-dan-benda-hidup/diet.png"
+    },
+    {
+      "q": "下列哪些是所有生物都会做的事？\nI. 呼吸\nII. 飞行\nIII. 成长\nIV. 繁殖",
+      "options": [
+        "I、II 和 III",
+        "II、III 和 IV",
+        "I、III 和 IV",
+        "I、II 和 IV",
+        "I、II、III 和 IV"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ xiē shì suǒ yǒu shēng wù dōu huì zuò de shì hū xī fēi xíng chéng zhǎng fán zhí",
+      "optionsPy": [
+        "hé",
+        "hé",
+        "hé",
+        "hé",
+        "hé"
+      ],
+      "ms": "Antara berikut, yang manakah dilakukan oleh semua kumpulan benda hidup? I. Bernafas II. Terbang III. Membesar IV. Membiak",
+      "en": "Which of these do all kinds of living things do? I. Breathe II. Fly III. Grow IV. Reproduce",
+      "optionsMs": [
+        "I, II dan III",
+        "II, III dan IV",
+        "I, III dan IV",
+        "I, II dan IV",
+        "I, II, III dan IV"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "II, III and IV",
+        "I, III and IV",
+        "I, II and IV",
+        "I, II, III and IV"
+      ]
+    },
+    {
+      "q": "狮子有又长又尖的犬齿。这些犬齿的功能是什么？",
+      "options": [
+        "咬开种子的壳",
+        "撕开肉",
+        "磨碎草",
+        "吸花蜜",
+        "切断树叶"
+      ],
+      "marks": 1,
+      "py": "shī zi yǒu yòu cháng yòu jiān de quǎn chǐ zhè xiē quǎn chǐ de gōng néng shì shén me",
+      "optionsPy": [
+        "yǎo kāi zhǒng zi de ké",
+        "sī kāi ròu",
+        "mó suì cǎo",
+        "xī huā mì",
+        "qiē duàn shù yè"
+      ],
+      "ms": "Singa mempunyai gigi taring yang panjang dan tajam. Apakah fungsi gigi taring itu?",
+      "en": "A lion has long, sharp canines. What are these canines for?",
+      "optionsMs": [
+        "Membuka kulit biji benih",
+        "Mengoyakkan daging",
+        "Mengisar rumput",
+        "Menghisap madu bunga",
+        "Memotong daun"
+      ],
+      "optionsEn": [
+        "Cracking seed shells",
+        "Tearing meat",
+        "Grinding grass",
+        "Sucking nectar",
+        "Cutting leaves"
+      ]
+    },
+    {
+      "q": "有一种动物用鳃呼吸，长大后却用肺呼吸。它最可能是什么？",
+      "options": [
+        "鸭子",
+        "金鱼",
+        "海豚",
+        "蝴蝶",
+        "青蛙"
+      ],
+      "marks": 1,
+      "py": "yǒu yì zhǒng dòng wù yòng sāi hū xī zhǎng dà hòu què yòng fèi hū xī tā zuì kě néng shì shén me",
+      "optionsPy": [
+        "yā zi",
+        "jīn yú",
+        "hǎi tún",
+        "hú dié",
+        "qīng wā"
+      ],
+      "ms": "Sejenis haiwan bernafas dengan insang semasa kecil, tetapi bernafas dengan paru-paru apabila dewasa. Haiwan itu paling mungkin apa?",
+      "en": "An animal breathes with gills when young but with lungs when it is an adult. What is it most likely to be?",
+      "optionsMs": [
+        "Itik",
+        "Ikan emas",
+        "Ikan lumba-lumba",
+        "Rama-rama",
+        "Katak"
+      ],
+      "optionsEn": [
+        "Duck",
+        "Goldfish",
+        "Dolphin",
+        "Butterfly",
+        "Frog"
+      ]
+    }
+  ]
+}

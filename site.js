@@ -30,7 +30,7 @@ window.SITE = {
     { nama: 'Geografi',       awalan: ['Geografi'],                  emoji: '🌏', warna: '#3fae5a', tahap: ['Tingkatan 2'] },
     { nama: 'RBT',            awalan: ['RBT', 'Reka Bentuk'],        emoji: '🛠️', warna: '#8e6cd8', tahap: ['Tingkatan 2', 'Tahun 6'] },
     { nama: 'Kangaroo Math',  awalan: ['Kangaroo'],                  emoji: '🦘', warna: '#e0a800', tahap: ['Tingkatan 2', 'Tahun 6', 'Tahun 3'] },
-    { nama: 'Kancil Science', awalan: ['Kancil'], kurungan: ['Kancil'], emoji: '🦌', warna: '#a8683a', tahap: ['Tahun 6', 'Tahun 3'] }
+    { nama: 'Kancil Science', awalan: ['Kancil'], kurungan: ['Kancil'], emoji: '🦌', warna: '#a8683a', tahap: ['Tingkatan 2', 'Tahun 6', 'Tahun 3'] }
   ],
 
   // Folder khas: id kuiz → nama folder (mengatasi folder automatik daripada tajuk).

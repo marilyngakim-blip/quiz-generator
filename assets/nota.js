@@ -359,7 +359,7 @@
   if (canSay) speechSynthesis.getVoices();
   const skrip = src => new Promise(ok => { const x = document.createElement('script'); x.src = src; x.onload = x.onerror = ok; document.head.append(x); });
   // Nota yang ada animasi: tambah id di sini selepas membuat nota/animasi/<id>.js.
-  const ANIM = ['sains-tahun-3'].includes(id) ? skrip('assets/animasi.js?v=20261223c').then(() => skrip('nota/animasi/' + id + '.js?v=20261223c')) : null;
+  const ANIM = ['sains-tahun-3'].includes(id) ? skrip('assets/animasi.js?v=20261223d').then(() => skrip('nota/animasi/' + id + '.js?v=20261223d')) : null;
   Promise.all([fetch('nota/' + id + '.json?v=20261223a').then(r => { if (!r.ok) throw 0; return r.json(); }), ANIM]).then(x => render(x[0])).catch(e => {
     if (e) console.error(e);
     document.getElementById('title').textContent = 'Nota tidak dijumpai';

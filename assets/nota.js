@@ -136,8 +136,15 @@
       .replace(/&/g, ' dan ').replace(/\bSM\b/g, 'Sebelum Masihi').replace(/[\u{1F000}-\u{1FAFF}\u2600-\u27BF\uFE0F]/gu, '').replace(/[“”"]/g, '').replace(/\s+/g, ' ').trim();
   }
   function speak(d, btn) {
+    if (window.ANIMASI) window.ANIMASI.berhenti();
     speechSynthesis.cancel();
-    document.querySelectorAll('.on').forEach(b => b.classList.remove('on'));
+    document.querySelectorAll('.n-say.on, button.on').forEach(b => b.classList.remove('on'));
+    const u = ucapan(d);
+    btn.classList.add('on');
+    u.onend = u.onerror = () => btn.classList.remove('on');
+    speechSynthesis.speak(u);
+  }
+  function ucapan(d) {
     const en = d.en != null;
     const u = new SpeechSynthesisUtterance(BM ? bacaan(teks(d)) : en ? cakap(teks(d)) : teks(d));
     const vs = speechSynthesis.getVoices();
@@ -145,9 +152,15 @@
     u.lang = BM ? (v ? v.lang : 'ms-MY') : en ? 'en-GB' : 'zh-CN';
     u.rate = BM ? 0.95 : en ? 0.85 : 0.75;
     if (v) u.voice = v;
-    btn.classList.add('on');
-    u.onend = u.onerror = () => btn.classList.remove('on');
-    speechSynthesis.speak(u);
+    return u;
+  }
+  // Animasi topik (assets/animasi.js + nota/animasi/<id>.js), jika nota ini ada animasi.
+  function animasi(kunci, s) {
+    const A = window.ANIMASI, a = A && A.ada(id, kunci);
+    if (!a || a.length !== s.b.length) return null;
+    return el('div', 'n-anim', el('h3', 'n-kt', pic('clapper-board'), el('span', null, BM || s.en != null ? null : zh({ zh: '看动画', py: 'kàn dòng huà' }), el('span', 'ms', 'Tonton animasi'))),
+      A.pasang({ adegan: a, ayat: s.b, kapsyen: pair, app, tajuk: s.ms, store, diam: () => speechSynthesis.cancel(),
+        ucap: canSay ? (d, siap) => { const u = ucapan(d); u.onend = u.onerror = siap; speechSynthesis.speak(u); } : null }));
   }
   function say(d) {
     if (!canSay) return null;
@@ -271,6 +284,7 @@
       const c = el('section', 'n-card n-sec', el('header', 'n-head', el('span', 'n-no', String(i + 1)), heading(s)));
       c.style.setProperty('--c', s.c);
       c.id = 's' + i;
+      c.append(...[animasi(b.n + '.' + i, s)].filter(Boolean));
       if (s.puisi) c.append(puisi(s.puisi));
       [].concat(s.rajah || []).forEach(x => c.append(rajah(x)));
       if (s.alir) s.alir.forEach(x => c.append(alir(x)));
@@ -343,7 +357,10 @@
 
   decorateHero();
   if (canSay) speechSynthesis.getVoices();
-  fetch('nota/' + id + '.json?v=20261223a').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(e => {
+  const skrip = src => new Promise(ok => { const x = document.createElement('script'); x.src = src; x.onload = x.onerror = ok; document.head.append(x); });
+  // Nota yang ada animasi: tambah id di sini selepas membuat nota/animasi/<id>.js.
+  const ANIM = ['sains-tahun-3'].includes(id) ? skrip('assets/animasi.js?v=20261223c').then(() => skrip('nota/animasi/' + id + '.js?v=20261223c')) : null;
+  Promise.all([fetch('nota/' + id + '.json?v=20261223a').then(r => { if (!r.ok) throw 0; return r.json(); }), ANIM]).then(x => render(x[0])).catch(e => {
     if (e) console.error(e);
     document.getElementById('title').textContent = 'Nota tidak dijumpai';
     app.append(el('div', 'empty', 'Nota tidak dapat dimuatkan. Cuba muat semula.'));

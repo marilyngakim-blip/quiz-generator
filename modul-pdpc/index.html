@@ -114,7 +114,7 @@ form input,form select,form textarea{border:1px solid var(--line);border-radius:
 .mod{background:#fff;color:#1d1613;color-scheme:light;border-radius:12px;padding:clamp(12px,3vw,28px);margin-top:12px;overflow-x:auto;font-size:16px;line-height:1.5}
 .mod table{border-collapse:collapse;width:100%;margin:10px 0}.mod th,.mod td{border:1px solid #d8ccc0;padding:6px 8px;vertical-align:top;text-align:left;font-weight:400}
 .mod table table th,.mod table table td{border-color:#eee}
-.mod img{max-width:100%;height:auto!important}.mod p{margin:6px 0}.mod .jenis{background:#8c1d2c;color:#fff;padding:8px 12px;border-radius:8px;margin-top:22px;scroll-margin-top:120px}
+.mod img{max-width:100%;height:auto!important}.mod p{margin:6px 0}.mod .sq{margin-top:18px}.mod table.kj{width:auto;min-width:min(100%,520px)}.mod table.kj td{padding:6px 12px}.mod .jenis{background:#8c1d2c;color:#fff;padding:8px 12px;border-radius:8px;margin-top:22px;scroll-margin-top:120px}
 .mod math{font-size:1.08em}
 body:not(.guru) .g-only{display:none!important}body.guru .m-only{display:none!important}
 .gnote{font-size:14px;background:#e6f3f1;color:#0b4f4b;border-radius:10px;padding:8px 12px;margin:10px 0}
@@ -199,8 +199,8 @@ details.r[open] summary{border-bottom:1px solid var(--line)}
 
 <section class="mdl" id="modul"><div class="wrap">
 <div class="head"><h2>Modul Matematik SPM 2027</h2><span id="mS">Pilih bab</span></div>
-<p class="lead">Modul ikut Buku Teks KSSM dan soalan Kertas 2 Percubaan SPM 2026, disusun ikut bab dan jenis soalan. Pilih tingkatan dan bab untuk membuka soalan. Skema jawapan diberikan oleh guru. Soalan setiap bab boleh dimuat turun untuk dicetak atau disimpan sebagai PDF. Pilih <b>Peta minda</b> untuk melihat setiap subtopik Tingkatan 4 secara menyeluruh.</p>
-<div class="mrow"><div class="vt" role="group" aria-label="Tingkatan modul"><button type="button" class="chip mt" data-t="t4" aria-pressed="true">Tingkatan 4</button><button type="button" class="chip mt" data-t="t5" aria-pressed="false">Tingkatan 5</button></div>
+<p class="lead">Modul ikut Buku Teks KSSM dan soalan Kertas 2 Percubaan SPM 2026, disusun ikut bab dan jenis soalan. Pilih tingkatan dan bab untuk membuka soalan. Skema jawapan diberikan oleh guru. Soalan setiap bab boleh dimuat turun untuk dicetak atau disimpan sebagai PDF. Pilih <b>SPM Sebenar</b> untuk kertas SPM 2021 hingga 2025 (Kertas 1 dan Kertas 2) yang ditaip semula. Pilih <b>Peta minda</b> untuk melihat setiap subtopik Tingkatan 4 secara menyeluruh.</p>
+<div class="mrow"><div class="vt" role="group" aria-label="Tingkatan modul"><button type="button" class="chip mt" data-t="t4" aria-pressed="true">Tingkatan 4</button><button type="button" class="chip mt" data-t="t5" aria-pressed="false">Tingkatan 5</button><button type="button" class="chip mt" data-t="spm" aria-pressed="false">SPM Sebenar</button></div>
 <div class="vt" role="group" aria-label="Soalan atau peta minda"><button type="button" class="chip mk" data-k="soalan" aria-pressed="true">Soalan</button><button type="button" class="chip mk" data-k="peta" aria-pressed="false" id="pmChip">Peta minda</button></div></div>
 <p class="sk-note" id="skNote" hidden></p>
 <div class="mbab" id="mB"></div>
@@ -217,7 +217,8 @@ details.r[open] summary{border-bottom:1px solid var(--line)}
 
 <script>
 {
-const BAB={"Tingkatan 4":["Fungsi dan Persamaan Kuadratik dalam Satu Pemboleh Ubah","Asas Nombor","Penaakulan Logik","Operasi Set","Rangkaian dalam Teori Graf","Ketaksamaan Linear dalam Dua Pemboleh Ubah","Graf Gerakan","Sukatan Serakan Data Tak Terkumpul","Kebarangkalian Peristiwa Bergabung","Matematik Pengguna: Pengurusan Kewangan"],
+const TL=t=>t==="spm"?"SPM Sebenar":"Tingkatan "+t.slice(1);const HD=(t,b)=>t==="spm"?BAB[TL(t)][b-1]:TL(t)+" · Bab "+b;const HDN=(t,b)=>t==="spm"?BAB[TL(t)][b-1]:TL(t)+" · Bab "+b+": "+BAB[TL(t)][b-1];
+const BAB={"SPM Sebenar":["SPM 2021 · Kertas 1", "SPM 2021 · Kertas 2", "SPM 2021 (September) · Kertas 1", "SPM 2021 (September) · Kertas 2", "SPM 2022 · Kertas 1", "SPM 2022 · Kertas 2", "SPM 2022 (September) · Kertas 1", "SPM 2022 (September) · Kertas 2", "SPM 2023 · Kertas 1", "SPM 2023 · Kertas 2", "SPM 2023 (September) · Kertas 1", "SPM 2023 (September) · Kertas 2", "SPM 2024 · Kertas 1", "SPM 2024 · Kertas 2", "SPM 2024 (Ogos) · Kertas 1", "SPM 2024 (Ogos) · Kertas 2", "SPM 2025 · Kertas 1", "SPM 2025 · Kertas 2"],"Tingkatan 4":["Fungsi dan Persamaan Kuadratik dalam Satu Pemboleh Ubah","Asas Nombor","Penaakulan Logik","Operasi Set","Rangkaian dalam Teori Graf","Ketaksamaan Linear dalam Dua Pemboleh Ubah","Graf Gerakan","Sukatan Serakan Data Tak Terkumpul","Kebarangkalian Peristiwa Bergabung","Matematik Pengguna: Pengurusan Kewangan"],
 "Tingkatan 5":["Ubahan","Matriks","Matematik Pengguna: Insurans","Matematik Pengguna: Percukaian","Kekongruenan, Pembesaran dan Gabungan Transformasi","Nisbah dan Graf Fungsi Trigonometri","Sukatan Serakan Data Terkumpul","Pemodelan Matematik"]};
 const LV=Object.keys(BAB),TOTAL=18;
 const JENIS=["Modul","RPH","Lembaran kerja","Slaid","Kuiz","Ujian","Video","Lain-lain"];
@@ -286,7 +287,7 @@ function buildStrip(){
 const goWeek=m=>{wSel=Math.min(TK.length,Math.max(1,m));render();document.querySelector(`.wb[data-m="${wSel}"]`)?.scrollIntoView({inline:"center",block:"nearest"})};
 function renderModBtns(){
   if(mT!=="t4"&&mK==="peta")mK="soalan";$("#pmChip").hidden=mT!=="t4";
-  const d=mK==="peta"?PETA:(MI[mT]||{}),L="Tingkatan "+mT.slice(1);
+  const d=mK==="peta"?PETA:(MI[mT]||{}),L=TL(mT);
   $("#mB").innerHTML=BAB[L].map((b,i)=>{const ok=d[i+1];if(mK==="peta")return `<button type="button" class="mb" data-b="${i+1}" aria-pressed="${mBab===i+1}"${ok?"":" disabled"}><b>${i+1}</b><span>${esc(b)}<span class="lk">${ok?"Subtopik "+ok.map(x=>x.id).join(" · "):"Belum tersedia"}</span></span></button>`;return `<button type="button" class="mb" data-b="${i+1}" aria-pressed="${mBab===i+1}"${ok?"":" disabled"}><b>${i+1}</b><span>${esc(b)}${ok?(mK==="skema"?`<span class="lk">${skKey(mT,i+1)?(BUKA[kid(mT,i+1)]?"Skema dibuka":"Skema dikunci · guru boleh lihat"):"Skema dikunci"}</span>`:""):"<br><small>Tiada dalam modul</small>"}</span></button>`}).join("");
   $("#skNote").hidden=mK!=="skema";$("#skNote").textContent=guru?"Anda guru: semua skema boleh dilihat. Murid hanya boleh melihat skema bab yang dibuka dalam Kawalan skema.":"Skema jawapan hanya boleh dilihat selepas guru memberi kebenaran bagi bab itu.";
   renderGuru();
@@ -296,15 +297,15 @@ function renderModBtns(){
 let mReq=0,KUNCI={},BUKA={},guru=false,dlNS=null,modHtml="";
 const DL_NOTE="Fail dibuka di pelayar. Tekan Cetak, kemudian pilih Simpan sebagai PDF.";
 function showDL(){const on=!!dlNS&&mK==="soalan"&&!!modHtml&&!$("#mR").hidden;$("#mDR").hidden=!on;if(on){$("#mDL").disabled=false;$("#mDN").textContent=DL_NOTE}}
-function printDoc(t,b,html){const L="Tingkatan "+t.slice(1),nm=BAB[L][b-1];const ttl=`Modul Matematik SPM ${L} Bab ${b} - Soalan`;
-return `<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(ttl)}</title><style>@page{size:A4;margin:15mm 14mm 16mm}body{margin:0 auto;max-width:190mm;padding:12px;font:11pt/1.45 "Times New Roman",serif;color:#000;background:#fff}table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid #999;padding:4px 6px;vertical-align:top;text-align:left;font-weight:400}table table th,table table td{border-color:#ddd}tr,img{break-inside:avoid}img{max-width:100%;height:auto!important}p{margin:5px 0}a{color:inherit;text-decoration:none}math{font-size:1.05em}.jenis{background:#8c1d2c;color:#fff;padding:5px 9px;border-radius:5px;margin-top:16px;break-after:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}.cap{font:9pt sans-serif;color:#555;border-bottom:1px solid #ccc;padding-bottom:4px;margin-bottom:8px}.bar{font:15px/1.4 sans-serif;background:#fdf1e7;border:1px solid #e8c9b0;border-radius:10px;padding:12px 14px;margin-bottom:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}.bar button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border:0;border-radius:8px;background:#8c1d2c;color:#fff;cursor:pointer}@media print{.bar{display:none}body{padding:0;max-width:none}}</style></head><body><div class="bar"><button type="button" onclick="window.print()">Cetak / Simpan PDF</button><span>Pilih pencetak, atau pilih <b>Simpan sebagai PDF</b> untuk mendapat fail PDF.</span></div><div class="cap">Modul Matematik SPM · ${esc(L)} · Bab ${b}: ${esc(nm)} · Soalan</div>${html}</body></html>`}
+function printDoc(t,b,html){const L=TL(t),nm=BAB[L][b-1];const ttl=t==="spm"?`${nm.replace(" · "," - ")} - Soalan`:`Modul Matematik SPM ${L} Bab ${b} - Soalan`;
+return `<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(ttl)}</title><style>@page{size:A4;margin:15mm 14mm 16mm}body{margin:0 auto;max-width:190mm;padding:12px;font:11pt/1.45 "Times New Roman",serif;color:#000;background:#fff}table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid #999;padding:4px 6px;vertical-align:top;text-align:left;font-weight:400}table table th,table table td{border-color:#ddd}tr,img{break-inside:avoid}img{max-width:100%;height:auto!important}p{margin:5px 0}a{color:inherit;text-decoration:none}math{font-size:1.05em}.jenis{background:#8c1d2c;color:#fff;padding:5px 9px;border-radius:5px;margin-top:16px;break-after:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}.cap{font:9pt sans-serif;color:#555;border-bottom:1px solid #ccc;padding-bottom:4px;margin-bottom:8px}.bar{font:15px/1.4 sans-serif;background:#fdf1e7;border:1px solid #e8c9b0;border-radius:10px;padding:12px 14px;margin-bottom:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}.bar button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border:0;border-radius:8px;background:#8c1d2c;color:#fff;cursor:pointer}@media print{.bar{display:none}body{padding:0;max-width:none}}</style></head><body><div class="bar"><button type="button" onclick="window.print()">Cetak / Simpan PDF</button><span>Pilih pencetak, atau pilih <b>Simpan sebagai PDF</b> untuk mendapat fail PDF.</span></div><div class="cap">${t==="spm"?`SPM Sebenar · ${esc(nm)} · Soalan`:`Modul Matematik SPM · ${esc(L)} · Bab ${b}: ${esc(nm)} · Soalan`}</div>${html}</body></html>`}
 const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 async function dec(j,k){const key=await crypto.subtle.importKey("raw",b64(k),"AES-GCM",false,["decrypt"]);return new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b64(j.iv)},key,b64(j.ct)))}
 const kid=(t,b)=>t+"-b"+b;
 const skKey=(t,b)=>BUKA[kid(t,b)]||KUNCI[kid(t,b)];
 function renderGuru(){
   $("#guru").hidden=!guru;if(!guru)return;
-  $("#gL").innerHTML=["t4","t5"].map(t=>{const L="Tingkatan "+t.slice(1);return `<div class="gg"><h4>${L}</h4>${Object.keys(MI[t]||{}).sort((a,b)=>a-b).map(b=>{const on=!!BUKA[kid(t,b)];return `<button type="button" class="gb" data-k="${kid(t,b)}" aria-pressed="${on}"><span>Bab ${b}: ${esc(BAB[L][b-1])}</span><em>${on?"Dibuka":"Dikunci"}</em></button>`}).join("")}</div>`}).join("");
+  $("#gL").innerHTML=["t4","t5","spm"].map(t=>{const L=TL(t);return `<div class="gg"><h4>${L}</h4>${Object.keys(MI[t]||{}).sort((a,b)=>a-b).map(b=>{const on=!!BUKA[kid(t,b)];return `<button type="button" class="gb" data-k="${kid(t,b)}" aria-pressed="${on}"><span>${t==="spm"?"":"Bab "+b+": "}${esc(BAB[L][b-1])}</span><em>${on?"Dibuka":"Dikunci"}</em></button>`}).join("")}</div>`}).join("");
 }
 
 const PMC=["#8c1d2c","#0f6e6a","#a35a00","#2f56a6","#6a3d9a","#2e7d32","#b0306a"];
@@ -363,19 +364,19 @@ async function openMod(t,b,k,j){
   mT=t;mBab=b;if(k)mK=k;renderModBtns();modHtml="";$("#mDR").hidden=true;
   if(mK==="peta"){renderPeta(b);return}
   const e=MI[t]?.[b]?.[mK];if(!e)return;
-  if(mK==="skema"&&!skKey(t,b)){$("#mR").hidden=false;++mReq;$("#mT").textContent=`Tingkatan ${t.slice(1)} · Bab ${b} · Skema jawapan`;$("#mJ").innerHTML="";$("#mC").innerHTML=`<div class="locked"><h4>Skema belum dibuka</h4><p>Guru belum memberi kebenaran untuk melihat skema bab ini. Cuba lagi selepas guru membukanya.</p></div>`;$("#mS").textContent="Dikunci";return}
-  const my=++mReq;$("#mR").hidden=false;$("#mT").textContent=`Tingkatan ${t.slice(1)} · Bab ${b}: ${BAB["Tingkatan "+t.slice(1)][b-1]} · ${mK==="soalan"?"Soalan":"Skema jawapan"}`;
-  $("#mJ").innerHTML=e.jenis.map(x=>`<button type="button" class="jb" data-j="${x}">Jenis ${x}</button>`).join("");
+  if(mK==="skema"&&!skKey(t,b)){$("#mR").hidden=false;++mReq;$("#mT").textContent=`${HD(t,b)} · Skema jawapan`;$("#mJ").innerHTML="";$("#mC").innerHTML=`<div class="locked"><h4>Skema belum dibuka</h4><p>Guru belum memberi kebenaran untuk melihat skema ${t==="spm"?"kertas":"bab"} ini. Cuba lagi selepas guru membukanya.</p></div>`;$("#mS").textContent="Dikunci";return}
+  const my=++mReq;$("#mR").hidden=false;$("#mT").textContent=`${HDN(t,b)} · ${mK==="soalan"?"Soalan":"Skema jawapan"}`;
+  $("#mJ").innerHTML=e.jenis.map((x,i)=>`<button type="button" class="jb" data-j="${x}">${esc(e.jl?.[i]||"Jenis "+x)}</button>`).join("");
   $("#mC").textContent="Memuatkan modul…";$("#mS").textContent="Memuatkan…";
   try{
     const r=await fetch(e.f);const tot=e.kb*1024;let got=0,parts=[];const rd=r.body.getReader();
     for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;if(my===mReq)$("#mC").textContent=`Memuatkan modul… ${Math.min(99,Math.round(got/tot*100))}%`}
     if(my!==mReq)return;
     let html=new TextDecoder().decode(await new Blob(parts).arrayBuffer());
-    if(mK==="skema"){const k=skKey(t,b);if(!k){$("#mC").innerHTML=`<div class="locked"><h4>Skema belum dibuka</h4><p>Guru belum memberi kebenaran untuk melihat skema bab ini.</p></div>`;$("#mJ").innerHTML="";$("#mS").textContent="Dikunci";return}
+    if(mK==="skema"){const k=skKey(t,b);if(!k){$("#mC").innerHTML=`<div class="locked"><h4>Skema belum dibuka</h4><p>Guru belum memberi kebenaran untuk melihat skema ${t==="spm"?"kertas":"bab"} ini.</p></div>`;$("#mJ").innerHTML="";$("#mS").textContent="Dikunci";return}
       html=await dec(JSON.parse(html),k);if(my!==mReq)return}
     $("#mC").innerHTML=html;if(mK==="soalan"){modHtml=html;showDL()}
-    $("#mS").textContent=`${e.jenis.length} jenis soalan`;
+    $("#mS").textContent=e.nq?`${e.nq} soalan`:t==="spm"?"Skema jawapan":`${e.jenis.length} jenis soalan`;
     if(t==="t4"&&mK==="soalan"&&PETA[b])$("#mJ").insertAdjacentHTML("afterbegin",`<button type="button" class="jb pmgo" data-b="${b}">Peta minda bab ini</button>`);
     (j?$("#mC").querySelector("#j-"+j):$("#mR"))?.scrollIntoView({block:"start"});
   }catch{$("#mC").textContent="Modul tidak dapat dimuatkan. Cuba lagi.";$("#mS").textContent=""}
@@ -410,12 +411,12 @@ function openDlg(r){
 document.addEventListener("click",e=>{
   const t=e.target.closest("button");if(!t)return;
   if(t.id==="mDL"){if(!dlNS||!modHtml)return;const T=mT,B=mBab;t.disabled=true;$("#mDN").textContent="Menyediakan fail…";
-    dlNS.save({filename:`Modul Matematik SPM T${T.slice(1)} Bab ${B} - Soalan.html`,data:printDoc(T,B,modHtml)})
+    dlNS.save({filename:T==="spm"?`${BAB[TL(T)][B-1].replace(/ · /g," - ")} - Soalan.html`:`Modul Matematik SPM T${T.slice(1)} Bab ${B} - Soalan.html`,data:printDoc(T,B,modHtml)})
       .then(()=>{$("#mDN").textContent="Fail disimpan. Buka fail itu, tekan Cetak / Simpan PDF."})
       .catch(er=>{const c=er?.code;$("#mDN").textContent=c==="declined"?"Muat turun dibatalkan.":c==="rate_limited"?"Tunggu sebentar, kemudian cuba lagi.":c==="host_unavailable"?"Aplikasi ini tidak dapat menyimpan fail. Buka laman ini di pelayar komputer.":"Fail tidak dapat dimuat turun di sini."})
       .finally(()=>{t.disabled=false});return}
-  if(t.classList.contains("mt")){mT=t.dataset.t;mBab=0;$("#mR").hidden=true;modHtml="";$("#mDR").hidden=true;renderModBtns();return}
-  if(t.classList.contains("mk")){mK=t.dataset.k;if(mBab)openMod(mT,mBab);else renderModBtns();return}
+  if(t.classList.contains("mt")){mT=t.dataset.t;mBab=0;if(mT==="spm"&&mK==="peta")mK="soalan";$("#mR").hidden=true;modHtml="";$("#mDR").hidden=true;renderModBtns();return}
+  if(t.classList.contains("mk")){mK=t.dataset.k;if(mK==="peta"&&mT==="spm"){mT="t4";mBab=0;$("#mR").hidden=true;modHtml="";$("#mDR").hidden=true;renderModBtns();return}if(mBab)openMod(mT,mBab);else renderModBtns();return}
   if(t.classList.contains("gb")){const k=t.dataset.k;t.disabled=true;(BUKA[k]?db.doc("buka/"+k).delete():db.doc("buka/"+k).set({k:KUNCI[k],at:Date.now()})).catch(er=>$("#mS").textContent="Tidak dapat mengubah kebenaran: "+er.message).finally(()=>{t.disabled=false});return}
   if(t.classList.contains("mb")){openMod(mT,+t.dataset.b);return}
   if(t.classList.contains("pmgo")){if(t.dataset.q)openMod("t4",+t.dataset.q,"soalan");else openMod("t4",+t.dataset.b,"peta");$("#mR").scrollIntoView({block:"start"});return}

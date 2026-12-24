@@ -43,3 +43,6 @@
 .trek u { position: absolute; top: -3px; bottom: -3px; width: 3px; border-radius: 2px; background: var(--ink); }
 .m-cara summary { cursor: pointer; font-weight: 800; }
 .m-cara ul { padding-left: 20px; margin-bottom: 0; }
+.tg-pilih { margin: 0; font-weight: 800; }
+.tg-g { display: grid; gap: 8px; border: 2px solid var(--line); border-radius: 16px; padding: 10px; background: #fff; }
+.tg-g summary { cursor: pointer; font-weight: 800; padding: 10px 4px; }

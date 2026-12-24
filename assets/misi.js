@@ -116,9 +116,11 @@
   }
 
   /* ---------- Cadangan kuiz ---------- */
-  function cadang(namaSubjek, ulang) {
+  // Kuiz buku teks = folder Unit/Tema/Bab. Selebihnya ialah karangan dan kefahaman yang dimuat naik.
+  const bukuTeks = q => folderOf(q.title, q.id).susun[0] === 1;
+  function cadang(namaSubjek, ulang, tapis) {
     const susun = q => { const f = folderOf(q.title, q.id); return f.nama === 'Simulasi' ? [4, '', 0] : f.susun; };
-    const kolam = kolamSubjek(namaSubjek)
+    const kolam = kolamSubjek(namaSubjek).filter(tapis || (() => true))
       .map(q => ({ q, s: susun(q) }))
       .sort((a, b) => a.s[0] - b.s[0] || String(a.s[1]).localeCompare(String(b.s[1])) || a.s[2] - b.s[2] ||
         a.q.title.localeCompare(b.q.title, 'ms', { numeric: true })).map(x => x.q);
@@ -135,7 +137,54 @@
     return out;
   }
 
+  // Karangan dan kefahaman yang belum dijawab, terbaru dahulu.
+  function karanganBaharu(namaSubjek) {
+    const sudah = new Set(sejarah.map(r => r.quizId));
+    return kolamSubjek(namaSubjek).filter(q => !bukuTeks(q) && !sudah.has(q.id))
+      .sort((a, b) => String(b.createdAt || '').localeCompare(String(a.createdAt || '')))
+      .map(q => [q, (q.createdAt ? (kunciHari(q.createdAt) > tambah(hariIni(), -7) ? '🆕 ' : '') + 'Dimuat naik ' + tarikhRingkas(kunciHari(q.createdAt)) + ', ' : '') + q.questionCount + ' soalan']);
+  }
+
   /* ---------- Paparan ---------- */
+  const BULAN = ['Jan', 'Feb', 'Mac', 'Apr', 'Mei', 'Jun', 'Jul', 'Ogos', 'Sep', 'Okt', 'Nov', 'Dis'];
+  const tarikhRingkas = k => +k.slice(8) + ' ' + BULAN[k.slice(5, 7) - 1];
+  function pautanKuiz(k, senarai) {
+    senarai.forEach(([q, ket]) => {
+      const l = el('a', null, q.title), nh = notaHari(q.id);
+      l.href = 'quiz.html?id=' + encodeURIComponent(q.id);
+      l.append(el('small', null, ket));
+      if (nh) {
+        const b = el('a', 'tg-nota', '📖 Baca Nota Hari ' + nh.hari + ' dahulu');
+        b.href = nh.url;
+        k.append(b);
+      }
+      k.append(l);
+    });
+  }
+  // BM, BI dan BC: anak memilih kuiz buku teks atau karangan. Mana-mana satu menyiapkan misi.
+  function pilihanKuiz(k, t) {
+    const baharu = karanganBaharu(t.nama), papar = 3;
+    const kump = [
+      ['📘 Kuiz buku teks', cadang(t.nama, t.ulang, bukuTeks), []],
+      ['✍️ Karangan dan kefahaman', baharu.length ? baharu.slice(0, papar) : cadang(t.nama, t.ulang, q => !bukuTeks(q)), baharu.slice(papar)]
+    ];
+    if (!kump.some(x => x[1].length)) return 0;
+    if (kump.every(x => x[1].length)) k.append(el('p', 'tg-pilih', 'Pilih satu sahaja:'));
+    kump.forEach(([tajuk, senarai, lagi]) => {
+      const g = el('div', 'tg-g');
+      g.append(el('b', null, tajuk));
+      pautanKuiz(g, senarai);
+      if (!senarai.length) g.append(el('span', 'muted', 'Belum ada. Akan muncul di sini selepas dimuat naik.'));
+      if (lagi.length) {
+        const d = el('details'), dk = el('div', 'tg-k');
+        d.append(el('summary', null, 'Lagi ' + lagi.length + ' pilihan'), dk);
+        pautanKuiz(dk, lagi);
+        g.append(d);
+      }
+      k.append(g);
+    });
+    return kump.length;
+  }
   function renderKids() {
     const me = currentKid(), box = $('kids');
     box.innerHTML = '';
@@ -214,19 +263,10 @@
       d.append(a);
       if (t.jenis === 'kuiz' && pilih === kini && t.bintang < t.maks) {
         const k = el('div', 'tg-k');
-        const c = cadang(t.nama, t.ulang);
-        c.forEach(([q, ket2]) => {
-          const l = el('a', null, q.title), nh = notaHari(q.id);
-          l.href = 'quiz.html?id=' + encodeURIComponent(q.id);
-          l.append(el('small', null, ket2));
-          if (nh) {
-            const b = el('a', 'tg-nota', '📖 Baca Nota Hari ' + nh.hari + ' dahulu');
-            b.href = nh.url;
-            k.append(b);
-          }
-          k.append(l);
-        });
-        if (!c.length) k.append(el('span', 'muted', 'Belum ada kuiz untuk subjek ini.'));
+        let ada;
+        if ((C.PILIHAN || []).includes(t.nama)) ada = pilihanKuiz(k, t);
+        else { const c = cadang(t.nama, t.ulang); pautanKuiz(k, c); ada = c.length; }
+        if (!ada) k.append(el('span', 'muted', 'Belum ada kuiz untuk subjek ini.'));
         d.append(k);
       }
       box.append(d);
@@ -288,6 +328,7 @@
 
   $('cara').append(...['Siapkan kuiz subjek hari itu dengan markah ' + C.SELESAI_MIN + '% ke atas: 1 ⭐',
     'Capai ' + C.SASARAN + '% ke atas pada kuiz itu: tambah 1 ⭐', 'Hanya cubaan pertama setiap kuiz dikira untuk bintang. Cubaan 2 dan seterusnya untuk latihan.',
+    'BM, English dan Bahasa Cina: pilih kuiz buku teks atau karangan dan kefahaman. Bintangnya sama.',
     'Jika semua kuiz subjek itu sudah dijawab, ulangan dikira 1 ⭐', 'Piano: 1 ⭐', 'Baca buku: 1 ⭐',
     'Siap keempat-empat misi: bonus 2 ⭐ (paling banyak 8 ⭐ sehari)', 'Kuiz mesti dijawab pada hari itu dan guna nama kamu sendiri.'].map(t => el('li', null, t)));
 

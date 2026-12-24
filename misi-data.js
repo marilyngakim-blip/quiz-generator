@@ -32,6 +32,9 @@
       }
     },
 
+    // Subjek yang anak boleh pilih: kuiz buku teks (Unit/Tema/Bab) atau karangan dan kefahaman yang baru dimuat naik.
+    PILIHAN: [BM, BI, BC],
+
     // Hadiah: dibuka apabila jumlah bintang mencapai bilangan ini (paling banyak 8 bintang sehari).
     HADIAH: [
       { bintang: 30,  emoji: '🍝', nama: 'Pilih menu makan malam' },

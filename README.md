@@ -143,6 +143,8 @@ Lajur **Cubaan** menunjukkan jika murid menjawab lebih daripada sekali.
 Empat misi setiap hari mengikut jadual anak: dua kuiz subjek, piano dan baca buku.
 - Misi kuiz siap sendiri apabila anak menjawab kuiz subjek itu pada hari yang sama (40% ke atas).
   Hanya **cubaan pertama** setiap kuiz diberi bintang; jika semua kuiz subjek itu sudah dijawab, ulangan dikira 1 bintang.
+- Bagi subjek dalam `PILIHAN` (BM, English, Bahasa Cina), anak memilih kuiz buku teks (Unit/Tema/Bab) atau
+  karangan dan kefahaman (semua kuiz lain, terbaru dahulu). Kuiz yang baru diterbitkan masuk sendiri. Bintangnya sama.
 - Piano dan baca buku ditanda oleh anak. Tanda disimpan dalam tab **Draf** (QuizId `papan-misi`); **jangan padam baris itu**.
 - Bintang dikira semula daripada tab Markah dan tanda itu, bermula dari tarikh `MULA`.
 - Jadual, hadiah, bilangan bintang dan fasa Kangaroo: ubah dalam [`misi-data.js`](misi-data.js).

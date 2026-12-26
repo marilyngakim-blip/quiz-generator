@@ -25,16 +25,6 @@
       "image": "img/rbt-tingkatan-2-2.4/S1_Q2.png"
     },
     {
-      "q": "Mikropemproses (microprocessor) biasanya digunakan untuk kawalan yang besar seperti",
-      "options": [
-        "jam pasir",
-        "lampu suluh",
-        "komputer",
-        "loceng basikal"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Tiga bahagian utama mikropengawal ialah",
       "options": [
         "input, proses dan output",
@@ -106,16 +96,6 @@
       "image": "img/rbt-tingkatan-2-2.4/S1_Q10.png"
     },
     {
-      "q": "Pembaz (buzzer) boleh digunakan sebagai",
-      "options": [
-        "pengatur voltan",
-        "penyimpan atur cara",
-        "penderia suhu",
-        "penggera keselamatan"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Geganti (relay) digunakan sebagai",
       "options": [
         "penyimpan cas elektrik dalam litar",
@@ -132,26 +112,6 @@
         "Merendahkan voltan daripada 12 V kepada 5 V",
         "Menjana isyarat jam (clock) bagi mikropengawal",
         "Menyimpan dan membuang cas elektrik dalam litar"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Lakaran reka bentuk litar elektronik dihasilkan dalam dua bentuk, iaitu",
-      "options": [
-        "litar siri dan litar selari",
-        "gambar rajah blok dan litar skematik",
-        "carta alir dan carta pai",
-        "lakaran 3D dan lukisan ortografik"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Peranti disambungkan pada papan litar elektronik mikropengawal menggunakan",
-      "options": [
-        "wayar lembar tunggal bersama fius",
-        "kabel kuasa bersama plag tiga pin",
-        "kabel USB bersama pengecas",
-        "wayar pelompat bersama soket (female)"
       ],
       "marks": 1
     },
@@ -217,16 +177,6 @@
       "marks": 1
     },
     {
-      "q": "Motor arus terus akan berputar berlawanan arah apabila",
-      "options": [
-        "voltannya dinaikkan sebanyak dua kali ganda",
-        "perintang disambung secara siri dengannya",
-        "isyarat analog dihantar terus kepadanya",
-        "kekutuban wayarnya dipasang secara terbalik"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Rajah menunjukkan gambar rajah blok lampu kawalan penderia cahaya. Apakah X?",
       "options": [
         "Pembaz",
@@ -269,42 +219,12 @@
       "marks": 1
     },
     {
-      "q": "Mengapakah bekalan kuasa melebihi 5 V tidak boleh disambung pada plag (male) papan litar mikropengawal?",
-      "options": [
-        "Ia boleh menyebabkan mikropengawal rosak",
-        "Ia mempercepat pemprosesan CPU",
-        "Ia memadamkan semua data dalam ROM",
-        "Ia menyebabkan isyarat menjadi analog"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Litar simulasi dibina sebelum litar sebenar untuk",
       "options": [
         "menggantikan litar sebenar secara sepenuhnya dan kekal",
         "melihat cara sistem berfungsi dan mengurangkan kerosakan",
         "menambah bilangan komponen elektronik di dalam litar",
         "menjimatkan penggunaan bateri telefon pintar pengguna"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Arahan yang digunakan untuk menulis catatan pengaturcaraan ialah",
-      "options": [
-        "Arahan End If",
-        "Arahan Timer = 1 sec",
-        "Arahan -Note",
-        "Arahan Goto = 1"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Apakah tujuan pengujian litar elektronik?",
-      "options": [
-        "Menulis laporan projek dengan lengkap, kemas dan teratur",
-        "Memastikan kekutuban sambungan betul dan komponen berfungsi",
-        "Menentukan harga jualan yang sesuai bagi litar elektronik itu",
-        "Menambah bilangan peranti input dan peranti output dalam litar"
       ],
       "marks": 1
     },
@@ -352,16 +272,6 @@
       "marks": 1
     },
     {
-      "q": "Pengelap cermin kereta (wiper) automatik bergerak apabila hujan turun. Peranti input yang digunakan ialah",
-      "options": [
-        "penderia air",
-        "penderia suhu",
-        "suis mikro",
-        "penderia jarak"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Mengapakah lampu LED 12 V tidak boleh disambung terus pada pin DOUT mikropengawal?",
       "options": [
         "Ia memerlukan bekalan kuasa tambahan dan geganti",
@@ -378,16 +288,6 @@
         "I, II dan IV sahaja",
         "I, III dan IV sahaja",
         "II dan III sahaja"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Apakah cadangan penambahbaikan yang sesuai bagi reka bentuk litar LED berkelip?",
-      "options": [
-        "Menambah LED yang berlainan warna",
-        "Mengeluarkan perintang yang melindungi LED",
-        "Membuang suis tekan tutup daripada litar",
-        "Menyambung bateri 12 V terus ke pin DIN1"
       ],
       "marks": 1
     },

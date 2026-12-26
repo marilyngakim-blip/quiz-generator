@@ -4,16 +4,6 @@
   "createdAt": "2026-12-23T04:03:35.000Z",
   "questions": [
     {
-      "q": "The person who trains a sports team is the ___.",
-      "options": [
-        "opponent",
-        "captain",
-        "supporter",
-        "coach"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The person you play against in a match is your ___.",
       "options": [
         "team-mate",
@@ -50,16 +40,6 @@
         "go",
         "do",
         "play"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Hafiz ___ basketball after school.",
-      "options": [
-        "goes",
-        "plays",
-        "makes",
-        "does"
       ],
       "marks": 1
     },
@@ -114,16 +94,6 @@
       "marks": 1
     },
     {
-      "q": "If you let a glass fall from your hand, you ___ it.",
-      "options": [
-        "pick",
-        "spill",
-        "drop",
-        "scratch"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Oh no! I’ve ___ milk all over the table.",
       "options": [
         "crossed",
@@ -144,52 +114,12 @@
       "marks": 1
     },
     {
-      "q": "One hundred years is called a ___.",
-      "options": [
-        "century",
-        "month",
-        "decade",
-        "season"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The Lims ___ in this town since 2019. They still live here.",
-      "options": [
-        "will live",
-        "have lived",
-        "live",
-        "lived"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Table tennis ___ an Olympic sport since 1988.",
-      "options": [
-        "have been",
-        "was",
-        "is",
-        "has been"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which time expression can we use with ‘since’?",
       "options": [
         "last Monday",
         "many years",
         "two hours",
         "a long time"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which time expression can we use with ‘for’?",
-      "options": [
-        "yesterday",
-        "2015",
-        "my last birthday",
-        "three weeks"
       ],
       "marks": 1
     },
@@ -210,16 +140,6 @@
         "was just find",
         "am just found",
         "just finds"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Jo ___ me this lucky charm yesterday.",
-      "options": [
-        "gave",
-        "have given",
-        "gives",
-        "has given"
       ],
       "marks": 1
     },
@@ -389,26 +309,6 @@
         "Natalie was laughing.",
         "Natalie felt proud.",
         "Natalie was sleepy."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A: ‘How long have you been a football supporter?’ B: ‘___’",
-      "options": [
-        "I was eight years ago.",
-        "Since I was eight years old.",
-        "When I am eight years old.",
-        "For the year 2018."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Choose the best order for an email about a game. I. Say how you felt about the game. II. Write ‘Hi Luke,’. III. Write ‘Bye for now, Natalie’. IV. Say what the game was and who you played with.",
-      "options": [
-        "IV, II, I, III",
-        "I, II, IV, III",
-        "II, IV, I, III",
-        "II, III, IV, I"
       ],
       "marks": 1
     }

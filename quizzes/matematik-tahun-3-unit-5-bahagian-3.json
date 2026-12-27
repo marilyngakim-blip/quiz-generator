@@ -6,9 +6,9 @@
     {
       "q": "24 小时 ÷ 8 = ？",
       "options": [
-        "4 小时",
         "16 小时",
         "32 小时",
+        "4 小时",
         "3 小时"
       ],
       "marks": 1,
@@ -22,15 +22,15 @@
         "xiǎo shí"
       ],
       "optionsMs": [
-        "4 jam",
         "16 jam",
         "32 jam",
+        "4 jam",
         "3 jam"
       ],
       "optionsEn": [
-        "4 hours",
         "16 hours",
         "32 hours",
+        "4 hours",
         "3 hours"
       ]
     },
@@ -38,9 +38,9 @@
       "q": "2 × 25 秒 = ？",
       "options": [
         "50 秒",
+        "45 秒",
         "27 秒",
-        "5 分钟",
-        "45 秒"
+        "5 分钟"
       ],
       "marks": 1,
       "py": "miǎo",
@@ -49,20 +49,20 @@
       "optionsPy": [
         "miǎo",
         "miǎo",
-        "fēn zhōng",
-        "miǎo"
+        "miǎo",
+        "fēn zhōng"
       ],
       "optionsMs": [
         "50 saat",
+        "45 saat",
         "27 saat",
-        "5 minit",
-        "45 saat"
+        "5 minit"
       ],
       "optionsEn": [
         "50 seconds",
+        "45 seconds",
         "27 seconds",
-        "5 minutes",
-        "45 seconds"
+        "5 minutes"
       ]
     },
     {
@@ -99,10 +99,10 @@
     {
       "q": "45 分钟 ÷ 5 = ？",
       "options": [
-        "225 分钟",
         "8 分钟",
+        "40 分钟",
         "9 分钟",
-        "40 分钟"
+        "225 分钟"
       ],
       "marks": 1,
       "py": "fēn zhōng",
@@ -115,56 +115,56 @@
         "fēn zhōng"
       ],
       "optionsMs": [
-        "225 minit",
         "8 minit",
+        "40 minit",
         "9 minit",
-        "40 minit"
+        "225 minit"
       ],
       "optionsEn": [
-        "225 minutes",
         "8 minutes",
+        "40 minutes",
         "9 minutes",
-        "40 minutes"
+        "225 minutes"
       ]
     },
     {
       "q": "5 × 12 分钟 = ？",
       "options": [
+        "17 分钟",
         "1 小时 10 分钟",
-        "50 分钟",
         "1 小时",
-        "17 分钟"
+        "50 分钟"
       ],
       "marks": 1,
       "py": "fēn zhōng",
       "ms": "5 × 12 minit = ?",
       "en": "5 × 12 minutes = ?",
       "optionsPy": [
-        "xiǎo shí fēn zhōng",
         "fēn zhōng",
+        "xiǎo shí fēn zhōng",
         "xiǎo shí",
         "fēn zhōng"
       ],
       "optionsMs": [
+        "17 minit",
         "1 jam 10 minit",
-        "50 minit",
         "1 jam",
-        "17 minit"
+        "50 minit"
       ],
       "optionsEn": [
+        "17 minutes",
         "1 hour 10 minutes",
-        "50 minutes",
         "1 hour",
-        "17 minutes"
+        "50 minutes"
       ]
     },
     {
       "q": "两个人一起完成一项工作，共用了 6 小时 38 分钟。如果两个人用的时间一样多，每个人用了多少时间？",
       "options": [
-        "3 小时 38 分钟",
+        "3 小时 9 分钟",
         "3 小时 19 分钟",
-        "3 小时 29 分钟",
-        "3 小时 9 分钟"
+        "3 小时 38 分钟",
+        "3 小时 29 分钟"
       ],
       "marks": 1,
       "py": "liǎng gè rén yì qǐ wán chéng yí xiàng gōng zuò gòng yòng le xiǎo shí fēn zhōng rú guǒ liǎng gè rén yòng de shí jiān yí yàng duō měi gè rén yòng le duō shǎo shí jiān",
@@ -177,25 +177,25 @@
         "xiǎo shí fēn zhōng"
       ],
       "optionsMs": [
-        "3 jam 38 minit",
+        "3 jam 9 minit",
         "3 jam 19 minit",
-        "3 jam 29 minit",
-        "3 jam 9 minit"
+        "3 jam 38 minit",
+        "3 jam 29 minit"
       ],
       "optionsEn": [
-        "3 hours 38 minutes",
+        "3 hours 9 minutes",
         "3 hours 19 minutes",
-        "3 hours 29 minutes",
-        "3 hours 9 minutes"
+        "3 hours 38 minutes",
+        "3 hours 29 minutes"
       ]
     },
     {
       "q": "处理 4 个包裹共用了 16 分钟 40 秒，每个包裹用的时间相同。处理每个包裹用了多少时间？",
       "options": [
         "4 分钟 10 秒",
-        "4 分钟 40 秒",
+        "4 分钟 25 秒",
         "4 分钟 4 秒",
-        "4 分钟 25 秒"
+        "4 分钟 40 秒"
       ],
       "marks": 1,
       "py": "chǔ lǐ gè bāo guǒ gòng yòng le fēn zhōng miǎo měi gè bāo guǒ yòng de shí jiān xiāng tóng chǔ lǐ měi gè bāo guǒ yòng le duō shǎo shí jiān",
@@ -209,23 +209,23 @@
       ],
       "optionsMs": [
         "4 minit 10 saat",
-        "4 minit 40 saat",
+        "4 minit 25 saat",
         "4 minit 4 saat",
-        "4 minit 25 saat"
+        "4 minit 40 saat"
       ],
       "optionsEn": [
         "4 minutes 10 seconds",
-        "4 minutes 40 seconds",
+        "4 minutes 25 seconds",
         "4 minutes 4 seconds",
-        "4 minutes 25 seconds"
+        "4 minutes 40 seconds"
       ]
     },
     {
       "q": "一台机器包装 1 箱饮料用 30 秒。包装 8 箱饮料需要多少时间？",
       "options": [
+        "38 秒",
         "240 分钟",
         "2 分钟 40 秒",
-        "38 秒",
         "4 分钟"
       ],
       "marks": 1,
@@ -233,31 +233,31 @@
       "ms": "Sebuah mesin mengambil masa 30 saat untuk membungkus 1 kotak minuman. Berapa lamakah masa untuk membungkus 8 kotak minuman?",
       "en": "A machine takes 30 seconds to pack 1 box of drinks. How long does it take to pack 8 boxes?",
       "optionsPy": [
+        "miǎo",
         "fēn zhōng",
         "fēn zhōng miǎo",
-        "miǎo",
         "fēn zhōng"
       ],
       "optionsMs": [
+        "38 saat",
         "240 minit",
         "2 minit 40 saat",
-        "38 saat",
         "4 minit"
       ],
       "optionsEn": [
+        "38 seconds",
         "240 minutes",
         "2 minutes 40 seconds",
-        "38 seconds",
         "4 minutes"
       ]
     },
     {
       "q": "根据上面的时间表，嘉欣的学习时间共有多少？",
       "options": [
-        "2 小时 5 分钟",
+        "2 小时 25 分钟",
         "1 小时 25 分钟",
         "2 小时 15 分钟",
-        "2 小时 25 分钟"
+        "2 小时 5 分钟"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-5/S3_Q13.png",
@@ -271,25 +271,25 @@
         "xiǎo shí fēn zhōng"
       ],
       "optionsMs": [
-        "2 jam 5 minit",
+        "2 jam 25 minit",
         "1 jam 25 minit",
         "2 jam 15 minit",
-        "2 jam 25 minit"
+        "2 jam 5 minit"
       ],
       "optionsEn": [
-        "2 hours 5 minutes",
+        "2 hours 25 minutes",
         "1 hour 25 minutes",
         "2 hours 15 minutes",
-        "2 hours 25 minutes"
+        "2 hours 5 minutes"
       ]
     },
     {
       "q": "一个时钟每小时慢 2 分钟。中午 12:00 把它调准，到了下午 3:00，这个时钟显示什么时间？",
       "options": [
         "下午 2:54",
-        "下午 2:58",
         "下午 3:00",
-        "下午 3:06"
+        "下午 3:06",
+        "下午 2:58"
       ],
       "marks": 1,
       "py": "yí gè shí zhōng měi xiǎo shí màn fēn zhōng zhōng wǔ bǎ tā tiáo zhǔn dào le xià wǔ zhè ge shí zhōng xiǎn shì shén me shí jiān",
@@ -303,15 +303,15 @@
       ],
       "optionsMs": [
         "2:54 petang",
-        "2:58 petang",
         "3:00 petang",
-        "3:06 petang"
+        "3:06 petang",
+        "2:58 petang"
       ],
       "optionsEn": [
         "2:54 p.m.",
-        "2:58 p.m.",
         "3:00 p.m.",
-        "3:06 p.m."
+        "3:06 p.m.",
+        "2:58 p.m."
       ]
     }
   ],

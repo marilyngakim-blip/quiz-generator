@@ -6,9 +6,9 @@
     {
       "q": "哪一个故事符合算式 462 ÷ 7？",
       "options": [
-        "水蓊有 7 排，每排 462 个，共有多少个？",
-        "有 462 个水蓊，再买 7 个，共有多少个？",
         "有 462 个水蓊，吃了 7 个，还剩多少个？",
+        "有 462 个水蓊，再买 7 个，共有多少个？",
+        "水蓊有 7 排，每排 462 个，共有多少个？",
         "水蓊有 462 个，每 7 个一排，可以排成多少排？"
       ],
       "marks": 1,
@@ -16,30 +16,30 @@
       "ms": "Cerita manakah yang sepadan dengan ayat matematik 462 ÷ 7?",
       "en": "Which story matches the number sentence 462 ÷ 7?",
       "optionsPy": [
-        "shuǐ wěng yǒu pái měi pái gè gòng yǒu duō shǎo gè",
-        "yǒu gè shuǐ wěng zài mǎi gè gòng yǒu duō shǎo gè",
         "yǒu gè shuǐ wěng chī le gè hái shèng duō shǎo gè",
+        "yǒu gè shuǐ wěng zài mǎi gè gòng yǒu duō shǎo gè",
+        "shuǐ wěng yǒu pái měi pái gè gòng yǒu duō shǎo gè",
         "shuǐ wěng yǒu gè měi gè yì pái kě yǐ pái chéng duō shǎo pái"
       ],
       "optionsMs": [
-        "Ada 7 baris jambu air, setiap baris 462 biji. Berapakah jumlahnya?",
-        "Ada 462 biji jambu air. 7 biji lagi dibeli. Berapakah jumlahnya?",
         "Ada 462 biji jambu air. 7 biji dimakan. Berapakah yang tinggal?",
+        "Ada 462 biji jambu air. 7 biji lagi dibeli. Berapakah jumlahnya?",
+        "Ada 7 baris jambu air, setiap baris 462 biji. Berapakah jumlahnya?",
         "Ada 462 biji jambu air, setiap 7 biji satu baris. Berapa baris yang boleh dibuat?"
       ],
       "optionsEn": [
-        "There are 7 rows of water apples with 462 in each row. How many altogether?",
-        "There are 462 water apples. 7 more are bought. How many altogether?",
         "There are 462 water apples. 7 are eaten. How many are left?",
+        "There are 462 water apples. 7 more are bought. How many altogether?",
+        "There are 7 rows of water apples with 462 in each row. How many altogether?",
         "There are 462 water apples, 7 in each row. How many rows can be made?"
       ]
     },
     {
       "q": "一群学生排成 6 列，每列 13 人。学生共有多少人？",
       "options": [
-        "19",
-        "73",
         "68",
+        "73",
+        "19",
         "78"
       ],
       "marks": 1,
@@ -50,9 +50,9 @@
     {
       "q": "停车场三层的空车位分别有 351 个、370 个和 325 个。共有多少个空车位？",
       "options": [
-        "1 036",
-        "946",
         "721",
+        "946",
+        "1 036",
         "1 046"
       ],
       "marks": 1,
@@ -63,8 +63,8 @@
     {
       "q": "问题中问“相差多少”，应该用哪一种运算？",
       "options": [
-        "乘法",
         "除法",
+        "乘法",
         "减法",
         "加法"
       ],
@@ -73,20 +73,20 @@
       "ms": "Jika soalan bertanya \"berapakah bezanya\", operasi apakah yang patut digunakan?",
       "en": "If a question asks \"what is the difference\", which operation should be used?",
       "optionsPy": [
-        "chéng fǎ",
         "chú fǎ",
+        "chéng fǎ",
         "jiǎn fǎ",
         "jiā fǎ"
       ],
       "optionsMs": [
-        "Darab",
         "Bahagi",
+        "Darab",
         "Tolak",
         "Tambah"
       ],
       "optionsEn": [
-        "Multiplication",
         "Division",
+        "Multiplication",
         "Subtraction",
         "Addition"
       ]
@@ -94,8 +94,8 @@
     {
       "q": "有 387 粒碌古果，平分成 9 份。每份有多少粒？",
       "options": [
-        "34",
         "378",
+        "34",
         "43",
         "396"
       ],
@@ -108,9 +108,9 @@
       "q": "文化节的门票编号从 0001 排到 3 000。永发买到编号 0349 的门票（门票按编号顺序卖出）。主办当局还剩多少张票？",
       "options": [
         "2 651",
-        "2 661",
         "2 650",
-        "3 349"
+        "3 349",
+        "2 661"
       ],
       "marks": 1,
       "py": "wén huà jié de mén piào biān hào cóng pái dào yǒng fā mǎi dào biān hào de mén piào mén piào àn biān hào shùn xù mài chū zhǔ bàn dāng jú hái shèng duō shǎo zhāng piào",
@@ -122,8 +122,8 @@
       "options": [
         "506",
         "382",
-        "444",
-        "175"
+        "175",
+        "444"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-2/S6_Q10.png",
@@ -132,42 +132,11 @@
       "en": "Based on the table above, how many points did the blue team get?"
     },
     {
-      "q": "五个人围成一圈玩传手帕游戏，顺时针的次序是：秀婷 → 拉希 → 文龙 → 玲达 → 温妮 → 秀婷。手帕从秀婷开始传，传了 81 次之后，手帕在谁手上？",
-      "options": [
-        "秀婷",
-        "拉希",
-        "温妮",
-        "文龙"
-      ],
-      "marks": 1,
-      "py": "wǔ gè rén wéi chéng yì quān wán chuán shǒu pà yóu xì shùn shí zhēn de cì xù shì xiù tíng lā xī wén lóng líng dá wēn nī xiù tíng shǒu pà cóng xiù tíng kāi shǐ chuán chuán le cì zhī hòu shǒu pà zài shuí shǒu shàng",
-      "ms": "Lima orang duduk dalam bulatan dan bermain hantar sapu tangan. Urutan ikut arah jam ialah: Siew Ting → Rashid → Boon Leong → Linda → Winnie → Siew Ting. Sapu tangan bermula daripada Siew Ting. Selepas dihantar 81 kali, siapakah yang memegang sapu tangan itu?",
-      "en": "Five people sit in a circle and pass a handkerchief. The clockwise order is: Siew Ting → Rashid → Boon Leong → Linda → Winnie → Siew Ting. The handkerchief starts with Siew Ting. After 81 passes, who has it?",
-      "optionsPy": [
-        "xiù tíng",
-        "lā xī",
-        "wēn nī",
-        "wén lóng"
-      ],
-      "optionsMs": [
-        "Siew Ting",
-        "Rashid",
-        "Winnie",
-        "Boon Leong"
-      ],
-      "optionsEn": [
-        "Siew Ting",
-        "Rashid",
-        "Winnie",
-        "Boon Leong"
-      ]
-    },
-    {
       "q": "图形按 ○□□△○□□△○□⋯⋯ 的规律排列。第 59 个图形是什么？",
       "options": [
+        "△",
         "□",
         "◇",
-        "△",
         "○"
       ],
       "marks": 1,
@@ -176,12 +145,43 @@
       "en": "Shapes are arranged in the pattern ○□□△○□□△○□⋯⋯. What is the 59th shape?"
     },
     {
+      "q": "五个人围成一圈玩传手帕游戏，顺时针的次序是：秀婷 → 拉希 → 文龙 → 玲达 → 温妮 → 秀婷。手帕从秀婷开始传，传了 81 次之后，手帕在谁手上？",
+      "options": [
+        "拉希",
+        "温妮",
+        "秀婷",
+        "文龙"
+      ],
+      "marks": 1,
+      "py": "wǔ gè rén wéi chéng yì quān wán chuán shǒu pà yóu xì shùn shí zhēn de cì xù shì xiù tíng lā xī wén lóng líng dá wēn nī xiù tíng shǒu pà cóng xiù tíng kāi shǐ chuán chuán le cì zhī hòu shǒu pà zài shuí shǒu shàng",
+      "ms": "Lima orang duduk dalam bulatan dan bermain hantar sapu tangan. Urutan ikut arah jam ialah: Siew Ting → Rashid → Boon Leong → Linda → Winnie → Siew Ting. Sapu tangan bermula daripada Siew Ting. Selepas dihantar 81 kali, siapakah yang memegang sapu tangan itu?",
+      "en": "Five people sit in a circle and pass a handkerchief. The clockwise order is: Siew Ting → Rashid → Boon Leong → Linda → Winnie → Siew Ting. The handkerchief starts with Siew Ting. After 81 passes, who has it?",
+      "optionsPy": [
+        "lā xī",
+        "wēn nī",
+        "xiù tíng",
+        "wén lóng"
+      ],
+      "optionsMs": [
+        "Rashid",
+        "Winnie",
+        "Siew Ting",
+        "Boon Leong"
+      ],
+      "optionsEn": [
+        "Rashid",
+        "Winnie",
+        "Siew Ting",
+        "Boon Leong"
+      ]
+    },
+    {
       "q": "一个网袋能装 150 至 250 颗洋葱。8 个相同的网袋能装得下 1 500 颗洋葱吗？",
       "options": [
         "能，因为 1 500 在 1 200 和 2 000 之间",
-        "能，因为 1 500 比 1 200 少",
+        "不能，因为 8 × 150 = 1 200，比 1 500 少",
         "不能，因为 8 × 250 = 2 000，比 1 500 多",
-        "不能，因为 8 × 150 = 1 200，比 1 500 少"
+        "能，因为 1 500 比 1 200 少"
       ],
       "marks": 1,
       "py": "yí gè wǎng dài néng zhuāng zhì kē yáng cōng gè xiāng tóng de wǎng dài néng zhuāng de xià kē yáng cōng ma",
@@ -189,21 +189,21 @@
       "en": "One net bag can hold 150 to 250 onions. Can 8 of the same net bags hold 1 500 onions?",
       "optionsPy": [
         "néng yīn wèi zài hé zhī jiān",
-        "néng yīn wèi bǐ shǎo",
+        "bù néng yīn wèi bǐ shǎo",
         "bù néng yīn wèi bǐ duō",
-        "bù néng yīn wèi bǐ shǎo"
+        "néng yīn wèi bǐ shǎo"
       ],
       "optionsMs": [
         "Boleh, kerana 1 500 berada di antara 1 200 dan 2 000",
-        "Boleh, kerana 1 500 kurang daripada 1 200",
+        "Tidak boleh, kerana 8 × 150 = 1 200, kurang daripada 1 500",
         "Tidak boleh, kerana 8 × 250 = 2 000, lebih daripada 1 500",
-        "Tidak boleh, kerana 8 × 150 = 1 200, kurang daripada 1 500"
+        "Boleh, kerana 1 500 kurang daripada 1 200"
       ],
       "optionsEn": [
         "Yes, because 1 500 is between 1 200 and 2 000",
-        "Yes, because 1 500 is less than 1 200",
+        "No, because 8 × 150 = 1 200, which is less than 1 500",
         "No, because 8 × 250 = 2 000, which is more than 1 500",
-        "No, because 8 × 150 = 1 200, which is less than 1 500"
+        "Yes, because 1 500 is less than 1 200"
       ]
     }
   ],

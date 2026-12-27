@@ -69,30 +69,30 @@
       "q": "蛋白质对人体有什么重要性？",
       "options": [
         "能帮助成长",
-        "能提供精力",
         "能使身体保暖",
+        "能提供精力",
         "能调节体温"
       ],
       "marks": 1,
       "py": "dàn bái zhì duì rén tǐ yǒu shén me zhòng yào xìng",
       "optionsPy": [
         "néng bāng zhù chéng zhǎng",
-        "néng tí gōng jīng lì",
         "néng shǐ shēn tǐ bǎo nuǎn",
+        "néng tí gōng jīng lì",
         "néng tiáo jié tǐ wēn"
       ],
       "ms": "Apakah kepentingan protein kepada tubuh?",
       "en": "Why is protein important to the body?",
       "optionsMs": [
         "Membantu pertumbuhan",
-        "Membekalkan tenaga",
         "Memanaskan badan",
+        "Membekalkan tenaga",
         "Mengawal suhu badan"
       ],
       "optionsEn": [
         "Helps growth",
-        "Gives energy",
         "Keeps the body warm",
+        "Gives energy",
         "Controls body temperature"
       ]
     },
@@ -100,60 +100,60 @@
       "q": "哪一种营养素能使身体保暖？",
       "options": [
         "维生素",
-        "膳食纤维",
         "水",
+        "膳食纤维",
         "脂肪"
       ],
       "marks": 1,
       "py": "nǎ yì zhǒng yíng yǎng sù néng shǐ shēn tǐ bǎo nuǎn",
       "optionsPy": [
         "wéi shēng sù",
-        "shàn shí xiān wéi",
         "shuǐ",
+        "shàn shí xiān wéi",
         "zhī fáng"
       ],
       "ms": "Nutrien apakah yang memanaskan badan?",
       "en": "Which nutrient keeps the body warm?",
       "optionsMs": [
         "Vitamin",
-        "Serat",
         "Air",
+        "Serat",
         "Lemak"
       ],
       "optionsEn": [
         "Vitamins",
-        "Fibre",
         "Water",
+        "Fibre",
         "Fat"
       ]
     },
     {
       "q": "西瓜和果汁含有哪一种营养素，能调节体温？",
       "options": [
-        "脂肪",
         "蛋白质",
+        "脂肪",
         "水",
         "碳水化合物"
       ],
       "marks": 1,
       "py": "xī guā hé guǒ zhī hán yǒu nǎ yì zhǒng yíng yǎng sù néng tiáo jié tǐ wēn",
       "optionsPy": [
-        "zhī fáng",
         "dàn bái zhì",
+        "zhī fáng",
         "shuǐ",
         "tàn shuǐ huà hé wù"
       ],
       "ms": "Tembikai dan jus buah mengandungi nutrien apa yang mengawal suhu badan?",
       "en": "Watermelon and fruit juice contain which nutrient that controls body temperature?",
       "optionsMs": [
-        "Lemak",
         "Protein",
+        "Lemak",
         "Air",
         "Karbohidrat"
       ],
       "optionsEn": [
-        "Fat",
         "Protein",
+        "Fat",
         "Water",
         "Carbohydrate"
       ]
@@ -161,65 +161,65 @@
     {
       "q": "根据食物金字塔，哪一类食物要吃得最少？",
       "options": [
-        "饭、面条、面包、谷物、薯类",
-        "脂肪、油、糖、盐",
         "水果",
-        "蔬菜"
+        "脂肪、油、糖、盐",
+        "蔬菜",
+        "饭、面条、面包、谷物、薯类"
       ],
       "marks": 1,
       "image": "img/sains-tahun-3/S5_Q9.png",
       "py": "gēn jù shí wù jīn zì tǎ nǎ yí lèi shí wù yào chī de zuì shǎo",
       "optionsPy": [
-        "fàn miàn tiáo miàn bāo gǔ wù shǔ lèi",
-        "zhī fáng yóu táng yán",
         "shuǐ guǒ",
-        "shū cài"
+        "zhī fáng yóu táng yán",
+        "shū cài",
+        "fàn miàn tiáo miàn bāo gǔ wù shǔ lèi"
       ],
       "ms": "Berdasarkan piramid makanan, kumpulan makanan manakah yang perlu dimakan paling sedikit?",
       "en": "Based on the food pyramid, which food group should we eat the least?",
       "optionsMs": [
-        "Nasi, mi, roti, bijirin, ubi-ubian",
-        "Lemak, minyak, gula, garam",
         "Buah-buahan",
-        "Sayur-sayuran"
+        "Lemak, minyak, gula, garam",
+        "Sayur-sayuran",
+        "Nasi, mi, roti, bijirin, ubi-ubian"
       ],
       "optionsEn": [
-        "Rice, noodles, bread, cereals, tubers",
-        "Fat, oil, sugar, salt",
         "Fruits",
-        "Vegetables"
+        "Fat, oil, sugar, salt",
+        "Vegetables",
+        "Rice, noodles, bread, cereals, tubers"
       ]
     },
     {
       "q": "根据食物金字塔，哪一类食物要吃足够的分量？",
       "options": [
-        "牛奶和奶制品",
         "鱼肉、鸡肉、牛肉和豆类",
+        "脂肪、油、糖、盐",
         "饭、面条、面包、谷物、薯类",
-        "脂肪、油、糖、盐"
+        "牛奶和奶制品"
       ],
       "marks": 1,
       "image": "img/sains-tahun-3/S5_Q9.png",
       "py": "gēn jù shí wù jīn zì tǎ nǎ yí lèi shí wù yào chī zú gòu de fèn liàng",
       "optionsPy": [
-        "niú nǎi hé nǎi zhì pǐn",
         "yú ròu jī ròu niú ròu hé dòu lèi",
+        "zhī fáng yóu táng yán",
         "fàn miàn tiáo miàn bāo gǔ wù shǔ lèi",
-        "zhī fáng yóu táng yán"
+        "niú nǎi hé nǎi zhì pǐn"
       ],
       "ms": "Berdasarkan piramid makanan, kumpulan makanan manakah yang perlu dimakan secukupnya?",
       "en": "Based on the food pyramid, which food group should we eat in enough amounts?",
       "optionsMs": [
-        "Susu dan hasil tenusu",
         "Ikan, ayam, daging lembu dan kekacang",
+        "Lemak, minyak, gula, garam",
         "Nasi, mi, roti, bijirin, ubi-ubian",
-        "Lemak, minyak, gula, garam"
+        "Susu dan hasil tenusu"
       ],
       "optionsEn": [
-        "Milk and dairy products",
         "Fish, chicken, beef and beans",
+        "Fat, oil, sugar, salt",
         "Rice, noodles, bread, cereals, tubers",
-        "Fat, oil, sugar, salt"
+        "Milk and dairy products"
       ]
     },
     {
@@ -256,62 +256,62 @@
     {
       "q": "为了拥有健康的身体，我们的日常饮食应该怎样？",
       "options": [
-        "只喝汽水",
-        "少油、少盐和少糖",
         "不吃早餐",
-        "多油、多盐和多糖"
+        "少油、少盐和少糖",
+        "多油、多盐和多糖",
+        "只喝汽水"
       ],
       "marks": 1,
       "py": "wèi le yōng yǒu jiàn kāng de shēn tǐ wǒ men de rì cháng yǐn shí yīng gāi zěn yàng",
       "optionsPy": [
-        "zhǐ hē qì shuǐ",
-        "shǎo yóu shǎo yán hé shǎo táng",
         "bù chī zǎo cān",
-        "duō yóu duō yán hé duō táng"
+        "shǎo yóu shǎo yán hé shǎo táng",
+        "duō yóu duō yán hé duō táng",
+        "zhǐ hē qì shuǐ"
       ],
       "ms": "Untuk mendapat badan yang sihat, bagaimanakah makanan harian kita sepatutnya?",
       "en": "To have a healthy body, what should our daily diet be like?",
       "optionsMs": [
-        "Minum minuman bergas sahaja",
-        "Kurang minyak, kurang garam dan kurang gula",
         "Tidak makan sarapan",
-        "Banyak minyak, banyak garam dan banyak gula"
+        "Kurang minyak, kurang garam dan kurang gula",
+        "Banyak minyak, banyak garam dan banyak gula",
+        "Minum minuman bergas sahaja"
       ],
       "optionsEn": [
-        "Drink only fizzy drinks",
-        "Less oil, less salt and less sugar",
         "Skip breakfast",
-        "Lots of oil, lots of salt and lots of sugar"
+        "Less oil, less salt and less sugar",
+        "Lots of oil, lots of salt and lots of sugar",
+        "Drink only fizzy drinks"
       ]
     },
     {
       "q": "一个人很少吃蔬菜和水果。他最可能会遇到什么问题？",
       "options": [
         "长得太高",
-        "体温太低",
         "牙齿太多",
+        "体温太低",
         "便秘"
       ],
       "marks": 1,
       "py": "yí gè rén hěn shǎo chī shū cài hé shuǐ guǒ tā zuì kě néng huì yù dào shén me wèn tí",
       "optionsPy": [
         "zhǎng de tài gāo",
-        "tǐ wēn tài dī",
         "yá chǐ tài duō",
+        "tǐ wēn tài dī",
         "biàn mì"
       ],
       "ms": "Seseorang jarang makan sayur dan buah. Apakah masalah yang paling mungkin dialaminya?",
       "en": "A person seldom eats vegetables and fruit. Which problem is that person most likely to have?",
       "optionsMs": [
         "Menjadi terlalu tinggi",
-        "Suhu badan terlalu rendah",
         "Gigi terlalu banyak",
+        "Suhu badan terlalu rendah",
         "Sembelit"
       ],
       "optionsEn": [
         "Growing too tall",
-        "Body temperature too low",
         "Too many teeth",
+        "Body temperature too low",
         "Constipation"
       ]
     }

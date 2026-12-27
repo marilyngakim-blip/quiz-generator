@@ -8,8 +8,8 @@
       "options": [
         "60%",
         "40%",
-        "4%",
-        "⁠0.4%"
+        "⁠0.4%",
+        "4%"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-3/S4_Q1.png",
@@ -20,9 +20,9 @@
     {
       "q": "52% 读作什么？",
       "options": [
-        "百分之二十五",
-        "五十二分之一百",
         "五十二百分",
+        "五十二分之一百",
+        "百分之二十五",
         "百分之五十二"
       ],
       "marks": 1,
@@ -30,21 +30,21 @@
       "ms": "Bagaimanakah 52% dibaca?",
       "en": "How is 52% read?",
       "optionsPy": [
-        "bǎi fēn zhī èr shí wǔ",
-        "wǔ shí èr fēn zhī yì bǎi",
         "wǔ shí èr bǎi fēn",
+        "wǔ shí èr fēn zhī yì bǎi",
+        "bǎi fēn zhī èr shí wǔ",
         "bǎi fēn zhī wǔ shí èr"
       ],
       "optionsMs": [
-        "dua puluh lima peratus",
-        "seratus per lima puluh dua",
         "lima puluh dua perseratus",
+        "seratus per lima puluh dua",
+        "dua puluh lima peratus",
         "lima puluh dua peratus"
       ],
       "optionsEn": [
-        "twenty-five percent",
-        "one hundred over fifty-two",
         "fifty-two hundred",
+        "one hundred over fifty-two",
+        "twenty-five percent",
         "fifty-two percent"
       ]
     },
@@ -65,9 +65,9 @@
       "q": "把 0.32 写成百分比。",
       "options": [
         "32%",
+        "68%",
         "⁠3.2%",
-        "⁠0.32%",
-        "68%"
+        "⁠0.32%"
       ],
       "marks": 1,
       "py": "bǎ xiě chéng bǎi fēn bǐ",
@@ -77,20 +77,20 @@
     {
       "q": "40% + 52% = ？",
       "options": [
-        "88%",
         "12%",
+        "82%",
         "92%",
-        "82%"
+        "88%"
       ],
       "marks": 1
     },
     {
       "q": "生活营有 100 个小孩，其中 38% 是男孩。有多少个女孩？",
       "options": [
-        "138",
         "38",
+        "72",
         "62",
-        "72"
+        "138"
       ],
       "marks": 1,
       "py": "shēng huó yíng yǒu gè xiǎo hái qí zhōng shì nán hái yǒu duō shǎo gè nǚ hái",
@@ -98,12 +98,56 @@
       "en": "There are 100 children at a camp, and 38% of them are boys. How many girls are there?"
     },
     {
+      "q": "胜洋搓了 0.18 的汤圆，薇薇搓了 19% 的汤圆。谁搓得比较多？",
+      "options": [
+        "薇薇，因为 19% = 0.19，比 0.18 大",
+        "两个人搓得一样多",
+        "胜洋，因为 0.18 是小数，比较大",
+        "胜洋，因为 0.18 = 18%，比 19% 大"
+      ],
+      "marks": 1,
+      "py": "shèng yáng cuō le de tāng yuán wēi wēi cuō le de tāng yuán shuí cuō de bǐ jiào duō",
+      "ms": "Seng Yong menggolek 0.18 daripada ladu dan Wei Wei menggolek 19% daripada ladu. Siapakah yang menggolek lebih banyak?",
+      "en": "Seng Yong rolled 0.18 of the rice balls and Wei Wei rolled 19%. Who rolled more?",
+      "optionsPy": [
+        "wēi wēi yīn wèi bǐ dà",
+        "liǎng gè rén cuō dé yí yàng duō",
+        "shèng yáng yīn wèi shì xiǎo shù bǐ jiào dà",
+        "shèng yáng yīn wèi bǐ dà"
+      ],
+      "optionsMs": [
+        "Wei Wei, kerana 19% = 0.19, lebih besar daripada 0.18",
+        "Kedua-duanya menggolek sama banyak",
+        "Seng Yong, kerana 0.18 ialah perpuluhan, jadi lebih besar",
+        "Seng Yong, kerana 0.18 = 18%, lebih besar daripada 19%"
+      ],
+      "optionsEn": [
+        "Wei Wei, because 19% = 0.19, which is greater than 0.18",
+        "They both rolled the same amount",
+        "Seng Yong, because 0.18 is a decimal, so it is bigger",
+        "Seng Yong, because 0.18 = 18%, which is greater than 19%"
+      ]
+    },
+    {
+      "q": "心悦比景鸿高 0.08 m，启明比心悦高 0.15 m。启明比景鸿高多少 m？",
+      "options": [
+        "0.13 m",
+        "0.23 m",
+        "0.32 m",
+        "0.07 m"
+      ],
+      "marks": 1,
+      "py": "xīn yuè bǐ jǐng hóng gāo qǐ míng bǐ xīn yuè gāo qǐ míng bǐ jǐng hóng gāo duō shǎo",
+      "ms": "Sim Yuet 0.08 m lebih tinggi daripada Keng Hong, dan Kai Ming 0.15 m lebih tinggi daripada Sim Yuet. Berapa m Kai Ming lebih tinggi daripada Keng Hong?",
+      "en": "Sim Yuet is 0.08 m taller than Keng Hong, and Kai Ming is 0.15 m taller than Sim Yuet. How many m taller is Kai Ming than Keng Hong?"
+    },
+    {
       "q": "根据上面的百格图，红色占 30%，其余的格子要涂上蓝色和黄色，而且两种颜色的格子一样多。蓝色要涂多少格？",
       "options": [
-        "35",
         "70",
         "40",
-        "30"
+        "30",
+        "35"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-3/S4_Q10.png",
@@ -112,55 +156,11 @@
       "en": "Based on the hundred square above, red is 30%. The remaining squares are to be coloured blue and yellow, with the same number of each. How many squares should be blue?"
     },
     {
-      "q": "胜洋搓了 0.18 的汤圆，薇薇搓了 19% 的汤圆。谁搓得比较多？",
-      "options": [
-        "胜洋，因为 0.18 是小数，比较大",
-        "薇薇，因为 19% = 0.19，比 0.18 大",
-        "两个人搓得一样多",
-        "胜洋，因为 0.18 = 18%，比 19% 大"
-      ],
-      "marks": 1,
-      "py": "shèng yáng cuō le de tāng yuán wēi wēi cuō le de tāng yuán shuí cuō de bǐ jiào duō",
-      "ms": "Seng Yong menggolek 0.18 daripada ladu dan Wei Wei menggolek 19% daripada ladu. Siapakah yang menggolek lebih banyak?",
-      "en": "Seng Yong rolled 0.18 of the rice balls and Wei Wei rolled 19%. Who rolled more?",
-      "optionsPy": [
-        "shèng yáng yīn wèi shì xiǎo shù bǐ jiào dà",
-        "wēi wēi yīn wèi bǐ dà",
-        "liǎng gè rén cuō dé yí yàng duō",
-        "shèng yáng yīn wèi bǐ dà"
-      ],
-      "optionsMs": [
-        "Seng Yong, kerana 0.18 ialah perpuluhan, jadi lebih besar",
-        "Wei Wei, kerana 19% = 0.19, lebih besar daripada 0.18",
-        "Kedua-duanya menggolek sama banyak",
-        "Seng Yong, kerana 0.18 = 18%, lebih besar daripada 19%"
-      ],
-      "optionsEn": [
-        "Seng Yong, because 0.18 is a decimal, so it is bigger",
-        "Wei Wei, because 19% = 0.19, which is greater than 0.18",
-        "They both rolled the same amount",
-        "Seng Yong, because 0.18 = 18%, which is greater than 19%"
-      ]
-    },
-    {
-      "q": "心悦比景鸿高 0.08 m，启明比心悦高 0.15 m。启明比景鸿高多少 m？",
-      "options": [
-        "0.32 m",
-        "0.07 m",
-        "0.13 m",
-        "0.23 m"
-      ],
-      "marks": 1,
-      "py": "xīn yuè bǐ jǐng hóng gāo qǐ míng bǐ xīn yuè gāo qǐ míng bǐ jǐng hóng gāo duō shǎo",
-      "ms": "Sim Yuet 0.08 m lebih tinggi daripada Keng Hong, dan Kai Ming 0.15 m lebih tinggi daripada Sim Yuet. Berapa m Kai Ming lebih tinggi daripada Keng Hong?",
-      "en": "Sim Yuet is 0.08 m taller than Keng Hong, and Kai Ming is 0.15 m taller than Sim Yuet. How many m taller is Kai Ming than Keng Hong?"
-    },
-    {
       "q": "乐儿有 8 支蓝笔、12 支红笔和 16 支黑笔。她把每种颜色的笔都送出 ¹⁄₄。乐儿共送出多少支笔？",
       "options": [
-        "12",
-        "3",
         "36",
+        "3",
+        "12",
         "9"
       ],
       "marks": 1,

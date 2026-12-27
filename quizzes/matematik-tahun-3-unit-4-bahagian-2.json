@@ -6,10 +6,10 @@
     {
       "q": "10 × RM3 = ？",
       "options": [
-        "RM300",
-        "RM30",
         "RM13",
-        "RM3"
+        "RM30",
+        "RM3",
+        "RM300"
       ],
       "marks": 1
     },
@@ -26,10 +26,10 @@
     {
       "q": "4 × RM215 = ？",
       "options": [
-        "RM840",
         "RM219",
+        "RM820",
         "RM860",
-        "RM820"
+        "RM840"
       ],
       "marks": 1
     },
@@ -37,8 +37,8 @@
       "q": "RM96 ÷ 4 = ？",
       "options": [
         "RM24",
-        "RM92",
         "RM23",
+        "RM92",
         "RM42"
       ],
       "marks": 1
@@ -47,8 +47,8 @@
       "q": "3 × RM12.50 = ？",
       "options": [
         "RM37.50",
-        "RM36.50",
         "RM37.05",
+        "RM36.50",
         "RM15.50"
       ],
       "marks": 1
@@ -57,8 +57,8 @@
       "q": "哥哥每期还贷学金 RM460。他还了 3 期，共还了多少钱？",
       "options": [
         "RM1 380",
-        "RM463",
         "RM1 480",
+        "RM463",
         "RM1 280"
       ],
       "marks": 1,
@@ -71,8 +71,8 @@
       "options": [
         "RM6 250",
         "RM250",
-        "RM1 245",
-        "RM205"
+        "RM205",
+        "RM1 245"
       ],
       "marks": 1,
       "py": "gè rén gòng juān le měi rén juān de qián yí yàng duō píng jūn měi rén juān le duō shǎo qián",
@@ -80,12 +80,25 @@
       "en": "5 people donated RM1 250 altogether, each giving the same amount. On average, how much did each person donate?"
     },
     {
+      "q": "学校把 RM2 450 平分给 7 个班。每个班得多少钱？",
+      "options": [
+        "RM305",
+        "RM350",
+        "RM2 443",
+        "RM17 150"
+      ],
+      "marks": 1,
+      "py": "xué xiào bǎ píng fēn gěi gè bān měi gè bān dé duō shǎo qián",
+      "ms": "Sekolah membahagikan RM2 450 sama banyak kepada 7 buah kelas. Berapakah yang diterima oleh setiap kelas?",
+      "en": "The school shares RM2 450 equally among 7 classes. How much does each class get?"
+    },
+    {
       "q": "RM45.60 ÷ 4 = ？",
       "options": [
-        "RM11.15",
-        "RM11.40",
         "RM41.60",
-        "RM10.40"
+        "RM10.40",
+        "RM11.15",
+        "RM11.40"
       ],
       "marks": 1
     },
@@ -102,19 +115,6 @@
       "py": "gēn jù shàng biǎo mǎi běn bǐ jì běn hé zhī qiān bǐ gòng xū fù duō shǎo qián",
       "ms": "Berdasarkan jadual di atas, berapakah perlu dibayar untuk membeli 5 buah buku nota dan 2 batang pensel?",
       "en": "Based on the table above, how much must be paid for 5 notebooks and 2 pencils?"
-    },
-    {
-      "q": "学校把 RM2 450 平分给 7 个班。每个班得多少钱？",
-      "options": [
-        "RM2 443",
-        "RM305",
-        "RM17 150",
-        "RM350"
-      ],
-      "marks": 1,
-      "py": "xué xiào bǎ píng fēn gěi gè bān měi gè bān dé duō shǎo qián",
-      "ms": "Sekolah membahagikan RM2 450 sama banyak kepada 7 buah kelas. Berapakah yang diterima oleh setiap kelas?",
-      "en": "The school shares RM2 450 equally among 7 classes. How much does each class get?"
     }
   ],
   "pinyin": true

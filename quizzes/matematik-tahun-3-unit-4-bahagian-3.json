@@ -7,8 +7,8 @@
       "q": "印度尼西亚的钱币单位是什么？",
       "options": [
         "卢比",
-        "瑞尔",
         "铢",
+        "瑞尔",
         "基普"
       ],
       "marks": 1,
@@ -17,60 +17,60 @@
       "en": "What is the currency unit of Indonesia?",
       "optionsPy": [
         "lú bǐ",
-        "ruì ěr",
         "zhū",
+        "ruì ěr",
         "jī pǔ"
       ],
       "optionsMs": [
         "rupiah",
-        "riel",
         "baht",
+        "riel",
         "kip"
       ],
       "optionsEn": [
         "rupiah",
-        "riel",
         "baht",
+        "riel",
         "kip"
       ]
     },
     {
       "q": "菲律宾的钱币单位是什么？",
       "options": [
-        "镑",
-        "比索",
         "瑞尔",
-        "卢比"
+        "比索",
+        "卢比",
+        "镑"
       ],
       "marks": 1,
       "py": "fēi lǜ bīn de qián bì dān wèi shì shén me",
       "ms": "Apakah unit mata wang Filipina?",
       "en": "What is the currency unit of the Philippines?",
       "optionsPy": [
-        "bàng",
-        "bǐ suǒ",
         "ruì ěr",
-        "lú bǐ"
+        "bǐ suǒ",
+        "lú bǐ",
+        "bàng"
       ],
       "optionsMs": [
-        "paun",
-        "peso",
         "riel",
-        "rupee"
+        "peso",
+        "rupee",
+        "paun"
       ],
       "optionsEn": [
-        "pound",
-        "peso",
         "riel",
-        "rupee"
+        "peso",
+        "rupee",
+        "pound"
       ]
     },
     {
       "q": "根据上表，1 令吉可兑换多少泰国铢？",
       "options": [
-        "0.33 铢",
-        "7.91 铢",
         "984 铢",
+        "7.91 铢",
+        "0.33 铢",
         "13.01 铢"
       ],
       "marks": 1,
@@ -85,15 +85,15 @@
         "zhū"
       ],
       "optionsMs": [
-        "0.33 baht",
-        "7.91 baht",
         "984 baht",
+        "7.91 baht",
+        "0.33 baht",
         "13.01 baht"
       ],
       "optionsEn": [
-        "0.33 baht",
-        "7.91 baht",
         "984 baht",
+        "7.91 baht",
+        "0.33 baht",
         "13.01 baht"
       ]
     },
@@ -102,8 +102,8 @@
       "options": [
         "食物",
         "电子游戏",
-        "零食",
-        "玩具"
+        "玩具",
+        "零食"
       ],
       "marks": 1,
       "py": "yǐ xià nǎ yí gè shì xū qiú de wù pǐn",
@@ -112,20 +112,20 @@
       "optionsPy": [
         "shí wù",
         "diàn zǐ yóu xì",
-        "líng shí",
-        "wán jù"
+        "wán jù",
+        "líng shí"
       ],
       "optionsMs": [
         "Makanan",
         "Permainan video",
-        "Makanan ringan",
-        "Mainan"
+        "Mainan",
+        "Makanan ringan"
       ],
       "optionsEn": [
         "Food",
         "Video games",
-        "Snacks",
-        "Toys"
+        "Toys",
+        "Snacks"
       ]
     },
     {
@@ -162,9 +162,9 @@
     {
       "q": "根据上表，1 令吉可兑换的哪一种钱币，数目最大？",
       "options": [
+        "柬埔寨瑞尔",
         "老挝基普",
         "印度尼西亚卢比",
-        "柬埔寨瑞尔",
         "越南盾"
       ],
       "marks": 1,
@@ -173,53 +173,22 @@
       "ms": "Berdasarkan jadual di atas, mata wang manakah yang memberikan nombor paling besar bagi 1 ringgit?",
       "en": "Based on the table above, which currency gives the biggest number for 1 ringgit?",
       "optionsPy": [
+        "jiǎn pǔ zhài ruì ěr",
         "lǎo wō jī pǔ",
         "yìn dù ní xī yà lú bǐ",
-        "jiǎn pǔ zhài ruì ěr",
         "yuè nán dùn"
       ],
       "optionsMs": [
+        "Riel Kemboja",
         "Kip Laos",
         "Rupiah Indonesia",
-        "Riel Kemboja",
         "Dong Vietnam"
       ],
       "optionsEn": [
+        "Cambodian riel",
         "Lao kip",
         "Indonesian rupiah",
-        "Cambodian riel",
         "Vietnamese dong"
-      ]
-    },
-    {
-      "q": "以下关于投资的叙述，哪一个是正确的？",
-      "options": [
-        "投资不会有任何风险",
-        "投资的回报一定比银行利息少",
-        "投资可能会失败，也可能获得比银行利息更多的回报",
-        "投资一定会成功"
-      ],
-      "marks": 1,
-      "py": "yǐ xià guān yú tóu zī de xù shù nǎ yí gè shì zhèng què de",
-      "ms": "Pernyataan manakah tentang pelaburan yang betul?",
-      "en": "Which statement about investing is correct?",
-      "optionsPy": [
-        "tóu zī bú huì yǒu rèn hé fēng xiǎn",
-        "tóu zī de huí bào yí dìng bǐ yín háng lì xī shǎo",
-        "tóu zī kě néng huì shī bài yě kě néng huò dé bǐ yín háng lì xī gèng duō de huí bào",
-        "tóu zī yí dìng huì chéng gōng"
-      ],
-      "optionsMs": [
-        "Pelaburan tidak ada sebarang risiko",
-        "Pulangan pelaburan pasti kurang daripada faedah bank",
-        "Pelaburan mungkin gagal, dan mungkin juga memberikan pulangan lebih tinggi daripada faedah bank",
-        "Pelaburan pasti berjaya"
-      ],
-      "optionsEn": [
-        "Investing has no risk at all",
-        "Investment returns are always less than bank interest",
-        "An investment may fail, or it may give a higher return than bank interest",
-        "Investing always succeeds"
       ]
     },
     {
@@ -227,8 +196,8 @@
       "options": [
         "RM18",
         "RM12",
-        "RM30",
-        "RM10"
+        "RM10",
+        "RM30"
       ],
       "marks": 1,
       "py": "ā míng měi xīng qī de líng yòng shì tā chǔ xù juān xiàn qí yú de qián yòng lái xiāo fèi tā yòng duō shǎo qián lái xiāo fèi",
@@ -240,8 +209,8 @@
       "options": [
         "165",
         "195",
-        "12",
-        "10"
+        "10",
+        "12"
       ],
       "marks": 1,
       "py": "měi měi měi xīng qī chǔ xù tā yào chǔ xù mǎi shū bāo tā xū yào chǔ xù jǐ gè xīng qī",
@@ -249,11 +218,42 @@
       "en": "Mei Mei saves RM15 every week. She needs to save RM180 to buy a school bag. How many weeks must she save?"
     },
     {
+      "q": "以下关于投资的叙述，哪一个是正确的？",
+      "options": [
+        "投资不会有任何风险",
+        "投资一定会成功",
+        "投资可能会失败，也可能获得比银行利息更多的回报",
+        "投资的回报一定比银行利息少"
+      ],
+      "marks": 1,
+      "py": "yǐ xià guān yú tóu zī de xù shù nǎ yí gè shì zhèng què de",
+      "ms": "Pernyataan manakah tentang pelaburan yang betul?",
+      "en": "Which statement about investing is correct?",
+      "optionsPy": [
+        "tóu zī bú huì yǒu rèn hé fēng xiǎn",
+        "tóu zī yí dìng huì chéng gōng",
+        "tóu zī kě néng huì shī bài yě kě néng huò dé bǐ yín háng lì xī gèng duō de huí bào",
+        "tóu zī de huí bào yí dìng bǐ yín háng lì xī shǎo"
+      ],
+      "optionsMs": [
+        "Pelaburan tidak ada sebarang risiko",
+        "Pelaburan pasti berjaya",
+        "Pelaburan mungkin gagal, dan mungkin juga memberikan pulangan lebih tinggi daripada faedah bank",
+        "Pulangan pelaburan pasti kurang daripada faedah bank"
+      ],
+      "optionsEn": [
+        "Investing has no risk at all",
+        "Investing always succeeds",
+        "An investment may fail, or it may give a higher return than bank interest",
+        "Investment returns are always less than bank interest"
+      ]
+    },
+    {
       "q": "哪一个故事符合算式 4 × RM50？",
       "options": [
         "有 RM50，用了 RM4，还剩多少钱？",
-        "有 RM50，再得到 RM4，共有多少钱？",
         "把 RM50 平分给 4 个人，每人得多少钱？",
+        "有 RM50，再得到 RM4，共有多少钱？",
         "4 个学生，每人捐 RM50，共捐多少钱？"
       ],
       "marks": 1,
@@ -262,20 +262,20 @@
       "en": "Which story matches the number sentence 4 × RM50?",
       "optionsPy": [
         "yǒu yòng le hái shèng duō shǎo qián",
-        "yǒu zài dé dào gòng yǒu duō shǎo qián",
         "bǎ píng fēn gěi gè rén měi rén dé duō shǎo qián",
+        "yǒu zài dé dào gòng yǒu duō shǎo qián",
         "gè xué shēng měi rén juān gòng juān duō shǎo qián"
       ],
       "optionsMs": [
         "Ada RM50, menggunakan RM4. Berapakah bakinya?",
-        "Ada RM50, mendapat RM4 lagi. Berapakah jumlahnya?",
         "RM50 dibahagi sama banyak kepada 4 orang. Berapakah setiap orang dapat?",
+        "Ada RM50, mendapat RM4 lagi. Berapakah jumlahnya?",
         "4 orang murid, setiap orang menderma RM50. Berapakah jumlah derma?"
       ],
       "optionsEn": [
         "You have RM50 and use RM4. How much is left?",
-        "You have RM50 and get RM4 more. How much altogether?",
         "RM50 is shared equally among 4 people. How much does each get?",
+        "You have RM50 and get RM4 more. How much altogether?",
         "4 pupils each donate RM50. How much is donated altogether?"
       ]
     }

@@ -71,9 +71,9 @@
       "q": "根据上图，学校的西边是什么？",
       "options": [
         "图书馆",
-        "动物园",
         "医院",
-        "体育馆"
+        "体育馆",
+        "动物园"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-8/S1_Q4.png",
@@ -82,30 +82,30 @@
       "en": "Based on the diagram above, what is to the west of the school?",
       "optionsPy": [
         "tú shū guǎn",
-        "dòng wù yuán",
         "yī yuàn",
-        "tǐ yù guǎn"
+        "tǐ yù guǎn",
+        "dòng wù yuán"
       ],
       "optionsMs": [
         "Perpustakaan",
-        "Zoo",
         "Hospital",
-        "Dewan sukan"
+        "Dewan sukan",
+        "Zoo"
       ],
       "optionsEn": [
         "Library",
-        "Zoo",
         "Hospital",
-        "Sports hall"
+        "Sports hall",
+        "Zoo"
       ]
     },
     {
       "q": "根据上图，体育馆在学校的哪一边？",
       "options": [
-        "北边",
-        "南边",
         "西边",
-        "东边"
+        "南边",
+        "东边",
+        "北边"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-8/S1_Q4.png",
@@ -113,31 +113,31 @@
       "ms": "Berdasarkan rajah di atas, dewan sukan terletak di sebelah mana sekolah?",
       "en": "Based on the diagram above, on which side of the school is the sports hall?",
       "optionsPy": [
-        "běi biān",
-        "nán biān",
         "xī biān",
-        "dōng biān"
+        "nán biān",
+        "dōng biān",
+        "běi biān"
       ],
       "optionsMs": [
-        "Utara",
-        "Selatan",
         "Barat",
-        "Timur"
+        "Selatan",
+        "Timur",
+        "Utara"
       ],
       "optionsEn": [
-        "North",
-        "South",
         "West",
-        "East"
+        "South",
+        "East",
+        "North"
       ]
     },
     {
       "q": "根据上图，坐在第 6 列、第 2 行的是谁？",
       "options": [
-        "杰雄",
+        "小玲",
         "美华",
         "志强",
-        "小玲"
+        "杰雄"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-8/S1_Q8.png",
@@ -145,22 +145,22 @@
       "ms": "Berdasarkan rajah di atas, siapakah yang duduk di lajur ke-6, baris ke-2?",
       "en": "Based on the diagram above, who sits in column 6, row 2?",
       "optionsPy": [
-        "jié xióng",
+        "xiǎo líng",
         "měi huá",
         "zhì qiáng",
-        "xiǎo líng"
+        "jié xióng"
       ],
       "optionsMs": [
-        "Jie Xiong",
+        "Xiao Ling",
         "Mei Hua",
         "Zhi Qiang",
-        "Xiao Ling"
+        "Jie Xiong"
       ],
       "optionsEn": [
-        "Jie Xiong",
+        "Xiao Ling",
         "Mei Hua",
         "Zhi Qiang",
-        "Xiao Ling"
+        "Jie Xiong"
       ]
     },
     {
@@ -196,44 +196,12 @@
       ]
     },
     {
-      "q": "根据上图，从小玲的座位向右 5 格、向上 2 格，是谁的座位？",
-      "options": [
-        "美华",
-        "杰雄",
-        "志强",
-        "小玲"
-      ],
-      "marks": 1,
-      "image": "img/matematik-tahun-3-unit-8/S1_Q8.png",
-      "py": "gēn jù shàng tú cóng xiǎo líng de zuò wèi xiàng yòu gé xiàng shàng gé shì shéi de zuò wèi",
-      "ms": "Berdasarkan rajah di atas, dari tempat duduk Xiao Ling, 5 petak ke kanan dan 2 petak ke atas ialah tempat duduk siapa?",
-      "en": "Based on the diagram above, from Xiao Ling's seat, whose seat is 5 squares right and 2 squares up?",
-      "optionsPy": [
-        "měi huá",
-        "jié xióng",
-        "zhì qiáng",
-        "xiǎo líng"
-      ],
-      "optionsMs": [
-        "Mei Hua",
-        "Jie Xiong",
-        "Zhi Qiang",
-        "Xiao Ling"
-      ],
-      "optionsEn": [
-        "Mei Hua",
-        "Jie Xiong",
-        "Zhi Qiang",
-        "Xiao Ling"
-      ]
-    },
-    {
       "q": "根据上图，“车”在哪里？",
       "options": [
-        "E1",
+        "F2",
         "D7",
         "F1",
-        "F2"
+        "E1"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-8/S1_Q11.png",
@@ -242,44 +210,12 @@
       "en": "Based on the diagram above, where is the \"rook\"?"
     },
     {
-      "q": "根据上图，从 D2 向上走 5 格，会到达哪一个棋子？",
-      "options": [
-        "马",
-        "兵",
-        "车",
-        "后"
-      ],
-      "marks": 1,
-      "image": "img/matematik-tahun-3-unit-8/S1_Q11.png",
-      "py": "gēn jù shàng tú cóng xiàng shàng zǒu gé huì dào dá nǎ yí gè qí zi",
-      "ms": "Berdasarkan rajah di atas, jika bergerak 5 petak ke atas dari D2, buah catur manakah yang akan dicapai?",
-      "en": "Based on the diagram above, moving 5 squares up from D2, which chess piece do you reach?",
-      "optionsPy": [
-        "mǎ",
-        "bīng",
-        "chē",
-        "hòu"
-      ],
-      "optionsMs": [
-        "Kuda",
-        "Bidak",
-        "Tir",
-        "Menteri"
-      ],
-      "optionsEn": [
-        "Knight",
-        "Pawn",
-        "Rook",
-        "Queen"
-      ]
-    },
-    {
       "q": "根据上图，以下哪一个位置没有人坐？",
       "options": [
         "第 4 列，第 4 行",
         "第 2 列，第 1 行",
-        "第 6 列，第 2 行",
-        "第 1 列，第 1 行"
+        "第 1 列，第 1 行",
+        "第 6 列，第 2 行"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-8/S1_Q8.png",
@@ -295,14 +231,78 @@
       "optionsMs": [
         "Lajur ke-4, baris ke-4",
         "Lajur ke-2, baris ke-1",
-        "Lajur ke-6, baris ke-2",
-        "Lajur ke-1, baris ke-1"
+        "Lajur ke-1, baris ke-1",
+        "Lajur ke-6, baris ke-2"
       ],
       "optionsEn": [
         "Column 4, row 4",
         "Column 2, row 1",
-        "Column 6, row 2",
-        "Column 1, row 1"
+        "Column 1, row 1",
+        "Column 6, row 2"
+      ]
+    },
+    {
+      "q": "根据上图，从小玲的座位向右 5 格、向上 2 格，是谁的座位？",
+      "options": [
+        "志强",
+        "杰雄",
+        "小玲",
+        "美华"
+      ],
+      "marks": 1,
+      "image": "img/matematik-tahun-3-unit-8/S1_Q8.png",
+      "py": "gēn jù shàng tú cóng xiǎo líng de zuò wèi xiàng yòu gé xiàng shàng gé shì shéi de zuò wèi",
+      "ms": "Berdasarkan rajah di atas, dari tempat duduk Xiao Ling, 5 petak ke kanan dan 2 petak ke atas ialah tempat duduk siapa?",
+      "en": "Based on the diagram above, from Xiao Ling's seat, whose seat is 5 squares right and 2 squares up?",
+      "optionsPy": [
+        "zhì qiáng",
+        "jié xióng",
+        "xiǎo líng",
+        "měi huá"
+      ],
+      "optionsMs": [
+        "Zhi Qiang",
+        "Jie Xiong",
+        "Xiao Ling",
+        "Mei Hua"
+      ],
+      "optionsEn": [
+        "Zhi Qiang",
+        "Jie Xiong",
+        "Xiao Ling",
+        "Mei Hua"
+      ]
+    },
+    {
+      "q": "根据上图，从 D2 向上走 5 格，会到达哪一个棋子？",
+      "options": [
+        "兵",
+        "后",
+        "车",
+        "马"
+      ],
+      "marks": 1,
+      "image": "img/matematik-tahun-3-unit-8/S1_Q11.png",
+      "py": "gēn jù shàng tú cóng xiàng shàng zǒu gé huì dào dá nǎ yí gè qí zi",
+      "ms": "Berdasarkan rajah di atas, jika bergerak 5 petak ke atas dari D2, buah catur manakah yang akan dicapai?",
+      "en": "Based on the diagram above, moving 5 squares up from D2, which chess piece do you reach?",
+      "optionsPy": [
+        "bīng",
+        "hòu",
+        "chē",
+        "mǎ"
+      ],
+      "optionsMs": [
+        "Bidak",
+        "Menteri",
+        "Tir",
+        "Kuda"
+      ],
+      "optionsEn": [
+        "Pawn",
+        "Queen",
+        "Rook",
+        "Knight"
       ]
     }
   ],

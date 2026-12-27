@@ -6,8 +6,8 @@
     {
       "q": "3 小时 = ？分钟",
       "options": [
-        "120",
         "30",
+        "120",
         "300",
         "180"
       ],
@@ -19,10 +19,10 @@
     {
       "q": "8 分钟 = ？秒",
       "options": [
-        "80",
+        "48",
         "480",
         "800",
-        "48"
+        "80"
       ],
       "marks": 1,
       "py": "fēn zhōng miǎo",
@@ -33,9 +33,9 @@
       "q": "125 秒 = ？",
       "options": [
         "2 分钟 5 秒",
-        "12 分钟 5 秒",
+        "2 分钟 25 秒",
         "1 分钟 25 秒",
-        "2 分钟 25 秒"
+        "12 分钟 5 秒"
       ],
       "marks": 1,
       "py": "miǎo",
@@ -49,24 +49,24 @@
       ],
       "optionsMs": [
         "2 minit 5 saat",
-        "12 minit 5 saat",
+        "2 minit 25 saat",
         "1 minit 25 saat",
-        "2 minit 25 saat"
+        "12 minit 5 saat"
       ],
       "optionsEn": [
         "2 minutes 5 seconds",
-        "12 minutes 5 seconds",
+        "2 minutes 25 seconds",
         "1 minute 25 seconds",
-        "2 minutes 25 seconds"
+        "12 minutes 5 seconds"
       ]
     },
     {
       "q": "一年的第一天是几月几日？",
       "options": [
         "1 月 1 日",
-        "1 月 31 日",
+        "12 月 31 日",
         "2 月 1 日",
-        "12 月 31 日"
+        "1 月 31 日"
       ],
       "marks": 1,
       "py": "yì nián de dì yī tiān shì jǐ yuè jǐ rì",
@@ -80,15 +80,15 @@
       ],
       "optionsMs": [
         "1 Januari",
-        "31 Januari",
+        "31 Disember",
         "1 Februari",
-        "31 Disember"
+        "31 Januari"
       ],
       "optionsEn": [
         "1 January",
-        "31 January",
+        "31 December",
         "1 February",
-        "31 December"
+        "31 January"
       ]
     },
     {
@@ -125,10 +125,10 @@
     {
       "q": "根据上面的月历，母亲节是 5 月的第二个星期日。那是 5 月几日？",
       "options": [
-        "19 日",
-        "12 日",
         "13 日",
-        "5 日"
+        "12 日",
+        "5 日",
+        "19 日"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-5/S1_Q9.png",
@@ -142,23 +142,23 @@
         "rì"
       ],
       "optionsMs": [
-        "19 hari bulan",
-        "12 hari bulan",
         "13 hari bulan",
-        "5 hari bulan"
+        "12 hari bulan",
+        "5 hari bulan",
+        "19 hari bulan"
       ],
       "optionsEn": [
-        "the 19th",
-        "the 12th",
         "the 13th",
-        "the 5th"
+        "the 12th",
+        "the 5th",
+        "the 19th"
       ]
     },
     {
       "q": "根据上面的月历，2019 年 5 月有几个星期五？",
       "options": [
-        "3",
         "6",
+        "3",
         "5",
         "4"
       ],
@@ -171,9 +171,9 @@
     {
       "q": "2019 年 1 月 1 日是星期二。1 月 8 日是星期几？",
       "options": [
+        "星期日",
         "星期一",
         "星期三",
-        "星期日",
         "星期二"
       ],
       "marks": 1,
@@ -181,29 +181,29 @@
       "ms": "1 Januari 2019 ialah hari Selasa. 8 Januari ialah hari apa?",
       "en": "1 January 2019 was a Tuesday. What day was 8 January?",
       "optionsPy": [
+        "xīng qī rì",
         "xīng qī yī",
         "xīng qī sān",
-        "xīng qī rì",
         "xīng qī èr"
       ],
       "optionsMs": [
+        "Ahad",
         "Isnin",
         "Rabu",
-        "Ahad",
         "Selasa"
       ],
       "optionsEn": [
+        "Sunday",
         "Monday",
         "Wednesday",
-        "Sunday",
         "Tuesday"
       ]
     },
     {
       "q": "400 秒 = ？",
       "options": [
-        "6 分钟 4 秒",
         "40 分钟",
+        "6 分钟 4 秒",
         "6 分钟 40 秒",
         "4 分钟"
       ],
@@ -212,20 +212,20 @@
       "ms": "400 saat = ?",
       "en": "400 seconds = ?",
       "optionsPy": [
-        "fēn zhōng miǎo",
         "fēn zhōng",
+        "fēn zhōng miǎo",
         "fēn zhōng miǎo",
         "fēn zhōng"
       ],
       "optionsMs": [
-        "6 minit 4 saat",
         "40 minit",
+        "6 minit 4 saat",
         "6 minit 40 saat",
         "4 minit"
       ],
       "optionsEn": [
-        "6 minutes 4 seconds",
         "40 minutes",
+        "6 minutes 4 seconds",
         "6 minutes 40 seconds",
         "4 minutes"
       ]
@@ -234,9 +234,9 @@
       "q": "昙花只在晚上开花，开 3 小时至 5 小时。以分钟计算，昙花开花的时间是多少？",
       "options": [
         "180 分钟至 300 分钟",
-        "300 分钟至 500 分钟",
         "120 分钟至 240 分钟",
-        "30 分钟至 50 分钟"
+        "30 分钟至 50 分钟",
+        "300 分钟至 500 分钟"
       ],
       "marks": 1,
       "py": "tán huā zhǐ zài wǎn shàng kāi huā kāi xiǎo shí zhì xiǎo shí yǐ fēn zhōng jì suàn tán huā kāi huā de shí jiān shì duō shǎo",
@@ -250,15 +250,15 @@
       ],
       "optionsMs": [
         "180 minit hingga 300 minit",
-        "300 minit hingga 500 minit",
         "120 minit hingga 240 minit",
-        "30 minit hingga 50 minit"
+        "30 minit hingga 50 minit",
+        "300 minit hingga 500 minit"
       ],
       "optionsEn": [
         "180 to 300 minutes",
-        "300 to 500 minutes",
         "120 to 240 minutes",
-        "30 to 50 minutes"
+        "30 to 50 minutes",
+        "300 to 500 minutes"
       ]
     }
   ],

@@ -6,30 +6,30 @@
     {
       "q": "食物的消化过程从哪里开始？",
       "options": [
-        "胃",
         "小肠",
+        "胃",
         "食道",
         "口腔"
       ],
       "marks": 1,
       "py": "shí wù de xiāo huà guò chéng cóng nǎ lǐ kāi shǐ",
       "optionsPy": [
-        "wèi",
         "xiǎo cháng",
+        "wèi",
         "shí dào",
         "kǒu qiāng"
       ],
       "ms": "Di manakah proses pencernaan makanan bermula?",
       "en": "Where does the digestion of food start?",
       "optionsMs": [
-        "Perut",
         "Usus kecil",
+        "Perut",
         "Esofagus",
         "Mulut"
       ],
       "optionsEn": [
-        "Stomach",
         "Small intestine",
+        "Stomach",
         "Oesophagus",
         "Mouth"
       ]
@@ -68,63 +68,63 @@
     {
       "q": "哪个器官用胃液把食物分解成黏稠的糊状？",
       "options": [
-        "大肠",
+        "食道",
         "胃",
-        "肛门",
-        "食道"
+        "大肠",
+        "肛门"
       ],
       "marks": 1,
       "py": "nǎ ge qì guān yòng wèi yè bǎ shí wù fēn jiě chéng nián chóu de hú zhuàng",
       "optionsPy": [
-        "dà cháng",
+        "shí dào",
         "wèi",
-        "gāng mén",
-        "shí dào"
+        "dà cháng",
+        "gāng mén"
       ],
       "ms": "Organ manakah yang menggunakan jus gastrik untuk mencerna makanan menjadi bubur yang pekat?",
       "en": "Which organ uses gastric juice to break food down into a thick paste?",
       "optionsMs": [
-        "Usus besar",
+        "Esofagus",
         "Perut",
-        "Dubur",
-        "Esofagus"
+        "Usus besar",
+        "Dubur"
       ],
       "optionsEn": [
-        "Large intestine",
+        "Oesophagus",
         "Stomach",
-        "Anus",
-        "Oesophagus"
+        "Large intestine",
+        "Anus"
       ]
     },
     {
       "q": "不被身体所需的残渣通过哪里排出体外？",
       "options": [
         "胃",
-        "口腔",
+        "食道",
         "肛门",
-        "食道"
+        "口腔"
       ],
       "marks": 1,
       "py": "bú bèi shēn tǐ suǒ xū de cán zhā tōng guò nǎ lǐ pái chū tǐ wài",
       "optionsPy": [
         "wèi",
-        "kǒu qiāng",
+        "shí dào",
         "gāng mén",
-        "shí dào"
+        "kǒu qiāng"
       ],
       "ms": "Sisa yang tidak diperlukan oleh badan dikeluarkan melalui mana?",
       "en": "Waste the body does not need leaves the body through where?",
       "optionsMs": [
         "Perut",
-        "Mulut",
+        "Esofagus",
         "Dubur",
-        "Esofagus"
+        "Mulut"
       ],
       "optionsEn": [
         "Stomach",
-        "Mouth",
+        "Oesophagus",
         "Anus",
-        "Oesophagus"
+        "Mouth"
       ]
     },
     {
@@ -162,156 +162,156 @@
       "q": "根据图，Y 是哪一个器官？",
       "options": [
         "肛门",
-        "食道",
+        "胃",
         "大肠",
-        "胃"
+        "食道"
       ],
       "marks": 1,
       "image": "img/sains-tahun-3/S6_Q9.png",
       "py": "gēn jù tú shì nǎ yí gè qì guān",
       "optionsPy": [
         "gāng mén",
-        "shí dào",
+        "wèi",
         "dà cháng",
-        "wèi"
+        "shí dào"
       ],
       "ms": "Berdasarkan rajah, Y ialah organ apa?",
       "en": "Based on the diagram, which organ is Y?",
       "optionsMs": [
         "Dubur",
-        "Esofagus",
+        "Perut",
         "Usus besar",
-        "Perut"
+        "Esofagus"
       ],
       "optionsEn": [
         "Anus",
-        "Oesophagus",
+        "Stomach",
         "Large intestine",
-        "Stomach"
+        "Oesophagus"
       ]
     },
     {
       "q": "舌头在消化过程中有什么功能？",
       "options": [
-        "吸收水分",
+        "吸收营养素",
         "搅拌食物，使食物与唾液混合",
-        "把食物推进大肠",
-        "吸收营养素"
+        "吸收食物里的水分和营养",
+        "吸收水分"
       ],
       "marks": 1,
       "py": "shé tou zài xiāo huà guò chéng zhōng yǒu shén me gōng néng",
       "optionsPy": [
-        "xī shōu shuǐ fèn",
+        "xī shōu yíng yǎng sù",
         "jiǎo bàn shí wù shǐ shí wù yǔ tuò yè hùn hé",
-        "bǎ shí wù tuī jìn dà cháng",
-        "xī shōu yíng yǎng sù"
+        "xī shōu shí wù lǐ de shuǐ fèn hé yíng yǎng",
+        "xī shōu shuǐ fèn"
       ],
       "ms": "Apakah fungsi lidah dalam proses pencernaan?",
       "en": "What does the tongue do during digestion?",
       "optionsMs": [
-        "Menyerap air",
+        "Menyerap nutrien",
         "Menggaul makanan supaya bercampur dengan air liur",
-        "Menolak makanan ke dalam usus besar",
-        "Menyerap nutrien"
+        "Menyerap air dan nutrien dalam makanan",
+        "Menyerap air"
       ],
       "optionsEn": [
-        "Absorbs water",
+        "Absorbs nutrients",
         "Mixes food so it blends with saliva",
-        "Pushes food into the large intestine",
-        "Absorbs nutrients"
-      ]
-    },
-    {
-      "q": "下列哪一个行为会干扰食物消化？",
-      "options": [
-        "吃完饭后休息",
-        "吃饭时坐好",
-        "边吃边跑",
-        "细嚼慢咽"
-      ],
-      "marks": 1,
-      "py": "xià liè nǎ yí gè xíng wéi huì gān rǎo shí wù xiāo huà",
-      "optionsPy": [
-        "chī wán fàn hòu xiū xī",
-        "chī fàn shí zuò hǎo",
-        "biān chī biān pǎo",
-        "xì jiáo màn yàn"
-      ],
-      "ms": "Antara berikut, perbuatan manakah yang mengganggu pencernaan makanan?",
-      "en": "Which of the following disturbs the digestion of food?",
-      "optionsMs": [
-        "Berehat selepas makan",
-        "Duduk dengan betul semasa makan",
-        "Berlari sambil makan",
-        "Mengunyah perlahan-lahan"
-      ],
-      "optionsEn": [
-        "Resting after a meal",
-        "Sitting properly while eating",
-        "Running while eating",
-        "Chewing slowly"
+        "Absorbs water and nutrients from the food",
+        "Absorbs water"
       ]
     },
     {
       "q": "吃得太快可能会造成什么后果？",
       "options": [
-        "噎着",
         "长得更高",
-        "视力变好",
-        "牙齿变白"
+        "牙齿变白",
+        "噎着",
+        "视力变好"
       ],
       "marks": 1,
       "py": "chī de tài kuài kě néng huì zào chéng shén me hòu guǒ",
       "optionsPy": [
-        "yē zhe",
         "zhǎng de gèng gāo",
-        "shì lì biàn hǎo",
-        "yá chǐ biàn bái"
+        "yá chǐ biàn bái",
+        "yē zhe",
+        "shì lì biàn hǎo"
       ],
       "ms": "Apakah akibat makan terlalu cepat?",
       "en": "What can happen if we eat too fast?",
       "optionsMs": [
-        "Tercekik",
         "Menjadi lebih tinggi",
-        "Penglihatan menjadi baik",
-        "Gigi menjadi putih"
+        "Gigi menjadi putih",
+        "Tercekik",
+        "Penglihatan menjadi baik"
       ],
       "optionsEn": [
-        "Choking",
         "Growing taller",
-        "Better eyesight",
-        "Whiter teeth"
+        "Whiter teeth",
+        "Choking",
+        "Better eyesight"
       ]
     },
     {
-      "q": "小肠大约有多长？",
+      "q": "老奶奶掉了很多牙齿，所以常常吃粥。为什么粥比较适合她？",
       "options": [
-        "60 米",
-        "1 米",
-        "6 厘米",
-        "6 米"
+        "粥很软，不必多咀嚼",
+        "粥里面没有任何营养",
+        "粥不需要经过胃消化",
+        "粥能使她长出新牙齿"
       ],
       "marks": 1,
-      "py": "xiǎo cháng dà yuē yǒu duō cháng",
+      "py": "lǎo nǎi nǎi diào le hěn duō yá chǐ suǒ yǐ cháng cháng chī zhōu wèi shén me zhōu bǐ jiào shì hé tā",
       "optionsPy": [
-        "mǐ",
-        "mǐ",
-        "lí mǐ",
-        "mǐ"
+        "zhōu hěn ruǎn bú bì duō jǔ jué",
+        "zhōu lǐ miàn méi yǒu rèn hé yíng yǎng",
+        "zhōu bù xū yào jīng guò wèi xiāo huà",
+        "zhōu néng shǐ tā zhǎng chū xīn yá chǐ"
       ],
-      "ms": "Berapa panjangkah usus kecil lebih kurang?",
-      "en": "About how long is the small intestine?",
+      "ms": "Gigi nenek banyak yang sudah tanggal, jadi dia selalu makan bubur. Mengapakah bubur sesuai untuknya?",
+      "en": "Grandma has lost many teeth, so she often eats porridge. Why does porridge suit her?",
       "optionsMs": [
-        "60 meter",
-        "1 meter",
-        "6 sentimeter",
-        "6 meter"
+        "Bubur lembut dan tidak perlu banyak dikunyah",
+        "Bubur tidak mempunyai sebarang nutrien",
+        "Bubur tidak perlu dicerna di dalam perut",
+        "Bubur dapat menumbuhkan gigi baharu"
       ],
       "optionsEn": [
-        "60 metres",
-        "1 metre",
-        "6 centimetres",
-        "6 metres"
+        "It is soft and needs little chewing",
+        "It has no nutrients at all",
+        "It does not need to be digested in the stomach",
+        "It makes new teeth grow"
+      ]
+    },
+    {
+      "q": "食物离开胃以后，会按照哪个顺序经过其他器官？",
+      "options": [
+        "大肠 → 小肠 → 肛门",
+        "小肠 → 食道 → 肛门",
+        "食道 → 小肠 → 大肠",
+        "小肠 → 大肠 → 肛门"
+      ],
+      "marks": 1,
+      "py": "shí wù lí kāi wèi yǐ hòu huì àn zhào nǎ ge shùn xù jīng guò qí tā qì guān",
+      "optionsPy": [
+        "dà cháng xiǎo cháng gāng mén",
+        "xiǎo cháng shí dào gāng mén",
+        "shí dào xiǎo cháng dà cháng",
+        "xiǎo cháng dà cháng gāng mén"
+      ],
+      "ms": "Selepas keluar dari perut, makanan melalui organ lain mengikut urutan yang mana?",
+      "en": "After leaving the stomach, in what order does food pass through the other organs?",
+      "optionsMs": [
+        "Usus besar → usus kecil → dubur",
+        "Usus kecil → esofagus → dubur",
+        "Esofagus → usus kecil → usus besar",
+        "Usus kecil → usus besar → dubur"
+      ],
+      "optionsEn": [
+        "Large intestine → small intestine → anus",
+        "Small intestine → oesophagus → anus",
+        "Oesophagus → small intestine → large intestine",
+        "Small intestine → large intestine → anus"
       ]
     }
   ],

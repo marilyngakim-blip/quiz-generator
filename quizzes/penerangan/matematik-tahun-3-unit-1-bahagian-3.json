@@ -1,0 +1,26 @@
+{
+  "penerangan": [
+    "Digit ratus 9 (5 atau lebih), jadi bundarkan ke atas: 3 000.",
+    "Digit sa 2 (kurang daripada 5), jadi kekal 4 380.",
+    "Digit sa 7 (5 atau lebih), jadi 2 157 → 2 160.",
+    "Untuk membundar kepada ribu, lihat digit ratus (百位).",
+    "Jika digit ialah 5 atau lebih, tambah 1 pada digit di hadapannya.",
+    "Digit ratus 4 (kurang daripada 5), jadi 6 475 → 6 000.",
+    "Digit puluh 2 (kurang daripada 5), jadi 8 927 → 8 900.",
+    "Digit puluh 5, jadi 5 959 → 6 000.",
+    "Setiap ruang mewakili 1 000 biji. Manik dalam Q memenuhi 4 ruang: 4 × 1 000 = 4 000.",
+    "3 549 masih dibundar kepada 3 500, tetapi 3 550 dibundar kepada 3 600."
+  ],
+  "jawapan": [
+    "C",
+    "B",
+    "D",
+    "C",
+    "D",
+    "B",
+    "A",
+    "A",
+    "D",
+    "C"
+  ]
+}

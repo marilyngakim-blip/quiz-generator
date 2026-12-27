@@ -6,31 +6,31 @@
     {
       "q": "滑轮是一种什么？",
       "options": [
-        "电器",
-        "测量工具",
         "交通工具",
+        "测量工具",
+        "电器",
         "简单机械"
       ],
       "marks": 1,
       "py": "huá lún shì yì zhǒng shén me",
       "optionsPy": [
-        "diàn qì",
-        "cè liáng gōng jù",
         "jiāo tōng gōng jù",
+        "cè liáng gōng jù",
+        "diàn qì",
         "jiǎn dān jī xiè"
       ],
       "ms": "Takal ialah sejenis apa?",
       "en": "What is a pulley?",
       "optionsMs": [
-        "Alat elektrik",
-        "Alat pengukur",
         "Kenderaan",
+        "Alat pengukur",
+        "Alat elektrik",
         "Mesin ringkas"
       ],
       "optionsEn": [
-        "An electrical appliance",
-        "A measuring tool",
         "A vehicle",
+        "A measuring tool",
+        "An electrical appliance",
         "A simple machine"
       ]
     },
@@ -38,124 +38,124 @@
       "q": "滑轮的轮子周缘有什么？",
       "options": [
         "槽",
+        "齿",
         "刺",
-        "洞",
-        "齿"
+        "洞"
       ],
       "marks": 1,
       "py": "huá lún de lún zi zhōu yuán yǒu shén me",
       "optionsPy": [
         "cáo",
+        "chǐ",
         "cì",
-        "dòng",
-        "chǐ"
+        "dòng"
       ],
       "ms": "Apakah yang terdapat di sekeliling roda takal?",
       "en": "What is around the edge of a pulley wheel?",
       "optionsMs": [
         "Alur",
+        "Gigi",
         "Duri",
-        "Lubang",
-        "Gigi"
+        "Lubang"
       ],
       "optionsEn": [
         "A groove",
+        "Teeth",
         "Spikes",
-        "Holes",
-        "Teeth"
+        "Holes"
       ]
     },
     {
       "q": "使用定滑轮时，滑轮的位置会怎样？",
       "options": [
-        "随着绳子下降",
-        "随着重物上升",
         "不停地左右摆动",
+        "随着重物上升",
+        "随着绳子下降",
         "固定不动"
       ],
       "marks": 1,
       "py": "shǐ yòng dìng huá lún shí huá lún de wèi zhì huì zěn yàng",
       "optionsPy": [
-        "suí zhe shéng zi xià jiàng",
-        "suí zhe zhòng wù shàng shēng",
         "bù tíng de zuǒ yòu bǎi dòng",
+        "suí zhe zhòng wù shàng shēng",
+        "suí zhe shéng zi xià jiàng",
         "gù dìng bú dòng"
       ],
       "ms": "Semasa menggunakan takal tetap, bagaimanakah kedudukan takal?",
       "en": "When a fixed pulley is used, what happens to the position of the pulley?",
       "optionsMs": [
-        "Turun bersama tali",
-        "Naik bersama beban",
         "Berayun ke kiri dan kanan",
+        "Naik bersama beban",
+        "Turun bersama tali",
         "Tetap, tidak bergerak"
       ],
       "optionsEn": [
-        "It goes down with the rope",
-        "It rises with the load",
         "It keeps swinging",
+        "It rises with the load",
+        "It goes down with the rope",
         "It stays fixed"
       ]
     },
     {
       "q": "滑轮的种类包括定滑轮、动滑轮和什么？",
       "options": [
-        "轮轴",
         "齿轮组",
+        "斜面",
         "滑轮组",
-        "斜面"
+        "轮轴"
       ],
       "marks": 1,
       "py": "huá lún de zhǒng lèi bāo kuò dìng huá lún dòng huá lún hé shén me",
       "optionsPy": [
-        "lún zhóu",
         "chǐ lún zǔ",
+        "xié miàn",
         "huá lún zǔ",
-        "xié miàn"
+        "lún zhóu"
       ],
       "ms": "Jenis takal termasuk takal tetap, takal bergerak dan apa?",
       "en": "Types of pulleys include fixed pulleys, movable pulleys and what else?",
       "optionsMs": [
-        "Roda dan gandar",
         "Sistem gear",
+        "Satah condong",
         "Sistem takal",
-        "Satah condong"
+        "Roda dan gandar"
       ],
       "optionsEn": [
-        "Wheels and axles",
         "Gear systems",
+        "Inclined planes",
         "Pulley systems",
-        "Inclined planes"
+        "Wheels and axles"
       ]
     },
     {
       "q": "滑轮有什么用处？",
       "options": [
         "提起重物并运到高处",
+        "测量物体的体积",
         "测试物质的酸碱性",
-        "增加水的密度",
-        "测量物体的体积"
+        "增加水的密度"
       ],
       "marks": 1,
       "py": "huá lún yǒu shén me yòng chù",
       "optionsPy": [
         "tí qǐ zhòng wù bìng yùn dào gāo chù",
+        "cè liáng wù tǐ de tǐ jī",
         "cè shì wù zhì de suān jiǎn xìng",
-        "zēng jiā shuǐ de mì dù",
-        "cè liáng wù tǐ de tǐ jī"
+        "zēng jiā shuǐ de mì dù"
       ],
       "ms": "Apakah kegunaan takal?",
       "en": "What is a pulley used for?",
       "optionsMs": [
         "Mengangkat beban ke tempat tinggi",
+        "Mengukur isi padu objek",
         "Menguji sifat asid atau alkali bahan",
-        "Menambah ketumpatan air",
-        "Mengukur isi padu objek"
+        "Menambah ketumpatan air"
       ],
       "optionsEn": [
         "Lifting loads to high places",
+        "Measuring an object's volume",
         "Testing if a substance is acidic or alkaline",
-        "Increasing the density of water",
-        "Measuring an object's volume"
+        "Increasing the density of water"
       ]
     },
     {
@@ -224,30 +224,30 @@
     {
       "q": "家里的哪一种用具应用了滑轮？",
       "options": [
-        "客厅里的电视机",
         "厨房里的水龙头",
+        "洗衣服用的塑料水桶",
         "煮饭用的电饭锅",
         "可以升降的晾衣杆"
       ],
       "marks": 1,
       "py": "jiā lǐ de nǎ yì zhǒng yòng jù yìng yòng le huá lún",
       "optionsPy": [
-        "kè tīng lǐ de diàn shì jī",
         "chú fáng lǐ de shuǐ lóng tóu",
+        "xǐ yī fú yòng de sù liào shuǐ tǒng",
         "zhǔ fàn yòng de diàn fàn guō",
         "kě yǐ shēng jiàng de liàng yī gān"
       ],
       "ms": "Peralatan manakah di rumah menggunakan takal?",
       "en": "Which item at home uses a pulley?",
       "optionsMs": [
-        "Televisyen di ruang tamu",
         "Paip air di dapur",
+        "Baldi plastik untuk mencuci baju",
         "Periuk nasi elektrik",
         "Penyidai baju yang boleh dinaikkan dan diturunkan"
       ],
       "optionsEn": [
-        "The living-room TV",
         "The kitchen tap",
+        "A plastic pail for washing clothes",
         "The rice cooker",
         "A clothes-drying rack that can be raised and lowered"
       ]
@@ -255,8 +255,8 @@
     {
       "q": "下列哪些活动应用了滑轮？ I. 升起帆船的帆 II. 卷起或放下竹帘 III. 用剪刀剪布 IV. 拉起渔网",
       "options": [
-        "II 和 III",
         "III 和 IV",
+        "II 和 III",
         "I、II 和 IV",
         "I 和 III"
       ],
@@ -271,14 +271,14 @@
       "ms": "Aktiviti manakah yang menggunakan takal? I. Menaikkan layar perahu II. Menggulung atau menurunkan bidai buluh III. Menggunting kain IV. Menarik jaring ikan",
       "en": "Which activities use a pulley? I. Raising a sail II. Rolling up or lowering a bamboo blind III. Cutting cloth with scissors IV. Pulling up a fishing net",
       "optionsMs": [
-        "II dan III",
         "III dan IV",
+        "II dan III",
         "I, II dan IV",
         "I dan III"
       ],
       "optionsEn": [
-        "II and III",
         "III and IV",
+        "II and III",
         "I, II and IV",
         "I and III"
       ]
@@ -288,30 +288,30 @@
       "options": [
         "旗帜会变得比以前更重",
         "很难把旗帜升到旗杆顶部",
-        "旗帜会自己慢慢地升上去",
-        "升旗会变得比以前更快"
+        "升旗会变得比以前更快",
+        "旗帜会自己慢慢地升上去"
       ],
       "marks": 1,
       "py": "rú guǒ méi yǒu huá lún shēng qí yí shì huì zěn yàng",
       "optionsPy": [
         "qí zhì huì biàn de bǐ yǐ qián gèng zhòng",
         "hěn nán bǎ qí zhì shēng dào qí gān dǐng bù",
-        "qí zhì huì zì jǐ màn màn de shēng shàng qù",
-        "shēng qí huì biàn de bǐ yǐ qián gèng kuài"
+        "shēng qí huì biàn de bǐ yǐ qián gèng kuài",
+        "qí zhì huì zì jǐ màn màn de shēng shàng qù"
       ],
       "ms": "Jika tiada takal, apakah yang akan berlaku semasa upacara menaikkan bendera?",
       "en": "Without a pulley, what would happen at the flag-raising ceremony?",
       "optionsMs": [
         "Bendera menjadi lebih berat daripada dahulu",
         "Sukar menaikkan bendera ke puncak tiang",
-        "Bendera akan naik sendiri perlahan-lahan",
-        "Bendera naik lebih cepat daripada dahulu"
+        "Bendera naik lebih cepat daripada dahulu",
+        "Bendera akan naik sendiri perlahan-lahan"
       ],
       "optionsEn": [
         "The flag would become heavier than before",
         "It would be hard to raise the flag to the top",
-        "The flag would slowly rise by itself",
-        "The flag would go up faster than before"
+        "The flag would go up faster than before",
+        "The flag would slowly rise by itself"
       ]
     }
   ],

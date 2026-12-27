@@ -6,41 +6,41 @@
     {
       "q": "饼分图是由几个什么组成整个圆的统计图？",
       "options": [
-        "长方形",
+        "正方形",
         "扇形",
         "三角形",
-        "正方形"
+        "长方形"
       ],
       "marks": 1,
       "py": "bǐng fēn tú shì yóu jǐ gè shén me zǔ chéng zhěng gè yuán de tǒng jì tú",
       "ms": "Carta pai ialah carta yang terdiri daripada beberapa bentuk apa yang membentuk sebuah bulatan penuh?",
       "en": "A pie chart is made up of several of which shape to form a whole circle?",
       "optionsPy": [
-        "cháng fāng xíng",
+        "zhèng fāng xíng",
         "shàn xíng",
         "sān jiǎo xíng",
-        "zhèng fāng xíng"
+        "cháng fāng xíng"
       ],
       "optionsMs": [
-        "Segi empat tepat",
+        "Segi empat sama",
         "Sektor",
         "Segi tiga",
-        "Segi empat sama"
+        "Segi empat tepat"
       ],
       "optionsEn": [
-        "Rectangles",
+        "Squares",
         "Sectors",
         "Triangles",
-        "Squares"
+        "Rectangles"
       ]
     },
     {
       "q": "根据上面的饼分图，林伯伯的园地里最多的是什么植物？",
       "options": [
         "果树",
-        "花树",
+        "草药",
         "蔬菜",
-        "草药"
+        "花树"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-9/S1_Q2.png",
@@ -49,30 +49,30 @@
       "en": "Based on the pie chart above, which plant is most common in Uncle Lim's garden?",
       "optionsPy": [
         "guǒ shù",
-        "huā shù",
+        "cǎo yào",
         "shū cài",
-        "cǎo yào"
+        "huā shù"
       ],
       "optionsMs": [
         "Pokok buah",
-        "Pokok bunga",
+        "Herba",
         "Sayur-sayuran",
-        "Herba"
+        "Pokok bunga"
       ],
       "optionsEn": [
         "Fruit trees",
-        "Flowering plants",
+        "Herbs",
         "Vegetables",
-        "Herbs"
+        "Flowering plants"
       ]
     },
     {
       "q": "根据上面的饼分图，园地里有多少棵花树？",
       "options": [
-        "40",
+        "15",
         "25",
-        "20",
-        "15"
+        "40",
+        "20"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-9/S1_Q2.png",
@@ -83,9 +83,9 @@
     {
       "q": "根据上面的饼分图，有多少个学生乘坐汽车上学？",
       "options": [
+        "20",
         "8",
         "30",
-        "20",
         "42"
       ],
       "marks": 1,
@@ -97,10 +97,10 @@
     {
       "q": "根据上面的饼分图，最少学生使用哪一种交通工具上学？",
       "options": [
-        "校车",
+        "摩托车",
         "汽车",
         "其他",
-        "摩托车"
+        "校车"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-9/S1_Q6.png",
@@ -108,31 +108,31 @@
       "ms": "Berdasarkan carta pai di atas, kenderaan apakah yang digunakan oleh paling sedikit murid untuk ke sekolah?",
       "en": "Based on the pie chart above, which way of getting to school is used by the fewest pupils?",
       "optionsPy": [
-        "xiào chē",
+        "mó tuō chē",
         "qì chē",
         "qí tā",
-        "mó tuō chē"
+        "xiào chē"
       ],
       "optionsMs": [
-        "Bas sekolah",
+        "Motosikal",
         "Kereta",
         "Lain-lain",
-        "Motosikal"
+        "Bas sekolah"
       ],
       "optionsEn": [
-        "School bus",
+        "Motorcycle",
         "Car",
         "Others",
-        "Motorcycle"
+        "School bus"
       ]
     },
     {
       "q": "根据上面的饼分图，果树比蔬菜多几棵？",
       "options": [
         "20",
+        "15",
         "60",
-        "25",
-        "15"
+        "25"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-9/S1_Q2.png",
@@ -144,8 +144,8 @@
       "q": "根据上面的饼分图，蔬菜和草药共有几棵？",
       "options": [
         "35",
-        "60",
         "45",
+        "60",
         "5"
       ],
       "marks": 1,
@@ -157,10 +157,10 @@
     {
       "q": "根据上面的象形图，黄队答对了几题？",
       "options": [
-        "25",
+        "7",
         "8",
         "10",
-        "7"
+        "25"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-9/S1_Q12.png",
@@ -171,9 +171,9 @@
     {
       "q": "根据上面的饼分图，有一些学生骑自行车上学（属于“其他”）。骑自行车上学的学生最多可能有几人？",
       "options": [
+        "42",
         "30",
         "100",
-        "42",
         "8"
       ],
       "marks": 1,
@@ -185,10 +185,10 @@
     {
       "q": "根据上面的象形图，如果红队再答对 3 题，哪一队答对的题数最多？",
       "options": [
-        "黄队",
         "蓝队",
+        "红队和黄队一样多",
         "红队",
-        "红队和黄队一样多"
+        "黄队"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-9/S1_Q12.png",
@@ -196,22 +196,22 @@
       "ms": "Berdasarkan piktograf di atas, jika pasukan merah menjawab betul 3 soalan lagi, pasukan manakah yang paling banyak menjawab betul?",
       "en": "Based on the pictograph above, if the red team answers 3 more questions correctly, which team has the most correct answers?",
       "optionsPy": [
-        "huáng duì",
         "lán duì",
+        "hóng duì hé huáng duì yí yàng duō",
         "hóng duì",
-        "hóng duì hé huáng duì yí yàng duō"
+        "huáng duì"
       ],
       "optionsMs": [
-        "Pasukan kuning",
         "Pasukan biru",
+        "Pasukan merah dan kuning sama banyak",
         "Pasukan merah",
-        "Pasukan merah dan kuning sama banyak"
+        "Pasukan kuning"
       ],
       "optionsEn": [
-        "Yellow team",
         "Blue team",
+        "Red and yellow teams have the same",
         "Red team",
-        "Red and yellow teams have the same"
+        "Yellow team"
       ]
     }
   ],

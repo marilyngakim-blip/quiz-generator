@@ -6,9 +6,9 @@
     {
       "q": "1 705 读作什么？",
       "options": [
-        "一千零七十五",
-        "一千七百五十",
         "一万七千零五",
+        "一千七百五十",
+        "一千零七十五",
         "一千七百零五"
       ],
       "marks": 1,
@@ -16,21 +16,21 @@
       "ms": "Bagaimanakah 1 705 dibaca?",
       "en": "How is 1 705 read?",
       "optionsPy": [
-        "yì qiān líng qī shí wǔ",
-        "yì qiān qī bǎi wǔ shí",
         "yí wàn qī qiān líng wǔ",
+        "yì qiān qī bǎi wǔ shí",
+        "yì qiān líng qī shí wǔ",
         "yì qiān qī bǎi líng wǔ"
       ],
       "optionsMs": [
-        "seribu tujuh puluh lima",
-        "seribu tujuh ratus lima puluh",
         "tujuh belas ribu lima",
+        "seribu tujuh ratus lima puluh",
+        "seribu tujuh puluh lima",
         "seribu tujuh ratus lima"
       ],
       "optionsEn": [
-        "one thousand and seventy-five",
-        "one thousand seven hundred and fifty",
         "seventeen thousand and five",
+        "one thousand seven hundred and fifty",
+        "one thousand and seventy-five",
         "one thousand seven hundred and five"
       ]
     },
@@ -38,9 +38,9 @@
       "q": "“五千八百四十”写成数字是多少？",
       "options": [
         "5 804",
-        "58 040",
+        "5 480",
         "5 840",
-        "5 480"
+        "58 040"
       ],
       "marks": 1,
       "py": "wǔ qiān bā bǎi sì shí xiě chéng shù zì shì duō shǎo",
@@ -81,10 +81,10 @@
     {
       "q": "10 个 100 等于多少？",
       "options": [
-        "100",
+        "10 000",
         "1 000",
-        "110",
-        "10 000"
+        "100",
+        "110"
       ],
       "marks": 1,
       "py": "gè děng yú duō shǎo",
@@ -125,10 +125,10 @@
     {
       "q": "2 987 = 2 000 + □ + 80 + 7。□ 是多少？",
       "options": [
-        "90",
+        "9",
         "900",
-        "9 000",
-        "9"
+        "90",
+        "9 000"
       ],
       "marks": 1,
       "py": "shì duō shǎo",
@@ -136,24 +136,11 @@
       "en": "2 987 = 2 000 + □ + 80 + 7. What is □?"
     },
     {
-      "q": "8 个千、5 个百、0 个十和 9 个一等于多少？",
-      "options": [
-        "8 509",
-        "8 590",
-        "859",
-        "8 059"
-      ],
-      "marks": 1,
-      "py": "gè qiān gè bǎi gè shí hé gè yī děng yú duō shǎo",
-      "ms": "8 ribu, 5 ratus, 0 puluh dan 9 sa sama dengan berapa?",
-      "en": "8 thousands, 5 hundreds, 0 tens and 9 ones equal how much?"
-    },
-    {
       "q": "根据数位表，表格表示的数目是多少？",
       "options": [
-        "540",
-        "5 004",
         "5 040",
+        "5 004",
+        "540",
         "5 400"
       ],
       "marks": 1,
@@ -177,12 +164,25 @@
       "en": "Based on the place value chart, what is the value of the digit 4?"
     },
     {
+      "q": "8 个千、5 个百、0 个十和 9 个一等于多少？",
+      "options": [
+        "8 590",
+        "859",
+        "8 509",
+        "8 059"
+      ],
+      "marks": 1,
+      "py": "gè qiān gè bǎi gè shí hé gè yī děng yú duō shǎo",
+      "ms": "8 ribu, 5 ratus, 0 puluh dan 9 sa sama dengan berapa?",
+      "en": "8 thousands, 5 hundreds, 0 tens and 9 ones equal how much?"
+    },
+    {
       "q": "我是一个四位数。千位是 9，百位是 0，个位是 3，十位数字比个位数字多 1。我是多少？",
       "options": [
-        "9 403",
+        "9 034",
         "9 043",
-        "9 430",
-        "9 034"
+        "9 403",
+        "9 430"
       ],
       "marks": 1,
       "py": "wǒ shì yí gè sì wèi shù qiān wèi shì bǎi wèi shì gè wèi shì shí wèi shù zì bǐ gè wèi shù zì duō wǒ shì duō shǎo",

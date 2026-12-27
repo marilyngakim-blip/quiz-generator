@@ -6,9 +6,9 @@
     {
       "q": "哪个数目最大？",
       "options": [
-        "4 022",
         "3 990",
         "3 874",
+        "4 022",
         "4 220"
       ],
       "marks": 1,
@@ -19,10 +19,10 @@
     {
       "q": "哪个数目最小？",
       "options": [
-        "1 006",
-        "984",
         "1 060",
-        "1 600"
+        "984",
+        "1 600",
+        "1 006"
       ],
       "marks": 1,
       "py": "nǎ ge shù mù zuì xiǎo",
@@ -32,8 +32,8 @@
     {
       "q": "比较 4 981 和 4 963 时，千位数和百位数一样。接下来应该比较哪个数位？",
       "options": [
-        "百位",
         "个位",
+        "百位",
         "十位",
         "千位"
       ],
@@ -42,20 +42,20 @@
       "ms": "Apabila membandingkan 4 981 dan 4 963, digit ribu dan ratus adalah sama. Nilai tempat manakah yang dibandingkan seterusnya?",
       "en": "When comparing 4 981 and 4 963, the thousands and hundreds digits are the same. Which place should be compared next?",
       "optionsPy": [
-        "bǎi wèi",
         "gè wèi",
+        "bǎi wèi",
         "shí wèi",
         "qiān wèi"
       ],
       "optionsMs": [
-        "rumah ratus",
         "rumah sa",
+        "rumah ratus",
         "rumah puluh",
         "rumah ribu"
       ],
       "optionsEn": [
-        "hundreds place",
         "ones place",
+        "hundreds place",
         "tens place",
         "thousands place"
       ]
@@ -63,9 +63,9 @@
     {
       "q": "把 2 968、2 469、5 352 从小到大排列。",
       "options": [
+        "2 968，2 469，5 352",
         "2 469，5 352，2 968",
         "5 352，2 968，2 469",
-        "2 968，2 469，5 352",
         "2 469，2 968，5 352"
       ],
       "marks": 1,
@@ -76,9 +76,9 @@
     {
       "q": "下列哪个说法是正确的？",
       "options": [
-        "三位数和四位数一样大",
-        "三位数比四位数小",
         "三位数比四位数大",
+        "三位数比四位数小",
+        "三位数和四位数一样大",
         "位数越多，数目越小"
       ],
       "marks": 1,
@@ -86,21 +86,21 @@
       "ms": "Pernyataan manakah yang betul?",
       "en": "Which statement is correct?",
       "optionsPy": [
-        "sān wèi shù hé sì wèi shù yí yàng dà",
-        "sān wèi shù bǐ sì wèi shù xiǎo",
         "sān wèi shù bǐ sì wèi shù dà",
+        "sān wèi shù bǐ sì wèi shù xiǎo",
+        "sān wèi shù hé sì wèi shù yí yàng dà",
         "wèi shù yuè duō shù mù yuè xiǎo"
       ],
       "optionsMs": [
-        "Nombor tiga digit sama besar dengan nombor empat digit",
-        "Nombor tiga digit lebih kecil daripada nombor empat digit",
         "Nombor tiga digit lebih besar daripada nombor empat digit",
+        "Nombor tiga digit lebih kecil daripada nombor empat digit",
+        "Nombor tiga digit sama besar dengan nombor empat digit",
         "Semakin banyak digit, semakin kecil nombor itu"
       ],
       "optionsEn": [
-        "A three-digit number is as big as a four-digit number",
-        "A three-digit number is smaller than a four-digit number",
         "A three-digit number is bigger than a four-digit number",
+        "A three-digit number is smaller than a four-digit number",
+        "A three-digit number is as big as a four-digit number",
         "The more digits, the smaller the number"
       ]
     },
@@ -138,10 +138,10 @@
     {
       "q": "根据表，谁走的步数最多？",
       "options": [
-        "林阿姨",
+        "美玲",
         "张叔叔",
-        "志明",
-        "美玲"
+        "林阿姨",
+        "志明"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3/S2_Q11.png",
@@ -149,22 +149,22 @@
       "ms": "Berdasarkan jadual, siapakah yang berjalan paling banyak langkah?",
       "en": "Based on the table, who walked the most steps?",
       "optionsPy": [
-        "lín ā yí",
+        "měi líng",
         "zhāng shū shū",
-        "zhì míng",
-        "měi líng"
+        "lín ā yí",
+        "zhì míng"
       ],
       "optionsMs": [
-        "Mak Cik Lin",
+        "Mei Ling",
         "Pak Cik Zhang",
-        "Zhi Ming",
-        "Mei Ling"
+        "Mak Cik Lin",
+        "Zhi Ming"
       ],
       "optionsEn": [
-        "Aunt Lin",
+        "Mei Ling",
         "Uncle Zhang",
-        "Zhi Ming",
-        "Mei Ling"
+        "Aunt Lin",
+        "Zhi Ming"
       ]
     },
     {
@@ -172,8 +172,8 @@
       "options": [
         "志明、林阿姨、美玲、张叔叔",
         "林阿姨、志明、美玲、张叔叔",
-        "张叔叔、美玲、林阿姨、志明",
-        "志明、林阿姨、张叔叔、美玲"
+        "志明、林阿姨、张叔叔、美玲",
+        "张叔叔、美玲、林阿姨、志明"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3/S2_Q11.png",
@@ -183,20 +183,20 @@
       "optionsPy": [
         "zhì míng lín ā yí měi líng zhāng shū shū",
         "lín ā yí zhì míng měi líng zhāng shū shū",
-        "zhāng shū shū měi líng lín ā yí zhì míng",
-        "zhì míng lín ā yí zhāng shū shū měi líng"
+        "zhì míng lín ā yí zhāng shū shū měi líng",
+        "zhāng shū shū měi líng lín ā yí zhì míng"
       ],
       "optionsMs": [
         "Zhi Ming, Mak Cik Lin, Mei Ling, Pak Cik Zhang",
         "Mak Cik Lin, Zhi Ming, Mei Ling, Pak Cik Zhang",
-        "Pak Cik Zhang, Mei Ling, Mak Cik Lin, Zhi Ming",
-        "Zhi Ming, Mak Cik Lin, Pak Cik Zhang, Mei Ling"
+        "Zhi Ming, Mak Cik Lin, Pak Cik Zhang, Mei Ling",
+        "Pak Cik Zhang, Mei Ling, Mak Cik Lin, Zhi Ming"
       ],
       "optionsEn": [
         "Zhi Ming, Aunt Lin, Mei Ling, Uncle Zhang",
         "Aunt Lin, Zhi Ming, Mei Ling, Uncle Zhang",
-        "Uncle Zhang, Mei Ling, Aunt Lin, Zhi Ming",
-        "Zhi Ming, Aunt Lin, Uncle Zhang, Mei Ling"
+        "Zhi Ming, Aunt Lin, Uncle Zhang, Mei Ling",
+        "Uncle Zhang, Mei Ling, Aunt Lin, Zhi Ming"
       ]
     },
     {
@@ -204,8 +204,8 @@
       "options": [
         "8 650",
         "8 605",
-        "6 850",
-        "8 560"
+        "8 560",
+        "6 850"
       ],
       "marks": 1,
       "py": "yòng shù zì kǎ zǔ chéng zuì dà de sì wèi shù měi gè shù zì zhǐ néng yòng yí cì",
@@ -215,10 +215,10 @@
     {
       "q": "用数字 1、7、5、9 组成一个四位数。这个数目比 7 000 大，比 7 500 小。它可能是哪个数目？",
       "options": [
-        "1 759",
         "7 591",
+        "7 519",
         "7 159",
-        "7 519"
+        "1 759"
       ],
       "marks": 1,
       "py": "yòng shù zì zǔ chéng yí gè sì wèi shù zhè ge shù mù bǐ dà bǐ xiǎo tā kě néng shì nǎ ge shù mù",

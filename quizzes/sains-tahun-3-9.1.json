@@ -6,31 +6,31 @@
     {
       "q": "太阳系的中心是什么？",
       "options": [
-        "月球",
-        "太阳",
         "木星",
+        "太阳",
+        "月球",
         "地球"
       ],
       "marks": 1,
       "py": "tài yáng xì de zhōng xīn shì shén me",
       "optionsPy": [
-        "yuè qiú",
-        "tài yáng",
         "mù xīng",
+        "tài yáng",
+        "yuè qiú",
         "dì qiú"
       ],
       "ms": "Apakah pusat Sistem Suria?",
       "en": "What is at the centre of the Solar System?",
       "optionsMs": [
-        "Bulan",
-        "Matahari",
         "Musytari",
+        "Matahari",
+        "Bulan",
         "Bumi"
       ],
       "optionsEn": [
-        "The Moon",
-        "The Sun",
         "Jupiter",
+        "The Sun",
+        "The Moon",
         "The Earth"
       ]
     },
@@ -99,125 +99,125 @@
     {
       "q": "唯一有生物的行星是哪一个？",
       "options": [
+        "火星",
         "木星",
-        "金星",
         "地球",
-        "火星"
+        "金星"
       ],
       "marks": 1,
       "py": "wéi yī yǒu shēng wù de xíng xīng shì nǎ yí gè",
       "optionsPy": [
+        "huǒ xīng",
         "mù xīng",
-        "jīn xīng",
         "dì qiú",
-        "huǒ xīng"
+        "jīn xīng"
       ],
       "ms": "Planet manakah satu-satunya yang mempunyai hidupan?",
       "en": "Which is the only planet with living things?",
       "optionsMs": [
+        "Marikh",
         "Musytari",
-        "Zuhrah",
         "Bumi",
-        "Marikh"
+        "Zuhrah"
       ],
       "optionsEn": [
+        "Mars",
         "Jupiter",
-        "Venus",
         "Earth",
-        "Mars"
+        "Venus"
       ]
     },
     {
       "q": "月球是地球的什么？",
       "options": [
+        "小行星",
         "行星",
-        "彗星",
         "天然卫星",
-        "小行星"
+        "彗星"
       ],
       "marks": 1,
       "py": "yuè qiú shì dì qiú de shén me",
       "optionsPy": [
+        "xiǎo xíng xīng",
         "xíng xīng",
-        "huì xīng",
         "tiān rán wèi xīng",
-        "xiǎo xíng xīng"
+        "huì xīng"
       ],
       "ms": "Bulan ialah apa bagi Bumi?",
       "en": "What is the Moon to the Earth?",
       "optionsMs": [
+        "Asteroid",
         "Planet",
-        "Komet",
         "Satelit semula jadi",
-        "Asteroid"
+        "Komet"
       ],
       "optionsEn": [
+        "An asteroid",
         "A planet",
-        "A comet",
         "A natural satellite",
-        "An asteroid"
+        "A comet"
       ]
     },
     {
       "q": "图中 X 是哪一个行星？",
       "options": [
-        "火星",
         "金星",
         "海王星",
+        "火星",
         "土星"
       ],
       "marks": 1,
       "image": "img/sains-tahun-3/S12_Q9.png",
       "py": "tú zhōng shì nǎ yí gè xíng xīng",
       "optionsPy": [
-        "huǒ xīng",
         "jīn xīng",
         "hǎi wáng xīng",
+        "huǒ xīng",
         "tǔ xīng"
       ],
       "ms": "Apakah planet X dalam rajah?",
       "en": "Which planet is X in the diagram?",
       "optionsMs": [
-        "Marikh",
         "Zuhrah",
         "Neptun",
+        "Marikh",
         "Zuhal"
       ],
       "optionsEn": [
-        "Mars",
         "Venus",
         "Neptune",
+        "Mars",
         "Saturn"
       ]
     },
     {
       "q": "小行星大多聚集在哪里？",
       "options": [
-        "水星和金星之间",
-        "地球和火星之间",
         "土星和天王星之间",
+        "地球和火星之间",
+        "水星和金星之间",
         "火星和木星之间"
       ],
       "marks": 1,
       "py": "xiǎo xíng xīng dà duō jù jí zài nǎ lǐ",
       "optionsPy": [
-        "shuǐ xīng hé jīn xīng zhī jiān",
-        "dì qiú hé huǒ xīng zhī jiān",
         "tǔ xīng hé tiān wáng xīng zhī jiān",
+        "dì qiú hé huǒ xīng zhī jiān",
+        "shuǐ xīng hé jīn xīng zhī jiān",
         "huǒ xīng hé mù xīng zhī jiān"
       ],
       "ms": "Di manakah kebanyakan asteroid berkumpul?",
       "en": "Where are most asteroids found?",
       "optionsMs": [
-        "Di antara Utarid dan Zuhrah",
-        "Di antara Bumi dan Marikh",
         "Di antara Zuhal dan Uranus",
+        "Di antara Bumi dan Marikh",
+        "Di antara Utarid dan Zuhrah",
         "Di antara Marikh dan Musytari"
       ],
       "optionsEn": [
-        "Between Mercury and Venus",
-        "Between Earth and Mars",
         "Between Saturn and Uranus",
+        "Between Earth and Mars",
+        "Between Mercury and Venus",
         "Between Mars and Jupiter"
       ]
     },
@@ -225,39 +225,39 @@
       "q": "哪一个太阳系成员有一条明亮的长尾巴？",
       "options": [
         "彗星",
-        "小行星",
         "天然卫星",
-        "流星体"
+        "流星体",
+        "小行星"
       ],
       "marks": 1,
       "py": "nǎ yí gè tài yáng xì chéng yuán yǒu yì tiáo míng liàng de cháng wěi ba",
       "optionsPy": [
         "huì xīng",
-        "xiǎo xíng xīng",
         "tiān rán wèi xīng",
-        "liú xīng tǐ"
+        "liú xīng tǐ",
+        "xiǎo xíng xīng"
       ],
       "ms": "Anggota Sistem Suria manakah mempunyai ekor panjang yang terang?",
       "en": "Which member of the Solar System has a long, bright tail?",
       "optionsMs": [
         "Komet",
-        "Asteroid",
         "Satelit semula jadi",
-        "Meteoroid"
+        "Meteoroid",
+        "Asteroid"
       ],
       "optionsEn": [
         "Comet",
-        "Asteroid",
         "Natural satellite",
-        "Meteoroid"
+        "Meteoroid",
+        "Asteroid"
       ]
     },
     {
       "q": "表显示 P、Q 和 R 行星绕太阳运转一周所需的时间。从离太阳最近到最远，顺序是什么？",
       "options": [
-        "P、Q、R",
-        "P、R、Q",
         "R、P、Q",
+        "P、R、Q",
+        "P、Q、R",
         "Q、R、P"
       ],
       "marks": 1,
@@ -272,15 +272,15 @@
       "ms": "Jadual menunjukkan masa planet P, Q dan R mengelilingi Matahari sekali. Apakah susunan dari paling dekat hingga paling jauh dari Matahari?",
       "en": "The table shows how long planets P, Q and R take to orbit the Sun once. What is their order from nearest to farthest from the Sun?",
       "optionsMs": [
-        "P, Q, R",
-        "P, R, Q",
         "R, P, Q",
+        "P, R, Q",
+        "P, Q, R",
         "Q, R, P"
       ],
       "optionsEn": [
-        "P, Q, R",
-        "P, R, Q",
         "R, P, Q",
+        "P, R, Q",
+        "P, Q, R",
         "Q, R, P"
       ]
     },
@@ -288,30 +288,30 @@
       "q": "如果太阳没有引力，行星会怎样？",
       "options": [
         "无法沿着轨道绕太阳运转",
-        "会全部变成彗星",
         "会运转得更快更准时",
+        "会全部变成彗星",
         "表面的温度会升高"
       ],
       "marks": 1,
       "py": "rú guǒ tài yáng méi yǒu yǐn lì xíng xīng huì zěn yàng",
       "optionsPy": [
         "wú fǎ yán zhe guǐ dào rào tài yáng yùn zhuàn",
-        "huì quán bù biàn chéng huì xīng",
         "huì yùn zhuàn de gèng kuài gèng zhǔn shí",
+        "huì quán bù biàn chéng huì xīng",
         "biǎo miàn de wēn dù huì shēng gāo"
       ],
       "ms": "Jika Matahari tiada daya graviti, apakah yang akan berlaku kepada planet?",
       "en": "If the Sun had no gravity, what would happen to the planets?",
       "optionsMs": [
         "Tidak dapat beredar mengelilingi Matahari mengikut orbit",
-        "Semuanya akan menjadi komet",
         "Akan beredar dengan lebih laju dan tepat",
+        "Semuanya akan menjadi komet",
         "Suhu permukaannya akan meningkat"
       ],
       "optionsEn": [
         "They could not orbit the Sun along their paths",
-        "They would all become comets",
         "They would orbit faster and more regularly",
+        "They would all become comets",
         "Their surface temperature would rise"
       ]
     }

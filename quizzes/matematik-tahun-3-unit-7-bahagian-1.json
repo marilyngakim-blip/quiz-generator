@@ -6,9 +6,9 @@
     {
       "q": "上图是什么立体？",
       "options": [
-        "圆柱体",
         "锥体",
         "长方棱柱体",
+        "圆柱体",
         "三角棱柱体"
       ],
       "marks": 1,
@@ -17,21 +17,21 @@
       "ms": "Apakah bentuk tiga dimensi di atas?",
       "en": "What 3D shape is shown above?",
       "optionsPy": [
-        "yuán zhù tǐ",
         "zhuī tǐ",
         "cháng fāng léng zhù tǐ",
+        "yuán zhù tǐ",
         "sān jiǎo léng zhù tǐ"
       ],
       "optionsMs": [
-        "Silinder",
         "Kon",
         "Prisma segi empat tepat",
+        "Silinder",
         "Prisma segi tiga"
       ],
       "optionsEn": [
-        "Cylinder",
         "Cone",
         "Rectangular prism",
+        "Cylinder",
         "Triangular prism"
       ]
     },
@@ -39,8 +39,8 @@
       "q": "上图的立体叫什么名称？",
       "options": [
         "长方棱柱体",
-        "球体",
         "圆柱体",
+        "球体",
         "三角棱柱体"
       ],
       "marks": 1,
@@ -50,20 +50,20 @@
       "en": "What is the name of the 3D shape above?",
       "optionsPy": [
         "cháng fāng léng zhù tǐ",
-        "qiú tǐ",
         "yuán zhù tǐ",
+        "qiú tǐ",
         "sān jiǎo léng zhù tǐ"
       ],
       "optionsMs": [
         "Prisma segi empat tepat",
-        "Sfera",
         "Silinder",
+        "Sfera",
         "Prisma segi tiga"
       ],
       "optionsEn": [
         "Rectangular prism",
-        "Sphere",
         "Cylinder",
+        "Sphere",
         "Triangular prism"
       ]
     },
@@ -101,8 +101,8 @@
     {
       "q": "三角棱柱体有几个平面？",
       "options": [
-        "9",
         "3",
+        "9",
         "5",
         "6"
       ],
@@ -116,8 +116,8 @@
       "options": [
         "5",
         "6",
-        "3",
-        "9"
+        "9",
+        "3"
       ],
       "marks": 1,
       "py": "sān jiǎo léng zhù tǐ yǒu jǐ gè dǐng diǎn",
@@ -127,9 +127,9 @@
     {
       "q": "长方棱柱体有几条边？",
       "options": [
-        "6",
-        "12",
         "10",
+        "12",
+        "6",
         "8"
       ],
       "marks": 1,
@@ -140,10 +140,10 @@
     {
       "q": "根据上图，哪一个是棱柱体？",
       "options": [
+        "P",
         "S",
-        "R",
         "Q",
-        "P"
+        "R"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-7/S1_Q11.png",
@@ -154,40 +154,40 @@
     {
       "q": "关于棱柱体的两个底面，哪一个叙述是正确的？",
       "options": [
-        "互相平行，大小不同",
+        "互相垂直，形状不同",
         "棱柱体只有一个底面",
         "互相平行，形状和大小都相同",
-        "互相垂直，形状不同"
+        "互相平行，大小不同"
       ],
       "marks": 1,
       "py": "guān yú léng zhù tǐ de liǎng gè dǐ miàn nǎ yí gè xù shù shì zhèng què de",
       "ms": "Tentang dua tapak sebuah prisma, pernyataan manakah yang betul?",
       "en": "Which statement about the two bases of a prism is correct?",
       "optionsPy": [
-        "hù xiāng píng xíng dà xiǎo bù tóng",
+        "hù xiāng chuí zhí xíng zhuàng bù tóng",
         "léng zhù tǐ zhǐ yǒu yí gè dǐ miàn",
         "hù xiāng píng xíng xíng zhuàng hé dà xiǎo dōu xiāng tóng",
-        "hù xiāng chuí zhí xíng zhuàng bù tóng"
+        "hù xiāng píng xíng dà xiǎo bù tóng"
       ],
       "optionsMs": [
-        "Selari antara satu sama lain, saiz berbeza",
+        "Bersudut tegak antara satu sama lain, bentuk berbeza",
         "Prisma hanya ada satu tapak",
         "Selari antara satu sama lain, bentuk dan saiz sama",
-        "Bersudut tegak antara satu sama lain, bentuk berbeza"
+        "Selari antara satu sama lain, saiz berbeza"
       ],
       "optionsEn": [
-        "Parallel to each other, different sizes",
+        "Perpendicular to each other, different shapes",
         "A prism has only one base",
         "Parallel to each other, same shape and size",
-        "Perpendicular to each other, different shapes"
+        "Parallel to each other, different sizes"
       ]
     },
     {
       "q": "圆柱体不是棱柱体，为什么？",
       "options": [
-        "它没有底面",
         "它的两个底面不平行",
         "它的两个底面大小不同",
+        "它没有底面",
         "它的底面是圆形，侧面是曲面"
       ],
       "marks": 1,
@@ -195,21 +195,21 @@
       "ms": "Mengapakah silinder bukan prisma?",
       "en": "Why is a cylinder not a prism?",
       "optionsPy": [
-        "tā méi yǒu dǐ miàn",
         "tā de liǎng gè dǐ miàn bù píng xíng",
         "tā de liǎng gè dǐ miàn dà xiǎo bù tóng",
+        "tā méi yǒu dǐ miàn",
         "tā de dǐ miàn shì yuán xíng cè miàn shì qū miàn"
       ],
       "optionsMs": [
-        "Ia tiada tapak",
         "Dua tapaknya tidak selari",
         "Dua tapaknya berbeza saiz",
+        "Ia tiada tapak",
         "Tapaknya berbentuk bulatan dan permukaan sisinya melengkung"
       ],
       "optionsEn": [
-        "It has no base",
         "Its two bases are not parallel",
         "Its two bases are different sizes",
+        "It has no base",
         "Its base is a circle and its side is curved"
       ]
     },
@@ -217,8 +217,8 @@
       "q": "丽云沿着上图的虚线，把长方棱柱体海绵剪成两块。她会得到什么立体？",
       "options": [
         "两个三角棱柱体",
-        "两个长方棱柱体",
         "两个锥体",
+        "两个长方棱柱体",
         "两个三角形"
       ],
       "marks": 1,
@@ -228,20 +228,20 @@
       "en": "Li Yun cuts the rectangular-prism sponge into two pieces along the dotted line in the diagram above. What shapes will she get?",
       "optionsPy": [
         "liǎng gè sān jiǎo léng zhù tǐ",
-        "liǎng gè cháng fāng léng zhù tǐ",
         "liǎng gè zhuī tǐ",
+        "liǎng gè cháng fāng léng zhù tǐ",
         "liǎng gè sān jiǎo xíng"
       ],
       "optionsMs": [
         "Dua prisma segi tiga",
-        "Dua prisma segi empat tepat",
         "Dua kon",
+        "Dua prisma segi empat tepat",
         "Dua segi tiga"
       ],
       "optionsEn": [
         "Two triangular prisms",
-        "Two rectangular prisms",
         "Two cones",
+        "Two rectangular prisms",
         "Two triangles"
       ]
     }

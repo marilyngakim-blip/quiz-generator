@@ -7,9 +7,9 @@
       "q": "根据上面的百格图，涂色部分占了多少？",
       "options": [
         "⁸⁄₁₀",
-        "⁹²⁄₁₀₀",
+        "¹⁄₈",
         "⁸⁄₁₀₀",
-        "¹⁄₈"
+        "⁹²⁄₁₀₀"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-3/S3_Q1.png",
@@ -21,9 +21,9 @@
       "q": "把 ⁴⁄₁₀₀ 写成小数。",
       "options": [
         "⁠0.04",
+        "⁠0.4",
         "⁠0.40",
-        "⁠4.00",
-        "⁠0.4"
+        "⁠4.00"
       ],
       "marks": 1,
       "py": "bǎ xiě chéng xiǎo shù",
@@ -33,70 +33,70 @@
     {
       "q": "0.16 读作什么？",
       "options": [
-        "零点十六",
+        "零点六一",
         "零点一六",
-        "十六点零",
-        "零点六一"
+        "零点十六",
+        "十六点零"
       ],
       "marks": 1,
       "py": "dú zuò shén me",
       "ms": "Bagaimanakah 0.16 dibaca?",
       "en": "How is 0.16 read?",
       "optionsPy": [
-        "líng diǎn shí liù",
+        "líng diǎn liù yī",
         "líng diǎn yī liù",
-        "shí liù diǎn líng",
-        "líng diǎn liù yī"
+        "líng diǎn shí liù",
+        "shí liù diǎn líng"
       ],
       "optionsMs": [
-        "sifar perpuluhan enam belas",
+        "sifar perpuluhan enam satu",
         "sifar perpuluhan satu enam",
-        "enam belas perpuluhan sifar",
-        "sifar perpuluhan enam satu"
+        "sifar perpuluhan enam belas",
+        "enam belas perpuluhan sifar"
       ],
       "optionsEn": [
-        "zero point sixteen",
+        "zero point six one",
         "zero point one six",
-        "sixteen point zero",
-        "zero point six one"
+        "zero point sixteen",
+        "sixteen point zero"
       ]
     },
     {
       "q": "在小数 0.72 里，数字 2 的数位是什么？",
       "options": [
-        "个位",
+        "十位",
         "百分位",
-        "十分位",
-        "十位"
+        "个位",
+        "十分位"
       ],
       "marks": 1,
       "py": "zài xiǎo shù lǐ shù zì de shù wèi shì shén me",
       "ms": "Dalam perpuluhan 0.72, digit 2 berada di nilai tempat apa?",
       "en": "In the decimal 0.72, what place is the digit 2 in?",
       "optionsPy": [
-        "gè wèi",
+        "shí wèi",
         "bǎi fēn wèi",
-        "shí fēn wèi",
-        "shí wèi"
+        "gè wèi",
+        "shí fēn wèi"
       ],
       "optionsMs": [
-        "sa",
+        "puluh",
         "perseratus",
-        "persepuluh",
-        "puluh"
+        "sa",
+        "persepuluh"
       ],
       "optionsEn": [
-        "ones",
+        "tens",
         "hundredths",
-        "tenths",
-        "tens"
+        "ones",
+        "tenths"
       ]
     },
     {
       "q": "0.8 + 0.1 = ？",
       "options": [
-        "⁠0.81",
         "⁠0.7",
+        "⁠0.81",
         "⁠0.09",
         "⁠0.9"
       ],
@@ -106,9 +106,9 @@
       "q": "以下哪一个比较是正确的？",
       "options": [
         "0.58 > 0.3",
+        "0.58 < 0.3",
         "0.42 > 0.48",
-        "0.7 < 0.69",
-        "0.58 < 0.3"
+        "0.7 < 0.69"
       ],
       "marks": 1,
       "py": "yǐ xià nǎ yí gè bǐ jiào shì zhèng què de",
@@ -129,9 +129,9 @@
       "q": "一扇窗由两部分组成，分别宽 0.25 m 和 0.68 m。至少需要多长的窗帘？",
       "options": [
         "0.83 m",
-        "0.94 m",
+        "0.43 m",
         "0.93 m",
-        "0.43 m"
+        "0.94 m"
       ],
       "marks": 1,
       "py": "yí shàn chuāng yóu liǎng bù fèn zǔ chéng fēn bié kuān hé zhì shǎo xū yào duō cháng de chuāng lián",
@@ -141,10 +141,10 @@
     {
       "q": "Q 木板厚 0.8 cm，P 木板比 Q 木板薄 0.35 cm。P 木板厚多少 cm？",
       "options": [
-        "0.55 cm",
+        "0.53 cm",
         "1.15 cm",
         "0.45 cm",
-        "0.53 cm"
+        "0.55 cm"
       ],
       "marks": 1,
       "py": "mù bǎn hòu mù bǎn bǐ mù bǎn báo mù bǎn hòu duō shǎo",
@@ -155,9 +155,9 @@
       "q": "二位小数一定比一位小数大吗？",
       "options": [
         "不一定，例如 0.25 比 0.3 小",
-        "一定，因为二位小数的数字比较多",
+        "不一定，例如 0.25 比 0.3 大",
         "一定，例如 0.25 比 0.3 大",
-        "不一定，例如 0.25 比 0.3 大"
+        "一定，因为二位小数的数字比较多"
       ],
       "marks": 1,
       "py": "èr wèi xiǎo shù yí dìng bǐ yí wèi xiǎo shù dà ma",
@@ -165,21 +165,21 @@
       "en": "Is a number with two decimal places always greater than one with one decimal place?",
       "optionsPy": [
         "bù yí dìng lì rú bǐ xiǎo",
-        "yí dìng yīn wèi èr wèi xiǎo shù de shù zì bǐ jiào duō",
+        "bù yí dìng lì rú bǐ dà",
         "yí dìng lì rú bǐ dà",
-        "bù yí dìng lì rú bǐ dà"
+        "yí dìng yīn wèi èr wèi xiǎo shù de shù zì bǐ jiào duō"
       ],
       "optionsMs": [
         "Tidak semestinya, contohnya 0.25 lebih kecil daripada 0.3",
-        "Semestinya, kerana perpuluhan dua tempat ada lebih banyak digit",
+        "Tidak semestinya, contohnya 0.25 lebih besar daripada 0.3",
         "Semestinya, contohnya 0.25 lebih besar daripada 0.3",
-        "Tidak semestinya, contohnya 0.25 lebih besar daripada 0.3"
+        "Semestinya, kerana perpuluhan dua tempat ada lebih banyak digit"
       ],
       "optionsEn": [
         "Not always, for example 0.25 is smaller than 0.3",
-        "Always, because it has more digits",
+        "Not always, for example 0.25 is greater than 0.3",
         "Always, for example 0.25 is greater than 0.3",
-        "Not always, for example 0.25 is greater than 0.3"
+        "Always, because it has more digits"
       ]
     }
   ],

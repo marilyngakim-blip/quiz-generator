@@ -7,9 +7,9 @@
       "q": "计算：6 785 − 1 320 =",
       "options": [
         "5 465",
-        "8 105",
         "5 455",
-        "5 565"
+        "5 565",
+        "8 105"
       ],
       "marks": 1,
       "py": "jì suàn",
@@ -19,9 +19,9 @@
     {
       "q": "计算：1 572 − 409 =",
       "options": [
-        "1 177",
-        "1 163",
         "1 263",
+        "1 163",
+        "1 177",
         "1 063"
       ],
       "marks": 1,
@@ -33,9 +33,9 @@
       "q": "计算：3 075 − 1 206 =",
       "options": [
         "1 869",
-        "1 879",
+        "2 131",
         "1 969",
-        "2 131"
+        "1 879"
       ],
       "marks": 1,
       "py": "jì suàn",
@@ -58,9 +58,9 @@
     {
       "q": "计算：4 506 − 0 =",
       "options": [
-        "0",
         "4 560",
         "4 505",
+        "0",
         "4 506"
       ],
       "marks": 1,
@@ -104,8 +104,8 @@
       "options": [
         "2 901",
         "1 729",
-        "1 731",
-        "1 829"
+        "1 829",
+        "1 731"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-2/S2_Q10.png",
@@ -114,25 +114,12 @@
       "en": "Based on the table above, how many pupils does Guang Ming School have?"
     },
     {
-      "q": "秀婷不小心把 8 203 − 3 169 看成 8 230 − 3 169，得到 5 061。正确的答案是多少？",
-      "options": [
-        "5 061",
-        "5 088",
-        "5 044",
-        "5 034"
-      ],
-      "marks": 1,
-      "py": "xiù tíng bù xiǎo xīn bǎ kàn chéng dé dào zhèng què de dá àn shì duō shǎo",
-      "ms": "Siew Ting tersilap membaca 8 203 − 3 169 sebagai 8 230 − 3 169 dan mendapat 5 061. Berapakah jawapan yang betul?",
-      "en": "Siew Ting misread 8 203 − 3 169 as 8 230 − 3 169 and got 5 061. What is the correct answer?"
-    },
-    {
       "q": "2 854 − 423 − 410 和以下哪一个算式的结果相同？",
       "options": [
-        "2 854 − 13",
+        "2 854 + 833",
         "2 431 − 423",
-        "2 854 − 833",
-        "2 854 + 833"
+        "2 854 − 13",
+        "2 854 − 833"
       ],
       "marks": 1,
       "py": "hé yǐ xià nǎ yí gè suàn shì de jié guǒ xiāng tóng",
@@ -140,12 +127,25 @@
       "en": "2 854 − 423 − 410 gives the same result as which number sentence?"
     },
     {
+      "q": "秀婷不小心把 8 203 − 3 169 看成 8 230 − 3 169，得到 5 061。正确的答案是多少？",
+      "options": [
+        "5 088",
+        "5 044",
+        "5 034",
+        "5 061"
+      ],
+      "marks": 1,
+      "py": "xiù tíng bù xiǎo xīn bǎ kàn chéng dé dào zhèng què de dá àn shì duō shǎo",
+      "ms": "Siew Ting tersilap membaca 8 203 − 3 169 sebagai 8 230 − 3 169 dan mendapat 5 061. Berapakah jawapan yang betul?",
+      "en": "Siew Ting misread 8 203 − 3 169 as 8 230 − 3 169 and got 5 061. What is the correct answer?"
+    },
+    {
       "q": "一本字典的第 1 756 页至第 2 051 页都是字母 S 开头的词语。这些词语占多少页？",
       "options": [
         "296",
+        "297",
         "305",
-        "295",
-        "297"
+        "295"
       ],
       "marks": 1,
       "py": "yì běn zì diǎn de dì yè zhì dì yè dōu shì zì mǔ kāi tóu de cí yǔ zhè xiē cí yǔ zhàn duō shǎo yè",

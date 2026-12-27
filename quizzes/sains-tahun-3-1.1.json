@@ -38,92 +38,92 @@
       "q": "要知道水果的味道，我们使用哪个官能？",
       "options": [
         "耳朵",
-        "鼻子",
         "眼睛",
+        "鼻子",
         "舌头"
       ],
       "marks": 1,
       "py": "yào zhī dào shuǐ guǒ de wèi dào wǒ men shǐ yòng nǎ ge guān néng",
       "optionsPy": [
         "ěr duǒ",
-        "bí zi",
         "yǎn jīng",
+        "bí zi",
         "shé tou"
       ],
       "ms": "Deria apakah yang kita gunakan untuk mengetahui rasa buah?",
       "en": "Which sense organ do we use to know the taste of a fruit?",
       "optionsMs": [
         "Telinga",
-        "Hidung",
         "Mata",
+        "Hidung",
         "Lidah"
       ],
       "optionsEn": [
         "Ears",
-        "Nose",
         "Eyes",
+        "Nose",
         "Tongue"
       ]
     },
     {
       "q": "根据相同点和不同点把物体分成几组的技能是什么？",
       "options": [
-        "测量",
-        "分类",
         "观察",
-        "预测"
+        "分类",
+        "预测",
+        "测量"
       ],
       "marks": 1,
       "py": "gēn jù xiāng tóng diǎn hé bù tóng diǎn bǎ wù tǐ fēn chéng jǐ zǔ de jì néng shì shén me",
       "optionsPy": [
-        "cè liáng",
-        "fēn lèi",
         "guān chá",
-        "yù cè"
+        "fēn lèi",
+        "yù cè",
+        "cè liáng"
       ],
       "ms": "Apakah kemahiran mengasingkan objek kepada beberapa kumpulan berdasarkan persamaan dan perbezaan?",
       "en": "Which skill groups objects according to their similarities and differences?",
       "optionsMs": [
-        "Mengukur",
-        "Mengelas",
         "Memerhati",
-        "Meramal"
+        "Mengelas",
+        "Meramal",
+        "Mengukur"
       ],
       "optionsEn": [
-        "Measuring",
-        "Classifying",
         "Observing",
-        "Predicting"
+        "Classifying",
+        "Predicting",
+        "Measuring"
       ]
     },
     {
       "q": "测量网球滚动直到停止所需的时间，应该使用什么工具？",
       "options": [
-        "天平",
-        "秒表",
         "量筒",
+        "秒表",
+        "天平",
         "尺"
       ],
       "marks": 1,
       "py": "cè liáng wǎng qiú gǔn dòng zhí dào tíng zhǐ suǒ xū de shí jiān yīng gāi shǐ yòng shén me gōng jù",
       "optionsPy": [
-        "tiān píng",
-        "miǎo biǎo",
         "liáng tǒng",
+        "miǎo biǎo",
+        "tiān píng",
         "chǐ"
       ],
       "ms": "Alat apakah yang patut digunakan untuk mengukur masa sebiji bola tenis bergolek sehingga berhenti?",
       "en": "Which tool should be used to measure the time a tennis ball takes to roll until it stops?",
       "optionsMs": [
-        "Neraca",
-        "Jam randik",
         "Silinder penyukat",
+        "Jam randik",
+        "Neraca",
         "Pembaris"
       ],
       "optionsEn": [
-        "Balance",
-        "Stopwatch",
         "Measuring cylinder",
+        "Stopwatch",
+        "Balance",
         "Ruler"
       ]
     },
@@ -131,91 +131,91 @@
       "q": "把观察结果记录下来，并与同学分享。这是什么技能？",
       "options": [
         "沟通",
+        "分类",
         "预测",
-        "推断",
-        "分类"
+        "推断"
       ],
       "marks": 1,
       "py": "bǎ guān chá jié guǒ jì lù xià lái bìng yǔ tóng xué fēn xiǎng zhè shì shén me jì néng",
       "optionsPy": [
         "gōu tōng",
+        "fēn lèi",
         "yù cè",
-        "tuī duàn",
-        "fēn lèi"
+        "tuī duàn"
       ],
       "ms": "Merekod hasil pemerhatian dan berkongsi dengan rakan. Apakah kemahiran ini?",
       "en": "Recording the results of observation and sharing them with classmates. Which skill is this?",
       "optionsMs": [
         "Berkomunikasi",
+        "Mengelas",
         "Meramal",
-        "Membuat inferens",
-        "Mengelas"
+        "Membuat inferens"
       ],
       "optionsEn": [
         "Communicating",
+        "Classifying",
         "Predicting",
-        "Making inferences",
-        "Classifying"
+        "Making inferences"
       ]
     },
     {
       "q": "天空乌云密布，小明说：“好像要下雨了。”小明运用了什么技能？",
       "options": [
-        "测量",
-        "预测",
         "分类",
-        "观察"
+        "预测",
+        "观察",
+        "测量"
       ],
       "marks": 1,
       "py": "tiān kōng wū yún mì bù xiǎo míng shuō hǎo xiàng yào xià yǔ le xiǎo míng yùn yòng le shén me jì néng",
       "optionsPy": [
-        "cè liáng",
-        "yù cè",
         "fēn lèi",
-        "guān chá"
+        "yù cè",
+        "guān chá",
+        "cè liáng"
       ],
       "ms": "Langit mendung. Xiao Ming berkata, “Macam nak hujan.” Apakah kemahiran yang digunakan oleh Xiao Ming?",
       "en": "The sky is full of dark clouds. Xiao Ming says, “It looks like it is going to rain.” Which skill did Xiao Ming use?",
       "optionsMs": [
-        "Mengukur",
-        "Meramal",
         "Mengelas",
-        "Memerhati"
+        "Meramal",
+        "Memerhati",
+        "Mengukur"
       ],
       "optionsEn": [
-        "Measuring",
-        "Predicting",
         "Classifying",
-        "Observing"
+        "Predicting",
+        "Observing",
+        "Measuring"
       ]
     },
     {
       "q": "鱼缸里的鱼都游向水面。合理的推断是什么？",
       "options": [
-        "鱼缸太大",
         "水太多了",
+        "鱼缸里的水太干净了",
         "鱼在睡觉",
         "水里没有足够的空气"
       ],
       "marks": 1,
       "py": "yú gāng lǐ de yú dōu yóu xiàng shuǐ miàn hé lǐ de tuī duàn shì shén me",
       "optionsPy": [
-        "yú gāng tài dà",
         "shuǐ tài duō le",
+        "yú gāng lǐ de shuǐ tài gān jìng le",
         "yú zài shuì jiào",
         "shuǐ lǐ méi yǒu zú gòu de kōng qì"
       ],
       "ms": "Semua ikan dalam akuarium berenang ke permukaan air. Apakah inferens yang munasabah?",
       "en": "All the fish in the aquarium swim to the surface of the water. What is a reasonable inference?",
       "optionsMs": [
-        "Akuarium terlalu besar",
         "Air terlalu banyak",
+        "Air akuarium terlalu bersih",
         "Ikan sedang tidur",
         "Air tidak cukup udara (oksigen)"
       ],
       "optionsEn": [
-        "The aquarium is too big",
         "There is too much water",
+        "The water in the tank is too clean",
         "The fish are sleeping",
         "The water does not have enough air (oxygen)"
       ]
@@ -224,41 +224,41 @@
       "q": "根据表，每两年 P 动物的数量有什么变化？",
       "options": [
         "没有变化",
-        "减少 50 只",
+        "增加 100 只",
         "减少 100 只",
-        "增加 100 只"
+        "减少 50 只"
       ],
       "marks": 1,
       "image": "img/sains-tahun-3/S1_Q12.png",
       "py": "gēn jù biǎo měi liǎng nián dòng wù de shù liàng yǒu shén me biàn huà",
       "optionsPy": [
         "méi yǒu biàn huà",
+        "zēng jiā zhī",
         "jiǎn shǎo zhī",
-        "jiǎn shǎo zhī",
-        "zēng jiā zhī"
+        "jiǎn shǎo zhī"
       ],
       "ms": "Berdasarkan jadual, apakah perubahan bilangan haiwan P setiap dua tahun?",
       "en": "Based on the table, how does the number of animal P change every two years?",
       "optionsMs": [
         "Tiada perubahan",
-        "Berkurang 50 ekor",
+        "Bertambah 100 ekor",
         "Berkurang 100 ekor",
-        "Bertambah 100 ekor"
+        "Berkurang 50 ekor"
       ],
       "optionsEn": [
         "No change",
-        "Decreases by 50",
+        "Increases by 100",
         "Decreases by 100",
-        "Increases by 100"
+        "Decreases by 50"
       ]
     },
     {
       "q": "根据表，如果变化持续下去，预测 2019 年 P 动物的数量。",
       "options": [
-        "250 只",
+        "450 只",
         "550 只",
         "350 只",
-        "450 只"
+        "250 只"
       ],
       "marks": 1,
       "image": "img/sains-tahun-3/S1_Q12.png",
@@ -272,16 +272,16 @@
       "ms": "Berdasarkan jadual, jika perubahan berterusan, ramalkan bilangan haiwan P pada tahun 2019.",
       "en": "Based on the table, if the change continues, predict the number of animal P in 2019.",
       "optionsMs": [
-        "250 ekor",
+        "450 ekor",
         "550 ekor",
         "350 ekor",
-        "450 ekor"
+        "250 ekor"
       ],
       "optionsEn": [
-        "250 animals",
+        "450 animals",
         "550 animals",
         "350 animals",
-        "450 animals"
+        "250 animals"
       ]
     },
     {

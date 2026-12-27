@@ -19,9 +19,9 @@
     {
       "q": "有 36 个苹果，平分成 3 盘。每盘放多少个？",
       "options": [
-        "11",
-        "12",
         "33",
+        "12",
+        "11",
         "13"
       ],
       "marks": 1,
@@ -30,25 +30,12 @@
       "en": "36 apples are shared equally on 3 plates. How many apples are on each plate?"
     },
     {
-      "q": "从 65 连减 5，减了几次才等于 0？",
-      "options": [
-        "12",
-        "60",
-        "15",
-        "13"
-      ],
-      "marks": 1,
-      "py": "cóng lián jiǎn jiǎn le jǐ cì cái děng yú",
-      "ms": "Tolak 5 berulang kali daripada 65. Berapa kalikah ditolak sehingga menjadi 0?",
-      "en": "Subtract 5 repeatedly from 65. How many times must you subtract to reach 0?"
-    },
-    {
       "q": "计算：364 ÷ 4 =",
       "options": [
+        "901",
         "81",
         "90",
-        "91",
-        "901"
+        "91"
       ],
       "marks": 1,
       "py": "jì suàn",
@@ -58,8 +45,8 @@
     {
       "q": "把 2 736 枚贴纸平分给 9 人。每人得多少枚贴纸？",
       "options": [
-        "340",
         "314",
+        "340",
         "304",
         "34"
       ],
@@ -69,43 +56,12 @@
       "en": "2 736 stickers are shared equally among 9 people. How many stickers does each person get?"
     },
     {
-      "q": "计算：603 ÷ 8 =",
-      "options": [
-        "75 余 3",
-        "75 余 1",
-        "76 余 3",
-        "75"
-      ],
-      "marks": 1,
-      "py": "jì suàn",
-      "ms": "Kira: 603 ÷ 8 =",
-      "en": "Calculate: 603 ÷ 8 =",
-      "optionsPy": [
-        "yú",
-        "yú",
-        "yú",
-        ""
-      ],
-      "optionsMs": [
-        "75 baki 3",
-        "75 baki 1",
-        "76 baki 3",
-        ""
-      ],
-      "optionsEn": [
-        "75 remainder 3",
-        "75 remainder 1",
-        "76 remainder 3",
-        ""
-      ]
-    },
-    {
       "q": "计算：352 ÷ 10 =",
       "options": [
         "352",
-        "35",
+        "3 余 52",
         "35 余 2",
-        "3 余 52"
+        "35"
       ],
       "marks": 1,
       "py": "jì suàn",
@@ -113,30 +69,74 @@
       "en": "Calculate: 352 ÷ 10 =",
       "optionsPy": [
         "",
+        "yú",
+        "yú",
+        ""
+      ],
+      "optionsMs": [
+        "",
+        "3 baki 52",
+        "35 baki 2",
+        ""
+      ],
+      "optionsEn": [
+        "",
+        "3 remainder 52",
+        "35 remainder 2",
+        ""
+      ]
+    },
+    {
+      "q": "从 65 连减 5，减了几次才等于 0？",
+      "options": [
+        "13",
+        "60",
+        "12",
+        "15"
+      ],
+      "marks": 1,
+      "py": "cóng lián jiǎn jiǎn le jǐ cì cái děng yú",
+      "ms": "Tolak 5 berulang kali daripada 65. Berapa kalikah ditolak sehingga menjadi 0?",
+      "en": "Subtract 5 repeatedly from 65. How many times must you subtract to reach 0?"
+    },
+    {
+      "q": "计算：603 ÷ 8 =",
+      "options": [
+        "75 余 1",
+        "75",
+        "75 余 3",
+        "76 余 3"
+      ],
+      "marks": 1,
+      "py": "jì suàn",
+      "ms": "Kira: 603 ÷ 8 =",
+      "en": "Calculate: 603 ÷ 8 =",
+      "optionsPy": [
+        "yú",
         "",
         "yú",
         "yú"
       ],
       "optionsMs": [
+        "75 baki 1",
         "",
-        "",
-        "35 baki 2",
-        "3 baki 52"
+        "75 baki 3",
+        "76 baki 3"
       ],
       "optionsEn": [
+        "75 remainder 1",
         "",
-        "",
-        "35 remainder 2",
-        "3 remainder 52"
+        "75 remainder 3",
+        "76 remainder 3"
       ]
     },
     {
       "q": "以下哪一个数目能被 2、5 和 10 整除？",
       "options": [
         "3 450",
-        "1 716",
+        "75",
         "215",
-        "75"
+        "1 716"
       ],
       "marks": 1,
       "py": "yǐ xià nǎ yí gè shù mù néng bèi hé zhěng chú",
@@ -148,8 +148,8 @@
       "options": [
         "1 801",
         "1 801 余 2",
-        "1 800 余 5",
-        "1 810 余 2"
+        "1 810 余 2",
+        "1 800 余 5"
       ],
       "marks": 1,
       "py": "jì suàn",
@@ -164,14 +164,14 @@
       "optionsMs": [
         "",
         "1 801 baki 2",
-        "1 800 baki 5",
-        "1 810 baki 2"
+        "1 810 baki 2",
+        "1 800 baki 5"
       ],
       "optionsEn": [
         "",
         "1 801 remainder 2",
-        "1 800 remainder 5",
-        "1 810 remainder 2"
+        "1 810 remainder 2",
+        "1 800 remainder 5"
       ]
     },
     {

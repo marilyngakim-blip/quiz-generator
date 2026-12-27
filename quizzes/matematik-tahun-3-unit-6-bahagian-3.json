@@ -6,19 +6,19 @@
     {
       "q": "9 l = ？ml",
       "options": [
-        "900",
+        "90",
         "99",
         "9 000",
-        "90"
+        "900"
       ],
       "marks": 1
     },
     {
       "q": "4 l 60 ml = ？ml",
       "options": [
+        "4 006",
         "460",
         "4 600",
-        "4 006",
         "4 060"
       ],
       "marks": 1
@@ -26,10 +26,10 @@
     {
       "q": "7 × 29 l = ？",
       "options": [
-        "143 l",
+        "213 l",
         "203 l",
         "36 l",
-        "213 l"
+        "143 l"
       ],
       "marks": 1
     },
@@ -37,8 +37,8 @@
       "q": "8 桶食油共 24 l，每桶一样多。每桶有多少食油？",
       "options": [
         "32 l",
-        "16 l",
         "4 l",
+        "16 l",
         "3 l"
       ],
       "marks": 1,
@@ -49,10 +49,10 @@
     {
       "q": "1 l 500 ml + 500 ml = ？",
       "options": [
-        "1 l 550 ml",
+        "2 l 500 ml",
         "2 l",
-        "1 l",
-        "2 l 500 ml"
+        "1 l 550 ml",
+        "1 l"
       ],
       "marks": 1
     },
@@ -61,8 +61,8 @@
       "options": [
         "3 l 400 ml",
         "4 l 400 ml",
-        "3 l 200 ml",
-        "3 l 40 ml"
+        "3 l 40 ml",
+        "3 l 200 ml"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-6/S3_Q9.png",
@@ -74,9 +74,9 @@
       "q": "柠檬汁有 450 ml，橙汁有 1 l 200 ml，苹果汁有 850 ml。三种果汁共有多少？",
       "options": [
         "3 l 500 ml",
-        "1 l 500 ml",
+        "2 l 400 ml",
         "2 l 500 ml",
-        "2 l 400 ml"
+        "1 l 500 ml"
       ],
       "marks": 1,
       "py": "níng méng zhī yǒu chéng zhī yǒu píng guǒ zhī yǒu sān zhǒng guǒ zhī gòng yǒu duō shǎo",
@@ -84,25 +84,12 @@
       "en": "There are 450 ml of lemon juice, 1 l 200 ml of orange juice and 850 ml of apple juice. How much juice is there altogether?"
     },
     {
-      "q": "有 24 l 的漆，画壁画用了 15 l 750 ml。还剩多少漆？",
-      "options": [
-        "8 l 750 ml",
-        "9 l 750 ml",
-        "9 l 250 ml",
-        "8 l 250 ml"
-      ],
-      "marks": 1,
-      "py": "yǒu de qī huà bì huà yòng le hái shèng duō shǎo qī",
-      "ms": "Ada 24 l cat. 15 l 750 ml digunakan untuk melukis mural. Berapakah cat yang tinggal?",
-      "en": "There are 24 l of paint. 15 l 750 ml was used to paint a mural. How much paint is left?"
-    },
-    {
       "q": "把 2 l 果汁平分到 8 个杯子里。每个杯子有多少果汁？",
       "options": [
-        "250 ml",
-        "400 ml",
         "25 ml",
-        "200 ml"
+        "400 ml",
+        "200 ml",
+        "250 ml"
       ],
       "marks": 1,
       "py": "bǎ guǒ zhī píng fēn dào gè bēi zi lǐ měi gè bēi zi yǒu duō shǎo guǒ zhī",
@@ -110,12 +97,25 @@
       "en": "2 l of juice is poured equally into 8 cups. How much juice is in each cup?"
     },
     {
+      "q": "有 24 l 的漆，画壁画用了 15 l 750 ml。还剩多少漆？",
+      "options": [
+        "8 l 250 ml",
+        "8 l 750 ml",
+        "9 l 250 ml",
+        "9 l 750 ml"
+      ],
+      "marks": 1,
+      "py": "yǒu de qī huà bì huà yòng le hái shèng duō shǎo qī",
+      "ms": "Ada 24 l cat. 15 l 750 ml digunakan untuk melukis mural. Berapakah cat yang tinggal?",
+      "en": "There are 24 l of paint. 15 l 750 ml was used to paint a mural. How much paint is left?"
+    },
+    {
       "q": "志华每天喝 1 l 500 ml 的水。他一个星期（7 天）共喝多少水？",
       "options": [
-        "10 l 50 ml",
+        "7 l 500 ml",
         "10 l 500 ml",
         "8 l 500 ml",
-        "7 l 500 ml"
+        "10 l 50 ml"
       ],
       "marks": 1,
       "py": "zhì huá měi tiān hē de shuǐ tā yí gè xīng qī tiān gòng hē duō shǎo shuǐ",

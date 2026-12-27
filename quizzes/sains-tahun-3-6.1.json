@@ -8,61 +8,61 @@
       "options": [
         "物体所占据空间的大小",
         "物体的温度有多高",
-        "物体表面的颜色和花纹",
-        "物体表面的大小"
+        "物体表面的大小",
+        "物体表面的颜色和花纹"
       ],
       "marks": 1,
       "py": "tǐ jī shì shén me",
       "optionsPy": [
         "wù tǐ suǒ zhàn jù kōng jiān de dà xiǎo",
         "wù tǐ de wēn dù yǒu duō gāo",
-        "wù tǐ biǎo miàn de yán sè hé huā wén",
-        "wù tǐ biǎo miàn de dà xiǎo"
+        "wù tǐ biǎo miàn de dà xiǎo",
+        "wù tǐ biǎo miàn de yán sè hé huā wén"
       ],
       "ms": "Apakah isi padu?",
       "en": "What is volume?",
       "optionsMs": [
         "Saiz ruang yang dipenuhi objek",
         "Setinggi mana suhu objek",
-        "Warna dan corak permukaan objek",
-        "Saiz permukaan sesuatu objek"
+        "Saiz permukaan sesuatu objek",
+        "Warna dan corak permukaan objek"
       ],
       "optionsEn": [
         "The size of the space an object takes up",
         "How hot an object is",
-        "The colour and pattern of an object's surface",
-        "The size of an object's surface"
+        "The size of an object's surface",
+        "The colour and pattern of an object's surface"
       ]
     },
     {
       "q": "下列哪一个是液体体积的单位？",
       "options": [
-        "平方公里 (km²)",
         "厘米 (cm)",
+        "平方米 (m²)",
         "毫升 (ml)",
-        "平方米 (m²)"
+        "平方公里 (km²)"
       ],
       "marks": 1,
       "py": "xià liè nǎ yí gè shì yè tǐ tǐ jī de dān wèi",
       "optionsPy": [
-        "píng fāng gōng lǐ",
         "lí mǐ",
+        "píng fāng mǐ",
         "háo shēng",
-        "píng fāng mǐ"
+        "píng fāng gōng lǐ"
       ],
       "ms": "Antara berikut, yang manakah unit isi padu cecair?",
       "en": "Which of the following is a unit of liquid volume?",
       "optionsMs": [
-        "Kilometer persegi (km²)",
         "Sentimeter (cm)",
+        "Meter persegi (m²)",
         "Mililiter (ml)",
-        "Meter persegi (m²)"
+        "Kilometer persegi (km²)"
       ],
       "optionsEn": [
-        "Square kilometre (km²)",
         "Centimetre (cm)",
+        "Square metre (m²)",
         "Millilitre (ml)",
-        "Square metre (m²)"
+        "Square kilometre (km²)"
       ]
     },
     {
@@ -99,61 +99,61 @@
     {
       "q": "哪一种工具可以准确地测量液体的体积？",
       "options": [
-        "瓶子",
+        "杯子",
         "量筒",
         "汤匙",
-        "杯子"
+        "瓶子"
       ],
       "marks": 1,
       "py": "nǎ yì zhǒng gōng jù kě yǐ zhǔn què de cè liáng yè tǐ de tǐ jī",
       "optionsPy": [
-        "píng zi",
+        "bēi zi",
         "liáng tǒng",
         "tāng chí",
-        "bēi zi"
+        "píng zi"
       ],
       "ms": "Alat manakah boleh mengukur isi padu cecair dengan tepat?",
       "en": "Which tool can measure the volume of a liquid accurately?",
       "optionsMs": [
-        "Botol",
+        "Cawan",
         "Silinder penyukat",
         "Sudu",
-        "Cawan"
+        "Botol"
       ],
       "optionsEn": [
-        "Bottle",
+        "Cup",
         "Measuring cylinder",
         "Spoon",
-        "Cup"
+        "Bottle"
       ]
     },
     {
       "q": "读取量筒的读数时，视线必须怎样？",
       "options": [
-        "低于量筒的底部",
         "高于量筒的顶部",
+        "低于量筒的底部",
         "与液体的弯月面平行",
         "从量筒上方往下看"
       ],
       "marks": 1,
       "py": "dú qǔ liáng tǒng de dú shù shí shì xiàn bì xū zěn yàng",
       "optionsPy": [
-        "dī yú liáng tǒng de dǐ bù",
         "gāo yú liáng tǒng de dǐng bù",
+        "dī yú liáng tǒng de dǐ bù",
         "yǔ yè tǐ de wān yuè miàn píng xíng",
         "cóng liáng tǒng shàng fāng wǎng xià kàn"
       ],
       "ms": "Semasa membaca bacaan silinder penyukat, bagaimanakah kedudukan mata?",
       "en": "When reading a measuring cylinder, where must your eyes be?",
       "optionsMs": [
-        "Lebih rendah daripada dasar silinder",
         "Lebih tinggi daripada bahagian atas silinder",
+        "Lebih rendah daripada dasar silinder",
         "Selari dengan meniskus cecair",
         "Melihat dari atas silinder ke bawah"
       ],
       "optionsEn": [
-        "Below the bottom of the cylinder",
         "Above the top of the cylinder",
+        "Below the bottom of the cylinder",
         "Level with the meniscus of the liquid",
         "Looking down from above the cylinder"
       ]
@@ -162,8 +162,8 @@
       "q": "图中每个方格的面积是 1 cm²。阴影部分的面积是多少？",
       "options": [
         "10 cm²",
-        "8 cm²",
         "12 cm²",
+        "8 cm²",
         "14 cm²"
       ],
       "marks": 1,
@@ -179,22 +179,22 @@
       "en": "Each square in the diagram has an area of 1 cm². What is the area of the shaded part?",
       "optionsMs": [
         "10 cm²",
-        "8 cm²",
         "12 cm²",
+        "8 cm²",
         "14 cm²"
       ],
       "optionsEn": [
         "10 cm²",
-        "8 cm²",
         "12 cm²",
+        "8 cm²",
         "14 cm²"
       ]
     },
     {
       "q": "量筒里水的体积是多少？",
       "options": [
-        "30 ml",
         "45 ml",
+        "30 ml",
         "40 ml",
         "35 ml"
       ],
@@ -210,25 +210,56 @@
       "ms": "Berapakah isi padu air di dalam silinder penyukat?",
       "en": "What is the volume of water in the measuring cylinder?",
       "optionsMs": [
-        "30 ml",
         "45 ml",
+        "30 ml",
         "40 ml",
         "35 ml"
       ],
       "optionsEn": [
-        "30 ml",
         "45 ml",
+        "30 ml",
         "40 ml",
         "35 ml"
       ]
     },
     {
+      "q": "测量石头等不规则形状固体的体积，应该用什么方法？",
+      "options": [
+        "用尺量它的长度",
+        "排水法",
+        "用方格纸",
+        "用小正方体"
+      ],
+      "marks": 1,
+      "py": "cè liáng shí tou děng bù guī zé xíng zhuàng gù tǐ de tǐ jī yīng gāi yòng shén me fāng fǎ",
+      "optionsPy": [
+        "yòng chǐ liáng tā de cháng dù",
+        "pái shuǐ fǎ",
+        "yòng fāng gé zhǐ",
+        "yòng xiǎo zhèng fāng tǐ"
+      ],
+      "ms": "Kaedah apakah yang patut digunakan untuk mengukur isi padu pepejal berbentuk tidak sekata seperti batu?",
+      "en": "Which method should be used to measure the volume of irregular solids such as stones?",
+      "optionsMs": [
+        "Mengukur panjangnya dengan pembaris",
+        "Kaedah sesaran air",
+        "Menggunakan kertas petak",
+        "Menggunakan kubus kecil"
+      ],
+      "optionsEn": [
+        "Measuring its length with a ruler",
+        "Water displacement method",
+        "Using grid paper",
+        "Using small cubes"
+      ]
+    },
+    {
       "q": "图中的石头的体积是多少？",
       "options": [
+        "50 cm³",
         "120 cm³",
-        "20 cm³",
         "70 cm³",
-        "50 cm³"
+        "20 cm³"
       ],
       "marks": 1,
       "image": "img/sains-tahun-3/S9_Q12.png",
@@ -242,77 +273,46 @@
       "ms": "Berapakah isi padu batu dalam rajah?",
       "en": "What is the volume of the stone in the diagram?",
       "optionsMs": [
+        "50 cm³",
         "120 cm³",
-        "20 cm³",
         "70 cm³",
-        "50 cm³"
+        "20 cm³"
       ],
       "optionsEn": [
+        "50 cm³",
         "120 cm³",
-        "20 cm³",
         "70 cm³",
-        "50 cm³"
-      ]
-    },
-    {
-      "q": "测量石头等不规则形状固体的体积，应该用什么方法？",
-      "options": [
-        "用方格纸",
-        "用小正方体",
-        "用尺量它的长度",
-        "排水法"
-      ],
-      "marks": 1,
-      "py": "cè liáng shí tou děng bù guī zé xíng zhuàng gù tǐ de tǐ jī yīng gāi yòng shén me fāng fǎ",
-      "optionsPy": [
-        "yòng fāng gé zhǐ",
-        "yòng xiǎo zhèng fāng tǐ",
-        "yòng chǐ liáng tā de cháng dù",
-        "pái shuǐ fǎ"
-      ],
-      "ms": "Kaedah apakah yang patut digunakan untuk mengukur isi padu pepejal berbentuk tidak sekata seperti batu?",
-      "en": "Which method should be used to measure the volume of irregular solids such as stones?",
-      "optionsMs": [
-        "Menggunakan kertas petak",
-        "Menggunakan kubus kecil",
-        "Mengukur panjangnya dengan pembaris",
-        "Kaedah sesaran air"
-      ],
-      "optionsEn": [
-        "Using grid paper",
-        "Using small cubes",
-        "Measuring its length with a ruler",
-        "Water displacement method"
+        "20 cm³"
       ]
     },
     {
       "q": "姗姗煮饭时用手指来量水，结果饭很硬。她应该怎么做才能避免这种情况？",
       "options": [
         "换一个更大的锅子来煮饭",
-        "煮饭时多加入一些米和盐",
         "用手掌代替手指来量水",
+        "煮饭时多加入一些米和盐",
         "用量杯准确地测量水的体积"
       ],
       "marks": 1,
       "py": "shān shān zhǔ fàn shí yòng shǒu zhǐ lái liáng shuǐ jié guǒ fàn hěn yìng tā yīng gāi zěn me zuò cái néng bì miǎn zhè zhǒng qíng kuàng",
       "optionsPy": [
         "huàn yí gè gèng dà de guō zi lái zhǔ fàn",
-        "zhǔ fàn shí duō jiā rù yì xiē mǐ hé yán",
         "yòng shǒu zhǎng dài tì shǒu zhǐ lái liáng shuǐ",
+        "zhǔ fàn shí duō jiā rù yì xiē mǐ hé yán",
         "yòng liáng bēi zhǔn què de cè liáng shuǐ de tǐ jī"
       ],
       "ms": "Shanshan menyukat air dengan jari semasa memasak nasi, lalu nasi menjadi keras. Apakah yang patut dia lakukan untuk mengelakkannya?",
       "en": "Shanshan measured the water with her finger when cooking rice, and the rice turned out hard. What should she do to avoid this?",
       "optionsMs": [
         "Masak dengan periuk yang lebih besar",
-        "Tambah lebih banyak beras dan garam",
         "Sukat air dengan tapak tangan, bukan jari",
+        "Tambah lebih banyak beras dan garam",
         "Sukat isi padu air dengan tepat menggunakan cawan penyukat"
       ],
       "optionsEn": [
         "Use a bigger pot",
-        "Add more rice and salt",
         "Measure the water with her palm instead",
+        "Add more rice and salt",
         "Measure the water accurately with a measuring cup"
       ]
     }

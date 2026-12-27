@@ -17,19 +17,9 @@
       "q": "4 000 g = ？kg",
       "options": [
         "4",
-        "4 000",
+        "400",
         "40",
-        "400"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "6 050 g = ？",
-      "options": [
-        "6 kg 500 g",
-        "6 kg 50 g",
-        "60 kg 50 g",
-        "6 kg 5 g"
+        "4 000"
       ],
       "marks": 1
     },
@@ -37,9 +27,9 @@
       "q": "3 kg 800 g = ？",
       "options": [
         "38 000 g",
-        "3 080 g",
         "3 800 g",
-        "3 008 g"
+        "3 008 g",
+        "3 080 g"
       ],
       "marks": 1
     },
@@ -47,9 +37,32 @@
       "q": "12 kg × 5 = ？",
       "options": [
         "70 kg",
-        "50 kg",
+        "17 kg",
         "60 kg",
-        "17 kg"
+        "50 kg"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "洗衣粉每包重 5 kg。妈妈买了 7 包，共重多少？",
+      "options": [
+        "40 kg",
+        "2 kg",
+        "35 kg",
+        "12 kg"
+      ],
+      "marks": 1,
+      "py": "xǐ yī fěn měi bāo zhòng mā mā mǎi le bāo gòng zhòng duō shǎo",
+      "ms": "Setiap peket serbuk pencuci berjisim 5 kg. Ibu membeli 7 peket. Berapakah jumlah jisimnya?",
+      "en": "Each packet of washing powder is 5 kg. Mother bought 7 packets. What is their total mass?"
+    },
+    {
+      "q": "6 050 g = ？",
+      "options": [
+        "6 kg 500 g",
+        "60 kg 50 g",
+        "6 kg 50 g",
+        "6 kg 5 g"
       ],
       "marks": 1
     },
@@ -57,8 +70,8 @@
       "q": "根据上图，南瓜和胡萝卜共重多少？",
       "options": [
         "2 kg 300 g",
-        "3 kg 200 g",
         "3 kg 300 g",
+        "3 kg 200 g",
         "3 kg 30 g"
       ],
       "marks": 1,
@@ -71,9 +84,9 @@
       "q": "货车与货物共重 3 650 kg，货车重 2 800 kg。货物重多少？",
       "options": [
         "6 450 kg",
-        "850 kg",
         "950 kg",
-        "1 850 kg"
+        "1 850 kg",
+        "850 kg"
       ],
       "marks": 1,
       "py": "huò chē yǔ huò wù gòng zhòng huò chē zhòng huò wù zhòng duō shǎo",
@@ -83,33 +96,20 @@
     {
       "q": "3 kg ÷ 8 = ？g",
       "options": [
-        "24",
-        "300",
         "380",
-        "375"
+        "375",
+        "24",
+        "300"
       ],
       "marks": 1
-    },
-    {
-      "q": "洗衣粉每包重 5 kg。妈妈买了 7 包，共重多少？",
-      "options": [
-        "12 kg",
-        "35 kg",
-        "2 kg",
-        "40 kg"
-      ],
-      "marks": 1,
-      "py": "xǐ yī fěn měi bāo zhòng mā mā mǎi le bāo gòng zhòng duō shǎo",
-      "ms": "Setiap peket serbuk pencuci berjisim 5 kg. Ibu membeli 7 peket. Berapakah jumlah jisimnya?",
-      "en": "Each packet of washing powder is 5 kg. Mother bought 7 packets. What is their total mass?"
     },
     {
       "q": "根据上图，天平平衡。左边放了一个盒子和一个 250 g 的砝码，右边放了一个 1 kg 的砝码。盒子重多少 g？",
       "options": [
         "750",
         "250",
-        "1 250",
-        "850"
+        "850",
+        "1 250"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-3-unit-6/S2_Q15.png",

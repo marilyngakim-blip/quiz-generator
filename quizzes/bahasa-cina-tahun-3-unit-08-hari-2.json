@@ -7,33 +7,33 @@
     {
       "q": "🗺️ 看图，以前人们用纸地图找路，现在多用什么？",
       "options": [
-        "电风扇",
         "望远镜",
+        "收音机",
         "导航器",
-        "收音机"
+        "电风扇"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-08/Q7.png",
       "py": "kàn tú yǐ qián rén men yòng zhǐ dì tú zhǎo lù xiàn zài duō yòng shén me",
       "optionsPy": [
-        "diàn fēng shàn",
         "wàng yuǎn jìng",
+        "shōu yīn jī",
         "dǎo háng qì",
-        "shōu yīn jī"
+        "diàn fēng shàn"
       ],
       "ms": "Lihat gambar. Dahulu orang mencari jalan dengan peta kertas. Sekarang kebanyakannya menggunakan apa?",
       "en": "Look at the picture. In the past people used paper maps to find their way. What do they mostly use now?",
       "optionsMs": [
-        "Kipas angin",
         "Teropong",
+        "Radio",
         "Alat navigasi (GPS)",
-        "Radio"
+        "Kipas angin"
       ],
       "optionsEn": [
-        "An electric fan",
         "Binoculars",
+        "A radio",
         "A GPS navigator",
-        "A radio"
+        "An electric fan"
       ]
     },
     {
@@ -70,9 +70,9 @@
     {
       "q": "“亲自”在马来文里是什么意思？",
       "options": [
-        "pengalaman",
-        "ajaib",
         "sangat kecil, saiz poket",
+        "ajaib",
+        "pengalaman",
         "dengan diri sendiri"
       ],
       "marks": 1,
@@ -102,17 +102,17 @@
       "q": "哪个词语的意思是“mengulang”？",
       "options": [
         "重复",
+        "冷却",
         "激发",
-        "设定",
-        "冷却"
+        "设定"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "chóng fù",
+        "lěng què",
         "jī fā",
-        "shè dìng",
-        "lěng què"
+        "shè dìng"
       ],
       "ms": "Perkataan manakah bermaksud “mengulang”?",
       "en": "Which word means “repeat”?",
@@ -133,63 +133,31 @@
       "q": "🔁 “绕了一圈又一圈”表示绕了多少次？",
       "options": [
         "一次也没有",
-        "两次",
         "只有一次",
+        "两次",
         "很多次"
       ],
       "marks": 1,
       "py": "rào le yì quān yòu yì quān biǎo shì rào le duō shǎo cì",
       "optionsPy": [
         "yí cì yě méi yǒu",
-        "liǎng cì",
         "zhǐ yǒu yí cì",
+        "liǎng cì",
         "hěn duō cì"
       ],
       "ms": "🔁 “绕了一圈又一圈” bermaksud berapa kali?",
       "en": "🔁 How many times is “绕了一圈又一圈”?",
       "optionsMs": [
         "tidak pernah",
-        "dua kali",
         "sekali sahaja",
+        "dua kali",
         "banyak kali"
       ],
       "optionsEn": [
         "not at all",
-        "twice",
         "only once",
+        "twice",
         "many times"
-      ]
-    },
-    {
-      "q": "🔗 看图，词语接龙：袖珍、珍珠、珠宝、宝物，接下来是什么？",
-      "options": [
-        "宝贝",
-        "物品",
-        "珍珠",
-        "品行"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-3-unit-08/Q10.png",
-      "py": "kàn tú cí yǔ jiē lóng xiù zhēn zhēn zhū zhū bǎo bǎo wù jiē xià lái shì shén me",
-      "optionsPy": [
-        "bǎo bèi",
-        "wù pǐn",
-        "zhēn zhū",
-        "pǐn xíng"
-      ],
-      "ms": "Lihat gambar. Sambung perkataan (词语接龙): 袖珍, 珍珠, 珠宝, 宝物, seterusnya apa?",
-      "en": "Look at the picture. Word chain: 袖珍, 珍珠, 珠宝, 宝物 — what comes next?",
-      "optionsMs": [
-        "宝贝 (sayang/harta)",
-        "物品 (barang)",
-        "珍珠 (mutiara)",
-        "品行 (kelakuan)"
-      ],
-      "optionsEn": [
-        "宝贝 (treasure/darling)",
-        "物品 (items)",
-        "珍珠 (pearl)",
-        "品行 (conduct)"
       ]
     },
     {
@@ -197,8 +165,8 @@
       "options": [
         "自己的名字和班级",
         "日期、星期、天气",
-        "题目和作者名字",
-        "今天做了什么事"
+        "今天做了什么事",
+        "题目和作者名字"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-08/Q9.png",
@@ -206,53 +174,85 @@
       "optionsPy": [
         "zì jǐ de míng zì hé bān jí",
         "rì qī xīng qī tiān qì",
-        "tí mù hé zuò zhě míng zì",
-        "jīn tiān zuò le shén me shì"
+        "jīn tiān zuò le shén me shì",
+        "tí mù hé zuò zhě míng zì"
       ],
       "ms": "Lihat gambar. Semasa menulis diari, apakah yang perlu ditulis pada baris pertama (tempat tanda soal)?",
       "en": "Look at the picture. When writing a diary, what goes on the first line (where the question marks are)?",
       "optionsMs": [
         "Nama sendiri dan kelas",
         "Tarikh, hari dan cuaca",
-        "Tajuk dan nama penulis",
-        "Apa yang dibuat hari ini"
+        "Apa yang dibuat hari ini",
+        "Tajuk dan nama penulis"
       ],
       "optionsEn": [
         "Your name and class",
         "Date, day and weather",
-        "Title and author's name",
-        "What you did today"
+        "What you did today",
+        "Title and author's name"
+      ]
+    },
+    {
+      "q": "🔗 看图，词语接龙：袖珍、珍珠、珠宝、宝物，接下来是什么？",
+      "options": [
+        "珍珠",
+        "物品",
+        "品行",
+        "宝贝"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-cina-tahun-3-unit-08/Q10.png",
+      "py": "kàn tú cí yǔ jiē lóng xiù zhēn zhēn zhū zhū bǎo bǎo wù jiē xià lái shì shén me",
+      "optionsPy": [
+        "zhēn zhū",
+        "wù pǐn",
+        "pǐn xíng",
+        "bǎo bèi"
+      ],
+      "ms": "Lihat gambar. Sambung perkataan (词语接龙): 袖珍, 珍珠, 珠宝, 宝物, seterusnya apa?",
+      "en": "Look at the picture. Word chain: 袖珍, 珍珠, 珠宝, 宝物 — what comes next?",
+      "optionsMs": [
+        "珍珠 (mutiara)",
+        "物品 (barang)",
+        "品行 (kelakuan)",
+        "宝贝 (sayang/harta)"
+      ],
+      "optionsEn": [
+        "珍珠 (pearl)",
+        "物品 (items)",
+        "品行 (conduct)",
+        "宝贝 (treasure/darling)"
       ]
     },
     {
       "q": "✍️ 哪一件事最适合写进日记？",
       "options": [
         "今天我第一次学会游泳",
-        "太阳从东边升起",
         "课本一共有一百页",
-        "一加一等于二"
+        "一加一等于二",
+        "太阳从东边升起"
       ],
       "marks": 1,
       "py": "nǎ yí jiàn shì zuì shì hé xiě jìn rì jì",
       "optionsPy": [
         "jīn tiān wǒ dì yī cì xué huì yóu yǒng",
-        "tài yáng cóng dōng biān shēng qǐ",
         "kè běn yí gòng yǒu yì bǎi yè",
-        "yì jiā yì děng yú èr"
+        "yì jiā yì děng yú èr",
+        "tài yáng cóng dōng biān shēng qǐ"
       ],
       "ms": "✍️ Perkara manakah paling sesuai ditulis dalam diari?",
       "en": "✍️ Which is best to write in a diary?",
       "optionsMs": [
         "hari ini pertama kali saya pandai berenang",
-        "matahari terbit dari timur",
         "buku teks ada seratus halaman",
-        "satu tambah satu sama dengan dua"
+        "satu tambah satu sama dengan dua",
+        "matahari terbit dari timur"
       ],
       "optionsEn": [
         "Today I learnt to swim for the first time",
-        "The sun rises in the east",
         "The textbook has a hundred pages",
-        "One plus one is two"
+        "One plus one is two",
+        "The sun rises in the east"
       ]
     }
   ]

@@ -38,10 +38,10 @@
     {
       "q": "“只在此____中”，空格应该填哪个字？",
       "options": [
-        "海",
-        "山",
         "林",
-        "水"
+        "山",
+        "水",
+        "海"
       ],
       "marks": 1,
       "py": "zhǐ zài cǐ zhōng kòng gé yīng gāi tián nǎ ge zì",
@@ -67,74 +67,12 @@
       ]
     },
     {
-      "q": "“一夜”的“一”应该读作什么？",
-      "options": [
-        "yì",
-        "yī",
-        "yí",
-        "yǐ"
-      ],
-      "marks": 1,
-      "py": "？ yè de ？ yīng gāi dú zuò shén me",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Bagaimanakah sebutan “一” dalam “一夜”?",
-      "en": "How is “一” read in “一夜”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
-      "q": "“一起”的“一”应该读作什么？",
-      "options": [
-        "yí",
-        "yǐ",
-        "yì",
-        "yī"
-      ],
-      "marks": 1,
-      "py": "？ qǐ de ？ yīng gāi dú zuò shén me",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Bagaimanakah sebutan “一” dalam “一起”?",
-      "en": "How is “一” read in “一起”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "“云深不知____”，空格应该填哪个字？",
       "options": [
-        "出",
-        "处",
         "去",
-        "外"
+        "外",
+        "处",
+        "出"
       ],
       "marks": 1,
       "py": "yún shēn bù zhī kòng gé yīng gāi tián nǎ ge zì",
@@ -162,94 +100,156 @@
     {
       "q": "🏔️ 古诗《寻隐者不遇》中，童子说师父去做什么了？",
       "options": [
-        "读书",
         "砍柴",
-        "钓鱼",
-        "采药"
+        "读书",
+        "采药",
+        "钓鱼"
       ],
       "marks": 1,
       "py": "gǔ shī xún yǐn zhě bú yù zhōng tóng zi shuō shī fù qù zuò shén me le",
       "optionsPy": [
-        "dú shū",
         "kǎn chái",
-        "diào yú",
-        "cǎi yào"
+        "dú shū",
+        "cǎi yào",
+        "diào yú"
       ],
       "ms": "🏔️ Dalam puisi 《寻隐者不遇》, budak itu berkata gurunya pergi buat apa?",
       "en": "🏔️ In the poem 《寻隐者不遇》, what did the boy say his master had gone to do?",
       "optionsMs": [
-        "Membaca buku",
         "Memotong kayu api",
-        "Memancing",
-        "Memetik herba ubat"
+        "Membaca buku",
+        "Memetik herba ubat",
+        "Memancing"
       ],
       "optionsEn": [
-        "Read books",
         "Chop firewood",
-        "Go fishing",
-        "Gather herbs"
+        "Read books",
+        "Gather herbs",
+        "Go fishing"
+      ]
+    },
+    {
+      "q": "“一夜”的“一”应该读作什么？",
+      "options": [
+        "yī",
+        "yí",
+        "yǐ",
+        "yì"
+      ],
+      "marks": 1,
+      "py": "？ yè de ？ yīng gāi dú zuò shén me",
+      "optionsPy": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "ms": "Bagaimanakah sebutan “一” dalam “一夜”?",
+      "en": "How is “一” read in “一夜”?",
+      "optionsMs": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "optionsEn": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "q": "“一起”的“一”应该读作什么？",
+      "options": [
+        "yǐ",
+        "yí",
+        "yī",
+        "yì"
+      ],
+      "marks": 1,
+      "py": "？ qǐ de ？ yīng gāi dú zuò shén me",
+      "optionsPy": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "ms": "Bagaimanakah sebutan “一” dalam “一起”?",
+      "en": "How is “一” read in “一起”?",
+      "optionsMs": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "optionsEn": [
+        "",
+        "",
+        "",
+        ""
       ]
     },
     {
       "q": "☁️ 诗人为什么找不到他想见的人？",
       "options": [
-        "那个人搬到城里了",
+        "童子不肯告诉他",
         "山很大，云雾很深",
-        "天黑了看不见路",
-        "童子不肯告诉他"
+        "那个人搬到城里了",
+        "天黑了看不见路"
       ],
       "marks": 1,
       "py": "shī rén wéi shén me zhǎo bu dào tā xiǎng jiàn de rén",
       "optionsPy": [
-        "nà ge rén bān dào chéng lǐ le",
+        "tóng zi bù kěn gào su tā",
         "shān hěn dà yún wù hěn shēn",
-        "tiān hēi le kàn bu jiàn lù",
-        "tóng zi bù kěn gào su tā"
+        "nà ge rén bān dào chéng lǐ le",
+        "tiān hēi le kàn bu jiàn lù"
       ],
       "ms": "☁️ Mengapakah penyair tidak dapat berjumpa orang yang dicarinya?",
       "en": "☁️ Why couldn’t the poet find the person he wanted to see?",
       "optionsMs": [
-        "orang itu berpindah ke bandar",
+        "budak itu tidak mahu memberitahu",
         "gunung luas dan awan tebal",
-        "hari gelap, tidak nampak jalan",
-        "budak itu tidak mahu memberitahu"
+        "orang itu berpindah ke bandar",
+        "hari gelap, tidak nampak jalan"
       ],
       "optionsEn": [
-        "the person moved to town",
+        "the boy refused to say",
         "the mountain is big and the clouds are deep",
-        "it was too dark to see",
-        "the boy refused to say"
+        "the person moved to town",
+        "it was too dark to see"
       ]
     },
     {
-      "q": "👦 诗里的“童子”是谁？",
+      "q": "“只在此山中，云深不知处。”诗人找不到隐者，他的心情最可能怎样？",
       "options": [
-        "一个小孩子",
-        "一位老爷爷",
-        "一位女老师",
-        "一只小动物"
+        "有点儿失望",
+        "十分害怕",
+        "很不耐烦",
+        "非常得意"
       ],
       "marks": 1,
-      "py": "shī lǐ de tóng zi shì shuí",
+      "py": "zhǐ zài cǐ shān zhōng yún shēn bù zhī chù shī rén zhǎo bú dào yǐn zhě tā de xīn qíng zuì kě néng zěn yàng",
       "optionsPy": [
-        "yí gè xiǎo hái zi",
-        "yí wèi lǎo yé ye",
-        "yí wèi nǚ lǎo shī",
-        "yì zhī xiǎo dòng wù"
+        "yǒu diǎn ér shī wàng",
+        "shí fēn hài pà",
+        "hěn bú nài fán",
+        "fēi cháng dé yì"
       ],
-      "ms": "👦 Siapakah “童子” dalam puisi itu?",
-      "en": "👦 Who is “童子” in the poem?",
+      "ms": "“只在此山中，云深不知处。” Penyair tidak dapat mencari orang yang dicarinya. Apakah perasaannya yang paling mungkin?",
+      "en": "“只在此山中，云深不知处。” The poet cannot find the hermit. How does he most likely feel?",
       "optionsMs": [
-        "seorang budak",
-        "seorang datuk",
-        "seorang cikgu perempuan",
-        "seekor haiwan kecil"
+        "Agak kecewa",
+        "Sangat takut",
+        "Sangat tidak sabar",
+        "Sangat bangga"
       ],
       "optionsEn": [
-        "a young boy",
-        "an old man",
-        "a lady teacher",
-        "a small animal"
+        "A little disappointed",
+        "Very frightened",
+        "Very impatient",
+        "Very proud"
       ]
     }
   ]

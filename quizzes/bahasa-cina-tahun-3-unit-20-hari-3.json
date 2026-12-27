@@ -7,32 +7,32 @@
     {
       "q": "🌕 《古朗月行》的作者是谁？",
       "options": [
+        "杜甫",
         "苏轼",
-        "白居易",
         "李白",
-        "杜甫"
+        "白居易"
       ],
       "marks": 1,
       "py": "gǔ lǎng yuè xíng de zuò zhě shì shuí",
       "optionsPy": [
+        "dù fǔ",
         "sū shì",
-        "bái jū yì",
         "lǐ bái",
-        "dù fǔ"
+        "bái jū yì"
       ],
       "ms": "🌕 Siapakah penulis 《古朗月行》?",
       "en": "🌕 Who wrote 《古朗月行》?",
       "optionsMs": [
+        "Du Fu",
         "Su Shi",
-        "Bai Juyi",
         "Li Bai",
-        "Du Fu"
+        "Bai Juyi"
       ],
       "optionsEn": [
+        "Du Fu",
         "Su Shi",
-        "Bai Juyi",
         "Li Bai",
-        "Du Fu"
+        "Bai Juyi"
       ]
     },
     {
@@ -103,8 +103,8 @@
       "options": [
         "端",
         "瑞",
-        "短",
-        "喘"
+        "喘",
+        "短"
       ],
       "marks": 1,
       "py": "fēi zài qīng yún kòng gé yīng gāi tián nǎ ge zì",
@@ -132,31 +132,31 @@
     {
       "q": "📝 题目是“生活处处充满爱”。哪一件事不适合写？",
       "options": [
-        "哥哥教我骑脚车",
-        "邻居送汤给生病的奶奶",
         "妈妈半夜起来照顾我",
+        "邻居送汤给生病的奶奶",
+        "哥哥教我骑脚车",
         "同学抢走了我的零食"
       ],
       "marks": 1,
       "py": "tí mù shì shēng huó chù chù chōng mǎn ài nǎ yí jiàn shì bú shì hé xiě",
       "optionsPy": [
-        "gē ge jiāo wǒ qí jiǎo chē",
-        "lín jū sòng tāng gěi shēng bìng de nǎi nai",
         "mā ma bàn yè qǐ lái zhào gù wǒ",
+        "lín jū sòng tāng gěi shēng bìng de nǎi nai",
+        "gē ge jiāo wǒ qí jiǎo chē",
         "tóng xué qiǎng zǒu le wǒ de líng shí"
       ],
       "ms": "📝 Tajuknya “Hidup penuh dengan kasih sayang”. Perkara manakah tidak sesuai?",
       "en": "📝 The topic is “Life is full of love”. Which event does not fit?",
       "optionsMs": [
-        "abang mengajar saya menunggang basikal",
-        "jiran memberi sup kepada nenek yang sakit",
         "ibu bangun tengah malam menjaga saya",
+        "jiran memberi sup kepada nenek yang sakit",
+        "abang mengajar saya menunggang basikal",
         "rakan merampas snek saya"
       ],
       "optionsEn": [
-        "My brother taught me to ride a bike",
-        "A neighbour brought soup to sick Grandma",
         "Mum got up at midnight to care for me",
+        "A neighbour brought soup to sick Grandma",
+        "My brother taught me to ride a bike",
         "A classmate snatched my snack"
       ]
     },
@@ -165,30 +165,30 @@
       "options": [
         "弟弟的皮球",
         "仙人的镜子",
-        "妈妈的帽子",
-        "河里的小船"
+        "河里的小船",
+        "妈妈的帽子"
       ],
       "marks": 1,
       "py": "chú le bái yù pán lǐ bái hái yǐ wéi yuè liàng shì shén me",
       "optionsPy": [
         "dì di de pí qiú",
         "xiān rén de jìng zi",
-        "mā ma de mào zi",
-        "hé lǐ de xiǎo chuán"
+        "hé lǐ de xiǎo chuán",
+        "mā ma de mào zi"
       ],
       "ms": "🪞 Selain pinggan jed putih, Li Bai menyangka bulan itu apa?",
       "en": "🪞 Besides a white jade plate, what did Li Bai think the moon was?",
       "optionsMs": [
         "bola adik",
         "cermin dewa",
-        "topi ibu",
-        "sampan di sungai"
+        "sampan di sungai",
+        "topi ibu"
       ],
       "optionsEn": [
         "his brother’s ball",
         "a fairy’s mirror",
-        "Mum’s hat",
-        "a boat on the river"
+        "a boat on the river",
+        "Mum’s hat"
       ]
     },
     {
@@ -196,61 +196,61 @@
       "options": [
         "鼻子一酸，热泪滴落",
         "我听了以后就哭了",
-        "我听了也哭了起来",
-        "我很难过地哭了"
+        "我很难过地哭了",
+        "我听了也哭了起来"
       ],
       "marks": 1,
       "py": "wǒ tīng le zhǔ chí rén de huà jiù kū le nǎ yí jù xiě de gèng shēng dòng",
       "optionsPy": [
         "bí zi yì suān rè lèi dī luò",
         "wǒ tīng le yǐ hòu jiù kū le",
-        "wǒ tīng le yě kū le qǐ lái",
-        "wǒ hěn nán guò de kū le"
+        "wǒ hěn nán guò de kū le",
+        "wǒ tīng le yě kū le qǐ lái"
       ],
       "ms": "✍️ “Saya mendengar kata-kata pengacara, lalu menangis.” Ayat manakah ditulis dengan lebih menarik?",
       "en": "✍️ “I heard the host's words and cried.” Which version is more vivid?",
       "optionsMs": [
         "Hidung saya terasa sebak, air mata menitis",
         "Saya menangis selepas mendengar",
-        "Saya pun mula menangis",
-        "Saya menangis dengan sedih"
+        "Saya menangis dengan sedih",
+        "Saya pun mula menangis"
       ],
       "optionsEn": [
         "My nose stung and warm tears fell",
         "I cried after hearing it",
-        "I started crying too",
-        "I cried sadly"
+        "I cried sadly",
+        "I started crying too"
       ]
     },
     {
       "q": "📝 写作主题是“生活处处充满爱”。哪一件事最适合写？",
       "options": [
+        "老师处罚了同学",
         "我的书被弄破了",
-        "我考试得了满分",
         "同学原谅了我的错",
-        "老师处罚了同学"
+        "我考试得了满分"
       ],
       "marks": 1,
       "py": "xiě zuò zhǔ tí shì shēng huó chù chù chōng mǎn ài nǎ yí jiàn shì zuì shì hé xiě",
       "optionsPy": [
+        "lǎo shī chǔ fá le tóng xué",
         "wǒ de shū bèi nòng pò le",
-        "wǒ kǎo shì de le mǎn fēn",
         "tóng xué yuán liàng le wǒ de cuò",
-        "lǎo shī chǔ fá le tóng xué"
+        "wǒ kǎo shì de le mǎn fēn"
       ],
       "ms": "📝 Tajuk karangan ialah “Kasih sayang ada di mana-mana dalam hidup”. Peristiwa manakah paling sesuai ditulis?",
       "en": "📝 The writing theme is “Love is everywhere in life”. Which event is the best to write about?",
       "optionsMs": [
+        "Cikgu menghukum kawan sekelas",
         "Buku saya dikoyakkan",
-        "Saya dapat markah penuh dalam ujian",
         "Kawan memaafkan kesilapan saya",
-        "Cikgu menghukum kawan sekelas"
+        "Saya dapat markah penuh dalam ujian"
       ],
       "optionsEn": [
+        "The teacher punished a classmate",
         "My book got torn",
-        "I got full marks in a test",
         "A classmate forgave my mistake",
-        "The teacher punished a classmate"
+        "I got full marks in a test"
       ]
     }
   ]

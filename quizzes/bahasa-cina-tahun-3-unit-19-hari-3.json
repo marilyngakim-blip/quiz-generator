@@ -9,30 +9,30 @@
       "options": [
         "一家旅店",
         "一座钟楼",
-        "一所学校",
-        "一个游泳池"
+        "一个游泳池",
+        "一所学校"
       ],
       "marks": 1,
       "py": "xiàn zài ān shùn xié tǎ shì shén me",
       "optionsPy": [
         "yì jiā lǚ diàn",
         "yí zuò zhōng lóu",
-        "yì suǒ xué xiào",
-        "yí gè yóu yǒng chí"
+        "yí gè yóu yǒng chí",
+        "yì suǒ xué xiào"
       ],
       "ms": "🕰️ Kini, menara condong itu ialah apa?",
       "en": "🕰️ What is the leaning tower now?",
       "optionsMs": [
         "hotel",
         "menara jam",
-        "sekolah",
-        "kolam renang"
+        "kolam renang",
+        "sekolah"
       ],
       "optionsEn": [
         "a hotel",
         "a clock tower",
-        "a school",
-        "a swimming pool"
+        "a swimming pool",
+        "a school"
       ]
     },
     {
@@ -40,8 +40,8 @@
       "options": [
         "月",
         "目",
-        "木",
-        "日"
+        "日",
+        "木"
       ],
       "marks": 1,
       "py": "fèi zì de bù shǒu shì shén me",
@@ -69,71 +69,71 @@
     {
       "q": "安顺斜塔位于哪一州？",
       "options": [
+        "柔佛州",
         "雪兰莪州",
         "沙巴州",
-        "柔佛州",
         "霹雳州"
       ],
       "marks": 1,
       "py": "ān shùn xié tǎ wèi yú nǎ yì zhōu",
       "optionsPy": [
+        "róu fó zhōu",
         "xuě lán é zhōu",
         "shā bā zhōu",
-        "róu fó zhōu",
         "pī lì zhōu"
       ],
       "ms": "Menara Condong Teluk Intan (安顺斜塔) terletak di negeri mana?",
       "en": "In which state is the Leaning Tower of Teluk Intan (安顺斜塔)?",
       "optionsMs": [
+        "Johor",
         "Selangor",
         "Sabah",
-        "Johor",
         "Perak"
       ],
       "optionsEn": [
+        "Johor",
         "Selangor",
         "Sabah",
-        "Johor",
         "Perak"
       ]
     },
     {
       "q": "安顺斜塔原本有什么用途？",
       "options": [
-        "当学校",
+        "当钟楼用",
         "当寺庙",
         "当蓄水池",
-        "当钟楼用"
+        "当学校"
       ],
       "marks": 1,
       "py": "ān shùn xié tǎ yuán běn yǒu shén me yòng tú",
       "optionsPy": [
-        "dāng xué xiào",
+        "dāng zhōng lóu yòng",
         "dāng sì miào",
         "dāng xù shuǐ chí",
-        "dāng zhōng lóu yòng"
+        "dāng xué xiào"
       ],
       "ms": "Apakah kegunaan asal Menara Condong Teluk Intan?",
       "en": "What was the Leaning Tower of Teluk Intan originally used for?",
       "optionsMs": [
-        "Sebagai sekolah",
+        "Sebagai menara jam",
         "Sebagai kuil",
         "Sebagai tangki simpanan air",
-        "Sebagai menara jam"
+        "Sebagai sekolah"
       ],
       "optionsEn": [
-        "As a school",
+        "As a clock tower",
         "As a temple",
         "As a water tank",
-        "As a clock tower"
+        "As a school"
       ]
     },
     {
       "q": "⛵ 猜字谜：“一人坐船”是哪个字？",
       "options": [
+        "进",
         "过",
         "边",
-        "进",
         "达"
       ],
       "marks": 1,
@@ -163,31 +163,31 @@
       "q": "🏯 安顺斜塔从外面看，好像有几层楼？",
       "options": [
         "八层",
-        "五层",
         "十层",
-        "三层"
+        "三层",
+        "五层"
       ],
       "marks": 1,
       "py": "ān shùn xié tǎ cóng wài miàn kàn hǎo xiàng yǒu jǐ céng lóu",
       "optionsPy": [
         "bā céng",
-        "wǔ céng",
         "shí céng",
-        "sān céng"
+        "sān céng",
+        "wǔ céng"
       ],
       "ms": "🏯 Dari luar, Menara Condong Teluk Intan nampak seperti berapa tingkat?",
       "en": "🏯 From outside, how many storeys does the Leaning Tower of Teluk Intan seem to have?",
       "optionsMs": [
         "lapan",
-        "lima",
         "sepuluh",
-        "tiga"
+        "tiga",
+        "lima"
       ],
       "optionsEn": [
         "eight",
-        "five",
         "ten",
-        "three"
+        "three",
+        "five"
       ]
     },
     {
@@ -222,35 +222,34 @@
       ]
     },
     {
-      "q": "🌊 看图。安顺斜塔为什么会倾斜？",
+      "q": "安顺斜塔从外面看好像有八层，里面其实有几层？这告诉我们什么？",
       "options": [
-        "地震把它震歪",
-        "被大风吹歪",
-        "泥土浸水变软",
-        "工人故意建歪"
+        "十层，里面更加高",
+        "八层，里外都一样",
+        "三层，不能只看外表",
+        "五层，塔楼变矮了"
       ],
       "marks": 1,
-      "image": "img/bahasa-cina-tahun-3-unit-19/Q15.png",
-      "py": "kàn tú ān shùn xié tǎ wèi shén me huì qīng xié",
+      "py": "ān shùn xié tǎ cóng wài miàn kàn hǎo xiàng yǒu bā céng lǐ miàn qí shí yǒu jǐ céng zhè gào sù wǒ men shén me",
       "optionsPy": [
-        "dì zhèn bǎ tā zhèn wāi",
-        "bèi dà fēng chuī wāi",
-        "ní tǔ jìn shuǐ biàn ruǎn",
-        "gōng rén gù yì jiàn wāi"
+        "shí céng lǐ miàn gèng jiā gāo",
+        "bā céng lǐ wài dōu yí yàng",
+        "sān céng bù néng zhǐ kàn wài biǎo",
+        "wǔ céng tǎ lóu biàn ǎi le"
       ],
-      "ms": "🌊 Lihat gambar. Mengapakah Menara Condong Teluk Intan menjadi condong?",
-      "en": "🌊 Look at the picture. Why did the Leaning Tower of Teluk Intan start to lean?",
+      "ms": "Menara Condong Teluk Intan kelihatan lapan tingkat dari luar. Berapakah tingkat sebenarnya di dalam? Apakah yang kita pelajari?",
+      "en": "The Leaning Tower of Teluk Intan looks like it has eight storeys. How many are there inside, and what does this teach us?",
       "optionsMs": [
-        "Digoncang gempa bumi",
-        "Ditiup angin kencang",
-        "Tanah terendam air lalu menjadi lembut",
-        "Pekerja sengaja membinanya condong"
+        "Sepuluh tingkat, bahagian dalam lebih tinggi",
+        "Lapan tingkat, luar dan dalam sama",
+        "Tiga tingkat, jangan lihat luaran sahaja",
+        "Lima tingkat, menara itu menjadi rendah"
       ],
       "optionsEn": [
-        "Shaken by an earthquake",
-        "Blown by strong wind",
-        "The soil got soaked and became soft",
-        "Workers built it tilted on purpose"
+        "Ten, the inside is taller",
+        "Eight, the inside and outside are the same",
+        "Three, do not judge only by the outside",
+        "Five, the tower has become shorter"
       ]
     }
   ]

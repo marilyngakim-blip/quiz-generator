@@ -8,102 +8,71 @@
       "q": "🐟 “江上往来人”的下一句是什么？",
       "options": [
         "但爱鲈鱼美",
+        "君看一叶舟",
         "言师采药去",
-        "出没风波里",
-        "君看一叶舟"
+        "出没风波里"
       ],
       "marks": 1,
       "py": "jiāng shàng wǎng lái rén de xià yí jù shì shén me",
       "optionsPy": [
         "dàn ài lú yú měi",
+        "jūn kàn yí yè zhōu",
         "yán shī cǎi yào qù",
-        "chū mò fēng bō lǐ",
-        "jūn kàn yí yè zhōu"
+        "chū mò fēng bō lǐ"
       ],
       "ms": "🐟 Apakah baris selepas “江上往来人”?",
       "en": "🐟 Which line follows “江上往来人”?",
       "optionsMs": [
         "semuanya suka ikan siakap yang sedap",
+        "lihatlah perahu sekecil daun",
         "guru pergi memetik herba",
-        "timbul tenggelam dalam ombak",
-        "lihatlah perahu sekecil daun"
+        "timbul tenggelam dalam ombak"
       ],
       "optionsEn": [
         "all love the tasty perch",
+        "look at the boat like a leaf",
         "the master has gone to pick herbs",
-        "bobbing in the wind and waves",
-        "look at the boat like a leaf"
+        "bobbing in the wind and waves"
       ]
     },
     {
       "q": "🌊 读“海水”时，“海”应该读第几声？",
       "options": [
-        "第四声",
         "第三声",
+        "第四声",
         "第二声",
         "第一声"
       ],
       "marks": 1,
       "py": "dú ？ ？ shí hǎi yīng gāi dú dì jǐ shēng",
       "optionsPy": [
-        "dì sì shēng",
         "dì sān shēng",
+        "dì sì shēng",
         "dì èr shēng",
         "dì yī shēng"
       ],
       "ms": "🌊 Semasa menyebut “海水”, “海” dibaca dengan nada ke berapa?",
       "en": "🌊 When we say “海水”, which tone is “海”?",
       "optionsMs": [
-        "nada keempat",
         "nada ketiga",
+        "nada keempat",
         "nada kedua",
         "nada pertama"
       ],
       "optionsEn": [
-        "fourth tone",
         "third tone",
+        "fourth tone",
         "second tone",
         "first tone"
-      ]
-    },
-    {
-      "q": "🍐 猜字谜：“有利的树木”是哪个字？",
-      "options": [
-        "李",
-        "梅",
-        "果",
-        "梨"
-      ],
-      "marks": 1,
-      "py": "cāi zì mí yǒu lì de shù mù shì nǎ ge zì",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "🍐 Teka-teki huruf: “有利的树木” (利 dan 木) ialah huruf apa?",
-      "en": "🍐 Riddle: which character is “有利的树木” (利 and 木)?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
       ]
     },
     {
       "q": "“君看一叶____”，空格应该填哪个字？",
       "options": [
         "丹",
-        "舟",
         "母",
-        "车"
+        "车",
+        "舟"
       ],
       "marks": 1,
       "py": "jūn kàn yí yè kòng gé yīng gāi tián nǎ ge zì",
@@ -115,37 +84,6 @@
       ],
       "ms": "Huruf manakah melengkapkan “君看一叶____”?",
       "en": "Which character completes “君看一叶____”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
-      "q": "🧩 猜字谜：“顽皮的手”是哪个字？",
-      "options": [
-        "披",
-        "坡",
-        "破",
-        "波"
-      ],
-      "marks": 1,
-      "py": "cāi zì mí wán pí de shǒu shì nǎ ge zì",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "🧩 Teka-teki huruf: “顽皮的手” (tangan yang nakal) ialah huruf apa?",
-      "en": "🧩 Riddle: which character is “顽皮的手” (a naughty hand)?",
       "optionsMs": [
         "",
         "",
@@ -191,65 +129,127 @@
       ]
     },
     {
+      "q": "🍐 猜字谜：“有利的树木”是哪个字？",
+      "options": [
+        "梨",
+        "果",
+        "梅",
+        "李"
+      ],
+      "marks": 1,
+      "py": "cāi zì mí yǒu lì de shù mù shì nǎ ge zì",
+      "optionsPy": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "ms": "🍐 Teka-teki huruf: “有利的树木” (利 dan 木) ialah huruf apa?",
+      "en": "🍐 Riddle: which character is “有利的树木” (利 and 木)?",
+      "optionsMs": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "optionsEn": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "q": "🧩 猜字谜：“顽皮的手”是哪个字？",
+      "options": [
+        "坡",
+        "披",
+        "破",
+        "波"
+      ],
+      "marks": 1,
+      "py": "cāi zì mí wán pí de shǒu shì nǎ ge zì",
+      "optionsPy": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "ms": "🧩 Teka-teki huruf: “顽皮的手” (tangan yang nakal) ialah huruf apa?",
+      "en": "🧩 Riddle: which character is “顽皮的手” (a naughty hand)?",
+      "optionsMs": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "optionsEn": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
       "q": "🍃 美美说观察树叶的过程时用了“首先……接着……最后……”，这能帮她说清楚什么？",
       "options": [
         "做事的先后",
-        "树叶的颜色",
         "天气的好坏",
+        "树叶的颜色",
         "心里的感受"
       ],
       "marks": 1,
       "py": "měi měi shuō guān chá shù yè de guò chéng shí yòng le shǒu xiān jiē zhe zuì hòu zhè néng bāng tā shuō qīng chǔ shén me",
       "optionsPy": [
         "zuò shì de xiān hòu",
-        "shù yè de yán sè",
         "tiān qì de hǎo huài",
+        "shù yè de yán sè",
         "xīn lǐ de gǎn shòu"
       ],
       "ms": "🍃 Mei Mei menggunakan “mula-mula… kemudian… akhirnya…” semasa menceritakan aktiviti memerhati daun. Apakah yang menjadi jelas?",
       "en": "🍃 Mei Mei uses “first… then… finally…” when describing her leaf-observing activity. What does this help her make clear?",
       "optionsMs": [
         "Urutan langkah aktiviti",
-        "Warna daun",
         "Cuaca baik atau buruk",
+        "Warna daun",
         "Perasaan dalam hati"
       ],
       "optionsEn": [
         "The order of the steps",
-        "The colour of the leaves",
         "Whether the weather is good",
+        "The colour of the leaves",
         "Her feelings inside"
       ]
     },
     {
-      "q": "🐟 《江上渔者》里，江上来来往往的人都喜爱什么？",
+      "q": "“君看一叶舟，出没风波里。”这两句诗告诉我们什么？",
       "options": [
-        "江上的风景",
-        "大大的风浪",
-        "小小的渔船",
-        "鲈鱼味道美"
+        "树叶掉进了江水里面",
+        "江上的风景十分美丽",
+        "小船在江上比赛速度",
+        "捕鱼的人又辛苦又危险"
       ],
       "marks": 1,
-      "py": "jiāng shàng yú zhě lǐ jiāng shàng lái lái wǎng wǎng de rén dōu xǐ ài shén me",
+      "py": "jūn kàn yí yè zhōu chū mò fēng bō lǐ zhè liǎng jù shī gào sù wǒ men shén me",
       "optionsPy": [
-        "jiāng shàng de fēng jǐng",
-        "dà dà de fēng làng",
-        "xiǎo xiǎo de yú chuán",
-        "lú yú wèi dào měi"
+        "shù yè diào jìn le jiāng shuǐ lǐ miàn",
+        "jiāng shàng de fēng jǐng shí fēn měi lì",
+        "xiǎo chuán zài jiāng shàng bǐ sài sù dù",
+        "bǔ yú de rén yòu xīn kǔ yòu wēi xiǎn"
       ],
-      "ms": "🐟 Dalam puisi 《江上渔者》(Nelayan di Sungai), orang yang lalu-lalang di tebing sungai semuanya suka apa?",
-      "en": "🐟 In the poem 《江上渔者》(The Fisherman on the River), what do all the people coming and going by the river love?",
+      "ms": "“君看一叶舟，出没风波里。” Apakah yang disampaikan oleh dua baris ini?",
+      "en": "“君看一叶舟，出没风波里。” What do these two lines tell us?",
       "optionsMs": [
-        "Pemandangan sungai",
-        "Ombak yang besar",
-        "Perahu nelayan yang kecil",
-        "Ikan perch (鲈鱼) yang sedap"
+        "Daun jatuh ke dalam sungai",
+        "Pemandangan sungai sangat indah",
+        "Perahu kecil berlumba di sungai",
+        "Kerja nelayan susah dan berbahaya"
       ],
       "optionsEn": [
-        "The river scenery",
-        "The big waves",
-        "The small fishing boat",
-        "The tasty perch fish"
+        "Leaves have fallen into the river",
+        "The river scenery is very beautiful",
+        "Small boats are racing on the river",
+        "Fishing is hard and dangerous work"
       ]
     }
   ]

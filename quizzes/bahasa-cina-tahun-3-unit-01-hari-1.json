@@ -38,31 +38,31 @@
     {
       "q": "《上学的路》中，阳光把上学的路抹上什么颜色？",
       "options": [
-        "一片雪白",
-        "一片金黄",
         "一片火红",
+        "一片金黄",
+        "一片雪白",
         "一片蓝色"
       ],
       "marks": 1,
       "py": "shàng xué de lù zhōng yáng guāng bǎ shàng xué de lù mǒ shàng shén me yán sè",
       "optionsPy": [
-        "yí piàn xuě bái",
-        "yí piàn jīn huáng",
         "yí piàn huǒ hóng",
+        "yí piàn jīn huáng",
+        "yí piàn xuě bái",
         "yí piàn lán sè"
       ],
       "ms": "Dalam 《上学的路》, cahaya matahari \"mewarnai\" jalan ke sekolah dengan warna apa?",
       "en": "In 《上学的路》, what colour does the sunlight \"paint\" the road to school?",
       "optionsMs": [
-        "Putih seperti salji",
-        "Kuning keemasan",
         "Merah menyala",
+        "Kuning keemasan",
+        "Putih seperti salji",
         "Biru"
       ],
       "optionsEn": [
-        "Snow white",
-        "Golden yellow",
         "Fiery red",
+        "Golden yellow",
+        "Snow white",
         "Blue"
       ]
     },
@@ -70,61 +70,61 @@
       "q": "☀️ 《上学的路》中，清晨的太阳像什么？",
       "options": [
         "金色的月亮",
-        "红红的苹果",
+        "圆圆的皮球",
         "巨大的橙子",
-        "圆圆的皮球"
+        "红红的苹果"
       ],
       "marks": 1,
       "py": "shàng xué de lù zhōng qīng chén de tài yáng xiàng shén me",
       "optionsPy": [
         "jīn sè de yuè liàng",
-        "hóng hóng de píng guǒ",
+        "yuán yuán de pí qiú",
         "jù dà de chéng zi",
-        "yuán yuán de pí qiú"
+        "hóng hóng de píng guǒ"
       ],
       "ms": "☀️ Dalam teks 《上学的路》, matahari pada waktu pagi diumpamakan seperti apa?",
       "en": "☀️ In 《上学的路》, what is the morning sun compared to?",
       "optionsMs": [
         "Bulan berwarna emas",
-        "Epal yang merah",
+        "Bola yang bulat",
         "Oren yang besar",
-        "Bola yang bulat"
+        "Epal yang merah"
       ],
       "optionsEn": [
         "A golden moon",
-        "A red apple",
+        "A round ball",
         "A giant orange",
-        "A round ball"
+        "A red apple"
       ]
     },
     {
       "q": "🏫 《上学的路》中，老师在校园里怎样教导我们？",
       "options": [
+        "很少教导",
         "随便教导",
         "生气教导",
-        "很少教导",
         "尽心教导"
       ],
       "marks": 1,
       "py": "shàng xué de lù zhōng lǎo shī zài xiào yuán lǐ zěn yàng jiào dǎo wǒ men",
       "optionsPy": [
+        "hěn shǎo jiào dǎo",
         "suí biàn jiào dǎo",
         "shēng qì jiào dǎo",
-        "hěn shǎo jiào dǎo",
         "jìn xīn jiào dǎo"
       ],
       "ms": "🏫 Dalam 《上学的路》, bagaimanakah guru mengajar kita di sekolah?",
       "en": "🏫 In 《上学的路》, how do the teachers teach us at school?",
       "optionsMs": [
+        "Jarang mengajar",
         "Mengajar sambil lewa",
         "Mengajar dengan marah",
-        "Jarang mengajar",
         "Mengajar dengan sepenuh hati"
       ],
       "optionsEn": [
+        "Seldom teach",
         "Teach carelessly",
         "Teach angrily",
-        "Seldom teach",
         "Teach wholeheartedly"
       ]
     },
@@ -132,124 +132,124 @@
       "q": "😊 上学的路，你我相伴，我们____地走向我们的校园。",
       "options": [
         "开开心心",
-        "慢慢吞吞",
         "吵吵闹闹",
+        "慢慢吞吞",
         "伤伤心心"
       ],
       "marks": 1,
       "py": "shàng xué de lù nǐ wǒ xiāng bàn wǒ men de zǒu xiàng wǒ men de xiào yuán",
       "optionsPy": [
         "kāi kāi xīn xīn",
-        "màn màn tūn tūn",
         "chǎo chǎo nào nào",
+        "màn màn tūn tūn",
         "shāng shāng xīn xīn"
       ],
       "ms": "😊 Di jalan ke sekolah, kita berteman bersama dan berjalan ke sekolah dengan ____.",
       "en": "😊 On the road to school we keep each other company and walk ____ to our school.",
       "optionsMs": [
         "Gembira sekali",
-        "Lambat sekali",
         "Bising sekali",
+        "Lambat sekali",
         "Sedih sekali"
       ],
       "optionsEn": [
         "Very happily",
-        "Very slowly",
         "Very noisily",
+        "Very slowly",
         "Very sadly"
       ]
     },
     {
-      "q": "“太阳像巨大的橙子”这句话把太阳比作什么？",
+      "q": "《上学的路》中，“印满了大大小小的脚印”告诉我们什么？",
       "options": [
-        "山边",
-        "阳光",
-        "橙子",
-        "草地"
+        "路上下了一场大雨",
+        "这条路又窄又短",
+        "很多人走过这条路",
+        "路上没有花和草"
       ],
       "marks": 1,
-      "py": "tài yáng xiàng jù dà de chéng zi zhè jù huà bǎ tài yáng bǐ zuò shén me",
+      "py": "shàng xué de lù zhōng yìn mǎn le dà dà xiǎo xiǎo de jiǎo yìn gào sù wǒ men shén me",
       "optionsPy": [
-        "shān biān",
-        "yáng guāng",
-        "chéng zi",
-        "cǎo dì"
+        "lù shàng xià le yì cháng dà yǔ",
+        "zhè tiáo lù yòu zhǎi yòu duǎn",
+        "hěn duō rén zǒu guò zhè tiáo lù",
+        "lù shàng méi yǒu huā hé cǎo"
       ],
-      "ms": "Ayat \"太阳像巨大的橙子\" menyamakan matahari dengan apa?",
-      "en": "In the sentence \"太阳像巨大的橙子\", what is the sun compared to?",
+      "ms": "Dalam 《上学的路》, apakah yang ditunjukkan oleh “penuh dengan tapak kaki besar dan kecil”?",
+      "en": "In 《上学的路》, what does “full of big and small footprints” tell us?",
       "optionsMs": [
-        "Tepi bukit",
-        "Cahaya matahari",
-        "Oren",
-        "Padang rumput"
+        "Hujan lebat turun di jalan itu",
+        "Jalan ini sempit dan pendek",
+        "Ramai orang melalui jalan ini",
+        "Tiada bunga dan rumput di jalan itu"
       ],
       "optionsEn": [
-        "The hillside",
-        "Sunlight",
-        "An orange",
-        "The grass field"
+        "It rained heavily on the road",
+        "This road is narrow and short",
+        "Many people walk along this road",
+        "There are no flowers or grass there"
       ]
     },
     {
       "q": "📚 《上学的路》告诉我们什么道理？",
       "options": [
         "要珍惜上学的机会",
+        "只要会玩就够了",
         "上学可以不认真",
-        "上学的路很辛苦",
-        "只要会玩就够了"
+        "上学的路很辛苦"
       ],
       "marks": 1,
       "py": "shàng xué de lù gào su wǒ men shén me dào lǐ",
       "optionsPy": [
         "yào zhēn xī shàng xué de jī huì",
+        "zhǐ yào huì wán jiù gòu le",
         "shàng xué kě yǐ bú rèn zhēn",
-        "shàng xué de lù hěn xīn kǔ",
-        "zhǐ yào huì wán jiù gòu le"
+        "shàng xué de lù hěn xīn kǔ"
       ],
       "ms": "📚 Apakah pengajaran teks 《上学的路》?",
       "en": "📚 What lesson does 《上学的路》 teach us?",
       "optionsMs": [
         "Hargai peluang untuk bersekolah",
+        "Cukup asalkan pandai bermain",
         "Boleh tidak bersungguh di sekolah",
-        "Jalan ke sekolah sangat memenatkan",
-        "Cukup asalkan pandai bermain"
+        "Jalan ke sekolah sangat memenatkan"
       ],
       "optionsEn": [
         "Treasure the chance to go to school",
+        "Knowing how to play is enough",
         "We need not be serious at school",
-        "The road to school is very tiring",
-        "Knowing how to play is enough"
+        "The road to school is very tiring"
       ]
     },
     {
       "q": "🔑 《上学的路》中，“开启世界窗口的钥匙”是指什么？",
       "options": [
-        "课室的窗户",
+        "学校的大门",
         "学到的知识",
-        "家里的钥匙",
-        "学校的大门"
+        "课室的窗户",
+        "家里的钥匙"
       ],
       "marks": 1,
       "py": "shàng xué de lù zhōng kāi qǐ shì jiè chuāng kǒu de yào shi shì zhǐ shén me",
       "optionsPy": [
-        "kè shì de chuāng hù",
+        "xué xiào de dà mén",
         "xué dào de zhī shí",
-        "jiā lǐ de yào shi",
-        "xué xiào de dà mén"
+        "kè shì de chuāng hù",
+        "jiā lǐ de yào shi"
       ],
       "ms": "🔑 Dalam 《上学的路》, apakah maksud \"kunci untuk membuka tingkap dunia\"?",
       "en": "🔑 In 《上学的路》, what does \"the key that opens the window to the world\" mean?",
       "optionsMs": [
-        "Tingkap bilik darjah",
+        "Pintu pagar sekolah",
         "Ilmu yang dipelajari",
-        "Kunci rumah",
-        "Pintu pagar sekolah"
+        "Tingkap bilik darjah",
+        "Kunci rumah"
       ],
       "optionsEn": [
-        "The classroom window",
+        "The school gate",
         "The knowledge we learn",
-        "The house key",
-        "The school gate"
+        "The classroom window",
+        "The house key"
       ]
     }
   ]

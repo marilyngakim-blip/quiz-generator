@@ -39,9 +39,9 @@
       "q": "“不安”的“不”应该读作什么？",
       "options": [
         "bu",
-        "bǔ",
+        "bú",
         "bù",
-        "bú"
+        "bǔ"
       ],
       "marks": 1,
       "py": "？ ān de ？ yīng gāi dú zuò shén me",
@@ -70,9 +70,9 @@
       "q": "“不是”的“不”应该读作什么？",
       "options": [
         "bú",
-        "bu",
         "bù",
-        "bǔ"
+        "bǔ",
+        "bu"
       ],
       "marks": 1,
       "py": "？ shì de ？ yīng gāi dú zuò shén me",
@@ -102,59 +102,59 @@
       "options": [
         "后悔",
         "生气",
-        "骄傲",
-        "开心"
+        "开心",
+        "骄傲"
       ],
       "marks": 1,
       "py": "měi měi tōu chī le dì di de bǐng gān hòu lái jué de zì jǐ zuò cuò le zhè zhǒng xīn qíng jiào shén me",
       "optionsPy": [
         "hòu huǐ",
         "shēng qì",
-        "jiāo ào",
-        "kāi xīn"
+        "kāi xīn",
+        "jiāo ào"
       ],
       "ms": "🍪 Mei Mei makan biskut adiknya secara senyap-senyap, kemudian rasa dia telah buat salah. Apakah nama perasaan ini?",
       "en": "🍪 Mei Mei secretly ate her little brother's biscuits, then felt she had done wrong. What is this feeling called?",
       "optionsMs": [
         "Menyesal",
         "Marah",
-        "Bangga",
-        "Gembira"
+        "Gembira",
+        "Bangga"
       ],
       "optionsEn": [
         "Regret",
         "Angry",
-        "Proud",
-        "Happy"
+        "Happy",
+        "Proud"
       ]
     },
     {
       "q": "选词填空：因为____，老师讲课“我”一句也没有听进去。",
       "options": [
-        "优良",
         "和蔼",
+        "优良",
         "心烦",
         "开心"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng yīn wèi lǎo shī jiǎng kè wǒ yí jù yě méi yǒu tīng jìn qù",
       "optionsPy": [
-        "yōu liáng",
         "hé ǎi",
+        "yōu liáng",
         "xīn fán",
         "kāi xīn"
       ],
       "ms": "Pilih perkataan yang sesuai: Kerana ____, “saya” tidak mendengar satu ayat pun pengajaran guru.",
       "en": "Fill in the blank: Because I felt ____, I did not take in a single word the teacher said.",
       "optionsMs": [
-        "Cemerlang",
         "Peramah",
+        "Cemerlang",
         "Resah / gelisah",
         "Gembira"
       ],
       "optionsEn": [
-        "Excellent",
         "Kind",
+        "Excellent",
         "Upset / troubled",
         "Happy"
       ]
@@ -162,93 +162,93 @@
     {
       "q": "放学时，“我”紧握拳头站住等克莱谛。这表示“我”当时怎样？",
       "options": [
-        "手冷得发抖",
-        "准备好要打架",
         "很想跟他握手",
-        "想跟他赛跑"
+        "准备好要打架",
+        "想跟他赛跑",
+        "手冷得发抖"
       ],
       "marks": 1,
       "py": "fàng xué shí wǒ jǐn wò quán tou zhàn zhù děng kè lái dì zhè biǎo shì wǒ dāng shí zěn yàng",
       "optionsPy": [
-        "shǒu lěng de fā dǒu",
-        "zhǔn bèi hǎo yào dǎ jià",
         "hěn xiǎng gēn tā wò shǒu",
-        "xiǎng gēn tā sài pǎo"
+        "zhǔn bèi hǎo yào dǎ jià",
+        "xiǎng gēn tā sài pǎo",
+        "shǒu lěng de fā dǒu"
       ],
       "ms": "Selepas sekolah, “saya” menggenggam penumbuk dan menunggu 克莱谛. Apakah yang ditunjukkan oleh perbuatan ini?",
       "en": "After school, “I” clenched my fists and waited for Garrone. What does this show about “me” at that moment?",
       "optionsMs": [
-        "Tangan menggigil kesejukan",
-        "Bersedia untuk bergaduh",
         "Sangat mahu bersalam dengannya",
-        "Mahu berlumba lari dengannya"
+        "Bersedia untuk bergaduh",
+        "Mahu berlumba lari dengannya",
+        "Tangan menggigil kesejukan"
       ],
       "optionsEn": [
-        "Hands shaking from cold",
-        "Ready to fight",
         "Really wanted to shake his hand",
-        "Wanted to race him"
+        "Ready to fight",
+        "Wanted to race him",
+        "Hands shaking from cold"
       ]
     },
     {
       "q": "《争吵》里，哪一组词语表示人的心理活动？",
       "options": [
-        "微笑、点头",
         "吩咐、抄写",
+        "举手、追上",
         "不安、后悔",
-        "举手、追上"
+        "微笑、点头"
       ],
       "marks": 1,
       "py": "zhēng chǎo lǐ nǎ yì zǔ cí yǔ biǎo shì rén de xīn lǐ huó dòng",
       "optionsPy": [
-        "wēi xiào diǎn tóu",
         "fēn fù chāo xiě",
+        "jǔ shǒu zhuī shàng",
         "bù ān hòu huǐ",
-        "jǔ shǒu zhuī shàng"
+        "wēi xiào diǎn tóu"
       ],
       "ms": "Dalam 《争吵》, kumpulan perkataan manakah yang menunjukkan perasaan dalam hati seseorang?",
       "en": "In 《争吵》, which pair of words describes what a person feels inside?",
       "optionsMs": [
-        "Senyum, angguk",
         "Menyuruh, menyalin",
+        "Angkat tangan, mengejar",
         "Gelisah, menyesal",
-        "Angkat tangan, mengejar"
+        "Senyum, angguk"
       ],
       "optionsEn": [
-        "Smile, nod",
         "Instruct, copy",
+        "Raise hand, catch up",
         "Uneasy, regretful",
-        "Raise hand, catch up"
+        "Smile, nod"
       ]
     },
     {
       "q": "🍲 阿里打翻了汤，向来和蔼的爸爸“把脸一沉”。这表示爸爸怎样？",
       "options": [
         "突然不高兴",
-        "突然笑起来",
         "突然睡着了",
+        "突然笑起来",
         "突然很害怕"
       ],
       "marks": 1,
       "py": "ā lǐ dǎ fān le tāng xiàng lái hé ǎi de bà ba bǎ liǎn yì chén zhè biǎo shì bà ba zěn yàng",
       "optionsPy": [
         "tū rán bù gāo xìng",
-        "tū rán xiào qǐ lái",
         "tū rán shuì zháo le",
+        "tū rán xiào qǐ lái",
         "tū rán hěn hài pà"
       ],
       "ms": "🍲 Ali tertumpahkan sup. Ayah yang selalu peramah tiba-tiba “把脸一沉”. Apakah maksudnya?",
       "en": "🍲 Ali spilled the soup. Dad, who is usually kind, suddenly “把脸一沉”. What does this mean?",
       "optionsMs": [
         "Tiba-tiba tidak gembira (masam muka)",
-        "Tiba-tiba ketawa",
         "Tiba-tiba tertidur",
+        "Tiba-tiba ketawa",
         "Tiba-tiba sangat takut"
       ],
       "optionsEn": [
         "Suddenly became displeased (stern face)",
-        "Suddenly laughed",
         "Suddenly fell asleep",
+        "Suddenly laughed",
         "Suddenly became scared"
       ]
     }

@@ -8,17 +8,17 @@
       "q": "哪个词语的意思是“naik setingkat demi setingkat”？",
       "options": [
         "节节高升",
+        "四面八方",
         "高楼大厦",
-        "长颈鹿",
-        "四面八方"
+        "长颈鹿"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "jié jié gāo shēng",
+        "sì miàn bā fāng",
         "gāo lóu dà shà",
-        "cháng jǐng lù",
-        "sì miàn bā fāng"
+        "cháng jǐng lù"
       ],
       "ms": "Perkataan manakah bermaksud “naik setingkat demi setingkat”?",
       "en": "Which word means “rise step by step”?",
@@ -38,8 +38,8 @@
     {
       "q": "“热情”在马来文里是什么意思？",
       "options": [
-        "bandar",
         "jambatan langit",
+        "bandar",
         "megah",
         "mesra dan bersemangat"
       ],
@@ -69,31 +69,31 @@
     {
       "q": "🌽 “双塔楼有如两个巨大的玉米。”“有如”可以换成哪个词？",
       "options": [
-        "虽然",
         "没有",
         "因为",
+        "虽然",
         "好像"
       ],
       "marks": 1,
       "py": "shuāng tǎ lóu yǒu rú liǎng gè jù dà de yù mǐ yǒu rú kě yǐ huàn chéng nǎ ge cí",
       "optionsPy": [
-        "suī rán",
         "méi yǒu",
         "yīn wèi",
+        "suī rán",
         "hǎo xiàng"
       ],
       "ms": "🌽 “Menara Berkembar 有如 dua batang jagung besar.” “有如” boleh digantikan dengan perkataan apa?",
       "en": "🌽 “The Twin Towers are 有如 two huge corncobs.” Which word can replace “有如”?",
       "optionsMs": [
-        "walaupun",
         "tiada",
         "kerana",
+        "walaupun",
         "seperti"
       ],
       "optionsEn": [
-        "although",
         "without",
         "because",
+        "although",
         "like"
       ]
     },
@@ -129,127 +129,127 @@
       ]
     },
     {
-      "q": "🦒 哪一句用了比喻？",
-      "options": [
-        "高楼像长颈鹿一样高。",
-        "高楼里面有很多人。",
-        "高楼在城市的中心。",
-        "高楼用了五年才建好。"
-      ],
-      "marks": 1,
-      "py": "nǎ yí jù yòng le bǐ yù",
-      "optionsPy": [
-        "gāo lóu xiàng cháng jǐng lù yí yàng gāo",
-        "gāo lóu lǐ miàn yǒu hěn duō rén",
-        "gāo lóu zài chéng shì de zhōng xīn",
-        "gāo lóu yòng le wǔ nián cái jiàn hǎo"
-      ],
-      "ms": "🦒 Ayat manakah menggunakan perumpamaan?",
-      "en": "🦒 Which sentence uses a comparison?",
-      "optionsMs": [
-        "Bangunan itu setinggi zirafah.",
-        "Ada ramai orang di dalam bangunan itu.",
-        "Bangunan itu di pusat bandar.",
-        "Bangunan itu siap dalam lima tahun."
-      ],
-      "optionsEn": [
-        "The building is as tall as a giraffe.",
-        "There are many people inside it.",
-        "It is in the city centre.",
-        "It took five years to build."
-      ]
-    },
-    {
       "q": "“这些高楼希望来自四面八方的朋友到来。”“四面八方”是什么意思？",
       "options": [
-        "八个国家",
         "各个地方",
-        "同一个地方",
-        "四个地方"
+        "八个国家",
+        "四个地方",
+        "同一个地方"
       ],
       "marks": 1,
       "py": "zhè xiē gāo lóu xī wàng lái zì sì miàn bā fāng de péng yǒu dào lái sì miàn bā fāng shì shén me yì si",
       "optionsPy": [
-        "bā gè guó jiā",
         "gè gè dì fāng",
-        "tóng yí gè dì fāng",
-        "sì gè dì fāng"
+        "bā gè guó jiā",
+        "sì gè dì fāng",
+        "tóng yí gè dì fāng"
       ],
       "ms": "“Bangunan-bangunan ini berharap kawan-kawan dari 四面八方 akan datang.” Apakah maksud “四面八方”?",
       "en": "“These buildings hope friends from 四面八方 will come.” What does “四面八方” mean?",
       "optionsMs": [
-        "Lapan negara",
         "Dari segenap tempat",
-        "Tempat yang sama",
-        "Empat tempat"
+        "Lapan negara",
+        "Empat tempat",
+        "Tempat yang sama"
       ],
       "optionsEn": [
-        "Eight countries",
         "Everywhere / all directions",
-        "The same place",
-        "Four places"
+        "Eight countries",
+        "Four places",
+        "The same place"
       ]
     },
     {
       "q": "“双子大楼在1997年启用。”“启用”的意思是什么？",
       "options": [
-        "开始建造",
         "拆掉重建",
         "开始使用",
+        "开始建造",
         "停止使用"
       ],
       "marks": 1,
       "py": "shuāng zi dà lóu zài nián qǐ yòng qǐ yòng de yì si shì shén me",
       "optionsPy": [
-        "kāi shǐ jiàn zào",
         "chāi diào chóng jiàn",
         "kāi shǐ shǐ yòng",
+        "kāi shǐ jiàn zào",
         "tíng zhǐ shǐ yòng"
       ],
       "ms": "“Menara Berkembar Petronas 启用 pada tahun 1997.” Apakah maksud “启用”?",
       "en": "“The Petronas Twin Towers were 启用 in 1997.” What does “启用” mean?",
       "optionsMs": [
-        "Mula dibina",
         "Dirobohkan dan dibina semula",
         "Mula digunakan",
+        "Mula dibina",
         "Berhenti digunakan"
       ],
       "optionsEn": [
-        "Started being built",
         "Torn down and rebuilt",
         "Started being used / opened",
+        "Started being built",
         "Stopped being used"
+      ]
+    },
+    {
+      "q": "🦒 哪一句用了比喻？",
+      "options": [
+        "高楼用了五年才建好。",
+        "高楼里面有很多人。",
+        "高楼像长颈鹿一样高。",
+        "高楼在城市的中心。"
+      ],
+      "marks": 1,
+      "py": "nǎ yí jù yòng le bǐ yù",
+      "optionsPy": [
+        "gāo lóu yòng le wǔ nián cái jiàn hǎo",
+        "gāo lóu lǐ miàn yǒu hěn duō rén",
+        "gāo lóu xiàng cháng jǐng lù yí yàng gāo",
+        "gāo lóu zài chéng shì de zhōng xīn"
+      ],
+      "ms": "🦒 Ayat manakah menggunakan perumpamaan?",
+      "en": "🦒 Which sentence uses a comparison?",
+      "optionsMs": [
+        "Bangunan itu siap dalam lima tahun.",
+        "Ada ramai orang di dalam bangunan itu.",
+        "Bangunan itu setinggi zirafah.",
+        "Bangunan itu di pusat bandar."
+      ],
+      "optionsEn": [
+        "It took five years to build.",
+        "There are many people inside it.",
+        "The building is as tall as a giraffe.",
+        "It is in the city centre."
       ]
     },
     {
       "q": "“空中天桥，仿佛一道彩虹横越双塔。”句中“仿佛”可以换成哪个词？",
       "options": [
-        "但是",
-        "好像",
         "所以",
-        "因为"
+        "好像",
+        "因为",
+        "但是"
       ],
       "marks": 1,
       "py": "kōng zhōng tiān qiáo fǎng fú yí dào cǎi hóng héng yuè shuāng tǎ jù zhōng fǎng fú kě yǐ huàn chéng nǎ ge cí",
       "optionsPy": [
-        "dàn shì",
-        "hǎo xiàng",
         "suǒ yǐ",
-        "yīn wèi"
+        "hǎo xiàng",
+        "yīn wèi",
+        "dàn shì"
       ],
       "ms": "“Jambatan udara itu 仿佛 pelangi yang merentangi dua menara.” Perkataan “仿佛” boleh ditukar dengan perkataan apa?",
       "en": "“The sky bridge is 仿佛 a rainbow across the two towers.” Which word can replace “仿佛”?",
       "optionsMs": [
-        "Tetapi",
-        "Seperti / bagaikan",
         "Oleh itu",
-        "Kerana"
+        "Seperti / bagaikan",
+        "Kerana",
+        "Tetapi"
       ],
       "optionsEn": [
-        "But",
-        "Like / as if",
         "So",
-        "Because"
+        "Like / as if",
+        "Because",
+        "But"
       ]
     }
   ]

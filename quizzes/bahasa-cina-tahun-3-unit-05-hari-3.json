@@ -7,10 +7,10 @@
     {
       "q": "👑 猜字谜：“落水的国王”是哪个字？",
       "options": [
-        "注",
+        "玉",
         "汪",
-        "洋",
-        "玉"
+        "注",
+        "洋"
       ],
       "marks": 1,
       "py": "cāi zì mí luò shuǐ de guó wáng shì nǎ ge zì",
@@ -39,9 +39,9 @@
       "q": "“茂盛”的“盛”应该读作什么？",
       "options": [
         "shèng",
+        "chèng",
         "chéng",
-        "shēng",
-        "chèng"
+        "shēng"
       ],
       "marks": 1,
       "py": "mào ？ de ？ yīng gāi dú zuò shén me",
@@ -70,9 +70,9 @@
       "q": "“盛水”的“盛”应该读作什么？",
       "options": [
         "chéng",
+        "chěng",
         "shéng",
-        "shèng",
-        "chěng"
+        "shèng"
       ],
       "marks": 1,
       "py": "？ shuǐ de ？ yīng gāi dú zuò shén me",
@@ -100,10 +100,10 @@
     {
       "q": "🐕 猜字谜：“黑色的狗”是哪个字？",
       "options": [
-        "墨",
+        "哭",
         "默",
         "伏",
-        "哭"
+        "墨"
       ],
       "marks": 1,
       "py": "cāi zì mí hēi sè de gǒu shì nǎ ge zì",
@@ -129,128 +129,128 @@
       ]
     },
     {
-      "q": "🍎 美美带水果去医院看生病的同学，她应该说哪句有礼貌的话？",
-      "options": [
-        "你真是太弱了！",
-        "快把水果吃完！",
-        "我不想来看你！",
-        "祝你早日康复！"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-3-unit-05/Q9.png",
-      "py": "měi měi dài shuǐ guǒ qù yī yuàn kàn shēng bìng de tóng xué tā yīng gāi shuō nǎ jù yǒu lǐ mào de huà",
-      "optionsPy": [
-        "nǐ zhēn shì tài ruò le",
-        "kuài bǎ shuǐ guǒ chī wán",
-        "wǒ bù xiǎng lái kàn nǐ",
-        "zhù nǐ zǎo rì kāng fù"
-      ],
-      "ms": "Mei Mei membawa buah-buahan ke hospital untuk melawat rakan yang sakit. Ayat manakah yang patut dia katakan?",
-      "en": "Mei Mei brings fruit to the hospital to visit a sick classmate. What should she say?",
-      "optionsMs": [
-        "Kamu memang lemah!",
-        "Cepat habiskan buah ini!",
-        "Saya tidak mahu melawat kamu!",
-        "Semoga cepat sembuh!"
-      ],
-      "optionsEn": [
-        "You are so weak!",
-        "Finish the fruit quickly!",
-        "I don't want to visit you!",
-        "Get well soon!"
-      ]
-    },
-    {
-      "q": "🍬 阿里请小明吃糖，可是小明牙痛。小明怎样拒绝才有礼貌？",
-      "options": [
-        "你的糖真难吃！",
-        "我才不稀罕呢！",
-        "走开，我不要吃！",
-        "谢谢，我不能吃。"
-      ],
-      "marks": 1,
-      "py": "ā lǐ qǐng xiǎo míng chī táng kě shì xiǎo míng yá tòng xiǎo míng zěn yàng jù jué cái yǒu lǐ mào",
-      "optionsPy": [
-        "nǐ de táng zhēn nán chī",
-        "wǒ cái bù xī hǎn ne",
-        "zǒu kāi wǒ bú yào chī",
-        "xiè xiè wǒ bù néng chī"
-      ],
-      "ms": "Ali mempelawa Xiao Ming makan gula-gula, tetapi Xiao Ming sakit gigi. Bagaimanakah Xiao Ming menolak dengan sopan?",
-      "en": "Ali offers Xiao Ming a sweet, but Xiao Ming has a toothache. How can Xiao Ming refuse politely?",
-      "optionsMs": [
-        "Gula-gula kamu tak sedap!",
-        "Saya tak hairan pun!",
-        "Pergi, saya tak mahu makan!",
-        "Terima kasih, saya tidak boleh makan."
-      ],
-      "optionsEn": [
-        "Your sweets taste awful!",
-        "I don't care for it!",
-        "Go away, I don't want it!",
-        "Thank you, but I can't eat it."
-      ]
-    },
-    {
       "q": "🚪 客人来到你家，你应该说什么？",
       "options": [
-        "对不起，再见！",
         "祝你早日康复！",
-        "欢迎，请进！",
-        "你真棒，恭喜你！"
+        "对不起，再见！",
+        "你真棒，恭喜你！",
+        "欢迎，请进！"
       ],
       "marks": 1,
       "py": "kè rén lái dào nǐ jiā nǐ yīng gāi shuō shén me",
       "optionsPy": [
-        "duì bu qǐ zài jiàn",
         "zhù nǐ zǎo rì kāng fù",
-        "huān yíng qǐng jìn",
-        "nǐ zhēn bàng gōng xǐ nǐ"
+        "duì bu qǐ zài jiàn",
+        "nǐ zhēn bàng gōng xǐ nǐ",
+        "huān yíng qǐng jìn"
       ],
       "ms": "🚪 Tetamu datang ke rumah kamu. Apakah yang patut kamu katakan?",
       "en": "🚪 A guest arrives at your home. What should you say?",
       "optionsMs": [
-        "Maaf, jumpa lagi!",
         "Semoga cepat sembuh!",
-        "Selamat datang, sila masuk!",
-        "Hebat, tahniah!"
+        "Maaf, jumpa lagi!",
+        "Hebat, tahniah!",
+        "Selamat datang, sila masuk!"
       ],
       "optionsEn": [
-        "Sorry, goodbye!",
         "Get well soon!",
-        "Welcome, please come in!",
-        "Well done, congratulations!"
+        "Sorry, goodbye!",
+        "Well done, congratulations!",
+        "Welcome, please come in!"
       ]
     },
     {
       "q": "🌊 “汪洋大海”的“汪”有什么意思？",
       "options": [
-        "大",
+        "黑",
         "冷",
         "小",
-        "黑"
+        "大"
       ],
       "marks": 1,
       "py": "wāng yáng dà hǎi de wāng yǒu shén me yì si",
       "optionsPy": [
-        "dà",
+        "hēi",
         "lěng",
         "xiǎo",
-        "hēi"
+        "dà"
       ],
       "ms": "Dalam \"汪洋大海\", apakah maksud perkataan \"汪\"?",
       "en": "In \"汪洋大海\", what does \"汪\" mean?",
       "optionsMs": [
-        "Besar",
+        "Hitam",
         "Sejuk",
         "Kecil",
-        "Hitam"
+        "Besar"
       ],
       "optionsEn": [
-        "Big / vast",
+        "Black",
         "Cold",
         "Small",
-        "Black"
+        "Big / vast"
+      ]
+    },
+    {
+      "q": "🍎 美美带水果去医院看生病的同学，她应该说哪句有礼貌的话？",
+      "options": [
+        "快把水果吃完！",
+        "你真是太弱了！",
+        "祝你早日康复！",
+        "我不想来看你！"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-cina-tahun-3-unit-05/Q9.png",
+      "py": "měi měi dài shuǐ guǒ qù yī yuàn kàn shēng bìng de tóng xué tā yīng gāi shuō nǎ jù yǒu lǐ mào de huà",
+      "optionsPy": [
+        "kuài bǎ shuǐ guǒ chī wán",
+        "nǐ zhēn shì tài ruò le",
+        "zhù nǐ zǎo rì kāng fù",
+        "wǒ bù xiǎng lái kàn nǐ"
+      ],
+      "ms": "Mei Mei membawa buah-buahan ke hospital untuk melawat rakan yang sakit. Ayat manakah yang patut dia katakan?",
+      "en": "Mei Mei brings fruit to the hospital to visit a sick classmate. What should she say?",
+      "optionsMs": [
+        "Cepat habiskan buah ini!",
+        "Kamu memang lemah!",
+        "Semoga cepat sembuh!",
+        "Saya tidak mahu melawat kamu!"
+      ],
+      "optionsEn": [
+        "Finish the fruit quickly!",
+        "You are so weak!",
+        "Get well soon!",
+        "I don't want to visit you!"
+      ]
+    },
+    {
+      "q": "🍬 阿里请小明吃糖，可是小明牙痛。小明怎样拒绝才有礼貌？",
+      "options": [
+        "谢谢，我不能吃。",
+        "你的糖真难吃！",
+        "走开，我不要吃！",
+        "我才不稀罕呢！"
+      ],
+      "marks": 1,
+      "py": "ā lǐ qǐng xiǎo míng chī táng kě shì xiǎo míng yá tòng xiǎo míng zěn yàng jù jué cái yǒu lǐ mào",
+      "optionsPy": [
+        "xiè xiè wǒ bù néng chī",
+        "nǐ de táng zhēn nán chī",
+        "zǒu kāi wǒ bú yào chī",
+        "wǒ cái bù xī hǎn ne"
+      ],
+      "ms": "Ali mempelawa Xiao Ming makan gula-gula, tetapi Xiao Ming sakit gigi. Bagaimanakah Xiao Ming menolak dengan sopan?",
+      "en": "Ali offers Xiao Ming a sweet, but Xiao Ming has a toothache. How can Xiao Ming refuse politely?",
+      "optionsMs": [
+        "Terima kasih, saya tidak boleh makan.",
+        "Gula-gula kamu tak sedap!",
+        "Pergi, saya tak mahu makan!",
+        "Saya tak hairan pun!"
+      ],
+      "optionsEn": [
+        "Thank you, but I can't eat it.",
+        "Your sweets taste awful!",
+        "Go away, I don't want it!",
+        "I don't care for it!"
       ]
     }
   ]

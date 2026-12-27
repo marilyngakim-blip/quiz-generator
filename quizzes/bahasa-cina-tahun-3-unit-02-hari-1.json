@@ -7,124 +7,124 @@
     {
       "q": "✉️ 哥哥明白弟弟的心意后，写了什么给他？",
       "options": [
+        "一首诗歌",
         "一封电邮",
         "一本日记",
-        "一首诗歌",
         "一张便条"
       ],
       "marks": 1,
       "py": "gē ge míng bai dì di de xīn yì hòu xiě le shén me gěi tā",
       "optionsPy": [
+        "yì shǒu shī gē",
         "yì fēng diàn yóu",
         "yì běn rì jì",
-        "yì shǒu shī gē",
         "yì zhāng biàn tiáo"
       ],
       "ms": "✉️ Selepas memahami niat adik, apakah yang ditulis oleh abang?",
       "en": "✉️ What did the elder brother write after he understood?",
       "optionsMs": [
+        "sebuah puisi",
         "sepucuk e-mel",
         "sebuah diari",
-        "sebuah puisi",
         "sekeping nota"
       ],
       "optionsEn": [
+        "a poem",
         "an email",
         "a diary",
-        "a poem",
         "a note"
       ]
     },
     {
       "q": "《魔豆传心意》中，弟弟为什么向哥哥道歉？",
       "options": [
-        "吃了哥哥的饼干",
         "弄脏了哥哥的书",
+        "撕破了哥哥的衣服",
         "打破了哥哥的玩偶",
-        "撕破了哥哥的衣服"
+        "吃了哥哥的饼干"
       ],
       "marks": 1,
       "py": "mó dòu chuán xīn yì zhōng dì di wèi shén me xiàng gē ge dào qiàn",
       "optionsPy": [
-        "chī le gē ge de bǐng gān",
         "nòng zāng le gē ge de shū",
+        "sī pò le gē ge de yī fú",
         "dǎ pò le gē ge de wán ǒu",
-        "sī pò le gē ge de yī fú"
+        "chī le gē ge de bǐng gān"
       ],
       "ms": "Dalam 《魔豆传心意》, mengapakah adik meminta maaf kepada abang?",
       "en": "In 《魔豆传心意》, why did the younger brother apologise to his elder brother?",
       "optionsMs": [
-        "Memakan biskut abang",
         "Mengotorkan buku abang",
+        "Mengoyakkan baju abang",
         "Memecahkan anak patung abang",
-        "Mengoyakkan baju abang"
+        "Memakan biskut abang"
       ],
       "optionsEn": [
-        "He ate his brother's biscuits",
         "He dirtied his brother's book",
+        "He tore his brother's shirt",
         "He broke his brother's doll",
-        "He tore his brother's shirt"
+        "He ate his brother's biscuits"
       ]
     },
     {
       "q": "🌱 《魔豆传心意》中，种子过了多久才发芽？",
       "options": [
-        "三个月以后",
+        "一年以后",
         "一个星期后",
         "两个星期后",
-        "一年以后"
+        "三个月以后"
       ],
       "marks": 1,
       "py": "mó dòu chuán xīn yì zhōng zhǒng zi guò le duō jiǔ cái fā yá",
       "optionsPy": [
-        "sān gè yuè yǐ hòu",
+        "yì nián yǐ hòu",
         "yí gè xīng qī hòu",
         "liǎng gè xīng qī hòu",
-        "yì nián yǐ hòu"
+        "sān gè yuè yǐ hòu"
       ],
       "ms": "🌱 Dalam 《魔豆传心意》, selepas berapa lama biji benih itu bercambah?",
       "en": "🌱 In 《魔豆传心意》, how long did the seeds take to sprout?",
       "optionsMs": [
-        "Selepas tiga bulan",
+        "Selepas setahun",
         "Selepas seminggu",
         "Selepas dua minggu",
-        "Selepas setahun"
+        "Selepas tiga bulan"
       ],
       "optionsEn": [
-        "After three months",
+        "After one year",
         "After one week",
         "After two weeks",
-        "After one year"
+        "After three months"
       ]
     },
     {
       "q": "🥤 《魔豆传心意》中，弟弟送的“汽水”原来是什么？",
       "options": [
-        "一盒巧克力",
-        "魔豆罐头植物",
         "一罐橙子汽水",
+        "魔豆罐头植物",
+        "一盒巧克力",
         "一个新玩偶"
       ],
       "marks": 1,
       "py": "mó dòu chuán xīn yì zhōng dì di sòng de qì shuǐ yuán lái shì shén me",
       "optionsPy": [
-        "yì hé qiǎo kè lì",
-        "mó dòu guàn tou zhí wù",
         "yí guàn chéng zi qì shuǐ",
+        "mó dòu guàn tou zhí wù",
+        "yì hé qiǎo kè lì",
         "yí gè xīn wán ǒu"
       ],
       "ms": "🥤 Dalam 《魔豆传心意》, \"air soda\" yang diberi oleh adik sebenarnya ialah apa?",
       "en": "🥤 In 《魔豆传心意》, what was the \"soda\" from the younger brother really?",
       "optionsMs": [
-        "Sekotak coklat",
-        "Tumbuhan \"kacang ajaib\" dalam tin",
         "Setin air soda oren",
+        "Tumbuhan \"kacang ajaib\" dalam tin",
+        "Sekotak coklat",
         "Sebuah anak patung baharu"
       ],
       "optionsEn": [
-        "A box of chocolates",
-        "A \"magic bean\" plant in a can",
         "A can of orange soda",
+        "A \"magic bean\" plant in a can",
+        "A box of chocolates",
         "A new doll"
       ]
     },
@@ -132,125 +132,125 @@
       "q": "🌼 看图，美美种花：首先准备花盆、泥土和种子，接着放泥土，然后放种子，最后要做什么？",
       "options": [
         "给花盆浇水",
-        "把种子吃掉",
+        "把泥土倒掉",
         "把花盆打破",
-        "把泥土倒掉"
+        "把种子吃掉"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-02/Q10.png",
       "py": "kàn tú měi měi zhòng huā shǒu xiān zhǔn bèi huā pén ní tǔ hé zhǒng zi jiē zhe fàng ní tǔ rán hòu fàng zhǒng zi zuì hòu yào zuò shén me",
       "optionsPy": [
         "gěi huā pén jiāo shuǐ",
-        "bǎ zhǒng zi chī diào",
+        "bǎ ní tǔ dào diào",
         "bǎ huā pén dǎ pò",
-        "bǎ ní tǔ dào diào"
+        "bǎ zhǒng zi chī diào"
       ],
       "ms": "🌼 Lihat gambar. Meimei menanam bunga: mula-mula sediakan pasu, tanah dan biji benih, kemudian masukkan tanah, selepas itu masukkan biji benih. Akhir sekali, apa yang perlu dibuat?",
       "en": "🌼 Look at the picture. Meimei plants a flower: first she prepares a pot, soil and seeds, next adds soil, then adds seeds. What should she do last?",
       "optionsMs": [
         "Siram pasu dengan air",
-        "Makan biji benih",
+        "Buang tanah",
         "Pecahkan pasu",
-        "Buang tanah"
+        "Makan biji benih"
       ],
       "optionsEn": [
         "Water the pot",
-        "Eat the seeds",
+        "Throw away the soil",
         "Break the pot",
-        "Throw away the soil"
+        "Eat the seeds"
       ]
     },
     {
       "q": "💧 《魔豆传心意》中，魔豆发芽后，每隔多久浇一次水？",
       "options": [
         "一个月",
-        "一小时",
+        "一整年",
         "两三天",
-        "一整年"
+        "一小时"
       ],
       "marks": 1,
       "py": "mó dòu chuán xīn yì zhōng mó dòu fā yá hòu měi gé duō jiǔ jiāo yí cì shuǐ",
       "optionsPy": [
         "yí gè yuè",
-        "yì xiǎo shí",
+        "yì zhěng nián",
         "liǎng sān tiān",
-        "yì zhěng nián"
+        "yì xiǎo shí"
       ],
       "ms": "💧 Dalam 《魔豆传心意》, selepas kacang ajaib bercambah, berapa kerap ia perlu disiram?",
       "en": "💧 In 《魔豆传心意》, after the magic bean sprouts, how often should it be watered?",
       "optionsMs": [
         "Setiap bulan",
-        "Setiap jam",
+        "Setiap tahun",
         "Setiap dua tiga hari",
-        "Setiap tahun"
+        "Setiap jam"
       ],
       "optionsEn": [
         "Every month",
-        "Every hour",
+        "Every year",
         "Every two or three days",
-        "Every year"
+        "Every hour"
       ]
     },
     {
       "q": "🧸 你不小心弄坏了妹妹心爱的玩具，你会怎样做？",
       "options": [
         "真诚地向她道歉",
+        "说是猫弄坏的",
         "假装不知道这事",
-        "把玩具藏起来",
-        "说是猫弄坏的"
+        "把玩具藏起来"
       ],
       "marks": 1,
       "py": "nǐ bù xiǎo xīn nòng huài le mèi mei xīn ài de wán jù nǐ huì zěn yàng zuò",
       "optionsPy": [
         "zhēn chéng de xiàng tā dào qiàn",
+        "shuō shì māo nòng huài de",
         "jiǎ zhuāng bù zhī dào zhè shì",
-        "bǎ wán jù cáng qǐ lái",
-        "shuō shì māo nòng huài de"
+        "bǎ wán jù cáng qǐ lái"
       ],
       "ms": "🧸 Kamu tidak sengaja merosakkan mainan kesayangan adik perempuan. Apakah yang akan kamu lakukan?",
       "en": "🧸 You accidentally broke your little sister's favourite toy. What will you do?",
       "optionsMs": [
         "Minta maaf kepadanya dengan ikhlas",
+        "Kata kucing yang rosakkannya",
         "Buat-buat tidak tahu",
-        "Sembunyikan mainan itu",
-        "Kata kucing yang rosakkannya"
+        "Sembunyikan mainan itu"
       ],
       "optionsEn": [
         "Apologise to her sincerely",
+        "Say the cat broke it",
         "Pretend not to know",
-        "Hide the toy",
-        "Say the cat broke it"
+        "Hide the toy"
       ]
     },
     {
       "q": "💌 弟弟读了哥哥的便条后，会有什么感受？",
       "options": [
-        "紧张又难过",
+        "伤心又害怕",
         "开心又放心",
-        "生气又失望",
-        "伤心又害怕"
+        "紧张又难过",
+        "生气又失望"
       ],
       "marks": 1,
       "py": "dì di dú le gē ge de biàn tiáo hòu huì yǒu shén me gǎn shòu",
       "optionsPy": [
-        "jǐn zhāng yòu nán guò",
+        "shāng xīn yòu hài pà",
         "kāi xīn yòu fàng xīn",
-        "shēng qì yòu shī wàng",
-        "shāng xīn yòu hài pà"
+        "jǐn zhāng yòu nán guò",
+        "shēng qì yòu shī wàng"
       ],
       "ms": "💌 Apakah perasaan adik selepas membaca nota abang?",
       "en": "💌 How would the younger brother feel after reading his elder brother's note?",
       "optionsMs": [
-        "Cemas dan sedih",
+        "Sedih dan takut",
         "Gembira dan lega",
-        "Marah dan kecewa",
-        "Sedih dan takut"
+        "Cemas dan sedih",
+        "Marah dan kecewa"
       ],
       "optionsEn": [
-        "Nervous and upset",
+        "Sad and scared",
         "Happy and relieved",
-        "Angry and disappointed",
-        "Sad and scared"
+        "Nervous and upset",
+        "Angry and disappointed"
       ]
     }
   ]

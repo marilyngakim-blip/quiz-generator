@@ -39,60 +39,60 @@
       "q": "🌱 小草用什么紧紧捉牢泥土？",
       "options": [
         "根须",
+        "叶子",
         "花朵",
-        "种子",
-        "叶子"
+        "种子"
       ],
       "marks": 1,
       "py": "xiǎo cǎo yòng shén me jǐn jǐn zhuō láo ní tǔ",
       "optionsPy": [
         "gēn xū",
+        "yè zi",
         "huā duǒ",
-        "zhǒng zi",
-        "yè zi"
+        "zhǒng zi"
       ],
       "ms": "🌱 Rumput mencengkam tanah dengan apa?",
       "en": "🌱 What does the grass grip the soil with?",
       "optionsMs": [
         "akar",
+        "daun",
         "bunga",
-        "biji benih",
-        "daun"
+        "biji benih"
       ],
       "optionsEn": [
         "roots",
+        "leaves",
         "flowers",
-        "seeds",
-        "leaves"
+        "seeds"
       ]
     },
     {
       "q": "《草的告白》里，小草们为大地披上了什么？",
       "options": [
-        "金黄的衣服",
         "红色的帽子",
+        "金黄的衣服",
         "雪白的被子",
         "青绿的毯子"
       ],
       "marks": 1,
       "py": "cǎo de gào bái lǐ xiǎo cǎo men wèi dà dì pī shàng le shén me",
       "optionsPy": [
-        "jīn huáng de yī fú",
         "hóng sè de mào zi",
+        "jīn huáng de yī fú",
         "xuě bái de bèi zi",
         "qīng lǜ de tǎn zi"
       ],
       "ms": "Dalam 《草的告白》, apakah yang diselimutkan oleh rumput-rumput ke atas bumi?",
       "en": "In 《草的告白》, what do the grasses cover the earth with?",
       "optionsMs": [
-        "Baju kuning keemasan",
         "Topi merah",
+        "Baju kuning keemasan",
         "Selimut putih",
         "Permaidani hijau"
       ],
       "optionsEn": [
-        "A golden shirt",
         "A red hat",
+        "A golden shirt",
         "A white quilt",
         "A green carpet"
       ]
@@ -100,62 +100,62 @@
     {
       "q": "🌧️ 看图。《草的告白》里，小草在风雨中会怎么做？",
       "options": [
-        "抬头挺胸",
-        "低头弯腰",
         "跑去躲雨",
-        "大声哭叫"
+        "低头弯腰",
+        "大声哭叫",
+        "抬头挺胸"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-18/Q2.png",
       "py": "kàn tú cǎo de gào bái lǐ xiǎo cǎo zài fēng yǔ zhōng huì zěn me zuò",
       "optionsPy": [
-        "tái tóu tǐng xiōng",
-        "dī tóu wān yāo",
         "pǎo qù duǒ yǔ",
-        "dà shēng kū jiào"
+        "dī tóu wān yāo",
+        "dà shēng kū jiào",
+        "tái tóu tǐng xiōng"
       ],
       "ms": "🌧️ Lihat gambar. Dalam 《草的告白》, apakah yang dilakukan rumput ketika angin dan hujan?",
       "en": "🌧️ Look at the picture. In 《草的告白》, what does the grass do in the wind and rain?",
       "optionsMs": [
-        "Mendongak dan membusungkan dada",
-        "Menunduk dan membongkok",
         "Lari berteduh",
-        "Menangis dengan kuat"
+        "Menunduk dan membongkok",
+        "Menangis dengan kuat",
+        "Mendongak dan membusungkan dada"
       ],
       "optionsEn": [
-        "Lifts its head and sticks out its chest",
-        "Bows its head and bends",
         "Runs to hide from the rain",
-        "Cries loudly"
+        "Bows its head and bends",
+        "Cries loudly",
+        "Lifts its head and sticks out its chest"
       ]
     },
     {
       "q": "🏫 早操时，同学们排队整整齐齐，一点也不乱。可以用哪个词语来形容？",
       "options": [
-        "日落西山",
         "万丈阳光",
+        "日落西山",
         "飞禽走兽",
         "秩序井然"
       ],
       "marks": 1,
       "py": "zǎo cāo shí tóng xué men pái duì zhěng zhěng qí qí yì diǎn yě bú luàn kě yǐ yòng nǎ ge cí yǔ lái xíng róng",
       "optionsPy": [
-        "rì luò xī shān",
         "wàn zhàng yáng guāng",
+        "rì luò xī shān",
         "fēi qín zǒu shòu",
         "zhì xù jǐng rán"
       ],
       "ms": "🏫 Semasa senaman pagi, murid-murid beratur dengan sangat kemas dan tidak berselerak. Perkataan manakah yang sesuai?",
       "en": "🏫 During morning exercise, the pupils line up very neatly with no mess at all. Which phrase describes this?",
       "optionsMs": [
-        "Matahari terbenam di barat",
         "Cahaya matahari yang terik",
+        "Matahari terbenam di barat",
         "Burung dan binatang",
         "Teratur dan tersusun rapi"
       ],
       "optionsEn": [
-        "The sun sets in the west",
         "Bright sunshine everywhere",
+        "The sun sets in the west",
         "Birds and beasts",
         "In perfect order"
       ]
@@ -164,93 +164,93 @@
       "q": "小草在风雨中“默默忍受”。“默默”的意思是什么？",
       "options": [
         "不出声地",
-        "大声地",
         "很快地",
+        "大声地",
         "开心地"
       ],
       "marks": 1,
       "py": "xiǎo cǎo zài fēng yǔ zhōng mò mò rěn shòu mò mò de yì si shì shén me",
       "optionsPy": [
         "bù chū shēng de",
-        "dà shēng de",
         "hěn kuài de",
+        "dà shēng de",
         "kāi xīn de"
       ],
       "ms": "Rumput “默默忍受” (menahan) dalam angin dan hujan. Apakah maksud “默默”?",
       "en": "The grass “默默忍受” (endures) in the wind and rain. What does “默默” mean?",
       "optionsMs": [
         "Diam-diam tanpa bersuara",
-        "Dengan kuat",
         "Dengan cepat",
+        "Dengan kuat",
         "Dengan gembira"
       ],
       "optionsEn": [
         "Silently",
-        "Loudly",
         "Quickly",
+        "Loudly",
         "Happily"
       ]
     },
     {
       "q": "《草的告白》第二节从“我”变成“我们”，让我们感受到小草的什么？",
       "options": [
-        "害怕的感觉",
         "想离开大地",
+        "孤单的心情",
         "团结的力量",
-        "孤单的心情"
+        "害怕的感觉"
       ],
       "marks": 1,
       "py": "cǎo de gào bái dì èr jié cóng wǒ biàn chéng wǒ men ràng wǒ men gǎn shòu dào xiǎo cǎo de shén me",
       "optionsPy": [
-        "hài pà de gǎn jué",
         "xiǎng lí kāi dà dì",
+        "gū dān de xīn qíng",
         "tuán jié de lì liàng",
-        "gū dān de xīn qíng"
+        "hài pà de gǎn jué"
       ],
       "ms": "Rangkap kedua 《草的告白》 bertukar daripada “saya” kepada “kami”. Apakah yang kita rasakan tentang rumput?",
       "en": "Verse 2 of 《草的告白》 changes from “I” to “we”. What does this show us about the grass?",
       "optionsMs": [
-        "Rasa takut",
         "Mahu meninggalkan bumi",
+        "Rasa kesunyian",
         "Kekuatan bersatu padu",
-        "Rasa kesunyian"
+        "Rasa takut"
       ],
       "optionsEn": [
-        "Fear",
         "Wanting to leave the earth",
+        "Loneliness",
         "The strength of unity",
-        "Loneliness"
+        "Fear"
       ]
     },
     {
       "q": "你觉得《草的告白》里的小草有什么特点？",
       "options": [
-        "怕风又怕雨",
         "高大又美丽",
+        "自私又骄傲",
         "平凡但很坚强",
-        "自私又骄傲"
+        "怕风又怕雨"
       ],
       "marks": 1,
       "py": "nǐ jué de cǎo de gào bái lǐ de xiǎo cǎo yǒu shén me tè diǎn",
       "optionsPy": [
-        "pà fēng yòu pà yǔ",
         "gāo dà yòu měi lì",
+        "zì sī yòu jiāo ào",
         "píng fán dàn hěn jiān qiáng",
-        "zì sī yòu jiāo ào"
+        "pà fēng yòu pà yǔ"
       ],
       "ms": "Pada pendapat kamu, apakah sifat rumput dalam 《草的告白》?",
       "en": "What do you think the grass in 《草的告白》 is like?",
       "optionsMs": [
-        "Takut angin dan hujan",
         "Tinggi dan cantik",
+        "Pentingkan diri dan sombong",
         "Biasa tetapi sangat tabah",
-        "Pentingkan diri dan sombong"
+        "Takut angin dan hujan"
       ],
       "optionsEn": [
-        "Afraid of wind and rain",
         "Tall and beautiful",
+        "Selfish and proud",
         "Ordinary but very strong",
-        "Selfish and proud"
+        "Afraid of wind and rain"
       ]
     }
   ]

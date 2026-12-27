@@ -8,9 +8,9 @@
       "q": "“父母”在马来文里是什么意思？",
       "options": [
         "cahaya matahari",
-        "bunga",
+        "kawasan sekolah",
         "ibu bapa",
-        "kawasan sekolah"
+        "bunga"
       ],
       "marks": 1,
       "py": "fù mǔ zài mǎ lái wén lǐ shì shén me yì si",
@@ -38,61 +38,61 @@
     {
       "q": "✏️ 写“横”的时候，应该怎样写？",
       "options": [
-        "从上写到下",
+        "从右写到左",
         "从左写到右",
         "从下写到上",
-        "从右写到左"
+        "从上写到下"
       ],
       "marks": 1,
       "py": "xiě héng de shí hou yīng gāi zěn yàng xiě",
       "optionsPy": [
-        "cóng shàng xiě dào xià",
+        "cóng yòu xiě dào zuǒ",
         "cóng zuǒ xiě dào yòu",
         "cóng xià xiě dào shàng",
-        "cóng yòu xiě dào zuǒ"
+        "cóng shàng xiě dào xià"
       ],
       "ms": "✏️ Bagaimanakah kita menulis coretan “横”?",
       "en": "✏️ How do we write the stroke “横”?",
       "optionsMs": [
-        "dari atas ke bawah",
+        "dari kanan ke kiri",
         "dari kiri ke kanan",
         "dari bawah ke atas",
-        "dari kanan ke kiri"
+        "dari atas ke bawah"
       ],
       "optionsEn": [
-        "from top to bottom",
+        "from right to left",
         "from left to right",
         "from bottom to top",
-        "from right to left"
+        "from top to bottom"
       ]
     },
     {
       "q": "🪑 写字的时候，我们应该怎样坐？",
       "options": [
-        "靠着墙站",
         "躺在床上",
+        "靠着墙站",
         "趴在桌上",
         "背坐直"
       ],
       "marks": 1,
       "py": "xiě zì de shí hou wǒ men yīng gāi zěn yàng zuò",
       "optionsPy": [
-        "kào zhe qiáng zhàn",
         "tǎng zài chuáng shàng",
+        "kào zhe qiáng zhàn",
         "pā zài zhuō shàng",
         "bèi zuò zhí"
       ],
       "ms": "🪑 Bagaimanakah cara duduk yang betul semasa menulis?",
       "en": "🪑 How should we sit when writing?",
       "optionsMs": [
-        "berdiri bersandar di dinding",
         "berbaring di katil",
+        "berdiri bersandar di dinding",
         "meniarap di atas meja",
         "duduk tegak"
       ],
       "optionsEn": [
-        "stand against the wall",
         "lie in bed",
+        "stand against the wall",
         "lie on the desk",
         "sit up straight"
       ]
@@ -101,31 +101,31 @@
       "q": "🐦 猜字谜：“鸟儿开口叫”是哪个字？",
       "options": [
         "鸣",
-        "叫",
+        "鸭",
         "鸡",
-        "鸭"
+        "叫"
       ],
       "marks": 1,
       "py": "cāi zì mí niǎo ér kāi kǒu jiào shì nǎ ge zì",
       "optionsPy": [
         "míng",
-        "jiào",
+        "yā",
         "jī",
-        "yā"
+        "jiào"
       ],
       "ms": "🐦 Teka aksara: \"Burung membuka mulut dan berbunyi\" ialah aksara yang mana?",
       "en": "🐦 Character riddle: \"A bird opens its mouth to call\" – which character is it?",
       "optionsMs": [
         "鸣 (kicau/berbunyi)",
-        "叫 (memanggil)",
+        "鸭 (itik)",
         "鸡 (ayam)",
-        "鸭 (itik)"
+        "叫 (memanggil)"
       ],
       "optionsEn": [
         "鸣 (to chirp/call)",
-        "叫 (to shout)",
+        "鸭 (duck)",
         "鸡 (chicken)",
-        "鸭 (duck)"
+        "叫 (to shout)"
       ]
     },
     {
@@ -162,9 +162,9 @@
     {
       "q": "🎨 猜字谜：“丰富的颜色”是哪个字？",
       "options": [
-        "丽",
-        "彩",
         "绝",
+        "彩",
+        "丽",
         "艳"
       ],
       "marks": 1,
@@ -191,65 +191,65 @@
       ]
     },
     {
-      "q": "🌙 猜字谜：“金色的月亮”是哪个字？",
+      "q": "哪一句话把一样东西比作另一样东西？",
       "options": [
-        "朗",
-        "明",
-        "钥",
-        "铜"
+        "我们走在上学的路上。",
+        "路旁有动听的鸟鸣。",
+        "太阳像巨大的橙子。",
+        "老师尽心教导我们。"
       ],
       "marks": 1,
-      "py": "cāi zì mí jīn sè de yuè liàng shì nǎ ge zì",
+      "py": "nǎ yí jù huà bǎ yí yàng dōng xī bǐ zuò lìng yí yàng dōng xī",
       "optionsPy": [
-        "",
-        "",
-        "",
-        ""
+        "wǒ men zǒu zài shàng xué de lù shàng",
+        "lù páng yǒu dòng tīng de niǎo míng",
+        "tài yáng xiàng jù dà de chéng zi",
+        "lǎo shī jìn xīn jiào dǎo wǒ men"
       ],
-      "ms": "🌙 Teka-teki huruf: “金色的月亮” (bulan emas) ialah huruf apa?",
-      "en": "🌙 Riddle: which character is “金色的月亮” (golden moon)?",
+      "ms": "Ayat manakah membandingkan satu benda dengan benda lain?",
+      "en": "Which sentence compares one thing to another?",
       "optionsMs": [
-        "",
-        "",
-        "",
-        ""
+        "Kami berjalan ke sekolah.",
+        "Ada kicauan burung yang merdu di tepi jalan.",
+        "Matahari seperti buah oren yang besar.",
+        "Guru mengajar kami dengan sepenuh hati."
       ],
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "We are walking to school.",
+        "There is sweet birdsong by the road.",
+        "The sun is like a huge orange.",
+        "Our teacher teaches us with all her heart."
       ]
     },
     {
-      "q": "“土”字有几笔横？",
+      "q": "莎莉写字时弯着背，头低得快碰到桌子。你会怎样提醒她？",
       "options": [
-        "两笔",
-        "四笔",
-        "三笔",
-        "一笔"
+        "坐直，头抬高一点。",
+        "把字写得大一点。",
+        "快点把字写完。",
+        "换一支新的铅笔。"
       ],
       "marks": 1,
-      "py": "tǔ zì yǒu jǐ bǐ héng",
+      "py": "shā lì xiě zì shí wān zhe bèi tóu dī dé kuài pèng dào zhuō zi nǐ huì zěn yàng tí xǐng tā",
       "optionsPy": [
-        "liǎng bǐ",
-        "sì bǐ",
-        "sān bǐ",
-        "yì bǐ"
+        "zuò zhí tóu tái gāo yì diǎn",
+        "bǎ zì xiě dé dà yì diǎn",
+        "kuài diǎn bǎ zì xiě wán",
+        "huàn yì zhī xīn de qiān bǐ"
       ],
-      "ms": "Huruf “土” ada berapa coretan 横 (mendatar)?",
-      "en": "How many horizontal strokes does “土” have?",
+      "ms": "Shally membongkok semasa menulis dan kepalanya hampir menyentuh meja. Apakah nasihat kamu?",
+      "en": "Sally bends her back when she writes and her head almost touches the desk. What would you tell her?",
       "optionsMs": [
-        "dua",
-        "empat",
-        "tiga",
-        "satu"
+        "Duduk tegak dan angkat kepala sedikit.",
+        "Tulis huruf lebih besar.",
+        "Cepat siapkan tulisan.",
+        "Tukar pensel baharu."
       ],
       "optionsEn": [
-        "two",
-        "four",
-        "three",
-        "one"
+        "Sit up straight and raise your head a little.",
+        "Write bigger characters.",
+        "Finish writing quickly.",
+        "Change to a new pencil."
       ]
     }
   ]

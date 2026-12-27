@@ -7,10 +7,10 @@
     {
       "q": "“系鞋带”的“系”应该读作什么？",
       "options": [
+        "xì",
         "jī",
-        "xī",
         "jì",
-        "xì"
+        "xī"
       ],
       "marks": 1,
       "py": "？ xié dài de ？ yīng gāi dú zuò shén me",
@@ -38,9 +38,9 @@
     {
       "q": "“关系”的“系”应该读作什么？",
       "options": [
-        "qì",
-        "xì",
         "xī",
+        "xì",
+        "qì",
         "jì"
       ],
       "marks": 1,
@@ -70,9 +70,9 @@
       "q": "“抹布”的“抹”应该读作什么？",
       "options": [
         "mā",
-        "mò",
+        "mǒ",
         "má",
-        "mǒ"
+        "mò"
       ],
       "marks": 1,
       "py": "？ bù de ？ yīng gāi dú zuò shén me",
@@ -132,8 +132,8 @@
       "q": "🌺 看图，图中的花朵和衣服，可以用哪个词语形容？",
       "options": [
         "鲜艳",
-        "疑问",
         "动听",
+        "疑问",
         "尽心"
       ],
       "marks": 1,
@@ -141,55 +141,55 @@
       "py": "kàn tú tú zhōng de huā duǒ hé yī fú kě yǐ yòng nǎ ge cí yǔ xíng róng",
       "optionsPy": [
         "xiān yàn",
-        "yí wèn",
         "dòng tīng",
+        "yí wèn",
         "jìn xīn"
       ],
       "ms": "🌺 Lihat gambar. Perkataan manakah sesuai untuk menerangkan bunga dan baju dalam gambar?",
       "en": "🌺 Look at the picture. Which word describes the flowers and the dress?",
       "optionsMs": [
         "Berwarna terang dan cantik",
-        "Persoalan",
         "Merdu",
+        "Persoalan",
         "Bersungguh-sungguh"
       ],
       "optionsEn": [
         "Bright and colourful",
-        "Question/doubt",
         "Pleasant to hear",
+        "Question/doubt",
         "Wholehearted"
       ]
     },
     {
       "q": "🐦 看图，小鸟在树上唱歌，美美说：“鸟鸣真____！”",
       "options": [
-        "鲜艳",
+        "尽心",
         "动听",
-        "光明",
-        "尽心"
+        "鲜艳",
+        "光明"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-01/Q9.png",
       "py": "kàn tú xiǎo niǎo zài shù shàng chàng gē měi měi shuō niǎo míng zhēn",
       "optionsPy": [
-        "xiān yàn",
+        "jìn xīn",
         "dòng tīng",
-        "guāng míng",
-        "jìn xīn"
+        "xiān yàn",
+        "guāng míng"
       ],
       "ms": "🐦 Lihat gambar. Burung sedang menyanyi di atas dahan. Meimei berkata: \"Kicauan burung sungguh ____!\"",
       "en": "🐦 Look at the picture. The birds are singing on a branch. Meimei says: \"The birdsong is so ____!\"",
       "optionsMs": [
-        "Berwarna terang",
+        "Bersungguh-sungguh",
         "Merdu",
-        "Cerah/terang",
-        "Bersungguh-sungguh"
+        "Berwarna terang",
+        "Cerah/terang"
       ],
       "optionsEn": [
-        "Brightly coloured",
+        "Wholehearted",
         "Pleasant to hear",
-        "Bright (future)",
-        "Wholehearted"
+        "Brightly coloured",
+        "Bright (future)"
       ]
     },
     {
@@ -227,31 +227,31 @@
       "q": "用“克服”组成短语，哪一个正确？",
       "options": [
         "克服花朵",
-        "克服校园",
+        "克服鸟鸣",
         "克服难题",
-        "克服鸟鸣"
+        "克服校园"
       ],
       "marks": 1,
       "py": "yòng kè fú zǔ chéng duǎn yǔ nǎ yí gè zhèng què",
       "optionsPy": [
         "kè fú huā duǒ",
-        "kè fú xiào yuán",
+        "kè fú niǎo míng",
         "kè fú nán tí",
-        "kè fú niǎo míng"
+        "kè fú xiào yuán"
       ],
       "ms": "Bentuk frasa dengan \"克服\" (mengatasi). Yang manakah betul?",
       "en": "Make a phrase with \"克服\" (overcome). Which one is correct?",
       "optionsMs": [
         "Mengatasi bunga",
-        "Mengatasi kawasan sekolah",
+        "Mengatasi kicauan burung",
         "Mengatasi soalan sukar",
-        "Mengatasi kicauan burung"
+        "Mengatasi kawasan sekolah"
       ],
       "optionsEn": [
         "Overcome flowers",
-        "Overcome the school grounds",
+        "Overcome birdsong",
         "Overcome a difficult problem",
-        "Overcome birdsong"
+        "Overcome the school grounds"
       ]
     }
   ]

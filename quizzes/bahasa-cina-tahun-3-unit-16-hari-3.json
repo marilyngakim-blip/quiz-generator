@@ -7,32 +7,32 @@
     {
       "q": "🪁 古诗《村居》中，儿童放学回来做什么？",
       "options": [
-        "去游泳",
-        "放风筝",
         "去钓鱼",
-        "写作业"
+        "放风筝",
+        "写作业",
+        "去游泳"
       ],
       "marks": 1,
       "py": "gǔ shī cūn jū zhōng ér tóng fàng xué huí lái zuò shén me",
       "optionsPy": [
-        "qù yóu yǒng",
-        "fàng fēng zhēng",
         "qù diào yú",
-        "xiě zuò yè"
+        "fàng fēng zhēng",
+        "xiě zuò yè",
+        "qù yóu yǒng"
       ],
       "ms": "🪁 Dalam puisi 《村居》, apakah yang dilakukan oleh kanak-kanak selepas pulang dari sekolah?",
       "en": "🪁 In the poem 《村居》, what did the children do after coming home from school?",
       "optionsMs": [
-        "Pergi berenang",
-        "Bermain layang-layang",
         "Pergi memancing",
-        "Buat kerja rumah"
+        "Bermain layang-layang",
+        "Buat kerja rumah",
+        "Pergi berenang"
       ],
       "optionsEn": [
-        "Go swimming",
-        "Fly kites",
         "Go fishing",
-        "Do homework"
+        "Fly kites",
+        "Do homework",
+        "Go swimming"
       ]
     },
     {
@@ -67,74 +67,43 @@
       ]
     },
     {
-      "q": "👀 写景物时，先写什么？",
-      "options": [
-        "颜色和形状",
-        "今天的功课",
-        "东西的价钱",
-        "自己的名字"
-      ],
-      "marks": 1,
-      "py": "xiě jǐng wù shí xiān xiě shén me",
-      "optionsPy": [
-        "yán sè hé xíng zhuàng",
-        "jīn tiān de gōng kè",
-        "dōng xi de jià qián",
-        "zì jǐ de míng zi"
-      ],
-      "ms": "👀 Semasa menulis pemandangan, apakah yang ditulis dahulu?",
-      "en": "👀 When describing scenery, what do we write first?",
-      "optionsMs": [
-        "warna dan bentuk",
-        "kerja rumah hari ini",
-        "harga barang",
-        "nama sendiri"
-      ],
-      "optionsEn": [
-        "colour and shape",
-        "today’s homework",
-        "the price",
-        "your own name"
-      ]
-    },
-    {
       "q": "🌱 “草长莺飞二月天”的下一句是什么？",
       "options": [
-        "儿童散学归来早",
-        "忙趁东风放纸鸢",
         "拂堤杨柳醉春烟",
-        "只在此山中"
+        "只在此山中",
+        "忙趁东风放纸鸢",
+        "儿童散学归来早"
       ],
       "marks": 1,
       "py": "cǎo zhǎng yīng fēi èr yuè tiān de xià yí jù shì shén me",
       "optionsPy": [
-        "ér tóng sàn xué guī lái zǎo",
-        "máng chèn dōng fēng fàng zhǐ yuān",
         "fú dī yáng liǔ zuì chūn yān",
-        "zhǐ zài cǐ shān zhōng"
+        "zhǐ zài cǐ shān zhōng",
+        "máng chèn dōng fēng fàng zhǐ yuān",
+        "ér tóng sàn xué guī lái zǎo"
       ],
       "ms": "🌱 Apakah baris selepas “草长莺飞二月天”?",
       "en": "🌱 Which line follows “草长莺飞二月天”?",
       "optionsMs": [
-        "kanak-kanak pulang awal dari sekolah",
-        "cepat-cepat bermain layang-layang",
         "dahan willow menyapu tebing dalam kabus musim bunga",
-        "dia ada di gunung ini juga"
+        "dia ada di gunung ini juga",
+        "cepat-cepat bermain layang-layang",
+        "kanak-kanak pulang awal dari sekolah"
       ],
       "optionsEn": [
-        "children come home early from school",
-        "they hurry to fly kites in the east wind",
         "willows brush the bank in the spring mist",
-        "he is just in this mountain"
+        "he is just in this mountain",
+        "they hurry to fly kites in the east wind",
+        "children come home early from school"
       ]
     },
     {
       "q": "“忙趁东风放纸____”，空格应该填哪个字？",
       "options": [
-        "鸟",
-        "鸡",
         "鸭",
-        "鸢"
+        "鸡",
+        "鸢",
+        "鸟"
       ],
       "marks": 1,
       "py": "máng chèn dōng fēng fàng zhǐ kòng gé yīng gāi tián nǎ ge zì",
@@ -160,96 +129,127 @@
       ]
     },
     {
+      "q": "👀 写景物时，先写什么？",
+      "options": [
+        "东西的价钱",
+        "今天的功课",
+        "自己的名字",
+        "颜色和形状"
+      ],
+      "marks": 1,
+      "py": "xiě jǐng wù shí xiān xiě shén me",
+      "optionsPy": [
+        "dōng xi de jià qián",
+        "jīn tiān de gōng kè",
+        "zì jǐ de míng zi",
+        "yán sè hé xíng zhuàng"
+      ],
+      "ms": "👀 Semasa menulis pemandangan, apakah yang ditulis dahulu?",
+      "en": "👀 When describing scenery, what do we write first?",
+      "optionsMs": [
+        "harga barang",
+        "kerja rumah hari ini",
+        "nama sendiri",
+        "warna dan bentuk"
+      ],
+      "optionsEn": [
+        "the price",
+        "today’s homework",
+        "your own name",
+        "colour and shape"
+      ]
+    },
+    {
+      "q": "👂 “隆隆的雷声”是用什么感觉到的？",
+      "options": [
+        "耳朵",
+        "舌头",
+        "眼睛",
+        "鼻子"
+      ],
+      "marks": 1,
+      "py": "lóng lóng de léi shēng shì yòng shén me gǎn jué dào de",
+      "optionsPy": [
+        "ěr duo",
+        "shé tou",
+        "yǎn jing",
+        "bí zi"
+      ],
+      "ms": "👂 “隆隆的雷声” (bunyi guruh) dirasai dengan apa?",
+      "en": "👂 Which sense do we use for “隆隆的雷声” (rumbling thunder)?",
+      "optionsMs": [
+        "telinga",
+        "lidah",
+        "mata",
+        "hidung"
+      ],
+      "optionsEn": [
+        "ears",
+        "tongue",
+        "eyes",
+        "nose"
+      ]
+    },
+    {
       "q": "🌳 “高大的树木，好像____在看守着稻田。”哪个最合适？",
       "options": [
-        "士兵",
         "石头",
+        "士兵",
         "白云",
         "小鸟"
       ],
       "marks": 1,
       "py": "gāo dà de shù mù hǎo xiàng zài kān shǒu zhe dào tián nǎ ge zuì hé shì",
       "optionsPy": [
-        "shì bīng",
         "shí tou",
+        "shì bīng",
         "bái yún",
         "xiǎo niǎo"
       ],
       "ms": "🌳 “Pokok yang tinggi seperti ____ yang mengawal sawah.” Manakah paling sesuai?",
       "en": "🌳 “The tall trees are like ____ guarding the fields.” Which fits best?",
       "optionsMs": [
-        "askar",
         "batu",
+        "askar",
         "awan putih",
         "burung"
       ],
       "optionsEn": [
-        "soldiers",
         "stones",
+        "soldiers",
         "white clouds",
         "birds"
-      ]
-    },
-    {
-      "q": "👂 “隆隆的雷声”是用什么感觉到的？",
-      "options": [
-        "鼻子",
-        "耳朵",
-        "舌头",
-        "眼睛"
-      ],
-      "marks": 1,
-      "py": "lóng lóng de léi shēng shì yòng shén me gǎn jué dào de",
-      "optionsPy": [
-        "bí zi",
-        "ěr duo",
-        "shé tou",
-        "yǎn jing"
-      ],
-      "ms": "👂 “隆隆的雷声” (bunyi guruh) dirasai dengan apa?",
-      "en": "👂 Which sense do we use for “隆隆的雷声” (rumbling thunder)?",
-      "optionsMs": [
-        "hidung",
-        "telinga",
-        "lidah",
-        "mata"
-      ],
-      "optionsEn": [
-        "nose",
-        "ears",
-        "tongue",
-        "eyes"
       ]
     },
     {
       "q": "❤️ 哪一句写出了对景物的感受？",
       "options": [
         "我真喜欢这片美丽的稻田！",
-        "稻田里有三个农民。",
         "稻田在学校的旁边。",
-        "稻田里有绿色的禾苗。"
+        "稻田里有绿色的禾苗。",
+        "稻田里有三个农民。"
       ],
       "marks": 1,
       "py": "nǎ yí jù xiě chū le duì jǐng wù de gǎn shòu",
       "optionsPy": [
         "wǒ zhēn xǐ huan zhè piàn měi lì de dào tián",
-        "dào tián lǐ yǒu sān gè nóng mín",
         "dào tián zài xué xiào de páng biān",
-        "dào tián lǐ yǒu lǜ sè de hé miáo"
+        "dào tián lǐ yǒu lǜ sè de hé miáo",
+        "dào tián lǐ yǒu sān gè nóng mín"
       ],
       "ms": "❤️ Ayat manakah menyatakan perasaan terhadap pemandangan?",
       "en": "❤️ Which sentence shows a feeling about the scenery?",
       "optionsMs": [
         "Saya sungguh suka sawah yang indah ini!",
-        "Di sawah ada tiga orang petani.",
         "Sawah itu di sebelah sekolah.",
-        "Di sawah ada anak padi yang hijau."
+        "Di sawah ada anak padi yang hijau.",
+        "Di sawah ada tiga orang petani."
       ],
       "optionsEn": [
         "I really love these beautiful fields!",
-        "There are three farmers.",
         "The fields are beside the school.",
-        "There are green seedlings."
+        "There are green seedlings.",
+        "There are three farmers."
       ]
     }
   ]

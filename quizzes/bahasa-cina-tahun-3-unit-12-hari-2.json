@@ -7,10 +7,10 @@
     {
       "q": "“轻便”的“便”应该读作什么？",
       "options": [
-        "pián",
+        "bián",
         "biàn",
-        "piàn",
-        "bián"
+        "pián",
+        "piàn"
       ],
       "marks": 1,
       "py": "qīng ？ de ？ yīng gāi dú zuò shén me",
@@ -39,8 +39,8 @@
       "q": "“便宜”的“便”应该读作什么？",
       "options": [
         "pián",
-        "biàn",
         "piān",
+        "biàn",
         "bián"
       ],
       "marks": 1,
@@ -100,8 +100,8 @@
     {
       "q": "“反省”的“省”应该读作什么？",
       "options": [
-        "xíng",
         "shěng",
+        "xíng",
         "shèng",
         "xǐng"
       ],
@@ -160,96 +160,96 @@
       ]
     },
     {
-      "q": "🍪 选出适当的词语：义卖会上，莎莉的饼干一下子就卖完了，真是______！",
-      "options": [
-        "供不应求",
-        "有始无终",
-        "闭门谢客",
-        "不断试验"
-      ],
-      "marks": 1,
-      "py": "xuǎn chū shì dàng de cí yǔ yì mài huì shàng shā lì de bǐng gān yí xià zi jiù mài wán le zhēn shì",
-      "optionsPy": [
-        "gōng bú yìng qiú",
-        "yǒu shǐ wú zhōng",
-        "bì mén xiè kè",
-        "bú duàn shì yàn"
-      ],
-      "ms": "🍪 Pilih perkataan yang sesuai: Di jualan amal, biskut Sally habis dijual dengan cepat, memang ______!",
-      "en": "🍪 Choose the suitable phrase: At the charity sale, Sally's biscuits sold out at once – truly ______!",
-      "optionsMs": [
-        "Permintaan melebihi bekalan",
-        "Ada awal tiada akhir",
-        "Menutup pintu, tidak terima tetamu",
-        "Terus menguji"
-      ],
-      "optionsEn": [
-        "Demand exceeds supply",
-        "Start but never finish",
-        "Shut the door to visitors",
-        "Keep experimenting"
-      ]
-    },
-    {
       "q": "✍️ “木”多一笔就变成“术”。下面哪个词语用了“术”字？",
       "options": [
-        "树木",
-        "积木",
+        "技术",
         "木头",
-        "技术"
+        "树木",
+        "积木"
       ],
       "marks": 1,
       "py": "mù duō yì bǐ jiù biàn chéng shù xià miàn nǎ ge cí yǔ yòng le shù zì",
       "optionsPy": [
-        "shù mù",
-        "jī mù",
+        "jì shù",
         "mù tou",
-        "jì shù"
+        "shù mù",
+        "jī mù"
       ],
       "ms": "✍️ '木' (kayu) tambah satu strok menjadi '术'. Perkataan manakah yang menggunakan '术'?",
       "en": "✍️ '木' (wood) plus one stroke becomes '术'. Which word uses '术'?",
       "optionsMs": [
-        "树木 (pokok)",
-        "积木 (blok mainan)",
+        "技术 (teknik)",
         "木头 (kayu)",
-        "技术 (teknik)"
+        "树木 (pokok)",
+        "积木 (blok mainan)"
       ],
       "optionsEn": [
-        "树木 (trees)",
-        "积木 (toy blocks)",
+        "技术 (technique)",
         "木头 (wood)",
-        "技术 (technique)"
+        "树木 (trees)",
+        "积木 (toy blocks)"
+      ]
+    },
+    {
+      "q": "🍪 选出适当的词语：义卖会上，莎莉的饼干一下子就卖完了，真是______！",
+      "options": [
+        "不断试验",
+        "有始无终",
+        "闭门谢客",
+        "供不应求"
+      ],
+      "marks": 1,
+      "py": "xuǎn chū shì dàng de cí yǔ yì mài huì shàng shā lì de bǐng gān yí xià zi jiù mài wán le zhēn shì",
+      "optionsPy": [
+        "bú duàn shì yàn",
+        "yǒu shǐ wú zhōng",
+        "bì mén xiè kè",
+        "gōng bú yìng qiú"
+      ],
+      "ms": "🍪 Pilih perkataan yang sesuai: Di jualan amal, biskut Sally habis dijual dengan cepat, memang ______!",
+      "en": "🍪 Choose the suitable phrase: At the charity sale, Sally's biscuits sold out at once – truly ______!",
+      "optionsMs": [
+        "Terus menguji",
+        "Ada awal tiada akhir",
+        "Menutup pintu, tidak terima tetamu",
+        "Permintaan melebihi bekalan"
+      ],
+      "optionsEn": [
+        "Keep experimenting",
+        "Start but never finish",
+        "Shut the door to visitors",
+        "Demand exceeds supply"
       ]
     },
     {
       "q": "为什么蔡伦造的纸大受欢迎？",
       "options": [
-        "是皇帝送的",
+        "闻起来很香",
         "轻便又便宜",
-        "颜色很漂亮",
-        "闻起来很香"
+        "是皇帝送的",
+        "颜色很漂亮"
       ],
       "marks": 1,
       "py": "wèi shén me cài lún zào de zhǐ dà shòu huān yíng",
       "optionsPy": [
-        "shì huáng dì sòng de",
+        "wén qǐ lái hěn xiāng",
         "qīng biàn yòu pián yi",
-        "yán sè hěn piào liàng",
-        "wén qǐ lái hěn xiāng"
+        "shì huáng dì sòng de",
+        "yán sè hěn piào liàng"
       ],
       "ms": "Mengapakah kertas Cai Lun sangat popular?",
       "en": "Why was Cai Lun's paper so popular?",
       "optionsMs": [
-        "Hadiah daripada maharaja",
+        "Baunya wangi",
         "Ringan dan murah",
-        "Warnanya cantik",
-        "Baunya wangi"
+        "Hadiah daripada maharaja",
+        "Warnanya cantik"
       ],
       "optionsEn": [
-        "A gift from the emperor",
+        "Smells good",
         "Light and cheap",
-        "Nice colour",
-        "Smells good"
+        "A gift from the emperor",
+        "Nice colour"
       ]
     }
   ]

@@ -40,16 +40,16 @@
       "options": [
         "五颜六色",
         "一眨眼",
-        "暖和",
-        "深厚"
+        "深厚",
+        "暖和"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "wǔ yán liù sè",
         "yì zhǎ yǎn",
-        "nuǎn huo",
-        "shēn hòu"
+        "shēn hòu",
+        "nuǎn huo"
       ],
       "ms": "Perkataan manakah bermaksud “sekelip mata”?",
       "en": "Which word means “in the blink of an eye”?",
@@ -69,9 +69,9 @@
     {
       "q": "“深厚”在马来文里是什么意思？",
       "options": [
-        "letih",
-        "berasa tenang",
         "masing-masing",
+        "berasa tenang",
+        "letih",
         "mendalam"
       ],
       "marks": 1,
@@ -100,63 +100,63 @@
     {
       "q": "😴 词语“疲倦”是什么意思？",
       "options": [
+        "很饿想吃饭",
         "很冷想穿衣",
-        "很开心想笑",
         "很累想休息",
-        "很饿想吃饭"
+        "很开心想笑"
       ],
       "marks": 1,
       "py": "cí yǔ pí juàn shì shén me yì si",
       "optionsPy": [
+        "hěn è xiǎng chī fàn",
         "hěn lěng xiǎng chuān yī",
-        "hěn kāi xīn xiǎng xiào",
         "hěn lèi xiǎng xiū xī",
-        "hěn è xiǎng chī fàn"
+        "hěn kāi xīn xiǎng xiào"
       ],
       "ms": "😴 Apakah maksud perkataan \"疲倦\"?",
       "en": "😴 What does the word \"疲倦\" mean?",
       "optionsMs": [
+        "Sangat lapar dan mahu makan",
         "Sangat sejuk dan mahu pakai baju",
-        "Sangat gembira dan mahu ketawa",
         "Sangat letih dan mahu berehat",
-        "Sangat lapar dan mahu makan"
+        "Sangat gembira dan mahu ketawa"
       ],
       "optionsEn": [
+        "Very hungry and wanting to eat",
         "Very cold and wanting clothes",
-        "Very happy and wanting to laugh",
         "Very tired and wanting to rest",
-        "Very hungry and wanting to eat"
+        "Very happy and wanting to laugh"
       ]
     },
     {
       "q": "☔ 不管是下雨____出太阳，阿里都准时上学。",
       "options": [
         "还是",
+        "而且",
         "还有",
-        "所以",
-        "而且"
+        "所以"
       ],
       "marks": 1,
       "py": "bù guǎn shì xià yǔ chū tài yáng ā lǐ dōu zhǔn shí shàng xué",
       "optionsPy": [
         "hái shì",
+        "ér qiě",
         "hái yǒu",
-        "suǒ yǐ",
-        "ér qiě"
+        "suǒ yǐ"
       ],
       "ms": "☔ Tidak kira hujan ____ panas, Ali tetap pergi ke sekolah tepat pada masanya.",
       "en": "☔ Whether it rains ____ the sun shines, Ali always goes to school on time.",
       "optionsMs": [
         "Atau",
+        "Lagipun",
         "Juga ada",
-        "Oleh itu",
-        "Lagipun"
+        "Oleh itu"
       ],
       "optionsEn": [
         "Or",
+        "Moreover",
         "Also have",
-        "So",
-        "Moreover"
+        "So"
       ]
     },
     {
@@ -193,8 +193,8 @@
     {
       "q": "🍎 看图，除了苹果，篮子里____香蕉。",
       "options": [
-        "还是",
         "因为",
+        "还是",
         "还有",
         "但是"
       ],
@@ -202,22 +202,22 @@
       "image": "img/bahasa-cina-tahun-3-unit-04/Q11.png",
       "py": "kàn tú chú le píng guǒ lán zi lǐ xiāng jiāo",
       "optionsPy": [
-        "hái shì",
         "yīn wèi",
+        "hái shì",
         "hái yǒu",
         "dàn shì"
       ],
       "ms": "🍎 Lihat gambar. Selain epal, di dalam bakul ____ pisang.",
       "en": "🍎 Look at the picture. Besides apples, the basket ____ bananas.",
       "optionsMs": [
-        "Atau",
         "Kerana",
+        "Atau",
         "Juga ada",
         "Tetapi"
       ],
       "optionsEn": [
-        "Or",
         "Because",
+        "Or",
         "Also has",
         "But"
       ]

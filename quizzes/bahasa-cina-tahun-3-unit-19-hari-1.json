@@ -38,30 +38,30 @@
     {
       "q": "🦒 《建筑界的长颈鹿》把高楼大厦比作什么动物？",
       "options": [
-        "老虎",
         "斑马",
+        "老虎",
         "大象",
         "长颈鹿"
       ],
       "marks": 1,
       "py": "jiàn zhù jiè de cháng jǐng lù bǎ gāo lóu dà shà bǐ zuò shén me dòng wù",
       "optionsPy": [
-        "lǎo hǔ",
         "bān mǎ",
+        "lǎo hǔ",
         "dà xiàng",
         "cháng jǐng lù"
       ],
       "ms": "🦒 Dalam 《建筑界的长颈鹿》(Zirafah Dunia Seni Bina), bangunan tinggi diumpamakan sebagai haiwan apa?",
       "en": "🦒 In 《建筑界的长颈鹿》(Giraffes of the Building World), tall buildings are compared to which animal?",
       "optionsMs": [
-        "Harimau",
         "Kuda belang",
+        "Harimau",
         "Gajah",
         "Zirafah"
       ],
       "optionsEn": [
-        "Tiger",
         "Zebra",
+        "Tiger",
         "Elephant",
         "Giraffe"
       ]
@@ -69,32 +69,32 @@
     {
       "q": "🏆 《建筑界的长颈鹿》里，2017年世界最高楼是哪一座？",
       "options": [
+        "安顺斜塔",
         "台北101大楼",
-        "双塔楼",
         "哈利法塔",
-        "安顺斜塔"
+        "双塔楼"
       ],
       "marks": 1,
       "py": "jiàn zhù jiè de cháng jǐng lù lǐ nián shì jiè zuì gāo lóu shì nǎ yí zuò",
       "optionsPy": [
+        "ān shùn xié tǎ",
         "tái běi dà lóu",
-        "shuāng tǎ lóu",
         "hā lì fǎ tǎ",
-        "ān shùn xié tǎ"
+        "shuāng tǎ lóu"
       ],
       "ms": "🏆 Dalam 《建筑界的长颈鹿》, bangunan manakah yang paling tinggi di dunia pada tahun 2017?",
       "en": "🏆 In 《建筑界的长颈鹿》, which was the tallest building in the world in 2017?",
       "optionsMs": [
+        "Menara Condong Teluk Intan",
         "Bangunan Taipei 101",
-        "Menara Berkembar Petronas",
         "Burj Khalifa (哈利法塔)",
-        "Menara Condong Teluk Intan"
+        "Menara Berkembar Petronas"
       ],
       "optionsEn": [
+        "Leaning Tower of Teluk Intan",
         "Taipei 101",
-        "Petronas Twin Towers",
         "Burj Khalifa (哈利法塔)",
-        "Leaning Tower of Teluk Intan"
+        "Petronas Twin Towers"
       ]
     },
     {
@@ -102,62 +102,93 @@
       "options": [
         "迪拜",
         "安顺",
-        "吉隆坡",
-        "台北"
+        "台北",
+        "吉隆坡"
       ],
       "marks": 1,
       "py": "hā lì fǎ tǎ wèi yú nǎ yí gè chéng shì",
       "optionsPy": [
         "dí bài",
         "ān shùn",
-        "jí lóng pō",
-        "tái běi"
+        "tái běi",
+        "jí lóng pō"
       ],
       "ms": "Burj Khalifa (哈利法塔) terletak di bandar manakah?",
       "en": "In which city is the Burj Khalifa (哈利法塔)?",
       "optionsMs": [
         "Dubai",
         "Teluk Intan",
-        "Kuala Lumpur",
-        "Taipei"
+        "Taipei",
+        "Kuala Lumpur"
       ],
       "optionsEn": [
         "Dubai",
         "Teluk Intan",
-        "Kuala Lumpur",
-        "Taipei"
+        "Taipei",
+        "Kuala Lumpur"
       ]
     },
     {
       "q": "🌈 看图。这座有空中天桥的双塔楼在哪里？",
       "options": [
+        "台北",
         "槟城",
         "迪拜",
-        "台北",
         "吉隆坡"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-19/Q4.png",
       "py": "kàn tú zhè zuò yǒu kòng zhōng tiān qiáo de shuāng tǎ lóu zài nǎ lǐ",
       "optionsPy": [
+        "tái běi",
         "bīn chéng",
         "dí bài",
-        "tái běi",
         "jí lóng pō"
       ],
       "ms": "🌈 Lihat gambar. Di manakah menara berkembar yang mempunyai jambatan udara ini?",
       "en": "🌈 Look at the picture. Where are these twin towers with a sky bridge?",
       "optionsMs": [
+        "Taipei",
         "Pulau Pinang",
         "Dubai",
-        "Taipei",
         "Kuala Lumpur"
       ],
       "optionsEn": [
+        "Taipei",
         "Penang",
         "Dubai",
-        "Taipei",
         "Kuala Lumpur"
+      ]
+    },
+    {
+      "q": "🤔 作者为什么把高楼大厦比作“长颈鹿”？",
+      "options": [
+        "因为它们吃树叶",
+        "因为它们很高",
+        "因为它们有斑点",
+        "因为它们会走路"
+      ],
+      "marks": 1,
+      "py": "zuò zhě wèi shén me bǎ gāo lóu dà shà bǐ zuò cháng jǐng lù",
+      "optionsPy": [
+        "yīn wèi tā men chī shù yè",
+        "yīn wèi tā men hěn gāo",
+        "yīn wèi tā men yǒu bān diǎn",
+        "yīn wèi tā men huì zǒu lù"
+      ],
+      "ms": "🤔 Mengapakah penulis mengumpamakan bangunan tinggi sebagai “zirafah”?",
+      "en": "🤔 Why does the writer compare tall buildings to “giraffes”?",
+      "optionsMs": [
+        "Kerana ia makan daun",
+        "Kerana ia sangat tinggi",
+        "Kerana ia bertompok-tompok",
+        "Kerana ia boleh berjalan"
+      ],
+      "optionsEn": [
+        "Because they eat leaves",
+        "Because they are very tall",
+        "Because they have spots",
+        "Because they can walk"
       ]
     },
     {
@@ -165,61 +196,30 @@
       "options": [
         "高828米",
         "相当于17个足球场",
-        "有世界最高的泳池",
-        "设有住房和旅店"
+        "设有住房和旅店",
+        "有世界最高的泳池"
       ],
       "marks": 1,
       "py": "kè wén zhōng nǎ yí jù shēng dòng de xiě chū hā lì fǎ tǎ de miàn jī hěn dà",
       "optionsPy": [
         "gāo mǐ",
         "xiāng dāng yú gè zú qiú chǎng",
-        "yǒu shì jiè zuì gāo de yǒng chí",
-        "shè yǒu zhù fáng hé lǚ diàn"
+        "shè yǒu zhù fáng hé lǚ diàn",
+        "yǒu shì jiè zuì gāo de yǒng chí"
       ],
       "ms": "⚽ Ayat manakah dalam teks yang menggambarkan dengan jelas bahawa keluasan Burj Khalifa sangat besar?",
       "en": "⚽ Which sentence in the text vividly shows that the Burj Khalifa has a very large floor area?",
       "optionsMs": [
         "Tinggi 828 meter",
         "Sama luas dengan 17 padang bola",
-        "Ada kolam renang tertinggi di dunia",
-        "Ada rumah kediaman dan hotel"
+        "Ada rumah kediaman dan hotel",
+        "Ada kolam renang tertinggi di dunia"
       ],
       "optionsEn": [
         "828 metres tall",
         "As big as 17 football fields",
-        "Has the world's highest pool",
-        "Has homes and hotels"
-      ]
-    },
-    {
-      "q": "🤔 作者为什么把高楼大厦比作“长颈鹿”？",
-      "options": [
-        "因为它们会走路",
-        "因为它们很高",
-        "因为它们有斑点",
-        "因为它们吃树叶"
-      ],
-      "marks": 1,
-      "py": "zuò zhě wèi shén me bǎ gāo lóu dà shà bǐ zuò cháng jǐng lù",
-      "optionsPy": [
-        "yīn wèi tā men huì zǒu lù",
-        "yīn wèi tā men hěn gāo",
-        "yīn wèi tā men yǒu bān diǎn",
-        "yīn wèi tā men chī shù yè"
-      ],
-      "ms": "🤔 Mengapakah penulis mengumpamakan bangunan tinggi sebagai “zirafah”?",
-      "en": "🤔 Why does the writer compare tall buildings to “giraffes”?",
-      "optionsMs": [
-        "Kerana ia boleh berjalan",
-        "Kerana ia sangat tinggi",
-        "Kerana ia bertompok-tompok",
-        "Kerana ia makan daun"
-      ],
-      "optionsEn": [
-        "Because they can walk",
-        "Because they are very tall",
-        "Because they have spots",
-        "Because they eat leaves"
+        "Has homes and hotels",
+        "Has the world's highest pool"
       ]
     },
     {
@@ -227,30 +227,30 @@
       "options": [
         "让城市更独特美丽",
         "让城市装满电灯",
-        "让城市晚上不黑",
-        "让城市变得很热"
+        "让城市变得很热",
+        "让城市晚上不黑"
       ],
       "marks": 1,
       "py": "zuò zhě shuō jù dài biǎo xìng de jiàn zhù wù néng diǎn liàng yí zuò chéng shì zhè shì shén me yì si",
       "optionsPy": [
         "ràng chéng shì gèng dú tè měi lì",
         "ràng chéng shì zhuāng mǎn diàn dēng",
-        "ràng chéng shì wǎn shàng bù hēi",
-        "ràng chéng shì biàn de hěn rè"
+        "ràng chéng shì biàn de hěn rè",
+        "ràng chéng shì wǎn shàng bù hēi"
       ],
       "ms": "Penulis berkata bangunan mercu tanda boleh “menerangi sebuah bandar”. Apakah maksudnya?",
       "en": "The writer says a landmark building can “light up a city”. What does this mean?",
       "optionsMs": [
         "Menjadikan bandar lebih unik dan cantik",
         "Memenuhi bandar dengan lampu",
-        "Bandar tidak gelap pada waktu malam",
-        "Menjadikan bandar sangat panas"
+        "Menjadikan bandar sangat panas",
+        "Bandar tidak gelap pada waktu malam"
       ],
       "optionsEn": [
         "Makes the city more special and beautiful",
         "Fills the city with lamps",
-        "Keeps the city bright at night",
-        "Makes the city very hot"
+        "Makes the city very hot",
+        "Keeps the city bright at night"
       ]
     }
   ]

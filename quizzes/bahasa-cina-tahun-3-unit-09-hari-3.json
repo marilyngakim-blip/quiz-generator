@@ -38,30 +38,30 @@
     {
       "q": "⛰️ “横看成岭侧成峰”的下一句是什么？",
       "options": [
-        "不识庐山真面目",
         "偷采白莲回",
+        "不识庐山真面目",
         "远近高低各不同",
         "只缘身在此山中"
       ],
       "marks": 1,
       "py": "héng kàn chéng lǐng cè chéng fēng de xià yí jù shì shén me",
       "optionsPy": [
-        "bù shí lú shān zhēn miàn mù",
         "tōu cǎi bái lián huí",
+        "bù shí lú shān zhēn miàn mù",
         "yuǎn jìn gāo dī gè bù tóng",
         "zhǐ yuán shēn zài cǐ shān zhōng"
       ],
       "ms": "⛰️ Apakah baris selepas “横看成岭侧成峰”?",
       "en": "⛰️ Which line follows “横看成岭侧成峰”?",
       "optionsMs": [
-        "tidak kenal rupa sebenar Gunung Lu",
         "curi-curi memetik teratai lalu pulang",
+        "tidak kenal rupa sebenar Gunung Lu",
         "jauh dekat, tinggi rendah, semuanya berlainan",
         "kerana kita berada di dalam gunung itu"
       ],
       "optionsEn": [
-        "we don’t know Mount Lu’s true face",
         "he picks lotus in secret and returns",
+        "we don’t know Mount Lu’s true face",
         "far or near, high or low, all differ",
         "because we are inside the mountain"
       ]
@@ -69,9 +69,9 @@
     {
       "q": "“不识庐山真面____”，空格应该填哪个字？",
       "options": [
-        "母",
-        "目",
         "牧",
+        "目",
+        "母",
         "木"
       ],
       "marks": 1,
@@ -101,40 +101,102 @@
       "q": "📜 《题西林壁》的作者苏轼是哪个朝代的诗人？",
       "options": [
         "宋朝",
-        "清朝",
         "汉朝",
+        "清朝",
         "唐朝"
       ],
       "marks": 1,
       "py": "tí xī lín bì de zuò zhě sū shì shì nǎ ge cháo dài de shī rén",
       "optionsPy": [
         "sòng cháo",
-        "qīng cháo",
         "hàn cháo",
+        "qīng cháo",
         "táng cháo"
       ],
       "ms": "📜 Su Shi, penulis 《题西林壁》, ialah penyair dinasti mana?",
       "en": "📜 In which dynasty did Su Shi, who wrote 《题西林壁》, live?",
       "optionsMs": [
         "Dinasti Song",
-        "Dinasti Qing",
         "Dinasti Han",
+        "Dinasti Qing",
         "Dinasti Tang"
       ],
       "optionsEn": [
         "Song dynasty",
-        "Qing dynasty",
         "Han dynasty",
+        "Qing dynasty",
         "Tang dynasty"
+      ]
+    },
+    {
+      "q": "“亨利·黎特立（Henry Ridley）为陈齐贤提供帮助。”这句话中的括号有什么作用？",
+      "options": [
+        "标示补充说明",
+        "表示句子结束",
+        "表示提出问题",
+        "表示非常惊讶"
+      ],
+      "marks": 1,
+      "py": "hēng lì lí tè lì wèi chén qí xián tí gōng bāng zhù zhè jù huà zhōng de kuò hào yǒu shén me zuò yòng",
+      "optionsPy": [
+        "biāo shì bǔ chōng shuō míng",
+        "biǎo shì jù zi jié shù",
+        "biǎo shì tí chū wèn tí",
+        "biǎo shì fēi cháng jīng yà"
+      ],
+      "ms": "Dalam ayat '亨利·黎特立（Henry Ridley）为陈齐贤提供帮助。', apakah fungsi tanda kurung?",
+      "en": "In the sentence '亨利·黎特立（Henry Ridley）为陈齐贤提供帮助。', what is the bracket used for?",
+      "optionsMs": [
+        "Menunjukkan keterangan tambahan",
+        "Menunjukkan ayat tamat",
+        "Menunjukkan soalan",
+        "Menunjukkan rasa terkejut"
+      ],
+      "optionsEn": [
+        "To show extra explanation",
+        "To end a sentence",
+        "To show a question",
+        "To show surprise"
+      ]
+    },
+    {
+      "q": "在“亨利·黎特立”这个名字中，“·”是什么标点符号？",
+      "options": [
+        "顿号",
+        "句号",
+        "间隔号",
+        "冒号"
+      ],
+      "marks": 1,
+      "py": "zài hēng lì lí tè lì zhè ge míng zì zhōng shì shén me biāo diǎn fú hào",
+      "optionsPy": [
+        "dùn hào",
+        "jù hào",
+        "jiàn gé hào",
+        "mào hào"
+      ],
+      "ms": "Dalam nama '亨利·黎特立' (Henry Ridley), tanda '·' itu tanda baca apa?",
+      "en": "In the name '亨利·黎特立' (Henry Ridley), what punctuation mark is '·'?",
+      "optionsMs": [
+        "Tanda koma senarai (顿号)",
+        "Noktah (句号)",
+        "Tanda pemisah nama (间隔号)",
+        "Titik bertindih (冒号)"
+      ],
+      "optionsEn": [
+        "Enumeration comma",
+        "Full stop",
+        "Interpunct (name separator)",
+        "Colon"
       ]
     },
     {
       "q": "✒️ 哪一个外国人的名字，间隔号写对了？",
       "options": [
-        "托马斯·爱迪生",
+        "·托马斯爱迪生",
         "托马斯爱迪·生",
-        "托·马斯爱迪生",
-        "·托马斯爱迪生"
+        "托马斯·爱迪生",
+        "托·马斯爱迪生"
       ],
       "marks": 1,
       "py": "nǎ yí gè wài guó rén de míng zi jiàn gé hào xiě duì le",
@@ -160,96 +222,34 @@
       ]
     },
     {
-      "q": "“亨利·黎特立（Henry Ridley）为陈齐贤提供帮助。”这句话中的括号有什么作用？",
-      "options": [
-        "表示非常惊讶",
-        "表示句子结束",
-        "标示补充说明",
-        "表示提出问题"
-      ],
-      "marks": 1,
-      "py": "hēng lì lí tè lì wèi chén qí xián tí gōng bāng zhù zhè jù huà zhōng de kuò hào yǒu shén me zuò yòng",
-      "optionsPy": [
-        "biǎo shì fēi cháng jīng yà",
-        "biǎo shì jù zi jié shù",
-        "biāo shì bǔ chōng shuō míng",
-        "biǎo shì tí chū wèn tí"
-      ],
-      "ms": "Dalam ayat '亨利·黎特立（Henry Ridley）为陈齐贤提供帮助。', apakah fungsi tanda kurung?",
-      "en": "In the sentence '亨利·黎特立（Henry Ridley）为陈齐贤提供帮助。', what is the bracket used for?",
-      "optionsMs": [
-        "Menunjukkan rasa terkejut",
-        "Menunjukkan ayat tamat",
-        "Menunjukkan keterangan tambahan",
-        "Menunjukkan soalan"
-      ],
-      "optionsEn": [
-        "To show surprise",
-        "To end a sentence",
-        "To show extra explanation",
-        "To show a question"
-      ]
-    },
-    {
       "q": "🔍 诗人为什么看不清庐山真正的样子？",
       "options": [
         "因为他没有去过",
-        "因为他闭着眼睛",
         "因为他就在山里面",
+        "因为他闭着眼睛",
         "因为山已经不见了"
       ],
       "marks": 1,
       "py": "shī rén wéi shén me kàn bu qīng lú shān zhēn zhèng de yàng zi",
       "optionsPy": [
         "yīn wèi tā méi yǒu qù guò",
-        "yīn wèi tā bì zhe yǎn jīng",
         "yīn wèi tā jiù zài shān lǐ miàn",
+        "yīn wèi tā bì zhe yǎn jīng",
         "yīn wèi shān yǐ jīng bú jiàn le"
       ],
       "ms": "🔍 Mengapakah penyair tidak dapat melihat rupa sebenar Gunung Lu?",
       "en": "🔍 Why couldn’t the poet see Mount Lu’s true shape?",
       "optionsMs": [
         "kerana dia tidak pernah pergi",
-        "kerana dia menutup mata",
         "kerana dia berada di dalam gunung",
+        "kerana dia menutup mata",
         "kerana gunung sudah hilang"
       ],
       "optionsEn": [
         "because he had never been there",
-        "because his eyes were closed",
         "because he was inside the mountain",
+        "because his eyes were closed",
         "because the mountain was gone"
-      ]
-    },
-    {
-      "q": "在“亨利·黎特立”这个名字中，“·”是什么标点符号？",
-      "options": [
-        "冒号",
-        "间隔号",
-        "句号",
-        "顿号"
-      ],
-      "marks": 1,
-      "py": "zài hēng lì lí tè lì zhè ge míng zì zhōng shì shén me biāo diǎn fú hào",
-      "optionsPy": [
-        "mào hào",
-        "jiàn gé hào",
-        "jù hào",
-        "dùn hào"
-      ],
-      "ms": "Dalam nama '亨利·黎特立' (Henry Ridley), tanda '·' itu tanda baca apa?",
-      "en": "In the name '亨利·黎特立' (Henry Ridley), what punctuation mark is '·'?",
-      "optionsMs": [
-        "Titik bertindih (冒号)",
-        "Tanda pemisah nama (间隔号)",
-        "Noktah (句号)",
-        "Tanda koma senarai (顿号)"
-      ],
-      "optionsEn": [
-        "Colon",
-        "Interpunct (name separator)",
-        "Full stop",
-        "Enumeration comma"
       ]
     }
   ]

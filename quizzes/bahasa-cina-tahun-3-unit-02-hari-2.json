@@ -7,10 +7,10 @@
     {
       "q": "“力量”的“量”应该读作什么？",
       "options": [
-        "niàng",
+        "liáng",
         "lián",
         "liàng",
-        "liáng"
+        "niàng"
       ],
       "marks": 1,
       "py": "lì ？ de ？ yīng gāi dú zuò shén me",
@@ -40,69 +40,38 @@
       "options": [
         "样",
         "详",
-        "洋",
-        "祥"
+        "祥",
+        "洋"
       ],
       "marks": 1,
       "py": "cāi zì mí yáng shuō huà shì nǎ ge zì",
       "optionsPy": [
         "yàng",
         "xiáng",
-        "yáng",
-        "xiáng"
+        "xiáng",
+        "yáng"
       ],
       "ms": "🐑 Teka aksara: \"Kambing (羊) bercakap (讠)\" ialah aksara yang mana?",
       "en": "🐑 Character riddle: \"A sheep (羊) talks (讠)\" – which character is it?",
       "optionsMs": [
         "样 (rupa/cara)",
         "详 (terperinci)",
-        "洋 (lautan)",
-        "祥 (bertuah)"
+        "祥 (bertuah)",
+        "洋 (lautan)"
       ],
       "optionsEn": [
         "样 (shape/way)",
         "详 (detailed)",
-        "洋 (ocean)",
-        "祥 (lucky)"
-      ]
-    },
-    {
-      "q": "👥 “众”字由三个什么字组成，表示人很多？",
-      "options": [
-        "人",
-        "口",
-        "木",
-        "土"
-      ],
-      "marks": 1,
-      "py": "zhòng zì yóu sān gè shén me zì zǔ chéng biǎo shì rén hěn duō",
-      "optionsPy": [
-        "rén",
-        "kǒu",
-        "mù",
-        "tǔ"
-      ],
-      "ms": "👥 Aksara \"众\" terdiri daripada tiga aksara apa, yang bermaksud ramai orang?",
-      "en": "👥 The character \"众\" is made of three of which character, meaning many people?",
-      "optionsMs": [
-        "人 (orang)",
-        "口 (mulut)",
-        "木 (pokok)",
-        "土 (tanah)"
-      ],
-      "optionsEn": [
-        "人 (person)",
-        "口 (mouth)",
-        "木 (tree)",
-        "土 (soil)"
+        "祥 (lucky)",
+        "洋 (ocean)"
       ]
     },
     {
       "q": "“量身高”的“量”应该读作什么？",
       "options": [
         "liáng",
-        "niáng",
         "liàng",
+        "niáng",
         "liǎng"
       ],
       "marks": 1,
@@ -129,43 +98,12 @@
       ]
     },
     {
-      "q": "词语“心爱”是什么意思？",
-      "options": [
-        "很便宜的",
-        "非常喜爱的",
-        "已经破旧的",
-        "非常害怕的"
-      ],
-      "marks": 1,
-      "py": "cí yǔ xīn ài shì shén me yì si",
-      "optionsPy": [
-        "hěn pián yi de",
-        "fēi cháng xǐ ài de",
-        "yǐ jīng pò jiù de",
-        "fēi cháng hài pà de"
-      ],
-      "ms": "Apakah maksud perkataan \"心爱\"?",
-      "en": "What does the word \"心爱\" mean?",
-      "optionsMs": [
-        "Yang sangat murah",
-        "Yang sangat disayangi",
-        "Yang sudah buruk",
-        "Yang sangat ditakuti"
-      ],
-      "optionsEn": [
-        "Very cheap",
-        "Dearly loved",
-        "Already old and worn",
-        "Greatly feared"
-      ]
-    },
-    {
       "q": "“神奇”在马来文里是什么意思？",
       "options": [
-        "terperinci",
+        "ajaib",
         "baik",
-        "cukup banyak",
-        "ajaib"
+        "terperinci",
+        "cukup banyak"
       ],
       "marks": 1,
       "py": "shén qí zài mǎ lái wén lǐ shì shén me yì si",
@@ -191,65 +129,127 @@
       ]
     },
     {
-      "q": "☀️ 魔豆罐子要放在阳光____的地方。",
+      "q": "👥 “众”字由三个什么字组成，表示人很多？",
       "options": [
-        "详细",
-        "少量",
-        "充足",
-        "心爱"
+        "土",
+        "人",
+        "口",
+        "木"
       ],
       "marks": 1,
-      "py": "mó dòu guàn zi yào fàng zài yáng guāng de dì fāng",
+      "py": "zhòng zì yóu sān gè shén me zì zǔ chéng biǎo shì rén hěn duō",
       "optionsPy": [
-        "xiáng xì",
-        "shǎo liàng",
-        "chōng zú",
-        "xīn ài"
+        "tǔ",
+        "rén",
+        "kǒu",
+        "mù"
       ],
-      "ms": "☀️ Tin kacang ajaib perlu diletakkan di tempat yang cahaya mataharinya ____.",
-      "en": "☀️ The magic bean can should be placed where sunlight is ____.",
+      "ms": "👥 Aksara \"众\" terdiri daripada tiga aksara apa, yang bermaksud ramai orang?",
+      "en": "👥 The character \"众\" is made of three of which character, meaning many people?",
       "optionsMs": [
-        "Terperinci",
-        "Sedikit",
-        "Mencukupi",
-        "Disayangi"
+        "土 (tanah)",
+        "人 (orang)",
+        "口 (mulut)",
+        "木 (pokok)"
       ],
       "optionsEn": [
-        "Detailed",
-        "A small amount",
-        "Plentiful",
+        "土 (soil)",
+        "人 (person)",
+        "口 (mouth)",
+        "木 (tree)"
+      ]
+    },
+    {
+      "q": "词语“心爱”是什么意思？",
+      "options": [
+        "非常害怕的",
+        "已经破旧的",
+        "很便宜的",
+        "非常喜爱的"
+      ],
+      "marks": 1,
+      "py": "cí yǔ xīn ài shì shén me yì si",
+      "optionsPy": [
+        "fēi cháng hài pà de",
+        "yǐ jīng pò jiù de",
+        "hěn pián yi de",
+        "fēi cháng xǐ ài de"
+      ],
+      "ms": "Apakah maksud perkataan \"心爱\"?",
+      "en": "What does the word \"心爱\" mean?",
+      "optionsMs": [
+        "Yang sangat ditakuti",
+        "Yang sudah buruk",
+        "Yang sangat murah",
+        "Yang sangat disayangi"
+      ],
+      "optionsEn": [
+        "Greatly feared",
+        "Already old and worn",
+        "Very cheap",
         "Dearly loved"
       ]
     },
     {
-      "q": "🧢 阿里出门前，____上一顶帽子。",
+      "q": "哪一句中的“量”应该读作 liáng？",
       "options": [
-        "代",
-        "戴",
-        "待",
-        "载"
+        "大家的力量真大。",
+        "这里的车子数量很多。",
+        "护士帮弟弟量身高。",
+        "每天喷洒少量的水。"
       ],
       "marks": 1,
-      "py": "ā lǐ chū mén qián shàng yì dǐng mào zi",
+      "py": "nǎ yí jù zhōng de ？ yīng gāi dú zuò",
       "optionsPy": [
-        "dài",
-        "dài",
-        "dài",
-        "zài"
+        "dà jiā de lì ？ zhēn dà",
+        "zhè lǐ de chē zi shù ？ hěn duō",
+        "hù shì bāng dì di ？ shēn gāo",
+        "měi tiān pēn sǎ shǎo ？ de shuǐ"
       ],
-      "ms": "🧢 Sebelum keluar rumah, Ali ____ sebuah topi.",
-      "en": "🧢 Before going out, Ali ____ a hat.",
+      "ms": "Dalam ayat manakah “量” disebut liáng?",
+      "en": "In which sentence is “量” read as liáng?",
       "optionsMs": [
-        "代 (menggantikan)",
-        "戴 (memakai di kepala/badan)",
-        "待 (menunggu)",
-        "载 (mengangkut)"
+        "Kekuatan semua orang sangat besar.",
+        "Bilangan kereta di sini sangat banyak.",
+        "Jururawat mengukur tinggi adik.",
+        "Sembur sedikit air setiap hari."
       ],
       "optionsEn": [
-        "代 (to replace)",
-        "戴 (to wear)",
-        "待 (to wait)",
-        "载 (to carry by vehicle)"
+        "Everyone’s strength is great.",
+        "There are many cars here.",
+        "The nurse measures my brother’s height.",
+        "Spray a little water every day."
+      ]
+    },
+    {
+      "q": "“戴”和“载”很容易写错。哪一句写对了？",
+      "options": [
+        "弟弟载上手表出门。",
+        "阿里戴着帽子去上学。",
+        "爸爸用车戴我去学校。",
+        "妈妈载着眼镜看报纸。"
+      ],
+      "marks": 1,
+      "py": "dài hé zài hěn róng yì xiě cuò nǎ yí jù xiě duì le",
+      "optionsPy": [
+        "dì di zài shàng shǒu biǎo chū mén",
+        "ā lǐ dài zhe mào zi qù shàng xué",
+        "bà bà yòng chē dài wǒ qù xué xiào",
+        "mā mā zài zhuó yǎn jìng kàn bào zhǐ"
+      ],
+      "ms": "“戴” (memakai) dan “载” (membawa dengan kenderaan) mudah tersilap. Ayat manakah ditulis dengan betul?",
+      "en": "“戴” (wear) and “载” (carry by vehicle) are easily mixed up. Which sentence is written correctly?",
+      "optionsMs": [
+        "Adik “membawa” jam tangan lalu keluar.",
+        "Ali memakai topi ke sekolah.",
+        "Ayah “memakai” saya ke sekolah dengan kereta.",
+        "Ibu “membawa” cermin mata membaca surat khabar."
+      ],
+      "optionsEn": [
+        "My brother “carries” a watch and goes out.",
+        "Ali wears a cap to school.",
+        "Father “wears” me to school by car.",
+        "Mother “carries” glasses to read the newspaper."
       ]
     }
   ]

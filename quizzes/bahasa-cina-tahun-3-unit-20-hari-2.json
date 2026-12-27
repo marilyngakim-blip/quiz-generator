@@ -7,18 +7,18 @@
     {
       "q": "哪个词语的意思是“tepukan gemuruh”？",
       "options": [
-        "红砖绿瓦",
-        "掌声如雷",
         "成群结队",
-        "湖光山色"
+        "掌声如雷",
+        "湖光山色",
+        "红砖绿瓦"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "hóng zhuān lǜ wǎ",
-        "zhǎng shēng rú léi",
         "chéng qún jié duì",
-        "hú guāng shān sè"
+        "zhǎng shēng rú léi",
+        "hú guāng shān sè",
+        "hóng zhuān lǜ wǎ"
       ],
       "ms": "Perkataan manakah bermaksud “tepukan gemuruh”?",
       "en": "Which word means “thunderous applause”?",
@@ -38,10 +38,10 @@
     {
       "q": "🧩 猜字谜：“眼睛受了害”是哪个字？",
       "options": [
-        "眠",
         "盲",
+        "睛",
         "瞎",
-        "睛"
+        "眠"
       ],
       "marks": 1,
       "py": "cāi zì mí yǎn jing shòu le hài shì nǎ ge zì",
@@ -69,9 +69,9 @@
     {
       "q": "“优美”在马来文里是什么意思？",
       "options": [
+        "melancong",
         "alat muzik",
         "menyentuh perasaan orang",
-        "melancong",
         "indah dan halus"
       ],
       "marks": 1,
@@ -131,30 +131,30 @@
     {
       "q": "🌳 “百年雨树枝繁叶茂。”“枝繁叶茂”的意思是什么？",
       "options": [
-        "树长得很矮",
         "叶子都掉光了",
+        "树长得很矮",
         "树枝多叶子茂盛",
         "树枝都断了"
       ],
       "marks": 1,
       "py": "bǎi nián yǔ shù zhī fán yè mào zhī fán yè mào de yì si shì shén me",
       "optionsPy": [
-        "shù zhǎng de hěn ǎi",
         "yè zi dōu diào guāng le",
+        "shù zhǎng de hěn ǎi",
         "shù zhī duō yè zi mào shèng",
         "shù zhī dōu duàn le"
       ],
       "ms": "🌳 “Pokok hujan berusia seratus tahun itu 枝繁叶茂.” Apakah maksud “枝繁叶茂”?",
       "en": "🌳 “The hundred-year-old rain trees are 枝繁叶茂.” What does “枝繁叶茂” mean?",
       "optionsMs": [
-        "Pokok itu sangat rendah",
         "Semua daun sudah gugur",
+        "Pokok itu sangat rendah",
         "Dahan banyak dan daun rimbun",
         "Semua dahan sudah patah"
       ],
       "optionsEn": [
-        "The tree is very short",
         "All the leaves have fallen",
+        "The tree is very short",
         "Many branches and thick leaves",
         "All the branches are broken"
       ]
@@ -163,62 +163,62 @@
       "q": "🏞️ 下面哪一个词语是形容“看到的景色”？",
       "options": [
         "湖光山色",
-        "成群结队",
+        "抬头挺胸",
         "低头弯腰",
-        "抬头挺胸"
+        "成群结队"
       ],
       "marks": 1,
       "py": "xià miàn nǎ yí gè cí yǔ shì xíng róng kàn dào de jǐng sè",
       "optionsPy": [
         "hú guāng shān sè",
-        "chéng qún jié duì",
+        "tái tóu tǐng xiōng",
         "dī tóu wān yāo",
-        "tái tóu tǐng xiōng"
+        "chéng qún jié duì"
       ],
       "ms": "🏞️ Perkataan manakah yang menggambarkan “pemandangan yang dilihat”?",
       "en": "🏞️ Which phrase describes “scenery that you see”?",
       "optionsMs": [
         "Pemandangan tasik dan bukit",
-        "Berkumpulan ramai-ramai",
+        "Mendongak dan membusungkan dada",
         "Menunduk dan membongkok",
-        "Mendongak dan membusungkan dada"
+        "Berkumpulan ramai-ramai"
       ],
       "optionsEn": [
         "Lake and hill scenery",
-        "In big groups",
+        "Head up, chest out",
         "Head bowed, body bent",
-        "Head up, chest out"
+        "In big groups"
       ]
     },
     {
       "q": "选择正确的关联词：太平____没有红砖绿瓦，____有迷人的湖光山色。",
       "options": [
         "虽然……但是",
+        "如果……就",
         "因为……所以",
-        "一边……一边",
-        "如果……就"
+        "一边……一边"
       ],
       "marks": 1,
       "py": "xuǎn zé zhèng què de guān lián cí tài píng méi yǒu hóng zhuān lǜ wǎ yǒu mí rén de hú guāng shān sè",
       "optionsPy": [
         "suī rán dàn shì",
+        "rú guǒ jiù",
         "yīn wèi suǒ yǐ",
-        "yì biān yì biān",
-        "rú guǒ jiù"
+        "yì biān yì biān"
       ],
       "ms": "Pilih kata hubung yang betul: Taiping ____ tiada bangunan bata merah berjubin hijau, ____ ada pemandangan tasik dan bukit yang menawan.",
       "en": "Choose the correct connectors: Taiping ____ has no red-brick, green-tiled buildings, ____ it has charming lake and hill scenery.",
       "optionsMs": [
         "Walaupun…tetapi",
+        "Jika…maka",
         "Kerana…maka",
-        "Sambil…sambil",
-        "Jika…maka"
+        "Sambil…sambil"
       ],
       "optionsEn": [
         "Although…(but)",
+        "If…then",
         "Because…so",
-        "While…while",
-        "If…then"
+        "While…while"
       ]
     },
     {
@@ -226,30 +226,30 @@
       "options": [
         "闻到酸味",
         "很感动想哭",
-        "感冒了",
-        "鼻子很痛"
+        "鼻子很痛",
+        "感冒了"
       ],
       "marks": 1,
       "py": "wǒ bí zi yì suān rè lèi dī luò zhè biǎo shì wǒ dāng shí zěn yàng",
       "optionsPy": [
         "wén dào suān wèi",
         "hěn gǎn dòng xiǎng kū",
-        "gǎn mào le",
-        "bí zi hěn tòng"
+        "bí zi hěn tòng",
+        "gǎn mào le"
       ],
       "ms": "“Hidung saya terasa pedih, air mata pun menitis.” Apakah yang berlaku kepada “saya”?",
       "en": "“My nose stung and warm tears fell.” How was “I” feeling?",
       "optionsMs": [
         "Terbau sesuatu yang masam",
         "Sangat terharu sehingga mahu menangis",
-        "Selesema",
-        "Hidung sakit"
+        "Hidung sakit",
+        "Selesema"
       ],
       "optionsEn": [
         "I smelled something sour",
         "So touched I wanted to cry",
-        "I had a cold",
-        "My nose hurt"
+        "My nose hurt",
+        "I had a cold"
       ]
     }
   ]

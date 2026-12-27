@@ -9,61 +9,61 @@
       "options": [
         "很小巧的",
         "很巨大的",
-        "很贵的",
-        "很旧的"
+        "很旧的",
+        "很贵的"
       ],
       "marks": 1,
       "py": "xiù zhēn fēi jī de xiù zhēn shì shén me yì si",
       "optionsPy": [
         "hěn xiǎo qiǎo de",
         "hěn jù dà de",
-        "hěn guì de",
-        "hěn jiù de"
+        "hěn jiù de",
+        "hěn guì de"
       ],
       "ms": "Dalam \"袖珍飞机\", apakah maksud \"袖珍\"?",
       "en": "In \"袖珍飞机\", what does \"袖珍\" mean?",
       "optionsMs": [
         "Kecil dan comel",
         "Sangat besar",
-        "Sangat mahal",
-        "Sangat lama/buruk"
+        "Sangat lama/buruk",
+        "Sangat mahal"
       ],
       "optionsEn": [
         "Tiny / pocket-sized",
         "Huge",
-        "Very expensive",
-        "Very old"
+        "Very old",
+        "Very expensive"
       ]
     },
     {
       "q": "☀️ 根据日记，5月12日那天的天气怎样？",
       "options": [
-        "下雨",
-        "晴天",
         "刮大风",
-        "阴天"
+        "晴天",
+        "阴天",
+        "下雨"
       ],
       "marks": 1,
       "py": "gēn jù rì jì yuè rì nà tiān de tiān qì zěn yàng",
       "optionsPy": [
-        "xià yǔ",
-        "qíng tiān",
         "guā dà fēng",
-        "yīn tiān"
+        "qíng tiān",
+        "yīn tiān",
+        "xià yǔ"
       ],
       "ms": "Berdasarkan diari, bagaimanakah cuaca pada 12 Mei?",
       "en": "According to the diary, what was the weather on 12 May?",
       "optionsMs": [
-        "Hujan",
-        "Cerah",
         "Angin kencang",
-        "Mendung"
+        "Cerah",
+        "Mendung",
+        "Hujan"
       ],
       "optionsEn": [
-        "Rainy",
-        "Sunny",
         "Very windy",
-        "Cloudy"
+        "Sunny",
+        "Cloudy",
+        "Rainy"
       ]
     },
     {
@@ -100,62 +100,62 @@
     {
       "q": "🧊 “丝状材料冷却后形成薄片”，“冷却”的意思是什么？",
       "options": [
-        "变软",
         "变热",
+        "变湿",
         "变冷",
-        "变湿"
+        "变软"
       ],
       "marks": 1,
       "py": "sī zhuàng cái liào lěng què hòu xíng chéng báo piàn lěng què de yì si shì shén me",
       "optionsPy": [
-        "biàn ruǎn",
         "biàn rè",
+        "biàn shī",
         "biàn lěng",
-        "biàn shī"
+        "biàn ruǎn"
       ],
       "ms": "\"Bahan berbentuk benang menjadi kepingan nipis selepas 冷却.\" Apakah maksud \"冷却\"?",
       "en": "\"The thread-like material forms thin layers after 冷却.\" What does \"冷却\" mean?",
       "optionsMs": [
-        "Menjadi lembut",
         "Menjadi panas",
+        "Menjadi basah",
         "Menjadi sejuk",
-        "Menjadi basah"
+        "Menjadi lembut"
       ],
       "optionsEn": [
-        "To soften",
         "To heat up",
+        "To get wet",
         "To cool down",
-        "To get wet"
+        "To soften"
       ]
     },
     {
       "q": "🏠 作者在谁的家里看见三维打印机？",
       "options": [
+        "老师",
         "同学",
         "爷爷",
-        "老师",
         "舅舅"
       ],
       "marks": 1,
       "py": "zuò zhě zài shéi de jiā lǐ kàn jiàn sān wéi dǎ yìn jī",
       "optionsPy": [
+        "lǎo shī",
         "tóng xué",
         "yé ye",
-        "lǎo shī",
         "jiù jiù"
       ],
       "ms": "Di rumah siapakah penulis melihat pencetak 3D?",
       "en": "At whose house did the writer see the 3D printer?",
       "optionsMs": [
+        "Guru",
         "Rakan sekelas",
         "Datuk",
-        "Guru",
         "Bapa saudara (abang/adik ibu)"
       ],
       "optionsEn": [
+        "Teacher",
         "Classmate",
         "Grandfather",
-        "Teacher",
         "His uncle (mother's brother)"
       ]
     },
@@ -163,31 +163,31 @@
       "q": "✈️ 作者第一次亲手打印了什么？",
       "options": [
         "袖珍飞机",
-        "小汽车",
         "小房子",
-        "机器人"
+        "机器人",
+        "小汽车"
       ],
       "marks": 1,
       "py": "zuò zhě dì yī cì qīn shǒu dǎ yìn le shén me",
       "optionsPy": [
         "xiù zhēn fēi jī",
-        "xiǎo qì chē",
         "xiǎo fáng zi",
-        "jī qì rén"
+        "jī qì rén",
+        "xiǎo qì chē"
       ],
       "ms": "Apakah yang dicetak sendiri oleh penulis buat kali pertama?",
       "en": "What did the writer print by himself for the first time?",
       "optionsMs": [
         "Kapal terbang mini",
-        "Kereta kecil",
         "Rumah kecil",
-        "Robot"
+        "Robot",
+        "Kereta kecil"
       ],
       "optionsEn": [
         "A mini aeroplane",
-        "A small car",
         "A little house",
-        "A robot"
+        "A robot",
+        "A small car"
       ]
     },
     {
@@ -225,31 +225,31 @@
       "q": "👨 作者的舅舅是个怎样的人？",
       "options": [
         "不爱说话的人",
-        "很小气的人",
+        "很懒惰的人",
         "乐意教导别人",
-        "很懒惰的人"
+        "很小气的人"
       ],
       "marks": 1,
       "py": "zuò zhě de jiù jiù shì gè zěn yàng de rén",
       "optionsPy": [
         "bú ài shuō huà de rén",
-        "hěn xiǎo qì de rén",
+        "hěn lǎn duò de rén",
         "lè yì jiào dǎo bié rén",
-        "hěn lǎn duò de rén"
+        "hěn xiǎo qì de rén"
       ],
       "ms": "Bapa saudara penulis ialah orang yang bagaimana?",
       "en": "What kind of person is the writer's uncle?",
       "optionsMs": [
         "Orang yang pendiam",
-        "Orang yang kedekut",
+        "Orang yang malas",
         "Suka mengajar orang lain",
-        "Orang yang malas"
+        "Orang yang kedekut"
       ],
       "optionsEn": [
         "A quiet person",
-        "A stingy person",
+        "A lazy person",
         "Happy to teach others",
-        "A lazy person"
+        "A stingy person"
       ]
     }
   ]

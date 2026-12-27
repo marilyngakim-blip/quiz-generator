@@ -38,32 +38,32 @@
     {
       "q": "《四时田园杂兴》的作者是谁？",
       "options": [
-        "陆游",
+        "李白",
         "杜甫",
         "范成大",
-        "李白"
+        "陆游"
       ],
       "marks": 1,
       "py": "sì shí tián yuán zá xīng de zuò zhě shì shuí",
       "optionsPy": [
-        "lù yóu",
+        "lǐ bái",
         "dù fǔ",
         "fàn chéng dà",
-        "lǐ bái"
+        "lù yóu"
       ],
       "ms": "Siapakah penulis 《四时田园杂兴》?",
       "en": "Who wrote 《四时田园杂兴》?",
       "optionsMs": [
-        "Lu You",
+        "Li Bai",
         "Du Fu",
         "Fan Chengda",
-        "Li Bai"
+        "Lu You"
       ],
       "optionsEn": [
-        "Lu You",
+        "Li Bai",
         "Du Fu",
         "Fan Chengda",
-        "Li Bai"
+        "Lu You"
       ]
     },
     {
@@ -102,8 +102,8 @@
       "options": [
         "佳",
         "家",
-        "嘉",
-        "加"
+        "加",
+        "嘉"
       ],
       "marks": 1,
       "py": "cūn zhuāng ér nǚ gè dāng kòng gé yīng gāi tián nǎ ge zì",
@@ -131,30 +131,30 @@
     {
       "q": "🏃 爷爷走路很快，可以用哪个词语？",
       "options": [
-        "眉开眼笑",
         "慢吞吞",
+        "眉开眼笑",
         "怒气冲天",
         "健步如飞"
       ],
       "marks": 1,
       "py": "yé ye zǒu lù hěn kuài kě yǐ yòng nǎ ge cí yǔ",
       "optionsPy": [
-        "méi kāi yǎn xiào",
         "màn tūn tūn",
+        "méi kāi yǎn xiào",
         "nù qì chōng tiān",
         "jiàn bù rú fēi"
       ],
       "ms": "🏃 Datuk berjalan sangat laju. Perkataan manakah sesuai?",
       "en": "🏃 Grandpa walks very fast. Which phrase fits?",
       "optionsMs": [
-        "tersenyum gembira",
         "sangat lambat",
+        "tersenyum gembira",
         "sangat marah",
         "berjalan sangat laju"
       ],
       "optionsEn": [
-        "beam with joy",
         "very slow",
+        "beam with joy",
         "furious",
         "walk very fast"
       ]
@@ -162,94 +162,94 @@
     {
       "q": "👀 要写好一个人，我们应该仔细观察什么？",
       "options": [
-        "他坐几号巴士",
         "他的书包多少钱",
         "他家的电话号码",
+        "他坐几号巴士",
         "他的动作和神情"
       ],
       "marks": 1,
       "py": "yào xiě hǎo yí gè rén wǒ men yīng gāi zǐ xì guān chá shén me",
       "optionsPy": [
-        "tā zuò jǐ hào bā shì",
         "tā de shū bāo duō shǎo qián",
         "tā jiā de diàn huà hào mǎ",
+        "tā zuò jǐ hào bā shì",
         "tā de dòng zuò hé shén qíng"
       ],
       "ms": "👀 Untuk menulis tentang seseorang dengan baik, apakah yang perlu diperhatikan?",
       "en": "👀 To write well about a person, what should we observe closely?",
       "optionsMs": [
-        "nombor basnya",
         "harga begnya",
         "nombor telefon rumahnya",
+        "nombor basnya",
         "perbuatan dan air mukanya"
       ],
       "optionsEn": [
-        "his bus number",
         "the price of his bag",
         "his phone number",
+        "his bus number",
         "his actions and expressions"
       ]
     },
     {
       "q": "💯 小明考到一百分，____地跑回家告诉妈妈。",
       "options": [
-        "双眼无神",
         "怒气冲天",
+        "慢吞吞",
         "眉开眼笑",
-        "慢吞吞"
+        "双眼无神"
       ],
       "marks": 1,
       "py": "xiǎo míng kǎo dào yì bǎi fēn de pǎo huí jiā gào su mā ma",
       "optionsPy": [
-        "shuāng yǎn wú shén",
         "nù qì chōng tiān",
+        "màn tūn tūn",
         "méi kāi yǎn xiào",
-        "màn tūn tūn"
+        "shuāng yǎn wú shén"
       ],
       "ms": "💯 Xiaoming mendapat seratus markah dan berlari pulang dengan ____ untuk memberitahu ibu.",
       "en": "💯 Xiaoming scored 100 marks and ran home ____ to tell Mum.",
       "optionsMs": [
-        "Mata tidak bermaya",
         "Sangat marah",
+        "Terlalu perlahan",
         "Tersenyum lebar (gembira)",
-        "Terlalu perlahan"
+        "Mata tidak bermaya"
       ],
       "optionsEn": [
-        "With dull, tired eyes",
         "Furious",
+        "Very slowly",
         "Beaming with joy",
-        "Very slowly"
+        "With dull, tired eyes"
       ]
     },
     {
       "q": "🌈 “五颜六色的百衲被”是用哪种感觉来形容？",
       "options": [
-        "尝到的",
+        "闻到的",
         "看到的",
-        "听到的",
-        "闻到的"
+        "尝到的",
+        "听到的"
       ],
       "marks": 1,
       "py": "wǔ yán liù sè de bǎi nà bèi shì yòng nǎ zhǒng gǎn jué lái xíng róng",
       "optionsPy": [
-        "cháng dào de",
+        "wén dào de",
         "kàn dào de",
-        "tīng dào de",
-        "wén dào de"
+        "cháng dào de",
+        "tīng dào de"
       ],
       "ms": "🌈 \"Selimut tampal-tampal yang berwarna-warni\" diterangkan menggunakan deria apa?",
       "en": "🌈 \"The colourful patchwork quilt\" is described using which sense?",
       "optionsMs": [
-        "Apa yang dirasa (lidah)",
+        "Apa yang dihidu",
         "Apa yang dilihat",
-        "Apa yang didengar",
-        "Apa yang dihidu"
+        "Apa yang dirasa (lidah)",
+        "Apa yang didengar"
       ],
       "optionsEn": [
-        "What we taste",
+        "What we smell",
         "What we see",
-        "What we hear",
-        "What we smell"
+        "What we taste",
+        "What we hear"
       ]
     }
   ]

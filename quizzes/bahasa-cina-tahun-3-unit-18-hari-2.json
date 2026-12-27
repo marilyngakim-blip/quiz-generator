@@ -8,62 +8,62 @@
       "q": "🐓 《自然界的时钟》里，太阳东升时，可以听到什么？",
       "options": [
         "鸡啼鸟鸣",
-        "蛙叫虫鸣",
         "雷声隆隆",
-        "鼓声咚咚"
+        "鼓声咚咚",
+        "蛙叫虫鸣"
       ],
       "marks": 1,
       "py": "zì rán jiè de shí zhōng lǐ tài yáng dōng shēng shí kě yǐ tīng dào shén me",
       "optionsPy": [
         "jī tí niǎo míng",
-        "wā jiào chóng míng",
         "léi shēng lóng lóng",
-        "gǔ shēng dōng dōng"
+        "gǔ shēng dōng dōng",
+        "wā jiào chóng míng"
       ],
       "ms": "🐓 Dalam 《自然界的时钟》, apakah yang kedengaran apabila matahari terbit?",
       "en": "🐓 In 《自然界的时钟》, what can you hear when the sun rises?",
       "optionsMs": [
         "Ayam berkokok dan burung berkicau",
-        "Katak dan serangga berbunyi",
         "Guruh berdentum",
-        "Bunyi gendang"
+        "Bunyi gendang",
+        "Katak dan serangga berbunyi"
       ],
       "optionsEn": [
         "Roosters crowing and birds singing",
-        "Frogs and insects calling",
         "Rumbling thunder",
-        "Drums beating"
+        "Drums beating",
+        "Frogs and insects calling"
       ]
     },
     {
       "q": "🌸 《自然界的时钟》里，牵牛花大约几点打开“喇叭”？",
       "options": [
-        "中午十二点",
+        "下午三点",
         "晚上八点",
         "清晨四点",
-        "下午三点"
+        "中午十二点"
       ],
       "marks": 1,
       "py": "zì rán jiè de shí zhōng lǐ qiān niú huā dà yuē jǐ diǎn dǎ kāi lǎ bā",
       "optionsPy": [
-        "zhōng wǔ shí èr diǎn",
+        "xià wǔ sān diǎn",
         "wǎn shàng bā diǎn",
         "qīng chén sì diǎn",
-        "xià wǔ sān diǎn"
+        "zhōng wǔ shí èr diǎn"
       ],
       "ms": "🌸 Dalam 《自然界的时钟》(Jam Alam Semula Jadi), pukul berapakah bunga morning glory (牵牛花) membuka “trompetnya”?",
       "en": "🌸 In 《自然界的时钟》(Nature's Clock), at about what time does the morning glory open its “trumpet”?",
       "optionsMs": [
-        "Pukul 12 tengah hari",
+        "Pukul 3 petang",
         "Pukul 8 malam",
         "Pukul 4 pagi",
-        "Pukul 3 petang"
+        "Pukul 12 tengah hari"
       ],
       "optionsEn": [
-        "12 noon",
+        "3 p.m.",
         "8 p.m.",
         "4 a.m.",
-        "3 p.m."
+        "12 noon"
       ]
     },
     {
@@ -129,12 +129,75 @@
       ]
     },
     {
+      "q": "🦉 看图。《自然界的时钟》里，哪种动物白天睡觉，夜间捕捉田鼠？",
+      "options": [
+        "啄木鸟",
+        "麻雀",
+        "野鸭",
+        "猫头鹰"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-cina-tahun-3-unit-18/Q9.png",
+      "py": "kàn tú zì rán jiè de shí zhōng lǐ nǎ zhǒng dòng wù bái tiān shuì jiào yè jiān bǔ zhuō tián shǔ",
+      "optionsPy": [
+        "zhuó mù niǎo",
+        "má què",
+        "yě yā",
+        "māo tóu yīng"
+      ],
+      "ms": "🦉 Lihat gambar. Dalam 《自然界的时钟》, haiwan manakah tidur pada waktu siang dan menangkap tikus sawah pada waktu malam?",
+      "en": "🦉 Look at the picture. In 《自然界的时钟》, which animal sleeps in the day and catches field mice at night?",
+      "optionsMs": [
+        "Burung belatuk",
+        "Burung pipit",
+        "Itik liar",
+        "Burung hantu"
+      ],
+      "optionsEn": [
+        "Woodpecker",
+        "Sparrow",
+        "Wild duck",
+        "Owl"
+      ]
+    },
+    {
+      "q": "选词填空：____，躲在地洞里的田鼠开始活动。",
+      "options": [
+        "日正当空",
+        "日落西山",
+        "万丈阳光",
+        "太阳东升"
+      ],
+      "marks": 1,
+      "py": "xuǎn cí tián kòng duǒ zài de dòng lǐ de tián shǔ kāi shǐ huó dòng",
+      "optionsPy": [
+        "rì zhèng dāng kōng",
+        "rì luò xī shān",
+        "wàn zhàng yáng guāng",
+        "tài yáng dōng shēng"
+      ],
+      "ms": "Pilih perkataan yang sesuai: ____, tikus sawah yang bersembunyi dalam lubang mula keluar aktif.",
+      "en": "Fill in the blank: ____, the field mice hiding in their holes start to move about.",
+      "optionsMs": [
+        "Matahari tegak di atas kepala",
+        "Matahari terbenam di barat",
+        "Cahaya matahari terik",
+        "Matahari terbit di timur"
+      ],
+      "optionsEn": [
+        "When the sun is overhead",
+        "When the sun sets in the west",
+        "Bright sunshine",
+        "When the sun rises in the east"
+      ]
+    },
+    {
       "q": "🌞 看图。《自然界的时钟》里，日正当空时才盛开的“？”是什么花？",
       "options": [
         "牵牛花",
         "蒲公英",
-        "夜来香",
-        "午时花"
+        "午时花",
+        "夜来香"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-18/Q6.png",
@@ -142,116 +205,53 @@
       "optionsPy": [
         "qiān niú huā",
         "pú gōng yīng",
-        "yè lái xiāng",
-        "wǔ shí huā"
+        "wǔ shí huā",
+        "yè lái xiāng"
       ],
       "ms": "🌞 Lihat gambar. Dalam 《自然界的时钟》, bunga “？” yang hanya mekar apabila matahari tegak di atas kepala ialah bunga apa?",
       "en": "🌞 Look at the picture. In 《自然界的时钟》, which flower “？” only blooms when the sun is right overhead?",
       "optionsMs": [
         "Bunga morning glory (牵牛花)",
         "Bunga dandelion (蒲公英)",
-        "Bunga harum malam (夜来香)",
-        "Bunga pukul dua belas (午时花)"
+        "Bunga pukul dua belas (午时花)",
+        "Bunga harum malam (夜来香)"
       ],
       "optionsEn": [
         "Morning glory (牵牛花)",
         "Dandelion (蒲公英)",
-        "Night-blooming jasmine (夜来香)",
-        "Noon flower (午时花)"
-      ]
-    },
-    {
-      "q": "🦉 看图。《自然界的时钟》里，哪种动物白天睡觉，夜间捕捉田鼠？",
-      "options": [
-        "啄木鸟",
-        "猫头鹰",
-        "野鸭",
-        "麻雀"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-3-unit-18/Q9.png",
-      "py": "kàn tú zì rán jiè de shí zhōng lǐ nǎ zhǒng dòng wù bái tiān shuì jiào yè jiān bǔ zhuō tián shǔ",
-      "optionsPy": [
-        "zhuó mù niǎo",
-        "māo tóu yīng",
-        "yě yā",
-        "má què"
-      ],
-      "ms": "🦉 Lihat gambar. Dalam 《自然界的时钟》, haiwan manakah tidur pada waktu siang dan menangkap tikus sawah pada waktu malam?",
-      "en": "🦉 Look at the picture. In 《自然界的时钟》, which animal sleeps in the day and catches field mice at night?",
-      "optionsMs": [
-        "Burung belatuk",
-        "Burung hantu",
-        "Itik liar",
-        "Burung pipit"
-      ],
-      "optionsEn": [
-        "Woodpecker",
-        "Owl",
-        "Wild duck",
-        "Sparrow"
+        "Noon flower (午时花)",
+        "Night-blooming jasmine (夜来香)"
       ]
     },
     {
       "q": "《自然界的时钟》第二段主要写什么？",
       "options": [
-        "动物在夜间活动",
         "海水会涨会落",
         "植物按时开花结果",
-        "闹钟会叫人起床"
+        "闹钟会叫人起床",
+        "动物在夜间活动"
       ],
       "marks": 1,
       "py": "zì rán jiè de shí zhōng dì èr duàn zhǔ yào xiě shén me",
       "optionsPy": [
-        "dòng wù zài yè jiān huó dòng",
         "hǎi shuǐ huì zhǎng huì luò",
         "zhí wù àn shí kāi huā jié guǒ",
-        "nào zhōng huì jiào rén qǐ chuáng"
+        "nào zhōng huì jiào rén qǐ chuáng",
+        "dòng wù zài yè jiān huó dòng"
       ],
       "ms": "Apakah isi utama perenggan kedua 《自然界的时钟》?",
       "en": "What is the main idea of paragraph 2 of 《自然界的时钟》?",
       "optionsMs": [
-        "Haiwan aktif pada waktu malam",
         "Air laut pasang dan surut",
         "Tumbuhan berbunga dan berbuah mengikut masa",
-        "Jam loceng mengejutkan orang"
+        "Jam loceng mengejutkan orang",
+        "Haiwan aktif pada waktu malam"
       ],
       "optionsEn": [
-        "Animals are active at night",
         "Sea water rises and falls",
         "Plants bloom and bear fruit on time",
-        "Alarm clocks wake people up"
-      ]
-    },
-    {
-      "q": "选词填空：____，躲在地洞里的田鼠开始活动。",
-      "options": [
-        "太阳东升",
-        "日落西山",
-        "日正当空",
-        "万丈阳光"
-      ],
-      "marks": 1,
-      "py": "xuǎn cí tián kòng duǒ zài de dòng lǐ de tián shǔ kāi shǐ huó dòng",
-      "optionsPy": [
-        "tài yáng dōng shēng",
-        "rì luò xī shān",
-        "rì zhèng dāng kōng",
-        "wàn zhàng yáng guāng"
-      ],
-      "ms": "Pilih perkataan yang sesuai: ____, tikus sawah yang bersembunyi dalam lubang mula keluar aktif.",
-      "en": "Fill in the blank: ____, the field mice hiding in their holes start to move about.",
-      "optionsMs": [
-        "Matahari terbit di timur",
-        "Matahari terbenam di barat",
-        "Matahari tegak di atas kepala",
-        "Cahaya matahari terik"
-      ],
-      "optionsEn": [
-        "When the sun rises in the east",
-        "When the sun sets in the west",
-        "When the sun is overhead",
-        "Bright sunshine"
+        "Alarm clocks wake people up",
+        "Animals are active at night"
       ]
     }
   ]

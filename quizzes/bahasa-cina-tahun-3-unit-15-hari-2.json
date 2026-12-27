@@ -8,8 +8,8 @@
       "q": "“走着”的“着”应该读作什么？",
       "options": [
         "zhuó",
-        "zháo",
         "zhāo",
+        "zháo",
         "zhe"
       ],
       "marks": 1,
@@ -100,156 +100,156 @@
     {
       "q": "🎁 生日那天，阿姨（　　）我一本故事书。",
       "options": [
-        "证明",
+        "好奇",
         "赠送",
         "耀眼",
-        "好奇"
+        "证明"
       ],
       "marks": 1,
       "py": "shēng rì nà tiān ā yí wǒ yì běn gù shì shū",
       "optionsPy": [
-        "zhèng míng",
+        "hào qí",
         "zèng sòng",
         "yào yǎn",
-        "hào qí"
+        "zhèng míng"
       ],
       "ms": "🎁 Pada hari jadi saya, makcik (　　) saya sebuah buku cerita.",
       "en": "🎁 On my birthday, Auntie (　　) me a storybook.",
       "optionsMs": [
-        "证明 (membuktikan)",
+        "好奇 (ingin tahu)",
         "赠送 (menghadiahkan)",
         "耀眼 (menyilaukan)",
-        "好奇 (ingin tahu)"
+        "证明 (membuktikan)"
       ],
       "optionsEn": [
-        "证明 (proved)",
+        "好奇 (curious)",
         "赠送 (gave as a gift)",
         "耀眼 (dazzling)",
-        "好奇 (curious)"
+        "证明 (proved)"
       ]
     },
     {
       "q": "🤔 爷爷说上天把小彩虹送到院子里，文文听了倍感（　　）。",
       "options": [
         "好奇",
-        "难过",
         "生气",
-        "害怕"
+        "害怕",
+        "难过"
       ],
       "marks": 1,
       "py": "yé ye shuō shàng tiān bǎ xiǎo cǎi hóng sòng dào yuàn zi lǐ wén wén tīng le bèi gǎn",
       "optionsPy": [
         "hào qí",
-        "nán guò",
         "shēng qì",
-        "hài pà"
+        "hài pà",
+        "nán guò"
       ],
       "ms": "🤔 Datuk berkata langit menghantar pelangi kecil ke halaman. Wenwen berasa sangat (　　).",
       "en": "🤔 Grandpa said the sky had sent a little rainbow to the yard. Wenwen felt very (　　).",
       "optionsMs": [
         "好奇 (ingin tahu)",
-        "难过 (sedih)",
         "生气 (marah)",
-        "害怕 (takut)"
+        "害怕 (takut)",
+        "难过 (sedih)"
       ],
       "optionsEn": [
         "好奇 (curious)",
-        "难过 (sad)",
         "生气 (angry)",
-        "害怕 (scared)"
+        "害怕 (scared)",
+        "难过 (sad)"
+      ]
+    },
+    {
+      "q": "👀 爷爷指着小彩虹说：“看，这（　　）爷爷没说谎吧？”",
+      "options": [
+        "装点",
+        "赠送",
+        "证明",
+        "耀眼"
+      ],
+      "marks": 1,
+      "py": "yé ye zhǐ zhe xiǎo cǎi hóng shuō kàn zhè yé ye méi shuō huǎng ba",
+      "optionsPy": [
+        "zhuāng diǎn",
+        "zèng sòng",
+        "zhèng míng",
+        "yào yǎn"
+      ],
+      "ms": "👀 Datuk menunjuk pelangi kecil dan berkata: “Tengok, ini (　　) datuk tidak menipu, kan?”",
+      "en": "👀 Grandpa pointed at the little rainbow: “Look, this (　　) Grandpa didn't lie, right?”",
+      "optionsMs": [
+        "装点 (menghiasi)",
+        "赠送 (menghadiahkan)",
+        "证明 (membuktikan)",
+        "耀眼 (menyilaukan)"
+      ],
+      "optionsEn": [
+        "装点 (decorates)",
+        "赠送 (gives as a gift)",
+        "证明 (proves)",
+        "耀眼 (dazzling)"
       ]
     },
     {
       "q": "🏃 “我一个箭步走到院子探看。”“一个箭步”表现出“我”怎样的心情？",
       "options": [
         "很累不想走",
+        "很害怕想逃",
         "很生气想哭",
-        "很着急想看",
-        "很害怕想逃"
+        "很着急想看"
       ],
       "marks": 1,
       "py": "wǒ yí gè jiàn bù zǒu dào yuàn zi tàn kàn yí gè jiàn bù biǎo xiàn chū wǒ zěn yàng de xīn qíng",
       "optionsPy": [
         "hěn lèi bù xiǎng zǒu",
+        "hěn hài pà xiǎng táo",
         "hěn shēng qì xiǎng kū",
-        "hěn zháo jí xiǎng kàn",
-        "hěn hài pà xiǎng táo"
+        "hěn zháo jí xiǎng kàn"
       ],
       "ms": "🏃 “Saya melangkah sepantas anak panah ke halaman untuk melihat.” “一个箭步” menunjukkan perasaan “saya” yang bagaimana?",
       "en": "🏃 “I dashed to the yard like an arrow to take a look.” What feeling does “一个箭步” show?",
       "optionsMs": [
         "Penat dan tidak mahu jalan",
+        "Takut dan mahu lari",
         "Marah dan mahu menangis",
-        "Tidak sabar mahu melihat",
-        "Takut dan mahu lari"
+        "Tidak sabar mahu melihat"
       ],
       "optionsEn": [
         "Tired and not wanting to walk",
+        "Scared and wanting to run",
         "Angry and wanting to cry",
-        "Eager to see it",
-        "Scared and wanting to run"
+        "Eager to see it"
       ]
     },
     {
       "q": "🏡 小彩虹“装点了院子”，意思是什么？",
       "options": [
-        "把院子弄脏了",
         "把院子扫干净",
-        "把院子变大了",
-        "把院子变美了"
+        "把院子变美了",
+        "把院子弄脏了",
+        "把院子变大了"
       ],
       "marks": 1,
       "py": "xiǎo cǎi hóng zhuāng diǎn le yuàn zi yì si shì shén me",
       "optionsPy": [
-        "bǎ yuàn zi nòng zāng le",
         "bǎ yuàn zi sǎo gān jìng",
-        "bǎ yuàn zi biàn dà le",
-        "bǎ yuàn zi biàn měi le"
+        "bǎ yuàn zi biàn měi le",
+        "bǎ yuàn zi nòng zāng le",
+        "bǎ yuàn zi biàn dà le"
       ],
       "ms": "🏡 Pelangi kecil “装点了院子”. Apakah maksudnya?",
       "en": "🏡 The little rainbow “装点了院子”. What does this mean?",
       "optionsMs": [
-        "Mengotorkan halaman",
         "Menyapu halaman sampai bersih",
-        "Membesarkan halaman",
-        "Menjadikan halaman cantik"
+        "Menjadikan halaman cantik",
+        "Mengotorkan halaman",
+        "Membesarkan halaman"
       ],
       "optionsEn": [
-        "Made the yard dirty",
         "Swept the yard clean",
-        "Made the yard bigger",
-        "Made the yard beautiful"
-      ]
-    },
-    {
-      "q": "👀 爷爷指着小彩虹说：“看，这（　　）爷爷没说谎吧？”",
-      "options": [
-        "耀眼",
-        "证明",
-        "装点",
-        "赠送"
-      ],
-      "marks": 1,
-      "py": "yé ye zhǐ zhe xiǎo cǎi hóng shuō kàn zhè yé ye méi shuō huǎng ba",
-      "optionsPy": [
-        "yào yǎn",
-        "zhèng míng",
-        "zhuāng diǎn",
-        "zèng sòng"
-      ],
-      "ms": "👀 Datuk menunjuk pelangi kecil dan berkata: “Tengok, ini (　　) datuk tidak menipu, kan?”",
-      "en": "👀 Grandpa pointed at the little rainbow: “Look, this (　　) Grandpa didn't lie, right?”",
-      "optionsMs": [
-        "耀眼 (menyilaukan)",
-        "证明 (membuktikan)",
-        "装点 (menghiasi)",
-        "赠送 (menghadiahkan)"
-      ],
-      "optionsEn": [
-        "耀眼 (dazzling)",
-        "证明 (proves)",
-        "装点 (decorates)",
-        "赠送 (gives as a gift)"
+        "Made the yard beautiful",
+        "Made the yard dirty",
+        "Made the yard bigger"
       ]
     }
   ]

@@ -8,17 +8,17 @@
       "q": "哪个词语的意思是“memperkenalkan”？",
       "options": [
         "介绍",
-        "建议",
         "记录",
-        "凡是"
+        "凡是",
+        "建议"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "jiè shào",
-        "jiàn yì",
         "jì lù",
-        "fán shì"
+        "fán shì",
+        "jiàn yì"
       ],
       "ms": "Perkataan manakah bermaksud “memperkenalkan”?",
       "en": "Which word means “introduce”?",
@@ -100,9 +100,9 @@
     {
       "q": "“记录”在马来文里是什么意思？",
       "options": [
+        "lebat",
         "mencadangkan",
         "memperkenalkan",
-        "lebat",
         "mencatat"
       ],
       "marks": 1,
@@ -131,8 +131,8 @@
     {
       "q": "⭐ 看图，《丰收歌》说北斗七星排成什么形状？",
       "options": [
-        "爱心形",
         "三角形",
+        "爱心形",
         "勺子形",
         "圆圈形"
       ],
@@ -140,117 +140,117 @@
       "image": "img/bahasa-cina-tahun-3-unit-13/Q6.png",
       "py": "kàn tú fēng shōu gē shuō běi dǒu qī xīng pái chéng shén me xíng zhuàng",
       "optionsPy": [
-        "ài xīn xíng",
         "sān jiǎo xíng",
+        "ài xīn xíng",
         "sháo zi xíng",
         "yuán quān xíng"
       ],
       "ms": "⭐ Lihat gambar. Menurut 《丰收歌》, tujuh bintang Biduk (北斗七星) tersusun dalam bentuk apa?",
       "en": "⭐ Look at the picture. According to 《丰收歌》, what shape do the seven stars of the Big Dipper form?",
       "optionsMs": [
-        "Bentuk hati",
         "Bentuk segi tiga",
+        "Bentuk hati",
         "Bentuk senduk",
         "Bentuk bulatan"
       ],
       "optionsEn": [
-        "A heart",
         "A triangle",
+        "A heart",
         "A spoon shape",
         "A circle"
       ]
     },
     {
-      "q": "🤝 《丰收歌》中的“万众同心”是什么意思？",
-      "options": [
-        "大家团结一条心",
-        "很多人一起睡觉",
-        "一万个人在唱歌",
-        "大家各做各的事"
-      ],
-      "marks": 1,
-      "py": "fēng shōu gē zhōng de wàn zhòng tóng xīn shì shén me yì si",
-      "optionsPy": [
-        "dà jiā tuán jié yì tiáo xīn",
-        "hěn duō rén yì qǐ shuì jiào",
-        "yī wàn gè rén zài chàng gē",
-        "dà jiā gè zuò gè de shì"
-      ],
-      "ms": "🤝 Apakah maksud “万众同心” dalam 《丰收歌》?",
-      "en": "🤝 What does “万众同心” mean in 《丰收歌》?",
-      "optionsMs": [
-        "Semua orang bersatu hati",
-        "Ramai orang tidur bersama",
-        "Sepuluh ribu orang sedang menyanyi",
-        "Setiap orang buat hal sendiri"
-      ],
-      "optionsEn": [
-        "Everyone is united as one",
-        "Many people sleep together",
-        "Ten thousand people are singing",
-        "Everyone does their own thing"
-      ]
-    },
-    {
       "q": "✨ 哪一样东西最适合用“亮晶晶”来形容？",
       "options": [
-        "黑黑的泥土",
-        "旧旧的鞋子",
+        "天上的星星",
         "软软的面包",
-        "天上的星星"
+        "旧旧的鞋子",
+        "黑黑的泥土"
       ],
       "marks": 1,
       "py": "nǎ yí yàng dōng xī zuì shì hé yòng liàng jīng jīng lái xíng róng",
       "optionsPy": [
-        "hēi hēi de ní tǔ",
-        "jiù jiù de xié zi",
+        "tiān shàng de xīng xīng",
         "ruǎn ruǎn de miàn bāo",
-        "tiān shàng de xīng xīng"
+        "jiù jiù de xié zi",
+        "hēi hēi de ní tǔ"
       ],
       "ms": "✨ Benda manakah paling sesuai digambarkan sebagai “亮晶晶” (berkilau-kilauan)?",
       "en": "✨ Which thing is best described as “亮晶晶” (sparkling)?",
       "optionsMs": [
-        "Tanah yang hitam",
-        "Kasut yang lama",
+        "Bintang di langit",
         "Roti yang lembut",
-        "Bintang di langit"
+        "Kasut yang lama",
+        "Tanah yang hitam"
       ],
       "optionsEn": [
-        "Dark soil",
-        "Old shoes",
+        "Stars in the sky",
         "Soft bread",
-        "Stars in the sky"
+        "Old shoes",
+        "Dark soil"
+      ]
+    },
+    {
+      "q": "🤝 《丰收歌》中的“万众同心”是什么意思？",
+      "options": [
+        "很多人一起睡觉",
+        "大家各做各的事",
+        "一万个人在唱歌",
+        "大家团结一条心"
+      ],
+      "marks": 1,
+      "py": "fēng shōu gē zhōng de wàn zhòng tóng xīn shì shén me yì si",
+      "optionsPy": [
+        "hěn duō rén yì qǐ shuì jiào",
+        "dà jiā gè zuò gè de shì",
+        "yī wàn gè rén zài chàng gē",
+        "dà jiā tuán jié yì tiáo xīn"
+      ],
+      "ms": "🤝 Apakah maksud “万众同心” dalam 《丰收歌》?",
+      "en": "🤝 What does “万众同心” mean in 《丰收歌》?",
+      "optionsMs": [
+        "Ramai orang tidur bersama",
+        "Setiap orang buat hal sendiri",
+        "Sepuluh ribu orang sedang menyanyi",
+        "Semua orang bersatu hati"
+      ],
+      "optionsEn": [
+        "Many people sleep together",
+        "Everyone does their own thing",
+        "Ten thousand people are singing",
+        "Everyone is united as one"
       ]
     },
     {
       "q": "🌳 《丰收歌》说“茂密森林近农村”，“茂密”是什么意思？",
       "options": [
-        "小草又短又细",
+        "树叶又黄又干",
         "树木又多又密",
         "树木又少又矮",
-        "树叶又黄又干"
+        "小草又短又细"
       ],
       "marks": 1,
       "py": "fēng shōu gē shuō mào mì sēn lín jìn nóng cūn mào mì shì shén me yì si",
       "optionsPy": [
-        "xiǎo cǎo yòu duǎn yòu xì",
+        "shù yè yòu huáng yòu gàn",
         "shù mù yòu duō yòu mì",
         "shù mù yòu shǎo yòu ǎi",
-        "shù yè yòu huáng yòu gàn"
+        "xiǎo cǎo yòu duǎn yòu xì"
       ],
       "ms": "🌳 《丰收歌》menyebut “茂密森林近农村”. Apakah maksud “茂密”?",
       "en": "🌳 《丰收歌》 says “茂密森林近农村”. What does “茂密” mean?",
       "optionsMs": [
-        "Rumput pendek dan halus",
+        "Daun kuning dan kering",
         "Pokok banyak dan rapat",
         "Pokok sedikit dan rendah",
-        "Daun kuning dan kering"
+        "Rumput pendek dan halus"
       ],
       "optionsEn": [
-        "Grass is short and thin",
+        "Leaves are yellow and dry",
         "Trees are many and thick",
         "Trees are few and short",
-        "Leaves are yellow and dry"
+        "Grass is short and thin"
       ]
     }
   ]

@@ -8,61 +8,61 @@
       "q": "🐭 读“小老鼠”时，“老”应该读第几声？",
       "options": [
         "第三声",
-        "第四声",
         "第一声",
+        "第四声",
         "第二声"
       ],
       "marks": 1,
       "py": "dú ？ ？ ？ shí lǎo yīng gāi dú dì jǐ shēng",
       "optionsPy": [
         "dì sān shēng",
-        "dì sì shēng",
         "dì yī shēng",
+        "dì sì shēng",
         "dì èr shēng"
       ],
       "ms": "🐭 Semasa menyebut “小老鼠”, “老” dibaca dengan nada ke berapa?",
       "en": "🐭 When we say “小老鼠”, which tone is “老”?",
       "optionsMs": [
         "nada ketiga",
-        "nada keempat",
         "nada pertama",
+        "nada keempat",
         "nada kedua"
       ],
       "optionsEn": [
         "third tone",
-        "fourth tone",
         "first tone",
+        "fourth tone",
         "second tone"
       ]
     },
     {
       "q": "💧 “爷爷到井边打水。”“打水”是什么意思？",
       "options": [
-        "卖水",
-        "喝水",
         "敲打水面",
+        "喝水",
+        "卖水",
         "提水"
       ],
       "marks": 1,
       "py": "yé ye dào jǐng biān dǎ shuǐ dǎ shuǐ shì shén me yì si",
       "optionsPy": [
-        "mài shuǐ",
-        "hē shuǐ",
         "qiāo dǎ shuǐ miàn",
+        "hē shuǐ",
+        "mài shuǐ",
         "tí shuǐ"
       ],
       "ms": "💧 “Datuk ke tepi telaga untuk 打水.” Apakah maksud “打水”?",
       "en": "💧 “Grandpa goes to the well to 打水.” What does “打水” mean?",
       "optionsMs": [
-        "menjual air",
-        "minum air",
         "memukul permukaan air",
+        "minum air",
+        "menjual air",
         "mengambil air"
       ],
       "optionsEn": [
-        "sell water",
-        "drink water",
         "hit the water",
+        "drink water",
+        "sell water",
         "fetch water"
       ]
     },
@@ -132,125 +132,125 @@
       "q": "😄 蚂蚁们找到婴儿鞋，“心花怒放”。“心花怒放”是什么意思？",
       "options": [
         "心里非常高兴",
+        "心里非常害怕",
         "花儿开得很美",
-        "心里非常生气",
-        "心里非常害怕"
+        "心里非常生气"
       ],
       "marks": 1,
       "py": "mǎ yǐ men zhǎo dào yīng ér xié xīn huā nù fàng xīn huā nù fàng shì shén me yì si",
       "optionsPy": [
         "xīn lǐ fēi cháng gāo xìng",
+        "xīn lǐ fēi cháng hài pà",
         "huā ér kāi de hěn měi",
-        "xīn lǐ fēi cháng shēng qì",
-        "xīn lǐ fēi cháng hài pà"
+        "xīn lǐ fēi cháng shēng qì"
       ],
       "ms": "😄 Semut-semut menjumpai kasut bayi dan “心花怒放”. Apakah maksud “心花怒放”?",
       "en": "😄 The ants found the baby shoe and were “心花怒放”. What does “心花怒放” mean?",
       "optionsMs": [
         "Sangat gembira",
+        "Sangat takut",
         "Bunga berkembang dengan cantik",
-        "Sangat marah",
-        "Sangat takut"
+        "Sangat marah"
       ],
       "optionsEn": [
         "Overjoyed",
+        "Very scared",
         "Flowers bloom beautifully",
-        "Very angry",
-        "Very scared"
-      ]
-    },
-    {
-      "q": "🐌 看到蜗牛认真的模样，我们会“哑然失笑”。“哑然失笑”是什么意思？",
-      "options": [
-        "生气地大叫",
-        "哭得很伤心",
-        "说不出话来",
-        "忍不住笑出来"
-      ],
-      "marks": 1,
-      "py": "kàn dào wō niú rèn zhēn de mú yàng wǒ men huì yǎ rán shī xiào yǎ rán shī xiào shì shén me yì si",
-      "optionsPy": [
-        "shēng qì de dà jiào",
-        "kū de hěn shāng xīn",
-        "shuō bu chū huà lái",
-        "rěn bu zhù xiào chū lái"
-      ],
-      "ms": "🐌 Melihat siput yang bersungguh-sungguh, kita akan “哑然失笑”. Apakah maksud “哑然失笑”?",
-      "en": "🐌 Seeing the serious little snail, we will “哑然失笑”. What does “哑然失笑” mean?",
-      "optionsMs": [
-        "Menjerit dengan marah",
-        "Menangis dengan sedih",
-        "Tidak dapat bercakap",
-        "Tidak dapat menahan ketawa"
-      ],
-      "optionsEn": [
-        "Shout angrily",
-        "Cry very sadly",
-        "Be unable to speak",
-        "Can't help laughing"
+        "Very angry"
       ]
     },
     {
       "q": "🧒 小朋友们排队玩滑梯，没有（　　）。",
       "options": [
-        "心花怒放",
         "万众同心",
-        "你争我抢",
-        "哑然失笑"
+        "心花怒放",
+        "哑然失笑",
+        "你争我抢"
       ],
       "marks": 1,
       "py": "xiǎo péng yǒu men pái duì wán huá tī méi yǒu",
       "optionsPy": [
-        "xīn huā nù fàng",
         "wàn zhòng tóng xīn",
-        "nǐ zhēng wǒ qiǎng",
-        "yǎ rán shī xiào"
+        "xīn huā nù fàng",
+        "yǎ rán shī xiào",
+        "nǐ zhēng wǒ qiǎng"
       ],
       "ms": "🧒 Kanak-kanak beratur untuk bermain gelongsor, tiada yang (　　).",
       "en": "🧒 The children queue up for the slide, and nobody is (　　).",
       "optionsMs": [
-        "心花怒放 (sangat gembira)",
         "万众同心 (bersatu hati)",
-        "你争我抢 (berebut-rebut)",
-        "哑然失笑 (tergelak)"
+        "心花怒放 (sangat gembira)",
+        "哑然失笑 (tergelak)",
+        "你争我抢 (berebut-rebut)"
       ],
       "optionsEn": [
-        "心花怒放 (overjoyed)",
         "万众同心 (all united)",
-        "你争我抢 (scrambling and grabbing)",
-        "哑然失笑 (bursting into laughter)"
+        "心花怒放 (overjoyed)",
+        "哑然失笑 (bursting into laughter)",
+        "你争我抢 (scrambling and grabbing)"
+      ]
+    },
+    {
+      "q": "🐌 看到蜗牛认真的模样，我们会“哑然失笑”。“哑然失笑”是什么意思？",
+      "options": [
+        "哭得很伤心",
+        "生气地大叫",
+        "忍不住笑出来",
+        "说不出话来"
+      ],
+      "marks": 1,
+      "py": "kàn dào wō niú rèn zhēn de mú yàng wǒ men huì yǎ rán shī xiào yǎ rán shī xiào shì shén me yì si",
+      "optionsPy": [
+        "kū de hěn shāng xīn",
+        "shēng qì de dà jiào",
+        "rěn bu zhù xiào chū lái",
+        "shuō bu chū huà lái"
+      ],
+      "ms": "🐌 Melihat siput yang bersungguh-sungguh, kita akan “哑然失笑”. Apakah maksud “哑然失笑”?",
+      "en": "🐌 Seeing the serious little snail, we will “哑然失笑”. What does “哑然失笑” mean?",
+      "optionsMs": [
+        "Menangis dengan sedih",
+        "Menjerit dengan marah",
+        "Tidak dapat menahan ketawa",
+        "Tidak dapat bercakap"
+      ],
+      "optionsEn": [
+        "Cry very sadly",
+        "Shout angrily",
+        "Can't help laughing",
+        "Be unable to speak"
       ]
     },
     {
       "q": "🔤 看图，“把钟敲碎”“上山砍柴”“出海捕鱼”中的“敲”“砍”“捕”，都可以换成哪一个字？",
       "options": [
         "打",
-        "抓",
         "拿",
-        "推"
+        "推",
+        "抓"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-16/Q13.png",
       "py": "kàn tú bǎ zhōng qiāo suì shàng shān kǎn chái chū hǎi bǔ yú zhōng de qiāo kǎn bǔ dōu kě yǐ huàn chéng nǎ yí gè zì",
       "optionsPy": [
         "dǎ",
-        "zhuā",
         "ná",
-        "tuī"
+        "tuī",
+        "zhuā"
       ],
       "ms": "🔤 Lihat gambar. Huruf “敲” (ketuk), “砍” (tebang) dan “捕” (tangkap) dalam tiga frasa ini boleh diganti dengan satu huruf yang mana?",
       "en": "🔤 Look at the picture. In these three phrases, “敲” (knock), “砍” (chop) and “捕” (catch) can all be replaced by which one character?",
       "optionsMs": [
         "打",
-        "抓",
         "拿",
-        "推"
+        "推",
+        "抓"
       ],
       "optionsEn": [
         "打",
-        "抓",
         "拿",
-        "推"
+        "推",
+        "抓"
       ]
     }
   ]

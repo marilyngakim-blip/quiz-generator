@@ -8,61 +8,61 @@
       "q": "🏋️ 猎人为什么转身去找同伴帮忙？",
       "options": [
         "拖不动老虎",
-        "枪坏了",
         "天黑了",
-        "肚子饿了"
+        "肚子饿了",
+        "枪坏了"
       ],
       "marks": 1,
       "py": "liè rén wéi shén me zhuǎn shēn qù zhǎo tóng bàn bāng máng",
       "optionsPy": [
         "tuō bu dòng lǎo hǔ",
-        "qiāng huài le",
         "tiān hēi le",
-        "dù zi è le"
+        "dù zi è le",
+        "qiāng huài le"
       ],
       "ms": "Kenapa pemburu berpatah balik untuk mencari kawan membantu?",
       "en": "Why does the hunter go back to look for a companion to help?",
       "optionsMs": [
         "Tidak larat menarik harimau",
-        "Senapangnya rosak",
         "Hari sudah gelap",
-        "Dia lapar"
+        "Dia lapar",
+        "Senapangnya rosak"
       ],
       "optionsEn": [
         "He couldn't drag the tiger",
-        "His gun broke",
         "It got dark",
-        "He was hungry"
+        "He was hungry",
+        "His gun broke"
       ]
     },
     {
       "q": "⛰️ 《小猫和老虎》里，小猫和老虎在哪里遇见？",
       "options": [
         "高山上",
-        "学校里",
         "动物园",
+        "学校里",
         "河边"
       ],
       "marks": 1,
       "py": "xiǎo māo hé lǎo hǔ lǐ xiǎo māo hé lǎo hǔ zài nǎ lǐ yù jiàn",
       "optionsPy": [
         "gāo shān shàng",
-        "xué xiào lǐ",
         "dòng wù yuán",
+        "xué xiào lǐ",
         "hé biān"
       ],
       "ms": "Dalam 《小猫和老虎》 (Anak Kucing dan Harimau), di manakah anak kucing dan harimau bertemu?",
       "en": "In \"The Kitten and the Tiger\", where do the kitten and the tiger meet?",
       "optionsMs": [
         "Di atas gunung",
-        "Di sekolah",
         "Di zoo",
+        "Di sekolah",
         "Di tepi sungai"
       ],
       "optionsEn": [
         "On a high mountain",
-        "At school",
         "At the zoo",
+        "At school",
         "By the river"
       ]
     },
@@ -71,60 +71,60 @@
       "options": [
         "给老虎吃药",
         "把老虎摇下山坡",
-        "把猎人赶走",
-        "叫来很多小猫"
+        "叫来很多小猫",
+        "把猎人赶走"
       ],
       "marks": 1,
       "py": "xiǎo māo yòng shén me fāng fǎ jiù le lǎo hǔ",
       "optionsPy": [
         "gěi lǎo hǔ chī yào",
         "bǎ lǎo hǔ yáo xià shān pō",
-        "bǎ liè rén gǎn zǒu",
-        "jiào lái hěn duō xiǎo māo"
+        "jiào lái hěn duō xiǎo māo",
+        "bǎ liè rén gǎn zǒu"
       ],
       "ms": "🐱 Bagaimanakah kucing kecil menyelamatkan harimau?",
       "en": "🐱 How did the kitten save the tiger?",
       "optionsMs": [
         "memberi harimau ubat",
         "menggolekkan harimau ke bawah bukit",
-        "menghalau pemburu",
-        "memanggil banyak kucing"
+        "memanggil banyak kucing",
+        "menghalau pemburu"
       ],
       "optionsEn": [
         "It gave the tiger medicine",
         "It shook the tiger until it rolled downhill",
-        "It chased off the hunter",
-        "It called many kittens"
+        "It called many kittens",
+        "It chased off the hunter"
       ]
     },
     {
       "q": "💥 突然一声枪响，老虎怎么了？",
       "options": [
-        "大声地吼叫",
-        "跑去咬猎人",
         "爬上了大树",
+        "跑去咬猎人",
+        "大声地吼叫",
         "吓得晕倒了"
       ],
       "marks": 1,
       "py": "tū rán yì shēng qiāng xiǎng lǎo hǔ zěn me le",
       "optionsPy": [
-        "dà shēng de hǒu jiào",
-        "pǎo qù yǎo liè rén",
         "pá shàng le dà shù",
+        "pǎo qù yǎo liè rén",
+        "dà shēng de hǒu jiào",
         "xià de yūn dǎo le"
       ],
       "ms": "Tiba-tiba kedengaran bunyi tembakan. Apakah yang berlaku kepada harimau?",
       "en": "Suddenly there is a gunshot. What happens to the tiger?",
       "optionsMs": [
-        "Mengaum dengan kuat",
-        "Lari menggigit pemburu",
         "Memanjat pokok",
+        "Lari menggigit pemburu",
+        "Mengaum dengan kuat",
         "Pengsan kerana terkejut"
       ],
       "optionsEn": [
-        "Roared loudly",
-        "Ran to bite the hunter",
         "Climbed up a tree",
+        "Ran to bite the hunter",
+        "Roared loudly",
         "It fainted from fright"
       ]
     },
@@ -164,8 +164,8 @@
       "q": "🐰 看图，《龟兔赛泳》里，兔子每天到池塘里做什么？",
       "options": [
         "跟乌龟学游泳",
-        "在池塘边钓鱼",
         "在水边睡大觉",
+        "在池塘边钓鱼",
         "和青蛙捉迷藏"
       ],
       "marks": 1,
@@ -173,22 +173,22 @@
       "py": "kàn tú guī tù sài yǒng lǐ tù zi měi tiān dào chí táng lǐ zuò shén me",
       "optionsPy": [
         "gēn wū guī xué yóu yǒng",
-        "zài chí táng biān diào yú",
         "zài shuǐ biān shuì dà jiào",
+        "zài chí táng biān diào yú",
         "hé qīng wā zhuō mí cáng"
       ],
       "ms": "Lihat gambar. Dalam 《龟兔赛泳》 (Perlumbaan Renang Kura-kura dan Arnab), apakah yang arnab buat setiap hari di kolam?",
       "en": "Look at the picture. In \"The Tortoise and the Hare Swimming Race\", what does the rabbit do at the pond every day?",
       "optionsMs": [
         "Belajar berenang daripada kura-kura",
-        "Memancing di tepi kolam",
         "Tidur di tepi air",
+        "Memancing di tepi kolam",
         "Main sorok-sorok dengan katak"
       ],
       "optionsEn": [
         "Learns swimming from the tortoise",
-        "Fishes by the pond",
         "Sleeps by the water",
+        "Fishes by the pond",
         "Plays hide-and-seek with a frog"
       ]
     },
@@ -196,30 +196,30 @@
       "q": "😳 “猎人抓抓脑袋，涨红着脸下山了。”猎人当时觉得怎样？",
       "options": [
         "很骄傲",
-        "很开心",
         "很饥饿",
+        "很开心",
         "很难为情"
       ],
       "marks": 1,
       "py": "liè rén zhuā zhuā nǎo dài zhàng hóng zhe liǎn xià shān le liè rén dāng shí jué de zěn yàng",
       "optionsPy": [
         "hěn jiāo ào",
-        "hěn kāi xīn",
         "hěn jī è",
+        "hěn kāi xīn",
         "hěn nán wéi qíng"
       ],
       "ms": "\"Pemburu menggaru kepala, mukanya merah lalu turun dari gunung.\" Bagaimanakah perasaan pemburu ketika itu?",
       "en": "\"The hunter scratched his head and went down the mountain red-faced.\" How did the hunter feel?",
       "optionsMs": [
         "Sangat bangga",
-        "Sangat gembira",
         "Sangat lapar",
+        "Sangat gembira",
         "Sangat malu"
       ],
       "optionsEn": [
         "Very proud",
-        "Very happy",
         "Very hungry",
+        "Very happy",
         "Very embarrassed"
       ]
     },
@@ -228,30 +228,30 @@
       "options": [
         "遇到危险要快逃",
         "遇到危险要动脑筋",
-        "朋友有难不用管",
-        "个子大才最厉害"
+        "个子大才最厉害",
+        "朋友有难不用管"
       ],
       "marks": 1,
       "py": "xiǎo māo hé lǎo hǔ gào su wǒ men shén me dào lǐ",
       "optionsPy": [
         "yù dào wēi xiǎn yào kuài táo",
         "yù dào wēi xiǎn yào dòng nǎo jīn",
-        "péng yǒu yǒu nán bú yòng guǎn",
-        "gè zi dà cái zuì lì hài"
+        "gè zi dà cái zuì lì hài",
+        "péng yǒu yǒu nán bú yòng guǎn"
       ],
       "ms": "Apakah pengajaran cerita 《小猫和老虎》?",
       "en": "What lesson does \"The Kitten and the Tiger\" teach us?",
       "optionsMs": [
         "Bila dalam bahaya, lari cepat",
         "Bila dalam bahaya, gunakan akal",
-        "Tak perlu tolong kawan yang susah",
-        "Yang besar saja paling hebat"
+        "Yang besar saja paling hebat",
+        "Tak perlu tolong kawan yang susah"
       ],
       "optionsEn": [
         "Run away fast when in danger",
         "Use your brain when in danger",
-        "No need to help a friend in trouble",
-        "Only the big ones are strong"
+        "Only the big ones are strong",
+        "No need to help a friend in trouble"
       ]
     }
   ]

@@ -5,253 +5,253 @@
   "pinyin": true,
   "questions": [
     {
-      "q": "根据《蔡伦造纸》，把字写在竹简和木简上做成的书，有什么缺点？",
-      "options": [
-        "会发光",
-        "太小了",
-        "非常贵",
-        "非常重"
-      ],
-      "marks": 1,
-      "py": "gēn jù cài lún zào zhǐ bǎ zì xiě zài zhú jiǎn hé mù jiǎn shàng zuò chéng de shū yǒu shén me quē diǎn",
-      "optionsPy": [
-        "huì fā guāng",
-        "tài xiǎo le",
-        "fēi cháng guì",
-        "fēi cháng zhòng"
-      ],
-      "ms": "Berdasarkan teks 'Cai Lun Mencipta Kertas', apakah kelemahan buku yang ditulis pada kepingan buluh dan kayu?",
-      "en": "According to 'Cai Lun Makes Paper', what was the weakness of books written on bamboo and wooden strips?",
-      "optionsMs": [
-        "Bercahaya",
-        "Terlalu kecil",
-        "Sangat mahal",
-        "Sangat berat"
-      ],
-      "optionsEn": [
-        "It glows",
-        "Too small",
-        "Very expensive",
-        "Very heavy"
-      ]
-    },
-    {
       "q": "词语“尊敬”是什么意思？",
       "options": [
-        "很敬重",
         "很害怕",
+        "很讨厌",
         "看不起",
-        "很讨厌"
+        "很敬重"
       ],
       "marks": 1,
       "py": "cí yǔ zūn jìng shì shén me yì si",
       "optionsPy": [
-        "hěn jìng zhòng",
         "hěn hài pà",
+        "hěn tǎo yàn",
         "kàn bu qǐ",
-        "hěn tǎo yàn"
+        "hěn jìng zhòng"
       ],
       "ms": "Apakah maksud perkataan '尊敬'?",
       "en": "What does the word '尊敬' mean?",
       "optionsMs": [
-        "Sangat menghormati",
         "Sangat takut",
+        "Sangat benci",
         "Memandang rendah",
-        "Sangat benci"
+        "Sangat menghormati"
       ],
       "optionsEn": [
-        "To respect highly",
         "To be very afraid",
+        "To hate",
         "To look down on",
-        "To hate"
+        "To respect highly"
       ]
     },
     {
       "q": "在《蔡伦造纸》中，蔡伦是哪个朝代的人？",
       "options": [
-        "明代",
-        "宋代",
         "汉代",
+        "宋代",
+        "明代",
         "唐代"
       ],
       "marks": 1,
       "py": "zài cài lún zào zhǐ zhōng cài lún shì nǎ ge cháo dài de rén",
       "optionsPy": [
-        "míng dài",
-        "sòng dài",
         "hàn dài",
+        "sòng dài",
+        "míng dài",
         "táng dài"
       ],
       "ms": "Dalam teks 'Cai Lun Mencipta Kertas', Cai Lun hidup pada dinasti apa?",
       "en": "In 'Cai Lun Makes Paper', which dynasty did Cai Lun live in?",
       "optionsMs": [
-        "Dinasti Ming",
-        "Dinasti Song",
         "Dinasti Han",
+        "Dinasti Song",
+        "Dinasti Ming",
         "Dinasti Tang"
       ],
       "optionsEn": [
-        "Ming dynasty",
-        "Song dynasty",
         "Han dynasty",
+        "Song dynasty",
+        "Ming dynasty",
         "Tang dynasty"
       ]
     },
     {
       "q": "✏️ 蔡伦想造出怎样的纸，供人们写字？",
       "options": [
-        "又厚又重又硬",
-        "又轻便又省钱",
         "又硬又防水",
-        "又贵又漂亮"
+        "又贵又漂亮",
+        "又轻便又省钱",
+        "又厚又重又硬"
       ],
       "marks": 1,
       "py": "cài lún xiǎng zào chū zěn yàng de zhǐ gōng rén men xiě zì",
       "optionsPy": [
-        "yòu hòu yòu zhòng yòu yìng",
-        "yòu qīng biàn yòu shěng qián",
         "yòu yìng yòu fáng shuǐ",
-        "yòu guì yòu piào liàng"
+        "yòu guì yòu piào liàng",
+        "yòu qīng biàn yòu shěng qián",
+        "yòu hòu yòu zhòng yòu yìng"
       ],
       "ms": "✏️ Cai Lun mahu menghasilkan kertas yang bagaimana untuk orang menulis?",
       "en": "✏️ What kind of paper did Cai Lun want to make for people to write on?",
       "optionsMs": [
-        "Tebal, berat dan keras",
-        "Ringan dan murah",
         "Keras dan kalis air",
-        "Mahal dan cantik"
+        "Mahal dan cantik",
+        "Ringan dan murah",
+        "Tebal, berat dan keras"
       ],
       "optionsEn": [
-        "Thick, heavy and hard",
-        "Light and cheap",
         "Hard and waterproof",
-        "Expensive and pretty"
-      ]
-    },
-    {
-      "q": "🧺 看图，哪一样不是蔡伦造纸用的材料？",
-      "options": [
-        "塑料瓶",
-        "树皮",
-        "破布",
-        "破鱼网"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-3-unit-12/Q5.png",
-      "py": "kàn tú nǎ yí yàng bú shì cài lún zào zhǐ yòng de cái liào",
-      "optionsPy": [
-        "sù liào píng",
-        "shù pí",
-        "pò bù",
-        "pò yú wǎng"
-      ],
-      "ms": "🧺 Lihat gambar. Yang manakah BUKAN bahan yang digunakan Cai Lun untuk membuat kertas?",
-      "en": "🧺 Look at the picture. Which one was NOT a material Cai Lun used to make paper?",
-      "optionsMs": [
-        "Botol plastik",
-        "Kulit kayu",
-        "Kain buruk",
-        "Jala ikan buruk"
-      ],
-      "optionsEn": [
-        "Plastic bottle",
-        "Tree bark",
-        "Old cloth",
-        "Old fishing net"
+        "Expensive and pretty",
+        "Light and cheap",
+        "Thick, heavy and hard"
       ]
     },
     {
       "q": "📜 在《蔡伦造纸》中，纸发明以前，人们最早把字刻在哪里？",
       "options": [
-        "白纸和黑板",
-        "石头和墙壁",
+        "树叶和花瓣",
         "龟甲和兽骨",
-        "树叶和花瓣"
+        "白纸和黑板",
+        "石头和墙壁"
       ],
       "marks": 1,
       "py": "zài cài lún zào zhǐ zhōng zhǐ fā míng yǐ qián rén men zuì zǎo bǎ zì kè zài nǎ lǐ",
       "optionsPy": [
-        "bái zhǐ hé hēi bǎn",
-        "shí tou hé qiáng bì",
+        "shù yè hé huā bàn",
         "guī jiǎ hé shòu gǔ",
-        "shù yè hé huā bàn"
+        "bái zhǐ hé hēi bǎn",
+        "shí tou hé qiáng bì"
       ],
       "ms": "📜 Dalam teks 'Cai Lun Mencipta Kertas', sebelum kertas dicipta, di manakah orang mula-mula mengukir tulisan?",
       "en": "📜 In 'Cai Lun Makes Paper', before paper was invented, where did people first carve words?",
       "optionsMs": [
-        "Kertas putih dan papan hitam",
-        "Batu dan dinding",
+        "Daun dan kelopak bunga",
         "Tempurung kura-kura dan tulang haiwan",
-        "Daun dan kelopak bunga"
+        "Kertas putih dan papan hitam",
+        "Batu dan dinding"
       ],
       "optionsEn": [
-        "White paper and blackboards",
-        "Stones and walls",
+        "Leaves and petals",
         "Tortoise shells and animal bones",
-        "Leaves and petals"
+        "White paper and blackboards",
+        "Stones and walls"
+      ]
+    },
+    {
+      "q": "根据《蔡伦造纸》，把字写在竹简和木简上做成的书，有什么缺点？",
+      "options": [
+        "非常重",
+        "太小了",
+        "非常贵",
+        "会发光"
+      ],
+      "marks": 1,
+      "py": "gēn jù cài lún zào zhǐ bǎ zì xiě zài zhú jiǎn hé mù jiǎn shàng zuò chéng de shū yǒu shén me quē diǎn",
+      "optionsPy": [
+        "fēi cháng zhòng",
+        "tài xiǎo le",
+        "fēi cháng guì",
+        "huì fā guāng"
+      ],
+      "ms": "Berdasarkan teks 'Cai Lun Mencipta Kertas', apakah kelemahan buku yang ditulis pada kepingan buluh dan kayu?",
+      "en": "According to 'Cai Lun Makes Paper', what was the weakness of books written on bamboo and wooden strips?",
+      "optionsMs": [
+        "Sangat berat",
+        "Terlalu kecil",
+        "Sangat mahal",
+        "Bercahaya"
+      ],
+      "optionsEn": [
+        "Very heavy",
+        "Too small",
+        "Very expensive",
+        "It glows"
       ]
     },
     {
       "q": "“蔡伦胸怀大志”中，“胸怀大志”是什么意思？",
       "options": [
-        "心里很害怕",
         "胸口很大很宽",
-        "喜欢大声说话",
-        "有远大的理想"
+        "心里很害怕",
+        "有远大的理想",
+        "喜欢大声说话"
       ],
       "marks": 1,
       "py": "cài lún xiōng huái dà zhì zhōng xiōng huái dà zhì shì shén me yì si",
       "optionsPy": [
-        "xīn lǐ hěn hài pà",
         "xiōng kǒu hěn dà hěn kuān",
-        "xǐ huan dà shēng shuō huà",
-        "yǒu yuǎn dà de lǐ xiǎng"
+        "xīn lǐ hěn hài pà",
+        "yǒu yuǎn dà de lǐ xiǎng",
+        "xǐ huan dà shēng shuō huà"
       ],
       "ms": "Dalam 'Cai Lun 胸怀大志', apakah maksud '胸怀大志'?",
       "en": "In 'Cai Lun 胸怀大志', what does '胸怀大志' mean?",
       "optionsMs": [
-        "Sangat takut",
         "Dada besar dan lebar",
-        "Suka bercakap kuat",
-        "Mempunyai cita-cita besar"
+        "Sangat takut",
+        "Mempunyai cita-cita besar",
+        "Suka bercakap kuat"
       ],
       "optionsEn": [
-        "Very scared",
         "Having a big wide chest",
-        "Likes to talk loudly",
-        "Having great ambitions"
+        "Very scared",
+        "Having great ambitions",
+        "Likes to talk loudly"
+      ]
+    },
+    {
+      "q": "🧺 看图，哪一样不是蔡伦造纸用的材料？",
+      "options": [
+        "破布",
+        "树皮",
+        "破鱼网",
+        "塑料瓶"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-cina-tahun-3-unit-12/Q5.png",
+      "py": "kàn tú nǎ yí yàng bú shì cài lún zào zhǐ yòng de cái liào",
+      "optionsPy": [
+        "pò bù",
+        "shù pí",
+        "pò yú wǎng",
+        "sù liào píng"
+      ],
+      "ms": "🧺 Lihat gambar. Yang manakah BUKAN bahan yang digunakan Cai Lun untuk membuat kertas?",
+      "en": "🧺 Look at the picture. Which one was NOT a material Cai Lun used to make paper?",
+      "optionsMs": [
+        "Kain buruk",
+        "Kulit kayu",
+        "Jala ikan buruk",
+        "Botol plastik"
+      ],
+      "optionsEn": [
+        "Old cloth",
+        "Tree bark",
+        "Old fishing net",
+        "Plastic bottle"
       ]
     },
     {
       "q": "🔢 看造纸步骤图，“蒸煮”之后是哪一步？",
       "options": [
         "打碎",
+        "烧掉",
         "涂颜色",
-        "晾晒",
-        "烧掉"
+        "晾晒"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-12/Q9.png",
       "py": "kàn zào zhǐ bù zhòu tú zhēng zhǔ zhī hòu shì nǎ yí bù",
       "optionsPy": [
         "dǎ suì",
+        "shāo diào",
         "tú yán sè",
-        "liàng shài",
-        "shāo diào"
+        "liàng shài"
       ],
       "ms": "🔢 Lihat gambar langkah membuat kertas. Apakah langkah selepas 'mengukus dan merebus'?",
       "en": "🔢 Look at the paper-making steps. Which step comes after 'steaming and boiling'?",
       "optionsMs": [
         "Menumbuk hancur",
+        "Membakar",
         "Mewarnakan",
-        "Menjemur",
-        "Membakar"
+        "Menjemur"
       ],
       "optionsEn": [
         "Pound into pieces",
+        "Burn it",
         "Colour it",
-        "Dry it in the sun",
-        "Burn it"
+        "Dry it in the sun"
       ]
     }
   ]

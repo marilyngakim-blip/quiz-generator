@@ -7,109 +7,109 @@
     {
       "q": "💧 读“雨点”的时候，“雨”应该读第几声？",
       "options": [
-        "第一声",
-        "第四声",
-        "第二声",
-        "第三声"
-      ],
-      "marks": 1,
-      "py": "dú ？ ？ de shí hou yǔ yīng gāi dú dì jǐ shēng",
-      "optionsPy": [
-        "dì yī shēng",
-        "dì sì shēng",
-        "dì èr shēng",
-        "dì sān shēng"
-      ],
-      "ms": "💧 Semasa menyebut “雨点”, “雨” dibaca dengan nada ke berapa?",
-      "en": "💧 When we say “雨点”, which tone is “雨”?",
-      "optionsMs": [
-        "nada pertama",
-        "nada keempat",
-        "nada kedua",
-        "nada ketiga"
-      ],
-      "optionsEn": [
-        "first tone",
-        "fourth tone",
-        "second tone",
-        "third tone"
-      ]
-    },
-    {
-      "q": "☔ 读“雨天”的时候，“雨”应该读第几声？",
-      "options": [
         "第三声",
-        "第二声",
         "第四声",
+        "第二声",
         "第一声"
       ],
       "marks": 1,
       "py": "dú ？ ？ de shí hou yǔ yīng gāi dú dì jǐ shēng",
       "optionsPy": [
         "dì sān shēng",
-        "dì èr shēng",
         "dì sì shēng",
+        "dì èr shēng",
         "dì yī shēng"
+      ],
+      "ms": "💧 Semasa menyebut “雨点”, “雨” dibaca dengan nada ke berapa?",
+      "en": "💧 When we say “雨点”, which tone is “雨”?",
+      "optionsMs": [
+        "nada ketiga",
+        "nada keempat",
+        "nada kedua",
+        "nada pertama"
+      ],
+      "optionsEn": [
+        "third tone",
+        "fourth tone",
+        "second tone",
+        "first tone"
+      ]
+    },
+    {
+      "q": "☔ 读“雨天”的时候，“雨”应该读第几声？",
+      "options": [
+        "第三声",
+        "第一声",
+        "第四声",
+        "第二声"
+      ],
+      "marks": 1,
+      "py": "dú ？ ？ de shí hou yǔ yīng gāi dú dì jǐ shēng",
+      "optionsPy": [
+        "dì sān shēng",
+        "dì yī shēng",
+        "dì sì shēng",
+        "dì èr shēng"
       ],
       "ms": "☔ Semasa menyebut “雨天”, “雨” dibaca dengan nada ke berapa?",
       "en": "☔ When we say “雨天”, which tone is “雨”?",
       "optionsMs": [
         "nada ketiga",
-        "nada kedua",
+        "nada pertama",
         "nada keempat",
-        "nada pertama"
+        "nada kedua"
       ],
       "optionsEn": [
         "third tone",
-        "second tone",
+        "first tone",
         "fourth tone",
-        "first tone"
+        "second tone"
       ]
     },
     {
       "q": "📄 折纸船以前，要先准备什么形状的纸？",
       "options": [
+        "圆形",
         "心形",
-        "星形",
         "正方形",
-        "圆形"
+        "星形"
       ],
       "marks": 1,
       "py": "zhé zhǐ chuán yǐ qián yào xiān zhǔn bèi shén me xíng zhuàng de zhǐ",
       "optionsPy": [
+        "yuán xíng",
         "xīn xíng",
-        "xīng xíng",
         "zhèng fāng xíng",
-        "yuán xíng"
+        "xīng xíng"
       ],
       "ms": "📄 Sebelum melipat kapal, kertas berbentuk apa perlu disediakan?",
       "en": "📄 What shape of paper do you need to fold a boat?",
       "optionsMs": [
+        "bulat",
         "hati",
-        "bintang",
         "segi empat sama",
-        "bulat"
+        "bintang"
       ],
       "optionsEn": [
+        "round",
         "heart-shaped",
-        "star-shaped",
         "square",
-        "round"
+        "star-shaped"
       ]
     },
     {
       "q": "哪个词语的意思是“meneruskan”？",
       "options": [
-        "维持",
         "飘落",
+        "维持",
         "互助",
         "继续"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "wéi chí",
         "piāo luò",
+        "wéi chí",
         "hù zhù",
         "jì xù"
       ],
@@ -131,126 +131,126 @@
     {
       "q": "📝 看图，说明折纸船的步骤时，哪组词语排得最好？",
       "options": [
-        "首先、最后、接着",
+        "最后、接着、首先",
         "首先、接着、最后",
-        "接着、首先、最后",
-        "最后、接着、首先"
+        "首先、最后、接着",
+        "接着、首先、最后"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-07/Q9.png",
       "py": "kàn tú shuō míng zhé zhǐ chuán de bù zhòu shí nǎ zǔ cí yǔ pái de zuì hǎo",
       "optionsPy": [
-        "shǒu xiān zuì hòu jiē zhe",
+        "zuì hòu jiē zhe shǒu xiān",
         "shǒu xiān jiē zhe zuì hòu",
-        "jiē zhe shǒu xiān zuì hòu",
-        "zuì hòu jiē zhe shǒu xiān"
+        "shǒu xiān zuì hòu jiē zhe",
+        "jiē zhe shǒu xiān zuì hòu"
       ],
       "ms": "Lihat gambar. Apabila menerangkan langkah melipat perahu kertas, kumpulan perkataan manakah yang paling betul susunannya?",
       "en": "Look at the picture. When explaining the steps to fold a paper boat, which order of words is best?",
       "optionsMs": [
-        "Mula-mula, akhirnya, kemudian",
+        "Akhirnya, kemudian, mula-mula",
         "Mula-mula, kemudian, akhirnya",
-        "Kemudian, mula-mula, akhirnya",
-        "Akhirnya, kemudian, mula-mula"
+        "Mula-mula, akhirnya, kemudian",
+        "Kemudian, mula-mula, akhirnya"
       ],
       "optionsEn": [
-        "First, finally, next",
+        "Finally, next, first",
         "First, next, finally",
-        "Next, first, finally",
-        "Finally, next, first"
+        "First, finally, next",
+        "Next, first, finally"
       ]
     },
     {
       "q": "🔤 “给小船加上遮篷吧”，句子里的“给”可以用哪个字代替？",
       "options": [
         "为",
+        "被",
         "从",
-        "和",
-        "被"
+        "和"
       ],
       "marks": 1,
       "py": "gěi xiǎo chuán jiā shàng zhē péng ba jù zi lǐ de gěi kě yǐ yòng nǎ ge zì dài tì",
       "optionsPy": [
         "wèi",
+        "bèi",
         "cóng",
-        "hé",
-        "bèi"
+        "hé"
       ],
       "ms": "\"给 perahu kecil ditambah bumbung.\" Perkataan \"给\" dalam ayat ini boleh diganti dengan perkataan apa?",
       "en": "\"Add a canopy 给 the little boat.\" Which word can replace \"给\" in this sentence?",
       "optionsMs": [
         "为 (untuk)",
+        "被 (oleh)",
         "从 (dari)",
-        "和 (dan)",
-        "被 (oleh)"
+        "和 (dan)"
       ],
       "optionsEn": [
         "为 (for)",
+        "被 (by)",
         "从 (from)",
-        "和 (and)",
-        "被 (by)"
+        "和 (and)"
       ]
     },
     {
       "q": "😢 你的纸船沉了，弟弟难过得哭了。你会怎样做？",
       "options": [
-        "把纸全部丢掉",
         "叫他不要烦我",
         "笑他是爱哭鬼",
+        "把纸全部丢掉",
         "安慰他再折一只"
       ],
       "marks": 1,
       "py": "nǐ de zhǐ chuán chén le dì di nán guò de kū le nǐ huì zěn yàng zuò",
       "optionsPy": [
-        "bǎ zhǐ quán bù diū diào",
         "jiào tā bú yào fán wǒ",
         "xiào tā shì ài kū guǐ",
+        "bǎ zhǐ quán bù diū diào",
         "ān wèi tā zài zhé yì zhī"
       ],
       "ms": "Perahu kertas kamu tenggelam dan adik menangis kerana sedih. Apakah yang akan kamu lakukan?",
       "en": "Your paper boat sank and your little brother is crying. What would you do?",
       "optionsMs": [
-        "Buang semua kertas",
         "Suruh dia jangan ganggu",
         "Ejek dia cengeng",
+        "Buang semua kertas",
         "Pujuk dia dan lipat sebuah lagi"
       ],
       "optionsEn": [
-        "Throw all the paper away",
         "Tell him not to bother me",
         "Tease him as a crybaby",
+        "Throw all the paper away",
         "Comfort him and fold another one"
       ]
     },
     {
       "q": "🌱 雨天能带给人们什么好处？",
       "options": [
-        "可以晒太阳",
+        "衣服容易干",
         "植物有水喝",
-        "路上不塞车",
-        "衣服容易干"
+        "可以晒太阳",
+        "路上不塞车"
       ],
       "marks": 1,
       "py": "yǔ tiān néng dài gěi rén men shén me hǎo chù",
       "optionsPy": [
-        "kě yǐ shài tài yáng",
+        "yī fú róng yì gàn",
         "zhí wù yǒu shuǐ hē",
-        "lù shàng bù sāi chē",
-        "yī fú róng yì gàn"
+        "kě yǐ shài tài yáng",
+        "lù shàng bù sāi chē"
       ],
       "ms": "Apakah kebaikan hari hujan kepada manusia?",
       "en": "What good things can rainy days bring?",
       "optionsMs": [
-        "Boleh berjemur",
+        "Baju cepat kering",
         "Tumbuhan dapat air",
-        "Jalan tidak sesak",
-        "Baju cepat kering"
+        "Boleh berjemur",
+        "Jalan tidak sesak"
       ],
       "optionsEn": [
-        "You can sunbathe",
+        "Clothes dry quickly",
         "Plants get water",
-        "No traffic jams",
-        "Clothes dry quickly"
+        "You can sunbathe",
+        "No traffic jams"
       ]
     }
   ]

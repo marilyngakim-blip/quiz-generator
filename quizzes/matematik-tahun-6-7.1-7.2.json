@@ -7,9 +7,9 @@
     {
       "q": "比例尺是用来表示什么？",
       "options": [
-        "实际距离与时间的比",
         "两个数量的差",
         "地图的面积",
+        "实际距离与时间的比",
         "地图上的长度与实际距离的比"
       ],
       "marks": 1,
@@ -17,21 +17,21 @@
       "ms": "Skala peta digunakan untuk menunjukkan apa?",
       "en": "What does a map scale show?",
       "optionsPy": [
-        "shí jì jù lí yǔ shí jiān de bǐ",
         "liǎng gè shù liàng de chà",
         "dì tú de miàn jī",
+        "shí jì jù lí yǔ shí jiān de bǐ",
         "dì tú shàng de cháng dù yǔ shí jì jù lí de bǐ"
       ],
       "optionsMs": [
-        "Nisbah jarak sebenar kepada masa",
         "Beza antara dua kuantiti",
         "Luas peta",
+        "Nisbah jarak sebenar kepada masa",
         "Nisbah panjang pada peta kepada jarak sebenar"
       ],
       "optionsEn": [
-        "The ratio of actual distance to time",
         "The difference between two quantities",
         "The area of the map",
+        "The ratio of actual distance to time",
         "The ratio of length on the map to actual distance"
       ]
     },
@@ -39,9 +39,9 @@
       "q": "比例尺 “1 : 100 000” 也可以写作什么？",
       "options": [
         "1 cm 代表 10 km",
-        "1 m 代表 1 km",
+        "1 cm 代表 100 km",
         "1 cm 代表 1 km",
-        "1 cm 代表 100 km"
+        "1 m 代表 1 km"
       ],
       "marks": 1,
       "py": "bǐ lì chǐ yě kě yǐ xiě zuò shén me",
@@ -55,22 +55,22 @@
       ],
       "optionsMs": [
         "1 cm mewakili 10 km",
-        "1 m mewakili 1 km",
+        "1 cm mewakili 100 km",
         "1 cm mewakili 1 km",
-        "1 cm mewakili 100 km"
+        "1 m mewakili 1 km"
       ],
       "optionsEn": [
         "1 cm represents 10 km",
-        "1 m represents 1 km",
+        "1 cm represents 100 km",
         "1 cm represents 1 km",
-        "1 cm represents 100 km"
+        "1 m represents 1 km"
       ]
     },
     {
       "q": "比例尺是 1 cm 代表 1 km。地图上 3 cm 代表实际距离多少？",
       "options": [
-        "6 km",
         "300 km",
+        "6 km",
         "30 km",
         "3 km"
       ],
@@ -97,8 +97,8 @@
       "options": [
         "6 : 5",
         "3 : 2",
-        "2 : 5",
-        "5 : 6"
+        "5 : 6",
+        "2 : 5"
       ],
       "marks": 1,
       "py": "bǎ huà wéi zuì jiǎn bǐ",
@@ -123,8 +123,8 @@
       "options": [
         "比例尺",
         "横向（x 轴）的数值",
-        "距离原点 3 km",
-        "直向（y 轴）的数值"
+        "直向（y 轴）的数值",
+        "距离原点 3 km"
       ],
       "marks": 1,
       "py": "zài dí kǎ ěr píng miàn tú shàng zuò biāo zhōng de biǎo shì shén me",
@@ -133,60 +133,60 @@
       "optionsPy": [
         "bǐ lì chǐ",
         "héng xiàng zhóu de shù zhí",
-        "jù lí yuán diǎn",
-        "zhí xiàng zhóu de shù zhí"
+        "zhí xiàng zhóu de shù zhí",
+        "jù lí yuán diǎn"
       ],
       "optionsMs": [
         "Skala",
         "Nilai mengufuk (paksi-x)",
-        "3 km dari asalan",
-        "Nilai mencancang (paksi-y)"
+        "Nilai mencancang (paksi-y)",
+        "3 km dari asalan"
       ],
       "optionsEn": [
         "Scale",
         "The horizontal (x-axis) value",
-        "3 km from the origin",
-        "The vertical (y-axis) value"
+        "The vertical (y-axis) value",
+        "3 km from the origin"
       ]
     },
     {
       "q": "坐标 (0, 0) 的点称为什么？",
       "options": [
-        "中点",
+        "顶点",
         "圆心",
         "原点",
-        "顶点"
+        "中点"
       ],
       "marks": 1,
       "py": "zuò biāo de diǎn chēng wéi shén me",
       "ms": "Apakah nama titik dengan koordinat (0, 0)?",
       "en": "What is the point with coordinates (0, 0) called?",
       "optionsPy": [
-        "zhōng diǎn",
+        "dǐng diǎn",
         "yuán xīn",
         "yuán diǎn",
-        "dǐng diǎn"
+        "zhōng diǎn"
       ],
       "optionsMs": [
-        "Titik tengah",
+        "Bucu",
         "Pusat bulatan",
         "Asalan",
-        "Bucu"
+        "Titik tengah"
       ],
       "optionsEn": [
-        "Midpoint",
+        "Vertex",
         "Centre of a circle",
         "Origin",
-        "Vertex"
+        "Midpoint"
       ]
     },
     {
       "q": "根据地图，中药店的坐标是什么？",
       "options": [
+        "(2, 4)",
         "(4, 5)",
-        "(5, 4)",
         "(5, 5)",
-        "(2, 4)"
+        "(5, 4)"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S13_Q9.png",
@@ -198,8 +198,8 @@
       "q": "根据地图，坐标 (2, 4) 是哪个地点？",
       "options": [
         "钟表行",
-        "巴士站",
         "照相馆",
+        "巴士站",
         "中药店"
       ],
       "marks": 1,
@@ -209,20 +209,20 @@
       "en": "Based on the map, which place is at the coordinates (2, 4)?",
       "optionsPy": [
         "zhōng biǎo xíng",
-        "bā shì zhàn",
         "zhào xiàng guǎn",
+        "bā shì zhàn",
         "zhōng yào diàn"
       ],
       "optionsMs": [
         "Kedai jam",
-        "Stesen bas",
         "Studio gambar",
+        "Stesen bas",
         "Kedai ubat Cina"
       ],
       "optionsEn": [
         "Watch shop",
-        "Bus station",
         "Photo studio",
+        "Bus station",
         "Chinese medicine shop"
       ]
     },
@@ -230,9 +230,9 @@
       "q": "根据地图，巴士站与照相馆的横向距离是实际多少？",
       "options": [
         "2 km",
+        "4 km",
         "6 km",
-        "1 km",
-        "4 km"
+        "1 km"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S13_Q9.png",
@@ -241,37 +241,11 @@
       "en": "Based on the map, what is the actual horizontal distance between the bus station and the photo studio?"
     },
     {
-      "q": "一个班有男生 18 人，女生 24 人。男生人数与全班人数的最简比是多少？",
-      "options": [
-        "4 : 3",
-        "3 : 7",
-        "3 : 4",
-        "7 : 3"
-      ],
-      "marks": 1,
-      "py": "yí gè bān yǒu nán shēng rén nǚ shēng rén nán shēng rén shù yǔ quán bān rén shù de zuì jiǎn bǐ shì duō shǎo",
-      "ms": "Dalam sebuah kelas ada 18 murid lelaki dan 24 murid perempuan. Apakah nisbah termudah murid lelaki kepada semua murid kelas?",
-      "en": "A class has 18 boys and 24 girls. What is the simplest ratio of boys to the whole class?"
-    },
-    {
-      "q": "韵莹早餐用了 RM2、午餐 RM6、晚餐 RM4，文具 RM10。三餐支出与文具支出的最简比是多少？",
-      "options": [
-        "2 : 5",
-        "6 : 5",
-        "5 : 6",
-        "3 : 5"
-      ],
-      "marks": 1,
-      "py": "yùn yíng zǎo cān yòng le wǔ cān wǎn cān wén jù sān cān zhī chū yǔ wén jù zhī chū de zuì jiǎn bǐ shì duō shǎo",
-      "ms": "Yun Ying membelanjakan RM2 untuk sarapan, RM6 untuk makan tengah hari, RM4 untuk makan malam dan RM10 untuk alat tulis. Apakah nisbah termudah belanja tiga kali makan kepada belanja alat tulis?",
-      "en": "Yun Ying spent RM2 on breakfast, RM6 on lunch, RM4 on dinner and RM10 on stationery. What is the simplest ratio of the three meals to the stationery?"
-    },
-    {
       "q": "地图的比例尺是 1 : 300 000。地图上的 3 cm 代表实际距离多少？",
       "options": [
         "0.9 km",
-        "3 km",
         "9 km",
+        "3 km",
         "90 km"
       ],
       "marks": 1,
@@ -280,25 +254,12 @@
       "en": "A map has a scale of 1 : 300 000. What actual distance does 3 cm on the map represent?"
     },
     {
-      "q": "糖与面粉的比是 2 : 7。面粉用了 350 g，糖用了多少？",
-      "options": [
-        "70 g",
-        "1 225 g",
-        "175 g",
-        "100 g"
-      ],
-      "marks": 1,
-      "py": "táng yǔ miàn fěn de bǐ shì miàn fěn yòng le táng yòng le duō shǎo",
-      "ms": "Nisbah gula kepada tepung ialah 2 : 7. Jika 350 g tepung digunakan, berapakah gula yang digunakan?",
-      "en": "The ratio of sugar to flour is 2 : 7. If 350 g of flour is used, how much sugar is used?"
-    },
-    {
       "q": "把 1.5 : 2 化为最简比。",
       "options": [
+        "15 : 2",
         "3 : 4",
-        "2 : 3",
         "4 : 3",
-        "15 : 2"
+        "2 : 3"
       ],
       "marks": 1,
       "py": "bǎ huà wéi zuì jiǎn bǐ",
@@ -308,9 +269,9 @@
     {
       "q": "根据地图，家与图书馆的横向实际距离是多少？",
       "options": [
-        "5 km",
-        "50 km",
         "1 km",
+        "50 km",
+        "5 km",
         "3 km"
       ],
       "marks": 1,
@@ -322,10 +283,10 @@
     {
       "q": "根据地图，家与图书馆的直向实际距离是多少？",
       "options": [
-        "2 km",
         "5 km",
-        "3 km",
-        "30 km"
+        "30 km",
+        "2 km",
+        "3 km"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S13_Q17.png",
@@ -334,26 +295,12 @@
       "en": "Based on the map, what is the actual vertical distance between the house and the library?"
     },
     {
-      "q": "根据地图，从家先横向再直向走到图书馆，实际共走了多少？",
-      "options": [
-        "6 km",
-        "8 km",
-        "2 km",
-        "15 km"
-      ],
-      "marks": 1,
-      "image": "img/matematik-tahun-6/S13_Q17.png",
-      "py": "gēn jù dì tú cóng jiā xiān héng xiàng zài zhí xiàng zǒu dào tú shū guǎn shí jì gòng zǒu le duō shǎo",
-      "ms": "Berdasarkan peta, seseorang berjalan dari rumah ke perpustakaan secara mengufuk dahulu, kemudian mencancang. Berapakah jumlah jarak sebenar?",
-      "en": "Based on the map, someone walks from the house to the library, horizontally first and then vertically. What is the total actual distance?"
-    },
-    {
       "q": "哥哥与弟弟的年龄比是 5 : 3。哥哥 15 岁，弟弟几岁？",
       "options": [
-        "25 岁",
+        "9 岁",
         "3 岁",
         "13 岁",
-        "9 岁"
+        "25 岁"
       ],
       "marks": 1,
       "py": "gē gē yǔ dì di de nián líng bǐ shì gē gē suì dì di jǐ suì",
@@ -366,17 +313,70 @@
         "suì"
       ],
       "optionsMs": [
-        "25 tahun",
+        "9 tahun",
         "3 tahun",
         "13 tahun",
-        "9 tahun"
+        "25 tahun"
       ],
       "optionsEn": [
-        "25 years old",
+        "9 years old",
         "3 years old",
         "13 years old",
-        "9 years old"
+        "25 years old"
       ]
+    },
+    {
+      "q": "一个班有男生 18 人，女生 24 人。男生人数与全班人数的最简比是多少？",
+      "options": [
+        "3 : 7",
+        "4 : 3",
+        "7 : 3",
+        "3 : 4"
+      ],
+      "marks": 1,
+      "py": "yí gè bān yǒu nán shēng rén nǚ shēng rén nán shēng rén shù yǔ quán bān rén shù de zuì jiǎn bǐ shì duō shǎo",
+      "ms": "Dalam sebuah kelas ada 18 murid lelaki dan 24 murid perempuan. Apakah nisbah termudah murid lelaki kepada semua murid kelas?",
+      "en": "A class has 18 boys and 24 girls. What is the simplest ratio of boys to the whole class?"
+    },
+    {
+      "q": "韵莹早餐用了 RM2、午餐 RM6、晚餐 RM4，文具 RM10。三餐支出与文具支出的最简比是多少？",
+      "options": [
+        "5 : 6",
+        "3 : 5",
+        "6 : 5",
+        "2 : 5"
+      ],
+      "marks": 1,
+      "py": "yùn yíng zǎo cān yòng le wǔ cān wǎn cān wén jù sān cān zhī chū yǔ wén jù zhī chū de zuì jiǎn bǐ shì duō shǎo",
+      "ms": "Yun Ying membelanjakan RM2 untuk sarapan, RM6 untuk makan tengah hari, RM4 untuk makan malam dan RM10 untuk alat tulis. Apakah nisbah termudah belanja tiga kali makan kepada belanja alat tulis?",
+      "en": "Yun Ying spent RM2 on breakfast, RM6 on lunch, RM4 on dinner and RM10 on stationery. What is the simplest ratio of the three meals to the stationery?"
+    },
+    {
+      "q": "糖与面粉的比是 2 : 7。面粉用了 350 g，糖用了多少？",
+      "options": [
+        "175 g",
+        "100 g",
+        "70 g",
+        "1 225 g"
+      ],
+      "marks": 1,
+      "py": "táng yǔ miàn fěn de bǐ shì miàn fěn yòng le táng yòng le duō shǎo",
+      "ms": "Nisbah gula kepada tepung ialah 2 : 7. Jika 350 g tepung digunakan, berapakah gula yang digunakan?",
+      "en": "The ratio of sugar to flour is 2 : 7. If 350 g of flour is used, how much sugar is used?"
+    },
+    {
+      "q": "根据地图，从家先横向再直向走到图书馆，实际共走了多少？",
+      "options": [
+        "15 km",
+        "6 km",
+        "2 km",
+        "8 km"
+      ],
+      "marks": 1,
+      "image": "img/matematik-tahun-6/S13_Q17.png",
+      "py": "gēn jù dì tú cóng jiā xiān héng xiàng zài zhí xiàng zǒu dào tú shū guǎn shí jì gòng zǒu le duō shǎo",
+      "ms": "Berdasarkan peta, seseorang berjalan dari rumah ke perpustakaan secara mengufuk dahulu, kemudian mencancang. Berapakah jumlah jarak sebenar?",
+      "en": "Based on the map, someone walks from the house to the library, horizontally first and then vertically. What is the total actual distance?"
     }
   ]
 }

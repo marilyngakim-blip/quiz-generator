@@ -8,9 +8,9 @@
       "q": "一条绳子长 12.6 m，被平均剪成 7 段。每段绳子长多少？",
       "options": [
         "1.8 m",
-        "18 m",
+        "0.18 m",
         "1.6 m",
-        "0.18 m"
+        "18 m"
       ],
       "marks": 1,
       "py": "yì tiáo shéng zi cháng bèi píng jūn jiǎn chéng duàn měi duàn shéng zi cháng duō shǎo",
@@ -33,8 +33,8 @@
     {
       "q": "妈妈买了 2.4 kg 糖，用去 ¼。她用去多少糖？",
       "options": [
-        "6 kg",
         "0.24 kg",
+        "6 kg",
         "1.8 kg",
         "0.6 kg"
       ],
@@ -59,10 +59,10 @@
     {
       "q": "50 的 20% 是多少？",
       "options": [
-        "20",
+        "100",
         "5",
         "10",
-        "100"
+        "20"
       ],
       "marks": 1,
       "py": "de shì duō shǎo",
@@ -111,8 +111,8 @@
     {
       "q": "根据价格表，买 2 支钢笔和 1 盒彩色笔共需多少钱？",
       "options": [
-        "RM22.05",
         "RM21.20",
+        "RM22.05",
         "RM22.50",
         "RM17.70"
       ],
@@ -127,8 +127,8 @@
       "options": [
         "RM10.50",
         "RM39.50",
-        "RM46.50",
-        "RM39.05"
+        "RM39.05",
+        "RM46.50"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S4_Q9.png",
@@ -167,8 +167,8 @@
       "options": [
         "48 kg",
         "32 kg",
-        "20 kg",
-        "128 kg"
+        "128 kg",
+        "20 kg"
       ],
       "marks": 1,
       "py": "bà bà de tǐ zhòng shì ā lǐ de tǐ zhòng bǐ bà bà qīng ā lǐ de tǐ zhòng shì duō shǎo",
@@ -176,25 +176,12 @@
       "en": "Father weighs 80 kg. Ali weighs 60% less than his father. What is Ali's weight?"
     },
     {
-      "q": "一段路长 2.4 km。小芳已走了全程的 75%。她还剩多少 m 未走？",
-      "options": [
-        "60 m",
-        "600 m",
-        "2 325 m",
-        "1 800 m"
-      ],
-      "marks": 1,
-      "py": "yí duàn lù cháng xiǎo fāng yǐ zǒu le quán chéng de tā hái shèng duō shǎo wèi zǒu",
-      "ms": "Panjang sebatang jalan ialah 2.4 km. Xiao Fang telah berjalan 75% daripada jarak itu. Berapa m lagikah yang belum dilaluinya?",
-      "en": "A road is 2.4 km long. Xiao Fang has walked 75% of the way. How many m does she have left?"
-    },
-    {
       "q": "丽娜每月储蓄 RM45.50。她一年共储蓄多少钱？",
       "options": [
-        "RM456",
         "RM564",
-        "RM91",
-        "RM546"
+        "RM546",
+        "RM456",
+        "RM91"
       ],
       "marks": 1,
       "py": "lì nà měi yuè chǔ xù tā yì nián gòng chǔ xù duō shǎo qián",
@@ -204,10 +191,10 @@
     {
       "q": "下列哪项运算的答案最大？",
       "options": [
-        "2 ÷ 0.5",
         "2 + 0.5",
         "2 × 0.5",
-        "2 − 0.5"
+        "2 − 0.5",
+        "2 ÷ 0.5"
       ],
       "marks": 1,
       "py": "xià liè nǎ xiàng yùn suàn de dá àn zuì dà",
@@ -217,10 +204,10 @@
     {
       "q": "根据表，五月回收了多少纸张？",
       "options": [
-        "204 kg",
-        "476 kg",
         "884 kg",
-        "710 kg"
+        "204 kg",
+        "710 kg",
+        "476 kg"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S4_Q17.png",
@@ -229,12 +216,25 @@
       "en": "Based on the table, how much paper was recycled in May?"
     },
     {
+      "q": "一段路长 2.4 km。小芳已走了全程的 75%。她还剩多少 m 未走？",
+      "options": [
+        "1 800 m",
+        "2 325 m",
+        "600 m",
+        "60 m"
+      ],
+      "marks": 1,
+      "py": "yí duàn lù cháng xiǎo fāng yǐ zǒu le quán chéng de tā hái shèng duō shǎo wèi zǒu",
+      "ms": "Panjang sebatang jalan ialah 2.4 km. Xiao Fang telah berjalan 75% daripada jarak itu. Berapa m lagikah yang belum dilaluinya?",
+      "en": "A road is 2.4 km long. Xiao Fang has walked 75% of the way. How many m does she have left?"
+    },
+    {
       "q": "根据表，四月与五月共回收多少纸张？",
       "options": [
-        "1 360 kg",
         "1 464 kg",
+        "1 156 kg",
         "1 564 kg",
-        "1 156 kg"
+        "1 360 kg"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S4_Q17.png",
@@ -258,9 +258,9 @@
     {
       "q": "哥哥有 RM58.40。姐姐的钱是哥哥的 1.5 倍。弟弟的钱比姐姐少 RM12.80。弟弟有多少钱？",
       "options": [
-        "RM74.08",
         "RM100.40",
         "RM87.60",
+        "RM74.08",
         "RM74.80"
       ],
       "marks": 1,

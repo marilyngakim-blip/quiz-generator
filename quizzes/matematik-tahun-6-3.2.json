@@ -7,40 +7,40 @@
     {
       "q": "让缴纳者为未来生活的不确定性作准备的保障计划称为什么？",
       "options": [
-        "账单",
-        "保险",
         "股息",
-        "贷款"
+        "保险",
+        "贷款",
+        "账单"
       ],
       "marks": 1,
       "py": "ràng jiǎo nà zhě wèi wèi lái shēng huó de bú què dìng xìng zuò zhǔn bèi de bǎo zhàng jì huà chēng wéi shén me",
       "ms": "Apakah nama bagi pelan perlindungan yang membolehkan pembayar bersedia menghadapi ketidakpastian hidup pada masa depan?",
       "en": "What do we call the protection plan that lets the payer prepare for uncertainties in future life?",
       "optionsPy": [
-        "zhàng dān",
-        "bǎo xiǎn",
         "gǔ xī",
-        "dài kuǎn"
+        "bǎo xiǎn",
+        "dài kuǎn",
+        "zhàng dān"
       ],
       "optionsMs": [
-        "Bil",
-        "Insurans",
         "Dividen",
-        "Pinjaman"
+        "Insurans",
+        "Pinjaman",
+        "Bil"
       ],
       "optionsEn": [
-        "Bill",
-        "Insurance",
         "Dividend",
-        "Loan"
+        "Insurance",
+        "Loan",
+        "Bill"
       ]
     },
     {
       "q": "投保人定期支付给保险公司的款项称为什么？",
       "options": [
+        "回扣",
         "赔偿金",
         "利息",
-        "回扣",
         "保费"
       ],
       "marks": 1,
@@ -48,21 +48,21 @@
       "ms": "Apakah nama bagi wang yang dibayar secara berkala oleh pemegang polisi kepada syarikat insurans?",
       "en": "What do we call the money a policyholder regularly pays to the insurance company?",
       "optionsPy": [
+        "huí kòu",
         "péi cháng jīn",
         "lì xī",
-        "huí kòu",
         "bǎo fèi"
       ],
       "optionsMs": [
+        "Rebat",
         "Pampasan",
         "Faedah",
-        "Rebat",
         "Premium"
       ],
       "optionsEn": [
+        "Rebate",
         "Compensation",
         "Interest",
-        "Rebate",
         "Premium"
       ]
     },
@@ -70,8 +70,8 @@
       "q": "发生意外或损失时，保险公司支付给投保人的款项称为什么？",
       "options": [
         "赔偿金",
-        "服务税",
         "献金",
+        "服务税",
         "保费"
       ],
       "marks": 1,
@@ -80,20 +80,20 @@
       "en": "What do we call the money the insurance company pays the policyholder after an accident or a loss?",
       "optionsPy": [
         "péi cháng jīn",
-        "fú wù shuì",
         "xiàn jīn",
+        "fú wù shuì",
         "bǎo fèi"
       ],
       "optionsMs": [
         "Pampasan",
-        "Cukai perkhidmatan",
         "Sumbangan (tabaruk)",
+        "Cukai perkhidmatan",
         "Premium"
       ],
       "optionsEn": [
         "Compensation",
-        "Service tax",
         "Contribution (tabarru')",
+        "Service tax",
         "Premium"
       ]
     },
@@ -131,134 +131,134 @@
     {
       "q": "因发生意外而给予赔偿的保险是什么？",
       "options": [
+        "旅游保险",
         "教育保险",
-        "火灾保险",
         "意外保险",
-        "旅游保险"
+        "火灾保险"
       ],
       "marks": 1,
       "py": "yīn fā shēng yì wài ér jǐ yǔ péi cháng de bǎo xiǎn shì shén me",
       "ms": "Apakah insurans yang memberikan pampasan apabila berlaku kemalangan?",
       "en": "Which insurance pays compensation when an accident happens?",
       "optionsPy": [
+        "lǚ yóu bǎo xiǎn",
         "jiào yù bǎo xiǎn",
-        "huǒ zāi bǎo xiǎn",
         "yì wài bǎo xiǎn",
-        "lǚ yóu bǎo xiǎn"
+        "huǒ zāi bǎo xiǎn"
       ],
       "optionsMs": [
+        "Insurans perjalanan",
         "Insurans pendidikan",
-        "Insurans kebakaran",
         "Insurans kemalangan",
-        "Insurans perjalanan"
+        "Insurans kebakaran"
       ],
       "optionsEn": [
+        "Travel insurance",
         "Education insurance",
-        "Fire insurance",
         "Accident insurance",
-        "Travel insurance"
+        "Fire insurance"
       ]
     },
     {
       "q": "在患上疾病或受伤时支付医药费的保险是什么？",
       "options": [
-        "火灾保险",
+        "旅游保险",
         "人寿保险",
         "医疗保险",
-        "旅游保险"
+        "火灾保险"
       ],
       "marks": 1,
       "py": "zài huàn shàng jí bìng huò shòu shāng shí zhī fù yī yào fèi de bǎo xiǎn shì shén me",
       "ms": "Apakah insurans yang membayar kos perubatan apabila seseorang sakit atau cedera?",
       "en": "Which insurance pays the medical costs when a person is ill or injured?",
       "optionsPy": [
-        "huǒ zāi bǎo xiǎn",
+        "lǚ yóu bǎo xiǎn",
         "rén shòu bǎo xiǎn",
         "yī liáo bǎo xiǎn",
-        "lǚ yóu bǎo xiǎn"
+        "huǒ zāi bǎo xiǎn"
       ],
       "optionsMs": [
-        "Insurans kebakaran",
+        "Insurans perjalanan",
         "Insurans hayat",
         "Insurans perubatan",
-        "Insurans perjalanan"
+        "Insurans kebakaran"
       ],
       "optionsEn": [
-        "Fire insurance",
+        "Travel insurance",
         "Life insurance",
         "Medical insurance",
-        "Travel insurance"
+        "Fire insurance"
       ]
     },
     {
       "q": "赔偿在事故中烧毁的财产的保险是什么？",
       "options": [
-        "医疗保险",
         "意外保险",
+        "教育保险",
         "火灾保险",
-        "教育保险"
+        "医疗保险"
       ],
       "marks": 1,
       "py": "péi cháng zài shì gù zhōng shāo huǐ de cái chǎn de bǎo xiǎn shì shén me",
       "ms": "Apakah insurans yang memberikan pampasan bagi harta yang musnah terbakar?",
       "en": "Which insurance pays for property destroyed by burning in an accident?",
       "optionsPy": [
-        "yī liáo bǎo xiǎn",
         "yì wài bǎo xiǎn",
+        "jiào yù bǎo xiǎn",
         "huǒ zāi bǎo xiǎn",
-        "jiào yù bǎo xiǎn"
+        "yī liáo bǎo xiǎn"
       ],
       "optionsMs": [
-        "Insurans perubatan",
         "Insurans kemalangan",
+        "Insurans pendidikan",
         "Insurans kebakaran",
-        "Insurans pendidikan"
+        "Insurans perubatan"
       ],
       "optionsEn": [
-        "Medical insurance",
         "Accident insurance",
+        "Education insurance",
         "Fire insurance",
-        "Education insurance"
+        "Medical insurance"
       ]
     },
     {
       "q": "为孩子准备未来教育基金的保险是什么？",
       "options": [
+        "人寿保险",
         "医疗保险",
-        "旅游保险",
         "教育保险",
-        "人寿保险"
+        "旅游保险"
       ],
       "marks": 1,
       "py": "wèi hái zi zhǔn bèi wèi lái jiào yù jī jīn de bǎo xiǎn shì shén me",
       "ms": "Apakah insurans yang menyediakan dana pendidikan anak pada masa depan?",
       "en": "Which insurance prepares an education fund for a child's future?",
       "optionsPy": [
+        "rén shòu bǎo xiǎn",
         "yī liáo bǎo xiǎn",
-        "lǚ yóu bǎo xiǎn",
         "jiào yù bǎo xiǎn",
-        "rén shòu bǎo xiǎn"
+        "lǚ yóu bǎo xiǎn"
       ],
       "optionsMs": [
+        "Insurans hayat",
         "Insurans perubatan",
-        "Insurans perjalanan",
         "Insurans pendidikan",
-        "Insurans hayat"
+        "Insurans perjalanan"
       ],
       "optionsEn": [
+        "Life insurance",
         "Medical insurance",
-        "Travel insurance",
         "Education insurance",
-        "Life insurance"
+        "Travel insurance"
       ]
     },
     {
       "q": "在残疾或死亡时为家人提供经济保障的保险是什么？",
       "options": [
         "人寿保险",
-        "旅游保险",
+        "火灾保险",
         "教育保险",
-        "火灾保险"
+        "旅游保险"
       ],
       "marks": 1,
       "py": "zài cán jí huò sǐ wáng shí wèi jiā rén tí gōng jīng jì bǎo zhàng de bǎo xiǎn shì shén me",
@@ -266,30 +266,30 @@
       "en": "Which insurance gives a family financial protection in case of disability or death?",
       "optionsPy": [
         "rén shòu bǎo xiǎn",
-        "lǚ yóu bǎo xiǎn",
+        "huǒ zāi bǎo xiǎn",
         "jiào yù bǎo xiǎn",
-        "huǒ zāi bǎo xiǎn"
+        "lǚ yóu bǎo xiǎn"
       ],
       "optionsMs": [
         "Insurans hayat",
-        "Insurans perjalanan",
+        "Insurans kebakaran",
         "Insurans pendidikan",
-        "Insurans kebakaran"
+        "Insurans perjalanan"
       ],
       "optionsEn": [
         "Life insurance",
-        "Travel insurance",
+        "Fire insurance",
         "Education insurance",
-        "Fire insurance"
+        "Travel insurance"
       ]
     },
     {
       "q": "在旅行取消、行李遗失等事故中获得赔偿的保险是什么？",
       "options": [
         "火灾保险",
-        "医疗保险",
+        "教育保险",
         "旅游保险",
-        "教育保险"
+        "医疗保险"
       ],
       "marks": 1,
       "py": "zài lǚ xíng qǔ xiāo xíng lǐ yí shī děng shì gù zhōng huò dé péi cháng de bǎo xiǎn shì shén me",
@@ -297,21 +297,21 @@
       "en": "Which insurance pays compensation when a trip is cancelled or luggage is lost?",
       "optionsPy": [
         "huǒ zāi bǎo xiǎn",
-        "yī liáo bǎo xiǎn",
+        "jiào yù bǎo xiǎn",
         "lǚ yóu bǎo xiǎn",
-        "jiào yù bǎo xiǎn"
+        "yī liáo bǎo xiǎn"
       ],
       "optionsMs": [
         "Insurans kebakaran",
-        "Insurans perubatan",
+        "Insurans pendidikan",
         "Insurans perjalanan",
-        "Insurans pendidikan"
+        "Insurans perubatan"
       ],
       "optionsEn": [
         "Fire insurance",
-        "Medical insurance",
+        "Education insurance",
         "Travel insurance",
-        "Education insurance"
+        "Medical insurance"
       ]
     },
     {
@@ -349,10 +349,10 @@
     {
       "q": "根据比较表，Y 是什么？",
       "options": [
-        "投保人定期支付保费",
+        "由保险公司承担风险",
         "所有参与者共同承担风险",
         "不需要承担任何风险",
-        "由保险公司承担风险"
+        "投保人定期支付保费"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S7_Q11.png",
@@ -360,22 +360,22 @@
       "ms": "Berdasarkan jadual perbandingan, apakah Y?",
       "en": "Based on the comparison table, what is Y?",
       "optionsPy": [
-        "tóu bǎo rén dìng qī zhī fù bǎo fèi",
+        "yóu bǎo xiǎn gōng sī chéng dān fēng xiǎn",
         "suǒ yǒu cān yù zhě gòng tóng chéng dān fēng xiǎn",
         "bù xū yào chéng dān rèn hé fēng xiǎn",
-        "yóu bǎo xiǎn gōng sī chéng dān fēng xiǎn"
+        "tóu bǎo rén dìng qī zhī fù bǎo fèi"
       ],
       "optionsMs": [
-        "Pemegang polisi membayar premium secara berkala",
+        "Risiko ditanggung oleh syarikat insurans",
         "Semua peserta menanggung risiko bersama-sama",
         "Tidak perlu menanggung sebarang risiko",
-        "Risiko ditanggung oleh syarikat insurans"
+        "Pemegang polisi membayar premium secara berkala"
       ],
       "optionsEn": [
-        "Policyholders pay premiums regularly",
+        "The risk is borne by the insurance company",
         "All participants share the risk together",
         "No risk needs to be borne",
-        "The risk is borne by the insurance company"
+        "Policyholders pay premiums regularly"
       ]
     },
     {
@@ -414,8 +414,8 @@
       "options": [
         "Kumpulan Wang Simpanan Pekerja",
         "Skim Takaful Pelajar Sekolah",
-        "Skim Rumah Pertamaku",
-        "Skim Simpanan Pendidikan Nasional"
+        "Skim Simpanan Pendidikan Nasional",
+        "Skim Rumah Pertamaku"
       ],
       "marks": 1,
       "py": "dà mǎ jiào yù bù wèi suǒ yǒu zhōng xiǎo xué shēng gòu mǎi de huí jiào bǎo xiǎn chēng wéi shén me",
@@ -425,9 +425,9 @@
     {
       "q": "妈妈每月缴付 RM85 的医疗保险保费。她一年共缴付多少保费？",
       "options": [
-        "RM850",
         "RM1 200",
         "RM120",
+        "RM850",
         "RM1 020"
       ],
       "marks": 1,
@@ -438,10 +438,10 @@
     {
       "q": "购买保险的好处有哪些？ I. 为未来的不确定性作准备 II. 发生意外时获得赔偿 III. 保证一定赚钱 IV. 减轻医药费的负担",
       "options": [
-        "I、II、III 和 IV",
+        "II、III 和 IV",
         "I、II 和 IV",
         "I、II 和 III",
-        "II、III 和 IV"
+        "I、II、III 和 IV"
       ],
       "marks": 1,
       "py": "gòu mǎi bǎo xiǎn de hǎo chù yǒu nǎ xiē wèi wèi lái de bú què dìng xìng zuò zhǔn bèi fā shēng yì wài shí huò dé péi cháng bǎo zhèng yí dìng zhuàn qián jiǎn qīng yī yào fèi de fù dān",
@@ -454,16 +454,16 @@
         "hé"
       ],
       "optionsMs": [
-        "I, II, III dan IV",
+        "II, III dan IV",
         "I, II dan IV",
         "I, II dan III",
-        "II, III dan IV"
+        "I, II, III dan IV"
       ],
       "optionsEn": [
-        "I, II, III and IV",
+        "II, III and IV",
         "I, II and IV",
         "I, II and III",
-        "II, III and IV"
+        "I, II, III and IV"
       ]
     },
     {
@@ -484,8 +484,8 @@
       "q": "根据保单资料，爸爸一年共缴付多少保费？",
       "options": [
         "RM2 940",
-        "RM1 895",
         "RM2 490",
+        "RM1 895",
         "RM3 240"
       ],
       "marks": 1,
@@ -498,9 +498,9 @@
       "q": "西华住院的医药费是 RM4 850。医疗保险赔偿了 85%。他自己需付多少钱？",
       "options": [
         "RM727.50",
+        "RM727.05",
         "RM4 122.50",
-        "RM485.00",
-        "RM727.05"
+        "RM485.00"
       ],
       "marks": 1,
       "py": "xī huá zhù yuàn de yī yào fèi shì yī liáo bǎo xiǎn péi cháng le tā zì jǐ xū fù duō shǎo qián",

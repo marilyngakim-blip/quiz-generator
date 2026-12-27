@@ -21,8 +21,8 @@
       "q": "把 150% 化为小数。",
       "options": [
         "1.5",
-        "0.15",
         "150",
+        "0.15",
         "15"
       ],
       "marks": 1,
@@ -33,9 +33,9 @@
     {
       "q": "把 0.45 化为百分比。",
       "options": [
-        "4.5%",
         "0.45%",
         "450%",
+        "4.5%",
         "45%"
       ],
       "marks": 1,
@@ -46,9 +46,9 @@
     {
       "q": "把 225% 化为小数。",
       "options": [
-        "22.5",
-        "225",
         "0.225",
+        "225",
+        "22.5",
         "2.25"
       ],
       "marks": 1,
@@ -60,9 +60,9 @@
       "q": "100% 等于多少？",
       "options": [
         "1",
-        "0.1",
         "100",
-        "10"
+        "10",
+        "0.1"
       ],
       "marks": 1,
       "py": "děng yú duō shǎo",
@@ -73,8 +73,8 @@
       "q": "把 3.08 化为百分比。",
       "options": [
         "308%",
-        "3.08%",
         "30.8%",
+        "3.08%",
         "38%"
       ],
       "marks": 1,
@@ -87,8 +87,8 @@
       "options": [
         "42",
         "0.42",
-        "0.042",
-        "4.2"
+        "4.2",
+        "0.042"
       ],
       "marks": 1,
       "py": "de shì duō shǎo",
@@ -111,10 +111,10 @@
     {
       "q": "三月份的订单是 1.95 百万份。四月份的订单是三月份的 86%。四月份的订单是多少百万份？",
       "options": [
+        "1.767 百万",
         "0.677 百万",
-        "1.0 百万",
         "1.677 百万",
-        "1.767 百万"
+        "1.0 百万"
       ],
       "marks": 1,
       "py": "sān yuè fèn de dìng dān shì bǎi wàn fèn sì yuè fèn de dìng dān shì sān yuè fèn de sì yuè fèn de dìng dān shì duō shǎo bǎi wàn fèn",
@@ -127,40 +127,40 @@
         "bǎi wàn"
       ],
       "optionsMs": [
+        "1.767 juta",
         "0.677 juta",
-        "1.0 juta",
         "1.677 juta",
-        "1.767 juta"
+        "1.0 juta"
       ],
       "optionsEn": [
+        "1.767 million",
         "0.677 million",
-        "1.0 million",
         "1.677 million",
-        "1.767 million"
+        "1.0 million"
       ]
+    },
+    {
+      "q": "2.5 × 270% =",
+      "options": [
+        "6.25",
+        "0.675",
+        "6.75",
+        "67.5"
+      ],
+      "marks": 1
     },
     {
       "q": "某数的 220% 是 60.5。该数是多少？",
       "options": [
         "27.05",
-        "133.1",
         "27.5",
-        "2.75"
+        "2.75",
+        "133.1"
       ],
       "marks": 1,
       "py": "mǒu shù de shì gāi shù shì duō shǎo",
       "ms": "220% daripada suatu nombor ialah 60.5. Berapakah nombor itu?",
       "en": "220% of a number is 60.5. What is the number?"
-    },
-    {
-      "q": "2.5 × 270% =",
-      "options": [
-        "0.675",
-        "6.75",
-        "6.25",
-        "67.5"
-      ],
-      "marks": 1
     },
     {
       "q": "根据表，弟弟喝的水量是哥哥的百分之几？",
@@ -180,8 +180,8 @@
       "q": "根据表，哥哥喝的水量是弟弟的百分之几？",
       "options": [
         "37.5%",
-        "60%",
         "160%",
+        "60%",
         "62.5%"
       ],
       "marks": 1,
@@ -206,32 +206,19 @@
     {
       "q": "(205% − 20%) × 12 =",
       "options": [
-        "2.22",
-        "185",
         "24.6",
+        "185",
+        "2.22",
         "22.2"
       ],
       "marks": 1
     },
     {
-      "q": "比 80 多 110% 的数是多少？",
-      "options": [
-        "176",
-        "88",
-        "168",
-        "160"
-      ],
-      "marks": 1,
-      "py": "bǐ duō de shù shì duō shǎo",
-      "ms": "Apakah nombor yang 110% lebih daripada 80?",
-      "en": "What number is 110% more than 80?"
-    },
-    {
       "q": "维伦平日每天喝 300 ml 的水。今天他多喝了 25% 的水。他今天喝了多少水？",
       "options": [
         "425 ml",
-        "375 ml",
         "325 ml",
+        "375 ml",
         "75 ml"
       ],
       "marks": 1,
@@ -240,12 +227,25 @@
       "en": "Wei Lun usually drinks 300 ml of water a day. Today he drank 25% more. How much water did he drink today?"
     },
     {
+      "q": "比 80 多 110% 的数是多少？",
+      "options": [
+        "160",
+        "168",
+        "176",
+        "88"
+      ],
+      "marks": 1,
+      "py": "bǐ duō de shù shì duō shǎo",
+      "ms": "Apakah nombor yang 110% lebih daripada 80?",
+      "en": "What number is 110% more than 80?"
+    },
+    {
       "q": "昨天维健跑步 3.5 km。今天跑步的距离比昨天多 30%。他这两天跑步的距离的总和是多少？",
       "options": [
         "8.05 km",
+        "8.5 km",
         "7.0 km",
-        "4.55 km",
-        "8.5 km"
+        "4.55 km"
       ],
       "marks": 1,
       "py": "zuó tiān wéi jiàn pǎo bù jīn tiān pǎo bù de jù lí bǐ zuó tiān duō tā zhè liǎng tiān pǎo bù de jù lí de zǒng hé shì duō shǎo",
@@ -269,10 +269,10 @@
     {
       "q": "根据表，果园四月与五月的总收成是多少？",
       "options": [
+        "1 935 kg",
         "2 135 kg",
-        "2 200 kg",
         "2 035 kg",
-        "1 935 kg"
+        "2 200 kg"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S2_Q19.png",

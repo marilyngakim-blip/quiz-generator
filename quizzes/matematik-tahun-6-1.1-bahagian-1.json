@@ -9,8 +9,8 @@
       "options": [
         "一千一百七十七万六千四百八",
         "一百一十七万七千六百四十八",
-        "十一万七千七百六十四",
-        "一百一十七万六千七百四十八"
+        "一百一十七万六千七百四十八",
+        "十一万七千七百六十四"
       ],
       "marks": 1,
       "py": "dú zuò shén me",
@@ -19,20 +19,20 @@
       "optionsPy": [
         "yì qiān yì bǎi qī shí qī wàn liù qiān sì bǎi bā",
         "yì bǎi yī shí qī wàn qī qiān liù bǎi sì shí bā",
-        "shí yī wàn qī qiān qī bǎi liù shí sì",
-        "yì bǎi yī shí qī wàn liù qiān qī bǎi sì shí bā"
+        "yì bǎi yī shí qī wàn liù qiān qī bǎi sì shí bā",
+        "shí yī wàn qī qiān qī bǎi liù shí sì"
       ],
       "optionsMs": [
         "sebelas juta tujuh ratus tujuh puluh enam ribu empat ratus lapan",
         "satu juta seratus tujuh puluh tujuh ribu enam ratus empat puluh lapan",
-        "seratus tujuh belas ribu tujuh ratus enam puluh empat",
-        "satu juta seratus tujuh puluh enam ribu tujuh ratus empat puluh lapan"
+        "satu juta seratus tujuh puluh enam ribu tujuh ratus empat puluh lapan",
+        "seratus tujuh belas ribu tujuh ratus enam puluh empat"
       ],
       "optionsEn": [
         "eleven million seven hundred and seventy-six thousand four hundred and eight",
         "one million one hundred and seventy-seven thousand six hundred and forty-eight",
-        "one hundred and seventeen thousand seven hundred and sixty-four",
-        "one million one hundred and seventy-six thousand seven hundred and forty-eight"
+        "one million one hundred and seventy-six thousand seven hundred and forty-eight",
+        "one hundred and seventeen thousand seven hundred and sixty-four"
       ]
     },
     {
@@ -40,8 +40,8 @@
       "options": [
         "2 720 326",
         "2 702 326",
-        "272 326",
-        "2 723 260"
+        "2 723 260",
+        "272 326"
       ],
       "marks": 1,
       "py": "èr bǎi qī shí èr wàn líng sān bǎi èr shí liù xiě chéng shù zì shì duō shǎo",
@@ -51,10 +51,10 @@
     {
       "q": "“八百五十九万二千零一十一”写成数字是多少？",
       "options": [
-        "8 592 110",
+        "8 590 211",
         "859 211",
         "8 592 011",
-        "8 590 211"
+        "8 592 110"
       ],
       "marks": 1,
       "py": "bā bǎi wǔ shí jiǔ wàn èr qiān líng yī shí yī xiě chéng shù zì shì duō shǎo",
@@ -64,8 +64,8 @@
     {
       "q": "2 034 899 里，数字 3 在哪个数位？",
       "options": [
-        "十万位",
         "百万位",
+        "十万位",
         "千位",
         "万位"
       ],
@@ -74,20 +74,20 @@
       "ms": "Dalam 2 034 899, apakah nilai tempat bagi digit 3?",
       "en": "In 2 034 899, what is the place value of the digit 3?",
       "optionsPy": [
-        "shí wàn wèi",
         "bǎi wàn wèi",
+        "shí wàn wèi",
         "qiān wèi",
         "wàn wèi"
       ],
       "optionsMs": [
-        "ratus ribu",
         "juta",
+        "ratus ribu",
         "ribu",
         "puluh ribu"
       ],
       "optionsEn": [
-        "hundred thousands",
         "millions",
+        "hundred thousands",
         "thousands",
         "ten thousands"
       ]
@@ -96,8 +96,8 @@
       "q": "6 385 104 里，数字 8 的数值是多少？",
       "options": [
         "80 000",
-        "8",
         "8 000",
+        "8",
         "800 000"
       ],
       "marks": 1,
@@ -109,8 +109,8 @@
       "q": "最大的七位数是多少？",
       "options": [
         "999 999",
-        "9 000 000",
         "10 000 000",
+        "9 000 000",
         "9 999 999"
       ],
       "marks": 1,
@@ -123,8 +123,8 @@
       "options": [
         "重复地加 100 000",
         "重复地乘 2",
-        "重复地加 10 000",
-        "重复地减 100 000"
+        "重复地减 100 000",
+        "重复地加 10 000"
       ],
       "marks": 1,
       "py": "shù liè de guī lǜ shì shén me",
@@ -133,20 +133,20 @@
       "optionsPy": [
         "chóng fù de jiā",
         "chóng fù de chéng",
-        "chóng fù de jiā",
-        "chóng fù de jiǎn"
+        "chóng fù de jiǎn",
+        "chóng fù de jiā"
       ],
       "optionsMs": [
         "Tambah 100 000 berulang kali",
         "Darab 2 berulang kali",
-        "Tambah 10 000 berulang kali",
-        "Tolak 100 000 berulang kali"
+        "Tolak 100 000 berulang kali",
+        "Tambah 10 000 berulang kali"
       ],
       "optionsEn": [
         "Add 100 000 repeatedly",
         "Multiply by 2 repeatedly",
-        "Add 10 000 repeatedly",
-        "Subtract 100 000 repeatedly"
+        "Subtract 100 000 repeatedly",
+        "Add 10 000 repeatedly"
       ]
     },
     {
@@ -165,9 +165,9 @@
     {
       "q": "根据下表，哪个国家的接种剂次最多？",
       "options": [
-        "缅甸",
         "马来西亚",
         "菲律宾",
+        "缅甸",
         "新加坡"
       ],
       "marks": 1,
@@ -176,21 +176,21 @@
       "ms": "Berdasarkan jadual di bawah, negara manakah yang mempunyai dos vaksinasi paling banyak?",
       "en": "Based on the table below, which country has the most vaccination doses?",
       "optionsPy": [
-        "miǎn diān",
         "mǎ lái xī yà",
         "fēi lǜ bīn",
+        "miǎn diān",
         "xīn jiā pō"
       ],
       "optionsMs": [
-        "Myanmar",
         "Malaysia",
         "Filipina",
+        "Myanmar",
         "Singapura"
       ],
       "optionsEn": [
-        "Myanmar",
         "Malaysia",
         "Philippines",
+        "Myanmar",
         "Singapore"
       ]
     },
@@ -199,8 +199,8 @@
       "options": [
         "6 000",
         "600 000",
-        "6 000 000",
-        "60 000"
+        "60 000",
+        "6 000 000"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6-unit-1/S1_Q16.png",
@@ -225,9 +225,9 @@
     {
       "q": "数列 1 620 000，540 000，180 000，____ 的下一个数目是多少？",
       "options": [
-        "120 000",
-        "60 000",
         "20 000",
+        "60 000",
+        "120 000",
         "90 000"
       ],
       "marks": 1,
@@ -239,8 +239,8 @@
       "q": "数列 3 348 890，3 381 890，3 414 890，3 447 890 的规律是什么？",
       "options": [
         "重复地加 33 000",
-        "重复地加 330 000",
         "重复地加 30 000",
+        "重复地加 330 000",
         "重复地加 3 300"
       ],
       "marks": 1,
@@ -255,24 +255,24 @@
       ],
       "optionsMs": [
         "Tambah 33 000 berulang kali",
-        "Tambah 330 000 berulang kali",
         "Tambah 30 000 berulang kali",
+        "Tambah 330 000 berulang kali",
         "Tambah 3 300 berulang kali"
       ],
       "optionsEn": [
         "Add 33 000 repeatedly",
-        "Add 330 000 repeatedly",
         "Add 30 000 repeatedly",
+        "Add 330 000 repeatedly",
         "Add 3 300 repeatedly"
       ]
     },
     {
       "q": "根据下表，表格表示的数目是多少？",
       "options": [
-        "4 720 050",
+        "4 072 500",
         "4 072 050",
-        "472 050",
-        "4 072 500"
+        "4 720 050",
+        "472 050"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6-unit-1/S1_Q25.png",
@@ -284,9 +284,9 @@
       "q": "拍卖会上，第一个价格是 RM2 450 000，之后每次增加 RM100 000。第 5 个价格是多少？",
       "options": [
         "RM2 950 000",
-        "RM2 900 000",
+        "RM2 750 000",
         "RM2 850 000",
-        "RM2 750 000"
+        "RM2 900 000"
       ],
       "marks": 1,
       "py": "pāi mài huì shàng dì yī gè jià gé shì zhī hòu měi cì zēng jiā dì gè jià gé shì duō shǎo",
@@ -296,10 +296,10 @@
     {
       "q": "根据下图，旅游网站会员人数增加的规律是什么？",
       "options": [
-        "每年增加 800 000 人",
+        "每年的人数是前一年的 3 倍",
         "每年增加 400 000 人",
         "每年的人数是前一年的 2 倍",
-        "每年的人数是前一年的 3 倍"
+        "每年增加 800 000 人"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6-unit-1/S1_Q30.png",
@@ -307,22 +307,22 @@
       "ms": "Berdasarkan rajah di bawah, apakah pola pertambahan bilangan ahli laman web pelancongan itu?",
       "en": "Based on the diagram below, what is the pattern of increase in the travel website's members?",
       "optionsPy": [
-        "měi nián zēng jiā rén",
+        "měi nián de rén shù shì qián yì nián de bèi",
         "měi nián zēng jiā rén",
         "měi nián de rén shù shì qián yì nián de bèi",
-        "měi nián de rén shù shì qián yì nián de bèi"
+        "měi nián zēng jiā rén"
       ],
       "optionsMs": [
-        "Bertambah 800 000 orang setiap tahun",
+        "Bilangan setiap tahun ialah 3 kali ganda tahun sebelumnya",
         "Bertambah 400 000 orang setiap tahun",
         "Bilangan setiap tahun ialah 2 kali ganda tahun sebelumnya",
-        "Bilangan setiap tahun ialah 3 kali ganda tahun sebelumnya"
+        "Bertambah 800 000 orang setiap tahun"
       ],
       "optionsEn": [
-        "Increases by 800 000 people each year",
+        "Each year's number is 3 times the previous year's",
         "Increases by 400 000 people each year",
         "Each year's number is 2 times the previous year's",
-        "Each year's number is 3 times the previous year's"
+        "Increases by 800 000 people each year"
       ]
     },
     {
@@ -330,8 +330,8 @@
       "options": [
         "6 000 000",
         "6 400 000",
-        "3 600 000",
-        "4 800 000"
+        "4 800 000",
+        "3 600 000"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6-unit-1/S1_Q30.png",
@@ -342,8 +342,8 @@
     {
       "q": "用数字卡 0、2、5、7、8、1、3 组成最大的七位数。这个数目是多少？",
       "options": [
-        "8 735 210",
         "8 753 201",
+        "8 735 210",
         "1 023 578",
         "8 753 210"
       ],
@@ -356,9 +356,9 @@
       "q": "一个数列的规律是重复地减 125 000。第 3 个数目是 7 425 220，第 1 个数目是多少？",
       "options": [
         "7 675 220",
-        "7 550 220",
+        "7 300 220",
         "7 175 220",
-        "7 300 220"
+        "7 550 220"
       ],
       "marks": 1,
       "py": "yí gè shù liè de guī lǜ shì chóng fù de jiǎn dì gè shù mù shì dì gè shù mù shì duō shǎo",
@@ -368,10 +368,10 @@
     {
       "q": "数列 1 000 000，1 250 000，1 500 000，… 里，第几个数目是 2 500 000？",
       "options": [
-        "第 6 个",
+        "第 10 个",
         "第 8 个",
         "第 7 个",
-        "第 10 个"
+        "第 6 个"
       ],
       "marks": 1,
       "py": "shù liè lǐ dì jǐ gè shù mù shì",
@@ -384,16 +384,16 @@
         "dì gè"
       ],
       "optionsMs": [
-        "nombor ke-6",
+        "nombor ke-10",
         "nombor ke-8",
         "nombor ke-7",
-        "nombor ke-10"
+        "nombor ke-6"
       ],
       "optionsEn": [
-        "the 6th number",
+        "the 10th number",
         "the 8th number",
         "the 7th number",
-        "the 10th number"
+        "the 6th number"
       ]
     }
   ]

@@ -7,9 +7,9 @@
     {
       "q": "用来测量角度的工具是什么？",
       "options": [
-        "直尺",
-        "量角器",
         "天平",
+        "量角器",
+        "直尺",
         "圆规"
       ],
       "marks": 1,
@@ -17,31 +17,31 @@
       "ms": "Apakah alat yang digunakan untuk mengukur sudut?",
       "en": "What tool is used to measure angles?",
       "optionsPy": [
-        "zhí chǐ",
-        "liáng jiǎo qì",
         "tiān píng",
+        "liáng jiǎo qì",
+        "zhí chǐ",
         "yuán guī"
       ],
       "optionsMs": [
-        "Pembaris",
-        "Protraktor",
         "Penimbang",
+        "Protraktor",
+        "Pembaris",
         "Jangka lukis"
       ],
       "optionsEn": [
-        "Ruler",
-        "Protractor",
         "Balance scale",
+        "Protractor",
+        "Ruler",
         "Compasses"
       ]
     },
     {
       "q": "三角形的内角总和是多少？",
       "options": [
-        "90°",
+        "270°",
         "180°",
         "360°",
-        "270°"
+        "90°"
       ],
       "marks": 1,
       "py": "sān jiǎo xíng de nèi jiǎo zǒng hé shì duō shǎo",
@@ -82,9 +82,9 @@
     {
       "q": "使用量角器画角度时，第一个步骤是什么？",
       "options": [
-        "标出角度",
         "在刻度上标记号",
         "用尺连接记号",
+        "标出角度",
         "画一条横线"
       ],
       "marks": 1,
@@ -92,31 +92,31 @@
       "ms": "Apabila melukis sudut dengan protraktor, apakah langkah pertama?",
       "en": "When drawing an angle with a protractor, what is the first step?",
       "optionsPy": [
-        "biāo chū jiǎo dù",
         "zài kè dù shàng biāo jì hào",
         "yòng chǐ lián jiē jì hào",
+        "biāo chū jiǎo dù",
         "huà yì tiáo héng xiàn"
       ],
       "optionsMs": [
-        "Labelkan sudut",
         "Tandakan pada skala",
         "Sambungkan tanda dengan pembaris",
+        "Labelkan sudut",
         "Lukis satu garis mengufuk"
       ],
       "optionsEn": [
-        "Label the angle",
         "Make a mark at the scale",
         "Join the marks with a ruler",
+        "Label the angle",
         "Draw a horizontal line"
       ]
     },
     {
       "q": "正方形的每个内角是多少？",
       "options": [
-        "180°",
+        "60°",
         "90°",
-        "100°",
-        "60°"
+        "180°",
+        "100°"
       ],
       "marks": 1,
       "py": "zhèng fāng xíng de měi gè nèi jiǎo shì duō shǎo",
@@ -126,9 +126,9 @@
     {
       "q": "等边三角形的每个内角是多少？",
       "options": [
-        "45°",
         "120°",
         "90°",
+        "45°",
         "60°"
       ],
       "marks": 1,
@@ -139,9 +139,9 @@
     {
       "q": "直角三角形中，一个角是 90°，另一个角是 45°。第三个角是多少？",
       "options": [
-        "35°",
         "55°",
         "90°",
+        "35°",
         "45°"
       ],
       "marks": 1,
@@ -153,9 +153,9 @@
       "q": "下列哪个是正多边形？",
       "options": [
         "梯形",
-        "直角三角形",
+        "长方形",
         "正六边形",
-        "长方形"
+        "直角三角形"
       ],
       "marks": 1,
       "py": "xià liè nǎ ge shì zhèng duō biān xíng",
@@ -163,21 +163,21 @@
       "en": "Which of the following is a regular polygon?",
       "optionsPy": [
         "tī xíng",
-        "zhí jiǎo sān jiǎo xíng",
+        "cháng fāng xíng",
         "zhèng liù biān xíng",
-        "cháng fāng xíng"
+        "zhí jiǎo sān jiǎo xíng"
       ],
       "optionsMs": [
         "Trapezium",
-        "Segi tiga bersudut tegak",
+        "Segi empat tepat",
         "Heksagon sekata",
-        "Segi empat tepat"
+        "Segi tiga bersudut tegak"
       ],
       "optionsEn": [
         "Trapezium",
-        "Right-angled triangle",
+        "Rectangle",
         "Regular hexagon",
-        "Rectangle"
+        "Right-angled triangle"
       ]
     },
     {
@@ -195,12 +195,43 @@
       "en": "Based on the diagram, what is angle x?"
     },
     {
+      "q": "哪个正多边形的每个内角是 90°？",
+      "options": [
+        "正六边形",
+        "正方形",
+        "正三角形",
+        "正五边形"
+      ],
+      "marks": 1,
+      "py": "nǎ ge zhèng duō biān xíng de měi gè nèi jiǎo shì",
+      "ms": "Poligon sekata yang manakah setiap sudut pedalamannya 90°?",
+      "en": "Which regular polygon has interior angles of 90° each?",
+      "optionsPy": [
+        "zhèng liù biān xíng",
+        "zhèng fāng xíng",
+        "zhèng sān jiǎo xíng",
+        "zhèng wǔ biān xíng"
+      ],
+      "optionsMs": [
+        "Heksagon sekata",
+        "Segi empat sama",
+        "Segi tiga sama sisi",
+        "Pentagon sekata"
+      ],
+      "optionsEn": [
+        "Regular hexagon",
+        "Square",
+        "Equilateral triangle",
+        "Regular pentagon"
+      ]
+    },
+    {
       "q": "根据图，y 的角度是多少？",
       "options": [
         "65°",
+        "90°",
         "45°",
-        "55°",
-        "90°"
+        "55°"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S11_Q9.png",
@@ -211,10 +242,10 @@
     {
       "q": "正六边形的每个内角是多少？",
       "options": [
-        "135°",
-        "60°",
         "120°",
-        "90°"
+        "90°",
+        "135°",
+        "60°"
       ],
       "marks": 1,
       "py": "zhèng liù biān xíng de měi gè nèi jiǎo shì duō shǎo",
@@ -222,43 +253,12 @@
       "en": "What is each interior angle of a regular hexagon?"
     },
     {
-      "q": "哪个正多边形的每个内角是 90°？",
-      "options": [
-        "正方形",
-        "正三角形",
-        "正六边形",
-        "正五边形"
-      ],
-      "marks": 1,
-      "py": "nǎ ge zhèng duō biān xíng de měi gè nèi jiǎo shì",
-      "ms": "Poligon sekata yang manakah setiap sudut pedalamannya 90°?",
-      "en": "Which regular polygon has interior angles of 90° each?",
-      "optionsPy": [
-        "zhèng fāng xíng",
-        "zhèng sān jiǎo xíng",
-        "zhèng liù biān xíng",
-        "zhèng wǔ biān xíng"
-      ],
-      "optionsMs": [
-        "Segi empat sama",
-        "Segi tiga sama sisi",
-        "Heksagon sekata",
-        "Pentagon sekata"
-      ],
-      "optionsEn": [
-        "Square",
-        "Equilateral triangle",
-        "Regular hexagon",
-        "Regular pentagon"
-      ]
-    },
-    {
       "q": "根据图，量角器显示的角度是多少？",
       "options": [
         "35°",
+        "145°",
         "125°",
-        "55°",
-        "145°"
+        "55°"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S11_Q13.png",
@@ -269,8 +269,8 @@
     {
       "q": "根据图，若要画出比图中角度大 45° 的角，应画多少度？",
       "options": [
-        "90°",
         "10°",
+        "90°",
         "80°",
         "190°"
       ],
@@ -296,10 +296,10 @@
     {
       "q": "下列哪些叙述是正确的？ I. 正多边形每条边一样长 II. 正多边形每个内角相等 III. 正方形是正多边形 IV. 长方形是正多边形",
       "options": [
+        "I、II、III 和 IV",
         "II、III 和 IV",
-        "I 和 II",
         "I、II 和 III",
-        "I、II、III 和 IV"
+        "I 和 II"
       ],
       "marks": 1,
       "py": "xià liè nǎ xiē xù shù shì zhèng què de zhèng duō biān xíng měi tiáo biān yí yàng cháng zhèng duō biān xíng měi gè nèi jiǎo xiāng děng zhèng fāng xíng shì zhèng duō biān xíng cháng fāng xíng shì zhèng duō biān xíng",
@@ -312,16 +312,16 @@
         "hé"
       ],
       "optionsMs": [
+        "I, II, III dan IV",
         "II, III dan IV",
-        "I dan II",
         "I, II dan III",
-        "I, II, III dan IV"
+        "I dan II"
       ],
       "optionsEn": [
+        "I, II, III and IV",
         "II, III and IV",
-        "I and II",
         "I, II and III",
-        "I, II, III and IV"
+        "I and II"
       ]
     },
     {
@@ -329,8 +329,8 @@
       "options": [
         "70°",
         "50°",
-        "140°",
-        "40°"
+        "40°",
+        "140°"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S11_Q17.png",
@@ -357,8 +357,8 @@
       "options": [
         "108°",
         "135°",
-        "120°",
-        "90°"
+        "90°",
+        "120°"
       ],
       "marks": 1,
       "py": "yí gè zhèng wǔ biān xíng de nèi jiǎo zǒng hé shì měi gè nèi jiǎo shì duō shǎo",
@@ -368,9 +368,9 @@
     {
       "q": "时钟显示 3:00 时，时针与分针之间形成的角度是多少？",
       "options": [
-        "180°",
-        "60°",
         "120°",
+        "60°",
+        "180°",
         "90°"
       ],
       "marks": 1,

@@ -7,10 +7,10 @@
     {
       "q": "为了克服不同区域时间上的混乱，国际规定全球划分为多少个时区？",
       "options": [
-        "360 个",
+        "12 个",
         "24 个",
-        "48 个",
-        "12 个"
+        "360 个",
+        "48 个"
       ],
       "marks": 1,
       "py": "wèi le kè fú bù tóng qū yù shí jiān shàng de hùn luàn guó jì guī dìng quán qiú huà fēn wéi duō shǎo gè shí qū",
@@ -23,24 +23,24 @@
         "gè"
       ],
       "optionsMs": [
-        "360",
+        "12",
         "24",
-        "48",
-        "12"
+        "360",
+        "48"
       ],
       "optionsEn": [
-        "360",
+        "12",
         "24",
-        "48",
-        "12"
+        "360",
+        "48"
       ]
     },
     {
       "q": "每个时区代表多少时间？",
       "options": [
+        "30 分钟",
         "24 小时",
         "2 小时",
-        "30 分钟",
         "1 小时"
       ],
       "marks": 1,
@@ -48,21 +48,21 @@
       "ms": "Berapakah masa yang diwakili oleh setiap zon masa?",
       "en": "How much time does each time zone represent?",
       "optionsPy": [
-        "xiǎo shí",
-        "xiǎo shí",
         "fēn zhōng",
+        "xiǎo shí",
+        "xiǎo shí",
         "xiǎo shí"
       ],
       "optionsMs": [
+        "30 minit",
         "24 jam",
         "2 jam",
-        "30 minit",
         "1 jam"
       ],
       "optionsEn": [
+        "30 minutes",
         "24 hours",
         "2 hours",
-        "30 minutes",
         "1 hour"
       ]
     },
@@ -70,9 +70,9 @@
       "q": "在时区图上往右移一个时区，时间会怎样？",
       "options": [
         "早 1 小时",
-        "早 30 分钟",
+        "迟 1 小时",
         "不变",
-        "迟 1 小时"
+        "早 30 分钟"
       ],
       "marks": 1,
       "py": "zài shí qū tú shàng wǎng yòu yí yí gè shí qū shí jiān huì zěn yàng",
@@ -80,30 +80,30 @@
       "en": "On a time zone map, what happens to the time when you move one zone to the right?",
       "optionsPy": [
         "zǎo xiǎo shí",
-        "zǎo fēn zhōng",
+        "chí xiǎo shí",
         "bú biàn",
-        "chí xiǎo shí"
+        "zǎo fēn zhōng"
       ],
       "optionsMs": [
         "Lebih awal 1 jam",
-        "Lebih awal 30 minit",
+        "Lebih lewat 1 jam",
         "Tidak berubah",
-        "Lebih lewat 1 jam"
+        "Lebih awal 30 minit"
       ],
       "optionsEn": [
         "1 hour ahead",
-        "30 minutes ahead",
+        "1 hour behind",
         "No change",
-        "1 hour behind"
+        "30 minutes ahead"
       ]
     },
     {
       "q": "马来西亚的领土横跨 “+7” 和 “+8” 的时区。我国统一采用哪个时区？",
       "options": [
         "“+8” 时区",
-        "“+9” 时区",
         "“0” 时区",
-        "“+7” 时区"
+        "“+7” 时区",
+        "“+9” 时区"
       ],
       "marks": 1,
       "py": "mǎ lái xī yà de lǐng tǔ héng kuà hé de shí qū wǒ guó tǒng yī cǎi yòng nǎ ge shí qū",
@@ -117,15 +117,15 @@
       ],
       "optionsMs": [
         "Zon masa \"+8\"",
-        "Zon masa \"+9\"",
         "Zon masa \"0\"",
-        "Zon masa \"+7\""
+        "Zon masa \"+7\"",
+        "Zon masa \"+9\""
       ],
       "optionsEn": [
         "Time zone \"+8\"",
-        "Time zone \"+9\"",
         "Time zone \"0\"",
-        "Time zone \"+7\""
+        "Time zone \"+7\"",
+        "Time zone \"+9\""
       ]
     },
     {
@@ -162,10 +162,10 @@
     {
       "q": "吉隆坡与悉尼的时差是 2 小时。吉隆坡是 4:20 p.m. 时，悉尼是几点？",
       "options": [
-        "2:20 p.m.",
+        "4:20 a.m.",
         "6:20 p.m.",
         "6:20 a.m.",
-        "4:20 a.m."
+        "2:20 p.m."
       ],
       "marks": 1,
       "py": "jí lóng pō yǔ xī ní de shí chà shì xiǎo shí jí lóng pō shì shí xī ní shì jǐ diǎn",
@@ -175,32 +175,32 @@
     {
       "q": "伦敦位于 “0” 时区。我国（“+8” 时区）的时间比伦敦怎样？",
       "options": [
-        "早 16 小时",
-        "早 8 小时",
         "一样",
-        "迟 8 小时"
+        "早 8 小时",
+        "迟 8 小时",
+        "早 16 小时"
       ],
       "marks": 1,
       "py": "lún dūn wèi yú shí qū wǒ guó shí qū de shí jiān bǐ lún dūn zěn yàng",
       "ms": "London berada di zon masa \"0\". Bagaimanakah masa di negara kita (zon masa \"+8\") berbanding dengan London?",
       "en": "London is in time zone \"0\". How does the time in our country (time zone \"+8\") compare with London?",
       "optionsPy": [
-        "zǎo xiǎo shí",
-        "zǎo xiǎo shí",
         "yí yàng",
-        "chí xiǎo shí"
+        "zǎo xiǎo shí",
+        "chí xiǎo shí",
+        "zǎo xiǎo shí"
       ],
       "optionsMs": [
-        "16 jam lebih awal",
-        "8 jam lebih awal",
         "Sama",
-        "8 jam lebih lewat"
+        "8 jam lebih awal",
+        "8 jam lebih lewat",
+        "16 jam lebih awal"
       ],
       "optionsEn": [
-        "16 hours ahead",
-        "8 hours ahead",
         "The same",
-        "8 hours behind"
+        "8 hours ahead",
+        "8 hours behind",
+        "16 hours ahead"
       ]
     },
     {
@@ -208,8 +208,8 @@
       "options": [
         "增加一天的时间",
         "克服不同区域时间上的混乱",
-        "方便商家征收服务税",
-        "让全球使用相同的时间"
+        "让全球使用相同的时间",
+        "方便商家征收服务税"
       ],
       "marks": 1,
       "py": "bǎ quán qiú huà fēn wéi shí qū de mù dì shì shén me",
@@ -218,29 +218,29 @@
       "optionsPy": [
         "zēng jiā yì tiān de shí jiān",
         "kè fú bù tóng qū yù shí jiān shàng de hùn luàn",
-        "fāng biàn shāng jiā zhēng shōu fú wù shuì",
-        "ràng quán qiú shǐ yòng xiāng tóng de shí jiān"
+        "ràng quán qiú shǐ yòng xiāng tóng de shí jiān",
+        "fāng biàn shāng jiā zhēng shōu fú wù shuì"
       ],
       "optionsMs": [
         "Menambah masa dalam sehari",
         "Mengatasi kekeliruan masa antara kawasan berlainan",
-        "Memudahkan peniaga mengutip cukai perkhidmatan",
-        "Supaya seluruh dunia menggunakan masa yang sama"
+        "Supaya seluruh dunia menggunakan masa yang sama",
+        "Memudahkan peniaga mengutip cukai perkhidmatan"
       ],
       "optionsEn": [
         "To add more time to a day",
         "To avoid confusion over time in different regions",
-        "To help sellers collect service tax",
-        "To make the whole world use the same time"
+        "To make the whole world use the same time",
+        "To help sellers collect service tax"
       ]
     },
     {
       "q": "根据时区表，吉隆坡与东京的时差是多少？",
       "options": [
-        "17 小时",
+        "8 小时",
         "9 小时",
         "1 小时",
-        "8 小时"
+        "17 小时"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S9_Q9.png",
@@ -254,16 +254,16 @@
         "xiǎo shí"
       ],
       "optionsMs": [
-        "17 jam",
+        "8 jam",
         "9 jam",
         "1 jam",
-        "8 jam"
+        "17 jam"
       ],
       "optionsEn": [
-        "17 hours",
+        "8 hours",
         "9 hours",
         "1 hour",
-        "8 hours"
+        "17 hours"
       ]
     },
     {
@@ -284,9 +284,9 @@
       "q": "根据时区表，吉隆坡与纽约的时差是多少？",
       "options": [
         "13 小时",
+        "5 小时",
         "8 小时",
-        "3 小时",
-        "5 小时"
+        "3 小时"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S9_Q9.png",
@@ -301,23 +301,23 @@
       ],
       "optionsMs": [
         "13 jam",
+        "5 jam",
         "8 jam",
-        "3 jam",
-        "5 jam"
+        "3 jam"
       ],
       "optionsEn": [
         "13 hours",
+        "5 hours",
         "8 hours",
-        "3 hours",
-        "5 hours"
+        "3 hours"
       ]
     },
     {
       "q": "根据时区表，哪个城市的时间最早？",
       "options": [
         "伦敦",
-        "吉隆坡",
         "纽约",
+        "吉隆坡",
         "惠灵顿"
       ],
       "marks": 1,
@@ -327,29 +327,29 @@
       "en": "Based on the time zone table, which city's time is the furthest ahead?",
       "optionsPy": [
         "lún dūn",
-        "jí lóng pō",
         "niǔ yuē",
+        "jí lóng pō",
         "huì líng dùn"
       ],
       "optionsMs": [
         "London",
-        "Kuala Lumpur",
         "New York",
+        "Kuala Lumpur",
         "Wellington"
       ],
       "optionsEn": [
         "London",
-        "Kuala Lumpur",
         "New York",
+        "Kuala Lumpur",
         "Wellington"
       ]
     },
     {
       "q": "吉隆坡时间 5 月 2 日 9:30 p.m. 时，利雅得是同一天的 4:30 p.m.。两地的时差是多少？",
       "options": [
-        "13 小时",
-        "6 小时",
         "4 小时",
+        "6 小时",
+        "13 小时",
         "5 小时"
       ],
       "marks": 1,
@@ -363,15 +363,15 @@
         "xiǎo shí"
       ],
       "optionsMs": [
-        "13 jam",
-        "6 jam",
         "4 jam",
+        "6 jam",
+        "13 jam",
         "5 jam"
       ],
       "optionsEn": [
-        "13 hours",
-        "6 hours",
         "4 hours",
+        "6 hours",
+        "13 hours",
         "5 hours"
       ]
     },
@@ -379,9 +379,9 @@
       "q": "东京（“+9”）是 10:00 a.m. 时，伦敦（“0”）是几点？",
       "options": [
         "1:00 a.m.",
+        "11:00 a.m.",
         "7:00 p.m.",
-        "1:00 p.m.",
-        "11:00 a.m."
+        "1:00 p.m."
       ],
       "marks": 1,
       "py": "dōng jīng shì shí lún dūn shì jǐ diǎn",
@@ -391,8 +391,8 @@
     {
       "q": "妈妈在吉隆坡晚上 8:00 p.m. 拨视频电话给在伦敦的哥哥。伦敦当时是几点？",
       "options": [
-        "2:00 p.m.",
         "12:00 a.m.",
+        "2:00 p.m.",
         "4:00 a.m.",
         "12:00 p.m."
       ],
@@ -405,9 +405,9 @@
       "q": "丽莎从利雅得回到吉隆坡，发现手表仍使用利雅得时间 8:45 p.m.。她应把手表调整至几点？",
       "options": [
         "翌日 1:45 a.m.",
-        "3:45 p.m.",
+        "8:45 a.m.",
         "1:45 p.m.",
-        "8:45 a.m."
+        "3:45 p.m."
       ],
       "marks": 1,
       "py": "lì shā cóng lì yǎ dé huí dào jí lóng pō fā xiàn shǒu biǎo réng shǐ yòng lì yǎ dé shí jiān tā yīng bǎ shǒu biǎo tiáo zhěng zhì jǐ diǎn",
@@ -421,23 +421,23 @@
       ],
       "optionsMs": [
         "1:45 a.m. keesokan harinya",
-        "3:45 p.m.",
+        "8:45 a.m.",
         "1:45 p.m.",
-        "8:45 a.m."
+        "3:45 p.m."
       ],
       "optionsEn": [
         "1:45 a.m. the next day",
-        "3:45 p.m.",
+        "8:45 a.m.",
         "1:45 p.m.",
-        "8:45 a.m."
+        "3:45 p.m."
       ]
     },
     {
       "q": "根据航班资料，航班抵达东京时，吉隆坡时间是几点？",
       "options": [
+        "6:30 p.m.",
         "2:30 p.m.",
         "4:30 a.m.",
-        "6:30 p.m.",
         "4:30 p.m."
       ],
       "marks": 1,
@@ -449,8 +449,8 @@
     {
       "q": "根据航班资料，航班抵达时，东京的当地时间是几点？",
       "options": [
-        "4:30 p.m.",
         "3:30 p.m.",
+        "4:30 p.m.",
         "5:30 p.m.",
         "1:30 a.m."
       ],
@@ -463,32 +463,32 @@
     {
       "q": "一场足球赛在伦敦晚上 8:00 p.m. 直播。马来西亚的球迷需要在本地时间几点收看？",
       "options": [
+        "同日 4:00 p.m.",
         "翌日 2:00 a.m.",
-        "同日 12:00 p.m.",
         "翌日 4:00 a.m.",
-        "同日 4:00 p.m."
+        "同日 12:00 p.m."
       ],
       "marks": 1,
       "py": "yì cháng zú qiú sài zài lún dūn wǎn shàng zhí bō mǎ lái xī yà de qiú mí xū yào zài běn dì shí jiān jǐ diǎn shōu kàn",
       "ms": "Satu perlawanan bola sepak disiarkan secara langsung di London pada pukul 8:00 p.m. Pukul berapakah waktu tempatan peminat di Malaysia perlu menontonnya?",
       "en": "A football match is shown live in London at 8:00 p.m. At what local time must fans in Malaysia watch it?",
       "optionsPy": [
-        "yì rì",
         "tóng rì",
+        "yì rì",
         "yì rì",
         "tóng rì"
       ],
       "optionsMs": [
+        "4:00 p.m. hari yang sama",
         "2:00 a.m. keesokan harinya",
-        "12:00 p.m. hari yang sama",
         "4:00 a.m. keesokan harinya",
-        "4:00 p.m. hari yang sama"
+        "12:00 p.m. hari yang sama"
       ],
       "optionsEn": [
+        "4:00 p.m. the same day",
         "2:00 a.m. the next day",
-        "12:00 p.m. the same day",
         "4:00 a.m. the next day",
-        "4:00 p.m. the same day"
+        "12:00 p.m. the same day"
       ]
     },
     {

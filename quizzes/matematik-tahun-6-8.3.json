@@ -7,9 +7,9 @@
     {
       "q": "老师调查 32 名学生所使用的聊天工具。使用 P 的有 8 人。P 占总数的几分之几？",
       "options": [
+        "½",
         "⅛",
         "⅓",
-        "½",
         "¼"
       ],
       "marks": 1,
@@ -22,8 +22,8 @@
       "options": [
         "180°",
         "160°",
-        "45°",
-        "90°"
+        "90°",
+        "45°"
       ],
       "marks": 1,
       "py": "míng xué shēng zhōng shǐ yòng de yǒu rén zhàn zǒng shù de de shàn qū jiǎo dù shì duō shǎo",
@@ -34,9 +34,9 @@
       "q": "饼分图完成后，所有扇区角度的总和应该是多少？",
       "options": [
         "100°",
-        "90°",
+        "180°",
         "360°",
-        "180°"
+        "90°"
       ],
       "marks": 1,
       "py": "bǐng fēn tú wán chéng hòu suǒ yǒu shàn qū jiǎo dù de zǒng hé yīng gāi shì duō shǎo",
@@ -46,32 +46,32 @@
     {
       "q": "完成饼分图后，应使用什么工具再次检查扇区角度是否正确？",
       "options": [
-        "直尺",
+        "圆规",
         "量角器",
-        "计算器",
-        "圆规"
+        "直尺",
+        "计算器"
       ],
       "marks": 1,
       "py": "wán chéng bǐng fēn tú hòu yīng shǐ yòng shén me gōng jù zài cì jiǎn chá shàn qū jiǎo dù shì fǒu zhèng què",
       "ms": "Selepas carta pai disiapkan, apakah alat yang digunakan untuk menyemak semula ketepatan sudut sektor?",
       "en": "After completing a pie chart, what tool should be used to check that the sector angles are correct?",
       "optionsPy": [
-        "zhí chǐ",
+        "yuán guī",
         "liáng jiǎo qì",
-        "jì suàn qì",
-        "yuán guī"
+        "zhí chǐ",
+        "jì suàn qì"
       ],
       "optionsMs": [
-        "Pembaris",
+        "Jangka lukis",
         "Protraktor",
-        "Kalkulator",
-        "Jangka lukis"
+        "Pembaris",
+        "Kalkulator"
       ],
       "optionsEn": [
-        "Ruler",
+        "Compasses",
         "Protractor",
-        "Calculator",
-        "Compasses"
+        "Ruler",
+        "Calculator"
       ]
     },
     {
@@ -79,8 +79,8 @@
       "options": [
         "100 人",
         "200 人",
-        "40 人",
-        "300 人"
+        "300 人",
+        "40 人"
       ],
       "marks": 1,
       "py": "yí gè bǐng fēn tú xiǎn shì de xué shēng bù xíng shàng xué quán xiào yǒu míng xué shēng bù xíng shàng xué de yǒu duō shǎo rén",
@@ -95,22 +95,22 @@
       "optionsMs": [
         "100 orang",
         "200 orang",
-        "40 orang",
-        "300 orang"
+        "300 orang",
+        "40 orang"
       ],
       "optionsEn": [
         "100 people",
         "200 people",
-        "40 people",
-        "300 people"
+        "300 people",
+        "40 people"
       ]
     },
     {
       "q": "解决问题时使用的波利亚模式（Model Polya）有多少个步骤？",
       "options": [
-        "3 个",
         "2 个",
         "5 个",
+        "3 个",
         "4 个"
       ],
       "marks": 1,
@@ -124,15 +124,15 @@
         "gè"
       ],
       "optionsMs": [
-        "3",
         "2",
         "5",
+        "3",
         "4"
       ],
       "optionsEn": [
-        "3",
         "2",
         "5",
+        "3",
         "4"
       ]
     },
@@ -140,9 +140,9 @@
       "q": "扇区角度 45° 占整个圆的几分之几？",
       "options": [
         "⅛",
-        "⅙",
         "¼",
-        "½"
+        "½",
+        "⅙"
       ],
       "marks": 1,
       "py": "shàn qū jiǎo dù zhàn zhěng gè yuán de jǐ fēn zhī jǐ",
@@ -154,8 +154,8 @@
       "options": [
         "数量最多的数据",
         "平均数",
-        "总数",
-        "数量最少的数据"
+        "数量最少的数据",
+        "总数"
       ],
       "marks": 1,
       "py": "bǐng fēn tú zhōng zuì dà de shàn qū dài biǎo shén me",
@@ -164,29 +164,29 @@
       "optionsPy": [
         "shù liàng zuì duō de shù jù",
         "píng jūn shù",
-        "zǒng shù",
-        "shù liàng zuì shǎo de shù jù"
+        "shù liàng zuì shǎo de shù jù",
+        "zǒng shù"
       ],
       "optionsMs": [
         "Data dengan bilangan paling banyak",
         "Purata",
-        "Jumlah",
-        "Data dengan bilangan paling sedikit"
+        "Data dengan bilangan paling sedikit",
+        "Jumlah"
       ],
       "optionsEn": [
         "The data with the greatest number",
         "The average",
-        "The total",
-        "The data with the smallest number"
+        "The data with the smallest number",
+        "The total"
       ]
     },
     {
       "q": "根据表，使用 Q 的学生占总数的几分之几？",
       "options": [
-        "¼",
+        "½",
         "¹⁄₁₆",
         "⅛",
-        "½"
+        "¼"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S16_Q9.png",
@@ -195,26 +195,12 @@
       "en": "Based on the table, what fraction of the pupils use Q?"
     },
     {
-      "q": "根据表，S 的扇区角度是多少？",
-      "options": [
-        "45°",
-        "180°",
-        "90°",
-        "160°"
-      ],
-      "marks": 1,
-      "image": "img/matematik-tahun-6/S16_Q9.png",
-      "py": "gēn jù biǎo de shàn qū jiǎo dù shì duō shǎo",
-      "ms": "Berdasarkan jadual, berapakah sudut sektor S?",
-      "en": "Based on the table, what is the sector angle of S?"
-    },
-    {
       "q": "根据表，哪个聊天工具的使用人数最多？",
       "options": [
-        "R",
         "P",
         "S",
-        "Q"
+        "Q",
+        "R"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S16_Q9.png",
@@ -223,11 +209,25 @@
       "en": "Based on the table, which chat app has the most users?"
     },
     {
+      "q": "根据表，S 的扇区角度是多少？",
+      "options": [
+        "45°",
+        "160°",
+        "180°",
+        "90°"
+      ],
+      "marks": 1,
+      "image": "img/matematik-tahun-6/S16_Q9.png",
+      "py": "gēn jù biǎo de shàn qū jiǎo dù shì duō shǎo",
+      "ms": "Berdasarkan jadual, berapakah sudut sektor S?",
+      "en": "Based on the table, what is the sector angle of S?"
+    },
+    {
       "q": "果篮里的水果共有 120 个。饼分图显示芒果占 ¼。芒果有多少个？",
       "options": [
         "40 个",
-        "60 个",
         "90 个",
+        "60 个",
         "30 个"
       ],
       "marks": 1,
@@ -242,14 +242,14 @@
       ],
       "optionsMs": [
         "40",
-        "60",
         "90",
+        "60",
         "30"
       ],
       "optionsEn": [
         "40",
-        "60",
         "90",
+        "60",
         "30"
       ]
     },
@@ -258,8 +258,8 @@
       "options": [
         "RM20",
         "RM10",
-        "RM30",
-        "RM5"
+        "RM5",
+        "RM30"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S16_Q13.png",
@@ -270,8 +270,8 @@
     {
       "q": "根据饼分图，储蓄与文具的钱共多少？",
       "options": [
-        "RM13.50",
         "RM10",
+        "RM13.50",
         "RM15",
         "RM20"
       ],
@@ -284,9 +284,9 @@
     {
       "q": "一个饼分图显示 25% 的学生乘巴士上学。巴士的扇区角度是多少？",
       "options": [
-        "25°",
         "180°",
         "45°",
+        "25°",
         "90°"
       ],
       "marks": 1,
@@ -297,9 +297,9 @@
     {
       "q": "60 名学生中，有 15 人喜欢蓝色。在饼分图中，蓝色的扇区角度是多少？",
       "options": [
-        "60°",
         "15°",
         "120°",
+        "60°",
         "90°"
       ],
       "marks": 1,
@@ -342,10 +342,10 @@
     {
       "q": "根据饼分图，芒果与香蕉共占的扇区角度是多少？",
       "options": [
-        "180°",
+        "135°",
         "90°",
         "45°",
-        "135°"
+        "180°"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S16_Q17.png",
@@ -356,10 +356,10 @@
     {
       "q": "40 名学生投选班长。甲得 10 票，丙的票数是乙的 2 倍。乙得多少票？",
       "options": [
-        "15 票",
+        "20 票",
         "10 票",
-        "30 票",
-        "20 票"
+        "15 票",
+        "30 票"
       ],
       "marks": 1,
       "py": "míng xué shēng tóu xuǎn bān zhǎng jiǎ dé piào bǐng de piào shù shì yǐ de bèi yǐ dé duō shǎo piào",
@@ -372,25 +372,25 @@
         "piào"
       ],
       "optionsMs": [
-        "15 undi",
+        "20 undi",
         "10 undi",
-        "30 undi",
-        "20 undi"
+        "15 undi",
+        "30 undi"
       ],
       "optionsEn": [
-        "15 votes",
+        "20 votes",
         "10 votes",
-        "30 votes",
-        "20 votes"
+        "15 votes",
+        "30 votes"
       ]
     },
     {
       "q": "一个饼分图有四个扇区。已知三个扇区的角度是 90°、45° 和 45°。第四个扇区的角度是多少？",
       "options": [
-        "200°",
+        "150°",
         "180°",
-        "90°",
-        "150°"
+        "200°",
+        "90°"
       ],
       "marks": 1,
       "py": "yí gè bǐng fēn tú yǒu sì gè shàn qū yǐ zhī sān gè shàn qū de jiǎo dù shì hé dì sì gè shàn qū de jiǎo dù shì duō shǎo",

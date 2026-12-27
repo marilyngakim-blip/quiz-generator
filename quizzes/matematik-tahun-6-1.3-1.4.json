@@ -7,41 +7,41 @@
     {
       "q": "质数只能被哪些数目整除？",
       "options": [
-        "任何数目",
+        "1 和 2",
         "1 和它本身",
         "2 和它本身",
-        "1 和 2"
+        "任何数目"
       ],
       "marks": 1,
       "py": "zhì shù zhǐ néng bèi nǎ xiē shù mù zhěng chú",
       "ms": "Nombor perdana hanya boleh dibahagi tepat dengan nombor yang mana?",
       "en": "Which numbers can a prime number be divided by exactly?",
       "optionsPy": [
-        "rèn hé shù mù",
+        "hé",
         "hé tā běn shēn",
         "hé tā běn shēn",
-        "hé"
+        "rèn hé shù mù"
       ],
       "optionsMs": [
-        "Sebarang nombor",
+        "1 dan 2",
         "1 dan nombor itu sendiri",
         "2 dan nombor itu sendiri",
-        "1 dan 2"
+        "Sebarang nombor"
       ],
       "optionsEn": [
-        "Any number",
+        "1 and 2",
         "1 and itself",
         "2 and itself",
-        "1 and 2"
+        "Any number"
       ]
     },
     {
       "q": "下列哪一个是质数？",
       "options": [
-        "39",
+        "51",
         "37",
         "57",
-        "51"
+        "39"
       ],
       "marks": 1,
       "py": "xià liè nǎ yí gè shì zhì shù",
@@ -51,9 +51,9 @@
     {
       "q": "下列哪一个是合数？",
       "options": [
+        "47",
         "29",
         "53",
-        "47",
         "49"
       ],
       "marks": 1,
@@ -64,8 +64,8 @@
     {
       "q": "关于 1，下列哪一个说法是正确的？",
       "options": [
-        "1 是质数",
         "1 是合数",
+        "1 是质数",
         "1 既是质数，也是合数",
         "1 不是质数，也不是合数"
       ],
@@ -74,20 +74,20 @@
       "ms": "Antara pernyataan berikut, yang manakah betul tentang nombor 1?",
       "en": "Which statement about the number 1 is correct?",
       "optionsPy": [
-        "shì zhì shù",
         "shì hé shù",
+        "shì zhì shù",
         "jì shì zhì shù yě shì hé shù",
         "bú shì zhì shù yě bú shì hé shù"
       ],
       "optionsMs": [
-        "1 ialah nombor perdana",
         "1 ialah nombor gubahan",
+        "1 ialah nombor perdana",
         "1 ialah nombor perdana dan juga nombor gubahan",
         "1 bukan nombor perdana dan bukan nombor gubahan"
       ],
       "optionsEn": [
-        "1 is a prime number",
         "1 is a composite number",
+        "1 is a prime number",
         "1 is both a prime and a composite number",
         "1 is neither a prime nor a composite number"
       ]
@@ -95,10 +95,10 @@
     {
       "q": "唯一的偶数质数是哪一个？",
       "options": [
-        "1",
+        "10",
         "4",
         "2",
-        "10"
+        "1"
       ],
       "marks": 1,
       "py": "wéi yī de ǒu shù zhì shù shì nǎ yí gè",
@@ -121,10 +121,10 @@
     {
       "q": "下列哪一个不是质数？",
       "options": [
-        "59",
-        "51",
         "61",
-        "53"
+        "51",
+        "53",
+        "59"
       ],
       "marks": 1,
       "py": "xià liè nǎ yí gè bú shì zhì shù",
@@ -134,10 +134,10 @@
     {
       "q": "下列哪一组数目都是质数？",
       "options": [
+        "9、13、23",
         "2、21、53",
-        "11、27、31",
         "2、13、47",
-        "9、13、23"
+        "11、27、31"
       ],
       "marks": 1,
       "py": "xià liè nǎ yì zǔ shù mù dōu shì zhì shù",
@@ -145,12 +145,39 @@
       "en": "Which group contains only prime numbers?"
     },
     {
+      "q": "根据下表，表里最大的质数是哪一个？",
+      "options": [
+        "57",
+        "87",
+        "91",
+        "43"
+      ],
+      "marks": 1,
+      "image": "img/matematik-tahun-6-unit-1/S4_Q16.png",
+      "py": "gēn jù xià biǎo biǎo lǐ zuì dà de zhì shù shì nǎ yí gè",
+      "ms": "Berdasarkan jadual di bawah, apakah nombor perdana terbesar dalam jadual itu?",
+      "en": "Based on the table below, what is the largest prime number in the table?"
+    },
+    {
+      "q": "“我是最小的二位数质数。”我是谁？",
+      "options": [
+        "12",
+        "10",
+        "11",
+        "13"
+      ],
+      "marks": 1,
+      "py": "wǒ shì zuì xiǎo de èr wèi shù zhì shù wǒ shì shuí",
+      "ms": "\"Saya ialah nombor perdana dua digit yang terkecil.\" Siapakah saya?",
+      "en": "\"I am the smallest two-digit prime number.\" What number am I?"
+    },
+    {
       "q": "根据下表，表里有几个质数？",
       "options": [
-        "6 个",
+        "4 个",
         "5 个",
-        "3 个",
-        "4 个"
+        "6 个",
+        "3 个"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6-unit-1/S4_Q16.png",
@@ -164,52 +191,25 @@
         "gè"
       ],
       "optionsMs": [
-        "6",
+        "4",
         "5",
-        "3",
-        "4"
+        "6",
+        "3"
       ],
       "optionsEn": [
-        "6",
+        "4",
         "5",
-        "3",
-        "4"
+        "6",
+        "3"
       ]
-    },
-    {
-      "q": "根据下表，表里最大的质数是哪一个？",
-      "options": [
-        "87",
-        "91",
-        "43",
-        "57"
-      ],
-      "marks": 1,
-      "image": "img/matematik-tahun-6-unit-1/S4_Q16.png",
-      "py": "gēn jù xià biǎo biǎo lǐ zuì dà de zhì shù shì nǎ yí gè",
-      "ms": "Berdasarkan jadual di bawah, apakah nombor perdana terbesar dalam jadual itu?",
-      "en": "Based on the table below, what is the largest prime number in the table?"
-    },
-    {
-      "q": "“我是最小的二位数质数。”我是谁？",
-      "options": [
-        "11",
-        "10",
-        "13",
-        "12"
-      ],
-      "marks": 1,
-      "py": "wǒ shì zuì xiǎo de èr wèi shù zhì shù wǒ shì shuí",
-      "ms": "\"Saya ialah nombor perdana dua digit yang terkecil.\" Siapakah saya?",
-      "en": "\"I am the smallest two-digit prime number.\" What number am I?"
     },
     {
       "q": "根据下图，来自其他地区的旅客有多少人？",
       "options": [
         "1 900 000 人",
         "4 300 000 人",
-        "2 100 000 人",
-        "1 950 000 人"
+        "1 950 000 人",
+        "2 100 000 人"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6-unit-1/S4_Q20.png",
@@ -225,14 +225,14 @@
       "optionsMs": [
         "1 900 000 orang",
         "4 300 000 orang",
-        "2 100 000 orang",
-        "1 950 000 orang"
+        "1 950 000 orang",
+        "2 100 000 orang"
       ],
       "optionsEn": [
         "1 900 000 people",
         "4 300 000 people",
-        "2 100 000 people",
-        "1 950 000 people"
+        "1 950 000 people",
+        "2 100 000 people"
       ]
     },
     {
@@ -267,44 +267,12 @@
       ]
     },
     {
-      "q": "根据下表，我国在 2017 年生产了多少辆汽车？",
-      "options": [
-        "1 503 000 辆",
-        "501 000 辆",
-        "564 971 辆",
-        "571 632 辆"
-      ],
-      "marks": 1,
-      "image": "img/matematik-tahun-6-unit-1/S4_Q25.png",
-      "py": "gēn jù xià biǎo wǒ guó zài nián shēng chǎn le duō shǎo liàng qì chē",
-      "ms": "Berdasarkan jadual di bawah, berapa buah keretakah yang dihasilkan oleh negara kita pada tahun 2017?",
-      "en": "Based on the table below, how many cars did our country produce in 2017?",
-      "optionsPy": [
-        "liàng",
-        "liàng",
-        "liàng",
-        "liàng"
-      ],
-      "optionsMs": [
-        "1 503 000 buah",
-        "501 000 buah",
-        "564 971 buah",
-        "571 632 buah"
-      ],
-      "optionsEn": [
-        "1 503 000 cars",
-        "501 000 cars",
-        "564 971 cars",
-        "571 632 cars"
-      ]
-    },
-    {
       "q": "根据下图，T 城市有多少人口？",
       "options": [
-        "2⅞ 百万",
-        "4⅜ 百万",
+        "1¾ 百万",
         "2⅝ 百万",
-        "1¾ 百万"
+        "4⅜ 百万",
+        "2⅞ 百万"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6-unit-1/S4_Q27.png",
@@ -318,47 +286,16 @@
         "bǎi wàn"
       ],
       "optionsMs": [
-        "2⅞ juta",
-        "4⅜ juta",
+        "1¾ juta",
         "2⅝ juta",
-        "1¾ juta"
+        "4⅜ juta",
+        "2⅞ juta"
       ],
       "optionsEn": [
-        "2⅞ million",
-        "4⅜ million",
+        "1¾ million",
         "2⅝ million",
-        "1¾ million"
-      ]
-    },
-    {
-      "q": "32 kg 的龙眼干分装成 1 000 g 和 400 g 两种包装，共 44 包。1 000 g 的包装有多少包？",
-      "options": [
-        "23 包",
-        "22 包",
-        "20 包",
-        "24 包"
-      ],
-      "marks": 1,
-      "py": "de lóng yǎn gān fēn zhuāng chéng hé liǎng zhǒng bāo zhuāng gòng bāo de bāo zhuāng yǒu duō shǎo bāo",
-      "ms": "32 kg longan kering dibungkus dalam dua jenis bungkusan, 1 000 g dan 400 g, berjumlah 44 bungkus. Berapa bungkuskah yang 1 000 g?",
-      "en": "32 kg of dried longan is packed into 1 000 g and 400 g packs, 44 packs in total. How many 1 000 g packs are there?",
-      "optionsPy": [
-        "bāo",
-        "bāo",
-        "bāo",
-        "bāo"
-      ],
-      "optionsMs": [
-        "23 bungkus",
-        "22 bungkus",
-        "20 bungkus",
-        "24 bungkus"
-      ],
-      "optionsEn": [
-        "23 packs",
-        "22 packs",
-        "20 packs",
-        "24 packs"
+        "4⅜ million",
+        "2⅞ million"
       ]
     },
     {
@@ -366,8 +303,8 @@
       "options": [
         "4 081",
         "1 961",
-        "3 551",
-        "3 604"
+        "3 604",
+        "3 551"
       ],
       "marks": 1,
       "py": "dāng zhōng yòng zuì dà de zhì shù chéng yǐ qí tā zhì shù de hé dá àn shì duō shǎo",
@@ -379,8 +316,8 @@
       "options": [
         "12 月 23 日和 37 日",
         "12 月 27 日和 33 日",
-        "12 月 29 日和 31 日",
-        "12 月 29 日和 30 日"
+        "12 月 29 日和 30 日",
+        "12 月 29 日和 31 日"
       ],
       "marks": 1,
       "py": "yuè fèn de jià qī lǐ yǒu tiān de rì qī dōu shì zhì shù jiā qǐ lái shì shì nǎ liǎng tiān",
@@ -395,23 +332,86 @@
       "optionsMs": [
         "23 dan 37 Disember",
         "27 dan 33 Disember",
-        "29 dan 31 Disember",
-        "29 dan 30 Disember"
+        "29 dan 30 Disember",
+        "29 dan 31 Disember"
       ],
       "optionsEn": [
         "23 and 37 December",
         "27 and 33 December",
-        "29 and 31 December",
-        "29 and 30 December"
+        "29 and 30 December",
+        "29 and 31 December"
+      ]
+    },
+    {
+      "q": "根据下表，我国在 2017 年生产了多少辆汽车？",
+      "options": [
+        "564 971 辆",
+        "571 632 辆",
+        "1 503 000 辆",
+        "501 000 辆"
+      ],
+      "marks": 1,
+      "image": "img/matematik-tahun-6-unit-1/S4_Q25.png",
+      "py": "gēn jù xià biǎo wǒ guó zài nián shēng chǎn le duō shǎo liàng qì chē",
+      "ms": "Berdasarkan jadual di bawah, berapa buah keretakah yang dihasilkan oleh negara kita pada tahun 2017?",
+      "en": "Based on the table below, how many cars did our country produce in 2017?",
+      "optionsPy": [
+        "liàng",
+        "liàng",
+        "liàng",
+        "liàng"
+      ],
+      "optionsMs": [
+        "564 971 buah",
+        "571 632 buah",
+        "1 503 000 buah",
+        "501 000 buah"
+      ],
+      "optionsEn": [
+        "564 971 cars",
+        "571 632 cars",
+        "1 503 000 cars",
+        "501 000 cars"
+      ]
+    },
+    {
+      "q": "32 kg 的龙眼干分装成 1 000 g 和 400 g 两种包装，共 44 包。1 000 g 的包装有多少包？",
+      "options": [
+        "22 包",
+        "23 包",
+        "24 包",
+        "20 包"
+      ],
+      "marks": 1,
+      "py": "de lóng yǎn gān fēn zhuāng chéng hé liǎng zhǒng bāo zhuāng gòng bāo de bāo zhuāng yǒu duō shǎo bāo",
+      "ms": "32 kg longan kering dibungkus dalam dua jenis bungkusan, 1 000 g dan 400 g, berjumlah 44 bungkus. Berapa bungkuskah yang 1 000 g?",
+      "en": "32 kg of dried longan is packed into 1 000 g and 400 g packs, 44 packs in total. How many 1 000 g packs are there?",
+      "optionsPy": [
+        "bāo",
+        "bāo",
+        "bāo",
+        "bāo"
+      ],
+      "optionsMs": [
+        "22 bungkus",
+        "23 bungkus",
+        "24 bungkus",
+        "20 bungkus"
+      ],
+      "optionsEn": [
+        "22 packs",
+        "23 packs",
+        "24 packs",
+        "20 packs"
       ]
     },
     {
       "q": "根据下表，专家预测每 10 年人口增加一倍。2050 年与 2030 年的总人口相差多少？",
       "options": [
         "2 455 680",
+        "818 560",
         "3 274 240",
-        "1 637 120",
-        "818 560"
+        "1 637 120"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6-unit-1/S4_Q36.png",
@@ -423,9 +423,9 @@
       "q": "永兴杂货店七月的盈利是八月的 3 倍，八月的盈利是九月的 2 倍。三个月的盈利共 RM151 200。七月的盈利是多少？",
       "options": [
         "RM100 800",
+        "RM33 600",
         "RM16 800",
-        "RM50 400",
-        "RM33 600"
+        "RM50 400"
       ],
       "marks": 1,
       "py": "yǒng xīng zá huò diàn qī yuè de yíng lì shì bā yuè de bèi bā yuè de yíng lì shì jiǔ yuè de bèi sān gè yuè de yíng lì gòng qī yuè de yíng lì shì duō shǎo",

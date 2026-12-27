@@ -36,8 +36,8 @@ TAG = {
   'sejarah-tingkatan-2-3.3-3.4': {'3.4 Struktur Sosial': '4,5,8,9,10,14', '3.3 Seni Bina': '*'},
   'geografi-tingkatan-2-1.1-1.2': {'1.2 Jarak': '6,7,8,13,14,15,17,18,19,20', '1.1 Skala': '*'},
   'geografi-tingkatan-2-2.1-2.3': {'Bab 2 Ciri Peta Topografi': '1,2,3,10', 'Bab 2 Garisan Grid': '4,9,20', 'Bab 2 Rujukan Grid dan Arah': '*'},
-  'matematik-tahun-6-8.1-8.2': {'8.1 Carta Pai': '1-4,9-11,17-19', '8.2 Kebolehjadian': '*'},
-  'matematik-tahun-6-2.1-2.2': {'2.1 Pecahan': '1-4,13,14,17', '2.2 Perpuluhan': '*'},
+  'matematik-tahun-6-8.1-8.2': {'8.1 Carta Pai': '1,2,3,4,9,10,11,16,18,19', '8.2 Kebolehjadian': '*'},
+  'matematik-tahun-6-2.1-2.2': {'2.1 Pecahan': '1,2,3,4,13,14,17', '2.2 Perpuluhan': '*'},
 }
 
 def baca(p):

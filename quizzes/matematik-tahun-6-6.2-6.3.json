@@ -8,8 +8,8 @@
       "q": "圆的中心点称为什么？",
       "options": [
         "圆心",
-        "半径",
         "直径",
+        "半径",
         "圆周"
       ],
       "marks": 1,
@@ -18,20 +18,20 @@
       "en": "What is the middle point of a circle called?",
       "optionsPy": [
         "yuán xīn",
-        "bàn jìng",
         "zhí jìng",
+        "bàn jìng",
         "yuán zhōu"
       ],
       "optionsMs": [
         "Pusat bulatan",
-        "Jejari",
         "Diameter",
+        "Jejari",
         "Lilitan"
       ],
       "optionsEn": [
         "Centre",
-        "Radius",
         "Diameter",
+        "Radius",
         "Circumference"
       ]
     },
@@ -39,9 +39,9 @@
       "q": "连接圆心和圆周上任意一点的线段称为什么？",
       "options": [
         "半径",
-        "直径",
+        "圆周",
         "对角线",
-        "圆周"
+        "直径"
       ],
       "marks": 1,
       "py": "lián jiē yuán xīn hé yuán zhōu shàng rèn yì yì diǎn de xiàn duàn chēng wéi shén me",
@@ -49,60 +49,60 @@
       "en": "What do we call the line joining the centre to any point on the circumference?",
       "optionsPy": [
         "bàn jìng",
-        "zhí jìng",
+        "yuán zhōu",
         "duì jiǎo xiàn",
-        "yuán zhōu"
+        "zhí jìng"
       ],
       "optionsMs": [
         "Jejari",
-        "Diameter",
+        "Lilitan",
         "Pepenjuru",
-        "Lilitan"
+        "Diameter"
       ],
       "optionsEn": [
         "Radius",
-        "Diameter",
+        "Circumference",
         "Diagonal",
-        "Circumference"
+        "Diameter"
       ]
     },
     {
       "q": "通过圆心并且两端都在圆周上的线段称为什么？",
       "options": [
-        "半径",
-        "直径",
         "圆周",
-        "横线"
+        "直径",
+        "横线",
+        "半径"
       ],
       "marks": 1,
       "py": "tōng guò yuán xīn bìng qiě liǎng duān dōu zài yuán zhōu shàng de xiàn duàn chēng wéi shén me",
       "ms": "Apakah nama garis yang melalui pusat bulatan dan kedua-dua hujungnya berada pada lilitan?",
       "en": "What do we call the line through the centre with both ends on the circumference?",
       "optionsPy": [
-        "bàn jìng",
-        "zhí jìng",
         "yuán zhōu",
-        "héng xiàn"
+        "zhí jìng",
+        "héng xiàn",
+        "bàn jìng"
       ],
       "optionsMs": [
-        "Jejari",
-        "Diameter",
         "Lilitan",
-        "Garis mengufuk"
+        "Diameter",
+        "Garis mengufuk",
+        "Jejari"
       ],
       "optionsEn": [
-        "Radius",
-        "Diameter",
         "Circumference",
-        "Horizontal line"
+        "Diameter",
+        "Horizontal line",
+        "Radius"
       ]
     },
     {
       "q": "在同一个圆里，半径是直径的多少？",
       "options": [
+        "四分之一",
         "两倍",
         "相同",
-        "四分之一",
         "一半"
       ],
       "marks": 1,
@@ -110,21 +110,21 @@
       "ms": "Dalam bulatan yang sama, jejari ialah berapa daripada diameter?",
       "en": "In the same circle, how does the radius compare with the diameter?",
       "optionsPy": [
+        "sì fēn zhī yī",
         "liǎng bèi",
         "xiāng tóng",
-        "sì fēn zhī yī",
         "yí bàn"
       ],
       "optionsMs": [
+        "Satu perempat",
         "Dua kali ganda",
         "Sama",
-        "Satu perempat",
         "Separuh"
       ],
       "optionsEn": [
+        "One quarter",
         "Double",
         "The same",
-        "One quarter",
         "Half"
       ]
     },
@@ -159,8 +159,8 @@
       "options": [
         "10 cm",
         "2.5 cm",
-        "25 cm",
-        "5 cm"
+        "5 cm",
+        "25 cm"
       ],
       "marks": 1,
       "py": "yí gè yuán de bàn jìng shì zhí jìng shì duō shǎo",
@@ -170,32 +170,32 @@
     {
       "q": "画圆的工具是什么？",
       "options": [
-        "三角板",
         "计算器",
+        "量角器",
         "圆规",
-        "量角器"
+        "三角板"
       ],
       "marks": 1,
       "py": "huà yuán de gōng jù shì shén me",
       "ms": "Apakah alat untuk melukis bulatan?",
       "en": "What tool is used to draw a circle?",
       "optionsPy": [
-        "sān jiǎo bǎn",
         "jì suàn qì",
+        "liáng jiǎo qì",
         "yuán guī",
-        "liáng jiǎo qì"
+        "sān jiǎo bǎn"
       ],
       "optionsMs": [
-        "Sesiku",
         "Kalkulator",
+        "Protraktor",
         "Jangka lukis",
-        "Protraktor"
+        "Sesiku"
       ],
       "optionsEn": [
-        "Set square",
         "Calculator",
+        "Protractor",
         "Compasses",
-        "Protractor"
+        "Set square"
       ]
     },
     {
@@ -203,8 +203,8 @@
       "options": [
         "KH",
         "FI",
-        "JI",
-        "BG"
+        "BG",
+        "JI"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S12_Q9.png",
@@ -215,10 +215,10 @@
     {
       "q": "根据图，哪条线段是这个圆的半径？",
       "options": [
-        "FI",
         "JI",
+        "KH",
         "BG",
-        "KH"
+        "FI"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S12_Q9.png",
@@ -243,8 +243,8 @@
     {
       "q": "一张圆形剪纸的直径是 60 cm。圆心在这条直径线上的什么位置？",
       "options": [
-        "距离两端各 60 cm 处",
         "任意位置",
+        "距离两端各 60 cm 处",
         "距离一端 20 cm 处",
         "距离两端各 30 cm 处"
       ],
@@ -253,20 +253,20 @@
       "ms": "Diameter sekeping guntingan kertas berbentuk bulatan ialah 60 cm. Di manakah kedudukan pusat bulatan pada garis diameter ini?",
       "en": "A round paper cutting has a diameter of 60 cm. Where on this diameter is the centre?",
       "optionsPy": [
-        "jù lí liǎng duān gè chù",
         "rèn yì wèi zhì",
+        "jù lí liǎng duān gè chù",
         "jù lí yì duān chù",
         "jù lí liǎng duān gè chù"
       ],
       "optionsMs": [
-        "60 cm dari setiap hujung",
         "Di mana-mana sahaja",
+        "60 cm dari setiap hujung",
         "20 cm dari satu hujung",
         "30 cm dari setiap hujung"
       ],
       "optionsEn": [
-        "60 cm from each end",
         "Anywhere",
+        "60 cm from each end",
         "20 cm from one end",
         "30 cm from each end"
       ]
@@ -274,9 +274,9 @@
     {
       "q": "用圆规画一个半径 4 cm 的圆，圆规的两脚应张开多少？",
       "options": [
-        "8 cm",
-        "4 cm",
         "16 cm",
+        "4 cm",
+        "8 cm",
         "2 cm"
       ],
       "marks": 1,
@@ -300,10 +300,10 @@
     {
       "q": "下列哪些叙述是正确的？ I. 直径是半径的 2 倍 II. 直径必须通过圆心 III. 半径从圆心连到圆周 IV. 圆周是直线",
       "options": [
-        "II、III 和 IV",
+        "I 和 II",
         "I、II 和 III",
         "I、II、III 和 IV",
-        "I 和 II"
+        "II、III 和 IV"
       ],
       "marks": 1,
       "py": "xià liè nǎ xiē xù shù shì zhèng què de zhí jìng shì bàn jìng de bèi zhí jìng bì xū tōng guò yuán xīn bàn jìng cóng yuán xīn lián dào yuán zhōu yuán zhōu shì zhí xiàn",
@@ -316,25 +316,38 @@
         "hé"
       ],
       "optionsMs": [
-        "II, III dan IV",
+        "I dan II",
         "I, II dan III",
         "I, II, III dan IV",
-        "I dan II"
+        "II, III dan IV"
       ],
       "optionsEn": [
-        "II, III and IV",
+        "I and II",
         "I, II and III",
         "I, II, III and IV",
-        "I and II"
+        "II, III and IV"
       ]
+    },
+    {
+      "q": "一个圆的半径增加 1 cm，直径会增加多少？",
+      "options": [
+        "1 cm",
+        "4 cm",
+        "0.5 cm",
+        "2 cm"
+      ],
+      "marks": 1,
+      "py": "yí gè yuán de bàn jìng zēng jiā zhí jìng huì zēng jiā duō shǎo",
+      "ms": "Jika jejari sebuah bulatan bertambah 1 cm, berapakah pertambahan diameternya?",
+      "en": "If the radius of a circle increases by 1 cm, by how much does the diameter increase?"
     },
     {
       "q": "两个相同的圆并排相切。每个圆的半径是 6 cm。两个圆心之间的距离是多少？",
       "options": [
-        "24 cm",
-        "18 cm",
         "6 cm",
-        "12 cm"
+        "18 cm",
+        "12 cm",
+        "24 cm"
       ],
       "marks": 1,
       "py": "liǎng gè xiāng tóng de yuán bìng pái xiāng qiē měi gè yuán de bàn jìng shì liǎng gè yuán xīn zhī jiān de jù lí shì duō shǎo",
@@ -344,10 +357,10 @@
     {
       "q": "根据图，长方形的长是多少？",
       "options": [
-        "15 cm",
         "10 cm",
-        "30 cm",
-        "45 cm"
+        "15 cm",
+        "45 cm",
+        "30 cm"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S12_Q17.png",
@@ -358,10 +371,10 @@
     {
       "q": "根据图，长方形的宽是多少？",
       "options": [
-        "30 cm",
-        "5 cm",
         "20 cm",
-        "10 cm"
+        "5 cm",
+        "10 cm",
+        "30 cm"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S12_Q17.png",
@@ -370,25 +383,12 @@
       "en": "Based on the diagram, what is the width of the rectangle?"
     },
     {
-      "q": "一个圆的半径增加 1 cm，直径会增加多少？",
-      "options": [
-        "1 cm",
-        "0.5 cm",
-        "2 cm",
-        "4 cm"
-      ],
-      "marks": 1,
-      "py": "yí gè yuán de bàn jìng zēng jiā zhí jìng huì zēng jiā duō shǎo",
-      "ms": "Jika jejari sebuah bulatan bertambah 1 cm, berapakah pertambahan diameternya?",
-      "en": "If the radius of a circle increases by 1 cm, by how much does the diameter increase?"
-    },
-    {
       "q": "甲圆的直径是 16 cm。乙圆的半径比甲圆的半径长 3 cm。乙圆的直径是多少？",
       "options": [
         "22 cm",
-        "38 cm",
         "11 cm",
-        "19 cm"
+        "19 cm",
+        "38 cm"
       ],
       "marks": 1,
       "py": "jiǎ yuán de zhí jìng shì yǐ yuán de bàn jìng bǐ jiǎ yuán de bàn jìng cháng yǐ yuán de zhí jìng shì duō shǎo",

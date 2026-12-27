@@ -7,10 +7,10 @@
     {
       "q": "3.5 m = ? cm",
       "options": [
-        "3 500 cm",
+        "305 cm",
         "350 cm",
-        "35 cm",
-        "305 cm"
+        "3 500 cm",
+        "35 cm"
       ],
       "marks": 1
     },
@@ -18,18 +18,18 @@
       "q": "4 200 g = ? kg",
       "options": [
         "4.2 kg",
-        "420 kg",
         "0.42 kg",
-        "42 kg"
+        "42 kg",
+        "420 kg"
       ],
       "marks": 1
     },
     {
       "q": "2.08 l = ? ml",
       "options": [
-        "28 ml",
-        "2 080 ml",
         "20 800 ml",
+        "2 080 ml",
+        "28 ml",
         "208 ml"
       ],
       "marks": 1
@@ -38,8 +38,8 @@
       "q": "80 m 的网络线缆的质量是 3.2 kg。1 m 线缆的质量是多少？",
       "options": [
         "0.04 kg",
-        "25 kg",
         "0.4 kg",
+        "25 kg",
         "2.5 kg"
       ],
       "marks": 1,
@@ -82,9 +82,9 @@
       "q": "把 2.5 kg 的糖平均分装成 5 包。每包糖重多少 g？",
       "options": [
         "500 g",
+        "250 g",
         "50 g",
-        "5 g",
-        "250 g"
+        "5 g"
       ],
       "marks": 1,
       "py": "bǎ de táng píng jūn fēn zhuāng chéng bāo měi bāo táng zhòng duō shǎo",
@@ -94,8 +94,8 @@
     {
       "q": "每瓶果汁的容量是 1.5 l。8 瓶果汁共有多少？",
       "options": [
-        "120 l",
         "9.5 l",
+        "120 l",
         "1.2 l",
         "12 l"
       ],
@@ -107,9 +107,9 @@
     {
       "q": "哥哥的身高是 1.62 m。弟弟比哥哥矮 15 cm。弟弟的身高是多少？",
       "options": [
-        "1.57 m",
-        "1.77 m",
         "0.12 m",
+        "1.77 m",
+        "1.57 m",
         "1.47 m"
       ],
       "marks": 1,
@@ -120,8 +120,8 @@
     {
       "q": "根据表，一楼线缆的长度是多少？",
       "options": [
-        "72.5 m",
         "95 m",
+        "72.5 m",
         "87.5 m",
         "80.75 m"
       ],
@@ -132,12 +132,25 @@
       "en": "Based on the table, what is the length of the cable on the first floor?"
     },
     {
+      "q": "一辆货车行驶 30 km 需要 1.35 l 柴油。行驶 1 km 需要多少柴油？",
+      "options": [
+        "0.054 l",
+        "4.5 l",
+        "0.045 l",
+        "0.45 l"
+      ],
+      "marks": 1,
+      "py": "yí liàng huò chē xíng shǐ xū yào chái yóu xíng shǐ xū yào duō shǎo chái yóu",
+      "ms": "Sebuah lori memerlukan 1.35 l diesel untuk 30 km. Berapakah diesel yang diperlukan untuk 1 km?",
+      "en": "A lorry needs 1.35 l of diesel for 30 km. How much diesel does it need for 1 km?"
+    },
+    {
       "q": "根据表，一楼线缆的质量是多少？",
       "options": [
-        "0.3 kg",
         "35 kg",
-        "3.5 kg",
-        "3.2 kg"
+        "3.2 kg",
+        "0.3 kg",
+        "3.5 kg"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S10_Q9.png",
@@ -148,10 +161,10 @@
     {
       "q": "0.4 kg 的面粉可以做 8 块饼干。做 50 块饼干需要多少面粉？",
       "options": [
+        "2.5 kg",
         "25 kg",
-        "2.05 kg",
         "0.25 kg",
-        "2.5 kg"
+        "2.05 kg"
       ],
       "marks": 1,
       "py": "de miàn fěn kě yǐ zuò kuài bǐng gān zuò kuài bǐng gān xū yào duō shǎo miàn fěn",
@@ -159,25 +172,12 @@
       "en": "0.4 kg of flour makes 8 biscuits. How much flour is needed for 50 biscuits?"
     },
     {
-      "q": "一辆货车行驶 30 km 需要 1.35 l 柴油。行驶 1 km 需要多少柴油？",
-      "options": [
-        "0.045 l",
-        "0.45 l",
-        "0.054 l",
-        "4.5 l"
-      ],
-      "marks": 1,
-      "py": "yí liàng huò chē xíng shǐ xū yào chái yóu xíng shǐ xū yào duō shǎo chái yóu",
-      "ms": "Sebuah lori memerlukan 1.35 l diesel untuk 30 km. Berapakah diesel yang diperlukan untuk 1 km?",
-      "en": "A lorry needs 1.35 l of diesel for 30 km. How much diesel does it need for 1 km?"
-    },
-    {
       "q": "丝带每 2.5 m 的价格是 RM4。买 10 m 的丝带需要多少钱？",
       "options": [
         "RM40",
         "RM16",
-        "RM10",
-        "RM25"
+        "RM25",
+        "RM10"
       ],
       "marks": 1,
       "py": "sī dài měi de jià gé shì mǎi de sī dài xū yào duō shǎo qián",
@@ -187,10 +187,10 @@
     {
       "q": "一桶水有 36 l。每次取出 1.5 l，可以取多少次？",
       "options": [
+        "34 次",
         "12 次",
-        "240 次",
         "24 次",
-        "34 次"
+        "240 次"
       ],
       "marks": 1,
       "py": "yì tǒng shuǐ yǒu měi cì qǔ chū kě yǐ qǔ duō shǎo cì",
@@ -203,25 +203,25 @@
         "cì"
       ],
       "optionsMs": [
+        "34 kali",
         "12 kali",
-        "240 kali",
         "24 kali",
-        "34 kali"
+        "240 kali"
       ],
       "optionsEn": [
+        "34 times",
         "12 times",
-        "240 times",
         "24 times",
-        "34 times"
+        "240 times"
       ]
     },
     {
       "q": "3 包面粉共重 4.5 kg。7 包同样的面粉共重多少？",
       "options": [
+        "9.45 kg",
         "1.5 kg",
-        "31.5 kg",
         "10.5 kg",
-        "9.45 kg"
+        "31.5 kg"
       ],
       "marks": 1,
       "py": "bāo miàn fěn gòng zhòng bāo tóng yàng de miàn fěn gòng zhòng duō shǎo",
@@ -276,10 +276,10 @@
     {
       "q": "根据图，货车从面厂先送货到 C 餐厅，折返面厂后再送到 D 面馆。全程是多少？",
       "options": [
-        "30 km",
         "36 km",
+        "48 km",
         "66 km",
-        "48 km"
+        "30 km"
       ],
       "marks": 1,
       "image": "img/matematik-tahun-6/S10_Q17.png",
@@ -291,8 +291,8 @@
       "q": "根据图，货车每行驶 30 km 需要 1.35 l 柴油。行驶全程 66 km 需要多少柴油？",
       "options": [
         "2.79 l",
-        "29.7 l",
         "1.98 l",
+        "29.7 l",
         "2.97 l"
       ],
       "marks": 1,
@@ -304,10 +304,10 @@
     {
       "q": "二楼的线缆长 80 m，质量是 3.2 kg。三楼的线缆比二楼的长 1.8 m。三楼线缆的质量是多少？",
       "options": [
-        "5.0 kg",
+        "3.072 kg",
         "3.272 kg",
         "3.227 kg",
-        "3.072 kg"
+        "5.0 kg"
       ],
       "marks": 1,
       "py": "èr lóu de xiàn lǎn cháng zhì liàng shì sān lóu de xiàn lǎn bǐ èr lóu de cháng sān lóu xiàn lǎn de zhì liàng shì duō shǎo",

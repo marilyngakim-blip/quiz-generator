@@ -256,8 +256,8 @@
     const ikut = (kunci, list) => hr ? hr[kunci].map(i => list[i]) : list;
     document.title = 'Nota ' + data.tajuk + ' – ' + label(b) + (hari ? ' Hari ' + hari : '') + ' ' + teks(b);
     document.getElementById('title').textContent = teks(b);
-    document.getElementById('subtitle').textContent = BM ? 'Nota ' + data.tajuk + ' · ' + label(b) + ' · buku teks m.s. ' + b.hal
-      : 'Nota ' + data.tajuk + ' · ' + label(b) + (hari ? ' Hari ' + hari : '') + ': ' + b.ms + ' (buku teks m.s. ' + b.hal + ')';
+    document.getElementById('subtitle').textContent = BM ? 'Nota ' + data.tajuk + ' · ' + label(b) + (b.hal ? ' · buku teks m.s. ' + b.hal : '')
+      : 'Nota ' + data.tajuk + ' · ' + label(b) + (hari ? ' Hari ' + hari : '') + ': ' + b.ms + (b.hal ? ' (buku teks m.s. ' + b.hal + ')' : ''); // tiada hal: nota daripada latihan
 
     app.classList.toggle('n-en', en);
     app.classList.toggle('n-bm', BM);

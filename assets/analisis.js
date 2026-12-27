@@ -235,8 +235,8 @@
     const aksi = el('div', 't-aksi');
     const pautan = (href, teks) => { const a = el('a', 'chip-btn', teks); a.href = href; aksi.append(a); };
     const bab = (t.topik.match(/^(?:Bab |Unit )?(\d+)/) || [])[1];
-    const nota = bab && (SITE.PAUTAN || []).find(p => p.folder === 'Nota' && p.subjek === t.subjek.nama && p.tahap === t.tahap &&
-      new RegExp('[?&]bab=' + bab + '$').test(p.url));
+    const nota = bab && (SITE.PAUTAN || []).find(p => (p.folder === 'Nota' || /^Unit \d+$/.test(p.folder || '')) && p.subjek === t.subjek.nama && p.tahap === t.tahap &&
+      new RegExp('[?&]bab=' + +bab + '$').test(p.url));
     if (nota) pautan(nota.url, '📒 Baca nota');
     [...t.kuiz].filter(([id]) => indeks.has(id)).slice(0, 4).forEach(([id, title]) =>
       pautan('quiz.html?id=' + encodeURIComponent(id), '🔁 ' + title));

@@ -88,9 +88,9 @@
     return { nama: 'Lain-lain', susun: [9, '', 0] };
   }
 
-  // Kuiz Bahasa Cina ikut hari: "bahasa-cina-tahun-3-unit-01-hari-2" → nota Unit 1 Hari 2. null jika bukan.
+  // Kuiz ikut hari (Bahasa Cina, English): "bahasa-cina-tahun-3-unit-01-hari-2" → nota Unit 1 Hari 2. null jika bukan.
   function notaHari(id) {
-    const m = /^(bahasa-cina-tahun-[36])-unit-(\d+)-hari-(\d)$/.exec(id || '');
+    const m = /^(bahasa-cina-tahun-[36]|bahasa-inggeris-tahun-[36]|english-tingkatan-2)-unit-(\d+)-hari-(\d)$/.exec(id || '');
     return m ? { url: 'nota.html?id=' + m[1] + '&bab=' + +m[2] + '&hari=' + m[3], hari: +m[3] } : null;
   }
 

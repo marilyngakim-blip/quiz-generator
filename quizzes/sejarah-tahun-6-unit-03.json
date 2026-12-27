@@ -7,10 +7,10 @@
     {
       "q": "📅 国家原则是在哪一天颁布的？",
       "options": [
-        "1969年5月13日",
-        "1970年8月31日",
         "1963年9月16日",
-        "1970年3月4日"
+        "1970年8月31日",
+        "1970年3月4日",
+        "1969年5月13日"
       ],
       "marks": 1,
       "py": "guó jiā yuán zé shì zài nǎ yì tiān bān bù de",
@@ -23,16 +23,16 @@
       "ms": "📅 Pada tarikh apakah Rukun Negara diisytiharkan?",
       "en": "📅 On what date was the Rukun Negara proclaimed?",
       "optionsMs": [
-        "13 Mei 1969",
-        "31 Ogos 1970",
         "16 September 1963",
-        "4 Mac 1970"
+        "31 Ogos 1970",
+        "4 Mac 1970",
+        "13 Mei 1969"
       ],
       "optionsEn": [
-        "13 May 1969",
-        "31 August 1970",
         "16 September 1963",
-        "4 March 1970"
+        "31 August 1970",
+        "4 March 1970",
+        "13 May 1969"
       ]
     },
     {
@@ -40,8 +40,8 @@
       "options": [
         "13周年",
         "12周年",
-        "15周年",
-        "10周年"
+        "10周年",
+        "15周年"
       ],
       "marks": 1,
       "py": "guó jiā yuán zé shì zài wǒ guó qìng zhù dú lì duō shǎo zhōu nián shí bān bù de",
@@ -56,54 +56,54 @@
       "optionsMs": [
         "Ke-13",
         "Ke-12",
-        "Ke-15",
-        "Ke-10"
+        "Ke-10",
+        "Ke-15"
       ],
       "optionsEn": [
         "13th",
         "12th",
-        "15th",
-        "10th"
+        "10th",
+        "15th"
       ]
     },
     {
       "q": "👑 哪一位国家元首颁布了国家原则？",
       "options": [
-        "第一任国家元首",
+        "第三任国家元首",
         "第五任国家元首",
         "第四任国家元首",
-        "第三任国家元首"
+        "第一任国家元首"
       ],
       "marks": 1,
       "py": "nǎ yí wèi guó jiā yuán shǒu bān bù le guó jiā yuán zé",
       "optionsPy": [
-        "dì yī rèn guó jiā yuán shǒu",
+        "dì sān rèn guó jiā yuán shǒu",
         "dì wǔ rèn guó jiā yuán shǒu",
         "dì sì rèn guó jiā yuán shǒu",
-        "dì sān rèn guó jiā yuán shǒu"
+        "dì yī rèn guó jiā yuán shǒu"
       ],
       "ms": "👑 Yang di-Pertuan Agong yang manakah mengisytiharkan Rukun Negara?",
       "en": "👑 Which Yang di-Pertuan Agong proclaimed the Rukun Negara?",
       "optionsMs": [
-        "Yang di-Pertuan Agong pertama",
+        "Yang di-Pertuan Agong ketiga",
         "Yang di-Pertuan Agong kelima",
         "Yang di-Pertuan Agong keempat (Tuanku Sultan Ismail Nasiruddin Shah)",
-        "Yang di-Pertuan Agong ketiga"
+        "Yang di-Pertuan Agong pertama"
       ],
       "optionsEn": [
-        "The first Yang di-Pertuan Agong",
+        "The third Yang di-Pertuan Agong",
         "The fifth Yang di-Pertuan Agong",
         "The fourth Yang di-Pertuan Agong (Tuanku Sultan Ismail Nasiruddin Shah)",
-        "The third Yang di-Pertuan Agong"
+        "The first Yang di-Pertuan Agong"
       ]
     },
     {
       "q": "👥 国家咨询理事会 (MAPEN) 由多少位代表组成？",
       "options": [
-        "13位",
+        "50位",
         "66位",
-        "99位",
-        "50位"
+        "13位",
+        "99位"
       ],
       "marks": 1,
       "py": "guó jiā zī xún lǐ shì huì yóu duō shǎo wèi dài biǎo zǔ chéng",
@@ -116,77 +116,77 @@
       "ms": "👥 Majlis Perundingan Negara (MAPEN) dianggotai oleh berapa orang wakil?",
       "en": "👥 How many representatives made up the National Consultative Council (MAPEN)?",
       "optionsMs": [
-        "13 orang",
+        "50 orang",
         "66 orang",
-        "99 orang",
-        "50 orang"
+        "13 orang",
+        "99 orang"
       ],
       "optionsEn": [
-        "13",
+        "50",
         "66",
-        "99",
-        "50"
+        "13",
+        "99"
       ]
     },
     {
       "q": "🥇 国家原则的第一项原则是什么？",
       "options": [
-        "忠于君国",
-        "信奉上苍",
         "培养德行",
+        "信奉上苍",
+        "忠于君国",
         "维护宪法"
       ],
       "marks": 1,
       "py": "guó jiā yuán zé de dì yī xiàng yuán zé shì shén me",
       "optionsPy": [
-        "zhōng yú jūn guó",
-        "xìn fèng shàng cāng",
         "péi yǎng dé xíng",
+        "xìn fèng shàng cāng",
+        "zhōng yú jūn guó",
         "wéi hù xiàn fǎ"
       ],
       "ms": "🥇 Apakah prinsip pertama Rukun Negara?",
       "en": "🥇 What is the first principle of the Rukun Negara?",
       "optionsMs": [
-        "Kesetiaan kepada Raja dan Negara",
-        "Kepercayaan kepada Tuhan",
         "Kesopanan dan Kesusilaan",
+        "Kepercayaan kepada Tuhan",
+        "Kesetiaan kepada Raja dan Negara",
         "Keluhuran Perlembagaan"
       ],
       "optionsEn": [
-        "Loyalty to King and Country",
-        "Belief in God",
         "Courtesy and Morality",
+        "Belief in God",
+        "Loyalty to King and Country",
         "Supremacy of the Constitution"
       ]
     },
     {
       "q": "📜 马来西亚的最高法律是什么？",
       "options": [
+        "《马来纪年》",
         "《马来西亚协定》",
         "《马来西亚宣言》",
-        "《马来纪年》",
         "《联邦宪法》"
       ],
       "marks": 1,
       "py": "mǎ lái xī yà de zuì gāo fǎ lǜ shì shén me",
       "optionsPy": [
+        "mǎ lái jì nián",
         "mǎ lái xī yà xié dìng",
         "mǎ lái xī yà xuān yán",
-        "mǎ lái jì nián",
         "lián bāng xiàn fǎ"
       ],
       "ms": "📜 Apakah undang-undang tertinggi Malaysia?",
       "en": "📜 What is the highest law of Malaysia?",
       "optionsMs": [
+        "Sejarah Melayu",
         "Perjanjian Malaysia",
         "Pemasyhuran Malaysia",
-        "Sejarah Melayu",
         "Perlembagaan Persekutuan"
       ],
       "optionsEn": [
+        "The Malay Annals",
         "The Malaysia Agreement",
         "The Proclamation of Malaysia",
-        "The Malay Annals",
         "The Federal Constitution"
       ]
     },
@@ -195,216 +195,247 @@
       "options": [
         "国家行动理事会",
         "跨政府委员会",
-        "国家咨询理事会",
-        "葛波委员会"
+        "葛波委员会",
+        "国家咨询理事会"
       ],
       "marks": 1,
       "py": "nián yuè rì shì jiàn fā shēng hòu yóu nǎ yí gè jī gòu fù zé guǎn zhì wǒ guó",
       "optionsPy": [
         "guó jiā xíng dòng lǐ shì huì",
         "kuà zhèng fǔ wěi yuán huì",
-        "guó jiā zī xún lǐ shì huì",
-        "gě bō wěi yuán huì"
+        "gě bō wěi yuán huì",
+        "guó jiā zī xún lǐ shì huì"
       ],
       "ms": "🏛️ Selepas peristiwa 13 Mei 1969, badan manakah yang mentadbir negara kita?",
       "en": "🏛️ After the 13 May 1969 incident, which body governed our country?",
       "optionsMs": [
         "Majlis Gerakan Negara (MAGERAN)",
         "Jawatankuasa Antara Kerajaan (JAK)",
-        "Majlis Perundingan Negara (MAPEN)",
-        "Suruhanjaya Cobbold"
+        "Suruhanjaya Cobbold",
+        "Majlis Perundingan Negara (MAPEN)"
       ],
       "optionsEn": [
         "National Operations Council (MAGERAN)",
         "Inter-Governmental Committee (JAK)",
-        "National Consultative Council (MAPEN)",
-        "Cobbold Commission"
+        "Cobbold Commission",
+        "National Consultative Council (MAPEN)"
       ]
     },
     {
       "q": "🙇 “忠于君国”是指每个国民效忠谁？",
       "options": [
-        "首席部长",
-        "国家元首",
         "国会议员",
+        "国家元首",
+        "首席部长",
         "州元首"
       ],
       "marks": 1,
       "py": "zhōng yú jūn guó shì zhǐ měi gè guó mín xiào zhōng shuí",
       "optionsPy": [
-        "shǒu xí bù zhǎng",
-        "guó jiā yuán shǒu",
         "guó huì yì yuán",
+        "guó jiā yuán shǒu",
+        "shǒu xí bù zhǎng",
         "zhōu yuán shǒu"
       ],
       "ms": "🙇 “Kesetiaan kepada Raja dan Negara” bermaksud setiap rakyat taat setia kepada siapa?",
       "en": "🙇 “Loyalty to King and Country” means every citizen is loyal to whom?",
       "optionsMs": [
-        "Ketua Menteri",
-        "Yang di-Pertuan Agong",
         "Ahli Parlimen",
+        "Yang di-Pertuan Agong",
+        "Ketua Menteri",
         "Yang di-Pertua Negeri"
       ],
       "optionsEn": [
-        "A Chief Minister",
-        "The Yang di-Pertuan Agong (the King)",
         "A Member of Parliament",
+        "The Yang di-Pertuan Agong (the King)",
+        "A Chief Minister",
         "A state Governor"
+      ]
+    },
+    {
+      "q": "🚦 阿里看到路上没有车，想闯红灯过马路。根据“尊崇法治”，他应该怎么做？",
+      "options": [
+        "跟着别人闯过去",
+        "叫朋友帮忙看车",
+        "等绿灯才过马路",
+        "快速跑过马路"
+      ],
+      "marks": 1,
+      "py": "ā lǐ kàn dào lù shàng méi yǒu chē xiǎng chuǎng hóng dēng guò mǎ lù gēn jù zūn chóng fǎ zhì tā yīng gāi zěn me zuò",
+      "optionsPy": [
+        "gēn zhe bié rén chuǎng guò qù",
+        "jiào péng yǒu bāng máng kàn chē",
+        "děng lǜ dēng cái guò mǎ lù",
+        "kuài sù pǎo guò mǎ lù"
+      ],
+      "ms": "🚦 Ali nampak jalan tiada kereta dan mahu melintas semasa lampu merah. Mengikut prinsip “Kedaulatan Undang-undang”, apakah yang patut dia lakukan?",
+      "en": "🚦 Ali sees no cars and wants to cross on a red light. Following “Rule of Law”, what should he do?",
+      "optionsMs": [
+        "Ikut orang lain melintas",
+        "Minta kawan tolong tengok kereta",
+        "Tunggu lampu hijau baru melintas",
+        "Berlari laju melintas jalan"
+      ],
+      "optionsEn": [
+        "Follow others crossing",
+        "Ask a friend to watch for cars",
+        "Wait for the green light before crossing",
+        "Run quickly across"
+      ]
+    },
+    {
+      "q": "📝 考试时，美美看见同桌的答案。实践“培养德行”，她应该怎么做？",
+      "options": [
+        "请同桌传答案",
+        "交白卷不作答",
+        "偷看一两题就好",
+        "诚实地自己作答"
+      ],
+      "marks": 1,
+      "py": "kǎo shì shí měi měi kàn jiàn tóng zhuō de dá àn shí jiàn péi yǎng dé xíng tā yīng gāi zěn me zuò",
+      "optionsPy": [
+        "qǐng tóng zhuō chuán dá àn",
+        "jiāo bái juàn bú zuò dá",
+        "tōu kàn yī liǎng tí jiù hǎo",
+        "chéng shí de zì jǐ zuò dá"
+      ],
+      "ms": "📝 Semasa peperiksaan, Mei Mei terlihat jawapan rakan sebelah. Untuk mengamalkan “Kesopanan dan Kesusilaan”, apakah yang patut dia lakukan?",
+      "en": "📝 During an exam, Mei Mei can see her neighbour's answers. Practising “Courtesy and Morality”, what should she do?",
+      "optionsMs": [
+        "Minta rakan beri jawapan",
+        "Hantar kertas kosong",
+        "Meniru satu dua soalan sahaja",
+        "Menjawab sendiri dengan jujur"
+      ],
+      "optionsEn": [
+        "Ask her neighbour to pass answers",
+        "Hand in a blank paper",
+        "Copy just one or two answers",
+        "Answer honestly by herself"
       ]
     },
     {
       "q": "📅 看看时间线。1970年3月4日发生了什么事？",
       "options": [
-        "颁布国家原则",
         "发生种族冲突",
-        "制定国家原则",
-        "成立马来西亚"
+        "成立马来西亚",
+        "颁布国家原则",
+        "制定国家原则"
       ],
       "marks": 1,
       "py": "kàn kàn shí jiān xiàn nián yuè rì fā shēng le shén me shì",
       "optionsPy": [
-        "bān bù guó jiā yuán zé",
         "fā shēng zhǒng zú chōng tū",
-        "zhì dìng guó jiā yuán zé",
-        "chéng lì mǎ lái xī yà"
+        "chéng lì mǎ lái xī yà",
+        "bān bù guó jiā yuán zé",
+        "zhì dìng guó jiā yuán zé"
       ],
       "ms": "📅 Lihat garis masa. Apakah yang berlaku pada 4 Mac 1970?",
       "en": "📅 Look at the timeline. What happened on 4 March 1970?",
       "optionsMs": [
-        "Rukun Negara diisytiharkan",
         "Rusuhan kaum berlaku",
-        "Rukun Negara digubal",
-        "Malaysia ditubuhkan"
+        "Malaysia ditubuhkan",
+        "Rukun Negara diisytiharkan",
+        "Rukun Negara digubal"
       ],
       "optionsEn": [
-        "The Rukun Negara was proclaimed",
         "A racial riot happened",
-        "The Rukun Negara was drafted",
-        "Malaysia was formed"
+        "Malaysia was formed",
+        "The Rukun Negara was proclaimed",
+        "The Rukun Negara was drafted"
       ],
       "image": "img/sejarah-tahun-6-unit-03/Q9.png"
     },
     {
       "q": "💰 英国殖民当局引进外国人力，各族群从事不同的经济领域。这造成了什么问题？",
       "options": [
-        "宪法地位的改变",
-        "宗教信仰的不同",
+        "经济地位的落差",
         "州属名称的改变",
-        "经济地位的落差"
+        "宪法地位的改变",
+        "宗教信仰的不同"
       ],
       "marks": 1,
       "py": "yīng guó zhí mín dāng jú yǐn jìn wài guó rén lì gè zú qún cóng shì bù tóng de jīng jì lǐng yù zhè zào chéng le shén me wèn tí",
       "optionsPy": [
-        "xiàn fǎ dì wèi de gǎi biàn",
-        "zōng jiào xìn yǎng de bù tóng",
+        "jīng jì dì wèi de luò chà",
         "zhōu shǔ míng chēng de gǎi biàn",
-        "jīng jì dì wèi de luò chà"
+        "xiàn fǎ dì wèi de gǎi biàn",
+        "zōng jiào xìn yǎng de bù tóng"
       ],
       "ms": "💰 British membawa masuk tenaga kerja asing dan setiap kaum bekerja dalam sektor ekonomi berbeza. Apakah masalah yang timbul?",
       "en": "💰 The British brought in foreign workers and each ethnic group worked in a different economic sector. What problem did this cause?",
       "optionsMs": [
-        "Perubahan kedudukan perlembagaan",
-        "Perbezaan kepercayaan agama",
+        "Jurang kedudukan ekonomi",
         "Perubahan nama negeri",
-        "Jurang kedudukan ekonomi"
+        "Perubahan kedudukan perlembagaan",
+        "Perbezaan kepercayaan agama"
       ],
       "optionsEn": [
-        "A change in constitutional status",
-        "Different religious beliefs",
+        "A gap in economic status",
         "A change in state names",
-        "A gap in economic status"
+        "A change in constitutional status",
+        "Different religious beliefs"
       ]
     },
     {
       "q": "🏘️ 看看图。过去各族群分开居住，这带来了什么问题？",
       "options": [
-        "城市变得太安静",
-        "各族群一起工作",
         "宗教场所太多了",
-        "各族群缺少交流"
+        "城市变得太安静",
+        "各族群缺少交流",
+        "各族群一起工作"
       ],
       "marks": 1,
       "py": "kàn kàn tú guò qù gè zú qún fēn kāi jū zhù zhè dài lái le shén me wèn tí",
       "optionsPy": [
-        "chéng shì biàn de tài ān jìng",
-        "gè zú qún yì qǐ gōng zuò",
         "zōng jiào chǎng suǒ tài duō le",
-        "gè zú qún quē shǎo jiāo liú"
+        "chéng shì biàn de tài ān jìng",
+        "gè zú qún quē shǎo jiāo liú",
+        "gè zú qún yì qǐ gōng zuò"
       ],
       "ms": "🏘️ Lihat gambar. Dahulu setiap kaum tinggal berasingan. Apakah masalah yang timbul?",
       "en": "🏘️ Look at the picture. In the past each ethnic group lived apart. What problem did this cause?",
       "optionsMs": [
-        "Bandar menjadi terlalu sunyi",
-        "Semua kaum bekerja bersama",
         "Terlalu banyak rumah ibadat",
-        "Kurang interaksi antara kaum"
+        "Bandar menjadi terlalu sunyi",
+        "Kurang interaksi antara kaum",
+        "Semua kaum bekerja bersama"
       ],
       "optionsEn": [
-        "Towns became too quiet",
-        "All groups worked together",
         "Too many places of worship",
-        "Little contact between ethnic groups"
+        "Towns became too quiet",
+        "Little contact between ethnic groups",
+        "All groups worked together"
       ],
       "image": "img/sejarah-tahun-6-unit-03/Q11.png"
     },
     {
-      "q": "🗳️ 政治理念的不同加剧了族群间的紧张关系，最终导致什么事件？",
-      "options": [
-        "种族冲突事件",
-        "马来西亚成立",
-        "独立日庆典",
-        "新加坡退出"
-      ],
-      "marks": 1,
-      "py": "zhèng zhì lǐ niàn de bù tóng jiā jù le zú qún jiān de jǐn zhāng guān xì zuì zhōng dǎo zhì shén me shì jiàn",
-      "optionsPy": [
-        "zhǒng zú chōng tū shì jiàn",
-        "mǎ lái xī yà chéng lì",
-        "dú lì rì qìng diǎn",
-        "xīn jiā pō tuì chū"
-      ],
-      "ms": "🗳️ Perbezaan fahaman politik meningkatkan ketegangan antara kaum. Peristiwa apakah yang akhirnya berlaku?",
-      "en": "🗳️ Different political ideas increased tension between ethnic groups. What event finally happened?",
-      "optionsMs": [
-        "Peristiwa rusuhan kaum",
-        "Penubuhan Malaysia",
-        "Sambutan Hari Kemerdekaan",
-        "Singapura keluar"
-      ],
-      "optionsEn": [
-        "A racial riot",
-        "The formation of Malaysia",
-        "Independence Day celebrations",
-        "Singapore leaving"
-      ]
-    },
-    {
       "q": "🙏 吉塔的家人和邻居按各自的宗教，为生病的爸爸祈祷。这实践了哪一项原则？",
       "options": [
-        "维护宪法",
         "尊崇法治",
+        "维护宪法",
         "信奉上苍",
         "忠于君国"
       ],
       "marks": 1,
       "py": "jí tǎ de jiā rén hé lín jū àn gè zì de zōng jiào wèi shēng bìng de bà ba qí dǎo zhè shí jiàn le nǎ yí xiàng yuán zé",
       "optionsPy": [
-        "wéi hù xiàn fǎ",
         "zūn chóng fǎ zhì",
+        "wéi hù xiàn fǎ",
         "xìn fèng shàng cāng",
         "zhōng yú jūn guó"
       ],
       "ms": "🙏 Keluarga dan jiran Gita berdoa mengikut agama masing-masing untuk ayahnya yang sakit. Prinsip manakah yang diamalkan?",
       "en": "🙏 Gita's family and neighbours pray for her sick father, each in their own religion. Which principle is practised?",
       "optionsMs": [
-        "Keluhuran Perlembagaan",
         "Kedaulatan Undang-undang",
+        "Keluhuran Perlembagaan",
         "Kepercayaan kepada Tuhan",
         "Kesetiaan kepada Raja dan Negara"
       ],
       "optionsEn": [
-        "Supremacy of the Constitution",
         "Rule of Law",
+        "Supremacy of the Constitution",
         "Belief in God",
         "Loyalty to King and Country"
       ]
@@ -444,125 +475,94 @@
       "q": "🏛️ 看看图中的“国家原则”房子。写着“？”的柱子应该是哪一项原则？",
       "options": [
         "热爱和平",
+        "团结一致",
         "勤奋学习",
-        "维护宪法",
-        "团结一致"
+        "维护宪法"
       ],
       "marks": 1,
       "py": "kàn kàn tú zhōng de guó jiā yuán zé fáng zi xiě zhe de zhù zi yīng gāi shì nǎ yí xiàng yuán zé",
       "optionsPy": [
         "rè ài hé píng",
+        "tuán jié yí zhì",
         "qín fèn xué xí",
-        "wéi hù xiàn fǎ",
-        "tuán jié yí zhì"
+        "wéi hù xiàn fǎ"
       ],
       "ms": "🏛️ Lihat “rumah Rukun Negara” dalam gambar. Tiang bertanda “？” sepatutnya prinsip yang mana?",
       "en": "🏛️ Look at the “Rukun Negara house” in the picture. Which principle should the pillar marked “？” be?",
       "optionsMs": [
         "Cintakan keamanan",
+        "Bersatu padu",
         "Rajin belajar",
-        "Keluhuran Perlembagaan",
-        "Bersatu padu"
+        "Keluhuran Perlembagaan"
       ],
       "optionsEn": [
         "Loving peace",
+        "Being united",
         "Studying hard",
-        "Supremacy of the Constitution",
-        "Being united"
+        "Supremacy of the Constitution"
       ],
       "image": "img/sejarah-tahun-6-unit-03/Q15.png"
     },
     {
-      "q": "🚦 阿里看到路上没有车，想闯红灯过马路。根据“尊崇法治”，他应该怎么做？",
+      "q": "以前各族分开居住，彼此缺少交流。今天政府要避免同样的问题，哪一个计划最合适？",
       "options": [
-        "快速跑过马路",
-        "跟着别人闯过去",
-        "叫朋友帮忙看车",
-        "等绿灯才过马路"
+        "建各族同住的住宅区",
+        "规定各族做不同的工作",
+        "让每个族群住不同城镇",
+        "只让同族的孩子同校"
       ],
       "marks": 1,
-      "py": "ā lǐ kàn dào lù shàng méi yǒu chē xiǎng chuǎng hóng dēng guò mǎ lù gēn jù zūn chóng fǎ zhì tā yīng gāi zěn me zuò",
+      "py": "yǐ qián gè zú fēn kāi jū zhù bǐ cǐ quē shǎo jiāo liú jīn tiān zhèng fǔ yào bì miǎn tóng yàng de wèn tí nǎ yí gè jì huà zuì hé shì",
       "optionsPy": [
-        "kuài sù pǎo guò mǎ lù",
-        "gēn zhe bié rén chuǎng guò qù",
-        "jiào péng yǒu bāng máng kàn chē",
-        "děng lǜ dēng cái guò mǎ lù"
+        "jiàn gè zú tóng zhù de zhù zhái qū",
+        "guī dìng gè zú zuò bù tóng de gōng zuò",
+        "ràng měi gè zú qún zhù bù tóng chéng zhèn",
+        "zhǐ ràng tóng zú de hái zi tóng xiào"
       ],
-      "ms": "🚦 Ali nampak jalan tiada kereta dan mahu melintas semasa lampu merah. Mengikut prinsip “Kedaulatan Undang-undang”, apakah yang patut dia lakukan?",
-      "en": "🚦 Ali sees no cars and wants to cross on a red light. Following “Rule of Law”, what should he do?",
+      "ms": "Dahulu setiap kaum tinggal berasingan dan kurang berinteraksi. Untuk mengelakkan masalah yang sama hari ini, rancangan manakah paling sesuai?",
+      "en": "In the past each race lived separately and seldom interacted. To avoid the same problem today, which plan is most suitable?",
       "optionsMs": [
-        "Berlari laju melintas jalan",
-        "Ikut orang lain melintas",
-        "Minta kawan tolong tengok kereta",
-        "Tunggu lampu hijau baru melintas"
+        "Membina kawasan perumahan pelbagai kaum",
+        "Menetapkan pekerjaan berbeza bagi setiap kaum",
+        "Menempatkan setiap kaum di bandar berbeza",
+        "Menyekolahkan anak-anak sekaum sahaja bersama"
       ],
       "optionsEn": [
-        "Run quickly across",
-        "Follow others crossing",
-        "Ask a friend to watch for cars",
-        "Wait for the green light before crossing"
+        "Building housing areas for all races together",
+        "Fixing different jobs for each race",
+        "Placing each race in a different town",
+        "Letting only children of the same race share a school"
       ]
     },
     {
-      "q": "📝 考试时，美美看见同桌的答案。实践“培养德行”，她应该怎么做？",
+      "q": "某人在网上侮辱国家元首，又说自己不必遵守《联邦宪法》。他违反了哪两项国家原则？",
       "options": [
-        "诚实地自己作答",
-        "请同桌传答案",
-        "偷看一两题就好",
-        "交白卷不作答"
+        "忠于君国、维护宪法",
+        "信奉上苍、忠于君国",
+        "维护宪法、信奉上苍",
+        "信奉上苍、培养德行"
       ],
       "marks": 1,
-      "py": "kǎo shì shí měi měi kàn jiàn tóng zhuō de dá àn shí jiàn péi yǎng dé xíng tā yīng gāi zěn me zuò",
+      "py": "mǒu rén zài wǎng shàng wǔ rǔ guó jiā yuán shǒu yòu shuō zì jǐ bú bì zūn shǒu lián bāng xiàn fǎ tā wéi fǎn le nǎ liǎng xiàng guó jiā yuán zé",
       "optionsPy": [
-        "chéng shí de zì jǐ zuò dá",
-        "qǐng tóng zhuō chuán dá àn",
-        "tōu kàn yī liǎng tí jiù hǎo",
-        "jiāo bái juàn bú zuò dá"
+        "zhōng yú jūn guó wéi hù xiàn fǎ",
+        "xìn fèng shàng cāng zhōng yú jūn guó",
+        "wéi hù xiàn fǎ xìn fèng shàng cāng",
+        "xìn fèng shàng cāng péi yǎng dé xíng"
       ],
-      "ms": "📝 Semasa peperiksaan, Mei Mei terlihat jawapan rakan sebelah. Untuk mengamalkan “Kesopanan dan Kesusilaan”, apakah yang patut dia lakukan?",
-      "en": "📝 During an exam, Mei Mei can see her neighbour's answers. Practising “Courtesy and Morality”, what should she do?",
+      "ms": "Seseorang menghina Yang di-Pertuan Agong di Internet dan berkata dia tidak perlu mematuhi Perlembagaan Persekutuan. Dua prinsip Rukun Negara yang manakah dilanggarnya?",
+      "en": "Someone insults the King online and says he need not obey the Federal Constitution. Which two Rukun Negara principles does he break?",
       "optionsMs": [
-        "Menjawab sendiri dengan jujur",
-        "Minta rakan beri jawapan",
-        "Meniru satu dua soalan sahaja",
-        "Hantar kertas kosong"
+        "Kesetiaan kepada Raja dan Negara, Keluhuran Perlembagaan",
+        "Kepercayaan kepada Tuhan, Kesetiaan kepada Raja dan Negara",
+        "Keluhuran Perlembagaan, Kepercayaan kepada Tuhan",
+        "Kepercayaan kepada Tuhan, Kesopanan dan Kesusilaan"
       ],
       "optionsEn": [
-        "Answer honestly by herself",
-        "Ask her neighbour to pass answers",
-        "Copy just one or two answers",
-        "Hand in a blank paper"
-      ]
-    },
-    {
-      "q": "🏡 小明的邻居信奉不同的宗教。实践“信奉上苍”的原则，他应该怎么做？",
-      "options": [
-        "尊重邻居的宗教",
-        "不和邻居说话",
-        "要求邻居改宗教",
-        "取笑别人的节日"
-      ],
-      "marks": 1,
-      "py": "xiǎo míng de lín jū xìn fèng bù tóng de zōng jiào shí jiàn xìn fèng shàng cāng de yuán zé tā yīng gāi zěn me zuò",
-      "optionsPy": [
-        "zūn zhòng lín jū de zōng jiào",
-        "bù hé lín jū shuō huà",
-        "yāo qiú lín jū gǎi zōng jiào",
-        "qǔ xiào bié rén de jié rì"
-      ],
-      "ms": "🏡 Jiran Xiao Ming menganut agama yang berbeza. Untuk mengamalkan prinsip “Kepercayaan kepada Tuhan”, apakah yang patut dia lakukan?",
-      "en": "🏡 Xiao Ming's neighbours follow a different religion. Practising “Belief in God”, what should he do?",
-      "optionsMs": [
-        "Menghormati agama jiran",
-        "Tidak bercakap dengan jiran",
-        "Minta jiran tukar agama",
-        "Mengejek perayaan orang lain"
-      ],
-      "optionsEn": [
-        "Respect the neighbours' religion",
-        "Not talk to the neighbours",
-        "Ask the neighbours to change religion",
-        "Make fun of others' festivals"
+        "Loyalty to King and Country, Supremacy of the Constitution",
+        "Belief in God, Loyalty to King and Country",
+        "Supremacy of the Constitution, Belief in God",
+        "Belief in God, Courtesy and Morality"
       ]
     },
     {
@@ -570,61 +570,61 @@
       "options": [
         "它让各族分开住",
         "它培养包容与谅解",
-        "它取消所有法律",
-        "它只照顾一个族群"
+        "它只照顾一个族群",
+        "它取消所有法律"
       ],
       "marks": 1,
       "py": "wèi shén me guó jiā yuán zé néng ràng gè zú rén mín hé xié de shēng huó zài yì qǐ",
       "optionsPy": [
         "tā ràng gè zú fēn kāi zhù",
         "tā péi yǎng bāo róng yǔ liàng jiě",
-        "tā qǔ xiāo suǒ yǒu fǎ lǜ",
-        "tā zhǐ zhào gù yí gè zú qún"
+        "tā zhǐ zhào gù yí gè zú qún",
+        "tā qǔ xiāo suǒ yǒu fǎ lǜ"
       ],
       "ms": "🤔 Mengapakah Rukun Negara dapat membantu rakyat pelbagai kaum hidup harmoni bersama?",
       "en": "🤔 Why can the Rukun Negara help people of all races live together in harmony?",
       "optionsMs": [
         "Ia mengasingkan tempat tinggal kaum",
         "Ia memupuk sikap toleransi dan saling memahami",
-        "Ia menghapuskan semua undang-undang",
-        "Ia menjaga satu kaum sahaja"
+        "Ia menjaga satu kaum sahaja",
+        "Ia menghapuskan semua undang-undang"
       ],
       "optionsEn": [
         "It makes groups live apart",
         "It builds tolerance and understanding",
-        "It cancels all laws",
-        "It cares for only one group"
+        "It cares for only one group",
+        "It cancels all laws"
       ]
     },
     {
-      "q": "🇲🇾 学校举行升旗礼时，莎莉怎样表现出“富有爱国精神”？",
+      "q": "1969年5月13日发生种族冲突，国家原则在1970年8月31日公布。这说明政府当时最重视什么？",
       "options": [
-        "和朋友聊天说笑",
-        "低头玩游戏机",
-        "躲在课室里面",
-        "立正尊重国旗国歌"
+        "引进更多外国劳工",
+        "增加国家出口的收入",
+        "举办更多体育比赛",
+        "重新团结各族人民"
       ],
       "marks": 1,
-      "py": "xué xiào jǔ xíng shēng qí lǐ shí shā lì zěn yàng biǎo xiàn chū fù yǒu ài guó jīng shén",
+      "py": "nián yuè rì fā shēng zhǒng zú chōng tū guó jiā yuán zé zài nián yuè rì gōng bù zhè shuō míng zhèng fǔ dāng shí zuì zhòng shì shén me",
       "optionsPy": [
-        "hé péng yǒu liáo tiān shuō xiào",
-        "dī tóu wán yóu xì jī",
-        "duǒ zài kè shì lǐ miàn",
-        "lì zhèng zūn zhòng guó qí guó gē"
+        "yǐn jìn gèng duō wài guó láo gōng",
+        "zēng jiā guó jiā chū kǒu de shōu rù",
+        "jǔ bàn gèng duō tǐ yù bǐ sài",
+        "chóng xīn tuán jié gè zú rén mín"
       ],
-      "ms": "🇲🇾 Semasa majlis menaikkan bendera di sekolah, bagaimanakah Sally boleh menunjukkan semangat patriotik?",
-      "en": "🇲🇾 During the school flag-raising ceremony, how can Sally show a patriotic spirit?",
+      "ms": "Peristiwa rusuhan kaum berlaku pada 13 Mei 1969 dan Rukun Negara diisytiharkan pada 31 Ogos 1970. Apakah yang paling dipentingkan oleh kerajaan ketika itu?",
+      "en": "Racial riots broke out on 13 May 1969 and the Rukun Negara was declared on 31 August 1970. What did the government value most then?",
       "optionsMs": [
-        "Berbual dan bergurau dengan kawan",
-        "Tunduk bermain konsol permainan",
-        "Menyorok di dalam kelas",
-        "Berdiri tegak menghormati bendera dan lagu kebangsaan"
+        "Membawa masuk lebih ramai pekerja asing",
+        "Menambah pendapatan eksport negara",
+        "Mengadakan lebih banyak pertandingan sukan",
+        "Menyatupadukan semula rakyat pelbagai kaum"
       ],
       "optionsEn": [
-        "Chat and joke with friends",
-        "Look down and play a game console",
-        "Hide in the classroom",
-        "Stand straight and respect the flag and anthem"
+        "Bringing in more foreign workers",
+        "Increasing export income",
+        "Holding more sports competitions",
+        "Reuniting people of all races"
       ]
     }
   ]

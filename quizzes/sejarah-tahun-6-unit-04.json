@@ -7,31 +7,31 @@
     {
       "q": "🌿 砂拉越最大的族群是哪一个？",
       "options": [
-        "马兰诺族",
-        "肯雅族",
         "比达友族",
+        "肯雅族",
+        "马兰诺族",
         "伊班族"
       ],
       "marks": 1,
       "py": "shā lā yuè zuì dà de zú qún shì nǎ yí gè",
       "optionsPy": [
-        "mǎ lán nuò zú",
-        "kěn yǎ zú",
         "bǐ dá yǒu zú",
+        "kěn yǎ zú",
+        "mǎ lán nuò zú",
         "yī bān zú"
       ],
       "ms": "🌿 Apakah kaum terbesar di Sarawak?",
       "en": "🌿 What is the largest ethnic group in Sarawak?",
       "optionsMs": [
-        "Melanau",
-        "Kenyah",
         "Bidayuh",
+        "Kenyah",
+        "Melanau",
         "Iban"
       ],
       "optionsEn": [
-        "Melanau",
-        "Kenyah",
         "Bidayuh",
+        "Kenyah",
+        "Melanau",
         "Iban"
       ]
     },
@@ -39,185 +39,154 @@
       "q": "🌾 沙巴最大的族群是哪一个？",
       "options": [
         "龙古斯族",
-        "伊拉农族",
         "汶莱马来族",
+        "伊拉农族",
         "卡达山杜顺族"
       ],
       "marks": 1,
       "py": "shā bā zuì dà de zú qún shì nǎ yí gè",
       "optionsPy": [
         "lóng gǔ sī zú",
-        "yī lā nóng zú",
         "wèn lái mǎ lái zú",
+        "yī lā nóng zú",
         "kǎ dá shān dù shùn zú"
       ],
       "ms": "🌾 Apakah kaum terbesar di Sabah?",
       "en": "🌾 What is the largest ethnic group in Sabah?",
       "optionsMs": [
         "Rungus",
-        "Iranun",
         "Melayu Brunei",
+        "Iranun",
         "Kadazandusun"
       ],
       "optionsEn": [
         "Rungus",
-        "Iranun",
         "Brunei Malay",
+        "Iranun",
         "Kadazandusun"
       ]
     },
     {
       "q": "👗 农历新年时，美美穿上华族女性的传统服装。那是什么？",
       "options": [
-        "旁遮普套装",
         "纱丽",
+        "旁遮普套装",
         "旗袍",
         "马来套装"
       ],
       "marks": 1,
       "py": "nóng lì xīn nián shí měi měi chuān shàng huá zú nǚ xìng de chuán tǒng fú zhuāng nà shì shén me",
       "optionsPy": [
-        "páng zhē pǔ tào zhuāng",
         "shā lì",
+        "páng zhē pǔ tào zhuāng",
         "qí páo",
         "mǎ lái tào zhuāng"
       ],
       "ms": "👗 Pada Tahun Baru Cina, Mei Mei memakai pakaian tradisional wanita Cina. Apakah pakaian itu?",
       "en": "👗 At Chinese New Year, Mei Mei wears the traditional dress of Chinese women. What is it?",
       "optionsMs": [
-        "Salwar kameez",
         "Sari",
+        "Salwar kameez",
         "Cheongsam (qipao)",
         "Baju kurung"
       ],
       "optionsEn": [
-        "Salwar kameez",
         "Sari",
+        "Salwar kameez",
         "Cheongsam (qipao)",
         "Baju kurung"
-      ]
-    },
-    {
-      "q": "🍲 峇峇和娘惹是谁通婚的后代？",
-      "options": [
-        "印度商人和本地女子",
-        "暹罗人和吉打女子",
-        "中国商人和马六甲女性",
-        "葡萄牙人和本地人"
-      ],
-      "marks": 1,
-      "py": "bā bā hé niáng rě shì shuí tōng hūn de hòu dài",
-      "optionsPy": [
-        "yìn dù shāng rén hé běn dì nǚ zǐ",
-        "xiān luó rén hé jí dǎ nǚ zǐ",
-        "zhōng guó shāng rén hé mǎ liù jiǎ nǚ xìng",
-        "pú táo yá rén hé běn dì rén"
-      ],
-      "ms": "🍲 Baba dan Nyonya ialah keturunan daripada perkahwinan siapa?",
-      "en": "🍲 The Baba and Nyonya are descendants of marriages between whom?",
-      "optionsMs": [
-        "Pedagang India dan wanita tempatan",
-        "Orang Siam dan wanita Kedah",
-        "Pedagang dari China dan wanita tempatan Melaka",
-        "Orang Portugis dan penduduk tempatan"
-      ],
-      "optionsEn": [
-        "Indian traders and local women",
-        "Siamese and Kedah women",
-        "Chinese traders and local Malacca women",
-        "Portuguese and local people"
       ]
     },
     {
       "q": "🪕 柳琴是哪一个族群的传统乐器？",
       "options": [
-        "华族",
         "伊班族",
         "印度族",
+        "华族",
         "马来族"
       ],
       "marks": 1,
       "py": "liǔ qín shì nǎ yí gè zú qún de chuán tǒng yuè qì",
       "optionsPy": [
-        "huá zú",
         "yī bān zú",
         "yìn dù zú",
+        "huá zú",
         "mǎ lái zú"
       ],
       "ms": "🪕 Liuqin ialah alat muzik tradisional kaum apa?",
       "en": "🪕 The liuqin is a traditional instrument of which ethnic group?",
       "optionsMs": [
-        "Cina",
         "Iban",
         "India",
+        "Cina",
         "Melayu"
       ],
       "optionsEn": [
-        "Chinese",
         "Iban",
         "Indian",
+        "Chinese",
         "Malay"
       ]
     },
     {
       "q": "🎸 沙贝琴 (Sape) 是哪里的族群常用的乐器？",
       "options": [
-        "印度族",
-        "马来族",
         "砂拉越族群",
-        "沙巴族群"
+        "印度族",
+        "沙巴族群",
+        "马来族"
       ],
       "marks": 1,
       "py": "shā bèi qín shì nǎ lǐ de zú qún cháng yòng de yuè qì",
       "optionsPy": [
-        "yìn dù zú",
-        "mǎ lái zú",
         "shā lā yuè zú qún",
-        "shā bā zú qún"
+        "yìn dù zú",
+        "shā bā zú qún",
+        "mǎ lái zú"
       ],
       "ms": "🎸 Sape ialah alat muzik yang biasa digunakan oleh kaum mana?",
       "en": "🎸 The sape is an instrument commonly used by which groups?",
       "optionsMs": [
-        "India",
-        "Melayu",
         "Kaum di Sarawak (Kayan, Kelabit, Kenyah)",
-        "Kaum di Sabah"
+        "India",
+        "Kaum di Sabah",
+        "Melayu"
       ],
       "optionsEn": [
-        "Indian",
-        "Malay",
         "Sarawak groups (Kayan, Kelabit, Kenyah)",
-        "Sabah groups"
+        "Indian",
+        "Sabah groups",
+        "Malay"
       ]
     },
     {
       "q": "🦁 农历新年和新店开张时，常见什么表演？",
       "options": [
+        "社旺舞",
         "婆罗多舞",
         "狮子舞",
-        "社旺舞",
         "苏马绍舞"
       ],
       "marks": 1,
       "py": "nóng lì xīn nián hé xīn diàn kāi zhāng shí cháng jiàn shén me biǎo yǎn",
       "optionsPy": [
+        "shè wàng wǔ",
         "pó luó duō wǔ",
         "shī zi wǔ",
-        "shè wàng wǔ",
         "sū mǎ shào wǔ"
       ],
       "ms": "🦁 Persembahan apakah yang biasa dilihat semasa Tahun Baru Cina dan pembukaan kedai baharu?",
       "en": "🦁 Which performance is often seen at Chinese New Year and shop openings?",
       "optionsMs": [
+        "Tarian Sewang",
         "Tarian Bharata Natyam",
         "Tarian singa",
-        "Tarian Sewang",
         "Tarian Sumazau"
       ],
       "optionsEn": [
+        "Sewang dance",
         "Bharata Natyam dance",
         "Lion dance",
-        "Sewang dance",
         "Sumazau dance"
       ]
     },
@@ -225,220 +194,64 @@
       "q": "🏃 印度社群的传统游戏卡巴迪 (Kabaddi)，每组有几人？",
       "options": [
         "五人",
-        "十一人",
         "七人",
-        "九人"
+        "九人",
+        "十一人"
       ],
       "marks": 1,
       "py": "yìn dù shè qún de chuán tǒng yóu xì kǎ bā dí měi zǔ yǒu jǐ rén",
       "optionsPy": [
         "wǔ rén",
-        "shí yī rén",
         "qī rén",
-        "jiǔ rén"
+        "jiǔ rén",
+        "shí yī rén"
       ],
       "ms": "🏃 Dalam permainan tradisional kaum India, Kabaddi, setiap pasukan ada berapa orang?",
       "en": "🏃 In the Indian traditional game Kabaddi, how many players are in each team?",
       "optionsMs": [
         "Lima orang",
-        "Sebelas orang",
         "Tujuh orang",
-        "Sembilan orang"
+        "Sembilan orang",
+        "Sebelas orang"
       ],
       "optionsEn": [
         "Five",
-        "Eleven",
         "Seven",
-        "Nine"
+        "Nine",
+        "Eleven"
       ]
     },
     {
       "q": "🎲 看看图中的马来播棋（冲格）。过去，人们用什么当作“棋子”？",
       "options": [
-        "黑白二色棋子",
         "竹筒和葫芦",
         "鸡羽毛和胶片",
-        "橡胶籽或小石子"
+        "橡胶籽或小石子",
+        "黑白二色棋子"
       ],
       "marks": 1,
       "py": "kàn kàn tú zhōng de mǎ lái bō qí chōng gé guò qù rén men yòng shén me dàng zuò qí zi",
       "optionsPy": [
-        "hēi bái èr sè qí zi",
         "zhú tǒng hé hú lú",
         "jī yǔ máo hé jiāo piàn",
-        "xiàng jiāo zǐ huò xiǎo shí zǐ"
+        "xiàng jiāo zǐ huò xiǎo shí zǐ",
+        "hēi bái èr sè qí zi"
       ],
       "ms": "🎲 Lihat congkak dalam gambar. Pada zaman dahulu, apakah yang digunakan sebagai “buah”?",
       "en": "🎲 Look at the congkak board in the picture. In the past, what did people use as the playing pieces?",
       "optionsMs": [
-        "Buah catur hitam dan putih",
         "Buluh dan labu",
         "Bulu ayam dan getah",
-        "Biji getah atau batu kecil"
+        "Biji getah atau batu kecil",
+        "Buah catur hitam dan putih"
       ],
       "optionsEn": [
-        "Black and white game stones",
         "Bamboo tubes and gourds",
         "Chicken feathers and rubber",
-        "Rubber seeds or small stones"
+        "Rubber seeds or small stones",
+        "Black and white game stones"
       ],
       "image": "img/sejarah-tahun-6-unit-04/Q9.png"
-    },
-    {
-      "q": "🌾 卡达山杜顺族在丰收节上跳苏马绍舞，目的是什么？",
-      "options": [
-        "祛病治疗",
-        "酬谢稻神",
-        "教导战术",
-        "迎接贵宾"
-      ],
-      "marks": 1,
-      "py": "kǎ dá shān dù shùn zú zài fēng shōu jié shàng tiào sū mǎ shào wǔ mù dì shì shén me",
-      "optionsPy": [
-        "qū bìng zhì liáo",
-        "chóu xiè dào shén",
-        "jiào dǎo zhàn shù",
-        "yíng jiē guì bīn"
-      ],
-      "ms": "🌾 Kaum Kadazandusun menari Sumazau semasa Pesta Kaamatan. Apakah tujuannya?",
-      "en": "🌾 The Kadazandusun dance the Sumazau at the harvest festival. What is its purpose?",
-      "optionsMs": [
-        "Mengubati penyakit",
-        "Berterima kasih kepada semangat padi",
-        "Mengajar taktik perang",
-        "Menyambut tetamu kehormat"
-      ],
-      "optionsEn": [
-        "To heal illness",
-        "To thank the rice spirit",
-        "To teach war tactics",
-        "To welcome guests"
-      ]
-    },
-    {
-      "q": "🏘️ 独立前，各族群为什么分开居住？",
-      "options": [
-        "各族宗教场所不同",
-        "政府规定分开住",
-        "各族喜欢的食物不同",
-        "从事的工作领域不同"
-      ],
-      "marks": 1,
-      "py": "dú lì qián gè zú qún wèi shén me fēn kāi jū zhù",
-      "optionsPy": [
-        "gè zú zōng jiào chǎng suǒ bù tóng",
-        "zhèng fǔ guī dìng fēn kāi zhù",
-        "gè zú xǐ huan de shí wù bù tóng",
-        "cóng shì de gōng zuò lǐng yù bù tóng"
-      ],
-      "ms": "🏘️ Sebelum merdeka, mengapakah kaum-kaum tinggal berasingan?",
-      "en": "🏘️ Before independence, why did the ethnic groups live apart?",
-      "optionsMs": [
-        "Rumah ibadat setiap kaum berbeza",
-        "Kerajaan mewajibkan tinggal berasingan",
-        "Makanan kegemaran setiap kaum berbeza",
-        "Bidang pekerjaan mereka berbeza"
-      ],
-      "optionsEn": [
-        "Each group had different places of worship",
-        "The government ordered them to live apart",
-        "Each group liked different food",
-        "They worked in different kinds of jobs"
-      ]
-    },
-    {
-      "q": "🔗 以下哪一项是过去族群与聚落的正确配对？",
-      "options": [
-        "原住民—市镇与城市",
-        "华族—市镇与城市",
-        "马来族—园丘与市郊",
-        "印度族—内陆地区"
-      ],
-      "marks": 1,
-      "py": "yǐ xià nǎ yí xiàng shì guò qù zú qún yǔ jù luò de zhèng què pèi duì",
-      "optionsPy": [
-        "yuán zhù mín shì zhèn yǔ chéng shì",
-        "huá zú shì zhèn yǔ chéng shì",
-        "mǎ lái zú yuán qiū yǔ shì jiāo",
-        "yìn dù zú nèi lù dì qū"
-      ],
-      "ms": "🔗 Pasangan kaum dan petempatan pada masa lalu yang manakah betul?",
-      "en": "🔗 Which pair of ethnic group and past settlement is correct?",
-      "optionsMs": [
-        "Orang Asli — pekan dan bandar",
-        "Cina — pekan dan bandar",
-        "Melayu — ladang dan pinggir bandar",
-        "India — kawasan pedalaman"
-      ],
-      "optionsEn": [
-        "Orang Asli — towns and cities",
-        "Chinese — towns and cities",
-        "Malay — estates and suburbs",
-        "Indian — the interior"
-      ]
-    },
-    {
-      "q": "🤝 为什么现在各族群不再分群居住？",
-      "options": [
-        "天然资源都用完了",
-        "经济繁荣与包容精神",
-        "大家不再需要工作",
-        "各族群语言都一样"
-      ],
-      "marks": 1,
-      "py": "wèi shén me xiàn zài gè zú qún bú zài fēn qún jū zhù",
-      "optionsPy": [
-        "tiān rán zī yuán dōu yòng wán le",
-        "jīng jì fán róng yǔ bāo róng jīng shén",
-        "dà jiā bú zài xū yào gōng zuò",
-        "gè zú qún yǔ yán dōu yí yàng"
-      ],
-      "ms": "🤝 Mengapakah kini kaum-kaum tidak lagi tinggal berasingan?",
-      "en": "🤝 Why do ethnic groups no longer live apart today?",
-      "optionsMs": [
-        "Sumber alam sudah habis",
-        "Ekonomi makmur dan semangat toleransi",
-        "Tiada siapa perlu bekerja lagi",
-        "Semua kaum bercakap bahasa sama"
-      ],
-      "optionsEn": [
-        "Natural resources ran out",
-        "A thriving economy and tolerance",
-        "No one needs to work any more",
-        "All groups speak the same language"
-      ]
-    },
-    {
-      "q": "🪁 看看图。放风筝 (Wau) 需要两人合作，提线的人应该怎么做？",
-      "options": [
-        "逆风奔跑并拉线",
-        "站着不动等风",
-        "把风筝线剪断",
-        "顺风慢慢地走"
-      ],
-      "marks": 1,
-      "py": "kàn kàn tú fàng fēng zhēng xū yào liǎng rén hé zuò tí xiàn de rén yīng gāi zěn me zuò",
-      "optionsPy": [
-        "nì fēng bēn pǎo bìng lā xiàn",
-        "zhàn zhe bú dòng děng fēng",
-        "bǎ fēng zhēng xiàn jiǎn duàn",
-        "shùn fēng màn màn de zǒu"
-      ],
-      "ms": "🪁 Lihat gambar. Main wau memerlukan dua orang. Apakah yang patut dilakukan oleh orang yang memegang tali?",
-      "en": "🪁 Look at the picture. Flying a wau kite needs two people. What should the person holding the string do?",
-      "optionsMs": [
-        "Berlari melawan arah angin sambil menarik tali",
-        "Berdiri diam menunggu angin",
-        "Memotong tali wau",
-        "Berjalan perlahan mengikut arah angin"
-      ],
-      "optionsEn": [
-        "Run against the wind while pulling the string",
-        "Stand still and wait for wind",
-        "Cut the kite string",
-        "Walk slowly with the wind"
-      ],
-      "image": "img/sejarah-tahun-6-unit-04/Q14.png"
     },
     {
       "q": "🥒 《仑才和他的葫芦瓜》中，仑才是靠什么逃离的？",
@@ -472,158 +285,345 @@
       ]
     },
     {
+      "q": "🪔 印度朋友邀请你看文化表演，开场是婆罗多舞。你应该怎么做？",
+      "options": [
+        "中途大声离开",
+        "欣赏并尊重表演",
+        "取笑舞蹈的动作",
+        "一直低头玩手机"
+      ],
+      "marks": 1,
+      "py": "yìn dù péng yǒu yāo qǐng nǐ kàn wén huà biǎo yǎn kāi chǎng shì pó luó duō wǔ nǐ yīng gāi zěn me zuò",
+      "optionsPy": [
+        "zhōng tú dà shēng lí kāi",
+        "xīn shǎng bìng zūn zhòng biǎo yǎn",
+        "qǔ xiào wǔ dǎo de dòng zuò",
+        "yì zhí dī tóu wán shǒu jī"
+      ],
+      "ms": "🪔 Kawan India menjemput kamu menonton persembahan budaya yang dibuka dengan tarian Bharata Natyam. Apakah yang patut kamu lakukan?",
+      "en": "🪔 An Indian friend invites you to a cultural show that opens with a Bharata Natyam dance. What should you do?",
+      "optionsMs": [
+        "Keluar dengan bising di tengah persembahan",
+        "Menghayati dan menghormati persembahan",
+        "Mengejek gerak tari",
+        "Asyik bermain telefon"
+      ],
+      "optionsEn": [
+        "Leave noisily halfway",
+        "Enjoy and respect the performance",
+        "Laugh at the dance moves",
+        "Keep looking at your phone"
+      ]
+    },
+    {
+      "q": "🍲 峇峇和娘惹是谁通婚的后代？",
+      "options": [
+        "葡萄牙人和本地人",
+        "暹罗人和吉打女子",
+        "印度商人和本地女子",
+        "中国商人和马六甲女性"
+      ],
+      "marks": 1,
+      "py": "bā bā hé niáng rě shì shuí tōng hūn de hòu dài",
+      "optionsPy": [
+        "pú táo yá rén hé běn dì rén",
+        "xiān luó rén hé jí dǎ nǚ zǐ",
+        "yìn dù shāng rén hé běn dì nǚ zǐ",
+        "zhōng guó shāng rén hé mǎ liù jiǎ nǚ xìng"
+      ],
+      "ms": "🍲 Baba dan Nyonya ialah keturunan daripada perkahwinan siapa?",
+      "en": "🍲 The Baba and Nyonya are descendants of marriages between whom?",
+      "optionsMs": [
+        "Orang Portugis dan penduduk tempatan",
+        "Orang Siam dan wanita Kedah",
+        "Pedagang India dan wanita tempatan",
+        "Pedagang dari China dan wanita tempatan Melaka"
+      ],
+      "optionsEn": [
+        "Portuguese and local people",
+        "Siamese and Kedah women",
+        "Indian traders and local women",
+        "Chinese traders and local Malacca women"
+      ]
+    },
+    {
+      "q": "🌾 卡达山杜顺族在丰收节上跳苏马绍舞，目的是什么？",
+      "options": [
+        "迎接贵宾",
+        "酬谢稻神",
+        "祛病治疗",
+        "教导战术"
+      ],
+      "marks": 1,
+      "py": "kǎ dá shān dù shùn zú zài fēng shōu jié shàng tiào sū mǎ shào wǔ mù dì shì shén me",
+      "optionsPy": [
+        "yíng jiē guì bīn",
+        "chóu xiè dào shén",
+        "qū bìng zhì liáo",
+        "jiào dǎo zhàn shù"
+      ],
+      "ms": "🌾 Kaum Kadazandusun menari Sumazau semasa Pesta Kaamatan. Apakah tujuannya?",
+      "en": "🌾 The Kadazandusun dance the Sumazau at the harvest festival. What is its purpose?",
+      "optionsMs": [
+        "Menyambut tetamu kehormat",
+        "Berterima kasih kepada semangat padi",
+        "Mengubati penyakit",
+        "Mengajar taktik perang"
+      ],
+      "optionsEn": [
+        "To welcome guests",
+        "To thank the rice spirit",
+        "To heal illness",
+        "To teach war tactics"
+      ]
+    },
+    {
+      "q": "🏘️ 独立前，各族群为什么分开居住？",
+      "options": [
+        "各族宗教场所不同",
+        "从事的工作领域不同",
+        "各族喜欢的食物不同",
+        "政府规定分开住"
+      ],
+      "marks": 1,
+      "py": "dú lì qián gè zú qún wèi shén me fēn kāi jū zhù",
+      "optionsPy": [
+        "gè zú zōng jiào chǎng suǒ bù tóng",
+        "cóng shì de gōng zuò lǐng yù bù tóng",
+        "gè zú xǐ huan de shí wù bù tóng",
+        "zhèng fǔ guī dìng fēn kāi zhù"
+      ],
+      "ms": "🏘️ Sebelum merdeka, mengapakah kaum-kaum tinggal berasingan?",
+      "en": "🏘️ Before independence, why did the ethnic groups live apart?",
+      "optionsMs": [
+        "Rumah ibadat setiap kaum berbeza",
+        "Bidang pekerjaan mereka berbeza",
+        "Makanan kegemaran setiap kaum berbeza",
+        "Kerajaan mewajibkan tinggal berasingan"
+      ],
+      "optionsEn": [
+        "Each group had different places of worship",
+        "They worked in different kinds of jobs",
+        "Each group liked different food",
+        "The government ordered them to live apart"
+      ]
+    },
+    {
+      "q": "🔗 以下哪一项是过去族群与聚落的正确配对？",
+      "options": [
+        "华族—市镇与城市",
+        "原住民—市镇与城市",
+        "马来族—园丘与市郊",
+        "印度族—内陆地区"
+      ],
+      "marks": 1,
+      "py": "yǐ xià nǎ yí xiàng shì guò qù zú qún yǔ jù luò de zhèng què pèi duì",
+      "optionsPy": [
+        "huá zú shì zhèn yǔ chéng shì",
+        "yuán zhù mín shì zhèn yǔ chéng shì",
+        "mǎ lái zú yuán qiū yǔ shì jiāo",
+        "yìn dù zú nèi lù dì qū"
+      ],
+      "ms": "🔗 Pasangan kaum dan petempatan pada masa lalu yang manakah betul?",
+      "en": "🔗 Which pair of ethnic group and past settlement is correct?",
+      "optionsMs": [
+        "Cina — pekan dan bandar",
+        "Orang Asli — pekan dan bandar",
+        "Melayu — ladang dan pinggir bandar",
+        "India — kawasan pedalaman"
+      ],
+      "optionsEn": [
+        "Chinese — towns and cities",
+        "Orang Asli — towns and cities",
+        "Malay — estates and suburbs",
+        "Indian — the interior"
+      ]
+    },
+    {
+      "q": "🪁 看看图。放风筝 (Wau) 需要两人合作，提线的人应该怎么做？",
+      "options": [
+        "站着不动等风",
+        "把风筝线剪断",
+        "顺风慢慢地走",
+        "逆风奔跑并拉线"
+      ],
+      "marks": 1,
+      "py": "kàn kàn tú fàng fēng zhēng xū yào liǎng rén hé zuò tí xiàn de rén yīng gāi zěn me zuò",
+      "optionsPy": [
+        "zhàn zhe bú dòng děng fēng",
+        "bǎ fēng zhēng xiàn jiǎn duàn",
+        "shùn fēng màn màn de zǒu",
+        "nì fēng bēn pǎo bìng lā xiàn"
+      ],
+      "ms": "🪁 Lihat gambar. Main wau memerlukan dua orang. Apakah yang patut dilakukan oleh orang yang memegang tali?",
+      "en": "🪁 Look at the picture. Flying a wau kite needs two people. What should the person holding the string do?",
+      "optionsMs": [
+        "Berdiri diam menunggu angin",
+        "Memotong tali wau",
+        "Berjalan perlahan mengikut arah angin",
+        "Berlari melawan arah angin sambil menarik tali"
+      ],
+      "optionsEn": [
+        "Stand still and wait for wind",
+        "Cut the kite string",
+        "Walk slowly with the wind",
+        "Run against the wind while pulling the string"
+      ],
+      "image": "img/sejarah-tahun-6-unit-04/Q14.png"
+    },
+    {
       "q": "⛰️ 《山都望公主的传说》中，两位公主因争吵违反誓言，化成了两座山。这个故事告诉我们什么？",
       "options": [
-        "有本领就能违约",
-        "要遵守诺言不争吵",
         "争吵能解决问题",
+        "要遵守诺言不争吵",
+        "有本领就能违约",
         "只为自己着想"
       ],
       "marks": 1,
       "py": "shān dū wàng gōng zhǔ de chuán shuō zhōng liǎng wèi gōng zhǔ yīn zhēng chǎo wéi fǎn shì yán huà chéng le liǎng zuò shān zhè ge gù shì gào su wǒ men shén me",
       "optionsPy": [
-        "yǒu běn lǐng jiù néng wéi yuē",
-        "yào zūn shǒu nuò yán bù zhēng chǎo",
         "zhēng chǎo néng jiě jué wèn tí",
+        "yào zūn shǒu nuò yán bù zhēng chǎo",
+        "yǒu běn lǐng jiù néng wéi yuē",
         "zhǐ wèi zì jǐ zhuó xiǎng"
       ],
       "ms": "⛰️ Dalam “Legenda Puteri Santubong”, dua puteri bertengkar, melanggar sumpah dan menjadi dua buah gunung. Apakah pengajaran cerita ini?",
       "en": "⛰️ In “The Legend of Princess Santubong”, two princesses quarrelled, broke their vow and turned into two mountains. What does this story teach us?",
       "optionsMs": [
-        "Orang berkebolehan boleh mungkir janji",
-        "Tepati janji dan jangan bertengkar",
         "Bertengkar menyelesaikan masalah",
+        "Tepati janji dan jangan bertengkar",
+        "Orang berkebolehan boleh mungkir janji",
         "Fikir tentang diri sendiri sahaja"
       ],
       "optionsEn": [
-        "Talented people may break promises",
-        "Keep promises and do not quarrel",
         "Quarrelling solves problems",
+        "Keep promises and do not quarrel",
+        "Talented people may break promises",
         "Think only of yourself"
       ]
     },
     {
-      "q": "😴 国王的随从唱歌唱到放下警戒，仑才就逃走了。我们可以学到什么？",
+      "q": "🤝 为什么现在各族群不再分群居住？",
       "options": [
-        "戏弄国王没关系",
-        "工作时可以偷懒",
-        "做事不可松懈",
-        "唱歌比工作重要"
+        "大家不再需要工作",
+        "各族群语言都一样",
+        "经济繁荣与包容精神",
+        "天然资源都用完了"
       ],
       "marks": 1,
-      "py": "guó wáng de suí cóng chàng gē chàng dào fàng xià jǐng jiè lún cái jiù táo zǒu le wǒ men kě yǐ xué dào shén me",
+      "py": "wèi shén me xiàn zài gè zú qún bú zài fēn qún jū zhù",
       "optionsPy": [
-        "xì nòng guó wáng méi guān xì",
-        "gōng zuò shí kě yǐ tōu lǎn",
-        "zuò shì bù kě sōng xiè",
-        "chàng gē bǐ gōng zuò zhòng yào"
+        "dà jiā bú zài xū yào gōng zuò",
+        "gè zú qún yǔ yán dōu yí yàng",
+        "jīng jì fán róng yǔ bāo róng jīng shén",
+        "tiān rán zī yuán dōu yòng wán le"
       ],
-      "ms": "😴 Pengiring raja leka menyanyi sehingga tidak berjaga-jaga, lalu Si Luncai melarikan diri. Apakah pengajarannya?",
-      "en": "😴 The king's guards sang until they let their guard down, and Si Luncai escaped. What can we learn?",
+      "ms": "🤝 Mengapakah kini kaum-kaum tidak lagi tinggal berasingan?",
+      "en": "🤝 Why do ethnic groups no longer live apart today?",
       "optionsMs": [
-        "Tidak apa mempermainkan raja",
-        "Boleh malas semasa bekerja",
-        "Jangan leka ketika menjalankan tugas",
-        "Menyanyi lebih penting daripada bekerja"
+        "Tiada siapa perlu bekerja lagi",
+        "Semua kaum bercakap bahasa sama",
+        "Ekonomi makmur dan semangat toleransi",
+        "Sumber alam sudah habis"
       ],
       "optionsEn": [
-        "Tricking the king is fine",
-        "It is fine to be lazy at work",
-        "Do not get careless when doing a job",
-        "Singing matters more than work"
+        "No one needs to work any more",
+        "All groups speak the same language",
+        "A thriving economy and tolerance",
+        "Natural resources ran out"
       ]
     },
     {
-      "q": "🪔 印度朋友邀请你看文化表演，开场是婆罗多舞。你应该怎么做？",
+      "q": "过去，人们在地面挖洞玩马来播棋，用橡胶籽或小石子作棋子。这说明以前的人怎样设计游戏？",
       "options": [
-        "欣赏并尊重表演",
-        "中途大声离开",
-        "一直低头玩手机",
-        "取笑舞蹈的动作"
+        "善用身边找到的材料",
+        "只用外国进口的材料",
+        "只设计一个人的游戏",
+        "花很多钱购买器材"
       ],
       "marks": 1,
-      "py": "yìn dù péng yǒu yāo qǐng nǐ kàn wén huà biǎo yǎn kāi chǎng shì pó luó duō wǔ nǐ yīng gāi zěn me zuò",
+      "py": "guò qù rén men zài dì miàn wā dòng wán mǎ lái bō qí yòng xiàng jiāo zǐ huò xiǎo shí zǐ zuò qí zi zhè shuō míng yǐ qián de rén zěn yàng shè jì yóu xì",
       "optionsPy": [
-        "xīn shǎng bìng zūn zhòng biǎo yǎn",
-        "zhōng tú dà shēng lí kāi",
-        "yì zhí dī tóu wán shǒu jī",
-        "qǔ xiào wǔ dǎo de dòng zuò"
+        "shàn yòng shēn biān zhǎo dào de cái liào",
+        "zhǐ yòng wài guó jìn kǒu de cái liào",
+        "zhǐ shè jì yí gè rén de yóu xì",
+        "huā hěn duō qián gòu mǎi qì cái"
       ],
-      "ms": "🪔 Kawan India menjemput kamu menonton persembahan budaya yang dibuka dengan tarian Bharata Natyam. Apakah yang patut kamu lakukan?",
-      "en": "🪔 An Indian friend invites you to a cultural show that opens with a Bharata Natyam dance. What should you do?",
+      "ms": "Dahulu, orang menggali lubang di tanah untuk bermain congkak dan menggunakan biji getah atau batu kecil sebagai buah. Bagaimanakah orang dahulu mereka permainan?",
+      "en": "In the past, people dug holes in the ground to play congkak and used rubber seeds or pebbles as pieces. How did they design games?",
       "optionsMs": [
-        "Menghayati dan menghormati persembahan",
-        "Keluar dengan bising di tengah persembahan",
-        "Asyik bermain telefon",
-        "Mengejek gerak tari"
+        "Memanfaatkan bahan di sekeliling",
+        "Hanya menggunakan bahan import",
+        "Hanya mereka permainan seorang diri",
+        "Membelanjakan banyak wang untuk alatan"
       ],
       "optionsEn": [
-        "Enjoy and respect the performance",
-        "Leave noisily halfway",
-        "Keep looking at your phone",
-        "Laugh at the dance moves"
+        "They made good use of materials around them",
+        "They used only imported materials",
+        "They designed only one-player games",
+        "They spent a lot of money on equipment"
       ]
     },
     {
-      "q": "🧒 你想把传统游戏传给下一代，哪一个做法最好？",
+      "q": "葫芦笙是沙巴的传统乐器，沙贝是砂拉越的传统乐器。如果没有年轻人学习这些乐器，最可能有什么后果？",
       "options": [
-        "教弟妹一起玩五粒石",
-        "把家里的陀螺丢掉",
-        "只让弟妹玩电游",
-        "说传统游戏很老土"
+        "族群的文化特色会消失",
+        "乐器的声音会更响亮",
+        "族群的人口会马上减少",
+        "各族会更加了解彼此"
       ],
       "marks": 1,
-      "py": "nǐ xiǎng bǎ chuán tǒng yóu xì chuán gěi xià yí dài nǎ yí gè zuò fǎ zuì hǎo",
+      "py": "hú lú shēng shì shā bā de chuán tǒng yuè qì shā bèi shì shā lā yuè de chuán tǒng yuè qì rú guǒ méi yǒu nián qīng rén xué xí zhè xiē yuè qì zuì kě néng yǒu shén me hòu guǒ",
       "optionsPy": [
-        "jiào dì mèi yì qǐ wán wǔ lì shí",
-        "bǎ jiā lǐ de tuó luó diū diào",
-        "zhǐ ràng dì mèi wán diàn yóu",
-        "shuō chuán tǒng yóu xì hěn lǎo tǔ"
+        "zú qún de wén huà tè sè huì xiāo shī",
+        "yuè qì de shēng yīn huì gèng xiǎng liàng",
+        "zú qún de rén kǒu huì mǎ shàng jiǎn shǎo",
+        "gè zú huì gèng jiā liǎo jiě bǐ cǐ"
       ],
-      "ms": "🧒 Kamu mahu mewariskan permainan tradisional kepada generasi akan datang. Cara manakah yang terbaik?",
-      "en": "🧒 You want to pass traditional games on to the next generation. Which is the best way?",
+      "ms": "Sompoton ialah alat muzik tradisional Sabah dan sape ialah alat muzik tradisional Sarawak. Jika tiada orang muda mempelajarinya, apakah akibat yang paling mungkin?",
+      "en": "The sompoton is a traditional instrument of Sabah and the sape is one of Sarawak. If no young people learn them, what is the most likely result?",
       "optionsMs": [
-        "Mengajar adik bermain batu seremban",
-        "Membuang gasing di rumah",
-        "Biar adik main permainan video sahaja",
-        "Kata permainan tradisional ketinggalan zaman"
+        "Ciri budaya kaum itu akan hilang",
+        "Bunyi alat muzik itu akan lebih kuat",
+        "Bilangan penduduk kaum itu terus berkurang",
+        "Kaum-kaum akan lebih memahami satu sama lain"
       ],
       "optionsEn": [
-        "Teach younger siblings to play five stones",
-        "Throw away the spinning tops at home",
-        "Let siblings play only video games",
-        "Say traditional games are old-fashioned"
+        "The culture of these groups will be lost",
+        "The instruments will sound louder",
+        "The groups' population will drop at once",
+        "The races will understand each other better"
       ]
     },
     {
-      "q": "🏅 马来播棋、藤球、五粒石等被列为国家遗产。这说明了什么？",
+      "q": "国庆晚会上，马来学生跳邦戈拉舞，华裔学生跳苏马绍舞。这样的安排最能达到什么目的？",
       "options": [
-        "传统游戏值得珍惜",
-        "只有大人才能玩",
-        "传统游戏已经没用",
-        "只有一个族群能玩"
+        "让各族欣赏彼此的文化",
+        "让学生只认识本族舞蹈",
+        "证明哪一种舞蹈最好看",
+        "让学生忘记自己的文化"
       ],
       "marks": 1,
-      "py": "mǎ lái bō qí téng qiú wǔ lì shí děng bèi liè wèi guó jiā yí chǎn zhè shuō míng le shén me",
+      "py": "guó qìng wǎn huì shàng mǎ lái xué shēng tiào bāng gē lā wǔ huá yì xué shēng tiào sū mǎ shào wǔ zhè yàng de ān pái zuì néng dá dào shén me mù dì",
       "optionsPy": [
-        "chuán tǒng yóu xì zhí de zhēn xī",
-        "zhǐ yǒu dà rén cái néng wán",
-        "chuán tǒng yóu xì yǐ jīng méi yòng",
-        "zhǐ yǒu yí gè zú qún néng wán"
+        "ràng gè zú xīn shǎng bǐ cǐ de wén huà",
+        "ràng xué shēng zhǐ rèn shí běn zú wǔ dǎo",
+        "zhèng míng nǎ yì zhǒng wǔ dǎo zuì hǎo kàn",
+        "ràng xué shēng wàng jì zì jǐ de wén huà"
       ],
-      "ms": "🏅 Congkak, sepak raga, batu seremban dan lain-lain diisytiharkan sebagai warisan kebangsaan. Apakah yang ditunjukkan oleh perkara ini?",
-      "en": "🏅 Congkak, sepak raga, five stones and others are listed as national heritage. What does this show?",
+      "ms": "Pada malam Hari Kebangsaan, murid Melayu menari Bhangra dan murid Cina menari Sumazau. Apakah tujuan yang paling dapat dicapai?",
+      "en": "On National Day night, Malay pupils dance the Bhangra and Chinese pupils dance the Sumazau. Which purpose is best achieved?",
       "optionsMs": [
-        "Permainan tradisional patut dihargai",
-        "Hanya orang dewasa boleh bermain",
-        "Permainan tradisional sudah tidak berguna",
-        "Hanya satu kaum boleh bermain"
+        "Kaum-kaum menghargai budaya satu sama lain",
+        "Murid hanya mengenali tarian kaum sendiri",
+        "Membuktikan tarian manakah paling cantik",
+        "Murid melupakan budaya sendiri"
       ],
       "optionsEn": [
-        "Traditional games should be treasured",
-        "Only adults can play them",
-        "Traditional games are useless now",
-        "Only one ethnic group can play them"
+        "Races appreciate each other's culture",
+        "Pupils know only their own dance",
+        "Proving which dance is the best",
+        "Pupils forget their own culture"
       ]
     }
   ]

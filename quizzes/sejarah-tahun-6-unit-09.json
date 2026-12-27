@@ -8,9 +8,9 @@
       "q": "🏸 马来西亚羽毛球总会在哪一年成立？",
       "options": [
         "1960年",
-        "1953年",
         "1963年",
-        "1952年"
+        "1952年",
+        "1953年"
       ],
       "marks": 1,
       "py": "mǎ lái xī yà yǔ máo qiú zǒng huì zài nǎ yì nián chéng lì",
@@ -24,15 +24,15 @@
       "en": "In which year was the Badminton Association of Malaysia (BAM) set up?",
       "optionsMs": [
         "1960",
-        "1953",
         "1963",
-        "1952"
+        "1952",
+        "1953"
       ],
       "optionsEn": [
         "1960",
-        "1953",
         "1963",
-        "1952"
+        "1952",
+        "1953"
       ]
     },
     {
@@ -40,61 +40,61 @@
       "options": [
         "老虎",
         "人猿",
-        "犀鸟",
-        "大象"
+        "大象",
+        "犀鸟"
       ],
       "marks": 1,
       "py": "nián wǒ guó zhǔ bàn gòng yùn huì jí xiáng wù shì shén me dòng wù",
       "optionsPy": [
         "lǎo hǔ",
         "rén yuán",
-        "xī niǎo",
-        "dà xiàng"
+        "dà xiàng",
+        "xī niǎo"
       ],
       "ms": "Apakah haiwan maskot Sukan Komanwel 1998 yang dianjurkan oleh negara kita?",
       "en": "What animal was the mascot of the 1998 Commonwealth Games hosted by Malaysia?",
       "optionsMs": [
         "Harimau",
         "Orang utan",
-        "Burung enggang",
-        "Gajah"
+        "Gajah",
+        "Burung enggang"
       ],
       "optionsEn": [
         "Tiger",
         "Orangutan",
-        "Hornbill",
-        "Elephant"
+        "Elephant",
+        "Hornbill"
       ]
     },
     {
       "q": "🏸 哪一位羽球名将获得四届全英赛男子单打冠军？",
       "options": [
+        "米斯本西迪",
         "陈奕芳",
-        "古纳兰",
         "李宗伟",
-        "米斯本西迪"
+        "古纳兰"
       ],
       "marks": 1,
       "py": "nǎ yí wèi yǔ qiú míng jiàng huò dé sì jiè quán yīng sài nán zi dān dǎ guàn jūn",
       "optionsPy": [
+        "mǐ sī běn xī dí",
         "chén yì fāng",
-        "gǔ nà lán",
         "lǐ zōng wěi",
-        "mǐ sī běn xī dí"
+        "gǔ nà lán"
       ],
       "ms": "Pemain badminton manakah menjuarai perseorangan lelaki Seluruh England sebanyak empat kali?",
       "en": "Which badminton star won the All England men's singles four times?",
       "optionsMs": [
+        "Misbun Sidek",
         "Tan Aik Huang",
-        "Punch Gunalan",
         "Lee Chong Wei",
-        "Misbun Sidek"
+        "Punch Gunalan"
       ],
       "optionsEn": [
+        "Misbun Sidek",
         "Tan Aik Huang",
-        "Punch Gunalan",
         "Lee Chong Wei",
-        "Misbun Sidek"
+        "Punch Gunalan"
       ]
     },
     {
@@ -131,163 +131,225 @@
     {
       "q": "🚴 被称为“袖珍火箭”的自行车手是谁？",
       "options": [
-        "莫哈末吉雅",
+        "莫哈末里祖安",
         "莫哈末阿兹祖",
-        "惹加蒂申医生",
-        "莫哈末里祖安"
+        "莫哈末吉雅",
+        "惹加蒂申医生"
       ],
       "marks": 1,
       "py": "bèi chēng wéi xiù zhēn huǒ jiàn de zì xíng chē shǒu shì shuí",
       "optionsPy": [
-        "mò hā mò jí yǎ",
+        "mò hā mò lǐ zǔ ān",
         "mò hā mò ā zī zǔ",
-        "rě jiā dì shēn yī shēng",
-        "mò hā mò lǐ zǔ ān"
+        "mò hā mò jí yǎ",
+        "rě jiā dì shēn yī shēng"
       ],
       "ms": "Siapakah pelumba basikal yang digelar “Pocket Rocketman”?",
       "en": "Which cyclist is nicknamed the “Pocket Rocketman”?",
       "optionsMs": [
-        "Muhammad Ziyad Zolkefli",
+        "Mohamad Ridzuan Mohamad Puzi",
         "Mohd Azizulhasni Awang",
-        "Dr. M. Jegathesan",
-        "Mohamad Ridzuan Mohamad Puzi"
+        "Muhammad Ziyad Zolkefli",
+        "Dr. M. Jegathesan"
       ],
       "optionsEn": [
-        "Muhammad Ziyad Zolkefli",
+        "Mohamad Ridzuan Mohamad Puzi",
         "Mohd Azizulhasni Awang",
-        "Dr. M. Jegathesan",
-        "Mohamad Ridzuan Mohamad Puzi"
+        "Muhammad Ziyad Zolkefli",
+        "Dr. M. Jegathesan"
       ]
     },
     {
       "q": "🏊 潘德蕾拉丽农是哪一个项目的运动员？",
       "options": [
-        "游泳",
-        "壁球",
         "举重",
+        "壁球",
+        "游泳",
         "跳水"
       ],
       "marks": 1,
       "py": "pān dé lěi lā lì nóng shì nǎ yí gè xiàng mù dì yùn dòng yuán",
       "optionsPy": [
-        "yóu yǒng",
-        "bì qiú",
         "jǔ zhòng",
+        "bì qiú",
+        "yóu yǒng",
         "tiào shuǐ"
       ],
       "ms": "Pandelela Rinong ialah atlet dalam acara apa?",
       "en": "Pandelela Rinong competes in which sport?",
       "optionsMs": [
-        "Renang",
-        "Skuasy",
         "Angkat berat",
+        "Skuasy",
+        "Renang",
         "Terjun"
       ],
       "optionsEn": [
-        "Swimming",
-        "Squash",
         "Weightlifting",
+        "Squash",
+        "Swimming",
         "Diving"
       ]
     },
     {
       "q": "🏟️ 我国最大型的体育赛事是哪一项？",
       "options": [
-        "全国学联运动会",
         "残疾人运动会",
         "大专运动会",
+        "全国学联运动会",
         "马来西亚运动会"
       ],
       "marks": 1,
       "py": "wǒ guó zuì dà xíng de tǐ yù sài shì shì nǎ yí xiàng",
       "optionsPy": [
-        "quán guó xué lián yùn dòng huì",
         "cán jí rén yùn dòng huì",
         "dà zhuān yùn dòng huì",
+        "quán guó xué lián yùn dòng huì",
         "mǎ lái xī yà yùn dòng huì"
       ],
       "ms": "Apakah acara sukan terbesar di negara kita?",
       "en": "What is the biggest sports event in our country?",
       "optionsMs": [
-        "Majlis Sukan Sekolah Malaysia (MSSM)",
         "Sukan Paralimpik",
         "Sukan IPT (SUKIPT)",
+        "Majlis Sukan Sekolah Malaysia (MSSM)",
         "Sukan Malaysia (SUKMA)"
       ],
       "optionsEn": [
-        "Malaysian Schools Sports Council games (MSSM)",
         "Para sports games",
         "Higher institution games (SUKIPT)",
+        "Malaysian Schools Sports Council games (MSSM)",
         "Sukan Malaysia (SUKMA)"
       ]
     },
     {
       "q": "🏃 被誉为“亚洲飞人”的短跑名将是谁？",
       "options": [
-        "莫达达哈里",
         "莫哈末阿兹祖",
+        "拉布安毕特",
         "惹加蒂申医生",
-        "拉布安毕特"
+        "莫达达哈里"
       ],
       "marks": 1,
       "py": "bèi yù wéi yà zhōu fēi rén de duǎn pǎo míng jiàng shì shuí",
       "optionsPy": [
-        "mò dá dá hā lǐ",
         "mò hā mò ā zī zǔ",
+        "lā bù ān bì tè",
         "rě jiā dì shēn yī shēng",
-        "lā bù ān bì tè"
+        "mò dá dá hā lǐ"
       ],
       "ms": "Siapakah pelari pecut yang digelar “Manusia Terpantas Asia”?",
       "en": "Which sprinter was called “Asia's Flying Man”?",
       "optionsMs": [
-        "Mokhtar Dahari",
         "Mohd Azizulhasni Awang",
+        "Rabuan Pit",
         "Dr. M. Jegathesan",
-        "Rabuan Pit"
+        "Mokhtar Dahari"
       ],
       "optionsEn": [
-        "Mokhtar Dahari",
         "Mohd Azizulhasni Awang",
+        "Rabuan Pit",
         "Dr. M. Jegathesan",
-        "Rabuan Pit"
+        "Mokhtar Dahari"
+      ]
+    },
+    {
+      "q": "🏑 苏丹阿兹兰沙殿下被誉为马来西亚的什么？",
+      "options": [
+        "田径之父",
+        "曲棍球之父",
+        "足球之父",
+        "羽球之父"
+      ],
+      "marks": 1,
+      "py": "sū dān ā zī lán shā diàn xià bèi yù wéi mǎ lái xī yà de shén me",
+      "optionsPy": [
+        "tián jìng zhī fù",
+        "qū gùn qiú zhī fù",
+        "zú qiú zhī fù",
+        "yǔ qiú zhī fù"
+      ],
+      "ms": "Sultan Azlan Shah digelar sebagai apa di Malaysia?",
+      "en": "Sultan Azlan Shah is honoured as Malaysia's what?",
+      "optionsMs": [
+        "Bapa Olahraga",
+        "Bapa Hoki Malaysia",
+        "Bapa Bola Sepak",
+        "Bapa Badminton"
+      ],
+      "optionsEn": [
+        "Father of Athletics",
+        "Father of Malaysian Hockey",
+        "Father of Football",
+        "Father of Badminton"
+      ]
+    },
+    {
+      "q": "🏸 比赛时，美美的对手不小心跌倒了。美美应该怎么做？",
+      "options": [
+        "趁机大声嘲笑",
+        "停下来扶起对手",
+        "假装什么都没看见",
+        "抢走对手的球拍"
+      ],
+      "marks": 1,
+      "py": "bǐ sài shí měi měi de duì shǒu bù xiǎo xīn diē dǎo le měi měi yīng gāi zěn me zuò",
+      "optionsPy": [
+        "chèn jī dà shēng cháo xiào",
+        "tíng xià lái fú qǐ duì shǒu",
+        "jiǎ zhuāng shén me dōu méi kàn jiàn",
+        "qiǎng zǒu duì shǒu de qiú pāi"
+      ],
+      "ms": "Semasa perlawanan, lawan Mei Mei terjatuh. Apakah yang patut Mei Mei lakukan?",
+      "en": "During a match, Mei Mei's opponent falls. What should Mei Mei do?",
+      "optionsMs": [
+        "Ketawa mengejek lawan",
+        "Berhenti dan bantu lawan bangun",
+        "Berpura-pura tidak nampak",
+        "Merampas raket lawan"
+      ],
+      "optionsEn": [
+        "Laugh at the opponent",
+        "Stop and help the opponent up",
+        "Pretend not to see",
+        "Grab the opponent's racket"
       ]
     },
     {
       "q": "🏟️ 为什么我国能成为国际体育赛事的东道主？",
       "options": [
         "我国运动员最多",
+        "比赛门票最便宜",
         "体育设施很完善",
-        "国家天气很寒冷",
-        "比赛门票最便宜"
+        "国家天气很寒冷"
       ],
       "marks": 1,
       "py": "wèi shén me wǒ guó néng chéng wéi guó jì tǐ yù sài shì de dōng dào zhǔ",
       "optionsPy": [
         "wǒ guó yùn dòng yuán zuì duō",
+        "bǐ sài mén piào zuì pián yi",
         "tǐ yù shè shī hěn wán shàn",
-        "guó jiā tiān qì hěn hán lěng",
-        "bǐ sài mén piào zuì pián yi"
+        "guó jiā tiān qì hěn hán lěng"
       ],
       "ms": "Mengapakah negara kita dapat menjadi tuan rumah acara sukan antarabangsa?",
       "en": "Why can our country host international sports events?",
       "optionsMs": [
         "Atlet kita paling ramai",
+        "Tiket paling murah",
         "Kemudahan sukan yang lengkap",
-        "Cuaca negara sangat sejuk",
-        "Tiket paling murah"
+        "Cuaca negara sangat sejuk"
       ],
       "optionsEn": [
         "We have the most athletes",
+        "Tickets are the cheapest",
         "It has complete sports facilities",
-        "The weather is very cold",
-        "Tickets are the cheapest"
+        "The weather is very cold"
       ]
     },
     {
       "q": "📅 看图：我国第一次以“东运会”名称主办是在哪一年？",
       "options": [
-        "1989年",
         "1977年",
+        "1989年",
         "1971年",
         "1965年"
       ],
@@ -302,14 +364,14 @@
       "ms": "Lihat gambar: Pada tahun berapakah negara kita pertama kali menganjurkan sukan ini dengan nama “Sukan SEA”?",
       "en": "Look at the picture: In which year did Malaysia first host the games under the name “SEA Games”?",
       "optionsMs": [
-        "1989",
         "1977",
+        "1989",
         "1971",
         "1965"
       ],
       "optionsEn": [
-        "1989",
         "1977",
+        "1989",
         "1971",
         "1965"
       ],
@@ -318,312 +380,250 @@
     {
       "q": "⚽ 2011年推行“一学生一运动”政策，主要目的是什么？",
       "options": [
-        "只培养羽球选手",
+        "让学生不用读书",
         "选出最高的学生",
         "通过运动促进团结",
-        "让学生不用读书"
+        "只培养羽球选手"
       ],
       "marks": 1,
       "py": "nián tuī xíng yì xué shēng yí yùn dòng zhèng cè zhǔ yào mù dì shì shén me",
       "optionsPy": [
-        "zhǐ péi yǎng yǔ qiú xuǎn shǒu",
+        "ràng xué shēng bú yòng dú shū",
         "xuǎn chū zuì gāo de xué shēng",
         "tōng guò yùn dòng cù jìn tuán jié",
-        "ràng xué shēng bú yòng dú shū"
+        "zhǐ péi yǎng yǔ qiú xuǎn shǒu"
       ],
       "ms": "Apakah tujuan utama dasar 1Murid 1Sukan yang dilaksanakan pada 2011?",
       "en": "What is the main aim of the 1 Student 1 Sport policy started in 2011?",
       "optionsMs": [
-        "Hanya melatih pemain badminton",
+        "Murid tidak perlu belajar",
         "Memilih murid paling tinggi",
         "Memupuk perpaduan melalui sukan",
-        "Murid tidak perlu belajar"
+        "Hanya melatih pemain badminton"
       ],
       "optionsEn": [
-        "Only training badminton players",
+        "Students don't need to study",
         "Choosing the tallest students",
         "Building unity through sport",
-        "Students don't need to study"
+        "Only training badminton players"
       ]
     },
     {
       "q": "🥇 看图：庄淑玲在哪一届东运会夺得最多金牌？",
       "options": [
         "1989年吉隆坡",
-        "1985年曼谷",
         "1987年雅加达",
-        "1965年吉隆坡"
+        "1965年吉隆坡",
+        "1985年曼谷"
       ],
       "marks": 1,
       "py": "kàn tú zhuāng shū líng zài nǎ yí jiè dōng yùn huì duó dé zuì duō jīn pái",
       "optionsPy": [
         "nián jí lóng pō",
-        "nián màn gǔ",
         "nián yǎ jiā dá",
-        "nián jí lóng pō"
+        "nián jí lóng pō",
+        "nián màn gǔ"
       ],
       "ms": "Lihat gambar: Di Sukan SEA manakah Nurul Huda Abdullah (Ch'ng Shu Lin) memenangi pingat emas paling banyak?",
       "en": "Look at the picture: At which SEA Games did Nurul Huda Abdullah (Ch'ng Shu Lin) win the most gold medals?",
       "optionsMs": [
         "1989, Kuala Lumpur",
-        "1985, Bangkok",
         "1987, Jakarta",
-        "1965, Kuala Lumpur"
+        "1965, Kuala Lumpur",
+        "1985, Bangkok"
       ],
       "optionsEn": [
         "1989, Kuala Lumpur",
-        "1985, Bangkok",
         "1987, Jakarta",
-        "1965, Kuala Lumpur"
+        "1965, Kuala Lumpur",
+        "1985, Bangkok"
       ],
       "image": "img/sejarah-tahun-6-unit-09/Q12.png"
     },
     {
       "q": "🚴 我国举办浮罗交怡长途自行车赛有什么好处？",
       "options": [
-        "吸引居民观赛",
-        "减少交通堵塞",
         "推广旅游景点",
-        "增加金牌数量"
+        "减少交通堵塞",
+        "增加金牌数量",
+        "吸引居民观赛"
       ],
       "marks": 1,
       "py": "wǒ guó jǔ bàn fú luó jiāo yí cháng tú zì xíng chē sài yǒu shén me hǎo chù",
       "optionsPy": [
-        "xī yǐn jū mín guān sài",
-        "jiǎn shǎo jiāo tōng dǔ sè",
         "tuī guǎng lǚ yóu jǐng diǎn",
-        "zēng jiā jīn pái shù liàng"
+        "jiǎn shǎo jiāo tōng dǔ sè",
+        "zēng jiā jīn pái shù liàng",
+        "xī yǐn jū mín guān sài"
       ],
       "ms": "Apakah faedah menganjurkan Le Tour de Langkawi?",
       "en": "What is the benefit of hosting the Le Tour de Langkawi?",
       "optionsMs": [
-        "Menarik penduduk menonton",
-        "Mengurangkan kesesakan lalu lintas",
         "Mempromosikan tempat pelancongan",
-        "Menambah bilangan pingat emas"
+        "Mengurangkan kesesakan lalu lintas",
+        "Menambah bilangan pingat emas",
+        "Menarik penduduk menonton"
       ],
       "optionsEn": [
-        "Getting locals to watch",
-        "Reducing traffic jams",
         "Promoting tourist spots",
-        "Winning more gold medals"
-      ]
-    },
-    {
-      "q": "🏑 苏丹阿兹兰沙殿下被誉为马来西亚的什么？",
-      "options": [
-        "曲棍球之父",
-        "田径之父",
-        "足球之父",
-        "羽球之父"
-      ],
-      "marks": 1,
-      "py": "sū dān ā zī lán shā diàn xià bèi yù wéi mǎ lái xī yà de shén me",
-      "optionsPy": [
-        "qū gùn qiú zhī fù",
-        "tián jìng zhī fù",
-        "zú qiú zhī fù",
-        "yǔ qiú zhī fù"
-      ],
-      "ms": "Sultan Azlan Shah digelar sebagai apa di Malaysia?",
-      "en": "Sultan Azlan Shah is honoured as Malaysia's what?",
-      "optionsMs": [
-        "Bapa Hoki Malaysia",
-        "Bapa Olahraga",
-        "Bapa Bola Sepak",
-        "Bapa Badminton"
-      ],
-      "optionsEn": [
-        "Father of Malaysian Hockey",
-        "Father of Athletics",
-        "Father of Football",
-        "Father of Badminton"
+        "Reducing traffic jams",
+        "Winning more gold medals",
+        "Getting locals to watch"
       ]
     },
     {
       "q": "⚽ 默迪卡足球锦标赛是为了纪念什么而创办的？",
       "options": [
         "纪念我国的独立",
+        "庆祝马来西亚成立",
         "纪念第一任首相",
-        "庆祝东盟的成立",
-        "庆祝马来西亚成立"
+        "庆祝东盟的成立"
       ],
       "marks": 1,
       "py": "mò dí kǎ zú qiú jǐn biāo sài shì wèi le jì niàn shén me ér chuàng bàn de",
       "optionsPy": [
         "jì niàn wǒ guó de dú lì",
+        "qìng zhù mǎ lái xī yà chéng lì",
         "jì niàn dì yī rèn shǒu xiàng",
-        "qìng zhù dōng méng de chéng lì",
-        "qìng zhù mǎ lái xī yà chéng lì"
+        "qìng zhù dōng méng de chéng lì"
       ],
       "ms": "Pestabola Merdeka diadakan untuk memperingati apa?",
       "en": "What was the Merdeka Football Tournament created to commemorate?",
       "optionsMs": [
         "Kemerdekaan negara",
+        "Pembentukan Malaysia",
         "Perdana Menteri pertama",
-        "Penubuhan ASEAN",
-        "Pembentukan Malaysia"
+        "Penubuhan ASEAN"
       ],
       "optionsEn": [
         "The country's independence",
+        "The formation of Malaysia",
         "The first Prime Minister",
-        "The founding of ASEAN",
-        "The formation of Malaysia"
+        "The founding of ASEAN"
       ]
     },
     {
-      "q": "⚽ 小明、阿里和古玛来自不同族群，一起踢足球。这说明体育是什么？",
+      "q": "武吉加里尔国家体育场是1998年共和联邦运动会的主要赛场，至今仍然使用。这说明举办国际赛事有什么长远的好处？",
       "options": [
-        "团结人民的媒介",
-        "分开各族的方法",
-        "赚很多钱的工具",
-        "只为了拿奖牌"
+        "体育场可以马上卖掉",
+        "运动员以后不必再训练",
+        "其他国家不必再办比赛",
+        "留下可继续使用的设施"
       ],
       "marks": 1,
-      "py": "xiǎo míng ā lǐ hé gǔ mǎ lái zì bù tóng zú qún yì qǐ tī zú qiú zhè shuō míng tǐ yù shì shén me",
+      "py": "wǔ jí jiā lǐ ěr guó jiā tǐ yù chǎng shì nián gòng hé lián bāng yùn dòng huì de zhǔ yào sài chǎng zhì jīn réng rán shǐ yòng zhè shuō míng jǔ bàn guó jì sài shì yǒu shén me cháng yuǎn de hǎo chù",
       "optionsPy": [
-        "tuán jié rén mín de méi jiè",
-        "fēn kāi gè zú de fāng fǎ",
-        "zhuàn hěn duō qián de gōng jù",
-        "zhǐ wèi le ná jiǎng pái"
+        "tǐ yù chǎng kě yǐ mǎ shàng mài diào",
+        "yùn dòng yuán yǐ hòu bú bì zài xùn liàn",
+        "qí tā guó jiā bú bì zài bàn bǐ sài",
+        "liú xià kě jì xù shǐ yòng de shè shī"
       ],
-      "ms": "Xiao Ming, Ali dan Kumar dari kaum berbeza bermain bola sepak bersama. Apakah yang ditunjukkan tentang sukan?",
-      "en": "Xiao Ming, Ali and Kumar, from different races, play football together. What does this show about sport?",
+      "ms": "Stadium Nasional Bukit Jalil ialah gelanggang utama Sukan Komanwel 1998 dan masih digunakan hingga kini. Apakah faedah jangka panjang penganjuran acara antarabangsa?",
+      "en": "The Bukit Jalil National Stadium was the main venue of the 1998 Commonwealth Games and is still in use. What long-term benefit does hosting bring?",
       "optionsMs": [
-        "Alat menyatukan rakyat",
-        "Cara memisahkan kaum",
-        "Alat untuk buat banyak wang",
-        "Hanya untuk dapat pingat"
+        "Stadium boleh dijual dengan segera",
+        "Atlet tidak perlu berlatih lagi",
+        "Negara lain tidak perlu menganjurkan pertandingan",
+        "Meninggalkan kemudahan yang boleh terus digunakan"
       ],
       "optionsEn": [
-        "A way to unite people",
-        "A way to separate races",
-        "A tool to make lots of money",
-        "Only for winning medals"
+        "The stadium can be sold at once",
+        "Athletes need not train any more",
+        "Other countries need not hold competitions",
+        "It leaves facilities that can still be used"
       ]
     },
     {
-      "q": "🏸 比赛时，美美的对手不小心跌倒了。美美应该怎么做？",
+      "q": "残疾人运动员拉迪夫夺得残疾人奥运会跳远金牌，还刷新世界纪录。他的成就最能改变哪一种错误的想法？",
       "options": [
-        "趁机大声嘲笑",
-        "抢走对手的球拍",
-        "假装什么都没看见",
-        "停下来扶起对手"
+        "选手需要努力训练",
+        "运动可以促进团结",
+        "残障人士难有大成就",
+        "运动员应尊重对手"
       ],
       "marks": 1,
-      "py": "bǐ sài shí měi měi de duì shǒu bù xiǎo xīn diē dǎo le měi měi yīng gāi zěn me zuò",
+      "py": "cán jí rén yùn dòng yuán lā dí fū duó dé cán jí rén ào yùn huì tiào yuǎn jīn pái hái shuā xīn shì jiè jì lù tā de chéng jiù zuì néng gǎi biàn nǎ yì zhǒng cuò wù de xiǎng fǎ",
       "optionsPy": [
-        "chèn jī dà shēng cháo xiào",
-        "qiǎng zǒu duì shǒu de qiú pāi",
-        "jiǎ zhuāng shén me dōu méi kàn jiàn",
-        "tíng xià lái fú qǐ duì shǒu"
+        "xuǎn shǒu xū yào nǔ lì xùn liàn",
+        "yùn dòng kě yǐ cù jìn tuán jié",
+        "cán zhàng rén shì nán yǒu dà chéng jiù",
+        "yùn dòng yuán yīng zūn zhòng duì shǒu"
       ],
-      "ms": "Semasa perlawanan, lawan Mei Mei terjatuh. Apakah yang patut Mei Mei lakukan?",
-      "en": "During a match, Mei Mei's opponent falls. What should Mei Mei do?",
+      "ms": "Atlet para Abdul Latif Romly memenangi pingat emas lompat jauh Paralimpik dan memecahkan rekod dunia. Tanggapan salah yang manakah dapat diubah oleh kejayaannya?",
+      "en": "Para athlete Abdul Latif Romly won Paralympic long jump gold and broke the world record. Which wrong idea does his success change?",
       "optionsMs": [
-        "Ketawa mengejek lawan",
-        "Merampas raket lawan",
-        "Berpura-pura tidak nampak",
-        "Berhenti dan bantu lawan bangun"
+        "Atlet perlu berlatih bersungguh-sungguh",
+        "Sukan dapat memupuk perpaduan",
+        "Orang kurang upaya sukar berjaya",
+        "Atlet patut menghormati lawan"
       ],
       "optionsEn": [
-        "Laugh at the opponent",
-        "Grab the opponent's racket",
-        "Pretend not to see",
-        "Stop and help the opponent up"
-      ]
-    },
-    {
-      "q": "🏅 残疾人运动员凭“我们与众不同”的口号为国争光。我们学到什么？",
-      "options": [
-        "身体好才能赢",
-        "只有冠军重要",
-        "永不放弃的精神",
-        "比赛只看运气"
-      ],
-      "marks": 1,
-      "py": "cán jí rén yùn dòng yuán píng wǒ men yǔ zhòng bù tóng de kǒu hào wèi guó zhēng guāng wǒ men xué dào shén me",
-      "optionsPy": [
-        "shēn tǐ hǎo cái néng yíng",
-        "zhǐ yǒu guàn jūn zhòng yào",
-        "yǒng bú fàng qì de jīng shén",
-        "bǐ sài zhǐ kàn yùn qì"
-      ],
-      "ms": "Atlet para mengharumkan negara dengan slogan “Kami Luar Biasa”. Apakah pengajarannya?",
-      "en": "Para athletes bring glory to Malaysia with the slogan “Kami Luar Biasa” (We Are Extraordinary). What do we learn?",
-      "optionsMs": [
-        "Hanya yang sihat boleh menang",
-        "Hanya juara yang penting",
-        "Semangat tidak mudah berputus asa",
-        "Pertandingan bergantung pada nasib"
-      ],
-      "optionsEn": [
-        "Only healthy people can win",
-        "Only champions matter",
-        "Never give up",
-        "Competitions depend on luck"
+        "Athletes need to train hard",
+        "Sport can build unity",
+        "Disabled people can hardly achieve much",
+        "Athletes should respect opponents"
       ]
     },
     {
       "q": "🏎️ 很多外国游客来我国看一级方程式赛车。这为我国带来什么？",
       "options": [
+        "更多交通意外",
         "本地人不能看",
         "国家收入减少",
-        "更多交通意外",
         "巨大的经济效益"
       ],
       "marks": 1,
       "py": "hěn duō wài guó yóu kè lái wǒ guó kàn yì jí fāng chéng shì sài chē zhè wèi wǒ guó dài lái shén me",
       "optionsPy": [
+        "gèng duō jiāo tōng yì wài",
         "běn dì rén bù néng kàn",
         "guó jiā shōu rù jiǎn shǎo",
-        "gèng duō jiāo tōng yì wài",
         "jù dà de jīng jì xiào yì"
       ],
       "ms": "Ramai pelancong asing datang menonton Formula One. Apakah yang dibawa kepada negara?",
       "en": "Many foreign tourists come to watch Formula One. What does this bring to Malaysia?",
       "optionsMs": [
+        "Lebih banyak kemalangan jalan raya",
         "Rakyat tempatan tidak boleh menonton",
         "Pendapatan negara berkurang",
-        "Lebih banyak kemalangan jalan raya",
         "Faedah ekonomi yang besar"
       ],
       "optionsEn": [
+        "More road accidents",
         "Locals cannot watch",
         "Less national income",
-        "More road accidents",
         "Big economic benefits"
       ]
     },
     {
-      "q": "🙏 我们应该怎样对待为国争光的体坛名宿？",
+      "q": "马来西亚运动会(SUKMA)让各州的各族运动员参加，也发掘有潜能的选手。如果停办，最可能有什么影响？",
       "options": [
-        "只记得得冠军的人",
-        "很快就忘记他们",
-        "批评他们年老了",
-        "心存感恩和尊敬"
+        "国际赛事会全部停办",
+        "外国选手会代表我国",
+        "各州的土地面积会缩小",
+        "较难找到国际赛的新秀"
       ],
       "marks": 1,
-      "py": "wǒ men yīng gāi zěn yàng duì dài wèi guó zhēng guāng de tǐ tán míng sù",
+      "py": "mǎ lái xī yà yùn dòng huì ràng gè zhōu de gè zú yùn dòng yuán cān jiā yě fā jué yǒu qián néng de xuǎn shǒu rú guǒ tíng bàn zuì kě néng yǒu shén me yǐng xiǎng",
       "optionsPy": [
-        "zhǐ jì de dé guàn jūn de rén",
-        "hěn kuài jiù wàng jì tā men",
-        "pī píng tā men nián lǎo le",
-        "xīn cún gǎn ēn hé zūn jìng"
+        "guó jì sài shì huì quán bù tíng bàn",
+        "wài guó xuǎn shǒu huì dài biǎo wǒ guó",
+        "gè zhōu de tǔ dì miàn jī huì suō xiǎo",
+        "jiào nán zhǎo dào guó jì sài de xīn xiù"
       ],
-      "ms": "Bagaimanakah kita patut melayan tokoh sukan yang mengharumkan nama negara?",
-      "en": "How should we treat sports legends who brought glory to Malaysia?",
+      "ms": "SUKMA disertai atlet pelbagai kaum dari setiap negeri dan mencungkil bakat baharu. Jika dihentikan, apakah kesan yang paling mungkin?",
+      "en": "SUKMA brings together athletes of all races from every state and finds new talent. If it stopped, what would be the most likely effect?",
       "optionsMs": [
-        "Hanya ingat juara",
-        "Cepat melupakan mereka",
-        "Mengkritik mereka kerana sudah tua",
-        "Bersyukur dan menghormati mereka"
+        "Semua acara antarabangsa akan dihentikan",
+        "Atlet asing akan mewakili negara kita",
+        "Keluasan setiap negeri akan mengecil",
+        "Lebih sukar mencari bakat baharu untuk pertandingan antarabangsa"
       ],
       "optionsEn": [
-        "Remember only champions",
-        "Quickly forget them",
-        "Criticise them for being old",
-        "Be grateful and respect them"
+        "All international events would stop",
+        "Foreign athletes would represent our country",
+        "Each state's land area would shrink",
+        "Harder to find new talent for international events"
       ]
     }
   ]

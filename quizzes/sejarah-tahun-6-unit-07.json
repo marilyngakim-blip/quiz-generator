@@ -7,10 +7,10 @@
     {
       "q": "🇲🇾 我国从哪一天开始设立首相职位？",
       "options": [
-        "1957年8月30日",
+        "1963年9月16日",
         "1957年8月31日",
         "1955年8月31日",
-        "1963年9月16日"
+        "1957年8月30日"
       ],
       "marks": 1,
       "py": "wǒ guó cóng nǎ yì tiān kāi shǐ shè lì shǒu xiàng zhí wèi",
@@ -23,78 +23,78 @@
       "ms": "Bilakah jawatan Perdana Menteri mula diwujudkan di negara kita?",
       "en": "When was the post of Prime Minister first created in our country?",
       "optionsMs": [
-        "30 Ogos 1957",
+        "16 September 1963",
         "31 Ogos 1957",
         "31 Ogos 1955",
-        "16 September 1963"
+        "30 Ogos 1957"
       ],
       "optionsEn": [
-        "30 August 1957",
+        "16 September 1963",
         "31 August 1957",
         "31 August 1955",
-        "16 September 1963"
+        "30 August 1957"
       ]
     },
     {
       "q": "👑 首相由谁委任？",
       "options": [
         "国家元首",
+        "首席部长",
         "州务大臣",
-        "内阁部长",
-        "首席部长"
+        "内阁部长"
       ],
       "marks": 1,
       "py": "shǒu xiàng yóu shuí wěi rèn",
       "optionsPy": [
         "guó jiā yuán shǒu",
+        "shǒu xí bù zhǎng",
         "zhōu wù dà chén",
-        "nèi gé bù zhǎng",
-        "shǒu xí bù zhǎng"
+        "nèi gé bù zhǎng"
       ],
       "ms": "Siapakah yang melantik Perdana Menteri?",
       "en": "Who appoints the Prime Minister?",
       "optionsMs": [
         "Yang di-Pertuan Agong",
+        "Ketua Menteri",
         "Menteri Besar",
-        "Menteri Kabinet",
-        "Ketua Menteri"
+        "Menteri Kabinet"
       ],
       "optionsEn": [
         "The Yang di-Pertuan Agong (King)",
+        "Chief Minister",
         "Menteri Besar (state chief)",
-        "Cabinet Minister",
-        "Chief Minister"
+        "Cabinet Minister"
       ]
     },
     {
       "q": "🎖️ 第一任首相东姑阿都拉曼被尊称为什么？",
       "options": [
-        "现代化之父",
         "发展之父",
+        "团结之父",
         "独立之父",
-        "团结之父"
+        "现代化之父"
       ],
       "marks": 1,
       "py": "dì yī rèn shǒu xiàng dōng gū ā dū lā màn bèi zūn chēng wéi shén me",
       "optionsPy": [
-        "xiàn dài huà zhī fù",
         "fā zhǎn zhī fù",
+        "tuán jié zhī fù",
         "dú lì zhī fù",
-        "tuán jié zhī fù"
+        "xiàn dài huà zhī fù"
       ],
       "ms": "Apakah gelaran Tunku Abdul Rahman, Perdana Menteri pertama?",
       "en": "What title was given to Tunku Abdul Rahman, the first Prime Minister?",
       "optionsMs": [
-        "Bapa Pemodenan",
         "Bapa Pembangunan",
+        "Bapa Perpaduan",
         "Bapa Kemerdekaan",
-        "Bapa Perpaduan"
+        "Bapa Pemodenan"
       ],
       "optionsEn": [
-        "Father of Modernisation",
         "Father of Development",
+        "Father of Unity",
         "Father of Independence",
-        "Father of Unity"
+        "Father of Modernisation"
       ]
     },
     {
@@ -224,30 +224,30 @@
     {
       "q": "🏛️ 自1957年至2021年，我国一共有几任首相？",
       "options": [
-        "八任",
         "七任",
+        "八任",
         "十任",
         "九任"
       ],
       "marks": 1,
       "py": "zì nián zhì nián wǒ guó yí gòng yǒu jǐ rèn shǒu xiàng",
       "optionsPy": [
-        "bā rèn",
         "qī rèn",
+        "bā rèn",
         "shí rèn",
         "jiǔ rèn"
       ],
       "ms": "Dari 1957 hingga 2021, berapa orang Perdana Menteri negara kita?",
       "en": "From 1957 to 2021, how many Prime Ministers has our country had?",
       "optionsMs": [
-        "Lapan",
         "Tujuh",
+        "Lapan",
         "Sepuluh",
         "Sembilan"
       ],
       "optionsEn": [
-        "Eight",
         "Seven",
+        "Eight",
         "Ten",
         "Nine"
       ]
@@ -255,220 +255,32 @@
     {
       "q": "🤗 哪一位首相提出“一个马来西亚”的理念？",
       "options": [
-        "丹斯里慕尤丁",
+        "敦胡先翁",
         "拿督斯里纳吉",
         "敦阿都拉巴达威",
-        "敦胡先翁"
+        "丹斯里慕尤丁"
       ],
       "marks": 1,
       "py": "nǎ yí wèi shǒu xiàng tí chū yí gè mǎ lái xī yà de lǐ niàn",
       "optionsPy": [
-        "dān sī lǐ mù yóu dīng",
+        "dūn hú xiān wēng",
         "ná dū sī lǐ nà jí",
         "dūn ā dū lā bā dá wēi",
-        "dūn hú xiān wēng"
+        "dān sī lǐ mù yóu dīng"
       ],
       "ms": "Perdana Menteri manakah yang memperkenalkan gagasan 1Malaysia?",
       "en": "Which Prime Minister introduced the 1Malaysia concept?",
       "optionsMs": [
-        "Tan Sri Mahiaddin Md Yassin",
-        "Dato' Sri Najib Tun Abdul Razak",
-        "Tun Abdullah Ahmad Badawi",
-        "Tun Hussein Onn"
-      ],
-      "optionsEn": [
-        "Tan Sri Mahiaddin Md Yassin",
-        "Dato' Sri Najib Tun Abdul Razak",
-        "Tun Abdullah Ahmad Badawi",
-        "Tun Hussein Onn"
-      ]
-    },
-    {
-      "q": "📊 看图：哪一位首相一次担任首相的时间最长？",
-      "options": [
-        "东姑阿都拉曼",
-        "拿督斯里纳吉",
-        "敦马哈迪医生",
-        "敦阿都拉巴达威"
-      ],
-      "marks": 1,
-      "py": "kàn tú nǎ yí wèi shǒu xiàng yí cì dān rèn shǒu xiàng de shí jiān zuì cháng",
-      "optionsPy": [
-        "dōng gū ā dū lā màn",
-        "ná dū sī lǐ nà jí",
-        "dūn mǎ hā dí yī shēng",
-        "dūn ā dū lā bā dá wēi"
-      ],
-      "ms": "Lihat gambar: Perdana Menteri manakah memegang jawatan paling lama dalam satu penggal?",
-      "en": "Look at the picture: Which Prime Minister served the longest in one stretch?",
-      "optionsMs": [
-        "Tunku Abdul Rahman",
-        "Dato' Sri Najib Tun Abdul Razak",
-        "Tun Dr. Mahathir Mohamad",
-        "Tun Abdullah Ahmad Badawi"
-      ],
-      "optionsEn": [
-        "Tunku Abdul Rahman",
-        "Dato' Sri Najib Tun Abdul Razak",
-        "Tun Dr. Mahathir Mohamad",
-        "Tun Abdullah Ahmad Badawi"
-      ],
-      "image": "img/sejarah-tahun-6-unit-07/Q10.png"
-    },
-    {
-      "q": "💰 哪一位首相推行新经济政策，以消除贫穷和重组社会？",
-      "options": [
-        "敦阿都拉萨",
-        "东姑阿都拉曼",
-        "敦胡先翁",
-        "拿督斯里纳吉"
-      ],
-      "marks": 1,
-      "py": "nǎ yí wèi shǒu xiàng tuī xíng xīn jīng jì zhèng cè yǐ xiāo chú pín qióng hé chóng zǔ shè huì",
-      "optionsPy": [
-        "dūn ā dū lā sà",
-        "dōng gū ā dū lā màn",
-        "dūn hú xiān wēng",
-        "ná dū sī lǐ nà jí"
-      ],
-      "ms": "Perdana Menteri manakah melaksanakan Dasar Ekonomi Baru untuk membasmi kemiskinan dan menyusun semula masyarakat?",
-      "en": "Which Prime Minister introduced the New Economic Policy to end poverty and restructure society?",
-      "optionsMs": [
-        "Tun Abdul Razak",
-        "Tunku Abdul Rahman",
         "Tun Hussein Onn",
-        "Dato' Sri Najib Tun Abdul Razak"
+        "Dato' Sri Najib Tun Abdul Razak",
+        "Tun Abdullah Ahmad Badawi",
+        "Tan Sri Mahiaddin Md Yassin"
       ],
       "optionsEn": [
-        "Tun Abdul Razak",
-        "Tunku Abdul Rahman",
         "Tun Hussein Onn",
-        "Dato' Sri Najib Tun Abdul Razak"
-      ]
-    },
-    {
-      "q": "🏘️ 设立国民信托基金和推行睦邻计划的是哪一位首相？",
-      "options": [
-        "敦阿都拉萨",
-        "敦阿都拉巴达威",
-        "丹斯里慕尤丁",
-        "敦胡先翁"
-      ],
-      "marks": 1,
-      "py": "shè lì guó mín xìn tuō jī jīn hé tuī xíng mù lín jì huà de shì nǎ yí wèi shǒu xiàng",
-      "optionsPy": [
-        "dūn ā dū lā sà",
-        "dūn ā dū lā bā dá wēi",
-        "dān sī lǐ mù yóu dīng",
-        "dūn hú xiān wēng"
-      ],
-      "ms": "Perdana Menteri manakah menubuhkan Amanah Saham Nasional dan melaksanakan Rukun Tetangga?",
-      "en": "Which Prime Minister set up Amanah Saham Nasional and started the Rukun Tetangga programme?",
-      "optionsMs": [
-        "Tun Abdul Razak",
-        "Tun Abdullah Ahmad Badawi",
-        "Tan Sri Mahiaddin Md Yassin",
-        "Tun Hussein Onn"
-      ],
-      "optionsEn": [
-        "Tun Abdul Razak",
-        "Tun Abdullah Ahmad Badawi",
-        "Tan Sri Mahiaddin Md Yassin",
-        "Tun Hussein Onn"
-      ]
-    },
-    {
-      "q": "✈️ 敦马哈迪医生建造布城和吉隆坡国际机场，是为了落实什么？",
-      "options": [
-        "大马一家",
-        "一个马来西亚",
-        "新经济政策",
-        "2020宏愿"
-      ],
-      "marks": 1,
-      "py": "dūn mǎ hā dí yī shēng jiàn zào bù chéng hé jí lóng pō guó jì jī chǎng shì wèi le luò shí shén me",
-      "optionsPy": [
-        "dà mǎ yì jiā",
-        "yí gè mǎ lái xī yà",
-        "xīn jīng jì zhèng cè",
-        "hóng yuàn"
-      ],
-      "ms": "Tun Dr. Mahathir membina Putrajaya dan KLIA untuk mencapai matlamat apa?",
-      "en": "Tun Dr. Mahathir built Putrajaya and KLIA to achieve which goal?",
-      "optionsMs": [
-        "Keluarga Malaysia",
-        "1Malaysia",
-        "Dasar Ekonomi Baru",
-        "Wawasan 2020"
-      ],
-      "optionsEn": [
-        "Keluarga Malaysia (Malaysian Family)",
-        "1Malaysia",
-        "New Economic Policy",
-        "Vision 2020"
-      ]
-    },
-    {
-      "q": "🧩 看图：哪一项不是图中所示的首相职责？",
-      "options": [
-        "推动国家发展",
-        "主持内阁会议",
-        "委任国家元首",
-        "建立外交关系"
-      ],
-      "marks": 1,
-      "py": "kàn tú nǎ yí xiàng bú shì tú zhōng suǒ shì de shǒu xiàng zhí zé",
-      "optionsPy": [
-        "tuī dòng guó jiā fā zhǎn",
-        "zhǔ chí nèi gé huì yì",
-        "wěi rèn guó jiā yuán shǒu",
-        "jiàn lì wài jiāo guān xì"
-      ],
-      "ms": "Lihat gambar: Antara berikut, yang manakah BUKAN tugas Perdana Menteri yang ditunjukkan?",
-      "en": "Look at the picture: Which of these is NOT one of the Prime Minister's duties shown?",
-      "optionsMs": [
-        "Memacu pembangunan negara",
-        "Mempengerusikan mesyuarat Kabinet",
-        "Melantik Yang di-Pertuan Agong",
-        "Menjalin hubungan luar negeri"
-      ],
-      "optionsEn": [
-        "Driving national development",
-        "Chairing Cabinet meetings",
-        "Appointing the King",
-        "Building foreign relations"
-      ],
-      "image": "img/sejarah-tahun-6-unit-07/Q14.png"
-    },
-    {
-      "q": "😷 冠病大流行期间设立经济行动理事会的是哪一位首相？",
-      "options": [
-        "敦阿都拉萨",
-        "丹斯里慕尤丁",
-        "拿督斯里纳吉",
-        "敦阿都拉巴达威"
-      ],
-      "marks": 1,
-      "py": "guān bìng dà liú xíng qī jiān shè lì jīng jì xíng dòng lǐ shì huì de shì nǎ yí wèi shǒu xiàng",
-      "optionsPy": [
-        "dūn ā dū lā sà",
-        "dān sī lǐ mù yóu dīng",
-        "ná dū sī lǐ nà jí",
-        "dūn ā dū lā bā dá wēi"
-      ],
-      "ms": "Perdana Menteri manakah menubuhkan Majlis Tindakan Ekonomi semasa pandemik COVID-19?",
-      "en": "Which Prime Minister set up the Economic Action Council during the COVID-19 pandemic?",
-      "optionsMs": [
-        "Tun Abdul Razak",
-        "Tan Sri Mahiaddin Md Yassin",
         "Dato' Sri Najib Tun Abdul Razak",
-        "Tun Abdullah Ahmad Badawi"
-      ],
-      "optionsEn": [
-        "Tun Abdul Razak",
-        "Tan Sri Mahiaddin Md Yassin",
-        "Dato' Sri Najib Tun Abdul Razak",
-        "Tun Abdullah Ahmad Badawi"
+        "Tun Abdullah Ahmad Badawi",
+        "Tan Sri Mahiaddin Md Yassin"
       ]
     },
     {
@@ -476,92 +288,280 @@
       "options": [
         "在网上取笑领袖",
         "只背领袖的名字",
-        "不理会国家政策",
-        "学习贡献精神"
+        "学习贡献精神",
+        "不理会国家政策"
       ],
       "marks": 1,
       "py": "wǒ men kě yǐ zěn yàng biǎo dá duì guó jiā lǐng xiù de zūn jìng",
       "optionsPy": [
         "zài wǎng shàng qǔ xiào lǐng xiù",
         "zhǐ bèi lǐng xiù de míng zì",
-        "bù lǐ huì guó jiā zhèng cè",
-        "xué xí gòng xiàn jīng shén"
+        "xué xí gòng xiàn jīng shén",
+        "bù lǐ huì guó jiā zhèng cè"
       ],
       "ms": "Bagaimanakah kita boleh menunjukkan rasa hormat kepada pemimpin negara?",
       "en": "How can we show respect for our national leaders?",
       "optionsMs": [
         "Mengejek pemimpin di internet",
         "Hanya menghafal nama pemimpin",
-        "Tidak mempedulikan dasar negara",
-        "Mencontohi semangat berbakti mereka"
+        "Mencontohi semangat berbakti mereka",
+        "Tidak mempedulikan dasar negara"
       ],
       "optionsEn": [
         "Mocking leaders online",
         "Only memorising leaders' names",
-        "Ignoring national policies",
-        "Learning from their spirit of service"
+        "Learning from their spirit of service",
+        "Ignoring national policies"
       ]
     },
     {
-      "q": "👛 《国家廉政大蓝图》要塑造有道德的社会。小明捡到钱包，他应该？",
+      "q": "📊 看图：哪一位首相一次担任首相的时间最长？",
       "options": [
-        "交给老师或警察",
-        "自己偷偷收起来",
-        "丢回地上不理",
-        "拿钱去买零食"
+        "敦马哈迪医生",
+        "敦阿都拉巴达威",
+        "东姑阿都拉曼",
+        "拿督斯里纳吉"
       ],
       "marks": 1,
-      "py": "guó jiā lián zhèng dà lán tú yào sù zào yǒu dào dé de shè huì xiǎo míng jiǎn dào qián bāo tā yīng gāi",
+      "py": "kàn tú nǎ yí wèi shǒu xiàng yí cì dān rèn shǒu xiàng de shí jiān zuì cháng",
       "optionsPy": [
-        "jiāo gěi lǎo shī huò jǐng chá",
-        "zì jǐ tōu tōu shōu qǐ lái",
-        "diū huí dì shàng bù lǐ",
-        "ná qián qù mǎi líng shí"
+        "dūn mǎ hā dí yī shēng",
+        "dūn ā dū lā bā dá wēi",
+        "dōng gū ā dū lā màn",
+        "ná dū sī lǐ nà jí"
       ],
-      "ms": "Pelan Integriti Nasional bertujuan membentuk masyarakat beretika. Xiao Ming terjumpa dompet. Apakah patut dia buat?",
-      "en": "The National Integrity Plan aims to build an ethical society. Xiao Ming finds a wallet. What should he do?",
+      "ms": "Lihat gambar: Perdana Menteri manakah memegang jawatan paling lama dalam satu penggal?",
+      "en": "Look at the picture: Which Prime Minister served the longest in one stretch?",
       "optionsMs": [
-        "Serahkan kepada guru atau polis",
-        "Simpan secara senyap",
-        "Buang semula ke tanah",
-        "Guna wang untuk beli jajan"
+        "Tun Dr. Mahathir Mohamad",
+        "Tun Abdullah Ahmad Badawi",
+        "Tunku Abdul Rahman",
+        "Dato' Sri Najib Tun Abdul Razak"
       ],
       "optionsEn": [
-        "Hand it to a teacher or the police",
-        "Secretly keep it",
-        "Throw it back on the ground",
-        "Use the money to buy snacks"
+        "Tun Dr. Mahathir Mohamad",
+        "Tun Abdullah Ahmad Badawi",
+        "Tunku Abdul Rahman",
+        "Dato' Sri Najib Tun Abdul Razak"
+      ],
+      "image": "img/sejarah-tahun-6-unit-07/Q10.png"
+    },
+    {
+      "q": "💰 哪一位首相推行新经济政策，以消除贫穷和重组社会？",
+      "options": [
+        "敦胡先翁",
+        "东姑阿都拉曼",
+        "拿督斯里纳吉",
+        "敦阿都拉萨"
+      ],
+      "marks": 1,
+      "py": "nǎ yí wèi shǒu xiàng tuī xíng xīn jīng jì zhèng cè yǐ xiāo chú pín qióng hé chóng zǔ shè huì",
+      "optionsPy": [
+        "dūn hú xiān wēng",
+        "dōng gū ā dū lā màn",
+        "ná dū sī lǐ nà jí",
+        "dūn ā dū lā sà"
+      ],
+      "ms": "Perdana Menteri manakah melaksanakan Dasar Ekonomi Baru untuk membasmi kemiskinan dan menyusun semula masyarakat?",
+      "en": "Which Prime Minister introduced the New Economic Policy to end poverty and restructure society?",
+      "optionsMs": [
+        "Tun Hussein Onn",
+        "Tunku Abdul Rahman",
+        "Dato' Sri Najib Tun Abdul Razak",
+        "Tun Abdul Razak"
+      ],
+      "optionsEn": [
+        "Tun Hussein Onn",
+        "Tunku Abdul Rahman",
+        "Dato' Sri Najib Tun Abdul Razak",
+        "Tun Abdul Razak"
       ]
     },
     {
-      "q": "🎓 历任首相的教育背景与服务经验，对国家有什么帮助？",
+      "q": "🏘️ 设立国民信托基金和推行睦邻计划的是哪一位首相？",
       "options": [
-        "让行政更有系统",
-        "让首相更出名",
-        "让学校多放假",
-        "让外国人不敢来"
+        "丹斯里慕尤丁",
+        "敦阿都拉巴达威",
+        "敦阿都拉萨",
+        "敦胡先翁"
       ],
       "marks": 1,
-      "py": "lì rèn shǒu xiàng de jiào yù bèi jǐng yǔ fú wù jīng yàn duì guó jiā yǒu shén me bāng zhù",
+      "py": "shè lì guó mín xìn tuō jī jīn hé tuī xíng mù lín jì huà de shì nǎ yí wèi shǒu xiàng",
       "optionsPy": [
-        "ràng xíng zhèng gèng yǒu xì tǒng",
-        "ràng shǒu xiàng gèng chū míng",
-        "ràng xué xiào duō fàng jià",
-        "ràng wài guó rén bù gǎn lái"
+        "dān sī lǐ mù yóu dīng",
+        "dūn ā dū lā bā dá wēi",
+        "dūn ā dū lā sà",
+        "dūn hú xiān wēng"
       ],
-      "ms": "Apakah faedah latar belakang pendidikan dan pengalaman para Perdana Menteri kepada negara?",
-      "en": "How do the Prime Ministers' education and work experience help the country?",
+      "ms": "Perdana Menteri manakah menubuhkan Amanah Saham Nasional dan melaksanakan Rukun Tetangga?",
+      "en": "Which Prime Minister set up Amanah Saham Nasional and started the Rukun Tetangga programme?",
       "optionsMs": [
-        "Pentadbiran lebih sistematik",
-        "Perdana Menteri lebih terkenal",
-        "Sekolah lebih banyak cuti",
-        "Orang asing takut datang"
+        "Tan Sri Mahiaddin Md Yassin",
+        "Tun Abdullah Ahmad Badawi",
+        "Tun Abdul Razak",
+        "Tun Hussein Onn"
       ],
       "optionsEn": [
-        "Administration becomes more systematic",
-        "The PM becomes more famous",
-        "Schools get more holidays",
-        "Foreigners are afraid to come"
+        "Tan Sri Mahiaddin Md Yassin",
+        "Tun Abdullah Ahmad Badawi",
+        "Tun Abdul Razak",
+        "Tun Hussein Onn"
+      ]
+    },
+    {
+      "q": "✈️ 敦马哈迪医生建造布城和吉隆坡国际机场，是为了落实什么？",
+      "options": [
+        "新经济政策",
+        "一个马来西亚",
+        "2020宏愿",
+        "大马一家"
+      ],
+      "marks": 1,
+      "py": "dūn mǎ hā dí yī shēng jiàn zào bù chéng hé jí lóng pō guó jì jī chǎng shì wèi le luò shí shén me",
+      "optionsPy": [
+        "xīn jīng jì zhèng cè",
+        "yí gè mǎ lái xī yà",
+        "hóng yuàn",
+        "dà mǎ yì jiā"
+      ],
+      "ms": "Tun Dr. Mahathir membina Putrajaya dan KLIA untuk mencapai matlamat apa?",
+      "en": "Tun Dr. Mahathir built Putrajaya and KLIA to achieve which goal?",
+      "optionsMs": [
+        "Dasar Ekonomi Baru",
+        "1Malaysia",
+        "Wawasan 2020",
+        "Keluarga Malaysia"
+      ],
+      "optionsEn": [
+        "New Economic Policy",
+        "1Malaysia",
+        "Vision 2020",
+        "Keluarga Malaysia (Malaysian Family)"
+      ]
+    },
+    {
+      "q": "🧩 看图：哪一项不是图中所示的首相职责？",
+      "options": [
+        "主持内阁会议",
+        "委任国家元首",
+        "推动国家发展",
+        "建立外交关系"
+      ],
+      "marks": 1,
+      "py": "kàn tú nǎ yí xiàng bú shì tú zhōng suǒ shì de shǒu xiàng zhí zé",
+      "optionsPy": [
+        "zhǔ chí nèi gé huì yì",
+        "wěi rèn guó jiā yuán shǒu",
+        "tuī dòng guó jiā fā zhǎn",
+        "jiàn lì wài jiāo guān xì"
+      ],
+      "ms": "Lihat gambar: Antara berikut, yang manakah BUKAN tugas Perdana Menteri yang ditunjukkan?",
+      "en": "Look at the picture: Which of these is NOT one of the Prime Minister's duties shown?",
+      "optionsMs": [
+        "Mempengerusikan mesyuarat Kabinet",
+        "Melantik Yang di-Pertuan Agong",
+        "Memacu pembangunan negara",
+        "Menjalin hubungan luar negeri"
+      ],
+      "optionsEn": [
+        "Chairing Cabinet meetings",
+        "Appointing the King",
+        "Driving national development",
+        "Building foreign relations"
+      ],
+      "image": "img/sejarah-tahun-6-unit-07/Q14.png"
+    },
+    {
+      "q": "😷 冠病大流行期间设立经济行动理事会的是哪一位首相？",
+      "options": [
+        "拿督斯里纳吉",
+        "敦阿都拉萨",
+        "敦阿都拉巴达威",
+        "丹斯里慕尤丁"
+      ],
+      "marks": 1,
+      "py": "guān bìng dà liú xíng qī jiān shè lì jīng jì xíng dòng lǐ shì huì de shì nǎ yí wèi shǒu xiàng",
+      "optionsPy": [
+        "ná dū sī lǐ nà jí",
+        "dūn ā dū lā sà",
+        "dūn ā dū lā bā dá wēi",
+        "dān sī lǐ mù yóu dīng"
+      ],
+      "ms": "Perdana Menteri manakah menubuhkan Majlis Tindakan Ekonomi semasa pandemik COVID-19?",
+      "en": "Which Prime Minister set up the Economic Action Council during the COVID-19 pandemic?",
+      "optionsMs": [
+        "Dato' Sri Najib Tun Abdul Razak",
+        "Tun Abdul Razak",
+        "Tun Abdullah Ahmad Badawi",
+        "Tan Sri Mahiaddin Md Yassin"
+      ],
+      "optionsEn": [
+        "Dato' Sri Najib Tun Abdul Razak",
+        "Tun Abdul Razak",
+        "Tun Abdullah Ahmad Badawi",
+        "Tan Sri Mahiaddin Md Yassin"
+      ]
+    },
+    {
+      "q": "敦阿都拉萨推行联邦土地发展局(Felda)计划和新经济政策。这两项政绩有什么共同的目标？",
+      "options": [
+        "改善人民的经济生活",
+        "增加外国游客的人数",
+        "提高国家的体育成绩",
+        "发展国家的航天事业"
+      ],
+      "marks": 1,
+      "py": "dūn ā dū lā sà tuī xíng lián bāng tǔ dì fā zhǎn jú jì huà hé xīn jīng jì zhèng cè zhè liǎng xiàng zhèng jì yǒu shén me gòng tóng de mù biāo",
+      "optionsPy": [
+        "gǎi shàn rén mín de jīng jì shēng huó",
+        "zēng jiā wài guó yóu kè de rén shù",
+        "tí gāo guó jiā de tǐ yù chéng jì",
+        "fā zhǎn guó jiā de háng tiān shì yè"
+      ],
+      "ms": "Tun Abdul Razak melaksanakan rancangan Felda dan Dasar Ekonomi Baru. Apakah matlamat yang sama bagi kedua-duanya?",
+      "en": "Tun Abdul Razak carried out the Felda scheme and the New Economic Policy. What common aim did they share?",
+      "optionsMs": [
+        "Memperbaik kehidupan ekonomi rakyat",
+        "Menambah bilangan pelancong asing",
+        "Meningkatkan pencapaian sukan negara",
+        "Memajukan bidang angkasa negara"
+      ],
+      "optionsEn": [
+        "Improving the people's economic life",
+        "Increasing the number of foreign tourists",
+        "Improving the country's sports results",
+        "Developing the country's space programme"
+      ]
+    },
+    {
+      "q": "敦胡先翁推行睦邻计划。在今天的住宅区，哪一个活动最能体现这项计划的精神？",
+      "options": [
+        "各族邻居轮流巡逻",
+        "每家人只和同族来往",
+        "居民关上门互不来往",
+        "请外人代替居民打扫"
+      ],
+      "marks": 1,
+      "py": "dūn hú xiān wēng tuī xíng mù lín jì huà zài jīn tiān de zhù zhái qū nǎ yí gè huó dòng zuì néng tǐ xiàn zhè xiàng jì huà de jīng shén",
+      "optionsPy": [
+        "gè zú lín jū lún liú xún luó",
+        "měi jiā rén zhǐ hé tóng zú lái wǎng",
+        "jū mín guān shàng mén hù bù lái wǎng",
+        "qǐng wài rén dài tì jū mín dǎ sǎo"
+      ],
+      "ms": "Tun Hussein Onn melaksanakan Rukun Tetangga. Di kawasan perumahan hari ini, aktiviti manakah paling mencerminkan semangatnya?",
+      "en": "Tun Hussein Onn introduced Rukun Tetangga (neighbourhood watch). In today's housing areas, which activity best shows its spirit?",
+      "optionsMs": [
+        "Jiran pelbagai kaum meronda bergilir-gilir",
+        "Setiap keluarga bergaul dengan kaum sendiri sahaja",
+        "Penduduk menutup pintu dan tidak bergaul",
+        "Mengupah orang luar untuk membersihkan kawasan"
+      ],
+      "optionsEn": [
+        "Neighbours of all races patrol in turns",
+        "Each family mixes only with its own race",
+        "Residents shut their doors and never mix",
+        "Paying outsiders to clean for residents"
       ]
     },
     {
@@ -569,61 +569,61 @@
       "options": [
         "领袖得到多数信任",
         "领袖可以随便决定",
-        "不用听大家意见",
-        "只有朋友能当选"
+        "只有朋友能当选",
+        "不用听大家意见"
       ],
       "marks": 1,
       "py": "shǒu xiàng bì xū huò dé xià yì yuàn duō shù yì yuán de zhī chí xiàng xuǎn bān zhǎng yí yàng zhè yàng zuò yǒu shén me hǎo chù",
       "optionsPy": [
         "lǐng xiù dé dào duō shù xìn rèn",
         "lǐng xiù kě yǐ suí biàn jué dìng",
-        "bú yòng tīng dà jiā yì jiàn",
-        "zhǐ yǒu péng yǒu néng dāng xuǎn"
+        "zhǐ yǒu péng yǒu néng dāng xuǎn",
+        "bú yòng tīng dà jiā yì jiàn"
       ],
       "ms": "Perdana Menteri mesti mendapat sokongan majoriti ahli Dewan Rakyat. Seperti memilih ketua kelas, apakah kebaikannya?",
       "en": "The PM must have the support of most members of the Dewan Rakyat. Like choosing a class monitor, what is the benefit?",
       "optionsMs": [
         "Pemimpin dipercayai majoriti",
         "Pemimpin boleh buat sesuka hati",
-        "Tidak perlu dengar pendapat orang",
-        "Hanya kawan boleh menang"
+        "Hanya kawan boleh menang",
+        "Tidak perlu dengar pendapat orang"
       ],
       "optionsEn": [
         "The leader is trusted by the majority",
         "The leader can do as they please",
-        "No need to listen to others",
-        "Only friends can win"
+        "Only friends can win",
+        "No need to listen to others"
       ]
     },
     {
-      "q": "🇲🇾 支持英明的国家领袖，能塑造怎样的社会？",
+      "q": "敦马哈迪医生设立马来西亚重工业机构(HICOM)，后来我国推出第一款国产车。这两件事有什么关系？",
       "options": [
-        "只顾自己的社会",
-        "不守规则的社会",
-        "有献身精神的社会",
-        "喜欢吵架的社会"
+        "两件事之间没有任何关系",
+        "国产车使重工业机构停办",
+        "工业政策带动汽车制造业",
+        "汽车制造业取代农业领域"
       ],
       "marks": 1,
-      "py": "zhī chí yīng míng de guó jiā lǐng xiù néng sù zào zěn yàng de shè huì",
+      "py": "dūn mǎ hā dí yī shēng shè lì mǎ lái xī yà zhòng gōng yè jī gòu hòu lái wǒ guó tuī chū dì yī kuǎn guó chǎn chē zhè liǎng jiàn shì yǒu shén me guān xì",
       "optionsPy": [
-        "zhǐ gù zì jǐ de shè huì",
-        "bù shǒu guī zé de shè huì",
-        "yǒu xiàn shēn jīng shén de shè huì",
-        "xǐ huan chǎo jià de shè huì"
+        "liǎng jiàn shì zhī jiān méi yǒu rèn hé guān xì",
+        "guó chǎn chē shǐ zhòng gōng yè jī gòu tíng bàn",
+        "gōng yè zhèng cè dài dòng qì chē zhì zào yè",
+        "qì chē zhì zào yè qǔ dài nóng yè lǐng yù"
       ],
-      "ms": "Menyokong pemimpin negara yang bijaksana dapat membentuk masyarakat yang bagaimana?",
-      "en": "Supporting wise national leaders builds what kind of society?",
+      "ms": "Tun Dr. Mahathir menubuhkan HICOM, kemudian negara kita melancarkan kereta nasional pertama. Apakah hubungan antara kedua-dua peristiwa ini?",
+      "en": "Tun Dr. Mahathir set up HICOM, and later the first national car was launched. How are the two events related?",
       "optionsMs": [
-        "Masyarakat yang pentingkan diri",
-        "Masyarakat yang tidak patuh peraturan",
-        "Masyarakat yang berjiwa berbakti",
-        "Masyarakat yang suka bergaduh"
+        "Kedua-duanya tiada kaitan langsung",
+        "Kereta nasional menyebabkan HICOM ditutup",
+        "Dasar perindustrian memacu industri automotif",
+        "Industri automotif menggantikan sektor pertanian"
       ],
       "optionsEn": [
-        "A selfish society",
-        "A society that breaks rules",
-        "A society with a spirit of dedication",
-        "A society that likes to quarrel"
+        "The two events are not related at all",
+        "The national car caused HICOM to close",
+        "The industrial policy drove the car industry",
+        "The car industry replaced agriculture"
       ]
     }
   ]

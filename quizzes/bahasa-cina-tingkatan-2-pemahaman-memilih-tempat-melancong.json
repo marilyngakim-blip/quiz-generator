@@ -7,9 +7,9 @@
     {
       "q": "阅读《看图作文》范文73（第75页），然后回答问题。谁决定带全家人去旅游？",
       "options": [
-        "哥哥",
-        "爸爸",
         "妈妈",
+        "爸爸",
+        "哥哥",
         "爷爷"
       ],
       "marks": 1,
@@ -17,30 +17,30 @@
       "ms": "Baca karangan contoh 73 dalam 《看图作文》 (halaman 75), kemudian jawab soalan. Siapakah yang memutuskan untuk membawa seluruh keluarga melancong?",
       "en": "Read sample essay 73 in 《看图作文》 (page 75), then answer the questions. Who decided to take the whole family on a trip?",
       "optionsPy": [
-        "gē gē",
-        "bà bà",
         "mā mā",
+        "bà bà",
+        "gē gē",
         "yé yé"
       ],
       "optionsMs": [
-        "abang",
-        "ayah",
         "ibu",
+        "ayah",
+        "abang",
         "datuk"
       ],
       "optionsEn": [
-        "elder brother",
-        "father",
         "mother",
+        "father",
+        "elder brother",
         "grandfather"
       ]
     },
     {
       "q": "让“我”感到惊喜的是什么？",
       "options": [
-        "爸爸送给我一份生日礼物",
-        "爸爸让我自由选择旅游景点",
         "老师带全班同学去郊游",
+        "爸爸让我自由选择旅游景点",
+        "爸爸送给我一份生日礼物",
         "妈妈答应带我去看电影"
       ],
       "marks": 1,
@@ -48,61 +48,61 @@
       "ms": "Apakah yang membuat “我” terkejut dan gembira?",
       "en": "What pleasantly surprised “我”?",
       "optionsPy": [
-        "bà bà sòng gěi wǒ yí fèn shēng rì lǐ wù",
-        "bà bà ràng wǒ zì yóu xuǎn zé lǚ yóu jǐng diǎn",
         "lǎo shī dài quán bān tóng xué qù jiāo yóu",
+        "bà bà ràng wǒ zì yóu xuǎn zé lǚ yóu jǐng diǎn",
+        "bà bà sòng gěi wǒ yí fèn shēng rì lǐ wù",
         "mā mā dā yìng dài wǒ qù kàn diàn yǐng"
       ],
       "optionsMs": [
-        "ayah memberi saya hadiah hari jadi",
-        "ayah membenarkan saya memilih sendiri tempat pelancongan",
         "guru membawa seluruh kelas berkelah",
+        "ayah membenarkan saya memilih sendiri tempat pelancongan",
+        "ayah memberi saya hadiah hari jadi",
         "ibu berjanji membawa saya menonton wayang"
       ],
       "optionsEn": [
-        "Father gave me a birthday present",
-        "Father let me choose the travel spot freely",
         "the teacher took the whole class on an outing",
+        "Father let me choose the travel spot freely",
+        "Father gave me a birthday present",
         "Mother promised to take me to a film"
       ]
     },
     {
       "q": "下列哪一项不是范文中提到的景点选项？",
       "options": [
-        "3天2夜海岛游",
-        "主题公园游乐之旅",
         "人文历史之旅",
-        "豪华邮轮之行"
+        "主题公园游乐之旅",
+        "豪华邮轮之行",
+        "3天2夜海岛游"
       ],
       "marks": 1,
       "py": "xià liè nǎ yí xiàng bú shì fàn wén zhōng tí dào de jǐng diǎn xuǎn xiàng",
       "ms": "Antara berikut, yang manakah bukan pilihan tempat yang disebut dalam karangan?",
       "en": "Which of these is not an option mentioned in the essay?",
       "optionsPy": [
-        "tiān yè hǎi dǎo yóu",
-        "zhǔ tí gōng yuán yóu lè zhī lǚ",
         "rén wén lì shǐ zhī lǚ",
-        "háo huá yóu lún zhī xíng"
+        "zhǔ tí gōng yuán yóu lè zhī lǚ",
+        "háo huá yóu lún zhī xíng",
+        "tiān yè hǎi dǎo yóu"
       ],
       "optionsMs": [
-        "percutian pulau 3 hari 2 malam",
-        "lawatan ke taman tema",
         "lawatan budaya dan sejarah",
-        "pelayaran kapal persiaran mewah"
+        "lawatan ke taman tema",
+        "pelayaran kapal persiaran mewah",
+        "percutian pulau 3 hari 2 malam"
       ],
       "optionsEn": [
-        "3-day 2-night island trip",
-        "theme park trip",
         "culture and history tour",
-        "luxury cruise"
+        "theme park trip",
+        "luxury cruise",
+        "3-day 2-night island trip"
       ]
     },
     {
       "q": "“我”是在什么地方长大的孩子？",
       "options": [
-        "海岛",
-        "山区",
         "乡村",
+        "山区",
+        "海岛",
         "城市"
       ],
       "marks": 1,
@@ -110,21 +110,21 @@
       "ms": "Di manakah “我” dibesarkan?",
       "en": "Where did “我” grow up?",
       "optionsPy": [
-        "hǎi dǎo",
-        "shān qū",
         "xiāng cūn",
+        "shān qū",
+        "hǎi dǎo",
         "chéng shì"
       ],
       "optionsMs": [
-        "pulau",
-        "kawasan pergunungan",
         "kampung",
+        "kawasan pergunungan",
+        "pulau",
         "bandar"
       ],
       "optionsEn": [
-        "an island",
-        "a mountain area",
         "a village",
+        "a mountain area",
+        "an island",
         "the city"
       ]
     },
@@ -133,8 +133,8 @@
       "options": [
         "鸟叫声和溪水声",
         "汽车声和人群声",
-        "雷声和下雨声",
-        "海浪声和汽笛声"
+        "海浪声和汽笛声",
+        "雷声和下雨声"
       ],
       "marks": 1,
       "py": "zǒu jìn xiāng yě wǒ néng tīng dào nǎ xiē shēng yīn",
@@ -143,121 +143,183 @@
       "optionsPy": [
         "niǎo jiào shēng hé xī shuǐ shēng",
         "qì chē shēng hé rén qún shēng",
-        "léi shēng hé xià yǔ shēng",
-        "hǎi làng shēng hé qì dí shēng"
+        "hǎi làng shēng hé qì dí shēng",
+        "léi shēng hé xià yǔ shēng"
       ],
       "optionsMs": [
         "kicauan burung dan aliran anak sungai",
         "bunyi kereta dan orang ramai",
-        "bunyi guruh dan hujan",
-        "bunyi ombak dan hon kapal"
+        "bunyi ombak dan hon kapal",
+        "bunyi guruh dan hujan"
       ],
       "optionsEn": [
         "birds singing and streams flowing",
         "cars and crowds",
-        "thunder and rain",
-        "waves and ship horns"
-      ]
-    },
-    {
-      "q": "范文中，城市人给“我”什么印象？",
-      "options": [
-        "热情，常常来往",
-        "悠闲，喜欢旅游",
-        "冷漠，少有联系",
-        "勤劳，乐于助人"
-      ],
-      "marks": 1,
-      "py": "fàn wén zhōng chéng shì rén gěi wǒ shén me yìn xiàng",
-      "ms": "Dalam karangan, apakah tanggapan “我” terhadap orang bandar?",
-      "en": "In the essay, what impression does “我” have of city people?",
-      "optionsPy": [
-        "rè qíng cháng cháng lái wǎng",
-        "yōu xián xǐ huān lǚ yóu",
-        "lěng mò shǎo yǒu lián xì",
-        "qín láo lè yú zhù rén"
-      ],
-      "optionsMs": [
-        "mesra dan sering berkunjung",
-        "santai dan suka melancong",
-        "dingin dan jarang berhubung",
-        "rajin dan suka membantu"
-      ],
-      "optionsEn": [
-        "warm and often visiting",
-        "relaxed and fond of travel",
-        "cold and seldom in touch",
-        "hard-working and helpful"
+        "waves and ship horns",
+        "thunder and rain"
       ]
     },
     {
       "q": "“我思前想后”，句中“思前想后”的意思是",
       "options": [
-        "很快就做出决定",
         "想起以前的事情",
+        "一边走路一边想",
         "反复仔细地考虑",
-        "一边走路一边想"
+        "很快就做出决定"
       ],
       "marks": 1,
       "py": "wǒ sī qián xiǎng hòu jù zhōng sī qián xiǎng hòu de yì si shì",
       "ms": "“我思前想后” — dalam ayat ini, apakah maksud “思前想后”?",
       "en": "“我思前想后” — what does “思前想后” mean here?",
       "optionsPy": [
-        "hěn kuài jiù zuò chū jué dìng",
         "xiǎng qǐ yǐ qián de shì qíng",
+        "yì biān zǒu lù yì biān xiǎng",
         "fǎn fù zǐ xì de kǎo lǜ",
-        "yì biān zǒu lù yì biān xiǎng"
+        "hěn kuài jiù zuò chū jué dìng"
       ],
       "optionsMs": [
-        "cepat membuat keputusan",
         "teringat perkara dahulu",
+        "berfikir sambil berjalan",
         "berfikir berulang kali dengan teliti",
-        "berfikir sambil berjalan"
+        "cepat membuat keputusan"
       ],
       "optionsEn": [
-        "decide very quickly",
         "remember things from the past",
+        "think while walking",
         "think carefully again and again",
-        "think while walking"
+        "decide very quickly"
+      ]
+    },
+    {
+      "q": "“畅游一番”中，“畅游”的意思是",
+      "options": [
+        "快速地游泳",
+        "独自去旅行",
+        "尽情地游玩",
+        "匆忙地参观"
+      ],
+      "marks": 1,
+      "py": "chàng yóu yì fān zhōng chàng yóu de yì si shì",
+      "ms": "Dalam “畅游一番”, apakah maksud “畅游”?",
+      "en": "In “畅游一番”, what does “畅游” mean?",
+      "optionsPy": [
+        "kuài sù de yóu yǒng",
+        "dú zì qù lǚ xíng",
+        "jìn qíng de yóu wán",
+        "cōng máng de cān guān"
+      ],
+      "optionsMs": [
+        "berenang dengan laju",
+        "melancong seorang diri",
+        "bersiar-siar dengan sepuas hati",
+        "melawat dengan tergesa-gesa"
+      ],
+      "optionsEn": [
+        "swim fast",
+        "travel alone",
+        "enjoy a trip to the full",
+        "visit in a hurry"
+      ]
+    },
+    {
+      "q": "第三段中的“此外”，可以换成哪一个词语？",
+      "options": [
+        "因此",
+        "另外",
+        "但是",
+        "例如"
+      ],
+      "marks": 1,
+      "py": "dì sān duàn zhōng de cǐ wài kě yǐ huàn chéng nǎ yí gè cí yǔ",
+      "ms": "“此外” dalam perenggan ketiga boleh digantikan dengan perkataan mana?",
+      "en": "Which word can replace “此外” in the third paragraph?",
+      "optionsPy": [
+        "yīn cǐ",
+        "lìng wài",
+        "dàn shì",
+        "lì rú"
+      ],
+      "optionsMs": [
+        "oleh itu",
+        "selain itu",
+        "tetapi",
+        "contohnya"
+      ],
+      "optionsEn": [
+        "therefore",
+        "in addition",
+        "but",
+        "for example"
+      ]
+    },
+    {
+      "q": "范文中，城市人给“我”什么印象？",
+      "options": [
+        "冷漠，少有联系",
+        "热情，常常来往",
+        "勤劳，乐于助人",
+        "悠闲，喜欢旅游"
+      ],
+      "marks": 1,
+      "py": "fàn wén zhōng chéng shì rén gěi wǒ shén me yìn xiàng",
+      "ms": "Dalam karangan, apakah tanggapan “我” terhadap orang bandar?",
+      "en": "In the essay, what impression does “我” have of city people?",
+      "optionsPy": [
+        "lěng mò shǎo yǒu lián xì",
+        "rè qíng cháng cháng lái wǎng",
+        "qín láo lè yú zhù rén",
+        "yōu xián xǐ huān lǚ yóu"
+      ],
+      "optionsMs": [
+        "dingin dan jarang berhubung",
+        "mesra dan sering berkunjung",
+        "rajin dan suka membantu",
+        "santai dan suka melancong"
+      ],
+      "optionsEn": [
+        "cold and seldom in touch",
+        "warm and often visiting",
+        "hard-working and helpful",
+        "relaxed and fond of travel"
       ]
     },
     {
       "q": "范文中，“钢骨森林”比喻什么？",
       "options": [
-        "堆放钢铁的工厂",
+        "用钢铁建造的公园",
         "高楼林立的城市",
-        "树木茂密的雨林",
-        "用钢铁建造的公园"
+        "堆放钢铁的工厂",
+        "树木茂密的雨林"
       ],
       "marks": 1,
       "py": "fàn wén zhōng gāng gǔ sēn lín bǐ yù shén me",
       "ms": "Dalam karangan, “钢骨森林” ialah kiasan bagi apa?",
       "en": "In the essay, what is “钢骨森林” a metaphor for?",
       "optionsPy": [
-        "duī fàng gāng tiě de gōng chǎng",
+        "yòng gāng tiě jiàn zào de gōng yuán",
         "gāo lóu lín lì de chéng shì",
-        "shù mù mào mì de yǔ lín",
-        "yòng gāng tiě jiàn zào de gōng yuán"
+        "duī fàng gāng tiě de gōng chǎng",
+        "shù mù mào mì de yǔ lín"
       ],
       "optionsMs": [
-        "kilang tempat menyimpan besi keluli",
+        "taman yang dibina daripada besi keluli",
         "bandar yang penuh dengan bangunan tinggi",
-        "hutan hujan yang lebat",
-        "taman yang dibina daripada besi keluli"
+        "kilang tempat menyimpan besi keluli",
+        "hutan hujan yang lebat"
       ],
       "optionsEn": [
-        "a factory storing steel",
+        "a park built of steel",
         "a city full of tall buildings",
-        "a thick rainforest",
-        "a park built of steel"
+        "a factory storing steel",
+        "a thick rainforest"
       ]
     },
     {
       "q": "“心旷神怡”的意思是",
       "options": [
         "心情舒畅，精神愉快",
-        "精神疲倦，想要休息",
         "心中难过，闷闷不乐",
+        "精神疲倦，想要休息",
         "心里紧张，坐立不安"
       ],
       "marks": 1,
@@ -266,91 +328,29 @@
       "en": "What does “心旷神怡” mean?",
       "optionsPy": [
         "xīn qíng shū chàng jīng shén yú kuài",
-        "jīng shén pí juàn xiǎng yào xiū xī",
         "xīn zhōng nán guò mèn mèn bú lè",
+        "jīng shén pí juàn xiǎng yào xiū xī",
         "xīn lǐ jǐn zhāng zuò lì bù ān"
       ],
       "optionsMs": [
         "hati lapang dan gembira",
-        "letih dan ingin berehat",
         "sedih dan murung",
+        "letih dan ingin berehat",
         "gementar dan resah"
       ],
       "optionsEn": [
         "relaxed and happy",
-        "tired and wanting rest",
         "sad and gloomy",
+        "tired and wanting rest",
         "nervous and restless"
-      ]
-    },
-    {
-      "q": "“畅游一番”中，“畅游”的意思是",
-      "options": [
-        "匆忙地参观",
-        "尽情地游玩",
-        "快速地游泳",
-        "独自去旅行"
-      ],
-      "marks": 1,
-      "py": "chàng yóu yì fān zhōng chàng yóu de yì si shì",
-      "ms": "Dalam “畅游一番”, apakah maksud “畅游”?",
-      "en": "In “畅游一番”, what does “畅游” mean?",
-      "optionsPy": [
-        "cōng máng de cān guān",
-        "jìn qíng de yóu wán",
-        "kuài sù de yóu yǒng",
-        "dú zì qù lǚ xíng"
-      ],
-      "optionsMs": [
-        "melawat dengan tergesa-gesa",
-        "bersiar-siar dengan sepuas hati",
-        "berenang dengan laju",
-        "melancong seorang diri"
-      ],
-      "optionsEn": [
-        "visit in a hurry",
-        "enjoy a trip to the full",
-        "swim fast",
-        "travel alone"
-      ]
-    },
-    {
-      "q": "第三段中的“此外”，可以换成哪一个词语？",
-      "options": [
-        "另外",
-        "但是",
-        "因此",
-        "例如"
-      ],
-      "marks": 1,
-      "py": "dì sān duàn zhōng de cǐ wài kě yǐ huàn chéng nǎ yí gè cí yǔ",
-      "ms": "“此外” dalam perenggan ketiga boleh digantikan dengan perkataan mana?",
-      "en": "Which word can replace “此外” in the third paragraph?",
-      "optionsPy": [
-        "lìng wài",
-        "dàn shì",
-        "yīn cǐ",
-        "lì rú"
-      ],
-      "optionsMs": [
-        "selain itu",
-        "tetapi",
-        "oleh itu",
-        "contohnya"
-      ],
-      "optionsEn": [
-        "in addition",
-        "but",
-        "therefore",
-        "for example"
       ]
     },
     {
       "q": "范文的哪一段说明了景点选项？",
       "options": [
-        "第二段",
-        "第三段",
         "第四段",
+        "第三段",
+        "第二段",
         "第一段"
       ],
       "marks": 1,
@@ -358,30 +358,30 @@
       "ms": "Perenggan manakah dalam karangan yang menerangkan pilihan tempat pelancongan?",
       "en": "Which paragraph of the essay explains the travel options?",
       "optionsPy": [
-        "dì èr duàn",
-        "dì sān duàn",
         "dì sì duàn",
+        "dì sān duàn",
+        "dì èr duàn",
         "dì yī duàn"
       ],
       "optionsMs": [
-        "perenggan kedua",
-        "perenggan ketiga",
         "perenggan keempat",
+        "perenggan ketiga",
+        "perenggan kedua",
         "perenggan pertama"
       ],
       "optionsEn": [
-        "paragraph two",
-        "paragraph three",
         "paragraph four",
+        "paragraph three",
+        "paragraph two",
         "paragraph one"
       ]
     },
     {
       "q": "“我”选择乡野寻幽探秘之旅的主要原因是什么？",
       "options": [
+        "想在海岛上玩三天两夜",
         "想乘坐豪华邮轮欣赏海景",
         "想参观古迹认识历史文化",
-        "想在海岛上玩三天两夜",
         "想去和城市截然不同的地方"
       ],
       "marks": 1,
@@ -389,21 +389,21 @@
       "ms": "Apakah sebab utama “我” memilih penerokaan keindahan kawasan desa?",
       "en": "What is the main reason “我” chose the countryside exploration tour?",
       "optionsPy": [
+        "xiǎng zài hǎi dǎo shàng wán sān tiān liǎng yè",
         "xiǎng chéng zuò háo huá yóu lún xīn shǎng hǎi jǐng",
         "xiǎng cān guān gǔ jì rèn shí lì shǐ wén huà",
-        "xiǎng zài hǎi dǎo shàng wán sān tiān liǎng yè",
         "xiǎng qù hé chéng shì jié rán bù tóng de dì fāng"
       ],
       "optionsMs": [
+        "ingin berseronok di pulau selama tiga hari dua malam",
         "ingin menaiki kapal persiaran mewah dan menikmati pemandangan laut",
         "ingin melawat tempat bersejarah dan mengenal sejarah serta budaya",
-        "ingin berseronok di pulau selama tiga hari dua malam",
         "ingin pergi ke tempat yang berbeza sama sekali daripada bandar"
       ],
       "optionsEn": [
+        "to have fun on an island for three days and two nights",
         "to take a luxury cruise and enjoy the sea view",
         "to visit monuments and learn about history and culture",
-        "to have fun on an island for three days and two nights",
         "to go somewhere completely different from the city"
       ]
     },
@@ -412,8 +412,8 @@
       "options": [
         "嗅觉、听觉和视觉",
         "视觉和味觉",
-        "只有听觉",
-        "味觉、触觉和听觉"
+        "味觉、触觉和听觉",
+        "只有听觉"
       ],
       "marks": 1,
       "py": "dì sān duàn zhōng zuò zhě yùn yòng le nǎ xiē gǎn guān lái miáo xiě xiāng yě",
@@ -422,51 +422,51 @@
       "optionsPy": [
         "xiù jué tīng jué hé shì jué",
         "shì jué hé wèi jué",
-        "zhǐ yǒu tīng jué",
-        "wèi jué chù jué hé tīng jué"
+        "wèi jué chù jué hé tīng jué",
+        "zhǐ yǒu tīng jué"
       ],
       "optionsMs": [
         "bau, pendengaran dan penglihatan",
         "penglihatan dan rasa",
-        "pendengaran sahaja",
-        "rasa, sentuhan dan pendengaran"
+        "rasa, sentuhan dan pendengaran",
+        "pendengaran sahaja"
       ],
       "optionsEn": [
         "smell, hearing and sight",
         "sight and taste",
-        "hearing only",
-        "taste, touch and hearing"
+        "taste, touch and hearing",
+        "hearing only"
       ]
     },
     {
       "q": "同学写同样的题目，但选择了“人文历史之旅”。下列哪一个原因最适合？",
       "options": [
+        "可以远离尘嚣，听到百鸟啾鸣",
         "可以在甲板上欣赏大海和城市夜景",
-        "可以在沙滩上游泳和堆沙堡",
         "可以参观古迹，认识我国的历史文化",
-        "可以远离尘嚣，听到百鸟啾鸣"
+        "可以在沙滩上游泳和堆沙堡"
       ],
       "marks": 1,
       "py": "tóng xué xiě tóng yàng de tí mù dàn xuǎn zé le rén wén lì shǐ zhī lǚ xià liè nǎ yí gè yuán yīn zuì shì hé",
       "ms": "Seorang rakan menulis tajuk yang sama tetapi memilih “lawatan budaya dan sejarah”. Sebab manakah yang paling sesuai?",
       "en": "A classmate writes on the same topic but chooses the “culture and history tour”. Which reason suits it best?",
       "optionsPy": [
+        "kě yǐ yuǎn lí chén xiāo tīng dào bǎi niǎo jiū míng",
         "kě yǐ zài jiǎ bǎn shàng xīn shǎng dà hǎi hé chéng shì yè jǐng",
-        "kě yǐ zài shā tān shàng yóu yǒng hé duī shā bǎo",
         "kě yǐ cān guān gǔ jì rèn shí wǒ guó de lì shǐ wén huà",
-        "kě yǐ yuǎn lí chén xiāo tīng dào bǎi niǎo jiū míng"
+        "kě yǐ zài shā tān shàng yóu yǒng hé duī shā bǎo"
       ],
       "optionsMs": [
+        "dapat menjauhi kebisingan dan mendengar kicauan burung",
         "dapat menikmati laut dan pemandangan malam bandar dari dek",
-        "dapat berenang dan membina istana pasir di pantai",
         "dapat melawat tempat bersejarah serta mengenal sejarah dan budaya negara kita",
-        "dapat menjauhi kebisingan dan mendengar kicauan burung"
+        "dapat berenang dan membina istana pasir di pantai"
       ],
       "optionsEn": [
+        "can get away from the noise and hear birds singing",
         "can enjoy the sea and city night views from the deck",
-        "can swim and build sandcastles on the beach",
         "can visit monuments and learn about our country's history and culture",
-        "can get away from the noise and hear birds singing"
+        "can swim and build sandcastles on the beach"
       ]
     }
   ]

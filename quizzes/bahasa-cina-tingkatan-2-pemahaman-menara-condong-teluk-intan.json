@@ -8,9 +8,9 @@
       "q": "阅读下面的范文，然后回答问题。作者一家人是趁着什么假日去参观安顺斜塔的？",
       "options": [
         "五一劳动节",
-        "农历新年",
         "国庆日",
-        "学校假期"
+        "学校假期",
+        "农历新年"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-menara-condong-teluk-intan/S1_Q1.png",
@@ -19,30 +19,30 @@
       "en": "Read the sample essay below, then answer the questions. On which holiday did the writer's family visit the Leaning Tower of Teluk Intan?",
       "optionsPy": [
         "wǔ yī láo dòng jié",
-        "nóng lì xīn nián",
         "guó qìng rì",
-        "xué xiào jià qī"
+        "xué xiào jià qī",
+        "nóng lì xīn nián"
       ],
       "optionsMs": [
         "Hari Pekerja (1 Mei)",
-        "Tahun Baharu Cina",
         "Hari Kebangsaan",
-        "cuti sekolah"
+        "cuti sekolah",
+        "Tahun Baharu Cina"
       ],
       "optionsEn": [
         "Labour Day (1 May)",
-        "Chinese New Year",
         "National Day",
-        "school holidays"
+        "school holidays",
+        "Chinese New Year"
       ]
     },
     {
       "q": "安顺斜塔是由谁建造的？",
       "options": [
-        "陈全忠",
-        "梁全忠",
         "林全忠",
-        "梁忠全"
+        "梁全忠",
+        "梁忠全",
+        "陈全忠"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-menara-condong-teluk-intan/S1_Q1.png",
@@ -50,22 +50,22 @@
       "ms": "Siapakah yang membina Menara Condong Teluk Intan?",
       "en": "Who built the Leaning Tower of Teluk Intan?",
       "optionsPy": [
-        "chén quán zhōng",
-        "liáng quán zhōng",
         "lín quán zhōng",
-        "liáng zhōng quán"
+        "liáng quán zhōng",
+        "liáng zhōng quán",
+        "chén quán zhōng"
       ],
       "optionsMs": [
-        "Chen Quanzhong",
-        "Liang Quanzhong",
         "Lin Quanzhong",
-        "Liang Zhongquan"
+        "Liang Quanzhong",
+        "Liang Zhongquan",
+        "Chen Quanzhong"
       ],
       "optionsEn": [
-        "Chen Quanzhong",
-        "Liang Quanzhong",
         "Lin Quanzhong",
-        "Liang Zhongquan"
+        "Liang Quanzhong",
+        "Liang Zhongquan",
+        "Chen Quanzhong"
       ]
     },
     {
@@ -103,10 +103,10 @@
     {
       "q": "安顺斜塔属于什么建筑风格？",
       "options": [
-        "马来建筑风格",
+        "印度建筑风格",
         "中国建筑风格",
         "西方建筑风格",
-        "印度建筑风格"
+        "马来建筑风格"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-menara-condong-teluk-intan/S1_Q1.png",
@@ -114,30 +114,30 @@
       "ms": "Apakah gaya seni bina Menara Condong Teluk Intan?",
       "en": "What is the architectural style of the Leaning Tower of Teluk Intan?",
       "optionsPy": [
-        "mǎ lái jiàn zhù fēng gé",
+        "yìn dù jiàn zhù fēng gé",
         "zhōng guó jiàn zhù fēng gé",
         "xī fāng jiàn zhù fēng gé",
-        "yìn dù jiàn zhù fēng gé"
+        "mǎ lái jiàn zhù fēng gé"
       ],
       "optionsMs": [
-        "gaya seni bina Melayu",
+        "gaya seni bina India",
         "gaya seni bina Cina",
         "gaya seni bina Barat",
-        "gaya seni bina India"
+        "gaya seni bina Melayu"
       ],
       "optionsEn": [
-        "Malay style",
+        "Indian style",
         "Chinese style",
         "Western style",
-        "Indian style"
+        "Malay style"
       ]
     },
     {
       "q": "斜塔的瓷砖上设计有什么图案？",
       "options": [
-        "动物图案",
-        "南洋图案",
         "几何图案",
+        "南洋图案",
+        "动物图案",
         "花鸟图案"
       ],
       "marks": 1,
@@ -146,30 +146,30 @@
       "ms": "Apakah corak pada jubin menara itu?",
       "en": "What patterns are on the tower's tiles?",
       "optionsPy": [
-        "dòng wù tú àn",
-        "nán yáng tú àn",
         "jǐ hé tú àn",
+        "nán yáng tú àn",
+        "dòng wù tú àn",
         "huā niǎo tú àn"
       ],
       "optionsMs": [
-        "corak haiwan",
-        "corak Nanyang",
         "corak geometri",
+        "corak Nanyang",
+        "corak haiwan",
         "corak bunga dan burung"
       ],
       "optionsEn": [
-        "animal patterns",
-        "Nanyang (Southeast Asian) patterns",
         "geometric patterns",
+        "Nanyang (Southeast Asian) patterns",
+        "animal patterns",
         "flower and bird patterns"
       ]
     },
     {
       "q": "安顺斜塔原本的用途是什么？",
       "options": [
-        "灯塔，为船只指引方向",
-        "储水塔，供应自来水",
         "钟楼，为市民报时",
+        "储水塔，供应自来水",
+        "灯塔，为船只指引方向",
         "瞭望塔，观察敌人动静"
       ],
       "marks": 1,
@@ -178,63 +178,31 @@
       "ms": "Apakah kegunaan asal Menara Condong Teluk Intan?",
       "en": "What was the Leaning Tower of Teluk Intan first used for?",
       "optionsPy": [
-        "dēng tǎ wèi chuán zhī zhǐ yǐn fāng xiàng",
-        "chǔ shuǐ tǎ gōng yìng zì lái shuǐ",
         "zhōng lóu wèi shì mín bào shí",
+        "chǔ shuǐ tǎ gōng yìng zì lái shuǐ",
+        "dēng tǎ wèi chuán zhī zhǐ yǐn fāng xiàng",
         "liào wàng tǎ guān chá dí rén dòng jìng"
       ],
       "optionsMs": [
-        "rumah api untuk memandu kapal",
-        "menara simpanan air untuk membekalkan air paip",
         "menara jam untuk memberitahu waktu kepada penduduk",
+        "menara simpanan air untuk membekalkan air paip",
+        "rumah api untuk memandu kapal",
         "menara tinjau untuk memerhati gerak-geri musuh"
       ],
       "optionsEn": [
-        "a lighthouse to guide ships",
-        "a water tower to supply tap water",
         "a clock tower to tell people the time",
+        "a water tower to supply tap water",
+        "a lighthouse to guide ships",
         "a watchtower to observe the enemy"
-      ]
-    },
-    {
-      "q": "斜塔为什么会倾斜？",
-      "options": [
-        "长年被大风吹，塔身慢慢地歪了",
-        "发生了强烈的地震，地面因此裂开",
-        "河水泛滥，土壤长期浸水而变得松软",
-        "塔身的建筑材料太重，把地面压坏了"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-menara-condong-teluk-intan/S1_Q1.png",
-      "py": "xié tǎ wèi shén me huì qīng xié",
-      "ms": "Mengapakah menara itu condong?",
-      "en": "Why did the tower start to lean?",
-      "optionsPy": [
-        "cháng nián bèi dà fēng chuī tǎ shēn màn màn de wāi le",
-        "fā shēng le qiáng liè de dì zhèn dì miàn yīn cǐ liè kāi",
-        "hé shuǐ fàn làn tǔ rǎng cháng qī jìn shuǐ ér biàn de sōng ruǎn",
-        "tǎ shēn de jiàn zhù cái liào tài zhòng bǎ dì miàn yā huài le"
-      ],
-      "optionsMs": [
-        "lama ditiup angin kencang sehingga menara perlahan-lahan senget",
-        "berlaku gempa bumi yang kuat sehingga tanah merekah",
-        "sungai melimpah dan tanah menjadi lembut kerana lama terendam air",
-        "bahan binaan menara terlalu berat sehingga merosakkan tanah"
-      ],
-      "optionsEn": [
-        "strong winds blew for years and slowly bent the tower",
-        "a strong earthquake cracked the ground",
-        "the river flooded and the soil turned soft after long soaking in water",
-        "the building materials were so heavy that they damaged the ground"
       ]
     },
     {
       "q": "导致土壤变得松软的是哪一条河？",
       "options": [
         "拉让江",
-        "巴生河",
         "彭亨河",
-        "霹雳河"
+        "霹雳河",
+        "巴生河"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-menara-condong-teluk-intan/S1_Q1.png",
@@ -243,62 +211,30 @@
       "en": "Which river caused the soil to become soft?",
       "optionsPy": [
         "lā ràng jiāng",
-        "bā shēng hé",
         "péng hēng hé",
-        "pī lì hé"
+        "pī lì hé",
+        "bā shēng hé"
       ],
       "optionsMs": [
         "Sungai Rajang",
-        "Sungai Klang",
         "Sungai Pahang",
-        "Sungai Perak"
+        "Sungai Perak",
+        "Sungai Klang"
       ],
       "optionsEn": [
         "Rajang River",
-        "Klang River",
         "Pahang River",
-        "Perak River"
-      ]
-    },
-    {
-      "q": "“松软”的反义词是什么？",
-      "options": [
-        "松散",
-        "软弱",
-        "柔软",
-        "坚硬"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-menara-condong-teluk-intan/S1_Q1.png",
-      "py": "sōng ruǎn de fǎn yì cí shì shén me",
-      "ms": "Apakah kata lawan bagi “松软”?",
-      "en": "What is the opposite of “松软”?",
-      "optionsPy": [
-        "sōng sǎn",
-        "ruǎn ruò",
-        "róu ruǎn",
-        "jiān yìng"
-      ],
-      "optionsMs": [
-        "longgar",
-        "lemah",
-        "lembut",
-        "keras"
-      ],
-      "optionsEn": [
-        "loose",
-        "weak",
-        "soft",
-        "hard"
+        "Perak River",
+        "Klang River"
       ]
     },
     {
       "q": "“瞭望塔”是用来做什么的？",
       "options": [
-        "给士兵和家人居住",
         "每天按时为居民报时",
-        "从高处观察远方的动静",
-        "储存居民日常用的食水"
+        "给士兵和家人居住",
+        "储存居民日常用的食水",
+        "从高处观察远方的动静"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-menara-condong-teluk-intan/S1_Q1.png",
@@ -306,22 +242,86 @@
       "ms": "Apakah kegunaan “瞭望塔”?",
       "en": "What is a “瞭望塔” used for?",
       "optionsPy": [
-        "gěi shì bīng hé jiā rén jū zhù",
         "měi tiān àn shí wèi jū mín bào shí",
-        "cóng gāo chù guān chá yuǎn fāng de dòng jìng",
-        "chǔ cún jū mín rì cháng yòng de shí shuǐ"
+        "gěi shì bīng hé jiā rén jū zhù",
+        "chǔ cún jū mín rì cháng yòng de shí shuǐ",
+        "cóng gāo chù guān chá yuǎn fāng de dòng jìng"
       ],
       "optionsMs": [
-        "tempat tinggal askar dan keluarga",
         "memberitahu waktu kepada penduduk setiap hari",
-        "memerhati keadaan di tempat jauh dari tempat tinggi",
-        "menyimpan air minuman harian penduduk"
+        "tempat tinggal askar dan keluarga",
+        "menyimpan air minuman harian penduduk",
+        "memerhati keadaan di tempat jauh dari tempat tinggi"
       ],
       "optionsEn": [
-        "for soldiers and families to live in",
         "to tell residents the time every day",
-        "to watch what happens far away from a high place",
-        "to store residents' daily drinking water"
+        "for soldiers and families to live in",
+        "to store residents' daily drinking water",
+        "to watch what happens far away from a high place"
+      ]
+    },
+    {
+      "q": "斜塔为什么会倾斜？",
+      "options": [
+        "长年被大风吹，塔身慢慢地歪了",
+        "塔身的建筑材料太重，把地面压坏了",
+        "发生了强烈的地震，地面因此裂开",
+        "河水泛滥，土壤长期浸水而变得松软"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-cina-tingkatan-2-pemahaman-menara-condong-teluk-intan/S1_Q1.png",
+      "py": "xié tǎ wèi shén me huì qīng xié",
+      "ms": "Mengapakah menara itu condong?",
+      "en": "Why did the tower start to lean?",
+      "optionsPy": [
+        "cháng nián bèi dà fēng chuī tǎ shēn màn màn de wāi le",
+        "tǎ shēn de jiàn zhù cái liào tài zhòng bǎ dì miàn yā huài le",
+        "fā shēng le qiáng liè de dì zhèn dì miàn yīn cǐ liè kāi",
+        "hé shuǐ fàn làn tǔ rǎng cháng qī jìn shuǐ ér biàn de sōng ruǎn"
+      ],
+      "optionsMs": [
+        "lama ditiup angin kencang sehingga menara perlahan-lahan senget",
+        "bahan binaan menara terlalu berat sehingga merosakkan tanah",
+        "berlaku gempa bumi yang kuat sehingga tanah merekah",
+        "sungai melimpah dan tanah menjadi lembut kerana lama terendam air"
+      ],
+      "optionsEn": [
+        "strong winds blew for years and slowly bent the tower",
+        "the building materials were so heavy that they damaged the ground",
+        "a strong earthquake cracked the ground",
+        "the river flooded and the soil turned soft after long soaking in water"
+      ]
+    },
+    {
+      "q": "“松软”的反义词是什么？",
+      "options": [
+        "柔软",
+        "松散",
+        "坚硬",
+        "软弱"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-cina-tingkatan-2-pemahaman-menara-condong-teluk-intan/S1_Q1.png",
+      "py": "sōng ruǎn de fǎn yì cí shì shén me",
+      "ms": "Apakah kata lawan bagi “松软”?",
+      "en": "What is the opposite of “松软”?",
+      "optionsPy": [
+        "róu ruǎn",
+        "sōng sǎn",
+        "jiān yìng",
+        "ruǎn ruò"
+      ],
+      "optionsMs": [
+        "lembut",
+        "longgar",
+        "keras",
+        "lemah"
+      ],
+      "optionsEn": [
+        "soft",
+        "loose",
+        "hard",
+        "weak"
       ]
     },
     {
@@ -392,9 +392,9 @@
       "q": "根据范文，下列哪些叙述是正确的？ I. 斜塔建于1885年。 II. 斜塔原本是钟楼，为市民报时。 III. 斜塔在日据时期成为军情瞭望塔。 IV. 斜塔因地震而倾斜。",
       "options": [
         "I 和 II",
-        "II 和 IV",
+        "I、III 和 IV",
         "I 和 III",
-        "I、III 和 IV"
+        "II 和 IV"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-menara-condong-teluk-intan/S1_Q1.png",
@@ -409,24 +409,24 @@
       ],
       "optionsMs": [
         "I dan II",
-        "II dan IV",
+        "I, III dan IV",
         "I dan III",
-        "I, III dan IV"
+        "II dan IV"
       ],
       "optionsEn": [
         "I and II",
-        "II and IV",
+        "I, III and IV",
         "I and III",
-        "I, III and IV"
+        "II and IV"
       ]
     },
     {
       "q": "作者说参观斜塔“增进和家人的感情”，这说明了什么？",
       "options": [
-        "参观景点可以买到便宜的纪念品",
+        "参观景点就不用做功课了",
         "一家人一起出游能使关系更亲密",
-        "一家人出游可以认识很多新朋友",
-        "参观景点就不用做功课了"
+        "参观景点可以买到便宜的纪念品",
+        "一家人出游可以认识很多新朋友"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-menara-condong-teluk-intan/S1_Q1.png",
@@ -434,31 +434,31 @@
       "ms": "Penulis berkata bahawa lawatan ke menara itu “增进和家人的感情”. Apakah yang ditunjukkan oleh kata-kata ini?",
       "en": "The writer says that visiting the tower “增进和家人的感情”. What does this show?",
       "optionsPy": [
-        "cān guān jǐng diǎn kě yǐ mǎi dào pián yi de jì niàn pǐn",
+        "cān guān jǐng diǎn jiù bú yòng zuò gōng kè le",
         "yì jiā rén yì qǐ chū yóu néng shǐ guān xì gèng qīn mì",
-        "yì jiā rén chū yóu kě yǐ rèn shí hěn duō xīn péng yǒu",
-        "cān guān jǐng diǎn jiù bú yòng zuò gōng kè le"
+        "cān guān jǐng diǎn kě yǐ mǎi dào pián yi de jì niàn pǐn",
+        "yì jiā rén chū yóu kě yǐ rèn shí hěn duō xīn péng yǒu"
       ],
       "optionsMs": [
-        "melawat tempat menarik membolehkan kita membeli cenderamata murah",
+        "melawat tempat menarik bermakna tidak perlu membuat kerja sekolah",
         "bersiar-siar sekeluarga dapat merapatkan hubungan",
-        "bersiar-siar sekeluarga membolehkan kita mengenal ramai kawan baharu",
-        "melawat tempat menarik bermakna tidak perlu membuat kerja sekolah"
+        "melawat tempat menarik membolehkan kita membeli cenderamata murah",
+        "bersiar-siar sekeluarga membolehkan kita mengenal ramai kawan baharu"
       ],
       "optionsEn": [
-        "visiting places lets you buy cheap souvenirs",
+        "visiting places means no homework",
         "going out as a family brings people closer",
-        "family outings let you make many new friends",
-        "visiting places means no homework"
+        "visiting places lets you buy cheap souvenirs",
+        "family outings let you make many new friends"
       ]
     },
     {
       "q": "从这篇范文中，我们可以学到什么？",
       "options": [
         "应该珍惜和了解我国的历史古迹",
+        "假日应该一直待在家里休息",
         "历史古迹都没有参观的价值",
-        "只有外国的景点才值得参观",
-        "假日应该一直待在家里休息"
+        "只有外国的景点才值得参观"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-menara-condong-teluk-intan/S1_Q1.png",
@@ -467,21 +467,21 @@
       "en": "What can we learn from this essay?",
       "optionsPy": [
         "yīng gāi zhēn xī hé le jiě wǒ guó de lì shǐ gǔ jì",
+        "jià rì yīng gāi yì zhí dài zài jiā lǐ xiū xī",
         "lì shǐ gǔ jì dōu méi yǒu cān guān de jià zhí",
-        "zhǐ yǒu wài guó de jǐng diǎn cái zhí de cān guān",
-        "jià rì yīng gāi yì zhí dài zài jiā lǐ xiū xī"
+        "zhǐ yǒu wài guó de jǐng diǎn cái zhí de cān guān"
       ],
       "optionsMs": [
         "kita patut menghargai dan memahami tempat bersejarah negara kita",
+        "kita patut sentiasa berehat di rumah pada hari cuti",
         "semua tempat bersejarah tidak berbaloi untuk dilawati",
-        "hanya tempat menarik di luar negara berbaloi untuk dilawati",
-        "kita patut sentiasa berehat di rumah pada hari cuti"
+        "hanya tempat menarik di luar negara berbaloi untuk dilawati"
       ],
       "optionsEn": [
         "we should treasure and understand our country's historical sites",
+        "we should always stay home and rest on holidays",
         "historical sites are not worth visiting",
-        "only foreign sights are worth visiting",
-        "we should always stay home and rest on holidays"
+        "only foreign sights are worth visiting"
       ]
     }
   ]

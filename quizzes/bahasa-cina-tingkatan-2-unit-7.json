@@ -39,155 +39,155 @@
       "q": "《猫捕雀》的作者是谁？",
       "options": [
         "薛福成",
-        "季季",
         "周敦颐",
+        "季季",
         "郑燮"
       ],
       "marks": 1,
       "py": "māo bǔ què de zuò zhě shì shuí",
       "optionsPy": [
         "xuē fú chéng",
-        "jì jì",
         "zhōu dūn yí",
+        "jì jì",
         "zhèng xiè"
       ],
       "ms": "Siapakah pengarang 《猫捕雀》?",
       "en": "Who is the author of 'The Cat Catches the Sparrow'?",
       "optionsMs": [
         "Xue Fucheng",
-        "Ji Ji",
         "Zhou Dunyi",
+        "Ji Ji",
         "Zheng Xie"
       ],
       "optionsEn": [
         "Xue Fucheng",
-        "Ji Ji",
         "Zhou Dunyi",
+        "Ji Ji",
         "Zheng Xie"
       ]
     },
     {
       "q": "在《爱莲说》中，“予独爱莲”里的“予”是什么意思？",
       "options": [
-        "他",
-        "给予",
         "你",
+        "给予",
+        "他",
         "我"
       ],
       "marks": 1,
       "py": "zài ài lián shuō zhōng yǔ dú ài lián lǐ de yǔ shì shén me yì si",
       "optionsPy": [
-        "tā",
-        "jǐ yǔ",
         "nǐ",
+        "jǐ yǔ",
+        "tā",
         "wǒ"
       ],
       "ms": "Dalam 《爱莲说》, apakah maksud “予” dalam “予独爱莲”?",
       "en": "In 'On the Love of the Lotus', what does “予” mean in “予独爱莲”?",
       "optionsMs": [
-        "Dia",
-        "Memberi",
         "Kamu",
+        "Memberi",
+        "Dia",
         "Saya"
       ],
       "optionsEn": [
-        "He / she",
-        "To give",
         "You",
+        "To give",
+        "He / she",
         "I / me"
       ]
     },
     {
       "q": "《爱莲说》中的“说”是指什么？",
       "options": [
-        "一种诗歌格律",
-        "一种词牌名",
         "一种书信格式",
+        "一种词牌名",
+        "一种诗歌格律",
         "古代的一种文体"
       ],
       "marks": 1,
       "py": "ài lián shuō zhōng de shuō shì zhǐ shén me",
       "optionsPy": [
-        "yì zhǒng shī gē gé lǜ",
-        "yì zhǒng cí pái míng",
         "yì zhǒng shū xìn gé shì",
+        "yì zhǒng cí pái míng",
+        "yì zhǒng shī gē gé lǜ",
         "gǔ dài de yì zhǒng wén tǐ"
       ],
       "ms": "Dalam tajuk 《爱莲说》, apakah yang dimaksudkan dengan “说”?",
       "en": "In the title 'On the Love of the Lotus' (爱莲说), what is “说”?",
       "optionsMs": [
-        "Sejenis peraturan puisi",
-        "Sejenis nama lagu ci",
         "Sejenis format surat",
+        "Sejenis nama lagu ci",
+        "Sejenis peraturan puisi",
         "Sejenis genre tulisan klasik"
       ],
       "optionsEn": [
-        "A poetic metre",
-        "A ci tune name",
         "A letter format",
+        "A ci tune name",
+        "A poetic metre",
         "A classical prose genre"
       ]
     },
     {
       "q": "《竹石》的作者郑燮，号什么？",
       "options": [
-        "濂溪",
-        "板桥",
         "庸庵",
+        "板桥",
+        "濂溪",
         "五柳"
       ],
       "marks": 1,
       "py": "zhú shí de zuò zhě zhèng xiè hào shén me",
       "optionsPy": [
-        "lián xī",
-        "bǎn qiáo",
         "yōng ān",
+        "bǎn qiáo",
+        "lián xī",
         "wǔ liǔ"
       ],
       "ms": "Apakah nama gelaran (号) Zheng Xie, pengarang 《竹石》?",
       "en": "What was the literary name (号) of Zheng Xie, author of 'Bamboo and Rock'?",
       "optionsMs": [
-        "Lianxi",
-        "Banqiao",
         "Yong'an",
+        "Banqiao",
+        "Lianxi",
         "Wuliu"
       ],
       "optionsEn": [
-        "Lianxi",
-        "Banqiao",
         "Yong'an",
+        "Banqiao",
+        "Lianxi",
         "Wuliu"
       ]
     },
     {
       "q": "根据《汉字的特质》，汉字属于哪一类文字？",
       "options": [
+        "拼音文字",
         "字母文字",
-        "符号文字",
         "表意文字",
-        "拼音文字"
+        "符号文字"
       ],
       "marks": 1,
       "py": "gēn jù hàn zì de tè zhì hàn zì shǔ yú nǎ yí lèi wén zì",
       "optionsPy": [
+        "pīn yīn wén zì",
         "zì mǔ wén zì",
-        "fú hào wén zì",
         "biǎo yì wén zì",
-        "pīn yīn wén zì"
+        "fú hào wén zì"
       ],
       "ms": "Menurut 《汉字的特质》, aksara Cina tergolong dalam jenis tulisan apa?",
       "en": "According to 'Features of Chinese Characters', which type of writing system are Chinese characters?",
       "optionsMs": [
+        "Tulisan fonetik",
         "Tulisan abjad",
-        "Tulisan simbol",
         "Tulisan ideografik (melambangkan makna)",
-        "Tulisan fonetik"
+        "Tulisan simbol"
       ],
       "optionsEn": [
+        "A phonetic script",
         "An alphabetic script",
-        "A symbol script",
         "An ideographic (meaning-based) script",
-        "A phonetic script"
+        "A symbol script"
       ]
     },
     {
@@ -222,34 +222,65 @@
       ]
     },
     {
+      "q": "《木瓜树》中“我”和妹妹“数到脖子发酸，也还是数不完”说明了什么？",
+      "options": [
+        "木瓜都还没长出来",
+        "木瓜结得非常多",
+        "姐妹俩不会数数",
+        "木瓜树长得很慢"
+      ],
+      "marks": 1,
+      "py": "mù guā shù zhōng wǒ hé mèi mei shǔ dào bó zi fā suān yě hái shì shǔ bù wán shuō míng le shén me",
+      "optionsPy": [
+        "mù guā dōu hái méi zhǎng chū lái",
+        "mù guā jié de fēi cháng duō",
+        "jiě mèi liǎ bú huì shǔ shù",
+        "mù guā shù zhǎng de hěn màn"
+      ],
+      "ms": "Dalam 《木瓜树》, apakah yang ditunjukkan apabila “saya” dan adik “mengira sampai leher lenguh pun masih tidak habis”?",
+      "en": "In 'The Papaya Tree', what does “we counted until our necks ached and still couldn't finish” show?",
+      "optionsMs": [
+        "Buah betik belum tumbuh lagi",
+        "Buah betik sangat banyak",
+        "Dua beradik itu tidak pandai mengira",
+        "Pokok betik tumbuh dengan perlahan"
+      ],
+      "optionsEn": [
+        "No papayas had grown yet",
+        "There was a huge amount of fruit",
+        "The sisters could not count",
+        "The trees grew very slowly"
+      ]
+    },
+    {
       "q": "在《猫捕雀》的结尾，作者把人与猫相比，得出什么看法？",
       "options": [
         "猫比所有人都更残忍",
-        "仗势欺民的人比猫更残忍",
+        "猫捕雀是天经地义的事",
         "雏雀不该在林间学飞",
-        "猫捕雀是天经地义的事"
+        "仗势欺民的人比猫更残忍"
       ],
       "marks": 1,
       "py": "zài māo bǔ què de jié wěi zuò zhě bǎ rén yǔ māo xiāng bǐ dé chū shén me kàn fǎ",
       "optionsPy": [
         "māo bǐ suǒ yǒu rén dōu gèng cán rěn",
-        "zhàng shì qī mín de rén bǐ māo gèng cán rěn",
+        "māo bǔ què shì tiān jīng dì yì de shì",
         "chú què bù gāi zài lín jiān xué fēi",
-        "māo bǔ què shì tiān jīng dì yì de shì"
+        "zhàng shì qī mín de rén bǐ māo gèng cán rěn"
       ],
       "ms": "Di akhir 《猫捕雀》, pengarang membandingkan manusia dengan kucing. Apakah pandangannya?",
       "en": "At the end of 'The Cat Catches the Sparrow', the author compares people with the cat. What is his view?",
       "optionsMs": [
         "Kucing lebih kejam daripada semua manusia",
-        "Orang yang menindas rakyat dengan kuasa lebih kejam daripada kucing",
+        "Kucing menangkap burung adalah perkara biasa yang wajar",
         "Anak burung tidak patut belajar terbang di hutan",
-        "Kucing menangkap burung adalah perkara biasa yang wajar"
+        "Orang yang menindas rakyat dengan kuasa lebih kejam daripada kucing"
       ],
       "optionsEn": [
         "The cat is crueller than all people",
-        "People who abuse power to oppress others are crueller than the cat",
+        "Cats catching sparrows is perfectly natural",
         "Young birds should not learn to fly in the woods",
-        "Cats catching sparrows is perfectly natural"
+        "People who abuse power to oppress others are crueller than the cat"
       ]
     },
     {
@@ -257,30 +288,30 @@
       "options": [
         "批评陶渊明不懂赏花",
         "介绍各种花的生长环境",
-        "说明菊花和牡丹最美丽",
-        "衬托自己独爱莲花"
+        "衬托自己独爱莲花",
+        "说明菊花和牡丹最美丽"
       ],
       "marks": 1,
       "py": "ài lián shuō zhōng zuò zhě wèi shén me xiān xiě táo yuān míng ài jú hé shì rén ài mǔ dān",
       "optionsPy": [
         "pī píng táo yuān míng bù dǒng shǎng huā",
         "jiè shào gè zhǒng huā de shēng zhǎng huán jìng",
-        "shuō míng jú huā hé mǔ dān zuì měi lì",
-        "chèn tuō zì jǐ dú ài lián huā"
+        "chèn tuō zì jǐ dú ài lián huā",
+        "shuō míng jú huā hé mǔ dān zuì měi lì"
       ],
       "ms": "Dalam 《爱莲说》, mengapakah pengarang terlebih dahulu menyebut Tao Yuanming suka kekwa dan orang ramai suka peoni?",
       "en": "In 'On the Love of the Lotus', why does the author first mention Tao Yuanming loving chrysanthemums and people loving peonies?",
       "optionsMs": [
         "Untuk mengkritik Tao Yuanming tidak tahu menghargai bunga",
         "Untuk memperkenalkan habitat pelbagai bunga",
-        "Untuk menyatakan kekwa dan peoni paling cantik",
-        "Untuk menonjolkan bahawa dia seorang sahaja menyukai teratai"
+        "Untuk menonjolkan bahawa dia seorang sahaja menyukai teratai",
+        "Untuk menyatakan kekwa dan peoni paling cantik"
       ],
       "optionsEn": [
         "To criticise Tao Yuanming for not appreciating flowers",
         "To describe where various flowers grow",
-        "To show chrysanthemums and peonies are the most beautiful",
-        "To set off his own special love of the lotus"
+        "To set off his own special love of the lotus",
+        "To show chrysanthemums and peonies are the most beautiful"
       ]
     },
     {
@@ -288,185 +319,154 @@
       "options": [
         "不逢迎谄媚，不妖艳",
         "不攀附他人，不结党",
-        "内心通达，为人正直",
-        "声名远扬，人人皆知"
+        "声名远扬，人人皆知",
+        "内心通达，为人正直"
       ],
       "marks": 1,
       "py": "ài lián shuō zhōng zhōng tōng wài zhí bǐ yù jūn zǐ zěn yàng de pǐn gé",
       "optionsPy": [
         "bù féng yíng chǎn mèi bù yāo yàn",
         "bù pān fù tā rén bù jié dǎng",
-        "nèi xīn tōng dá wéi rén zhèng zhí",
-        "shēng míng yuǎn yáng rén rén jiē zhī"
+        "shēng míng yuǎn yáng rén rén jiē zhī",
+        "nèi xīn tōng dá wéi rén zhèng zhí"
       ],
       "ms": "Dalam 《爱莲说》, “中通外直” (berongga di dalam, lurus di luar) melambangkan sifat budiman yang bagaimana?",
       "en": "In 'On the Love of the Lotus', what quality of a gentleman does “hollow inside, straight outside” stand for?",
       "optionsMs": [
         "Tidak mengampu dan tidak menggoda",
         "Tidak bergantung pada orang lain dan tidak berpuak",
-        "Berfikiran terbuka dan jujur/lurus",
-        "Nama baiknya tersebar dan dikenali semua orang"
+        "Nama baiknya tersebar dan dikenali semua orang",
+        "Berfikiran terbuka dan jujur/lurus"
       ],
       "optionsEn": [
         "He neither flatters nor flirts",
         "He clings to no one and forms no cliques",
-        "Open-minded and upright",
-        "His fame spreads and everyone knows him"
-      ]
-    },
-    {
-      "q": "《木瓜树》中“我”和妹妹“数到脖子发酸，也还是数不完”说明了什么？",
-      "options": [
-        "木瓜树长得很慢",
-        "木瓜都还没长出来",
-        "姐妹俩不会数数",
-        "木瓜结得非常多"
-      ],
-      "marks": 1,
-      "py": "mù guā shù zhōng wǒ hé mèi mei shǔ dào bó zi fā suān yě hái shì shǔ bù wán shuō míng le shén me",
-      "optionsPy": [
-        "mù guā shù zhǎng de hěn màn",
-        "mù guā dōu hái méi zhǎng chū lái",
-        "jiě mèi liǎ bú huì shǔ shù",
-        "mù guā jié de fēi cháng duō"
-      ],
-      "ms": "Dalam 《木瓜树》, apakah yang ditunjukkan apabila “saya” dan adik “mengira sampai leher lenguh pun masih tidak habis”?",
-      "en": "In 'The Papaya Tree', what does “we counted until our necks ached and still couldn't finish” show?",
-      "optionsMs": [
-        "Pokok betik tumbuh dengan perlahan",
-        "Buah betik belum tumbuh lagi",
-        "Dua beradik itu tidak pandai mengira",
-        "Buah betik sangat banyak"
-      ],
-      "optionsEn": [
-        "The trees grew very slowly",
-        "No papayas had grown yet",
-        "The sisters could not count",
-        "There was a huge amount of fruit"
+        "His fame spreads and everyone knows him",
+        "Open-minded and upright"
       ]
     },
     {
       "q": "《竹石》中“任尔东西南北风”的“风”象征什么？",
       "options": [
         "种种磨难和打击",
+        "朋友的热心帮助",
         "美好温暖的春天",
-        "对远方家乡的思念",
-        "朋友的热心帮助"
+        "对远方家乡的思念"
       ],
       "marks": 1,
       "py": "zhú shí zhōng rèn ěr dōng xī nán běi fēng de fēng xiàng zhēng shén me",
       "optionsPy": [
         "zhǒng zhǒng mó nàn hé dǎ jī",
+        "péng yǒu de rè xīn bāng zhù",
         "měi hǎo wēn nuǎn de chūn tiān",
-        "duì yuǎn fāng jiā xiāng de sī niàn",
-        "péng yǒu de rè xīn bāng zhù"
+        "duì yuǎn fāng jiā xiāng de sī niàn"
       ],
       "ms": "Dalam 《竹石》, apakah yang dilambangkan oleh “angin” dalam “任尔东西南北风”?",
       "en": "In 'Bamboo and Rock', what does “wind” symbolise in “let the winds blow from east, west, south and north”?",
       "optionsMs": [
         "Pelbagai kesusahan dan tekanan",
+        "Bantuan ikhlas daripada kawan",
         "Musim bunga yang indah dan hangat",
-        "Rindu akan kampung halaman yang jauh",
-        "Bantuan ikhlas daripada kawan"
+        "Rindu akan kampung halaman yang jauh"
       ],
       "optionsEn": [
         "All kinds of hardships and blows",
+        "Sincere help from friends",
         "A beautiful warm spring",
-        "Longing for a faraway hometown",
-        "Sincere help from friends"
+        "Longing for a faraway hometown"
       ]
     },
     {
       "q": "《爱莲说》借莲花主要表达了作者怎样的思想感情？",
       "options": [
         "不慕名利的高尚情操",
+        "对牡丹富贵的羡慕",
         "想学陶渊明去隐居",
-        "对种植莲花的兴趣",
-        "对牡丹富贵的羡慕"
+        "对种植莲花的兴趣"
       ],
       "marks": 1,
       "py": "ài lián shuō jiè lián huā zhǔ yào biǎo dá le zuò zhě zěn yàng de sī xiǎng gǎn qíng",
       "optionsPy": [
         "bú mù míng lì de gāo shàng qíng cāo",
+        "duì mǔ dān fù guì de xiàn mù",
         "xiǎng xué táo yuān míng qù yǐn jū",
-        "duì zhòng zhí lián huā de xìng qù",
-        "duì mǔ dān fù guì de xiàn mù"
+        "duì zhòng zhí lián huā de xìng qù"
       ],
       "ms": "Melalui bunga teratai, apakah perasaan dan pemikiran utama pengarang dalam 《爱莲说》?",
       "en": "Through the lotus, what main thoughts and feelings does the author express in 'On the Love of the Lotus'?",
       "optionsMs": [
         "Pendirian mulia yang tidak mengejar nama dan harta",
+        "Rasa iri terhadap kekayaan peoni",
         "Ingin mengasingkan diri seperti Tao Yuanming",
-        "Minat menanam bunga teratai",
-        "Rasa iri terhadap kekayaan peoni"
+        "Minat menanam bunga teratai"
       ],
       "optionsEn": [
         "A noble character that does not crave fame or wealth",
+        "Envy of the peony's riches",
         "A wish to live as a hermit like Tao Yuanming",
-        "An interest in growing lotuses",
-        "Envy of the peony's riches"
+        "An interest in growing lotuses"
       ]
     },
     {
       "q": "小明参加比赛失败了，非常沮丧。本单元哪一句诗最适合用来鼓励他？",
       "options": [
         "千磨万击还坚劲",
-        "猫奋攫之，不胜",
         "可远观而不可亵玩焉",
-        "牡丹之爱，宜乎众矣"
+        "牡丹之爱，宜乎众矣",
+        "猫奋攫之，不胜"
       ],
       "marks": 1,
       "py": "xiǎo míng cān jiā bǐ sài shī bài le fēi cháng jǔ sàng běn dān yuán nǎ yí jù shī zuì shì hé yòng lái gǔ lì tā",
       "optionsPy": [
         "qiān mó wàn jī hái jiān jìn",
-        "māo fèn jué zhī bú shèng",
         "kě yuǎn guān ér bù kě xiè wán yān",
-        "mǔ dān zhī ài yí hū zhòng yǐ"
+        "mǔ dān zhī ài yí hū zhòng yǐ",
+        "māo fèn jué zhī bú shèng"
       ],
       "ms": "Xiao Ming kalah dalam satu pertandingan dan sangat kecewa. Baris manakah dalam unit ini paling sesuai untuk memberinya semangat?",
       "en": "Xiao Ming lost a competition and is very discouraged. Which line in this unit best encourages him?",
       "optionsMs": [
         "Ditempa seribu kali, dipukul sepuluh ribu kali, masih tetap teguh",
-        "Kucing cuba menyambar tetapi gagal",
         "Boleh dikagumi dari jauh tetapi tidak boleh dipermainkan",
-        "Ramai orang tentu menyukai peoni"
+        "Ramai orang tentu menyukai peoni",
+        "Kucing cuba menyambar tetapi gagal"
       ],
       "optionsEn": [
         "Ground and struck countless times, it stays firm",
-        "The cat lunged at them but failed",
         "It may be admired from afar but not toyed with",
-        "Of course many love the peony"
+        "Of course many love the peony",
+        "The cat lunged at them but failed"
       ]
     },
     {
       "q": "《猫捕雀》中，作者借猫捕雀主要想讽刺哪一类人？",
       "options": [
         "仗势残害百姓的权贵",
-        "不会保护雏鸟的雀母",
         "贪玩不读书的孩子",
-        "不爱护动物的猎人"
+        "不爱护动物的猎人",
+        "不会保护雏鸟的雀母"
       ],
       "marks": 1,
       "py": "māo bǔ què zhōng zuò zhě jiè māo bǔ què zhǔ yào xiǎng fěng cì nǎ yí lèi rén",
       "optionsPy": [
         "zhàng shì cán hài bǎi xìng de quán guì",
-        "bú huì bǎo hù chú niǎo de què mǔ",
         "tān wán bù dú shū de hái zi",
-        "bú ài hù dòng wù de liè rén"
+        "bú ài hù dòng wù de liè rén",
+        "bú huì bǎo hù chú niǎo de què mǔ"
       ],
       "ms": "Dalam 《猫捕雀》, golongan manakah yang terutamanya ingin disindir oleh pengarang melalui kisah kucing menangkap burung?",
       "en": "In 'The Cat Catches the Sparrow', which kind of people does the author mainly satirise through the story?",
       "optionsMs": [
         "Orang berkuasa yang menindas rakyat",
-        "Ibu burung yang gagal melindungi anaknya",
         "Kanak-kanak yang suka bermain dan malas belajar",
-        "Pemburu yang tidak menyayangi haiwan"
+        "Pemburu yang tidak menyayangi haiwan",
+        "Ibu burung yang gagal melindungi anaknya"
       ],
       "optionsEn": [
         "Powerful officials who abuse their power to harm people",
-        "The mother bird who failed to protect her young",
         "Playful children who do not study",
-        "Hunters who do not care for animals"
+        "Hunters who do not care for animals",
+        "The mother bird who failed to protect her young"
       ]
     }
   ]

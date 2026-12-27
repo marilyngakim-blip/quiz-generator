@@ -8,91 +8,91 @@
       "q": "《青玉案·元夕》中的“元夕”指的是哪一个节日的夜晚？",
       "options": [
         "元宵节",
+        "除夕",
         "七夕",
-        "中秋节",
-        "除夕"
+        "中秋节"
       ],
       "marks": 1,
       "py": "qīng yù àn yuán xī zhōng de yuán xī zhǐ de shì nǎ yí gè jié rì de yè wǎn",
       "optionsPy": [
         "yuán xiāo jié",
+        "chú xī",
         "qī xī",
-        "zhōng qiū jié",
-        "chú xī"
+        "zhōng qiū jié"
       ],
       "ms": "Dalam 《青玉案·元夕》, “元夕” merujuk kepada malam perayaan apa?",
       "en": "In 'Qing Yu An: Lantern Festival Night', which festival night does “元夕” refer to?",
       "optionsMs": [
         "Chap Goh Mei (Pesta Tanglung, 15 haribulan 1 kalendar lunar)",
+        "Malam Tahun Baharu Cina",
         "Qixi (7 haribulan 7)",
-        "Pesta Pertengahan Musim Luruh",
-        "Malam Tahun Baharu Cina"
+        "Pesta Pertengahan Musim Luruh"
       ],
       "optionsEn": [
         "The Lantern Festival (15th day of the 1st lunar month)",
+        "Chinese New Year's Eve",
         "Qixi (7th day of the 7th month)",
-        "Mid-Autumn Festival",
-        "Chinese New Year's Eve"
+        "Mid-Autumn Festival"
       ]
     },
     {
       "q": "在《青玉案·元夕》中，“灯火阑珊处”的“阑珊”是什么意思？",
       "options": [
-        "热闹；喧哗",
+        "明亮；辉煌",
         "将尽；衰减",
         "美丽；动人",
-        "明亮；辉煌"
+        "热闹；喧哗"
       ],
       "marks": 1,
       "py": "zài qīng yù àn yuán xī zhōng dēng huǒ lán shān chù de lán shān shì shén me yì si",
       "optionsPy": [
-        "rè nào xuān huá",
+        "míng liàng huī huáng",
         "jiāng jǐn shuāi jiǎn",
         "měi lì dòng rén",
-        "míng liàng huī huáng"
+        "rè nào xuān huá"
       ],
       "ms": "Dalam 《青玉案·元夕》, apakah maksud “阑珊” dalam “灯火阑珊处”?",
       "en": "In 'Qing Yu An: Lantern Festival Night', what does “阑珊” mean in “灯火阑珊处”?",
       "optionsMs": [
-        "Meriah; bising",
+        "Terang; gemilang",
         "Hampir habis; semakin malap",
         "Cantik; menawan",
-        "Terang; gemilang"
+        "Meriah; bising"
       ],
       "optionsEn": [
-        "Lively; noisy",
+        "Bright; brilliant",
         "Fading; dwindling",
         "Beautiful; charming",
-        "Bright; brilliant"
+        "Lively; noisy"
       ]
     },
     {
       "q": "根据课文知识，一首词的一段称为什么？",
       "options": [
-        "一回",
         "一章",
+        "一回",
         "一联",
         "一阕"
       ],
       "marks": 1,
       "py": "gēn jù kè wén zhī shí yì shǒu cí de yí duàn chēng wéi shén me",
       "optionsPy": [
-        "yì huí",
         "yì zhāng",
+        "yì huí",
         "yì lián",
         "yí què"
       ],
       "ms": "Menurut pengetahuan teks, apakah nama bagi satu bahagian dalam sebuah ci?",
       "en": "According to the text notes, what is one section of a ci poem called?",
       "optionsMs": [
-        "Satu episod",
         "Satu bab",
+        "Satu episod",
         "Satu lian (pasangan baris)",
         "Satu que (rangkap ci)"
       ],
       "optionsEn": [
-        "One episode",
         "One chapter",
+        "One episode",
         "One couplet",
         "One que (stanza of a ci)"
       ]
@@ -100,63 +100,63 @@
     {
       "q": "在《三十年的重量》中，穆尼先生是作者中学时的什么老师？",
       "options": [
+        "数学老师",
         "美术老师",
-        "英语老师",
         "语文老师",
-        "数学老师"
+        "英语老师"
       ],
       "marks": 1,
       "py": "zài sān shí nián de zhòng liàng zhōng mù ní xiān shēng shì zuò zhě zhōng xué shí de shén me lǎo shī",
       "optionsPy": [
+        "shù xué lǎo shī",
         "měi shù lǎo shī",
-        "yīng yǔ lǎo shī",
         "yǔ wén lǎo shī",
-        "shù xué lǎo shī"
+        "yīng yǔ lǎo shī"
       ],
       "ms": "Dalam 《三十年的重量》, Encik Mu Ni ialah guru apa kepada pengarang semasa sekolah menengah?",
       "en": "In 'The Weight of Thirty Years', what did Mr Mu Ni teach the author in secondary school?",
       "optionsMs": [
+        "Guru Matematik",
         "Guru Seni",
-        "Guru Bahasa Inggeris",
         "Guru Bahasa Cina",
-        "Guru Matematik"
+        "Guru Bahasa Inggeris"
       ],
       "optionsEn": [
+        "Maths teacher",
         "Art teacher",
-        "English teacher",
         "Chinese language teacher",
-        "Maths teacher"
+        "English teacher"
       ]
     },
     {
       "q": "《只要我们有根》的作者是谁？",
       "options": [
         "蓉子",
-        "余秋雨",
         "尤今",
-        "吴岸"
+        "吴岸",
+        "余秋雨"
       ],
       "marks": 1,
       "py": "zhǐ yào wǒ men yǒu gēn de zuò zhě shì shuí",
       "optionsPy": [
         "róng zi",
-        "yú qiū yǔ",
         "yóu jīn",
-        "wú àn"
+        "wú àn",
+        "yú qiū yǔ"
       ],
       "ms": "Siapakah pengarang 《只要我们有根》?",
       "en": "Who wrote 'As Long As We Have Roots'?",
       "optionsMs": [
         "Rongzi",
-        "Yu Qiuyu",
         "You Jin",
-        "Wu An"
+        "Wu An",
+        "Yu Qiuyu"
       ],
       "optionsEn": [
         "Rongzi",
-        "Yu Qiuyu",
         "You Jin",
-        "Wu An"
+        "Wu An",
+        "Yu Qiuyu"
       ]
     },
     {
@@ -193,249 +193,249 @@
     {
       "q": "“东风夜放花千树。更吹落，星如雨。”主要运用了什么修辞手法？",
       "options": [
-        "设问和反问",
         "拟人和排比",
+        "设问和反问",
         "对偶和对比",
         "比喻和夸张"
       ],
       "marks": 1,
       "py": "dōng fēng yè fàng huā qiān shù gèng chuī luò xīng rú yǔ zhǔ yào yùn yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
-        "shè wèn hé fǎn wèn",
         "nǐ rén hé pái bǐ",
+        "shè wèn hé fǎn wèn",
         "duì ǒu hé duì bǐ",
         "bǐ yù hé kuā zhāng"
       ],
       "ms": "Gaya bahasa apakah yang terutamanya digunakan dalam “东风夜放花千树。更吹落，星如雨。”?",
       "en": "Which rhetorical devices are mainly used in “The east wind at night makes a thousand trees bloom, and blows down stars like rain”?",
       "optionsMs": [
-        "Soalan dijawab sendiri dan soalan retorik",
         "Personifikasi dan paralelisme",
+        "Soalan dijawab sendiri dan soalan retorik",
         "Pasangan seimbang dan kontras",
         "Simile/metafora dan hiperbola"
       ],
       "optionsEn": [
-        "Self-answered and rhetorical questions",
         "Personification and parallelism",
+        "Self-answered and rhetorical questions",
         "Antithesis and contrast",
         "Metaphor/simile and hyperbole"
       ]
     },
     {
+      "q": "在《年糕》中，祖母不用市面现成的糯米粉，坚持自己磨，说明了什么？",
+      "options": [
+        "祖母做年糕很认真",
+        "祖母买不起糯米粉",
+        "祖母喜欢用石磨运动",
+        "市面没有糯米粉出售"
+      ],
+      "marks": 1,
+      "py": "zài nián gāo zhōng zǔ mǔ bú yòng shì miàn xiàn chéng de nuò mǐ fěn jiān chí zì jǐ mó shuō míng le shén me",
+      "optionsPy": [
+        "zǔ mǔ zuò nián gāo hěn rèn zhēn",
+        "zǔ mǔ mǎi bù qǐ nuò mǐ fěn",
+        "zǔ mǔ xǐ huan yòng shí mò yùn dòng",
+        "shì miàn méi yǒu nuò mǐ fěn chū shòu"
+      ],
+      "ms": "Dalam 《年糕》, nenek tidak menggunakan tepung pulut siap dijual tetapi mengisar sendiri. Apakah yang ditunjukkan?",
+      "en": "In 'New Year Cake', Grandmother grinds her own rice instead of buying ready-made flour. What does this show?",
+      "optionsMs": [
+        "Nenek sangat bersungguh-sungguh membuat kuih bakul",
+        "Nenek tidak mampu membeli tepung pulut",
+        "Nenek suka bersenam dengan batu kisar",
+        "Tepung pulut tidak dijual di pasaran"
+      ],
+      "optionsEn": [
+        "Grandmother takes making the cake very seriously",
+        "She could not afford the flour",
+        "She liked exercising with the millstone",
+        "No flour was sold in the market"
+      ]
+    },
+    {
       "q": "《秋夕》首句“银烛秋光冷画屏”有什么作用？",
       "options": [
+        "赞美画屏做工精美",
         "以幽冷环境衬托孤寂",
         "写出宫中的热闹喜庆",
-        "说明秋天天气炎热",
-        "赞美画屏做工精美"
+        "说明秋天天气炎热"
       ],
       "marks": 1,
       "py": "qiū xī shǒu jù yín zhú qiū guāng lěng huà píng yǒu shén me zuò yòng",
       "optionsPy": [
+        "zàn měi huà píng zuò gōng jīng měi",
         "yǐ yōu lěng huán jìng chèn tuō gū jì",
         "xiě chū gōng zhōng de rè nào xǐ qìng",
-        "shuō míng qiū tiān tiān qì yán rè",
-        "zàn měi huà píng zuò gōng jīng měi"
+        "shuō míng qiū tiān tiān qì yán rè"
       ],
       "ms": "Dalam 《秋夕》, apakah fungsi baris pertama “银烛秋光冷画屏”?",
       "en": "In 'Autumn Evening', what is the function of the first line “silver candlelight and autumn glow chill the painted screen”?",
       "optionsMs": [
+        "Memuji kehalusan skrin lukisan",
         "Suasana dingin dan sunyi menonjolkan kesepian watak",
         "Menggambarkan kemeriahan istana",
-        "Menyatakan cuaca musim luruh panas",
-        "Memuji kehalusan skrin lukisan"
+        "Menyatakan cuaca musim luruh panas"
       ],
       "optionsEn": [
+        "Praises the fine painted screen",
         "The cold, lonely setting sets off her loneliness",
         "Shows the festive palace",
-        "Says autumn is hot",
-        "Praises the fine painted screen"
+        "Says autumn is hot"
       ]
     },
     {
       "q": "《三十年的重量》中，作者忙于岁末活动，却“只感到浑身空荡荡、虚飘飘”，这表现了什么？",
       "options": [
-        "害怕失败，非常紧张",
-        "生活忙碌，心灵空虚",
         "工作太累，身体生病",
-        "生活充实，心满意足"
+        "害怕失败，非常紧张",
+        "生活充实，心满意足",
+        "生活忙碌，心灵空虚"
       ],
       "marks": 1,
       "py": "sān shí nián de zhòng liàng zhōng zuò zhě máng yú suì mò huó dòng què zhǐ gǎn dào hún shēn kōng dàng dàng xū piāo piāo zhè biǎo xiàn le shén me",
       "optionsPy": [
-        "hài pà shī bài fēi cháng jǐn zhāng",
-        "shēng huó máng lù xīn líng kōng xū",
         "gōng zuò tài lèi shēn tǐ shēng bìng",
-        "shēng huó chōng shí xīn mǎn yì zú"
+        "hài pà shī bài fēi cháng jǐn zhāng",
+        "shēng huó chōng shí xīn mǎn yì zú",
+        "shēng huó máng lù xīn líng kōng xū"
       ],
       "ms": "Dalam 《三十年的重量》, pengarang sibuk dengan aktiviti hujung tahun tetapi “berasa kosong dan terapung-apung”. Apakah yang ditunjukkan?",
       "en": "In 'The Weight of Thirty Years', the author is busy with year-end events yet “feels empty and adrift”. What does this show?",
       "optionsMs": [
-        "Takut gagal dan sangat gemuruh",
-        "Hidup sibuk tetapi jiwa terasa kosong",
         "Terlalu letih bekerja sehingga sakit",
-        "Hidup bermakna dan berpuas hati"
+        "Takut gagal dan sangat gemuruh",
+        "Hidup bermakna dan berpuas hati",
+        "Hidup sibuk tetapi jiwa terasa kosong"
       ],
       "optionsEn": [
-        "Afraid of failing and very nervous",
-        "A busy life but an empty heart",
         "Overworked and ill",
-        "A full, satisfying life"
+        "Afraid of failing and very nervous",
+        "A full, satisfying life",
+        "A busy life but an empty heart"
       ]
     },
     {
       "q": "在《三十年的重量》中，穆尼老师在别校教师听课时专向作者提难题。作者后来认为这说明了什么？",
       "options": [
         "老师不喜欢作者",
-        "老师想炫耀学问",
+        "学者正直，不懂机巧",
         "老师故意为难作者",
-        "学者正直，不懂机巧"
+        "老师想炫耀学问"
       ],
       "marks": 1,
       "py": "zài sān shí nián de zhòng liàng zhōng mù ní lǎo shī zài bié xiào jiào shī tīng kè shí zhuān xiàng zuò zhě tí nán tí zuò zhě hòu lái rèn wéi zhè shuō míng le shén me",
       "optionsPy": [
         "lǎo shī bù xǐ huan zuò zhě",
-        "lǎo shī xiǎng xuàn yào xué wèn",
+        "xué zhě zhèng zhí bù dǒng jī qiǎo",
         "lǎo shī gù yì wéi nán zuò zhě",
-        "xué zhě zhèng zhí bù dǒng jī qiǎo"
+        "lǎo shī xiǎng xuàn yào xué wèn"
       ],
       "ms": "Dalam 《三十年的重量》, Cikgu Mu Ni bertanya soalan sukar kepada pengarang semasa guru sekolah lain memerhati kelas. Apakah kesimpulan pengarang kemudian?",
       "en": "In 'The Weight of Thirty Years', Mr Mu Ni asked the author hard questions while teachers from other schools observed. What did the author later conclude?",
       "optionsMs": [
         "Guru tidak suka akan pengarang",
-        "Guru ingin menunjuk-nunjuk ilmunya",
+        "Seorang sarjana jujur dan tidak pandai berhelah",
         "Guru sengaja menyusahkan pengarang",
-        "Seorang sarjana jujur dan tidak pandai berhelah"
+        "Guru ingin menunjuk-nunjuk ilmunya"
       ],
       "optionsEn": [
         "The teacher disliked him",
-        "The teacher wanted to show off",
+        "A true scholar is upright and has no cunning",
         "The teacher meant to embarrass him",
-        "A true scholar is upright and has no cunning"
+        "The teacher wanted to show off"
       ]
     },
     {
       "q": "在《只要我们有根》中，“根”象征什么？",
       "options": [
-        "温馨的友情",
-        "传统文化",
+        "家中的财富",
         "寒冷的冬天",
-        "家中的财富"
+        "传统文化",
+        "温馨的友情"
       ],
       "marks": 1,
       "py": "zài zhǐ yào wǒ men yǒu gēn zhōng gēn xiàng zhēng shén me",
       "optionsPy": [
-        "wēn xīn de yǒu qíng",
-        "chuán tǒng wén huà",
+        "jiā zhōng de cái fù",
         "hán lěng de dōng tiān",
-        "jiā zhōng de cái fù"
+        "chuán tǒng wén huà",
+        "wēn xīn de yǒu qíng"
       ],
       "ms": "Dalam 《只要我们有根》, apakah yang dilambangkan oleh “akar”?",
       "en": "In 'As Long As We Have Roots', what do the “roots” symbolise?",
       "optionsMs": [
-        "Persahabatan yang mesra",
-        "Budaya tradisional",
+        "Kekayaan keluarga",
         "Musim sejuk yang dingin",
-        "Kekayaan keluarga"
+        "Budaya tradisional",
+        "Persahabatan yang mesra"
       ],
       "optionsEn": [
-        "Warm friendship",
-        "Traditional culture",
+        "Family wealth",
         "The cold winter",
-        "Family wealth"
-      ]
-    },
-    {
-      "q": "在《年糕》中，祖母不用市面现成的糯米粉，坚持自己磨，说明了什么？",
-      "options": [
-        "祖母买不起糯米粉",
-        "祖母喜欢用石磨运动",
-        "祖母做年糕很认真",
-        "市面没有糯米粉出售"
-      ],
-      "marks": 1,
-      "py": "zài nián gāo zhōng zǔ mǔ bú yòng shì miàn xiàn chéng de nuò mǐ fěn jiān chí zì jǐ mó shuō míng le shén me",
-      "optionsPy": [
-        "zǔ mǔ mǎi bù qǐ nuò mǐ fěn",
-        "zǔ mǔ xǐ huan yòng shí mò yùn dòng",
-        "zǔ mǔ zuò nián gāo hěn rèn zhēn",
-        "shì miàn méi yǒu nuò mǐ fěn chū shòu"
-      ],
-      "ms": "Dalam 《年糕》, nenek tidak menggunakan tepung pulut siap dijual tetapi mengisar sendiri. Apakah yang ditunjukkan?",
-      "en": "In 'New Year Cake', Grandmother grinds her own rice instead of buying ready-made flour. What does this show?",
-      "optionsMs": [
-        "Nenek tidak mampu membeli tepung pulut",
-        "Nenek suka bersenam dengan batu kisar",
-        "Nenek sangat bersungguh-sungguh membuat kuih bakul",
-        "Tepung pulut tidak dijual di pasaran"
-      ],
-      "optionsEn": [
-        "She could not afford the flour",
-        "She liked exercising with the millstone",
-        "Grandmother takes making the cake very seriously",
-        "No flour was sold in the market"
+        "Traditional culture",
+        "Warm friendship"
       ]
     },
     {
       "q": "《三十年的重量》的主旨是什么？",
       "options": [
         "抱怨岁末活动太多",
-        "批评老师不懂人情",
         "介绍绘制贺年片方法",
+        "批评老师不懂人情",
         "赞颂师生情，弘扬尊师"
       ],
       "marks": 1,
       "py": "sān shí nián de zhòng liàng de zhǔ zhǐ shì shén me",
       "optionsPy": [
         "bào yuàn suì mò huó dòng tài duō",
-        "pī píng lǎo shī bù dǒng rén qíng",
         "jiè shào huì zhì hè nián piàn fāng fǎ",
+        "pī píng lǎo shī bù dǒng rén qíng",
         "zàn sòng shī shēng qíng hóng yáng zūn shī"
       ],
       "ms": "Apakah tema utama 《三十年的重量》?",
       "en": "What is the main theme of 'The Weight of Thirty Years'?",
       "optionsMs": [
         "Merungut tentang terlalu banyak aktiviti hujung tahun",
-        "Mengkritik guru yang tidak berperasaan",
         "Memperkenalkan cara melukis kad ucapan",
+        "Mengkritik guru yang tidak berperasaan",
         "Memuji hubungan guru-murid dan menghormati guru"
       ],
       "optionsEn": [
         "Complaining about too many year-end events",
-        "Criticising an unfeeling teacher",
         "Explaining how to draw greeting cards",
+        "Criticising an unfeeling teacher",
         "Praising the teacher-student bond and respect for teachers"
       ]
     },
     {
       "q": "《年糕》中“你不诚心，便做不成它”成了作者的处世哲学。下列哪一种做法最符合这句话？",
       "options": [
-        "小丽为了得奖抄袭作文",
+        "小强把工作推给别人做",
         "小明草草完成作业了事",
         "小华用心练字，书法大进",
-        "小强把工作推给别人做"
+        "小丽为了得奖抄袭作文"
       ],
       "marks": 1,
       "py": "nián gāo zhōng nǐ bù chéng xīn biàn zuò bù chéng tā chéng le zuò zhě de chǔ shì zhé xué xià liè nǎ yì zhǒng zuò fǎ zuì fú hé zhè jù huà",
       "optionsPy": [
-        "xiǎo lì wèi le dé jiǎng chāo xí zuò wén",
+        "xiǎo qiáng bǎ gōng zuò tuī gěi bié rén zuò",
         "xiǎo míng cǎo cǎo wán chéng zuò yè liǎo shì",
         "xiǎo huá yòng xīn liàn zì shū fǎ dà jìn",
-        "xiǎo qiáng bǎ gōng zuò tuī gěi bié rén zuò"
+        "xiǎo lì wèi le dé jiǎng chāo xí zuò wén"
       ],
       "ms": "Dalam 《年糕》, “Jika tidak ikhlas, kamu tidak dapat membuatnya” menjadi falsafah hidup pengarang. Tindakan manakah paling sesuai dengan kata-kata ini?",
       "en": "In 'New Year Cake', “If you are not sincere, you cannot make it” became the author's life philosophy. Which action best fits this saying?",
       "optionsMs": [
-        "Xiao Li meniru karangan untuk menang",
+        "Xiao Qiang menolak tugasnya kepada orang lain",
         "Xiao Ming menyiapkan kerja rumah sambil lewa",
         "Xiao Hua berlatih menulis dengan tekun dan tulisannya bertambah baik",
-        "Xiao Qiang menolak tugasnya kepada orang lain"
+        "Xiao Li meniru karangan untuk menang"
       ],
       "optionsEn": [
-        "Xiao Li copies an essay to win",
+        "Xiao Qiang pushes his work onto others",
         "Xiao Ming rushes through his homework",
         "Xiao Hua practises calligraphy wholeheartedly and improves greatly",
-        "Xiao Qiang pushes his work onto others"
+        "Xiao Li copies an essay to win"
       ]
     },
     {

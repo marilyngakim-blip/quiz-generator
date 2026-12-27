@@ -8,8 +8,8 @@
       "q": "阅读下面的作息表和文章。作者在早上做什么？",
       "options": [
         "阅读书刊和做家务",
-        "观赏电视节目和写日记",
         "和家人一起去购物",
+        "观赏电视节目和写日记",
         "温习功课和做运动"
       ],
       "marks": 1,
@@ -19,30 +19,30 @@
       "en": "Read the daily schedule and passage below. What does the writer do in the morning?",
       "optionsPy": [
         "yuè dú shū kān hé zuò jiā wù",
-        "guān shǎng diàn shì jié mù hé xiě rì jì",
         "hé jiā rén yì qǐ qù gòu wù",
+        "guān shǎng diàn shì jié mù hé xiě rì jì",
         "wēn xí gōng kè hé zuò yùn dòng"
       ],
       "optionsMs": [
         "membaca buku dan membuat kerja rumah",
-        "menonton televisyen dan menulis diari",
         "membeli-belah bersama keluarga",
+        "menonton televisyen dan menulis diari",
         "mengulang kaji pelajaran dan bersenam"
       ],
       "optionsEn": [
         "read and do housework",
-        "watch television and write a diary",
         "go shopping with the family",
+        "watch television and write a diary",
         "revise lessons and exercise"
       ]
     },
     {
       "q": "作者帮妈妈做了哪些家务？",
       "options": [
-        "浇花、喂鸟、擦窗",
-        "扫地、洗碗、洗衣",
         "铺床、折衣、倒垃圾",
-        "煮饭、买菜、洗车"
+        "扫地、洗碗、洗衣",
+        "煮饭、买菜、洗车",
+        "浇花、喂鸟、擦窗"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-jadual-hujung-minggu/S1_Q1.png",
@@ -50,30 +50,30 @@
       "ms": "Apakah kerja rumah yang dibuat oleh penulis untuk membantu ibu?",
       "en": "What housework does the writer do to help Mother?",
       "optionsPy": [
-        "jiāo huā wèi niǎo cā chuāng",
-        "sǎo dì xǐ wǎn xǐ yī",
         "pū chuáng zhé yī dào lā jī",
-        "zhǔ fàn mǎi cài xǐ chē"
+        "sǎo dì xǐ wǎn xǐ yī",
+        "zhǔ fàn mǎi cài xǐ chē",
+        "jiāo huā wèi niǎo cā chuāng"
       ],
       "optionsMs": [
-        "menyiram bunga, memberi makan burung, mengelap tingkap",
-        "menyapu lantai, mencuci pinggan, mencuci baju",
         "mengemas katil, melipat baju, membuang sampah",
-        "memasak, membeli sayur, mencuci kereta"
+        "menyapu lantai, mencuci pinggan, mencuci baju",
+        "memasak, membeli sayur, mencuci kereta",
+        "menyiram bunga, memberi makan burung, mengelap tingkap"
       ],
       "optionsEn": [
-        "water flowers, feed birds, wipe windows",
-        "sweep the floor, wash dishes, wash clothes",
         "make the bed, fold clothes, take out rubbish",
-        "cook, buy vegetables, wash the car"
+        "sweep the floor, wash dishes, wash clothes",
+        "cook, buy vegetables, wash the car",
+        "water flowers, feed birds, wipe windows"
       ]
     },
     {
       "q": "谁督促作者温习功课？",
       "options": [
+        "老师",
         "哥哥",
         "爸爸",
-        "老师",
         "妈妈"
       ],
       "marks": 1,
@@ -82,30 +82,30 @@
       "ms": "Siapakah yang mengawasi penulis mengulang kaji pelajaran?",
       "en": "Who makes sure the writer revises lessons?",
       "optionsPy": [
+        "lǎo shī",
         "gē gē",
         "bà bà",
-        "lǎo shī",
         "mā mā"
       ],
       "optionsMs": [
+        "guru",
         "abang",
         "bapa",
-        "guru",
         "ibu"
       ],
       "optionsEn": [
+        "teacher",
         "elder brother",
         "father",
-        "teacher",
         "mother"
       ]
     },
     {
       "q": "作者和谁一起做运动？",
       "options": [
+        "邻居",
         "老师",
         "同学",
-        "邻居",
         "家人"
       ],
       "marks": 1,
@@ -114,21 +114,21 @@
       "ms": "Dengan siapakah penulis bersenam?",
       "en": "Who does the writer exercise with?",
       "optionsPy": [
+        "lín jū",
         "lǎo shī",
         "tóng xué",
-        "lín jū",
         "jiā rén"
       ],
       "optionsMs": [
+        "jiran",
         "guru",
         "rakan sekelas",
-        "jiran",
         "keluarga"
       ],
       "optionsEn": [
+        "neighbours",
         "teacher",
         "classmates",
-        "neighbours",
         "family"
       ]
     },
@@ -136,8 +136,8 @@
       "q": "作者大约看了多久的电视？",
       "options": [
         "一小时",
-        "半小时",
         "三小时",
+        "半小时",
         "两小时"
       ],
       "marks": 1,
@@ -147,29 +147,29 @@
       "en": "About how long does the writer watch television?",
       "optionsPy": [
         "yì xiǎo shí",
-        "bàn xiǎo shí",
         "sān xiǎo shí",
+        "bàn xiǎo shí",
         "liǎng xiǎo shí"
       ],
       "optionsMs": [
         "satu jam",
-        "setengah jam",
         "tiga jam",
+        "setengah jam",
         "dua jam"
       ],
       "optionsEn": [
         "one hour",
-        "half an hour",
         "three hours",
+        "half an hour",
         "two hours"
       ]
     },
     {
       "q": "谁夸奖了作者？",
       "options": [
+        "老师",
         "姐姐",
         "爸爸",
-        "老师",
         "妈妈"
       ],
       "marks": 1,
@@ -178,63 +178,31 @@
       "ms": "Siapakah yang memuji penulis?",
       "en": "Who praises the writer?",
       "optionsPy": [
+        "lǎo shī",
         "jiě jiě",
         "bà bà",
-        "lǎo shī",
         "mā mā"
       ],
       "optionsMs": [
+        "guru",
         "kakak",
         "bapa",
-        "guru",
         "ibu"
       ],
       "optionsEn": [
+        "teacher",
         "elder sister",
         "father",
-        "teacher",
         "mother"
-      ]
-    },
-    {
-      "q": "“松松筋骨”的意思是",
-      "options": [
-        "活动身体，放松肌肉",
-        "躺在床上睡大觉",
-        "整理房间物品",
-        "吃药治疗骨头"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-jadual-hujung-minggu/S1_Q1.png",
-      "py": "sōng sōng jīn gǔ de yì si shì",
-      "ms": "Apakah maksud “松松筋骨”?",
-      "en": "What does “松松筋骨” mean?",
-      "optionsPy": [
-        "huó dòng shēn tǐ fàng sōng jī ròu",
-        "tǎng zài chuáng shàng shuì dà jiào",
-        "zhěng lǐ fáng jiān wù pǐn",
-        "chī yào zhì liáo gǔ tou"
-      ],
-      "optionsMs": [
-        "menggerakkan badan dan melegakan otot",
-        "tidur nyenyak di atas katil",
-        "mengemas barang di dalam bilik",
-        "makan ubat untuk merawat tulang"
-      ],
-      "optionsEn": [
-        "move the body and relax the muscles",
-        "have a big sleep in bed",
-        "tidy the things in the room",
-        "take medicine to treat the bones"
       ]
     },
     {
       "q": "“充实”的意思是",
       "options": [
-        "空闲无事可做",
-        "身体很疲倦",
         "内容丰富，不空虚",
-        "吃得非常饱"
+        "空闲得很，无事可做",
+        "吃得非常饱",
+        "身体很疲倦"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-jadual-hujung-minggu/S1_Q1.png",
@@ -242,54 +210,22 @@
       "ms": "Apakah maksud “充实”?",
       "en": "What does “充实” mean?",
       "optionsPy": [
-        "kòng xián wú shì kě zuò",
-        "shēn tǐ hěn pí juàn",
         "nèi róng fēng fù bù kōng xū",
-        "chī de fēi cháng bǎo"
+        "kòng xián dé hěn wú shì kě zuò",
+        "chī de fēi cháng bǎo",
+        "shēn tǐ hěn pí juàn"
       ],
       "optionsMs": [
-        "lapang dan tiada apa-apa untuk dibuat",
-        "badan sangat letih",
         "penuh berisi, tidak kosong",
-        "makan sehingga sangat kenyang"
+        "sangat lapang dan tiada apa-apa untuk dibuat",
+        "makan sehingga sangat kenyang",
+        "badan sangat letih"
       ],
       "optionsEn": [
-        "idle with nothing to do",
-        "very tired",
         "full and rich, not empty",
-        "having eaten until very full"
-      ]
-    },
-    {
-      "q": "“悠闲”的反义词是",
-      "options": [
-        "舒适",
-        "忙碌",
-        "自在",
-        "轻松"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-jadual-hujung-minggu/S1_Q1.png",
-      "py": "yōu xián de fǎn yì cí shì",
-      "ms": "Apakah kata lawan bagi “悠闲”?",
-      "en": "What is the opposite of “悠闲”?",
-      "optionsPy": [
-        "shū shì",
-        "máng lù",
-        "zì zài",
-        "qīng sōng"
-      ],
-      "optionsMs": [
-        "selesa",
-        "sibuk",
-        "bebas",
-        "santai"
-      ],
-      "optionsEn": [
-        "comfortable",
-        "busy",
-        "at ease",
-        "relaxed"
+        "very free with nothing to do",
+        "having eaten until very full",
+        "very tired"
       ]
     },
     {
@@ -325,11 +261,75 @@
       ]
     },
     {
+      "q": "“松松筋骨”的意思是",
+      "options": [
+        "整理房间物品",
+        "活动身体，放松肌肉",
+        "躺在床上，好好睡一觉",
+        "吃药治疗骨头"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-cina-tingkatan-2-pemahaman-jadual-hujung-minggu/S1_Q1.png",
+      "py": "sōng sōng jīn gǔ de yì si shì",
+      "ms": "Apakah maksud “松松筋骨”?",
+      "en": "What does “松松筋骨” mean?",
+      "optionsPy": [
+        "zhěng lǐ fáng jiān wù pǐn",
+        "huó dòng shēn tǐ fàng sōng jī ròu",
+        "tǎng zài chuáng shàng hǎo hǎo shuì yí jiào",
+        "chī yào zhì liáo gǔ tou"
+      ],
+      "optionsMs": [
+        "mengemas barang di dalam bilik",
+        "menggerakkan badan dan melegakan otot",
+        "berbaring di atas katil dan tidur lena",
+        "makan ubat untuk merawat tulang"
+      ],
+      "optionsEn": [
+        "tidy the things in the room",
+        "move the body and relax the muscles",
+        "lie in bed and have a good sleep",
+        "take medicine to treat the bones"
+      ]
+    },
+    {
+      "q": "“悠闲”的反义词是",
+      "options": [
+        "轻松",
+        "自在",
+        "忙碌",
+        "舒适"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-cina-tingkatan-2-pemahaman-jadual-hujung-minggu/S1_Q1.png",
+      "py": "yōu xián de fǎn yì cí shì",
+      "ms": "Apakah kata lawan bagi “悠闲”?",
+      "en": "What is the opposite of “悠闲”?",
+      "optionsPy": [
+        "qīng sōng",
+        "zì zài",
+        "máng lù",
+        "shū shì"
+      ],
+      "optionsMs": [
+        "santai",
+        "bebas",
+        "sibuk",
+        "selesa"
+      ],
+      "optionsEn": [
+        "relaxed",
+        "at ease",
+        "busy",
+        "comfortable"
+      ]
+    },
+    {
       "q": "根据作息表，作者在“午间”有什么活动？",
       "options": [
-        "阅读书刊和做家务",
-        "温习功课和做运动",
         "观赏电视和写日记",
+        "温习功课和做运动",
+        "阅读书刊和做家务",
         "吃早餐和看报纸"
       ],
       "marks": 1,
@@ -338,29 +338,61 @@
       "ms": "Berdasarkan jadual aktiviti, apakah aktiviti penulis pada “午间”?",
       "en": "Based on the schedule, what does the writer do during “午间”?",
       "optionsPy": [
-        "yuè dú shū kān hé zuò jiā wù",
-        "wēn xí gōng kè hé zuò yùn dòng",
         "guān shǎng diàn shì hé xiě rì jì",
+        "wēn xí gōng kè hé zuò yùn dòng",
+        "yuè dú shū kān hé zuò jiā wù",
         "chī zǎo cān hé kàn bào zhǐ"
       ],
       "optionsMs": [
-        "membaca buku dan membuat kerja rumah",
-        "mengulang kaji pelajaran dan bersenam",
         "menonton televisyen dan menulis diari",
+        "mengulang kaji pelajaran dan bersenam",
+        "membaca buku dan membuat kerja rumah",
         "bersarapan dan membaca surat khabar"
       ],
       "optionsEn": [
-        "read and do housework",
-        "revise lessons and exercise",
         "watch television and write a diary",
+        "revise lessons and exercise",
+        "read and do housework",
         "have breakfast and read the newspaper"
+      ]
+    },
+    {
+      "q": "在作者的周末活动中，哪一项能锻炼身体？",
+      "options": [
+        "睡前写日记",
+        "和家人一起做运动",
+        "阅读书刊",
+        "和家人一起看电视"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-cina-tingkatan-2-pemahaman-jadual-hujung-minggu/S1_Q1.png",
+      "py": "zài zuò zhě de zhōu mò huó dòng zhōng nǎ yí xiàng néng duàn liàn shēn tǐ",
+      "ms": "Antara aktiviti hujung minggu penulis, yang manakah dapat menyihatkan badan?",
+      "en": "Which of the writer's weekend activities trains the body?",
+      "optionsPy": [
+        "shuì qián xiě rì jì",
+        "hé jiā rén yì qǐ zuò yùn dòng",
+        "yuè dú shū kān",
+        "hé jiā rén yì qǐ kàn diàn shì"
+      ],
+      "optionsMs": [
+        "menulis diari sebelum tidur",
+        "bersenam bersama keluarga",
+        "membaca buku",
+        "menonton televisyen bersama keluarga"
+      ],
+      "optionsEn": [
+        "writing a diary before bed",
+        "exercising with the family",
+        "reading",
+        "watch television with the family"
       ]
     },
     {
       "q": "下列哪些叙述是正确的？ I. 作者早上帮妈妈做家务。 II. 作者晚上温习功课。 III. 作者和家人一起做运动。 IV. 作者在客厅写日记。",
       "options": [
-        "II 和 IV",
         "I 和 III",
+        "II 和 IV",
         "III 和 IV",
         "I 和 II"
       ],
@@ -376,14 +408,14 @@
         "hé"
       ],
       "optionsMs": [
-        "II dan IV",
         "I dan III",
+        "II dan IV",
         "III dan IV",
         "I dan II"
       ],
       "optionsEn": [
-        "II and IV",
         "I and III",
+        "II and IV",
         "III and IV",
         "I and II"
       ]
@@ -391,10 +423,10 @@
     {
       "q": "妈妈为什么夸奖作者？",
       "options": [
-        "作者把作息时间安排得很好",
+        "作者一整天都在看电视",
         "作者考试考了第一名",
-        "作者买了礼物给妈妈",
-        "作者一整天都在看电视"
+        "作者把作息时间安排得很好",
+        "作者买了礼物给妈妈"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-jadual-hujung-minggu/S1_Q1.png",
@@ -402,54 +434,22 @@
       "ms": "Mengapakah ibu memuji penulis?",
       "en": "Why does Mother praise the writer?",
       "optionsPy": [
-        "zuò zhě bǎ zuò xī shí jiān ān pái de hěn hǎo",
+        "zuò zhě yì zhěng tiān dōu zài kàn diàn shì",
         "zuò zhě kǎo shì kǎo le dì yī míng",
-        "zuò zhě mǎi le lǐ wù gěi mā mā",
-        "zuò zhě yì zhěng tiān dōu zài kàn diàn shì"
+        "zuò zhě bǎ zuò xī shí jiān ān pái de hěn hǎo",
+        "zuò zhě mǎi le lǐ wù gěi mā mā"
       ],
       "optionsMs": [
-        "penulis mengatur jadual hariannya dengan baik",
+        "penulis menonton televisyen sepanjang hari",
         "penulis mendapat tempat pertama dalam peperiksaan",
-        "penulis membelikan ibu hadiah",
-        "penulis menonton televisyen sepanjang hari"
+        "penulis mengatur jadual hariannya dengan baik",
+        "penulis membelikan ibu hadiah"
       ],
       "optionsEn": [
-        "the writer planned the daily schedule well",
+        "the writer watched television all day",
         "the writer came first in the exam",
-        "the writer bought Mother a present",
-        "the writer watched television all day"
-      ]
-    },
-    {
-      "q": "在作者的周末活动中，哪一项能锻炼身体？",
-      "options": [
-        "睡前写日记",
-        "观赏电视节目",
-        "和家人一起做运动",
-        "阅读书刊"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-jadual-hujung-minggu/S1_Q1.png",
-      "py": "zài zuò zhě de zhōu mò huó dòng zhōng nǎ yí xiàng néng duàn liàn shēn tǐ",
-      "ms": "Antara aktiviti hujung minggu penulis, yang manakah dapat menyihatkan badan?",
-      "en": "Which of the writer's weekend activities trains the body?",
-      "optionsPy": [
-        "shuì qián xiě rì jì",
-        "guān shǎng diàn shì jié mù",
-        "hé jiā rén yì qǐ zuò yùn dòng",
-        "yuè dú shū kān"
-      ],
-      "optionsMs": [
-        "menulis diari sebelum tidur",
-        "menonton televisyen",
-        "bersenam bersama keluarga",
-        "membaca buku"
-      ],
-      "optionsEn": [
-        "writing a diary before bed",
-        "watching television",
-        "exercising with the family",
-        "reading"
+        "the writer planned the daily schedule well",
+        "the writer bought Mother a present"
       ]
     },
     {

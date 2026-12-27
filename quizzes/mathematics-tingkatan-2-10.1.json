@@ -45,26 +45,6 @@
       "marks": 1
     },
     {
-      "q": "Find the gradient of the straight line passing through A (3, 1) and B (6, 7).",
-      "options": [
-        "−2",
-        "6",
-        "2",
-        "⁠1/2"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is the gradient of a straight line that is parallel to the x-axis?",
-      "options": [
-        "Undefined",
-        "1",
-        "−1",
-        "0"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The gradient of a straight line that is parallel to the y-axis is",
       "options": [
         "positive",
@@ -105,46 +85,6 @@
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-10.1/S1_Q9.png"
-    },
-    {
-      "q": "The x-intercept of a straight line is the point where the line",
-      "options": [
-        "intersects the x-axis",
-        "passes through the origin",
-        "intersects the y-axis",
-        "is parallel to the x-axis"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Find the gradient of the straight line passing through P (4, −1) and Q (3, 5).",
-      "options": [
-        "−1/6",
-        "−6",
-        "−4",
-        "6"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Find the gradient of the straight line passing through L (4, 0) and M (0, 8).",
-      "options": [
-        "−2",
-        "2",
-        "−1/2",
-        "⁠1/2"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A straight line has x-intercept 4 and y-intercept 1. Find its gradient.",
-      "options": [
-        "⁠1/4",
-        "−1/4",
-        "−4",
-        "4"
-      ],
-      "marks": 1
     },
     {
       "q": "The diagram shows Jamali's route from the river bank to his house and then to the forest. Find the gradient from the river bank to his house.",
@@ -210,16 +150,6 @@
       "marks": 1
     },
     {
-      "q": "A straight line passes through P (0, −4) and has gradient −2. Find its x-intercept.",
-      "options": [
-        "2",
-        "−2",
-        "8",
-        "−8"
-      ],
-      "marks": 1
-    },
-    {
       "q": "A straight line passes through Q (6, 0) and has gradient 1/3. Find its y-intercept.",
       "options": [
         "−18",
@@ -262,16 +192,6 @@
       "image": "img/mathematics-tingkatan-2-10.1/S1_Q24.png"
     },
     {
-      "q": "The straight line PQ has gradient −1, with P (2, −1). Point Q is 3 units to the left of the y-axis. Find the coordinates of Q.",
-      "options": [
-        "(−3, 4)",
-        "(−3, 6)",
-        "(3, −2)",
-        "(−3, −6)"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The distance-time graph of a car is a straight line from (0, 0) to (4, 100), where time is in hours and distance is in km. What does the gradient represent, and what is its value?",
       "options": [
         "Distance, 100 km",
@@ -288,26 +208,6 @@
         "3",
         "⁠3/2",
         "⁠1/2"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Points A (0, 8) and B lie on a straight line with gradient −2. B is the x-intercept. Find the coordinates of B.",
-      "options": [
-        "(0, 4)",
-        "(16, 0)",
-        "(−4, 0)",
-        "(4, 0)"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which pair of points gives the steepest straight line?",
-      "options": [
-        "(0, 1) and (5, 3)",
-        "(0, 0) and (6, 5)",
-        "(1, −3) and (2, 4)",
-        "(0, 1) and (3, 5)"
       ],
       "marks": 1
     }

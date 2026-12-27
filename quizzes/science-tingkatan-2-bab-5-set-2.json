@@ -34,30 +34,10 @@
       "marks": 1
     },
     {
-      "q": "Organic solvents are",
-      "options": [
-        "carbon-based",
-        "metal-based",
-        "salt-based",
-        "water-based"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which water purification method produces pure water?",
       "options": [
         "Boiling",
         "Filtration",
-        "Chlorination",
-        "Distillation"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which water purification method only separates suspended particles from water?",
-      "options": [
-        "Filtration",
-        "Boiling",
         "Chlorination",
         "Distillation"
       ],
@@ -70,16 +50,6 @@
         "kill the microorganisms in the water",
         "prevent tooth decay among users",
         "reduce the acidity of the water"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Sodium fluoride is added to the water supply to",
-      "options": [
-        "remove bad smell",
-        "kill microorganisms",
-        "prevent tooth decay",
-        "reduce acidity"
       ],
       "marks": 1
     },
@@ -112,27 +82,6 @@
         "Glaciers"
       ],
       "marks": 1
-    },
-    {
-      "q": "A medicine in the form of a suspension must be shaken before use. Why?",
-      "options": [
-        "To kill the microorganisms that grow in the medicine",
-        "To make the medicine clear and transparent to see",
-        "To dissolve the active substance completely in water",
-        "To spread the active substance evenly in the liquid"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The table shows an experiment on the rate of solubility of salt. What is the manipulated variable?",
-      "options": [
-        "Rate of stirring",
-        "Temperature of water",
-        "Time taken to dissolve",
-        "Size of the salt"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q13.png"
     },
     {
       "q": "Based on the same experiment, which are the constant variables?",
@@ -211,26 +160,6 @@
       "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q19.png"
     },
     {
-      "q": "What is the function of the oxidation stage in a water treatment plant?",
-      "options": [
-        "To kill all the microorganisms in the water quickly",
-        "To make the suspended particles settle at the bottom",
-        "To increase oxygen and remove unpleasant smell and taste",
-        "To remove large particles such as branches and leaves"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Why does fine sugar dissolve faster than a sugar cube of the same mass?",
-      "options": [
-        "It makes the temperature of the water higher",
-        "It has a bigger total surface area exposed to the solvent",
-        "It has more sugar particles than the sugar cube",
-        "It has a smaller total surface area exposed to the solvent"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The table shows some organic solvents and their uses. What is X?",
       "options": [
         "Antiseptic for wounds",
@@ -263,16 +192,6 @@
       "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q25.png"
     },
     {
-      "q": "K: Coagulation, L: Chlorination, M: Sedimentation, N: Filtration. What is the correct sequence in a water treatment plant?",
-      "options": [
-        "K, M, N, L",
-        "M, K, N, L",
-        "N, K, L, M",
-        "K, N, M, L"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Vicki treats cloudy river water: A is filtered, B is boiled, C is distilled and D has chlorine added. Which sample still contains living microorganisms?",
       "options": [
         "Samples B and D",
@@ -289,26 +208,6 @@
         "Water",
         "Salt water",
         "Alcohol"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A country has very little fresh water but is surrounded by the sea. Which is the best way to get its water supply?",
-      "options": [
-        "Filter its seawater through sand",
-        "Add more chlorine to its seawater",
-        "Boil its seawater and drink it",
-        "Purify seawater by reverse osmosis"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A factory releases untreated waste into a river upstream of a water treatment plant. What is the most likely effect?",
-      "options": [
-        "The water treatment plant can skip chlorination",
-        "Aquatic life dies and water treatment costs increase",
-        "The river water becomes purer and safer to drink",
-        "Fewer chemicals are needed at the treatment plant"
       ],
       "marks": 1
     }

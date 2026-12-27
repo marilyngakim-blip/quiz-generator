@@ -4,16 +4,6 @@
   "createdAt": "2026-12-08T00:20:18.475Z",
   "questions": [
     {
-      "q": "Speed is the rate of change of",
-      "options": [
-        "distance with respect to time",
-        "distance with respect to speed",
-        "time with respect to distance",
-        "speed with respect to time"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Aida walks 100 m to a shop in 5 minutes. Calculate her speed.",
       "options": [
         "500 m/min",
@@ -85,42 +75,12 @@
       "marks": 1
     },
     {
-      "q": "A car moves at 80 km/h for 1½ hours. Find the distance travelled.",
-      "options": [
-        "160 km",
-        "100 km",
-        "53.33 km",
-        "120 km"
-      ],
-      "marks": 1
-    },
-    {
       "q": "A motorcycle starts from rest and accelerates uniformly to 20 m/s in 5 seconds. Find its acceleration.",
       "options": [
         "0.25 m/s²",
         "15 m/s²",
         "100 m/s²",
         "4 m/s²"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which of the following moves at a non-uniform speed?",
-      "options": [
-        "The hour hand of a clock",
-        "A ceiling fan turning at a fixed setting",
-        "A bus moving in town traffic",
-        "A train moving at a constant 80 km/h"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Farid drives a trailer 170 km in the first 2 hours and 190 km in the next 4 hours. Find the average speed for the whole journey.",
-      "options": [
-        "47.5 km/h",
-        "85 km/h",
-        "60 km/h",
-        "66.25 km/h"
       ],
       "marks": 1
     },
@@ -153,16 +113,6 @@
         "70.40 km/h",
         "58.67 km/h",
         "66.42 km/h"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Convert 120 m/s to km/min.",
-      "options": [
-        "432 km/min",
-        "7.2 km/min",
-        "2 km/min",
-        "0.12 km/min"
       ],
       "marks": 1
     },
@@ -209,26 +159,6 @@
       "marks": 1
     },
     {
-      "q": "A motorcycle moving at 20 m/s brakes and stops uniformly in 4 seconds. Find its deceleration.",
-      "options": [
-        "5 m/s²",
-        "80 m/s²",
-        "0.2 m/s²",
-        "16 m/s²"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Vinod increases his cycling speed from 8 m/s to 10 m/s in 4 seconds. Find his acceleration.",
-      "options": [
-        "0.5 m/s²",
-        "2 m/s²",
-        "2.5 m/s²",
-        "4.5 m/s²"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The speed-time graph shows the motion of an object for 16 seconds. Find the acceleration in the first 4 seconds.",
       "options": [
         "0.33 m/s²",
@@ -271,36 +201,6 @@
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-9.1-9.2/S1_Q23.png"
-    },
-    {
-      "q": "Mr Tan drove from Kuala Lumpur to Skudai in 3 hours at an average speed of 105 km/h. His return trip took 45 minutes longer. Find the average speed of the return trip.",
-      "options": [
-        "91.30 km/h",
-        "84 km/h",
-        "140 km/h",
-        "105 km/h"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Lisnah is driving at 100 km/h. She accelerates at 4 km/h per second for 5 seconds. What is her speed after 5 seconds?",
-      "options": [
-        "104 km/h",
-        "120 km/h",
-        "500 km/h",
-        "20 km/h"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A motorcycle moving at 40 km/h reduces its speed by 20% in 40 seconds. Find the deceleration.",
-      "options": [
-        "0.8 km/h per second",
-        "5 km/h per second",
-        "8 km/h per second",
-        "0.2 km/h per second"
-      ],
-      "marks": 1
     },
     {
       "q": "Shu Mei cycles 4 km from home to the post office, then 5 km to school, at an average speed of 18 km/h. She leaves home at 6:40 a.m. At what time does she reach school?",

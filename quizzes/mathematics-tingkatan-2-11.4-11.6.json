@@ -34,32 +34,12 @@
       "marks": 1
     },
     {
-      "q": "Find the image of the point (3, 2) under a rotation of 180° about the origin.",
-      "options": [
-        "(2, −3)",
-        "(3, −2)",
-        "(−3, −2)",
-        "(−2, 3)"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Find the image of the point (5, 2) under a rotation of 90° anticlockwise about the origin.",
       "options": [
         "(−5, −2)",
         "(−2, 5)",
         "(2, −5)",
         "(5, −2)"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Find the image of A (−3, 2) under a rotation of 90° clockwise about the origin.",
-      "options": [
-        "(2, 3)",
-        "(3, 2)",
-        "(−3, −2)",
-        "(−2, −3)"
       ],
       "marks": 1
     },
@@ -94,33 +74,12 @@
       "marks": 1
     },
     {
-      "q": "A shape has rotational symmetry if",
-      "options": [
-        "it can be moved by a translation",
-        "it only looks the same after a full 360° turn",
-        "it has at least one right angle",
-        "it looks the same after a turn of less than 360°"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The diagram shows shapes A, B, C and D. What is the order of rotational symmetry of the regular hexagon C?",
       "options": [
         "12",
         "2",
         "6",
         "3"
-      ],
-      "marks": 1,
-      "image": "img/mathematics-tingkatan-2-11.4-11.6/S1_Q11.png"
-    },
-    {
-      "q": "Based on the same diagram, which shape has rotational symmetry of order 2?",
-      "options": [
-        "D",
-        "B",
-        "A",
-        "C"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-11.4-11.6/S1_Q11.png"
@@ -170,42 +129,12 @@
       "image": "img/mathematics-tingkatan-2-11.4-11.6/S1_Q14.png"
     },
     {
-      "q": "Find the image of the point (5, 2) under a rotation of 90° clockwise about the origin.",
-      "options": [
-        "(2, −5)",
-        "(−5, 2)",
-        "(−2, 5)",
-        "(5, −2)"
-      ],
-      "marks": 1
-    },
-    {
       "q": "K' (−2, −3) is the image of K under a rotation of 90° clockwise about L (1, 0). Find the coordinates of K.",
       "options": [
         "(−2, 3)",
         "(4, −3)",
         "(2, −3)",
         "(−4, 3)"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Find the image of the point (3, 4) under a rotation of 180° about the point (1, 1).",
-      "options": [
-        "(5, 6)",
-        "(−1, −2)",
-        "(−3, −4)",
-        "(−2, −1)"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Find the image of the point (5, 2) under a rotation of 90° anticlockwise about the point (2, 1).",
-      "options": [
-        "(−2, 5)",
-        "(1, 4)",
-        "(1, −2)",
-        "(3, −2)"
       ],
       "marks": 1
     },
@@ -267,36 +196,6 @@
         "(3, −2)",
         "(−3, 2)",
         "(2, −3)"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Is a reflection followed by another reflection an isometry?",
-      "options": [
-        "Yes, but only if the two axes are parallel",
-        "No, the orientation changes twice",
-        "No, the position of the image changes",
-        "Yes, the final image is congruent to the object"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A (2, 0) is mapped onto A' (0, 2) and B (4, 0) is mapped onto B' (0, 4) by a rotation. Describe the rotation.",
-      "options": [
-        "90° clockwise about O",
-        "90° anticlockwise about (2, 2)",
-        "90° anticlockwise about O",
-        "180° about O"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Point Q is rotated 180° about the origin and its image is (−4, 6). Find the coordinates of Q.",
-      "options": [
-        "(4, −6)",
-        "(−4, −6)",
-        "(6, −4)",
-        "(−6, 4)"
       ],
       "marks": 1
     },

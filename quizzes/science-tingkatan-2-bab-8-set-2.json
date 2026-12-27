@@ -4,16 +4,6 @@
   "createdAt": "2026-12-09T07:58:27.944Z",
   "questions": [
     {
-      "q": "Pressure is defined as",
-      "options": [
-        "force per unit area",
-        "force multiplied by distance",
-        "mass per unit volume",
-        "energy per unit time"
-      ],
-      "marks": 1
-    },
-    {
       "q": "What is the S.I. unit for pressure?",
       "options": [
         "Newton metre (N m)",
@@ -60,26 +50,6 @@
         "Length and width",
         "Colour and shape",
         "Mass and colour"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Atmospheric pressure is the pressure exerted by",
-      "options": [
-        "water at the bottom of the sea",
-        "the atmosphere on the surface of the Earth",
-        "the fan inside a vacuum cleaner",
-        "the air inside a closed balloon only"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Atmospheric pressure ___ as altitude increases.",
-      "options": [
-        "decreases",
-        "stays the same",
-        "doubles",
-        "increases"
       ],
       "marks": 1
     },
@@ -166,26 +136,6 @@
       "marks": 1
     },
     {
-      "q": "When the piston of a closed syringe is pushed in, the air pressure increases. Why?",
-      "options": [
-        "The air particles collide more frequently with the walls",
-        "The number of air particles in the syringe decreases",
-        "Heat escapes from the syringe through the piston",
-        "The air particles move slower and collide less often"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Balloons left under the hot Sun may burst. Why?",
-      "options": [
-        "The volume of the balloon decreases under the hot Sun",
-        "Sunlight removes air particles from inside the balloon",
-        "Air particles move faster and collide harder, so the pressure increases",
-        "Air particles move slower, so the pressure in the balloon increases"
-      ],
-      "marks": 1
-    },
-    {
       "q": "When a drink is sucked out of its packet, the packet becomes compressed. Why?",
       "options": [
         "Gravity pulls the sides of the packet towards each other",
@@ -205,36 +155,6 @@
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-8-set-2/S1_Q20.png"
-    },
-    {
-      "q": "How does a vacuum cleaner pick up dust?",
-      "options": [
-        "The dust is attracted only by electrostatic charges on the cleaner",
-        "The fan lowers the air pressure inside, so atmospheric pressure pushes the dust in",
-        "The fan increases the air pressure inside and pulls the dust into the cleaner",
-        "The vacuum cleaner produces a magnetic force that attracts the dust"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Why are two holes made on a can of condensed milk before pouring?",
-      "options": [
-        "To let the milk evaporate faster through the holes",
-        "To reduce the weight of the can before pouring",
-        "To increase the air pressure inside the can of milk",
-        "To balance the air pressure inside and outside the can"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Air bubbles blown into the bottom of a basin of water become larger as they rise. Why?",
-      "options": [
-        "The water pushes more air into the bubbles",
-        "Liquid pressure decreases as the depth decreases",
-        "Liquid pressure increases as the depth decreases",
-        "The bubbles absorb more air from the water"
-      ],
-      "marks": 1
     },
     {
       "q": "The graph shows the atmospheric pressure at different altitudes. What is the atmospheric pressure at an altitude of 3 000 m?",
@@ -281,32 +201,12 @@
       "image": "img/science-tingkatan-2-bab-8-set-2/S1_Q27.png"
     },
     {
-      "q": "A climber at the peak of a high mountain finds it harder to breathe. What is the reason?",
-      "options": [
-        "The gravitational force is stronger at the peak of the mountain",
-        "The atmospheric pressure is high because the air is heavier there",
-        "The temperature at the peak of the mountain is very high",
-        "The atmospheric pressure is low because there are fewer air molecules"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Why do football boots have studs on their soles?",
       "options": [
         "To decrease the pressure so the boots slide easily",
         "To increase the pressure so the boots grip the field",
         "To make the boots lighter for running",
         "To increase the surface area touching the field"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which situations use atmospheric pressure? I. Using a plunger to clear a blocked sink II. Sucking a drink through a straw III. Drawing liquid into a syringe IV. A dam wall that is thicker at the base",
-      "options": [
-        "I, III and IV only",
-        "II and IV only",
-        "I, II and III only",
-        "I and IV only"
       ],
       "marks": 1
     }

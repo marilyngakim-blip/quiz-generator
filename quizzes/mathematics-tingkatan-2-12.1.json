@@ -14,32 +14,12 @@
       "marks": 1
     },
     {
-      "q": "Find the mode of the data: 4, 5, 2, 3, 4, 4, 5",
-      "options": [
-        "4",
-        "5",
-        "2",
-        "3"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Find the mode of the data: 2, 4, 6, 8, 10",
       "options": [
         "2",
         "No mode",
         "6",
         "10"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The daily pocket money of five students is RM5, RM8, RM3, RM7 and RM5. Find the median.",
-      "options": [
-        "RM5",
-        "RM7",
-        "RM5.60",
-        "RM3"
       ],
       "marks": 1
     },
@@ -60,16 +40,6 @@
         "23",
         "24",
         "21"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Find the mean of RM3, RM4, RM4, RM6 and RM8.",
-      "options": [
-        "RM6",
-        "RM4",
-        "RM25",
-        "RM5"
       ],
       "marks": 1
     },
@@ -191,62 +161,12 @@
       "image": "img/mathematics-tingkatan-2-12.1/S1_Q18.png"
     },
     {
-      "q": "Find the midpoint of the class 70 − 74.",
-      "options": [
-        "70",
-        "72",
-        "144",
-        "74"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The mean of a set of data is RM3. If each value is increased by RM2, what is the new mean?",
-      "options": [
-        "RM15",
-        "RM3",
-        "RM6",
-        "RM5"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The mean of a set of data is RM3. If each value is multiplied by 3, what is the new mean?",
-      "options": [
-        "RM27",
-        "RM9",
-        "RM6",
-        "RM3"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which measure of central tendency is most affected by an extreme value?",
-      "options": [
-        "None of them",
-        "Median",
-        "Mean",
-        "Mode"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The pocket money of 5 students is RM3, RM4, RM4, RM6 and RM8. If RM8 is changed to RM32, which statement is true?",
       "options": [
         "Both the mean and the median increase",
         "The median increases but the mean stays the same",
         "The mode changes from RM4 to RM32",
         "The mean increases but the median stays the same"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The mean of five numbers is 8. Four of the numbers are 6, 7, 9 and 10. Find the fifth number.",
-      "options": [
-        "40",
-        "8",
-        "6",
-        "32"
       ],
       "marks": 1
     },
@@ -260,17 +180,6 @@
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-12.1/S1_Q25.png"
-    },
-    {
-      "q": "Based on the dot plot of cans of drinks for 26 students, find the median.",
-      "options": [
-        "4 cans",
-        "3.5 cans",
-        "3 cans",
-        "2 cans"
-      ],
-      "marks": 1,
-      "image": "img/mathematics-tingkatan-2-12.1/S1_Q16.png"
     },
     {
       "q": "A shoe shop wants to know which shoe size to order the most. Which measure should it use?",
@@ -299,16 +208,6 @@
         "72",
         "82",
         "122"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The data 2, 4, 4, k, 8 has a mean of 5. Find the value of k.",
-      "options": [
-        "7",
-        "5",
-        "25",
-        "6"
       ],
       "marks": 1
     }

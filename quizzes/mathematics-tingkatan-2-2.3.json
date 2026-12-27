@@ -4,42 +4,12 @@
   "createdAt": "2026-12-03T04:04:01.009Z",
   "questions": [
     {
-      "q": "Simplify 2x² − 2(4x + 5).",
-      "options": [
-        "2x² − 8x + 5",
-        "2x² − 8x + 10",
-        "2x² + 8x − 10",
-        "2x² − 8x − 10"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Simplify 4w(w − 2) − 5.",
-      "options": [
-        "4w² − 2w − 5",
-        "4w² − 8w − 5",
-        "4w² − 8w + 5",
-        "4w² − 13"
-      ],
-      "marks": 1
-    },
-    {
       "q": "3y/5 + 8y/5 =",
       "options": [
         "11y/10",
         "24y/5",
         "11y/5",
         "11y²/5"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "y/(2x) − 3y/(2x) =",
-      "options": [
-        "−y/x",
-        "y/x",
-        "−2y/x",
-        "−y/(2x)"
       ],
       "marks": 1
     },
@@ -124,16 +94,6 @@
       "marks": 1
     },
     {
-      "q": "Simplify 5a/(a + 2b) ÷ 2ab/(3a + 6b).",
-      "options": [
-        "15/(2b)",
-        "15a/(2b)",
-        "10/(3b)",
-        "15/(2ab)"
-      ],
-      "marks": 1
-    },
-    {
       "q": "(3m + 2n)/(m − 2n) − (m − 5n)/(m − 2n) =",
       "options": [
         "(2m − 3n)/(m − 2n)",
@@ -164,32 +124,12 @@
       "marks": 1
     },
     {
-      "q": "Simplify (9k² − 12k + 4)/[(3k + 2)(3k − 2)].",
-      "options": [
-        "(3k + 2)/(3k − 2)",
-        "1",
-        "(3k − 2)/(3k + 2)",
-        "(3k − 2)²/(3k + 2)"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Simplify (12m − 18m²)/(4n² − 16n) × n/m.",
       "options": [
         "3(2 − 3m)/[2(n + 4)]",
         "(2 − 3m)/(n − 4)",
         "6(2 − 3m)/(n − 4)",
         "3(2 − 3m)/[2(n − 4)]"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Simplify (a − b)/(3a + b) ÷ (a − b)²/(6a + 2b).",
-      "options": [
-        "2(a − b)",
-        "2/(a − b)",
-        "1/[2(a − b)]",
-        "(a − b)/2"
       ],
       "marks": 1
     },
@@ -214,16 +154,6 @@
       "marks": 1
     },
     {
-      "q": "Simplify (x² − 4)/(3x) × 6/(x + 2).",
-      "options": [
-        "2(x + 2)/x",
-        "(x − 2)/(2x)",
-        "2(x − 2)/x",
-        "2(x − 2)/(3x)"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Jumrang is paid RMx per hour. Gurdip is paid RM3 per hour less than twice Jumrang's pay. How much is Gurdip paid if he works (x + 2) hours?",
       "options": [
         "RM(2x² − x − 6)",
@@ -242,17 +172,6 @@
         "14 + 8x"
       ],
       "marks": 1
-    },
-    {
-      "q": "The diagram shows a rectangular cake (3x + 2) cm long and (x + 2) cm wide. It is cut into 6 equal parts along the length and 3 equal parts along the width. What is the area of each piece?",
-      "options": [
-        "(3x + 2)(x + 2)/18 cm²",
-        "(3x + 2)(x + 2)/9 cm²",
-        "(3x + 2)(x + 2)/3 cm²",
-        "(4x + 4)/18 cm²"
-      ],
-      "marks": 1,
-      "image": "img/mathematics-tingkatan-2-2.3/S2_Q33.png"
     },
     {
       "q": "The diagram shows a wall (x + 5) m long and (3x − 2) m wide with a door (x − 1) m by x m. What is the area of the wall to be covered with wallpaper (not including the door)?",
@@ -277,32 +196,12 @@
       "image": "img/mathematics-tingkatan-2-2.3/S2_Q35.png"
     },
     {
-      "q": "Ahmad says that 1/a + 1/b = 2/(a + b). Which statement is correct?",
-      "options": [
-        "Correct; add the numerators and the denominators",
-        "Wrong; 1/a + 1/b = 2/(ab)",
-        "Wrong; 1/a + 1/b = 1/(a + b)",
-        "Wrong; 1/a + 1/b = (a + b)/(ab)"
-      ],
-      "marks": 1
-    },
-    {
       "q": "A car travels (x² − 25) km in (x + 5) hours. What is its average speed?",
       "options": [
         "(x + 5) km/h",
         "(x − 25) km/h",
         "(x − 5) km/h",
         "(x² − 5) km/h"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Simplify (p − q)²/(q² − p²).",
-      "options": [
-        "(p − q)/(p + q)",
-        "(q − p)/(p + q)",
-        "−1",
-        "(p + q)/(q − p)"
       ],
       "marks": 1
     }

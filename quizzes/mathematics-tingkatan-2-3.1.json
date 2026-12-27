@@ -65,26 +65,6 @@
       "marks": 1
     },
     {
-      "q": "Express m as the subject of the formula b = 2s − m.",
-      "options": [
-        "m = 2s − b",
-        "m = 2s + b",
-        "m = b + 2s",
-        "m = b − 2s"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Express p as the subject of the formula q = √p.",
-      "options": [
-        "p = √q",
-        "p = q/2",
-        "p = q²",
-        "p = 2q"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Badrul receives RM5 pocket money each school day and spends RM4.50. Which formula gives his savings, S, after d school days?",
       "options": [
         "S = 5d",
@@ -105,32 +85,12 @@
       "marks": 1
     },
     {
-      "q": "Given c = 4d + 8, find the value of c when d = 2.",
-      "options": [
-        "10",
-        "16",
-        "24",
-        "14"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Given c = 4d + 8, find the value of d when c = 10.",
       "options": [
         "2",
         "⁠1/2",
         "⁠4.5",
         "−1/2"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Express u as the subject of the formula v = u + at.",
-      "options": [
-        "u = (v − a)/t",
-        "u = v − at",
-        "u = v + at",
-        "u = at − v"
       ],
       "marks": 1
     },
@@ -145,42 +105,12 @@
       "marks": 1
     },
     {
-      "q": "Express m as the subject of the formula a = 5/(2m).",
-      "options": [
-        "m = 2a/5",
-        "m = 5a/2",
-        "m = 10a",
-        "m = 5/(2a)"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Express m as the subject of the formula (m − n)/(−3) = t.",
-      "options": [
-        "m = 3t − n",
-        "m = −3t − n",
-        "m = n + 3t",
-        "m = n − 3t"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Given m = ¼(p − q)², find the possible values of q when m = 16 and p = 3.",
       "options": [
         "−5 only",
         "−5 or 11",
         "5 or −11",
         "11 only"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Given 4p = 18 − 5q, find the value of q when p = 2.",
-      "options": [
-        "2",
-        "10",
-        "5",
-        "−2"
       ],
       "marks": 1
     },
@@ -248,16 +178,6 @@
       "image": "img/mathematics-tingkatan-2-3.1/S1_Q24.png"
     },
     {
-      "q": "A shirt costs RM35 with a 20% discount and a pair of trousers costs RM50 with a 10% discount. Which formula gives the total cost, z (in RM), of x shirts and y pairs of trousers after the discounts?",
-      "options": [
-        "z = 28x + 45y",
-        "z = 28x + 40y",
-        "z = 35x + 50y",
-        "z = 7x + 5y"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The perimeter of the isosceles triangle in the diagram is P = a + 2b. Express b as the subject of the formula.",
       "options": [
         "b = (P + a)/2",
@@ -267,26 +187,6 @@
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-3.1/S1_Q26.png"
-    },
-    {
-      "q": "Given 3u/5 = 4r + s, find the value of u when r = 5 and s = −2.",
-      "options": [
-        "18",
-        "⁠10.8",
-        "30",
-        "54"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Simple interest is given by I = Prt/100. Express r as the subject of the formula.",
-      "options": [
-        "r = I/(100Pt)",
-        "r = 100I/(Pt)",
-        "r = IPt/100",
-        "r = 100Pt/I"
-      ],
-      "marks": 1
     },
     {
       "q": "The kinetic energy of an object is E = ½mv². Find the value of v (v > 0) when E = 100 and m = 8.",

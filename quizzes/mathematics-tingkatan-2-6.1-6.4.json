@@ -15,26 +15,6 @@
       "image": "img/mathematics-tingkatan-2-6.1-6.4/S1_Q1.png"
     },
     {
-      "q": "How many faces does a triangular prism have?",
-      "options": [
-        "3",
-        "5",
-        "6",
-        "9"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "How many edges does a square-based pyramid have?",
-      "options": [
-        "6",
-        "4",
-        "8",
-        "5"
-      ],
-      "marks": 1
-    },
-    {
       "q": "How many vertices does a cuboid have?",
       "options": [
         "12",
@@ -96,16 +76,6 @@
       "marks": 1
     },
     {
-      "q": "Which formula gives the volume of a cylinder with radius r and height h?",
-      "options": [
-        "2πrh",
-        "2πr² + 2πrh",
-        "⅓πr²h",
-        "πr²h"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which formula gives the surface area of a sphere with radius r?",
       "options": [
         "(4/3)πr³",
@@ -127,16 +97,6 @@
       "image": "img/mathematics-tingkatan-2-6.1-6.4/S1_Q12.png"
     },
     {
-      "q": "Find the total surface area of a cuboid measuring 8 cm × 5 cm × 3 cm.",
-      "options": [
-        "316 cm²",
-        "158 cm²",
-        "120 cm²",
-        "79 cm²"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Find the total surface area of a closed cylinder with radius 7 cm and height 10 cm. (Use π = 22/7)",
       "options": [
         "594 cm²",
@@ -147,42 +107,12 @@
       "marks": 1
     },
     {
-      "q": "Find the volume of a cylinder with radius 7 cm and height 10 cm. (Use π = 22/7)",
-      "options": [
-        "4 620 cm³",
-        "1 540 cm³",
-        "154 cm³",
-        "440 cm³"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Find the volume of a cone with radius 7 cm and height 12 cm. (Use π = 22/7)",
       "options": [
         "616 cm³",
         "308 cm³",
         "1 848 cm³",
         "924 cm³"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Find the volume of a pyramid with a square base of side 6 cm and height 10 cm.",
-      "options": [
-        "120 cm³",
-        "180 cm³",
-        "360 cm³",
-        "60 cm³"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Find the surface area of a sphere with radius 7 cm. (Use π = 22/7)",
-      "options": [
-        "308 cm²",
-        "1 232 cm²",
-        "154 cm²",
-        "616 cm²"
       ],
       "marks": 1
     },
@@ -229,32 +159,12 @@
       "marks": 1
     },
     {
-      "q": "A cube has a volume of 64 cm³. What is its total surface area?",
-      "options": [
-        "16 cm²",
-        "384 cm²",
-        "96 cm²",
-        "64 cm²"
-      ],
-      "marks": 1
-    },
-    {
       "q": "A water tank in the shape of a cuboid measures 50 cm × 40 cm × 30 cm. How many litres of water can it hold when full? (1 litre = 1 000 cm³)",
       "options": [
         "600 litres",
         "6 litres",
         "60 000 litres",
         "60 litres"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A cylinder has a volume of 1 540 cm³ and a radius of 7 cm. What is its height? (Use π = 22/7)",
-      "options": [
-        "10 cm",
-        "20 cm",
-        "5 cm",
-        "70 cm"
       ],
       "marks": 1
     },
@@ -286,16 +196,6 @@
         "20 litres",
         "96 litres",
         "48 litres"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A metal cuboid measuring 22 cm × 14 cm × 4 cm is melted and made into a cylinder with radius 7 cm. What is the height of the cylinder? (Use π = 22/7)",
-      "options": [
-        "8 cm",
-        "11 cm",
-        "4 cm",
-        "16 cm"
       ],
       "marks": 1
     },

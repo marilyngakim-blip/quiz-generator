@@ -54,16 +54,6 @@
       "marks": 1
     },
     {
-      "q": "In which year was Halley's Comet last seen passing the Earth?",
-      "options": [
-        "2061",
-        "1986",
-        "2007",
-        "1994"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The first direct collision of a comet with an object in the solar system happened in 1994 between",
       "options": [
         "the Shoemaker-Levy 9 comet and Mars",
@@ -94,36 +84,6 @@
       "marks": 1
     },
     {
-      "q": "Which object moves freely in space and does not have its own orbit around the Sun?",
-      "options": [
-        "Planet",
-        "Asteroid",
-        "Meteoroid",
-        "Comet"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which of the following has a head and a tail?",
-      "options": [
-        "Meteoroid",
-        "Comet",
-        "Asteroid",
-        "Meteorite"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What happens to the ice of a comet when it approaches the Sun?",
-      "options": [
-        "It turns into iron and nickel",
-        "It becomes harder and colder",
-        "It stays the same",
-        "It melts and turns into gas"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The diagram shows a comet at different positions in its orbit. Why does the tail always point away from the Sun?",
       "options": [
         "The Earth's gravity pulls the tail",
@@ -144,28 +104,6 @@
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-13-set-2/S1_Q13.png"
-    },
-    {
-      "q": "The diagram shows the parts of a comet. What is P?",
-      "options": [
-        "Orbit",
-        "Head",
-        "Ring",
-        "Tail"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-13-set-2/S1_Q15.png"
-    },
-    {
-      "q": "Based on the same diagram, the length of Q can reach up to",
-      "options": [
-        "150 000 000 km",
-        "1 000 km",
-        "42 km",
-        "250 000 km"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-13-set-2/S1_Q15.png"
     },
     {
       "q": "The table compares three objects in the solar system. What is X?",
@@ -222,16 +160,6 @@
       "marks": 1
     },
     {
-      "q": "What is the risk of a comet that slips out of its orbit?",
-      "options": [
-        "It may stop moving completely in space",
-        "It may become a bright star in the sky",
-        "It may turn into a new planet in space",
-        "It may hit the Earth at a high speed"
-      ],
-      "marks": 1
-    },
-    {
       "q": "What is one difference between a comet and an asteroid?",
       "options": [
         "A comet is made of rock and metal, but an asteroid is made of ice and dust",
@@ -263,16 +191,6 @@
       "image": "img/science-tingkatan-2-bab-13-set-2/S1_Q19.png"
     },
     {
-      "q": "A comet moves at 70 km s⁻¹ when it is near the Sun. How far does it travel in 1 hour?",
-      "options": [
-        "252 000 km",
-        "70 km",
-        "25 200 km",
-        "4 200 km"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which object is the most likely to burn as a meteor in the Earth's atmosphere?",
       "options": [
         "The planet Jupiter",
@@ -283,32 +201,12 @@
       "marks": 1
     },
     {
-      "q": "Why does a comet appear to have a long tail only when it is near the Sun?",
-      "options": [
-        "The comet is far from the Sun's gravity, so the tail grows",
-        "The Earth's atmosphere gives the comet its tail",
-        "Heat from the Sun melts its ice, and the gas is blown away",
-        "The comet collides with asteroids near the Sun"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which action can scientists take if an asteroid is found to be on a collision course with the Earth?",
       "options": [
         "Move the Earth to a new orbit",
         "Pull it closer with a magnet",
         "Destroy it or change its course",
         "Let it pass because it is harmless"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which statements about comets are correct? I. A comet has a head and a tail II. A comet travels around the Sun in an elliptical orbit III. The tail of a comet always points away from the Sun IV. A comet is made of iron and nickel",
-      "options": [
-        "I, II and III only",
-        "II and IV only",
-        "I and IV only",
-        "I, III and IV only"
       ],
       "marks": 1
     }

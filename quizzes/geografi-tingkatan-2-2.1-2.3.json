@@ -34,16 +34,6 @@
       "marks": 1
     },
     {
-      "q": "Nilai garisan timuran semakin bertambah ke arah",
-      "options": [
-        "Selatan",
-        "Timur",
-        "Barat",
-        "Utara"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Nilai garisan utaraan semakin bertambah ke arah",
       "options": [
         "Selatan",
@@ -74,16 +64,6 @@
       "marks": 1
     },
     {
-      "q": "Rujukan grid 4 angka lebih sesuai digunakan untuk menentukan kedudukan",
-      "options": [
-        "Kawasan yang luas dalam satu segi empat grid",
-        "Objek kecil seperti telaga secara spesifik",
-        "Bangunan seperti sekolah, masjid dan balai polis",
-        "Puncak bukit dan stesen trigonometri dengan tepat"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Rujukan grid 6 angka digunakan untuk menentukan kedudukan",
       "options": [
         "Objek atau ciri geografi yang kecil secara spesifik",
@@ -104,16 +84,6 @@
       "marks": 1
     },
     {
-      "q": "Antara berikut, yang manakah sesuai dinyatakan menggunakan rujukan grid 6 angka?",
-      "options": [
-        "Kawasan perlombongan",
-        "Kawasan hutan",
-        "Kawasan pertanian",
-        "Masjid"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Garisan grid ialah garisan dalam peta topografi yang dilukis secara",
       "options": [
         "Bulat dan berliku",
@@ -122,17 +92,6 @@
         "Condong dan melengkung"
       ],
       "marks": 1
-    },
-    {
-      "q": "Peta di bawah ialah peta topografi Kuala Krau. Apakah rujukan grid 4 angka bagi Kg. Raya?",
-      "options": [
-        "RG 3154",
-        "RG 3253",
-        "RG 5331",
-        "RG 3153"
-      ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S3_Q16.png"
     },
     {
       "q": "Berdasarkan peta, apakah rujukan grid 4 angka bagi Kg. Jambu?",
@@ -144,26 +103,6 @@
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S3_Q16.png"
-    },
-    {
-      "q": "Nilai rujukan grid 4 angka merujuk penjuru manakah bagi segi empat grid?",
-      "options": [
-        "Barat daya",
-        "Barat laut",
-        "Timur laut",
-        "Tenggara"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Rujukan grid 6 angka kilang ialah RG 314533. Apakah nilai garisan timurannya?",
-      "options": [
-        "314",
-        "3145",
-        "4533",
-        "533"
-      ],
-      "marks": 1
     },
     {
       "q": "Untuk membaca rujukan grid 6 angka, jarak di antara dua garisan grid dibahagikan kepada",
@@ -218,16 +157,6 @@
       "image": "img/geografi-tingkatan-2/S3_Q25.png"
     },
     {
-      "q": "Antara pernyataan berikut, yang manakah BENAR tentang garisan timuran? I. Dilukis secara menegak II. Nilainya semakin bertambah ke arah timur III. Nilainya dibaca selepas nilai garisan utaraan IV. Menunjukkan kedudukan sesuatu tempat ke arah timur",
-      "options": [
-        "I dan II sahaja",
-        "I, II, III dan IV",
-        "I, II dan IV sahaja",
-        "II, III dan IV sahaja"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Peta topografi dilukis menggunakan",
       "options": [
         "Gambar foto sebenar sahaja",
@@ -236,27 +165,6 @@
         "Graf dan carta"
       ],
       "marks": 1
-    },
-    {
-      "q": "Antara berikut, yang manakah BUKAN ciri peta topografi?",
-      "options": [
-        "Mempunyai petunjuk",
-        "Tidak mempunyai skala",
-        "Mempunyai garisan grid",
-        "Mempunyai tajuk"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Berdasarkan peta topografi Kuala Krau, masjid terletak dalam segi empat grid",
-      "options": [
-        "RG 2951",
-        "RG 5128",
-        "RG 2851",
-        "RG 2852"
-      ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S3_Q16.png"
     },
     {
       "q": "Berdasarkan peta, di arah manakah Kg. Raya dari Kg. Timbau?",
@@ -287,16 +195,6 @@
         "Rujukan grid 6 angka kerana kawasannya luas",
         "Rujukan grid 4 angka kerana objeknya kecil",
         "Rujukan grid 6 angka kerana ladang ialah objek kecil"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Antara rujukan grid 6 angka berikut, yang manakah terletak dalam segi empat grid RG 3053?",
-      "options": [
-        "RG 317534",
-        "RG 307534",
-        "RG 307544",
-        "RG 537304"
       ],
       "marks": 1
     },

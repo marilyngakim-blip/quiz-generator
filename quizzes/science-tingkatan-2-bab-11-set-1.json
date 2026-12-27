@@ -24,26 +24,6 @@
       "marks": 1
     },
     {
-      "q": "During the nuclear reaction in the core of a star, hydrogen turns into",
-      "options": [
-        "helium",
-        "nitrogen",
-        "carbon",
-        "oxygen"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A newly formed star is known as a",
-      "options": [
-        "white dwarf",
-        "neutron star",
-        "red giant",
-        "protostar"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which characteristics are used to classify stars?",
       "options": [
         "Speed, orbit, number of planets and age of the star",
@@ -69,16 +49,6 @@
         "supergiant stars",
         "dwarf stars",
         "neutron stars",
-        "protostars"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Really small stars are called",
-      "options": [
-        "giant stars",
-        "dwarf stars",
-        "supergiant stars",
         "protostars"
       ],
       "marks": 1
@@ -110,16 +80,6 @@
         "A newly formed star inside a large nebula",
         "A large cloud of dust and gases in space",
         "A small, cool star at the end of its life cycle"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "When the outer layer of a star expands and the star appears red, it is called a",
-      "options": [
-        "white dwarf",
-        "protostar",
-        "black hole",
-        "red giant"
       ],
       "marks": 1
     },
@@ -157,33 +117,12 @@
       "image": "img/science-tingkatan-2-bab-11-set-1/S1_Q15.png"
     },
     {
-      "q": "Why does the globe of gas in a nebula shrink and become dense?",
-      "options": [
-        "The Sun pulls all of the gas towards it",
-        "The strong gravitational force pulls it inwards",
-        "The gas cools down and freezes into ice",
-        "The nuclear reaction in the core pushes it outwards"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The table shows the colours of stars and their surface temperatures. What is the colour of a star with a surface temperature of 5 500 K?",
       "options": [
         "Orange",
         "Yellow",
         "White",
         "Red"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-11-set-1/S1_Q17.png"
-    },
-    {
-      "q": "Based on the same table, a star has a surface temperature of 20 000 K. What is its colour?",
-      "options": [
-        "White",
-        "Yellowish-white",
-        "Bluish-white",
-        "Blue"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-11-set-1/S1_Q17.png"
@@ -222,26 +161,6 @@
       "image": "img/science-tingkatan-2-bab-11-set-1/S1_Q21.png"
     },
     {
-      "q": "The brightness of a star depends on its",
-      "options": [
-        "colour, mass and age only",
-        "shape, orbit and number of planets",
-        "size, distance and surface temperature",
-        "age, speed and number of moons"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is formed after the supernova of a large star?",
-      "options": [
-        "A neutron star",
-        "A protostar",
-        "A red giant",
-        "A white dwarf"
-      ],
-      "marks": 1
-    },
-    {
       "q": "From the Earth, how can astronomers estimate the surface temperature of a star?",
       "options": [
         "By listening to its sound",
@@ -261,17 +180,6 @@
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-11-set-1/S1_Q17.png"
-    },
-    {
-      "q": "Based on the table of stars P, Q, R and S, which order shows increasing surface temperature?",
-      "options": [
-        "P, S, Q, R",
-        "R, Q, S, P",
-        "Q, R, S, P",
-        "R, S, Q, P"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-11-set-1/S1_Q19.png"
     },
     {
       "q": "Why does the Sun appear bigger and brighter than other stars?",
@@ -300,16 +208,6 @@
         "It will become a planet that orbits another nearby star",
         "It will expand into a red giant and later become a white dwarf",
         "It will shrink into a protostar and then form a new nebula"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which statements about the death of stars are correct? I. A red giant that is not massive becomes a white dwarf II. A supernova can be seen in daylight III. A super-large star forms a black hole IV. A white dwarf explodes into a supernova",
-      "options": [
-        "I, II and III only",
-        "I and IV only",
-        "I, III and IV only",
-        "II and IV only"
       ],
       "marks": 1
     }

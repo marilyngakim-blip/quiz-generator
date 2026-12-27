@@ -54,32 +54,12 @@
       "marks": 1
     },
     {
-      "q": "The gravity on the surface of a planet depends on its",
-      "options": [
-        "distance and temperature",
-        "mass and density",
-        "colour and size",
-        "number of moons"
-      ],
-      "marks": 1
-    },
-    {
       "q": "What is the gravity of the Earth?",
       "options": [
         "3.7 m s⁻²",
         "1.0 m s⁻²",
         "24.79 m s⁻²",
         "9.8 m s⁻²"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The further a planet is from the Sun, the",
-      "options": [
-        "more moons it has",
-        "longer the time it needs to orbit the Sun",
-        "shorter the time it needs to orbit the Sun",
-        "higher its surface temperature always is"
       ],
       "marks": 1
     },
@@ -100,16 +80,6 @@
         "oxygen, water vapour and minerals in the air",
         "plants, animals and microorganisms from other planets",
         "solar wind, harmful ultraviolet rays and radiation"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "About how much of the Earth's surface is covered in water?",
-      "options": [
-        "More than 71%",
-        "About 29%",
-        "About 50%",
-        "Less than 10%"
       ],
       "marks": 1
     },
@@ -179,17 +149,6 @@
       "image": "img/science-tingkatan-2-bab-12-set-2/S1_Q17.png"
     },
     {
-      "q": "Based on the same table, why is the gravity of Saturn only a little higher than the Earth's even though its mass is 95 times bigger?",
-      "options": [
-        "Saturn has a very high density",
-        "Saturn is the closest planet to the Sun",
-        "Saturn has a very small mass",
-        "Saturn has a very low density"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-12-set-2/S1_Q17.png"
-    },
-    {
       "q": "The table shows the tilt and direction of rotation of some planets. What is X?",
       "options": [
         "North to south",
@@ -199,37 +158,6 @@
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-12-set-2/S1_Q19.png"
-    },
-    {
-      "q": "Based on the direction of rotation of Venus, how does the Sun appear to move on Venus?",
-      "options": [
-        "It rises in the east and sets in the west",
-        "It rises in the west and sets in the east",
-        "It rises in the north and sets in the south",
-        "It never rises or sets"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-12-set-2/S1_Q19.png"
-    },
-    {
-      "q": "Why does the same side of the Moon always face the Earth?",
-      "options": [
-        "The Moon rotates much faster than it orbits the Earth",
-        "The Earth does not rotate on its own axis at all",
-        "It rotates and orbits the Earth in the same time",
-        "The Moon does not rotate on its own axis at all"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which characteristic makes the Earth suitable for living things?",
-      "options": [
-        "Its atmosphere blocks harmful ultraviolet rays",
-        "Its atmosphere is mostly carbon dioxide",
-        "It has the highest temperature in the solar system",
-        "It has no gravity to hold objects down"
-      ],
-      "marks": 1
     },
     {
       "q": "Mercury is extremely hot on the side facing the Sun but extremely cold on the dark side. Why?",
@@ -262,16 +190,6 @@
       "marks": 1
     },
     {
-      "q": "A rock has a mass of 10 kg. What is its weight on Jupiter? (Gravity on Jupiter = 24.79 m s⁻²)",
-      "options": [
-        "247.9 N",
-        "2.479 N",
-        "24.79 N",
-        "98 N"
-      ],
-      "marks": 1
-    },
-    {
       "q": "What will happen if the ecological footprint exceeds the ability of the Earth to renew its resources?",
       "options": [
         "The Earth will be depleted of its resources",
@@ -288,26 +206,6 @@
         "Using public transport and recycling waste",
         "Throwing away food every day",
         "Cutting down forests for new houses"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Why does Mercury orbit the Sun in a shorter time than the Earth?",
-      "options": [
-        "It has more moons than the Earth",
-        "It is further from the Sun, so its orbit is longer",
-        "It is bigger than the Earth",
-        "It is closer to the Sun, so its orbit is shorter"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which statements about the planets are correct? I. Planets further from the Sun take longer to orbit it II. Venus is hotter than Mercury because of the greenhouse effect III. Jupiter has high gravity because of its very high mass IV. All planets rotate from west to east",
-      "options": [
-        "I and IV only",
-        "II and IV only",
-        "I, II and III only",
-        "I, III and IV only"
       ],
       "marks": 1
     }

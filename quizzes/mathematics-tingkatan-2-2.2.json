@@ -24,32 +24,12 @@
       "marks": 1
     },
     {
-      "q": "What is the HCF of 8y and 12y?",
-      "options": [
-        "2y",
-        "4y",
-        "4",
-        "24y"
-      ],
-      "marks": 1
-    },
-    {
       "q": "What is the HCF of 10m² and 15mk?",
       "options": [
         "5",
         "5mk",
         "30m²k",
         "5m"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Factorise 5e + 10.",
-      "options": [
-        "5(e + 10)",
-        "5e(1 + 2)",
-        "10(e + 1)",
-        "5(e + 2)"
       ],
       "marks": 1
     },
@@ -105,16 +85,6 @@
       "marks": 1
     },
     {
-      "q": "Factorise x² + 6x + 8.",
-      "options": [
-        "(x + 1)(x + 8)",
-        "(x − 2)(x − 4)",
-        "(x + 6)(x + 2)",
-        "(x + 2)(x + 4)"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Factorise 9m² − 100.",
       "options": [
         "(9m + 10)(9m − 10)",
@@ -131,16 +101,6 @@
         "(m + 2)(m − 4)",
         "(m − 2)(m − 4)",
         "(m + 1)(m − 8)"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Factorise 2m² + 7m + 6.",
-      "options": [
-        "(2m + 1)(m + 6)",
-        "(2m + 2)(m + 3)",
-        "(2m + 3)(m + 2)",
-        "(2m − 3)(m − 2)"
       ],
       "marks": 1
     },
@@ -176,36 +136,6 @@
       "image": "img/mathematics-tingkatan-2-2.2/S1_Q23.png"
     },
     {
-      "q": "Factorise (m + 3)² − 16.",
-      "options": [
-        "(m − 7)(m + 1)",
-        "(m + 7)(m − 1)",
-        "(m + 13)(m − 13)",
-        "(m − 1)²"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Factorise 4(x − 1)² − 9.",
-      "options": [
-        "(2x + 1)(2x − 5)",
-        "(2x − 1)(2x + 5)",
-        "(2x + 2)(2x − 4)",
-        "4(x + 2)(x − 4)"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Factorise 2x² − 5x − 7.",
-      "options": [
-        "(2x − 7)(x + 1)",
-        "(2x + 7)(x − 1)",
-        "(2x − 1)(x + 7)",
-        "(x − 7)(2x + 1)"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Factorise −2y² − 9y + 5.",
       "options": [
         "(2y + 1)(−y + 5)",
@@ -235,26 +165,6 @@
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-2.2/S1_Q31.png"
-    },
-    {
-      "q": "Grandma has a chocolate bar (k² − 16) cm long. She divides it equally among her (k − 4) grandchildren. What length does each grandchild get?",
-      "options": [
-        "(k − 4) cm",
-        "(k + 4) cm",
-        "(k + 16) cm",
-        "(k² − 4) cm"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A square has an area of (9x² − 12x + 4) cm². What is the length of its side?",
-      "options": [
-        "(3x − 2) cm",
-        "(3x + 2) cm",
-        "(9x − 2) cm",
-        "(3x − 4) cm"
-      ],
-      "marks": 1
     },
     {
       "q": "Given x² − y² = 48 and x + y = 12, find the value of x − y.",
@@ -294,16 +204,6 @@
         "16",
         "32",
         "8"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Ali says that (2x + 4)(x + 1) is the complete factorisation of 2x² + 6x + 4. Which statement is correct?",
-      "options": [
-        "Correct; it is already completely factorised",
-        "Wrong; it should be (2x + 1)(x + 4)",
-        "Not complete; it should be 2(x + 2)(x + 1)",
-        "Not complete; it should be 2(x + 4)(x + 1)"
       ],
       "marks": 1
     }

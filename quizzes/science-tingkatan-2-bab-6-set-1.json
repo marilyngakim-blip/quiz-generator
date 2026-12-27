@@ -4,16 +4,6 @@
   "createdAt": "2026-12-14T08:52:42.565Z",
   "questions": [
     {
-      "q": "The pH value of an acid is",
-      "options": [
-        "more than 7",
-        "exactly 7",
-        "exactly 14",
-        "less than 7"
-      ],
-      "marks": 1
-    },
-    {
       "q": "An alkali tastes",
       "options": [
         "salty",
@@ -54,16 +44,6 @@
       "marks": 1
     },
     {
-      "q": "What is the pH value of a neutral solution?",
-      "options": [
-        "0",
-        "7",
-        "1",
-        "14"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The pH scale ranges from",
       "options": [
         "1 to 10",
@@ -94,16 +74,6 @@
       "marks": 1
     },
     {
-      "q": "Which acid is found in vinegar?",
-      "options": [
-        "Tartaric acid",
-        "Carbonic acid",
-        "Sulphuric acid",
-        "Ethanoic acid"
-      ],
-      "marks": 1
-    },
-    {
       "q": "An indicator is",
       "options": [
         "a colouring that changes colour based on the substance tested",
@@ -114,31 +84,10 @@
       "marks": 1
     },
     {
-      "q": "Which alkali is used to produce fertilisers?",
-      "options": [
-        "Magnesium hydroxide",
-        "Sodium hydroxide",
-        "Ammonia",
-        "Aluminium hydroxide"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The diagram shows substances P, Q, R and S on the pH scale. Which substance is the strongest acid?",
       "options": [
         "Q",
         "S",
-        "P",
-        "R"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-6-set-1/S1_Q13.png"
-    },
-    {
-      "q": "Based on the same diagram, which substance turns phenolphthalein pink?",
-      "options": [
-        "S",
-        "Q",
         "P",
         "R"
       ],
@@ -190,16 +139,6 @@
       "image": "img/science-tingkatan-2-bab-6-set-1/S1_Q17.png"
     },
     {
-      "q": "When universal indicator is added to liquid X, its colour changes from green to red. What colour will methyl orange show in liquid X?",
-      "options": [
-        "Pink",
-        "Blue",
-        "Red",
-        "Yellow"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The table shows the effect of water on acids and alkalis. What can be concluded?",
       "options": [
         "Water changes acids into alkalis and alkalis into acids",
@@ -209,16 +148,6 @@
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-6-set-1/S1_Q20.png"
-    },
-    {
-      "q": "Why must the magnesium ribbon be cleaned with sandpaper before it is put into the acid?",
-      "options": [
-        "To make the acid more concentrated",
-        "To remove the oxide layer on its surface",
-        "To add more hydrogen to the ribbon",
-        "To make the ribbon heavier and stronger"
-      ],
-      "marks": 1
     },
     {
       "q": "The table shows the pH values of five solutions. Which solution is a weak alkali?",
@@ -254,26 +183,6 @@
       "image": "img/science-tingkatan-2-bab-6-set-1/S1_Q24.png"
     },
     {
-      "q": "Which arrangement shows the substances in decreasing order of pH value?",
-      "options": [
-        "Bitter gourd juice, mineral water, orange juice, hydrochloric acid",
-        "Hydrochloric acid, orange juice, mineral water, bitter gourd juice",
-        "Orange juice, hydrochloric acid, bitter gourd juice, mineral water",
-        "Mineral water, bitter gourd juice, hydrochloric acid, orange juice"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Predict the pH value of rain water in an industrial area, and why.",
-      "options": [
-        "Less than 7, because gases from factories dissolve in it",
-        "More than 7, because rain water has no impurities",
-        "Exactly 7, because rain water is always pure",
-        "More than 7, because factories release ammonia only"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Grace added phenolphthalein to colourless solution M and it remained colourless. What is the best conclusion?",
       "options": [
         "M may be acidic or neutral, so test it with universal indicator",
@@ -290,16 +199,6 @@
         "Heat the pH paper before putting it in the gas",
         "Put dry pH paper into the gas directly",
         "Dissolve the gas in distilled water, then test it"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is the advantage of using universal indicator compared to litmus paper?",
-      "options": [
-        "It can be used without any water in the test",
-        "It shows the pH value, so the strength can be known",
-        "It does not change colour in any alkali at all",
-        "It only shows whether a substance is acidic or not"
       ],
       "marks": 1
     },

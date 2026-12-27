@@ -4,16 +4,6 @@
   "createdAt": "2026-12-09T07:46:31.284Z",
   "questions": [
     {
-      "q": "What is the boiling point of pure water?",
-      "options": [
-        "110°C",
-        "90°C",
-        "100°C",
-        "0°C"
-      ],
-      "marks": 1
-    },
-    {
       "q": "What is the density of pure water?",
       "options": [
         "0.5 g cm⁻³",
@@ -84,42 +74,12 @@
       "marks": 1
     },
     {
-      "q": "Evaporation of water happens",
-      "options": [
-        "at any temperature at the surface of the water",
-        "only at 0°C at the surface of the water",
-        "only when the water is heated until it boils",
-        "only at 100°C throughout the whole liquid"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which of the following is an application of the evaporation of water?",
       "options": [
         "Getting sea salt from seawater",
         "Stirring sugar into hot tea",
         "Making ice cubes in a freezer",
         "Melting butter in a hot pan"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A solute is",
-      "options": [
-        "a mixture that cannot dissolve more solute",
-        "a cloudy mixture of undissolved particles",
-        "a liquid that dissolves a substance",
-        "a substance that can dissolve in a liquid"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which mixture forms a suspension?",
-      "options": [
-        "Table salt in water",
-        "Sugar in water",
-        "Copper(II) sulphate in water",
-        "Chalk powder in water"
       ],
       "marks": 1
     },
@@ -157,17 +117,6 @@
       "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q15.png"
     },
     {
-      "q": "Based on the volumes of gas in the same diagram, what can be inferred?",
-      "options": [
-        "A water molecule has two hydrogen atoms for each oxygen atom",
-        "A water molecule is made up of hydrogen and chlorine atoms",
-        "A water molecule has the same number of hydrogen and oxygen atoms",
-        "A water molecule has two oxygen atoms for each hydrogen atom"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q15.png"
-    },
-    {
       "q": "The graph shows the temperatures of K and L when they are heated. What is the boiling point of L?",
       "options": [
         "98°C",
@@ -190,16 +139,6 @@
       "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q17.png"
     },
     {
-      "q": "In cold countries, salt is sprinkled on icy roads. Why?",
-      "options": [
-        "Salt raises the melting point of ice, so the ice melts",
-        "Salt lowers the melting point of ice, so the ice melts",
-        "Salt raises the boiling point of water on the road",
-        "Salt makes the ice harder so cars do not slip"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The table shows the results of an experiment. What is the manipulated variable?",
       "options": [
         "Temperature of the surroundings",
@@ -209,16 +148,6 @@
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q20.png"
-    },
-    {
-      "q": "Wet clothes take a longer time to dry on a rainy day. Why?",
-      "options": [
-        "The temperature is higher, so evaporation is faster",
-        "The air is humid, so the rate of evaporation is lower",
-        "The air is dry, so the rate of evaporation is lower",
-        "The clothes have a larger exposed surface area"
-      ],
-      "marks": 1
     },
     {
       "q": "The diagram shows three beakers of copper(II) sulphate solution. Which beaker contains a saturated solution?",
@@ -274,42 +203,12 @@
       "marks": 1
     },
     {
-      "q": "Ikram wants to check whether the water in a bottle is pure. What is the best way?",
-      "options": [
-        "Check that the water is colourless and clear",
-        "Check that it freezes at 0°C and boils at 100°C",
-        "Check that the water has no smell at all",
-        "Check that the water has no taste at all"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Johan felt pain when his body hit the surface of the pool flat. What is the best explanation?",
-      "options": [
-        "The high surface tension of water resisted his body",
-        "The water was too dense for his body to enter",
-        "The adhesive force pushed the water away from him",
-        "Capillary action pulled his body down quickly"
-      ],
-      "marks": 1
-    },
-    {
       "q": "A farmer wants his wet paddy to dry as quickly as possible. What is the best condition?",
       "options": [
         "Pile it up high in a cool and closed store",
         "Pile it up high on a hot, dry and windy day",
         "Spread it thinly on a cool, humid and still day",
         "Spread it thinly on a hot, dry and windy day"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Aliya found that 3 spatulas of salt make a saturated solution in 50 ml of water. How many spatulas of salt will make a saturated solution in 100 ml of water at the same temperature?",
-      "options": [
-        "5",
-        "3",
-        "6",
-        "9"
       ],
       "marks": 1
     }

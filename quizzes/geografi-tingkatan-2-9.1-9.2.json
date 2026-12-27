@@ -4,16 +4,6 @@
   "createdAt": "2026-12-14T09:50:08.326Z",
   "questions": [
     {
-      "q": "Apakah maksud pemanasan global?",
-      "options": [
-        "Pertukaran empat musim di kawasan beriklim sederhana akibat peredaran bumi",
-        "Kejadian hujan lebat yang luar biasa akibat penurunan suhu Lautan Pasifik",
-        "Penurunan suhu atmosfera bumi secara berterusan akibat litupan salji",
-        "Peningkatan suhu atmosfera bumi secara berterusan akibat kesan rumah hijau"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Apakah maksud global?",
       "options": [
         "Berlaku dan mempengaruhi satu kawasan kecil sahaja",
@@ -84,16 +74,6 @@
       "marks": 1
     },
     {
-      "q": "Simbol CO bermaksud",
-      "options": [
-        "Kobalt",
-        "Karbon monoksida",
-        "Karbon dioksida",
-        "Klorofluorokarbon"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Simbol NO2 bermaksud",
       "options": [
         "Nitrus oksida",
@@ -104,32 +84,12 @@
       "marks": 1
     },
     {
-      "q": "Aktiviti pertanian membebaskan gas",
-      "options": [
-        "Metana dan nitrus oksida",
-        "CFC dan nitrogen dioksida",
-        "Oksigen dan hidrogen",
-        "Sulfur dioksida dan karbon monoksida"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Pembakaran terbuka membebaskan gas",
       "options": [
         "Nitrus oksida",
         "Metana",
         "Oksigen",
         "Karbon dioksida"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Bagaimanakah aktiviti pertanian menyumbang kepada pemanasan global?",
-      "options": [
-        "Penggunaan tenaga suria untuk mengepam air ke sawah",
-        "Penanaman pokok buah-buahan di sekitar kawasan rumah",
-        "Penggunaan racun serangga dan baja kimia secara berlebihan",
-        "Penggunaan baja kompos dan baja organik secara terkawal"
       ],
       "marks": 1
     },
@@ -154,16 +114,6 @@
       "marks": 1
     },
     {
-      "q": "Gas manakah dibebaskan oleh aktiviti perindustrian?",
-      "options": [
-        "Karbon dioksida, nitrogen dioksida dan CFC",
-        "Oksigen, nitrogen, hidrogen dan helium",
-        "Metana dan nitrus oksida daripada sawah sahaja",
-        "Sulfur dioksida dan karbon monoksida sahaja"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Jadual di bawah menunjukkan sumber gas rumah hijau. Berdasarkan jadual, gas manakah dibebaskan oleh pengangkutan?",
       "options": [
         "Metana dan nitrus oksida sahaja",
@@ -173,26 +123,6 @@
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S19_Q20.png"
-    },
-    {
-      "q": "Letusan gunung berapi membebaskan gas",
-      "options": [
-        "Oksigen, hidrogen, nitrogen dan helium",
-        "Klorofluorokarbon, nitrogen dioksida dan metana",
-        "Metana, nitrus oksida dan klorofluorokarbon (CFC)",
-        "Karbon dioksida, karbon monoksida dan sulfur dioksida"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Penjanaan tenaga elektrik terma membebaskan gas",
-      "options": [
-        "Oksigen",
-        "Nitrus oksida",
-        "Karbon dioksida",
-        "Metana"
-      ],
-      "marks": 1
     },
     {
       "q": "Rajah di bawah menunjukkan kesan rumah hijau. Proses R menunjukkan sebahagian haba diserap dan disebarkan ke semua arah oleh",
@@ -227,42 +157,12 @@
       "marks": 1
     },
     {
-      "q": "Antara berikut, yang manakah faktor semula jadi pemanasan global? I. Letusan gunung berapi II. Penyahhutanan III. Penerimaan pancaran matahari yang berlebihan IV. Kebakaran hutan secara semula jadi",
-      "options": [
-        "I, III dan IV sahaja",
-        "I dan II sahaja",
-        "II, III dan IV sahaja",
-        "I, II, III dan IV"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Apakah perkaitan antara gas rumah hijau dengan peningkatan suhu global?",
-      "options": [
-        "Gas rumah hijau hanya mempengaruhi jumlah hujan dan tidak mempengaruhi suhu bumi",
-        "Semakin banyak gas rumah hijau, semakin banyak haba terperangkap dan suhu meningkat",
-        "Gas rumah hijau tidak mempengaruhi suhu kerana semua haba terbebas ke angkasa",
-        "Semakin banyak gas rumah hijau, semakin banyak haba terbebas dan suhu menurun"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Seorang petani menggunakan baja kimia dan racun serangga secara berlebihan. Faktor manakah ditunjukkan?",
       "options": [
         "Faktor semula jadi",
         "Penerimaan pancaran matahari berlebihan",
         "Letusan gunung berapi",
         "Aktiviti manusia (pertanian)"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Sebuah bandar mempunyai banyak stesen jana kuasa terma. Gas manakah paling banyak dibebaskan?",
-      "options": [
-        "Oksigen",
-        "Karbon dioksida",
-        "Nitrus oksida",
-        "Metana"
       ],
       "marks": 1
     },

@@ -14,26 +14,6 @@
       "marks": 1
     },
     {
-      "q": "What is the pattern of the number sequence −10, −4, 2, 8, ...?",
-      "options": [
-        "Add 6 to the previous number",
-        "Subtract 6 from the previous number",
-        "Add 4 to the previous number",
-        "Multiply the previous number by −2"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is the pattern of the number sequence 2, 6, 18, 54, ...?",
-      "options": [
-        "Add 12 to the previous number",
-        "Multiply the previous number by 3",
-        "Add 4 to the previous number",
-        "Multiply the previous number by 2"
-      ],
-      "marks": 1
-    },
-    {
       "q": "What is the pattern of the number sequence 81, 27, 9, 3, ...?",
       "options": [
         "Multiply the previous number by 3",
@@ -104,33 +84,12 @@
       "marks": 1
     },
     {
-      "q": "Which algebraic expression represents the sequence 3, 6, 9, 12, ... where n = 1, 2, 3, ...?",
-      "options": [
-        "3n + 3",
-        "3n",
-        "n³",
-        "n + 3"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The diagram shows the first four patterns of a dot arrangement. How many dots are there in the 5th pattern?",
       "options": [
         "15",
         "21",
         "13",
         "14"
-      ],
-      "marks": 1,
-      "image": "img/mathematics-tingkatan-2/S1_Q16.png"
-    },
-    {
-      "q": "Based on the dot arrangement in the diagram, what is the pattern of the number of dots?",
-      "options": [
-        "Add 3 to the previous number",
-        "Multiply the previous number by 2",
-        "Add 2 to the previous number",
-        "Add 2, 3, 4, ... to the previous number"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2/S1_Q16.png"
@@ -155,17 +114,6 @@
         "4 and 7"
       ],
       "marks": 1
-    },
-    {
-      "q": "The diagram shows part of Pascal's Triangle. What is the value of P?",
-      "options": [
-        "6",
-        "15",
-        "10",
-        "9"
-      ],
-      "marks": 1,
-      "image": "img/mathematics-tingkatan-2/S1_Q20.png"
     },
     {
       "q": "Based on Pascal's Triangle in the diagram, what is the value of Q?",
@@ -211,26 +159,6 @@
       "marks": 1
     },
     {
-      "q": "Which algebraic expression represents the sequence 5, 8, 11, 14, ... where n = 1, 2, 3, ...?",
-      "options": [
-        "3n",
-        "5n",
-        "n + 3",
-        "3n + 2"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which algebraic expression represents the sequence 2, 4, 8, 16, ... where n = 1, 2, 3, ...?",
-      "options": [
-        "2ⁿ",
-        "n²",
-        "2n",
-        "2n + 2"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Nina arranges buttons as shown in the diagram. How many buttons are there in the 10th arrangement, T₁₀?",
       "options": [
         "30",
@@ -253,17 +181,6 @@
       "image": "img/mathematics-tingkatan-2/S1_Q31.png"
     },
     {
-      "q": "Based on the bus timetable, the journey from Kuala Lumpur to Pulau Pinang takes 5 hours. At what time does Bus E reach Pulau Pinang?",
-      "options": [
-        "⁠2:30 p.m.",
-        "⁠3:30 p.m.",
-        "⁠3:00 p.m.",
-        "⁠1:00 p.m."
-      ],
-      "marks": 1,
-      "image": "img/mathematics-tingkatan-2/S1_Q23.png"
-    },
-    {
       "q": "The table shows the first four terms of a sequence. What is the value of x?",
       "options": [
         "3",
@@ -284,26 +201,6 @@
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2/S1_Q36.png"
-    },
-    {
-      "q": "What are the 7th and 11th terms of the sequence −3, 5, 13, ...?",
-      "options": [
-        "37 and 69",
-        "45 and 77",
-        "53 and 85",
-        "45 and 85"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What are the next two terms of the sequence 3, 8, 15, 24, 35, ...?",
-      "options": [
-        "48 and 63",
-        "48 and 61",
-        "47 and 60",
-        "46 and 57"
-      ],
-      "marks": 1
     },
     {
       "q": "Given 11 × 11 = 121, 111 × 111 = 12 321 and 1 111 × 1 111 = 1 234 321, what is 11 111 × 11 111?",

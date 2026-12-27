@@ -24,16 +24,6 @@
       "marks": 1
     },
     {
-      "q": "In which medium does sound travel fastest?",
-      "options": [
-        "Solid",
-        "Vacuum",
-        "Gas",
-        "Liquid"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which surface is a good sound absorber?",
       "options": [
         "Glass window",
@@ -64,32 +54,12 @@
       "marks": 1
     },
     {
-      "q": "The pitch of sound depends on the",
-      "options": [
-        "loudness of the sound wave",
-        "frequency of the sound wave",
-        "amplitude of the sound wave",
-        "distance of the sound source"
-      ],
-      "marks": 1
-    },
-    {
       "q": "What is the unit of frequency?",
       "options": [
         "Hertz (Hz)",
         "Metre (m)",
         "Joule (J)",
         "Decibel (dB)"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The mooing of a cow is a",
-      "options": [
-        "low frequency sound",
-        "high frequency sound",
-        "ultrasound",
-        "sound with no frequency"
       ],
       "marks": 1
     },
@@ -114,16 +84,6 @@
       "marks": 1
     },
     {
-      "q": "Which apparatus displays the waveform of a sound?",
-      "options": [
-        "Audio signal generator",
-        "Loudspeaker",
-        "Galvanometer",
-        "Cathode ray oscilloscope"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The diagram shows an alarm clock ringing in a bell jar. When the air is pumped out, the sound becomes softer. Why?",
       "options": [
         "Sound needs a medium to propagate",
@@ -133,16 +93,6 @@
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-10-set-1/S1_Q13.png"
-    },
-    {
-      "q": "Why does sound travel fastest in solids?",
-      "options": [
-        "Solids have no particles to slow down the sound",
-        "Solids absorb sound better than liquids and gases",
-        "The particles are far apart, so vibrations pass quickly",
-        "The particles are closely packed, so vibrations pass quickly"
-      ],
-      "marks": 1
     },
     {
       "q": "The chart shows the speed of sound in three media, P, Q and R. Which medium is most likely steel?",
@@ -156,28 +106,7 @@
       "image": "img/science-tingkatan-2-bab-10-set-1/S1_Q15.png"
     },
     {
-      "q": "In Activity 10.1, an alarm clock is heard through containers filled with air, water and flour. Which order shows increasing loudness?",
-      "options": [
-        "Air, flour, water",
-        "Air, water, flour",
-        "Flour, water, air",
-        "Water, air, flour"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The diagram shows four sound waveforms. Which waveform produces the loudest sound?",
-      "options": [
-        "S",
-        "P",
-        "R",
-        "Q"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-10-set-1/S1_Q17.png"
-    },
-    {
-      "q": "Based on the same diagram, which waveform has the highest pitch?",
       "options": [
         "S",
         "P",
@@ -231,16 +160,6 @@
       "marks": 1
     },
     {
-      "q": "A musician plays a note more softly. Which characteristic of the sound wave has changed?",
-      "options": [
-        "Medium",
-        "Amplitude",
-        "Frequency",
-        "Speed"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Compared with the mooing of a cow, the squeaking of a rat has",
       "options": [
         "a lower pitch",
@@ -273,32 +192,12 @@
       "image": "img/science-tingkatan-2-bab-10-set-1/S1_Q15.png"
     },
     {
-      "q": "An object vibrates with a large amplitude and a high frequency. What sound is produced?",
-      "options": [
-        "A loud sound with a low pitch",
-        "A soft sound with a high pitch",
-        "A loud sound with a high pitch",
-        "A soft sound with a low pitch"
-      ],
-      "marks": 1
-    },
-    {
       "q": "An astronaut in space cannot hear an explosion outside the spacecraft. Why?",
       "options": [
         "Sound travels too fast in space to be heard",
         "There is no medium in space for sound to travel",
         "The spacecraft reflects all the sound",
         "The explosion does not produce any vibration"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A student predicts that a glass sheet is a good reflector of sound. What is the reason?",
-      "options": [
-        "It has a hard and smooth surface",
-        "It is a good conductor of heat",
-        "It is transparent to light",
-        "It has a soft and rough surface"
       ],
       "marks": 1
     },

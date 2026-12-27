@@ -35,26 +35,6 @@
       "marks": 1
     },
     {
-      "q": "Which statement about the current in a series circuit is correct?",
-      "options": [
-        "The current is the same at every point",
-        "The current becomes zero after the first bulb",
-        "The current divides between the bulbs",
-        "The current is largest near the dry cell"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The electrical wiring system in our homes is connected in",
-      "options": [
-        "a single loop",
-        "a short circuit",
-        "series",
-        "parallel"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The current that flows from the main power supply to the circuits in a house is controlled by",
       "options": [
         "a compass",
@@ -101,26 +81,6 @@
         "a magnetic field",
         "an electric field",
         "an electric circuit"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which instrument can be used to show the direction of a magnetic field?",
-      "options": [
-        "A compass",
-        "An ammeter",
-        "An electroscope",
-        "A voltmeter"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "An electromagnet is a magnet that",
-      "options": [
-        "keeps its magnetism permanently without current",
-        "only attracts non-magnetic materials",
-        "has a temporary magnetic effect when current flows",
-        "is found naturally in the form of lodestone"
       ],
       "marks": 1
     },
@@ -177,16 +137,6 @@
       "marks": 1
     },
     {
-      "q": "In a parallel circuit, the voltage across each resistor is",
-      "options": [
-        "zero, because current is divided",
-        "the sum of the voltages of all resistors",
-        "the same as the voltage of the source",
-        "half the voltage of the source"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The diagram shows a series circuit. What is the effective resistance of the circuit?",
       "options": [
         "2 Ω",
@@ -198,33 +148,12 @@
       "image": "img/science-tingkatan-2-bab-7-set-2/S1_Q19.png"
     },
     {
-      "q": "The diagram shows a parallel circuit. What is the effective resistance of the circuit?",
-      "options": [
-        "18 Ω",
-        "9 Ω",
-        "0.5 Ω",
-        "2 Ω"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-7-set-2/S1_Q20.png"
-    },
-    {
       "q": "The magnetic field lines produced by a straight wire carrying current are in the shape of",
       "options": [
         "concentric circles",
         "straight parallel lines",
         "a figure of eight",
         "random curved lines"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The right-hand grip rule is used to determine",
-      "options": [
-        "the direction of the magnetic field around a straight wire",
-        "the resistance of a straight conductor",
-        "the voltage across the ends of a solenoid",
-        "the strength of the electric current in a straight wire"
       ],
       "marks": 1
     },
@@ -238,16 +167,6 @@
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-7-set-2/S1_Q23.png"
-    },
-    {
-      "q": "Which of the following uses an electromagnet?",
-      "options": [
-        "Lodestone",
-        "Electric bell",
-        "Compass needle",
-        "Fridge magnet"
-      ],
-      "marks": 1
     },
     {
       "q": "Based on the series circuit in the diagram, what is the voltage across the 4 Ω resistor?",
@@ -292,26 +211,6 @@
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-7-set-2/S1_Q28.png"
-    },
-    {
-      "q": "In a parallel circuit with two bulbs, the ammeters in the two branches read 0.4 A and 0.6 A. What is the reading of the ammeter in the main circuit?",
-      "options": [
-        "0.5 A",
-        "1.0 A",
-        "0.24 A",
-        "0.2 A"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which statements about magnetic field lines are correct? I. They begin from the north pole and end at the south pole II. They are closer where the field is stronger III. They never meet or cross IV. They are produced by bar magnets only",
-      "options": [
-        "I and IV only",
-        "I, II and III only",
-        "I, III and IV only",
-        "II and IV only"
-      ],
-      "marks": 1
     }
   ]
 }

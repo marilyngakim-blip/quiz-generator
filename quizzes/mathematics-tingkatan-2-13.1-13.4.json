@@ -34,26 +34,6 @@
       "marks": 1
     },
     {
-      "q": "A fair dice is thrown once. State the number of elements in the sample space, n(S).",
-      "options": [
-        "36",
-        "6",
-        "12",
-        "1"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "One letter is chosen at random from the word SEMPURNA. State n(S).",
-      "options": [
-        "6",
-        "8",
-        "9",
-        "7"
-      ],
-      "marks": 1
-    },
-    {
       "q": "A coin is flipped 50 times and heads appear 22 times. What is the experimental probability of getting heads?",
       "options": [
         "⁠25/11",
@@ -80,16 +60,6 @@
         "0",
         "1",
         "P(A)"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A fair dice is thrown. Find the probability of getting the number 4.",
-      "options": [
-        "⁠1/6",
-        "⁠4/6",
-        "⁠1/4",
-        "⁠1/2"
       ],
       "marks": 1
     },
@@ -134,33 +104,12 @@
       "marks": 1
     },
     {
-      "q": "A number is chosen at random from the integers 1 to 20. A is the event of choosing a prime number. Find P(A').",
-      "options": [
-        "⁠1/2",
-        "⁠2/5",
-        "⁠13/20",
-        "⁠3/5"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The tree diagram shows one card picked from Jar A and one from Jar B. List the event 'both letters are the same'.",
       "options": [
         "{(I, A)}",
         "{(I, I), (I, A)}",
         "{(I, K), (I, A), (I, N)}",
         "{(I, I)}"
-      ],
-      "marks": 1,
-      "image": "img/mathematics-tingkatan-2-13.1-13.4/S1_Q15.png"
-    },
-    {
-      "q": "Based on the same tree diagram, find the probability that at least one consonant is picked.",
-      "options": [
-        "⁠2/5",
-        "⁠3/4",
-        "⁠1/2",
-        "⁠1/4"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-13.1-13.4/S1_Q15.png"
@@ -186,26 +135,6 @@
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-13.1-13.4/S1_Q17.png"
-    },
-    {
-      "q": "A container has 5 red bean buns, 8 sambal buns and 4 chocolate buns. One bun is taken at random. Find the probability that it is NOT a chocolate bun.",
-      "options": [
-        "⁠4/13",
-        "⁠13/17",
-        "⁠13/4",
-        "⁠4/17"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A card is chosen from cards numbered 1 to 9. Which event will NOT occur?",
-      "options": [
-        "Getting a two-digit number",
-        "Getting a factor of 15",
-        "Getting a number greater than 5",
-        "Getting an odd number"
-      ],
-      "marks": 1
     },
     {
       "q": "A souvenir shop sells 25 cups, 30 picture frames and 15 other souvenirs. One item sold is chosen at random. Find the probability that it is one of the other souvenirs.",
@@ -268,26 +197,6 @@
       "marks": 1
     },
     {
-      "q": "A box has 12 cards and the probability of picking a red card is 1/3. Then 3 more red cards are added to the box. Find the new probability of picking a red card.",
-      "options": [
-        "⁠1/2",
-        "⁠7/12",
-        "⁠7/15",
-        "⁠4/15"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The experimental probability of getting heads when flipping a fair coin gets closer to 1/2 when",
-      "options": [
-        "the coin is heavier on one side",
-        "the number of trials is very small",
-        "the coin is flipped only once",
-        "the number of trials is very large"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The Venn diagram shows the first nine multiples of 3. A is the event of picking an even number. Find P(A').",
       "options": [
         "⁠5/4",
@@ -297,16 +206,6 @@
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-13.1-13.4/S1_Q29.png"
-    },
-    {
-      "q": "A number is chosen at random from 1 to 30. Find the probability that it is a multiple of 3 or a multiple of 5.",
-      "options": [
-        "⁠7/15",
-        "⁠1/15",
-        "⁠8/15",
-        "⁠1/2"
-      ],
-      "marks": 1
     }
   ]
 }

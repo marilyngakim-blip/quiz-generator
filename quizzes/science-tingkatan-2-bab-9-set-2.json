@@ -4,16 +4,6 @@
   "createdAt": "2026-12-14T08:54:01.625Z",
   "questions": [
     {
-      "q": "When a solid is heated, its particles",
-      "options": [
-        "move closer together and become smaller",
-        "vibrate slower and move closer together",
-        "stop moving and stay in place",
-        "vibrate faster and move further apart"
-      ],
-      "marks": 1
-    },
-    {
       "q": "When a liquid is cooled, its volume",
       "options": [
         "increases",
@@ -64,32 +54,12 @@
       "marks": 1
     },
     {
-      "q": "Dark and dull surfaces are",
-      "options": [
-        "good heat absorbers and good heat radiators",
-        "poor heat absorbers and poor heat radiators",
-        "good heat absorbers but poor heat radiators",
-        "poor heat absorbers but good heat radiators"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which surface is the best heat absorber?",
       "options": [
         "Silver and shiny surface",
         "White and shiny surface",
         "Dark and dull surface",
         "White and dull surface"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "White and shiny surfaces are",
-      "options": [
-        "good heat absorbers and good heat radiators",
-        "good heat absorbers but poor heat radiators",
-        "poor heat absorbers and poor heat radiators",
-        "poor heat absorbers but good heat radiators"
       ],
       "marks": 1
     },
@@ -110,16 +80,6 @@
         "It uses solar energy or renewable energy",
         "It uses air-conditioners all day and night",
         "It uses only new materials, never recycled ones"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "When an object radiates heat, its temperature",
-      "options": [
-        "doubles",
-        "decreases",
-        "increases",
-        "stays the same"
       ],
       "marks": 1
     },
@@ -157,16 +117,6 @@
       "image": "img/science-tingkatan-2-bab-9-set-2/S1_Q15.png"
     },
     {
-      "q": "A dented table tennis ball returns to its shape when it is put in hot water. Why?",
-      "options": [
-        "The water enters the ball",
-        "The air inside the ball expands",
-        "The air inside the ball contracts",
-        "The ball becomes lighter in water"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The diagram shows a steel bridge. What is the function of roller Y?",
       "options": [
         "To let the bridge move as it expands and contracts",
@@ -178,16 +128,6 @@
       "image": "img/science-tingkatan-2-bab-9-set-2/S1_Q17.png"
     },
     {
-      "q": "A tight metal lid on a glass bottle is easier to open after it is dipped in hot water. Why?",
-      "options": [
-        "The metal lid expands",
-        "The glass bottle expands more than the lid",
-        "The air in the bottle contracts",
-        "The metal lid contracts"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The diagram shows a fire alarm with a bimetallic strip. Why does the alarm ring when there is a fire?",
       "options": [
         "Copper expands faster than iron, so the strip bends and completes the circuit",
@@ -197,16 +137,6 @@
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-9-set-2/S1_Q19.png"
-    },
-    {
-      "q": "Why are electric cables on poles hung loosely?",
-      "options": [
-        "So they do not snap when they contract in cold weather",
-        "So electricity flows faster through them",
-        "So they can expand into a straight line in cold weather",
-        "So birds cannot stand on the cables"
-      ],
-      "marks": 1
     },
     {
       "q": "The table shows the temperatures of air in two cans placed near a Bunsen burner. Which conclusion is correct?",
@@ -253,17 +183,6 @@
       "image": "img/science-tingkatan-2-bab-9-set-2/S1_Q23.png"
     },
     {
-      "q": "Based on the table of cans filled with hot water, what is the decrease in temperature of can K?",
-      "options": [
-        "12°C",
-        "58°C",
-        "22°C",
-        "10°C"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-9-set-2/S1_Q23.png"
-    },
-    {
       "q": "Why do people wear bright coloured clothing in hot weather?",
       "options": [
         "Bright colours absorb less heat, so the body stays cooler",
@@ -290,26 +209,6 @@
         "A dark, rough zinc roof",
         "A dark brown roof",
         "A white, shiny roof"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A thick glass cracks when boiling water is poured into it quickly. What is the best explanation?",
-      "options": [
-        "The whole glass contracts at the same rate",
-        "The outer layer expands faster than the inner layer",
-        "The boiling water makes the glass lighter",
-        "The inner layer expands faster than the outer layer"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A bimetallic strip has copper on top and iron at the bottom. Which way does it bend when heated?",
-      "options": [
-        "Downwards, because iron expands more than copper",
-        "Downwards, because copper expands more than iron",
-        "Upwards, because copper expands more than iron",
-        "It does not bend because both are metals"
       ],
       "marks": 1
     }

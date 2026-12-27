@@ -4,16 +4,6 @@
   "createdAt": "2026-12-08T12:56:56.739Z",
   "questions": [
     {
-      "q": "What is biodiversity?",
-      "options": [
-        "The variety of microorganisms, animals and plants on Earth",
-        "The diversity of non-living things such as rocks and soil",
-        "The study of the changes in the Earth's climate",
-        "The number of animals that are kept in a zoo"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Malaysia is one of how many megabiodiversity countries in the world?",
       "options": [
         "15",
@@ -50,16 +40,6 @@
         "has already become extinct in all of its natural habitats",
         "lives only within a restricted habitat in a specific location",
         "migrates to another country every year to breed"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which of the following is an endemic animal in Malaysia?",
-      "options": [
-        "Polar bear",
-        "Malayan tiger",
-        "Giant panda",
-        "Kangaroo"
       ],
       "marks": 1
     },
@@ -104,43 +84,12 @@
       "marks": 1
     },
     {
-      "q": "Which groups of vertebrates are homeothermic?",
-      "options": [
-        "Fish and amphibians",
-        "Reptiles and birds",
-        "Amphibians and mammals",
-        "Birds and mammals"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which is the largest group of animals?",
-      "options": [
-        "Mammals",
-        "Insects",
-        "Birds",
-        "Fish"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The diagram shows the classification of invertebrates. Which animal is most suitable for X?",
       "options": [
         "Cockroach",
         "Tapeworm",
         "Centipede",
         "Snail"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-1-set-1/S1_Q13.png"
-    },
-    {
-      "q": "Based on the same diagram, which animal is most suitable for Y?",
-      "options": [
-        "Scorpion",
-        "Leech",
-        "Sponge",
-        "Butterfly"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-1-set-1/S1_Q13.png"
@@ -190,27 +139,6 @@
       "image": "img/science-tingkatan-2-bab-1-set-1/S1_Q17.png"
     },
     {
-      "q": "The table shows four places in Malaysia. Which places carry out ex situ conservation?",
-      "options": [
-        "Q and S",
-        "P and R",
-        "P and Q",
-        "R and S"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-1-set-1/S1_Q19.png"
-    },
-    {
-      "q": "Turtle hatcheries and seedling nurseries are examples of",
-      "options": [
-        "reproductive programmes to conserve species",
-        "activities that destroy natural habitats",
-        "methods to classify organisms",
-        "ways to obtain raw materials for industries"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The table shows the importance of biodiversity. What is X?",
       "options": [
         "Education",
@@ -231,16 +159,6 @@
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-1-set-1/S1_Q21.png"
-    },
-    {
-      "q": "Which statement about invertebrates with legs is correct?",
-      "options": [
-        "They breathe through lungs and have fur",
-        "They have no legs and no segmented bodies",
-        "They have segmented bodies and an exoskeleton",
-        "They have backbones and moist skin"
-      ],
-      "marks": 1
     },
     {
       "q": "Mammals are different from birds because mammals",
@@ -269,26 +187,6 @@
         "The student is right because all animals with wings are birds",
         "The student is wrong because a bat is a poikilothermic reptile",
         "The student is wrong because a bat has fur and nurses its young"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Why must young amphibians such as tadpoles live in water?",
-      "options": [
-        "They breathe through gills",
-        "They breathe only through lungs",
-        "They have dry and scaly skin",
-        "They are homeothermic animals"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which of the following are ways to conserve biodiversity? I. Enforcing the Wildlife Protection Act 1972 II. Creating national parks III. Setting up turtle hatcheries IV. Unrestricted logging",
-      "options": [
-        "I and IV only",
-        "II, III and IV only",
-        "I, II and III only",
-        "II and IV only"
       ],
       "marks": 1
     },

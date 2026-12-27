@@ -14,26 +14,6 @@
       "marks": 1
     },
     {
-      "q": "Which is the largest planet in the solar system?",
-      "options": [
-        "Saturn",
-        "Uranus",
-        "Jupiter",
-        "Neptune"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is an astronomical unit (A.U.)?",
-      "options": [
-        "The average distance between the Earth and the Moon",
-        "The average distance between the Earth and the Sun",
-        "The distance travelled by light in one year",
-        "The distance across the Sun from side to side"
-      ],
-      "marks": 1
-    },
-    {
       "q": "What is one light year?",
       "options": [
         "The distance travelled by light in one year",
@@ -94,32 +74,12 @@
       "marks": 1
     },
     {
-      "q": "Which is the only planet known to be inhabited by living things?",
-      "options": [
-        "Earth",
-        "Mars",
-        "Jupiter",
-        "Venus"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which planets have surfaces covered only in gas?",
       "options": [
         "Venus, Mars, Saturn and Uranus",
         "Jupiter, Saturn, Uranus and Neptune",
         "Mercury, Earth, Jupiter and Neptune",
         "Mercury, Venus, Earth and Mars"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which planet is the second largest and has a ring system made mostly of ice?",
-      "options": [
-        "Jupiter",
-        "Mercury",
-        "Mars",
-        "Saturn"
       ],
       "marks": 1
     },
@@ -157,33 +117,12 @@
       "image": "img/science-tingkatan-2-bab-12-set-1/S1_Q15.png"
     },
     {
-      "q": "Why are astronomical units and light years used to measure distances in space?",
-      "options": [
-        "Kilometres cannot be used in science",
-        "Light cannot travel in space",
-        "The distances are very small",
-        "The distances are extremely great"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The table gives information about four planets. What is planet Q?",
       "options": [
         "Venus",
         "Mars",
         "Mercury",
         "Uranus"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-12-set-1/S1_Q17.png"
-    },
-    {
-      "q": "Based on the same table, what is planet R?",
-      "options": [
-        "Saturn",
-        "Jupiter",
-        "Earth",
-        "Neptune"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-12-set-1/S1_Q17.png"
@@ -220,16 +159,6 @@
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-12-set-1/S1_Q21.png"
-    },
-    {
-      "q": "Venus is known as the 'greenhouse' planet because",
-      "options": [
-        "its atmosphere has a high content of carbon dioxide",
-        "its surface is covered with water and thick ice",
-        "it is the planet that is closest to the Sun",
-        "it is covered with many green plants and forests"
-      ],
-      "marks": 1
     },
     {
       "q": "Why does the sky on Mercury appear dark even though it is close to the Sun?",
@@ -269,36 +198,6 @@
         "1.8 ly",
         "2 ly",
         "0.5 ly"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A star is 4.37 light years away from the Sun. What is its distance in km? (1 ly = 9.5 × 10¹² km)",
-      "options": [
-        "4.37 × 10¹² km",
-        "4.15 × 10¹³ km",
-        "2.17 × 10¹² km",
-        "9.50 × 10¹³ km"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Saturn is 1.43 × 10⁹ km from the Sun. What is its distance in astronomical units? (1 A.U. = 1.5 × 10⁸ km)",
-      "options": [
-        "2.1 A.U.",
-        "0.95 A.U.",
-        "9.5 A.U.",
-        "95 A.U."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Neptune is 4.5 × 10⁹ km from the Sun. How many times further is Neptune from the Sun than the Earth? (Earth = 1.5 × 10⁸ km)",
-      "options": [
-        "30 times",
-        "3 times",
-        "45 times",
-        "300 times"
       ],
       "marks": 1
     },

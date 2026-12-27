@@ -36,9 +36,9 @@
     {
       "q": "Lengkapkan ayat dengan kata ganti nama diri yang betul. Saya ke padang bola dengan abang. ______ mahu bermain bola.",
       "options": [
-        "Beliau",
-        "Mereka",
         "Kami",
+        "Mereka",
+        "Beliau",
         "Kamu"
       ],
       "marks": 1
@@ -48,8 +48,8 @@
       "options": [
         "klinik dan Kuala Lumpur",
         "Doktor Maria dan klinik",
-        "Doktor Maria dan Kuala Lumpur",
-        "bertugas dan klinik"
+        "bertugas dan klinik",
+        "Doktor Maria dan Kuala Lumpur"
       ],
       "marks": 1
     },
@@ -57,8 +57,8 @@
       "q": "Varuni bertanya kepada Ming Jun: Ming Jun, adakah ______ seronok melihat objek sains di sini? Pilih kata ganti nama diri yang betul.",
       "options": [
         "beliau",
-        "kami",
         "kamu",
+        "kami",
         "saya"
       ],
       "marks": 1
@@ -68,8 +68,8 @@
       "options": [
         "(1) pasang, (2) buah, (3) kaki",
         "(1) buah, (2) kaki, (3) pasang",
-        "(1) kaki, (2) pasang, (3) buah",
-        "(1) buah, (2) pasang, (3) kaki"
+        "(1) buah, (2) pasang, (3) kaki",
+        "(1) kaki, (2) pasang, (3) buah"
       ],
       "marks": 1
     },
@@ -78,8 +78,8 @@
       "options": [
         "Hanif pulang ke Kampung Datuknya di kuala Kangsar.",
         "hanif pulang ke Kampung datuknya di Kuala Kangsar.",
-        "Hanif pulang ke kampung datuknya di Kuala Kangsar.",
-        "Hanif pulang ke kampung datuknya di kuala kangsar."
+        "Hanif pulang ke kampung datuknya di kuala kangsar.",
+        "Hanif pulang ke kampung datuknya di Kuala Kangsar."
       ],
       "marks": 1
     }

@@ -17,9 +17,9 @@
       "q": "Akronim kugiran berasal daripada",
       "options": [
         "kumpulan pemain gitar",
-        "kumpulan iringan rancak",
+        "kumpulan gitar dan piano",
         "kumpulan gitar rancak",
-        "kumpulan gitar dan piano"
+        "kumpulan iringan rancak"
       ],
       "marks": 1
     },
@@ -36,9 +36,9 @@
     {
       "q": "Antara berikut, yang manakah kata ganti nama diri kedua?",
       "options": [
-        "beliau",
-        "awak",
         "kami",
+        "awak",
+        "beliau",
         "mereka"
       ],
       "marks": 1
@@ -47,8 +47,8 @@
       "q": "Kata ganti nama diri ketiga yang digunakan untuk merujuk raja ialah",
       "options": [
         "baginda",
-        "tuanku",
         "beliau",
+        "tuanku",
         "patik"
       ],
       "marks": 1
@@ -57,17 +57,38 @@
       "q": "Kata ganti nama diri kami digunakan apabila",
       "options": [
         "orang yang dilawan bercakap tidak termasuk",
-        "merujuk orang yang dibicarakan",
         "merujuk seorang sahaja",
+        "merujuk orang yang dibicarakan",
         "orang yang dilawan bercakap termasuk"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Jadual di bawah menunjukkan akronim dan bentuk penuhnya. Apakah akronim X?",
+      "options": [
+        "tadika",
+        "taska",
+        "tasika",
+        "tabika"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tingkatan-2-tema-1/S1_Q19.png"
+    },
+    {
+      "q": "Ayat manakah menggunakan kata ganti nama diri dengan betul?",
+      "options": [
+        "Dia orang sudah pulang ke kampung.",
+        "Kami akan menghadiri ceramah kesihatan itu esok.",
+        "Mereka-mereka akan hadir ke majlis itu.",
+        "Beliau sedang menyalak di halaman rumah."
       ],
       "marks": 1
     },
     {
       "q": "Berdasarkan poster di bawah, berapakah bilangan akronim dalam senarai acara dan penaja?",
       "options": [
-        "3",
         "5",
+        "3",
         "6",
         "4"
       ],
@@ -75,43 +96,22 @@
       "image": "img/bahasa-melayu-tingkatan-2-tema-1/S1_Q16.png"
     },
     {
-      "q": "Jadual di bawah menunjukkan akronim dan bentuk penuhnya. Apakah akronim X?",
-      "options": [
-        "tasika",
-        "taska",
-        "tabika",
-        "tadika"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tingkatan-2-tema-1/S1_Q19.png"
-    },
-    {
       "q": "Ayat manakah menggunakan ejaan akronim dengan betul?",
       "options": [
         "Adik saya belajar di tadika berhampiran rumah.",
         "Kakak gemar membaca Cerpen dalam majalah.",
-        "Adik saya belajar di TADIKA berhampiran rumah.",
-        "Kami menonton filem di Pawagam semalam."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Ayat manakah menggunakan kata ganti nama diri dengan betul?",
-      "options": [
-        "Kami akan menghadiri ceramah kesihatan itu esok.",
-        "Mereka-mereka akan hadir ke majlis itu.",
-        "Beliau sedang menyalak di halaman rumah.",
-        "Dia orang sudah pulang ke kampung."
+        "Kami menonton filem di Pawagam semalam.",
+        "Adik saya belajar di TADIKA berhampiran rumah."
       ],
       "marks": 1
     },
     {
       "q": "Jadual di bawah menunjukkan penggolongan kata ganti nama diri. Perkataan manakah diletakkan dalam lajur yang SALAH?",
       "options": [
-        "kalian",
         "beliau",
+        "kita",
         "kamu",
-        "kita"
+        "kalian"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-1/S1_Q26.png"
@@ -129,9 +129,9 @@
     {
       "q": "Ketua pengawas berkata kepada pengetua, \"Tuan, ______ akan membersihkan kawasan sekolah pada hari Sabtu.\" Kata ganti nama diri yang paling tepat ialah",
       "options": [
-        "kita",
-        "kami",
         "mereka",
+        "kami",
+        "kita",
         "kalian"
       ],
       "marks": 1
@@ -139,9 +139,9 @@
     {
       "q": "Seorang murid menulis: Kakak saya bekerja di TASKA, manakala abang saya bermain gitar dalam sebuah Kugiran. Apakah kesalahan dalam ayat itu?",
       "options": [
-        "Kugiran betul tetapi TASKA salah",
-        "TASKA betul tetapi Kugiran salah",
         "Tiada kesalahan dalam ayat itu",
+        "TASKA betul tetapi Kugiran salah",
+        "Hanya TASKA yang salah kerana sepatutnya ditulis T.A.S.K.A.",
         "TASKA dan Kugiran sepatutnya ditulis dengan huruf kecil"
       ],
       "marks": 1
@@ -149,8 +149,8 @@
     {
       "q": "Baiki ayat ini: Dia orang telah menyertai jerayawara itu. Mereka-mereka berasa gembira. Pembetulan yang tepat ialah",
       "options": [
-        "Mereka telah menyertai jerayawara itu. Mereka-mereka berasa gembira.",
         "Beliau-beliau telah menyertai jerayawara itu. Mereka berasa gembira.",
+        "Mereka telah menyertai jerayawara itu. Mereka-mereka berasa gembira.",
         "Dia orang telah menyertai jerayawara itu. Mereka berasa gembira.",
         "Mereka telah menyertai jerayawara itu. Mereka berasa gembira."
       ],

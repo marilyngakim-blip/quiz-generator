@@ -8,8 +8,8 @@
       "options": [
         "Kemiskinan di Bandar",
         "Keperluan Asas Bagi Manusia",
-        "Kehidupan Manusia Prasejarah",
-        "Hak Asasi Kanak-kanak"
+        "Hak Asasi Kanak-kanak",
+        "Kehidupan Manusia Prasejarah"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
@@ -17,10 +17,10 @@
     {
       "q": "Apakah keperluan asas yang utama menurut petikan?",
       "options": [
-        "Pelajaran",
+        "Tempat tinggal",
         "Pakaian",
         "Makanan",
-        "Tempat tinggal"
+        "Pelajaran"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
@@ -29,9 +29,9 @@
       "q": "Manusia prasejarah membuat pakaian daripada",
       "options": [
         "benang sutera",
-        "kain kapas",
+        "kulit binatang",
         "daun-daun kayu",
-        "kulit binatang"
+        "kain kapas"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
@@ -40,9 +40,9 @@
       "q": "Menurut perenggan 3, di manakah orang paling miskin tidur?",
       "options": [
         "Di dalam gua",
-        "Di rumah kayu",
+        "Di kaki lima kedai",
         "Di bawah jambatan",
-        "Di kaki lima kedai"
+        "Di rumah kayu"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
@@ -51,9 +51,9 @@
       "q": "Berapakah bilangan keperluan asas manusia pada hari ini?",
       "options": [
         "Empat",
-        "Dua",
+        "Tiga",
         "Lima",
-        "Tiga"
+        "Dua"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
@@ -61,10 +61,10 @@
     {
       "q": "Dari segi pelajaran, peluang belajar ditambah baik daripada prasekolah hingga ke",
       "options": [
-        "kolej vokasional",
-        "universiti",
         "sekolah menengah",
-        "tadika"
+        "universiti",
+        "tadika",
+        "kolej vokasional"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
@@ -72,10 +72,21 @@
     {
       "q": "Apakah maksud 'merayau-rayau' dalam perenggan 2?",
       "options": [
-        "Duduk diam di satu tempat sahaja",
         "Berlari dengan sangat laju",
+        "Duduk diam di satu tempat sahaja",
         "Berjalan ke sana ke mari",
         "Bekerja dengan bersungguh-sungguh"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
+    },
+    {
+      "q": "Imbuhan dalam perkataan 'menambahkan' (perenggan 4) ialah",
+      "options": [
+        "apitan meN-...-kan",
+        "awalan meN- sahaja",
+        "akhiran -kan sahaja",
+        "apitan ber-...-an"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
@@ -84,9 +95,9 @@
       "q": "Susunan perkembangan rumah yang betul menurut perenggan 5 ialah",
       "options": [
         "kayu bulat → kayu gergaji → rumah batu",
-        "gua → rumah batu → kayu bulat",
         "kayu gergaji → kayu bulat → rumah batu",
-        "rumah batu → kayu gergaji → kayu bulat"
+        "rumah batu → kayu gergaji → kayu bulat",
+        "gua → rumah batu → kayu bulat"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
@@ -94,32 +105,10 @@
     {
       "q": "Mengapakah orang paling miskin pun mesti mendapat makanan?",
       "options": [
-        "Makanan ialah keperluan asas untuk hidup",
         "Makanan dijual dengan harga murah",
         "Mereka mempunyai pakaian yang sederhana",
-        "Mereka tinggal di bawah jambatan"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
-    },
-    {
-      "q": "Antara pernyataan berikut, yang manakah BENAR berdasarkan petikan? I. Manusia masih boleh hidup dengan satu keperluan asas iaitu makanan. II. Manusia prasejarah tinggal di rumah batu. III. Pelajaran menjadi keperluan asas apabila manusia maju. IV. Semua orang mendapat hak yang sama.",
-      "options": [
-        "III dan IV sahaja",
-        "II dan IV sahaja",
-        "I dan II sahaja",
-        "I dan III sahaja"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
-    },
-    {
-      "q": "Imbuhan dalam perkataan 'menambahkan' (perenggan 4) ialah",
-      "options": [
-        "awalan meN- sahaja",
-        "apitan meN-...-kan",
-        "apitan ber-...-an",
-        "akhiran -kan sahaja"
+        "Mereka tinggal di bawah jambatan",
+        "Makanan ialah keperluan asas untuk hidup"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
@@ -127,10 +116,10 @@
     {
       "q": "Mengapakah makanan dianggap keperluan asas yang paling utama?",
       "options": [
-        "Makanan lebih mahal daripada pakaian dan rumah",
         "Manusia prasejarah tidak memerlukan pakaian",
-        "Makanan mudah didapati di mana-mana sahaja",
-        "Manusia tidak dapat hidup tanpa makanan"
+        "Manusia tidak dapat hidup tanpa makanan",
+        "Makanan lebih mahal daripada pakaian dan rumah",
+        "Makanan mudah didapati di mana-mana sahaja"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
@@ -138,10 +127,21 @@
     {
       "q": "Apakah sikap yang sepatutnya kita amalkan terhadap golongan yang hidup di bawah had kemiskinan?",
       "options": [
-        "Prihatin dan membantu mereka mendapatkan keperluan asas",
-        "Menjauhkan diri daripada mereka",
+        "Mengabaikan mereka kerana itu masalah mereka sendiri",
         "Menyalahkan mereka kerana mereka malas",
-        "Mengabaikan mereka kerana itu masalah mereka sendiri"
+        "Menjauhkan diri daripada mereka",
+        "Prihatin dan membantu mereka mendapatkan keperluan asas"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
+    },
+    {
+      "q": "Antara pernyataan berikut, yang manakah BENAR berdasarkan petikan? I. Manusia masih boleh hidup dengan satu keperluan asas iaitu makanan. II. Manusia prasejarah tinggal di rumah batu. III. Pelajaran menjadi keperluan asas apabila manusia maju. IV. Semua orang mendapat hak yang sama.",
+      "options": [
+        "I dan III sahaja",
+        "I dan II sahaja",
+        "III dan IV sahaja",
+        "II dan IV sahaja"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
@@ -149,10 +149,10 @@
     {
       "q": "Apakah kesimpulan yang tepat tentang keperluan asas manusia berdasarkan petikan?",
       "options": [
-        "Keperluan asas tidak pernah berubah sejak zaman prasejarah",
-        "Keperluan asas bertambah baik mengikut kemajuan",
         "Hanya orang kaya yang memerlukan keperluan asas",
-        "Keperluan asas semakin berkurangan apabila manusia maju"
+        "Keperluan asas bertambah baik mengikut kemajuan",
+        "Keperluan asas semakin berkurangan apabila manusia maju",
+        "Keperluan asas tidak pernah berubah sejak zaman prasejarah"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-pemahaman-keperluan-asas/S1_Q1.png"
@@ -161,8 +161,8 @@
       "q": "Antara langkah berikut, yang manakah sesuai untuk membantu golongan yang hidup di bawah had kemiskinan? I. Memberikan bantuan makanan II. Membina rumah mampu milik III. Menghentikan pendidikan percuma IV. Memberikan biasiswa pelajaran",
       "options": [
         "I, II dan IV sahaja",
-        "II dan III sahaja",
         "I dan III sahaja",
+        "II dan III sahaja",
         "I, II, III dan IV"
       ],
       "marks": 1,

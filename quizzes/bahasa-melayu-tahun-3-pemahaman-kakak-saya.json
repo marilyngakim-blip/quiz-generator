@@ -6,9 +6,9 @@
     {
       "q": "Baca petikan di bawah. Siapakah nama penulis petikan ini?",
       "options": [
-        "Cindy Tan",
-        "Cindy Lee",
         "Carol Tan",
+        "Cindy Lee",
+        "Cindy Tan",
         "Caryn Tan"
       ],
       "marks": 1,
@@ -17,8 +17,8 @@
     {
       "q": "Berapa tahunkah Caryn lebih tua daripada Cindy?",
       "options": [
-        "Dua tahun",
         "Tiga tahun",
+        "Dua tahun",
         "Empat tahun",
         "Satu tahun"
       ],
@@ -30,8 +30,8 @@
       "options": [
         "memasak nasi",
         "bermain bola",
-        "perkara baharu",
-        "menjahit baju"
+        "menjahit baju",
+        "perkara baharu"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman-kakak-saya/S1_Q1.png"
@@ -39,9 +39,9 @@
     {
       "q": "Bagaimanakah sifat Caryn?",
       "options": [
-        "Nakal dan bising",
-        "Malas dan sombong",
         "Baik dan penyayang",
+        "Malas dan sombong",
+        "Nakal dan bising",
         "Garang dan kedekut"
       ],
       "marks": 1,
@@ -62,9 +62,9 @@
       "q": "'Kadangkala, kami juga bergaduh.' Apakah maksud 'kadangkala'?",
       "options": [
         "sepanjang masa",
-        "sekali-sekala",
+        "tidak pernah",
         "setiap hari",
-        "tidak pernah"
+        "sekali-sekala"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman-kakak-saya/S1_Q1.png"

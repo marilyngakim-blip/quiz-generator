@@ -6,28 +6,28 @@
     {
       "q": "Pada tahun 2015, sektor pertanian menyumbang berapa peratus kepada KDNK?",
       "options": [
-        "46.9%",
+        "53.5%",
         "8.9%",
         "23.0%",
-        "53.5%"
+        "46.9%"
       ],
       "marks": 1
     },
     {
       "q": "Gerabak Ayer Hitam digerakkan oleh",
       "options": [
-        "kuasa elektrik",
         "enjin kereta baharu",
+        "tenaga solar",
         "enjin Vespa terpakai",
-        "tenaga solar"
+        "kuasa elektrik"
       ],
       "marks": 1
     },
     {
       "q": "Pokok getah berasal dari",
       "options": [
-        "Indonesia",
         "Jepun",
+        "Indonesia",
         "Sweden",
         "Brazil"
       ],
@@ -36,10 +36,10 @@
     {
       "q": "Tiram untuk menghasilkan mutiara diternak di Pulau",
       "options": [
-        "Bako",
         "Tioman",
+        "Sibu",
         "Bohey Dulang",
-        "Sibu"
+        "Bako"
       ],
       "marks": 1
     },
@@ -47,29 +47,19 @@
       "q": "Mohd Rashid bin Samsudin dan rakan-rakannya memenangi pertandingan",
       "options": [
         "Rural Business Challenge",
+        "Sayembara ITBM-PENA-BH",
         "Pidato Antarabangsa Bahasa Melayu",
-        "Majlis Sukan Sekolah Malaysia",
-        "Sayembara ITBM-PENA-BH"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "'Asalnya Brazil dibawa ke mari, di Kuala Kangsar tegak berdiri, subur ditanam membawa hasil, sumber pendapatan pekebun kecil.' Apakah rima akhir rangkap ini?",
-      "options": [
-        "a, b, a, b",
-        "a, a, b, b",
-        "a, b, b, a",
-        "a, a, a, a"
+        "Majlis Sukan Sekolah Malaysia"
       ],
       "marks": 1
     },
     {
       "q": "Berdasarkan graf, subsektor manakah yang memberikan sumbangan paling besar?",
       "options": [
-        "Kelapa sawit",
         "Ternakan",
-        "Pertanian lain",
-        "Getah"
+        "Kelapa sawit",
+        "Getah",
+        "Pertanian lain"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-14-berbudi-kepada-alam/S1_Q13.png"
@@ -77,8 +67,8 @@
     {
       "q": "Rajah menunjukkan langkah penternakan kelulut. Apakah X?",
       "options": [
-        "Jual madu kepada pelanggan di pasar",
         "Pasang kotak yang diperbuat daripada kayu",
+        "Jual madu kepada pelanggan di pasar",
         "Bakar log kelulut supaya lebih kering",
         "Tanam pokok bunga di sekeliling rumah"
       ],
@@ -88,20 +78,30 @@
     {
       "q": "Berdasarkan petikan, apakah kata adjektif pancaindera?",
       "options": [
-        "berharga",
         "bulat",
         "licin",
-        "jauh"
+        "jauh",
+        "berharga"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-14-berbudi-kepada-alam/S1_Q17.png"
     },
     {
+      "q": "'Asalnya Brazil dibawa ke mari, di Kuala Kangsar tegak berdiri, subur ditanam membawa hasil, sumber pendapatan pekebun kecil.' Apakah rima akhir rangkap ini?",
+      "options": [
+        "a, b, b, a",
+        "a, b, a, b",
+        "a, a, b, b",
+        "a, a, a, a"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Rajah menunjukkan perbandingan cara menternak ayam. Apakah X?",
       "options": [
+        "Minuman bergas yang manis",
         "Air sungai yang tidak ditapis",
         "Air kelapa muda yang dicampur gula",
-        "Minuman bergas yang manis",
         "Campuran halia bara, temulawak dan serai"
       ],
       "marks": 1,
@@ -110,10 +110,10 @@
     {
       "q": "Berdasarkan petikan, apakah pembetulan bagi frasa Projek Pengarah?",
       "options": [
-        "Projeknya Pengarah",
+        "Pengarah-pengarah Projek",
         "Projek-projek Pengarah",
         "Pengarah Projek",
-        "Pengarah-pengarah Projek"
+        "Projeknya Pengarah"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-14-berbudi-kepada-alam/S1_Q21.png"
@@ -121,9 +121,9 @@
     {
       "q": "Apakah masalah utama yang dihadapi oleh Rashid dalam mengusahakan cendawan kukur?",
       "options": [
+        "Cuaca yang terlalu sejuk di kawasan ladang",
         "Harga benih cendawan yang terlalu mahal",
         "Kekurangan pembeli cendawan di pasaran",
-        "Cuaca yang terlalu sejuk di kawasan ladang",
         "Serangan serangga yang merosakkan cendawan"
       ],
       "marks": 1
@@ -133,8 +133,8 @@
       "options": [
         "Kita boleh menjual hasil tanaman pada pengusaha restoran.",
         "Kita boleh menjual hasil tanaman kepada pengusaha restoran.",
-        "Kita boleh menjual hasil-hasil tanaman-tanaman kepada pengusaha restoran.",
-        "Kita boleh jual hasil tanaman kepada pengusaha restoran."
+        "Kita boleh jual hasil tanaman kepada pengusaha restoran.",
+        "Kita boleh menjual hasil-hasil tanaman-tanaman kepada pengusaha restoran."
       ],
       "marks": 1
     },
@@ -142,8 +142,8 @@
       "q": "Mengapakah Wak Wagiman membina lebih banyak Gerabak Ayer Hitam?",
       "options": [
         "Untuk berkongsi kemudahan bekerja dengan petani lain",
-        "Untuk menjual trak itu dengan harga yang sangat mahal",
         "Untuk menyertai pertandingan inovasi peringkat dunia",
+        "Untuk menjual trak itu dengan harga yang sangat mahal",
         "Untuk menggantikan semua enjin Vespa yang telah rosak"
       ],
       "marks": 1
@@ -151,8 +151,8 @@
     {
       "q": "Apakah faedah projek tanah terbiar kepada penduduk Kampung Tersusun Bukit Jana?",
       "options": [
-        "Penduduk tidak perlu membeli makanan lagi selepas itu",
         "Tuan tanah mendapat bayaran sewa yang sangat tinggi",
+        "Penduduk tidak perlu membeli makanan lagi selepas itu",
         "Tanah itu dijual kepada pemaju perumahan swasta",
         "Wang hasil jualan digunakan untuk kelas tuisyen percuma"
       ],

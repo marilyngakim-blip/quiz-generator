@@ -8,18 +8,18 @@
       "options": [
         "kordofon",
         "membranofon",
-        "aerofon",
-        "idiofon"
+        "idiofon",
+        "aerofon"
       ],
       "marks": 1
     },
     {
       "q": "Encik Arthur Borman Kanying, pemain pratuokng, berasal daripada suku kaum",
       "options": [
+        "Bugis",
         "Melanau",
-        "Semai",
         "Bidayuh",
-        "Bugis"
+        "Semai"
       ],
       "marks": 1
     },
@@ -27,8 +27,8 @@
       "q": "Program Semarak Bangsawan diperkenalkan pada tahun",
       "options": [
         "2010",
-        "2016",
         "1960",
+        "2016",
         "2007"
       ],
       "marks": 1
@@ -36,9 +36,9 @@
     {
       "q": "Bahasa berirama ialah",
       "options": [
-        "cerita rakyat yang sangat panjang",
-        "puisi lisan Melayu yang tertua",
         "puisi moden yang ditulis secara bebas",
+        "puisi lisan Melayu yang tertua",
+        "cerita rakyat yang sangat panjang",
         "lagu yang dinyanyikan beramai-ramai"
       ],
       "marks": 1
@@ -46,9 +46,9 @@
     {
       "q": "Burasak ialah hidangan tradisional masyarakat",
       "options": [
-        "Baba Nyonya",
-        "Bugis",
         "Iban",
+        "Bugis",
+        "Baba Nyonya",
         "Bidayuh"
       ],
       "marks": 1
@@ -58,29 +58,18 @@
       "options": [
         "jika tiada yang baik, yang kurang baik pun boleh digunakan",
         "kita tidak boleh membazirkan bahan daripada kayu",
-        "rotan dan akar kayu tidak mempunyai sebarang kegunaan",
-        "akar kayu sebenarnya lebih kuat daripada rotan"
+        "akar kayu sebenarnya lebih kuat daripada rotan",
+        "rotan dan akar kayu tidak mempunyai sebarang kegunaan"
       ],
       "marks": 1
     },
     {
-      "q": "Rajah menunjukkan perbandingan rumah tradisional dengan rumah moden. Apakah X?",
-      "options": [
-        "Dibina tanpa sebarang atap",
-        "Diperbuat daripada daun nipah",
-        "Ditutup sepenuhnya",
-        "Mempunyai banyak tingkap kecil"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tingkatan-2-tema-7-indah-seni-gah-budaya/S1_Q13.png"
-    },
-    {
       "q": "Berdasarkan dialog, apakah yang digunakan untuk membungkus burasak?",
       "options": [
-        "Daun pisang nipah muda yang dilayur",
-        "Daun kelapa yang dianyam",
+        "Daun pandan yang telah dicuci",
         "Kertas minyak yang nipis",
-        "Daun pandan yang telah dicuci"
+        "Daun pisang nipah muda yang dilayur",
+        "Daun kelapa yang dianyam"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-7-indah-seni-gah-budaya/S1_Q15.png"
@@ -88,13 +77,24 @@
     {
       "q": "Berdasarkan kad jemputan, apakah ejaan yang betul bagi Febuari?",
       "options": [
-        "Febuary",
-        "Februarie",
+        "Februari",
         "Pebruari",
-        "Februari"
+        "Febuary",
+        "Februarie"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-7-indah-seni-gah-budaya/S1_Q17.png"
+    },
+    {
+      "q": "Rajah menunjukkan perbandingan rumah tradisional dengan rumah moden. Apakah X?",
+      "options": [
+        "Dibina tanpa sebarang atap",
+        "Diperbuat daripada daun nipah",
+        "Mempunyai banyak tingkap kecil",
+        "Ditutup sepenuhnya"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tingkatan-2-tema-7-indah-seni-gah-budaya/S1_Q13.png"
     },
     {
       "q": "Berdasarkan petikan, kata kerja transitif yang diikuti oleh dua objek ialah",
@@ -110,10 +110,10 @@
     {
       "q": "Berdasarkan dialog, bunga di taman merujuk kepada",
       "options": [
-        "hadiah untuk tuan rumah",
+        "bunga yang ditanam di halaman",
         "anak gadis tuan rumah",
         "cincin tanda pertunangan",
-        "bunga yang ditanam di halaman"
+        "hadiah untuk tuan rumah"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-7-indah-seni-gah-budaya/S1_Q21.png"
@@ -121,9 +121,9 @@
     {
       "q": "Pilih kata kerja yang sesuai: Ibu ______ adik sebiji kek hari jadi.",
       "options": [
-        "dibuat",
-        "membuatkan",
         "berbuat",
+        "membuatkan",
+        "dibuat",
         "membuat"
       ],
       "marks": 1
@@ -131,20 +131,20 @@
     {
       "q": "Kelab Kebudayaan sekolah menghidupkan semula permainan congkak yang hampir dilupakan. Peribahasa yang paling sesuai ialah",
       "options": [
-        "sudah terang lagi bersuluh",
+        "kecil tapak tangan, nyiru ditadahkan",
         "tiada rotan, akar pun berguna",
         "usang dibarui, lapuk dikajangi",
-        "kecil tapak tangan, nyiru ditadahkan"
+        "sudah terang lagi bersuluh"
       ],
       "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah ciri rumah tradisional? I. Tiang tinggi mengelakkan banjir II. Bumbung membolehkan udara panas keluar III. Bahan binaan menyerap haba IV. Bahan semula jadi menjadi penebat haba",
       "options": [
-        "II, III dan IV sahaja",
         "I dan III sahaja",
+        "II dan III sahaja",
         "I, II dan IV sahaja",
-        "II dan III sahaja"
+        "II, III dan IV sahaja"
       ],
       "marks": 1
     },
@@ -152,9 +152,9 @@
       "q": "Penulis menyatakan bahawa penantian semasa memasak burasak sangat bermakna. Mengapakah?",
       "options": [
         "Penantian itu mengeratkan ikatan kekeluargaan",
-        "Penulis dapat tidur sementara menunggu",
         "Burasak dapat dijual dengan harga mahal",
-        "Burasak hanya dimakan oleh orang dewasa"
+        "Burasak hanya dimakan oleh orang dewasa",
+        "Penulis dapat tidur sementara menunggu"
       ],
       "marks": 1
     }

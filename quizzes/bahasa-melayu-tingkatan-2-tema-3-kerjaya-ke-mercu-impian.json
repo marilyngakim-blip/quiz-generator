@@ -16,10 +16,10 @@
     {
       "q": "Kata nafi ialah perkataan yang",
       "options": [
-        "menunjukkan jumlah atau bilangan sesuatu",
         "menguatkan maksud sesuatu kata adjektif",
+        "menghubungkan subjek dengan predikat ayat",
         "menafikan atau menyangkal sesuatu frasa",
-        "menghubungkan subjek dengan predikat ayat"
+        "menunjukkan jumlah atau bilangan sesuatu"
       ],
       "marks": 1
     },
@@ -27,17 +27,17 @@
       "q": "Antara berikut, yang manakah kata bilangan tak tentu?",
       "options": [
         "beberapa",
+        "separuh",
         "lima",
-        "ketiga-tiga",
-        "separuh"
+        "ketiga-tiga"
       ],
       "marks": 1
     },
     {
       "q": "Kata hubung yang digunakan dalam ayat majmuk pancangan relatif ialah",
       "options": [
-        "bahawa",
         "kerana",
+        "bahawa",
         "yang",
         "tetapi"
       ],
@@ -47,8 +47,8 @@
       "q": "Antara berikut, yang manakah ciri pembaca berita yang baik?",
       "options": [
         "Penampilan yang terlalu menonjol dan mewah",
-        "Suara yang perlahan dan tidak bermaya",
         "Bertutur dengan pantas tanpa berhenti langsung",
+        "Suara yang perlahan dan tidak bermaya",
         "Sebutan yang jelas serta intonasi yang sesuai"
       ],
       "marks": 1
@@ -56,10 +56,10 @@
     {
       "q": "Celik teknologi sebagai ciri pekerja cemerlang bermaksud",
       "options": [
-        "menjual peralatan teknologi secara dalam talian",
+        "membaiki komputer yang rosak setiap hari",
         "mahir menggunakan teknologi dalam tugasan",
-        "takut menggunakan peralatan teknologi baharu",
-        "membaiki komputer yang rosak setiap hari"
+        "menjual peralatan teknologi secara dalam talian",
+        "takut menggunakan peralatan teknologi baharu"
       ],
       "marks": 1
     },
@@ -77,10 +77,10 @@
     {
       "q": "Berdasarkan iklan, berapakah bilangan majikan yang mengambil bahagian?",
       "options": [
-        "5000",
+        "55",
         "2",
         "40",
-        "55"
+        "5000"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-3-kerjaya-ke-mercu-impian/S1_Q15.png"
@@ -88,32 +88,21 @@
     {
       "q": "Rajah menunjukkan jenis kata bilangan. Apakah contoh yang sesuai bagi X?",
       "options": [
-        "suku, sepertiga",
-        "setiap, masing-masing",
         "segala, sekalian",
-        "dua, sembilan belas"
+        "setiap, masing-masing",
+        "dua, sembilan belas",
+        "suku, sepertiga"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-3-kerjaya-ke-mercu-impian/S1_Q17.png"
     },
     {
-      "q": "Berdasarkan dialog, mengapakah Nur Raudhah sesuai menjadi pembaca berita?",
-      "options": [
-        "Dia pernah bekerja sebagai jurufoto di luar negara",
-        "Dia berminat dan berpengalaman dalam bidang penyiaran",
-        "Dia memegang ijazah dalam bidang perakaunan",
-        "Dia baru tamat pengajian dan belum pernah bekerja"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tingkatan-2-tema-3-kerjaya-ke-mercu-impian/S1_Q19.png"
-    },
-    {
       "q": "Berdasarkan petikan, apakah kata nafi yang terdapat dalam petikan?",
       "options": [
-        "ialah dan sahaja",
-        "malahan dan tetapi",
         "amat dan sangat",
-        "bukan dan tidak"
+        "bukan dan tidak",
+        "malahan dan tetapi",
+        "ialah dan sahaja"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-3-kerjaya-ke-mercu-impian/S1_Q21.png"
@@ -121,30 +110,41 @@
     {
       "q": "Pilih kata hubung yang sesuai: Firdaus menelefon Jabatan Bomba dan Penyelamat ______ mendapatkan maklumat lanjut.",
       "options": [
-        "untuk",
         "tetapi",
+        "walaupun",
         "yang",
-        "walaupun"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Gabungkan ayat menjadi ayat majmuk pancangan relatif yang betul: 'Ayah Amirul seorang akauntan.' 'Ayah Amirul bekerja di Kuala Lumpur.'",
-      "options": [
-        "Ayah Amirul yang bekerja di Kuala Lumpur adalah seorang akauntan.",
-        "Ayah Amirul seorang akauntan yang Kuala Lumpur bekerja di situ.",
-        "Ayah Amirul yang bekerja di Kuala Lumpur ialah seorang akauntan.",
-        "Ayah Amirul bekerja di Kuala Lumpur bahawa seorang akauntan."
+        "untuk"
       ],
       "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah ciri pekerja cemerlang? I. Menepati masa II. Celik teknologi III. Cekap berkomunikasi IV. Bekerja mengikut sesuka hati",
       "options": [
-        "I dan IV sahaja",
+        "I, II dan III sahaja",
         "II, III dan IV sahaja",
-        "II dan IV sahaja",
-        "I, II dan III sahaja"
+        "I dan IV sahaja",
+        "II dan IV sahaja"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Berdasarkan dialog, mengapakah Nur Raudhah sesuai menjadi pembaca berita?",
+      "options": [
+        "Dia pernah bekerja sebagai jurufoto di luar negara",
+        "Dia baru tamat pengajian dan belum pernah bekerja",
+        "Dia berminat dan berpengalaman dalam bidang penyiaran",
+        "Dia memegang ijazah dalam bidang perakaunan"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tingkatan-2-tema-3-kerjaya-ke-mercu-impian/S1_Q19.png"
+    },
+    {
+      "q": "Gabungkan ayat menjadi ayat majmuk pancangan relatif yang betul: 'Ayah Amirul seorang akauntan.' 'Ayah Amirul bekerja di Kuala Lumpur.'",
+      "options": [
+        "Ayah Amirul seorang akauntan yang Kuala Lumpur bekerja di situ.",
+        "Ayah Amirul bekerja di Kuala Lumpur bahawa seorang akauntan.",
+        "Ayah Amirul yang bekerja di Kuala Lumpur adalah seorang akauntan.",
+        "Ayah Amirul yang bekerja di Kuala Lumpur ialah seorang akauntan."
       ],
       "marks": 1
     },

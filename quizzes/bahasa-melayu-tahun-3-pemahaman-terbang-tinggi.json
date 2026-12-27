@@ -6,8 +6,8 @@
     {
       "q": "Baca petikan di bawah. Apakah tajuk petikan ini?",
       "options": [
-        "Langit Biru",
         "Terbang Tinggi",
+        "Langit Biru",
         "Burung di Taman",
         "Hari Sukan"
       ],
@@ -17,10 +17,10 @@
     {
       "q": "Bilakah Azree dan rakan-rakannya pergi ke taman?",
       "options": [
-        "Pada suatu petang yang cerah",
+        "Pada waktu malam",
         "Pada suatu pagi yang mendung",
         "Pada hari hujan",
-        "Pada waktu malam"
+        "Pada suatu petang yang cerah"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman/S1_Q1.png"
@@ -29,8 +29,8 @@
       "q": "Apakah warna layang-layang mereka?",
       "options": [
         "Merah sahaja",
-        "Berwarna-warni",
         "Putih sahaja",
+        "Berwarna-warni",
         "Hitam sahaja"
       ],
       "marks": 1,
@@ -41,8 +41,8 @@
       "options": [
         "Di atas bangku",
         "Di bawah pokok",
-        "Di atas rumput",
-        "Di dalam kereta"
+        "Di dalam kereta",
+        "Di atas rumput"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman/S1_Q1.png"
@@ -50,8 +50,8 @@
     {
       "q": "Apakah maksud perkataan 'teruja'?",
       "options": [
-        "Sangat gembira dan bersemangat",
         "Sangat penat",
+        "Sangat gembira dan bersemangat",
         "Sangat takut",
         "Sangat marah"
       ],
@@ -61,9 +61,9 @@
     {
       "q": "Apakah yang menghiasi langit biru?",
       "options": [
-        "Awan hitam",
-        "Asap kenderaan",
         "Warna cerah layang-layang",
+        "Asap kenderaan",
+        "Awan hitam",
         "Pelangi"
       ],
       "marks": 1,

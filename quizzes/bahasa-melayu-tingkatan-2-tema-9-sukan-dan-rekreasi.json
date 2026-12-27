@@ -6,8 +6,8 @@
     {
       "q": "Panduan bermaksud",
       "options": [
-        "sesuatu yang dijadikan pegangan atau petunjuk",
         "laporan tentang peralatan sukan yang rosak",
+        "sesuatu yang dijadikan pegangan atau petunjuk",
         "hadiah kepada pemenang dalam pertandingan",
         "sesuatu yang dilarang sama sekali oleh guru"
       ],
@@ -16,9 +16,9 @@
     {
       "q": "Musuh utama peserta sukan panjat tembok ialah",
       "options": [
-        "pemegang pemanjat yang tidak mencukupi",
-        "perasaan gayat dan takut akan ketinggian",
         "cuaca panas dan hujan yang lebat",
+        "perasaan gayat dan takut akan ketinggian",
+        "pemegang pemanjat yang tidak mencukupi",
         "kos peralatan sukan yang mahal"
       ],
       "marks": 1
@@ -27,18 +27,18 @@
       "q": "Antara berikut, yang manakah kata ganti nama diri orang pertama?",
       "options": [
         "saya",
-        "beliau",
+        "awak",
         "mereka",
-        "awak"
+        "beliau"
       ],
       "marks": 1
     },
     {
       "q": "ATV (All Terrain Vehicle) bermaksud",
       "options": [
+        "kenderaan awam bertingkat dua",
         "kenderaan elektrik di bandar",
         "kenderaan tentera berperisai",
-        "kenderaan awam bertingkat dua",
         "kenderaan pelbagai permukaan"
       ],
       "marks": 1
@@ -46,41 +46,30 @@
     {
       "q": "Permainan sepak takraw berasal daripada",
       "options": [
-        "badminton",
-        "bola tampar",
         "sepak raga",
-        "bola sepak"
+        "bola sepak",
+        "badminton",
+        "bola tampar"
       ],
       "marks": 1
     },
     {
       "q": "Peribahasa ke mana tumpahnya kuah kalau bukan ke nasi bermaksud",
       "options": [
-        "sifat anak biasanya menurut ibu bapanya",
-        "makanan perlu dihidangkan dengan kemas",
         "kuah lebih sedap dimakan daripada nasi",
-        "anak-anak mesti makan bersama keluarga"
+        "makanan perlu dihidangkan dengan kemas",
+        "anak-anak mesti makan bersama keluarga",
+        "sifat anak biasanya menurut ibu bapanya"
       ],
       "marks": 1
-    },
-    {
-      "q": "Berdasarkan dialog, kata ganti nama diri orang ketiga ialah",
-      "options": [
-        "beliau dan mereka",
-        "siapa-siapa dan kita",
-        "kita dan awak",
-        "itu dan apa"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tingkatan-2-tema-9-sukan-dan-rekreasi/S1_Q13.png"
     },
     {
       "q": "Berdasarkan petikan, berapakah berat bola boling?",
       "options": [
         "10 kilogram",
+        "2.7 kilogram",
         "7.2 kilogram",
-        "18.2 kilogram",
-        "2.7 kilogram"
+        "18.2 kilogram"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-9-sukan-dan-rekreasi/S1_Q15.png"
@@ -88,19 +77,30 @@
     {
       "q": "Rajah menunjukkan maklumat sukan floorball. Apakah X?",
       "options": [
+        "11 orang",
         "14 orang",
-        "20 orang",
         "6 orang",
-        "11 orang"
+        "20 orang"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-9-sukan-dan-rekreasi/S1_Q17.png"
     },
     {
+      "q": "Berdasarkan dialog, kata ganti nama diri orang ketiga ialah",
+      "options": [
+        "kita dan awak",
+        "itu dan apa",
+        "beliau dan mereka",
+        "siapa-siapa dan kita"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tingkatan-2-tema-9-sukan-dan-rekreasi/S1_Q13.png"
+    },
+    {
       "q": "Berdasarkan petikan, apakah pembetulan bagi kata ganda tahun-bertahun?",
       "options": [
-        "tahun-tahunan",
         "bertahun-tahun",
+        "tahun-tahunan",
         "bertahun-bertahun",
         "tahun bertahun"
       ],
@@ -110,10 +110,10 @@
     {
       "q": "Berdasarkan pantun, permainan tradisional yang disebut ialah",
       "options": [
-        "congkak dan wau",
-        "sepak raga dan catur",
+        "dam aji dan galah panjang",
         "gasing dan guli",
-        "dam aji dan galah panjang"
+        "congkak dan wau",
+        "sepak raga dan catur"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-9-sukan-dan-rekreasi/S1_Q21.png"
@@ -121,39 +121,39 @@
     {
       "q": "Peribahasa kalau tidak dipecahkan ruyung, manakan dapat sagunya bermaksud",
       "options": [
-        "kejayaan tidak dicapai tanpa usaha gigih",
-        "pokok rumbia mudah ditebang",
+        "sagu mesti dimasak sebelum dimakan",
         "kita perlu membantu orang susah",
-        "sagu mesti dimasak sebelum dimakan"
+        "kejayaan tidak dicapai tanpa usaha gigih",
+        "pokok rumbia mudah ditebang"
       ],
       "marks": 1
     },
     {
       "q": "Kuhan menasihati Azlee supaya tidak menarik diri daripada acara lompat jauh. Apakah nilai yang ditunjukkan oleh Kuhan?",
       "options": [
-        "Bersikap sombong terhadap rakan sepasukan",
         "Prihatin dan memberikan dorongan kepada rakan",
         "Mementingkan diri sendiri dalam pertandingan",
-        "Suka membandingkan dirinya dengan atlet lain"
+        "Suka membandingkan dirinya dengan atlet lain",
+        "Bersikap sombong terhadap rakan sepasukan"
       ],
       "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah menggunakan kata ganti nama dengan betul?",
       "options": [
-        "Kucing itu sangat comel. Beliau suka tidur di atas kerusi.",
+        "Sofea pemain catur. Mereka akan bertanding pada hari ini.",
         "Abdul Latif atlet negara. Beliau telah memecahkan rekod dunia.",
         "Abdul Latif atlet negara. Ia telah memecahkan rekod dunia.",
-        "Sofea pemain catur. Mereka akan bertanding pada hari ini."
+        "Kucing itu sangat comel. Beliau suka tidur di atas kerusi."
       ],
       "marks": 1
     },
     {
       "q": "Mengapakah ATV sesuai digunakan oleh peladang?",
       "options": [
-        "ATV boleh dipandu dengan laju di lebuh raya",
         "ATV tidak memerlukan sebarang bahan api",
         "ATV boleh membawa ramai penumpang sekali gus",
+        "ATV boleh dipandu dengan laju di lebuh raya",
         "ATV boleh bergerak di permukaan yang tidak rata"
       ],
       "marks": 1

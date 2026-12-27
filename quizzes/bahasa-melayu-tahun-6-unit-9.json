@@ -6,18 +6,18 @@
     {
       "q": "Baca petikan ini. KERETA ROSAK DI LEBUH RAYA. Keluarga Encik Lim dalam perjalanan dari Kuala Lumpur ke Ipoh. Tiba-tiba, enjin kereta mereka mati di lebuh raya. Encik Lim tidak panik. Dia memberhentikan kereta di bahu jalan dan menyalakan lampu kecemasan supaya pemandu lain mudah melihat kereta mereka. Kemudian, dia meletakkan segi tiga kecemasan kira-kira 30 meter di belakang kereta. Seterusnya, Encik Lim meminta semua ahli keluarga keluar dari kereta dan menunggu di belakang penghadang jalan. Dia menjelaskan bahawa berada di dalam kereta yang berhenti di bahu jalan amat berbahaya kerana kereta boleh dilanggar dari belakang. Encik Lim mengenal pasti lokasi mereka melalui papan tanda kilometer, lalu menelefon talian bantuan lebuh raya. Setengah jam kemudian, kenderaan peronda lebuh raya tiba untuk membantu mereka. SOALAN: Ke manakah keluarga Encik Lim hendak pergi?",
       "options": [
-        "Kuala Lumpur",
+        "Ipoh",
         "Tanjong Malim",
         "Rawang",
-        "Ipoh"
+        "Kuala Lumpur"
       ],
       "marks": 1
     },
     {
       "q": "Baca petikan ini. KERETA ROSAK DI LEBUH RAYA. Keluarga Encik Lim dalam perjalanan dari Kuala Lumpur ke Ipoh. Tiba-tiba, enjin kereta mereka mati di lebuh raya. Encik Lim tidak panik. Dia memberhentikan kereta di bahu jalan dan menyalakan lampu kecemasan supaya pemandu lain mudah melihat kereta mereka. Kemudian, dia meletakkan segi tiga kecemasan kira-kira 30 meter di belakang kereta. Seterusnya, Encik Lim meminta semua ahli keluarga keluar dari kereta dan menunggu di belakang penghadang jalan. Dia menjelaskan bahawa berada di dalam kereta yang berhenti di bahu jalan amat berbahaya kerana kereta boleh dilanggar dari belakang. Encik Lim mengenal pasti lokasi mereka melalui papan tanda kilometer, lalu menelefon talian bantuan lebuh raya. Setengah jam kemudian, kenderaan peronda lebuh raya tiba untuk membantu mereka. SOALAN: Di manakah segi tiga kecemasan diletakkan?",
       "options": [
-        "Di belakang kereta",
         "Di hadapan kereta",
+        "Di belakang kereta",
         "Di dalam but kereta",
         "Di atas bumbung kereta"
       ],
@@ -38,8 +38,8 @@
       "options": [
         "hubungi",
         "pastikan",
-        "makanan",
-        "berbunyi"
+        "berbunyi",
+        "makanan"
       ],
       "marks": 1
     },
@@ -48,18 +48,18 @@
       "options": [
         "mintakan",
         "diminta",
-        "memintakan",
-        "minta"
+        "minta",
+        "memintakan"
       ],
       "marks": 1
     },
     {
       "q": "Baca gurindam ini. Jika menaiki lif yang sesak, | Jangan bertolak-tolak dan berasak. | Jika api marak di dalam rumah, | Segera hubungi bomba jangan lengah. SOALAN: Apakah yang tidak boleh dilakukan ketika menaiki lif yang sesak?",
       "options": [
-        "Bertolak-tolak dan berasak",
+        "Memberi laluan kepada warga emas",
         "Menekan butang tingkat",
         "Berdiri dengan tenang",
-        "Memberi laluan kepada warga emas"
+        "Bertolak-tolak dan berasak"
       ],
       "marks": 1
     },
@@ -76,9 +76,9 @@
     {
       "q": "Baca petikan ini. KERETA ROSAK DI LEBUH RAYA. Keluarga Encik Lim dalam perjalanan dari Kuala Lumpur ke Ipoh. Tiba-tiba, enjin kereta mereka mati di lebuh raya. Encik Lim tidak panik. Dia memberhentikan kereta di bahu jalan dan menyalakan lampu kecemasan supaya pemandu lain mudah melihat kereta mereka. Kemudian, dia meletakkan segi tiga kecemasan kira-kira 30 meter di belakang kereta. Seterusnya, Encik Lim meminta semua ahli keluarga keluar dari kereta dan menunggu di belakang penghadang jalan. Dia menjelaskan bahawa berada di dalam kereta yang berhenti di bahu jalan amat berbahaya kerana kereta boleh dilanggar dari belakang. Encik Lim mengenal pasti lokasi mereka melalui papan tanda kilometer, lalu menelefon talian bantuan lebuh raya. Setengah jam kemudian, kenderaan peronda lebuh raya tiba untuk membantu mereka. SOALAN: Susun tindakan Encik Lim mengikut urutan. P: Menelefon talian bantuan lebuh raya. Q: Menyalakan lampu kecemasan. R: Meletakkan segi tiga kecemasan. S: Meminta keluarga menunggu di belakang penghadang jalan.",
       "options": [
-        "Q, R, S, P",
-        "R, Q, S, P",
         "S, Q, R, P",
+        "R, Q, S, P",
+        "Q, R, S, P",
         "Q, S, R, P"
       ],
       "marks": 1
@@ -86,10 +86,10 @@
     {
       "q": "Lengkapkan ayat dengan kata berimbuhan yang betul. Sila ______ arahan pegawai bomba dengan teliti.",
       "options": [
-        "berpatuh",
+        "patuhi",
         "terpatuh",
         "patuhan",
-        "patuhi"
+        "berpatuh"
       ],
       "marks": 1
     },
@@ -97,9 +97,9 @@
       "q": "Antara berikut, yang manakah ciri keselamatan di dalam lif?",
       "options": [
         "Lagu latar yang merdu",
-        "Butang penggera kecemasan",
+        "Cermin hiasan berwarna",
         "Lantai berpermaidani tebal",
-        "Cermin hiasan berwarna"
+        "Butang penggera kecemasan"
       ],
       "marks": 1
     },
@@ -116,8 +116,8 @@
     {
       "q": "Antara berikut, yang manakah tindakan yang betul jika menjadi mangsa buli?",
       "options": [
-        "Melaporkan kepada guru dan ibu bapa",
         "Tidak hadir ke sekolah selama-lamanya",
+        "Melaporkan kepada guru dan ibu bapa",
         "Berdiam diri dan memendam perasaan",
         "Membalas dengan membuli orang lain"
       ],
@@ -127,9 +127,9 @@
       "q": "Baca petikan ini. KERETA ROSAK DI LEBUH RAYA. Keluarga Encik Lim dalam perjalanan dari Kuala Lumpur ke Ipoh. Tiba-tiba, enjin kereta mereka mati di lebuh raya. Encik Lim tidak panik. Dia memberhentikan kereta di bahu jalan dan menyalakan lampu kecemasan supaya pemandu lain mudah melihat kereta mereka. Kemudian, dia meletakkan segi tiga kecemasan kira-kira 30 meter di belakang kereta. Seterusnya, Encik Lim meminta semua ahli keluarga keluar dari kereta dan menunggu di belakang penghadang jalan. Dia menjelaskan bahawa berada di dalam kereta yang berhenti di bahu jalan amat berbahaya kerana kereta boleh dilanggar dari belakang. Encik Lim mengenal pasti lokasi mereka melalui papan tanda kilometer, lalu menelefon talian bantuan lebuh raya. Setengah jam kemudian, kenderaan peronda lebuh raya tiba untuk membantu mereka. SOALAN: Apakah yang mungkin berlaku jika Encik Lim tidak menyalakan lampu kecemasan pada waktu malam?",
       "options": [
         "Kereta peronda akan tiba dengan lebih cepat",
-        "Pemandu lain sukar melihat kereta lalu melanggarnya",
+        "Keluarga Encik Lim akan sampai lebih awal",
         "Enjin kereta akan hidup dengan sendirinya",
-        "Keluarga Encik Lim akan sampai lebih awal"
+        "Pemandu lain sukar melihat kereta lalu melanggarnya"
       ],
       "marks": 1
     },
@@ -137,8 +137,8 @@
       "q": "Baca petikan ini. PANDUAN KESELAMATAN DI LUAR RUMAH. Sebelum Suzana keluar ke pusat latihan badminton, ibunya memberikan beberapa pesanan. Pertama, pakailah pakaian yang selesa dan berwarna terang. Kedua, jangan membawa barang berharga dan jangan memakai barang kemas yang menarik perhatian. Ketiga, bawalah wisel. Jika diancam, tiup wisel dengan kuat atau menjerit sekuat-kuatnya. Keempat, hafalkan nombor telefon ibu bapa supaya mudah dihubungi ketika kecemasan. Kelima, jangan mengikut orang yang tidak dikenali walaupun mereka menawarkan hadiah. Suzana mendengar pesanan ibunya dengan teliti dan berjanji akan mematuhinya. SOALAN: Mengapakah pakaian berwarna terang sesuai dipakai di luar rumah?",
       "options": [
         "Pakaian terang tidak perlu dicuci",
-        "Mudah dilihat oleh orang lain dan pemandu",
         "Pakaian terang menjadikan badan lebih kuat",
+        "Mudah dilihat oleh orang lain dan pemandu",
         "Pakaian terang lebih mahal harganya"
       ],
       "marks": 1
@@ -146,10 +146,10 @@
     {
       "q": "Kamu tersekat di dalam lif yang berhenti tiba-tiba. Apakah tindakan yang paling wajar?",
       "options": [
-        "Bertenang dan menekan butang penggera kecemasan",
+        "Menekan semua butang tingkat berkali-kali",
         "Melompat-lompat supaya lif bergerak",
         "Cuba membuka pintu lif dengan kuat",
-        "Menekan semua butang tingkat berkali-kali"
+        "Bertenang dan menekan butang penggera kecemasan"
       ],
       "marks": 1
     }

@@ -7,19 +7,19 @@
       "q": "Rangkai kata menara gading bermaksud",
       "options": [
         "rumah yang dibina daripada gading",
-        "bangunan yang sangat tinggi dan cantik",
+        "universiti atau institusi pengajian tinggi",
         "tempat menyimpan gading gajah",
-        "universiti atau institusi pengajian tinggi"
+        "bangunan yang sangat tinggi dan cantik"
       ],
       "marks": 1
     },
     {
       "q": "Peperiksaan yang diduduki pada akhir sekolah menengah atas ialah",
       "options": [
+        "Pentaksiran Tingkatan 3 (PT3)",
         "Ujian Penilaian Sekolah Rendah (UPSR)",
-        "Ijazah Sarjana Muda",
         "Sijil Pelajaran Malaysia (SPM)",
-        "Pentaksiran Tingkatan 3 (PT3)"
+        "Ijazah Sarjana Muda"
       ],
       "marks": 1
     },
@@ -28,18 +28,18 @@
       "options": [
         "berani",
         "nipis",
-        "masin",
-        "hampir"
+        "hampir",
+        "masin"
       ],
       "marks": 1
     },
     {
       "q": "Perkataan masin ialah kata adjektif",
       "options": [
-        "ukuran",
         "pancaindera",
-        "jarak",
-        "sifatan"
+        "sifatan",
+        "ukuran",
+        "jarak"
       ],
       "marks": 1
     },
@@ -64,68 +64,15 @@
       "marks": 1
     },
     {
-      "q": "Berdasarkan petikan, mengapakah pelajar di peringkat pengajian tinggi lebih berdikari?",
-      "options": [
-        "Ilmu diperoleh melalui pembacaan dan kajian, bukan kuliah sahaja",
-        "Mereka tidak perlu menghadiri sebarang kuliah di universiti itu",
-        "Tenaga pengajar yang menyiapkan semua kajian bagi pihak mereka",
-        "Ibu bapa mereka yang menyiapkan semua tugasan dan kajian"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tingkatan-2-tema-2-menimba-ilmu/S1_Q13.png"
-    },
-    {
-      "q": "Berdasarkan pantun, apakah maksud 'Ilmu jika tidak diteroka, umpama burung tidak bersayap'?",
-      "options": [
-        "Kita perlu belajar terbang seperti burung",
-        "Ilmu yang tidak dicari tidak dapat membawa kita maju",
-        "Burung yang tiada sayap tidak dapat mencari makanan",
-        "Ilmu hanya diperlukan oleh orang yang pandai"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tingkatan-2-tema-2-menimba-ilmu/S1_Q15.png"
-    },
-    {
       "q": "Rajah menunjukkan peringkat persekolahan di Malaysia. Apakah X?",
       "options": [
-        "Ijazah Doktor Falsafah",
         "Ujian Penilaian Sekolah Rendah (UPSR)",
         "Pentaksiran Tingkatan 3 (PT3)",
+        "Ijazah Doktor Falsafah",
         "Sijil Pelajaran Malaysia (SPM)"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-2-menimba-ilmu/S1_Q17.png"
-    },
-    {
-      "q": "Berdasarkan petikan yang sama, apakah kata adjektif ukuran dalam ayat ketiga?",
-      "options": [
-        "bandar",
-        "diraja",
-        "menarik",
-        "besar"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tingkatan-2-tema-2-menimba-ilmu/S1_Q18.png"
-    },
-    {
-      "q": "Cikgu Halim mengingatkan ahli pengakap agar tajam mata kerana malang tidak berbau. Apakah maksud malang tidak berbau?",
-      "options": [
-        "Kemalangan hanya berlaku kepada orang yang cuai",
-        "Kawasan hutan mempunyai bau yang tidak menyenangkan",
-        "Bau makanan boleh menarik binatang buas",
-        "Bencana tidak dapat diduga bila akan berlaku"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Apakah langkah pertama untuk memahami dan menaakul maklumat dalam sesuatu bahan?",
-      "options": [
-        "Membaca bahan secara luncuran untuk memahami maksud keseluruhan",
-        "Membuat pertimbangan tanpa membaca bahan dengan teliti",
-        "Mencatat semua maklumat tanpa membaca bahan terlebih dahulu",
-        "Menyatakan maklumat sebelum membaca keseluruhan bahan"
-      ],
-      "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah kata ganda separa berimbuhan?",
@@ -138,12 +85,65 @@
       "marks": 1
     },
     {
+      "q": "Berdasarkan petikan, mengapakah pelajar di peringkat pengajian tinggi lebih berdikari?",
+      "options": [
+        "Tenaga pengajar yang menyiapkan semua kajian bagi pihak mereka",
+        "Mereka tidak perlu menghadiri sebarang kuliah di universiti itu",
+        "Ibu bapa mereka yang menyiapkan semua tugasan dan kajian",
+        "Ilmu diperoleh melalui pembacaan dan kajian, bukan kuliah sahaja"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tingkatan-2-tema-2-menimba-ilmu/S1_Q13.png"
+    },
+    {
+      "q": "Berdasarkan petikan, apakah kata adjektif ukuran dalam ayat ketiga?",
+      "options": [
+        "besar",
+        "diraja",
+        "bandar",
+        "menarik"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tingkatan-2-tema-2-menimba-ilmu/S1_Q18.png"
+    },
+    {
+      "q": "Cikgu Halim mengingatkan ahli pengakap agar tajam mata kerana malang tidak berbau. Apakah maksud malang tidak berbau?",
+      "options": [
+        "Bencana tidak dapat diduga bila akan berlaku",
+        "Kemalangan hanya berlaku kepada orang yang cuai",
+        "Bau makanan boleh menarik binatang buas",
+        "Kawasan hutan mempunyai bau yang tidak menyenangkan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Apakah langkah pertama untuk memahami dan menaakul maklumat dalam sesuatu bahan?",
+      "options": [
+        "Membuat pertimbangan tanpa membaca bahan dengan teliti",
+        "Mencatat semua maklumat tanpa membaca bahan terlebih dahulu",
+        "Membaca bahan secara luncuran untuk memahami maksud keseluruhan",
+        "Menyatakan maklumat sebelum membaca keseluruhan bahan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Berdasarkan pantun, apakah maksud 'Ilmu jika tidak diteroka, umpama burung tidak bersayap'?",
+      "options": [
+        "Kita perlu belajar terbang seperti burung",
+        "Burung yang tiada sayap tidak dapat mencari makanan",
+        "Ilmu yang tidak dicari tidak dapat membawa kita maju",
+        "Ilmu hanya diperlukan oleh orang yang pandai"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tingkatan-2-tema-2-menimba-ilmu/S1_Q15.png"
+    },
+    {
       "q": "Amir bercita-cita untuk menjadi pereka fesyen. Aliran manakah paling sesuai dipilihnya di tingkatan 4?",
       "options": [
         "Aliran yang hanya menawarkan mata pelajaran Matematik Tambahan",
         "Aliran yang menawarkan mata pelajaran Pendidikan Seni Visual",
-        "Aliran yang dipilih oleh kebanyakan rakan sekelasnya",
-        "Aliran yang tidak mempunyai sebarang mata pelajaran seni"
+        "Aliran yang tidak mempunyai sebarang mata pelajaran seni",
+        "Aliran yang dipilih oleh kebanyakan rakan sekelasnya"
       ],
       "marks": 1
     },

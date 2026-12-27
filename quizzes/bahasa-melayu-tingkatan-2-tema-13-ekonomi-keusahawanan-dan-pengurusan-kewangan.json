@@ -16,10 +16,10 @@
     {
       "q": "Antara berikut, yang manakah etika perniagaan yang betul?",
       "options": [
-        "Memberikan maklumat palsu tentang produk",
         "Menjual produk rosak dengan harga mahal",
+        "Melayan pelanggan secara tidak adil",
         "Memulangkan baki wang yang tepat",
-        "Melayan pelanggan secara tidak adil"
+        "Memberikan maklumat palsu tentang produk"
       ],
       "marks": 1
     },
@@ -27,29 +27,29 @@
       "q": "Pelabur wang boleh mendapat durian runtuh. Durian runtuh bermaksud",
       "options": [
         "keuntungan yang tidak disangka-sangka",
-        "kerugian besar dalam sesuatu pelaburan",
         "buah durian yang gugur dari pokoknya",
-        "hutang yang semakin banyak setiap bulan"
+        "hutang yang semakin banyak setiap bulan",
+        "kerugian besar dalam sesuatu pelaburan"
       ],
       "marks": 1
     },
     {
       "q": "MATTA ialah singkatan bagi",
       "options": [
-        "Majlis Tindakan Pelancongan dan Pengangkutan Malaysia",
         "Persatuan Usahawan Pelancongan dan Perhotelan Asia",
-        "Lembaga Promosi Pelancongan dan Kebudayaan Malaysia",
-        "Persatuan Ejen-ejen Pelancongan dan Pengembaraan Malaysia"
+        "Persatuan Ejen-ejen Pelancongan dan Pengembaraan Malaysia",
+        "Majlis Tindakan Pelancongan dan Pengangkutan Malaysia",
+        "Lembaga Promosi Pelancongan dan Kebudayaan Malaysia"
       ],
       "marks": 1
     },
     {
       "q": "'Wah, ramai sungguh pengunjung pameran ini!' ialah ayat",
       "options": [
-        "penyata",
-        "seruan",
         "perintah",
-        "tanya"
+        "tanya",
+        "penyata",
+        "seruan"
       ],
       "marks": 1
     },
@@ -57,19 +57,41 @@
       "q": "Peribahasa kalau takut dilambung ombak, jangan berumah di tepi pantai bermaksud",
       "options": [
         "nelayan perlu berhati-hati apabila turun ke laut lepas",
+        "jika takut akan risiko, jangan lakukan perkara yang berisiko",
         "kita perlu membina rumah yang jauh dari kawasan pantai",
-        "rumah di tepi pantai mudah rosak dilanda ombak besar",
-        "jika takut akan risiko, jangan lakukan perkara yang berisiko"
+        "rumah di tepi pantai mudah rosak dilanda ombak besar"
       ],
       "marks": 1
     },
     {
+      "q": "Rajah menunjukkan perbandingan pelaburan wang dengan simpanan wang. Apakah X?",
+      "options": [
+        "Rendah",
+        "Sederhana tinggi",
+        "Sangat tinggi",
+        "Tinggi"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tingkatan-2-tema-13-ekonomi-keusahawanan-dan-pengurusan-kewangan/S1_Q17.png"
+    },
+    {
+      "q": "Rajah menunjukkan panduan berbelanja secara bijak. Apakah X?",
+      "options": [
+        "Beli secara tergesa-gesa",
+        "Beli barangan berjenama sahaja",
+        "Bandingkan harga",
+        "Gunakan kad kredit"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tingkatan-2-tema-13-ekonomi-keusahawanan-dan-pengurusan-kewangan/S1_Q21.png"
+    },
+    {
       "q": "Rajah menunjukkan perbandingan dua jenis perniagaan. Apakah X?",
       "options": [
-        "Peniaga dan pembeli tidak bersemuka",
-        "Pekerja melayan pembeli di kaunter",
         "Peniaga dan pembeli berjumpa di kedai",
-        "Pembeli membelek-belek produk"
+        "Pekerja melayan pembeli di kaunter",
+        "Pembeli membelek-belek produk",
+        "Peniaga dan pembeli tidak bersemuka"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-13-ekonomi-keusahawanan-dan-pengurusan-kewangan/S1_Q13.png"
@@ -77,64 +99,42 @@
     {
       "q": "Pantun di atas ialah pantun",
       "options": [
-        "dua kerat",
         "berkait",
         "enam kerat",
+        "dua kerat",
         "teka-teki"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-13-ekonomi-keusahawanan-dan-pengurusan-kewangan/S1_Q15.png"
     },
     {
-      "q": "Rajah menunjukkan perbandingan pelaburan wang dengan simpanan wang. Apakah X?",
-      "options": [
-        "Rendah",
-        "Sangat tinggi",
-        "Sederhana tinggi",
-        "Tinggi"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tingkatan-2-tema-13-ekonomi-keusahawanan-dan-pengurusan-kewangan/S1_Q17.png"
-    },
-    {
       "q": "Berdasarkan dialog, apakah pembetulan bagi ayat pertama?",
       "options": [
+        "Bolehnya saya bercakap dengan awak sebentar?",
         "Bolehkah saya bercakap dengan awak sebentar?",
-        "Bolehpun saya bercakap dengan awak sebentar?",
         "Bolehtah saya bercakap dengan awak sebentar?",
-        "Bolehnya saya bercakap dengan awak sebentar?"
+        "Bolehpun saya bercakap dengan awak sebentar?"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-13-ekonomi-keusahawanan-dan-pengurusan-kewangan/S1_Q19.png"
     },
     {
-      "q": "Rajah menunjukkan panduan berbelanja secara bijak. Apakah X?",
-      "options": [
-        "Gunakan kad kredit",
-        "Beli barangan berjenama sahaja",
-        "Bandingkan harga",
-        "Beli secara tergesa-gesa"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tingkatan-2-tema-13-ekonomi-keusahawanan-dan-pengurusan-kewangan/S1_Q21.png"
-    },
-    {
       "q": "Peribahasa tepuk dada tanya selera bermaksud",
       "options": [
-        "membuat keputusan sendiri mengikut kemahuan",
-        "memuji diri sendiri di hadapan orang",
         "bertanya kepada orang lain tentang makanan",
-        "menepuk dada apabila berasa lapar"
+        "menepuk dada apabila berasa lapar",
+        "membuat keputusan sendiri mengikut kemahuan",
+        "memuji diri sendiri di hadapan orang"
       ],
       "marks": 1
     },
     {
       "q": "Berdasarkan dialog 'Usah Berhutang', mengapakah wang tabungan Ameer tidak mencukupi?",
       "options": [
-        "Dia tidak pernah menabung wang sejak dahulu",
-        "Danish telah meminjam semua wang tabungannya",
         "Dia berbelanja mengikut kehendak, bukan keperluan",
-        "Dia kehilangan wang tabungannya di sekolah"
+        "Danish telah meminjam semua wang tabungannya",
+        "Dia kehilangan wang tabungannya di sekolah",
+        "Dia tidak pernah menabung wang sejak dahulu"
       ],
       "marks": 1
     },
@@ -142,8 +142,8 @@
       "q": "Encik Rahman memerlukan wang yang boleh dikeluarkan pada bila-bila masa untuk kecemasan. Pilihan manakah paling sesuai?",
       "options": [
         "Melabur dalam hartanah",
-        "Melabur dalam perniagaan baharu",
         "Membeli emas untuk jangka panjang",
+        "Melabur dalam perniagaan baharu",
         "Menyimpan wang dalam akaun simpanan"
       ],
       "marks": 1
@@ -151,10 +151,10 @@
     {
       "q": "Usahawan perlu menyelesaikan masalah secara kreatif tanpa merugikan sesiapa. Ciri usahawan manakah yang digambarkan?",
       "options": [
-        "Kebijaksanaan",
-        "Keberanian",
         "Kecekalan",
-        "Kepemimpinan"
+        "Kepemimpinan",
+        "Kebijaksanaan",
+        "Keberanian"
       ],
       "marks": 1
     }

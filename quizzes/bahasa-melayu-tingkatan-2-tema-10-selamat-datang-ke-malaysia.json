@@ -7,9 +7,9 @@
       "q": "Peribahasa ukur baju di badan sendiri bermaksud",
       "options": [
         "meniru gaya hidup orang lain yang lebih kaya",
+        "melakukan sesuatu mengikut kemampuan diri",
         "menjahit baju sendiri tanpa bantuan orang lain",
-        "membeli pakaian yang sesuai dengan saiz badan",
-        "melakukan sesuatu mengikut kemampuan diri"
+        "membeli pakaian yang sesuai dengan saiz badan"
       ],
       "marks": 1
     },
@@ -17,9 +17,9 @@
       "q": "Peribahasa ibarat orang mengantuk disorongkan bantal bermaksud",
       "options": [
         "tidur sepanjang hari kerana terlalu penat",
-        "mendapat sesuatu yang memang diingini",
         "diberi bantal yang baharu oleh rakan",
-        "berasa malas untuk melakukan sebarang kerja"
+        "berasa malas untuk melakukan sebarang kerja",
+        "mendapat sesuatu yang memang diingini"
       ],
       "marks": 1
     },
@@ -28,38 +28,38 @@
       "options": [
         "November hingga Februari",
         "Mac hingga September",
-        "Oktober hingga Disember",
-        "Januari hingga Februari"
+        "Januari hingga Februari",
+        "Oktober hingga Disember"
       ],
       "marks": 1
     },
     {
       "q": "Ayam pansuh, midin goreng dan nasi dalam buluh ialah menu tradisi suku kaum",
       "options": [
-        "Melayu Kelantan",
         "Bugis",
-        "Baba Nyonya",
-        "Bidayuh"
+        "Melayu Kelantan",
+        "Bidayuh",
+        "Baba Nyonya"
       ],
       "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah ciri laras bahasa iklan?",
       "options": [
-        "Menggunakan bahasa kasar untuk menarik perhatian",
         "Menggunakan bahasa pujukan yang kreatif",
-        "Menggunakan ayat yang panjang dan berbelit",
-        "Menggunakan istilah teknikal yang sukar"
+        "Menggunakan bahasa kasar untuk menarik perhatian",
+        "Menggunakan istilah teknikal yang sukar",
+        "Menggunakan ayat yang panjang dan berbelit"
       ],
       "marks": 1
     },
     {
       "q": "Perenggan kesimpulan karangan perlu",
       "options": [
+        "mengulang tajuk karangan sahaja tanpa sebarang huraian",
         "menyenaraikan semua bahan rujukan yang digunakan",
-        "memperkenalkan isi pertama dengan contoh yang jelas",
         "merumuskan isi dan mengemukakan cadangan serta harapan",
-        "mengulang tajuk karangan sahaja tanpa sebarang huraian"
+        "memperkenalkan isi pertama dengan contoh yang jelas"
       ],
       "marks": 1
     },
@@ -67,34 +67,34 @@
       "q": "Berdasarkan catatan harian, apakah syarat utama kepada pendaki Gunung Kinabalu?",
       "options": [
         "Membeli jaket tebal",
-        "Mendaki Gunung Lambak",
+        "Pemeriksaan kesihatan",
         "Menyediakan krim panas",
-        "Pemeriksaan kesihatan"
+        "Mendaki Gunung Lambak"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-10-selamat-datang-ke-malaysia/S1_Q13.png"
     },
     {
-      "q": "Berdasarkan jadual, pulau manakah memerlukan perjalanan bot yang lebih singkat?",
-      "options": [
-        "Tidak dapat ditentukan",
-        "Kedua-dua pulau sama",
-        "Pulau Sibu",
-        "Pulau Tioman"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tingkatan-2-tema-10-selamat-datang-ke-malaysia/S1_Q15.png"
-    },
-    {
       "q": "Berdasarkan graf, tahun manakah mencatatkan bilangan sarang penyu agar paling sedikit?",
       "options": [
-        "2016",
-        "2014",
         "2013",
-        "2015"
+        "2016",
+        "2015",
+        "2014"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-10-selamat-datang-ke-malaysia/S1_Q17.png"
+    },
+    {
+      "q": "Berdasarkan jadual, pulau manakah memerlukan perjalanan bot yang lebih singkat?",
+      "options": [
+        "Kedua-dua pulau sama",
+        "Pulau Tioman",
+        "Tidak dapat ditentukan",
+        "Pulau Sibu"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tingkatan-2-tema-10-selamat-datang-ke-malaysia/S1_Q15.png"
     },
     {
       "q": "Berdasarkan iklan, tempat manakah paling sesuai untuk murid yang gemar akan sains?",
@@ -110,10 +110,10 @@
     {
       "q": "Berdasarkan catatan Hilmi, apakah pembetulan bagi frasa 30 ahli-ahli kelab?",
       "options": [
-        "tiga puluh ahli-ahli kelab",
         "30 orang ahli-ahli kelab",
+        "30 ahli-ahlinya kelab",
         "30 ahli kelab",
-        "30 ahli-ahlinya kelab"
+        "tiga puluh ahli-ahli kelab"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-10-selamat-datang-ke-malaysia/S1_Q21.png"
@@ -122,19 +122,19 @@
       "q": "Pilih kata kerja yang betul: Pihak berkuasa perlu ______ undang-undang jalan raya dipatuhi.",
       "options": [
         "memastikan",
+        "mempastikan",
         "pastikan",
-        "memastikankan",
-        "mempastikan"
+        "memastikankan"
       ],
       "marks": 1
     },
     {
       "q": "Berdasarkan jadual, keluarga Aiman mempunyai bajet terhad dan ingin mendaki gunung. Pulau manakah paling sesuai?",
       "options": [
+        "Pulau Sibu kerana perjalanan bot hanya 20 hingga 30 minit",
         "Pulau Tioman kerana perjalanan feri mengambil masa dua jam",
-        "Pulau Tioman kerana pakej dari RM150 dan ada Gunung Kajang",
         "Pulau Sibu kerana pakej bermula RM600 dan ada hutan bakau",
-        "Pulau Sibu kerana perjalanan bot hanya 20 hingga 30 minit"
+        "Pulau Tioman kerana pakej dari RM150 dan ada Gunung Kajang"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-10-selamat-datang-ke-malaysia/S1_Q15.png"
@@ -142,20 +142,20 @@
     {
       "q": "Antara ayat berikut, yang manakah betul?",
       "options": [
-        "Para pelancong membeli ahli keluarga mereka cenderamata.",
         "Para pelancong membelikan untuk ahli keluarga mereka cenderamata.",
         "Para pelancong membeli cenderamata untuk ahli keluarga mereka.",
-        "Para pelancong membelikan cenderamata untuk ahli keluarga mereka."
+        "Para pelancong membelikan cenderamata untuk ahli keluarga mereka.",
+        "Para pelancong membeli ahli keluarga mereka cenderamata."
       ],
       "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah benar tentang program inap desa suku kaum Bidayuh? I. Menginap di rumah panjang tradisional II. Menu tradisi termasuk ayam pansuh III. Persembahan tarian tradisional pada waktu malam IV. Perjalanan dari Subang menaiki feri",
       "options": [
-        "II, III dan IV sahaja",
-        "II dan IV sahaja",
         "I, II dan III sahaja",
-        "I dan IV sahaja"
+        "I dan IV sahaja",
+        "II, III dan IV sahaja",
+        "II dan IV sahaja"
       ],
       "marks": 1
     }

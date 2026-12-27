@@ -6,29 +6,29 @@
     {
       "q": "Ayat tunggal ialah ayat yang mengandungi",
       "options": [
-        "dua klausa atau lebih",
         "satu subjek dan satu predikat",
         "predikat sahaja tanpa subjek",
-        "dua ayat yang dihubungkan oleh kata hubung"
+        "dua ayat yang dihubungkan oleh kata hubung",
+        "dua klausa atau lebih"
       ],
       "marks": 1
     },
     {
       "q": "Siapakah yang ditabalkan sebagai Yang di-Pertuan Agong ke-15 pada 24 April 2017?",
       "options": [
-        "Sultan Muhammad V",
         "Sultan Mansur Syah",
-        "Tuanku Abdul Rahman",
-        "Kisna Rayan"
+        "Kisna Rayan",
+        "Sultan Muhammad V",
+        "Tuanku Abdul Rahman"
       ],
       "marks": 1
     },
     {
       "q": "Malaysia mengamalkan sistem",
       "options": [
-        "Republik Berpresiden dan pemerintahan tentera",
-        "Pemerintahan Tentera dan Majlis Raja-Raja",
         "Demokrasi Berparlimen dan Raja Berperlembagaan",
+        "Pemerintahan Tentera dan Majlis Raja-Raja",
+        "Republik Berpresiden dan pemerintahan tentera",
         "Raja Mutlak dan pemerintahan beraja sepenuhnya"
       ],
       "marks": 1
@@ -46,41 +46,52 @@
     {
       "q": "Kalau tiada aral melintang, mereka akan menunaikan haji tahun ini. Aral melintang bermaksud",
       "options": [
-        "wang",
+        "masa",
         "kenderaan",
-        "halangan",
-        "masa"
+        "wang",
+        "halangan"
       ],
       "marks": 1
     },
     {
       "q": "Dalam Hikayat Hang Tuah, laksamana berjaya menunggang",
       "options": [
-        "kuda tezi",
-        "gajah putih",
         "kuda belang",
-        "kerbau balar"
+        "kuda tezi",
+        "kerbau balar",
+        "gajah putih"
       ],
       "marks": 1
     },
     {
       "q": "Rajah menunjukkan profil seorang penulis. Apakah X?",
       "options": [
+        "Zurinah Hassan",
         "Mazuan bin Lin",
-        "Fahd Razy",
         "Alias Derais",
-        "Zurinah Hassan"
+        "Fahd Razy"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-12-negaraku-jati-diriku/S1_Q13.png"
     },
     {
+      "q": "Berdasarkan dialog, PRPM disediakan oleh",
+      "options": [
+        "Kementerian Pendidikan Malaysia",
+        "Perpustakaan Negara Malaysia",
+        "Dewan Bahasa dan Pustaka",
+        "Persatuan Penulis Nasional"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tingkatan-2-tema-12-negaraku-jati-diriku/S1_Q21.png"
+    },
+    {
       "q": "Berdasarkan maklumat kem, ayat 4 ialah ayat",
       "options": [
         "perintah",
-        "seruan",
+        "penyata",
         "tanya",
-        "penyata"
+        "seruan"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-12-negaraku-jati-diriku/S1_Q15.png"
@@ -88,55 +99,44 @@
     {
       "q": "Rajah menunjukkan komponen Istana Negara. Apakah X?",
       "options": [
-        "Pejabat Datuk Paduka Maharaja Lela",
         "Bahagian Khidmat Pengurusan",
         "Dewan Mesyuarat Majlis Raja-Raja",
-        "Kamar Peraduan dan Kamar Santapan"
+        "Kamar Peraduan dan Kamar Santapan",
+        "Pejabat Datuk Paduka Maharaja Lela"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tingkatan-2-tema-12-negaraku-jati-diriku/S1_Q17.png"
     },
     {
-      "q": "Berdasarkan petikan, mengapakah Amir berasa lapar pada pukul 12:30 pagi?",
-      "options": [
-        "Di Malaysia sekarang ialah waktu makan tengah hari",
-        "Amir tidak sempat makan malam pada hari itu",
-        "Keropok lekor kiriman ibunya baru sahaja sampai",
-        "Ibunya menelefon Amir dari kampung halaman"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tingkatan-2-tema-12-negaraku-jati-diriku/S1_Q19.png"
-    },
-    {
-      "q": "Berdasarkan dialog, PRPM disediakan oleh",
-      "options": [
-        "Dewan Bahasa dan Pustaka",
-        "Perpustakaan Negara Malaysia",
-        "Kementerian Pendidikan Malaysia",
-        "Persatuan Penulis Nasional"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tingkatan-2-tema-12-negaraku-jati-diriku/S1_Q21.png"
-    },
-    {
       "q": "Pilih kata kerja yang sesuai: Yang di-Pertuan Agong berkuasa untuk ______ Parlimen.",
       "options": [
-        "dibubarkan",
         "pembubaran",
-        "membubar",
-        "membubarkan"
+        "dibubarkan",
+        "membubarkan",
+        "membubar"
       ],
       "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah ayat perintah jenis larangan?",
       "options": [
-        "Marilah kita menyertai kem ini.",
         "Jangan membuang sampah di kawasan kem.",
-        "Tolong bawa peralatan mandi sendiri.",
-        "Sila daftar di kaunter utama kem."
+        "Marilah kita menyertai kem ini.",
+        "Sila daftar di kaunter utama kem.",
+        "Tolong bawa peralatan mandi sendiri."
       ],
       "marks": 1
+    },
+    {
+      "q": "Berdasarkan petikan, mengapakah Amir berasa lapar pada pukul 12:30 pagi?",
+      "options": [
+        "Amir tidak sempat makan malam pada hari itu",
+        "Keropok lekor kiriman ibunya baru sahaja sampai",
+        "Ibunya menelefon Amir dari kampung halaman",
+        "Di Malaysia sekarang ialah waktu makan tengah hari"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tingkatan-2-tema-12-negaraku-jati-diriku/S1_Q19.png"
     },
     {
       "q": "Antara berikut, yang manakah kuasa Yang di-Pertuan Agong? I. Memanggil dan membubarkan Parlimen II. Melantik menteri III. Membuat pengisytiharan darurat IV. Menggubal semua undang-undang seorang diri",

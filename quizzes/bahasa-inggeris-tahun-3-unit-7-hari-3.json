@@ -76,6 +76,36 @@
         "Play alone all the time."
       ],
       "marks": 1
+    },
+    {
+      "q": "It’s 6.15. It’s a quarter ___ six.",
+      "options": [
+        "to",
+        "half",
+        "o’clock",
+        "past"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "It’s 8.45. It’s a quarter to ___.",
+      "options": [
+        "ten",
+        "nine",
+        "eight",
+        "seven"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What do you do before you cross the street?",
+      "options": [
+        "Look left and right.",
+        "Run quickly.",
+        "Close your eyes.",
+        "Play with a ball."
+      ],
+      "marks": 1
     }
   ]
 }

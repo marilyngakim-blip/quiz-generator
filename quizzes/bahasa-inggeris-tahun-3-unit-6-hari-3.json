@@ -72,6 +72,36 @@
         "I like, carrots peas and onions."
       ],
       "marks": 1
+    },
+    {
+      "q": "We need ___ to make bread.",
+      "options": [
+        "lemonade",
+        "pineapple",
+        "lettuce",
+        "flour"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which one is a vegetable?",
+      "options": [
+        "lemonade",
+        "coconut",
+        "lettuce",
+        "pineapple"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "I like apples, bananas ___ grapes.",
+      "options": [
+        "but",
+        "or",
+        "so",
+        "and"
+      ],
+      "marks": 1
     }
   ]
 }

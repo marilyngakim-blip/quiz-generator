@@ -75,6 +75,36 @@
         "30 minutes"
       ],
       "marks": 1
+    },
+    {
+      "q": "Which number is ‘sixty’?",
+      "options": [
+        "60",
+        "70",
+        "16",
+        "6"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "It’s half past three. The long hand is on ___.",
+      "options": [
+        "12",
+        "6",
+        "9",
+        "3"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "twenty + thirty = ___",
+      "options": [
+        "seventy",
+        "sixty",
+        "forty",
+        "fifty"
+      ],
+      "marks": 1
     }
   ]
 }

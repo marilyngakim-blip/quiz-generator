@@ -74,6 +74,36 @@
         "I want to go to Mexico."
       ],
       "marks": 1
+    },
+    {
+      "q": "Today I go to school. Yesterday I ___ to the park.",
+      "options": [
+        "goed",
+        "going",
+        "go",
+        "went"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Last week Mum ___ a new bag.",
+      "options": [
+        "buyed",
+        "bought",
+        "buys",
+        "buy"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What is the past form of ‘play’?",
+      "options": [
+        "plaied",
+        "playing",
+        "played",
+        "plays"
+      ],
+      "marks": 1
     }
   ]
 }

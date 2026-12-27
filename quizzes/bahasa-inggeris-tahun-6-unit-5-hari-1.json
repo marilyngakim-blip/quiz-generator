@@ -122,6 +122,86 @@
         "by taxi"
       ],
       "marks": 1
+    },
+    {
+      "q": "We wait for the train at the ___.",
+      "options": [
+        "car park",
+        "station",
+        "airport",
+        "harbour"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "We catch a plane at the ___.",
+      "options": [
+        "garage",
+        "harbour",
+        "station",
+        "airport"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Buses, trains and ferries are called ___ transport.",
+      "options": [
+        "public",
+        "polluted",
+        "virtual",
+        "private"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which way of travelling is the cleanest for the air?",
+      "options": [
+        "riding a motorbike",
+        "taking a taxi",
+        "cycling",
+        "driving a car"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "With a ___ ticket, you can only go one way.",
+      "options": [
+        "free",
+        "double",
+        "single",
+        "return"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The roads are full of cars at 7 am. There is a lot of ___.",
+      "options": [
+        "traffic",
+        "wildlife",
+        "rhythm",
+        "harvest"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Why should you wear a helmet when you cycle?",
+      "options": [
+        "to keep your hair dry",
+        "to go faster",
+        "to look taller",
+        "to protect your head"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which word is the opposite of ‘crowded’?",
+      "options": [
+        "noisy",
+        "empty",
+        "full",
+        "busy"
+      ],
+      "marks": 1
     }
   ]
 }

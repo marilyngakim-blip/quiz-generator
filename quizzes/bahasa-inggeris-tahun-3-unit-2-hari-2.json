@@ -62,6 +62,46 @@
         "What do you do in the morning."
       ],
       "marks": 1
+    },
+    {
+      "q": "My brother ___ to be a doctor.",
+      "options": [
+        "wants",
+        "to want",
+        "want",
+        "wanting"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "We ___ to school every day.",
+      "options": [
+        "walk",
+        "walks",
+        "is walk",
+        "walking"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "___ your sister like apples?",
+      "options": [
+        "Is",
+        "Do",
+        "Are",
+        "Does"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Do you play football?’ ‘Yes, I ___.’",
+      "options": [
+        "play",
+        "do",
+        "does",
+        "am"
+      ],
+      "marks": 1
     }
   ]
 }

@@ -63,6 +63,46 @@
         "don’t"
       ],
       "marks": 1
+    },
+    {
+      "q": "swim → ___",
+      "options": [
+        "swimming",
+        "swiming",
+        "swimeing",
+        "swims"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "write → ___",
+      "options": [
+        "writeing",
+        "writes",
+        "writing",
+        "writting"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "sing → ___",
+      "options": [
+        "sings",
+        "singeing",
+        "singging",
+        "singing"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Are they playing?’ ‘Yes, they ___.’",
+      "options": [
+        "am",
+        "do",
+        "are",
+        "is"
+      ],
+      "marks": 1
     }
   ]
 }

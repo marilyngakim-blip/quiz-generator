@@ -73,6 +73,36 @@
         "Shout louder at Nancy."
       ],
       "marks": 1
+    },
+    {
+      "q": "Which one is a sport?",
+      "options": [
+        "cake",
+        "washing-up",
+        "kitchen",
+        "table tennis"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mum is cooking and I am helping her. Where are we?",
+      "options": [
+        "in the garden",
+        "at the park",
+        "in the kitchen",
+        "in the bathroom"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Nancy didn’t break the cup, but Tom was angry with her. How did Nancy feel?",
+      "options": [
+        "happy",
+        "sad",
+        "hungry",
+        "excited"
+      ],
+      "marks": 1
     }
   ]
 }

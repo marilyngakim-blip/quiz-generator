@@ -73,6 +73,36 @@
         "Nobody likes to work."
       ],
       "marks": 1
+    },
+    {
+      "q": "Who cooks food in a restaurant?",
+      "options": [
+        "a dentist",
+        "a lifeguard",
+        "a farmer",
+        "a chef"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Who takes photos?",
+      "options": [
+        "a chef",
+        "a firefighter",
+        "a dentist",
+        "a photographer"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "There is a big fire! Who do we call?",
+      "options": [
+        "a photographer",
+        "a firefighter",
+        "a chef",
+        "a farmer"
+      ],
+      "marks": 1
     }
   ]
 }

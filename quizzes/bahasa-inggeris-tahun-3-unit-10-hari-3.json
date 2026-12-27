@@ -76,6 +76,36 @@
         "Only strong people win."
       ],
       "marks": 1
+    },
+    {
+      "q": "Which planet is the farthest from the sun?",
+      "options": [
+        "Earth",
+        "Jupiter",
+        "Mercury",
+        "Neptune"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mercury is the closest planet to the sun. What do you think it is like there?",
+      "options": [
+        "rainy",
+        "very hot",
+        "very cold",
+        "snowy"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Jupiter is ___ than Earth.",
+      "options": [
+        "bigger",
+        "shorter",
+        "thinner",
+        "smaller"
+      ],
+      "marks": 1
     }
   ]
 }

@@ -142,6 +142,66 @@
         "Nobody cleaned the lamps."
       ],
       "marks": 1
+    },
+    {
+      "q": "There’s a fire! Call 999 quickly! This is an ___.",
+      "options": [
+        "holiday",
+        "adventure",
+        "emergency",
+        "exercise"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "During a power cut, which of these still works?",
+      "options": [
+        "the TV",
+        "a torch with batteries",
+        "the lift",
+        "the electric fan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which word means ‘a loud, high cry of fear’?",
+      "options": [
+        "scream",
+        "whisper",
+        "rhythm",
+        "chorus"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A ___ rings to tell everybody that there is a fire.",
+      "options": [
+        "life jacket",
+        "fire alarm",
+        "ambulance",
+        "doorbell"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The boat was sinking, so the ___ went out to save the people.",
+      "options": [
+        "school bus",
+        "ice cream van",
+        "taxi",
+        "rescue boat"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "When you hear the fire alarm, you should NOT ___.",
+      "options": [
+        "go to the meeting point",
+        "follow your teacher",
+        "use the lift",
+        "walk calmly"
+      ],
+      "marks": 1
     }
   ]
 }

@@ -74,6 +74,36 @@
         "Please be quiet."
       ],
       "marks": 1
+    },
+    {
+      "q": "___ run in the corridor.",
+      "options": [
+        "Be",
+        "Is",
+        "Don’t",
+        "Do"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Don’t eat in class.’ What does this rule mean?",
+      "options": [
+        "Eat quickly in class.",
+        "You must eat in class.",
+        "You can’t eat in class.",
+        "You can eat in class."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Where can you see the sign ‘Don’t feed the animals’?",
+      "options": [
+        "at home",
+        "at the library",
+        "at the cinema",
+        "at the zoo"
+      ],
+      "marks": 1
     }
   ]
 }

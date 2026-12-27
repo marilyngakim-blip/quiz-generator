@@ -62,6 +62,46 @@
         "14"
       ],
       "marks": 1
+    },
+    {
+      "q": "One horse, three ___.",
+      "options": [
+        "horsies",
+        "horse",
+        "horsen",
+        "horses"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "One chicken, many ___.",
+      "options": [
+        "chickenes",
+        "chicken",
+        "childrens",
+        "chickens"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "How many legs has a chicken got?",
+      "options": [
+        "two",
+        "four",
+        "six",
+        "eight"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Two goats have got ___ legs altogether.",
+      "options": [
+        "6",
+        "4",
+        "8",
+        "2"
+      ],
+      "marks": 1
     }
   ]
 }

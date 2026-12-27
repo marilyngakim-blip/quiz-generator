@@ -142,6 +142,66 @@
         "honest"
       ],
       "marks": 1
+    },
+    {
+      "q": "Which word is a synonym of ‘big’?",
+      "options": [
+        "thin",
+        "large",
+        "short",
+        "tiny"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which word is a synonym of ‘happy’?",
+      "options": [
+        "tired",
+        "sad",
+        "glad",
+        "angry"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What is the opposite of ‘brave’?",
+      "options": [
+        "cowardly",
+        "kind",
+        "strong",
+        "fearless"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Once upon a time…’ is often the beginning of a ___.",
+      "options": [
+        "recipe",
+        "fairy tale",
+        "newspaper article",
+        "timetable"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The prince was very, very scared when he saw the dragon. He was ___.",
+      "options": [
+        "delighted",
+        "furious",
+        "bored",
+        "terrified"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The robbers ___ the money and ran away.",
+      "options": [
+        "steal",
+        "stealed",
+        "stole",
+        "stolen"
+      ],
+      "marks": 1
     }
   ]
 }

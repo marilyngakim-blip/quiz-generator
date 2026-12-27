@@ -74,6 +74,36 @@
         "a piano and a guitar"
       ],
       "marks": 1
+    },
+    {
+      "q": "We sleep in a ___ when we go camping.",
+      "options": [
+        "star",
+        "torch",
+        "tent",
+        "island"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "It is dark. You need a ___ to see.",
+      "options": [
+        "torch",
+        "postcard",
+        "fish",
+        "tent"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "On holiday, we write a ___ to our friends.",
+      "options": [
+        "tent",
+        "island",
+        "postcard",
+        "torch"
+      ],
+      "marks": 1
     }
   ]
 }

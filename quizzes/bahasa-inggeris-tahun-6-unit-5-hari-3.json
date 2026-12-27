@@ -163,6 +163,56 @@
         "II, I, III"
       ],
       "marks": 1
+    },
+    {
+      "q": "A ___ tells you when buses, trains and ferries leave and arrive.",
+      "options": [
+        "calendar",
+        "timetable",
+        "map",
+        "menu"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘The ferry departs at 9 am.’ What does ‘depart’ mean?",
+      "options": [
+        "wait",
+        "arrive",
+        "stop",
+        "leave"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A single ticket costs RM5. How much do two single tickets cost?",
+      "options": [
+        "RM7",
+        "RM5",
+        "RM10",
+        "RM15"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A bus leaves every 15 minutes. One bus leaves at 9.00 am. When does the next one leave?",
+      "options": [
+        "9.05 am",
+        "9.15 am",
+        "10.00 am",
+        "9.30 am"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "In a story, the person or animal that the story is mostly about is the ___.",
+      "options": [
+        "main character",
+        "chorus",
+        "setting",
+        "timetable"
+      ],
+      "marks": 1
     }
   ]
 }

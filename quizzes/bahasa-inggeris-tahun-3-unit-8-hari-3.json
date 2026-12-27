@@ -63,6 +63,46 @@
         "Don’t come to school."
       ],
       "marks": 1
+    },
+    {
+      "q": "The film wasn’t interesting. It was ___.",
+      "options": [
+        "noisy",
+        "boring",
+        "delicious",
+        "scary"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘How was the cake?’ ‘It was ___.’",
+      "options": [
+        "noisy",
+        "scary",
+        "boring",
+        "delicious"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The opposite of noisy is ___.",
+      "options": [
+        "funny",
+        "scary",
+        "quiet",
+        "loud"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘How was your holiday?’ ‘___’",
+      "options": [
+        "I was at home.",
+        "It was great!",
+        "Yes, I was.",
+        "It is great!"
+      ],
+      "marks": 1
     }
   ]
 }

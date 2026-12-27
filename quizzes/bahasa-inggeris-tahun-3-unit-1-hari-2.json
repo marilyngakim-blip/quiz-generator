@@ -74,6 +74,36 @@
         "Always hide your own shoes."
       ],
       "marks": 1
+    },
+    {
+      "q": "A cat can climb a tree, but it ___ fly.",
+      "options": [
+        "is",
+        "has",
+        "can",
+        "can’t"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Can you ride a bicycle?’ ‘Yes, I ___.’",
+      "options": [
+        "can’t",
+        "do",
+        "am",
+        "can"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence starts and ends correctly?",
+      "options": [
+        "my name is Greg.",
+        "My name is Greg",
+        "My name is Greg.",
+        "my name is greg"
+      ],
+      "marks": 1
     }
   ]
 }

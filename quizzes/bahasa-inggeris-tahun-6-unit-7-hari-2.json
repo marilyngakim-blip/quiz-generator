@@ -177,6 +177,36 @@
         "There won’t be any ticket offices."
       ],
       "marks": 1
+    },
+    {
+      "q": "What is the opposite of ‘possible’?",
+      "options": [
+        "dispossible",
+        "impossible",
+        "inpossible",
+        "unpossible"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The magician made the rabbit ___. We couldn’t see it any more!",
+      "options": [
+        "unappear",
+        "disappear",
+        "appear",
+        "imappear"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "I’m ___ visit my grandparents this weekend. I’ve already bought the bus ticket.",
+      "options": [
+        "going to",
+        "going",
+        "will to",
+        "go to"
+      ],
+      "marks": 1
     }
   ]
 }

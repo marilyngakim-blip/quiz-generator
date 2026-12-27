@@ -132,6 +132,76 @@
         "Wait at the start for a new car."
       ],
       "marks": 1
+    },
+    {
+      "q": "My bag isn’t as heavy ___ yours.",
+      "options": [
+        "than",
+        "as",
+        "so",
+        "to"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "I can’t drink this tea. It’s ___ hot.",
+      "options": [
+        "enough",
+        "too",
+        "as",
+        "very enough"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Is your brother old ___ to drive a car?",
+      "options": [
+        "as",
+        "so",
+        "too",
+        "enough"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Be ___ when you cross the road.",
+      "options": [
+        "careful",
+        "careless",
+        "tasteless",
+        "fearless"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The boy threw his rubbish on the floor. He was ___.",
+      "options": [
+        "helpful",
+        "colourful",
+        "careful",
+        "careless"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘This map is very useful.’ What does ‘useful’ mean?",
+      "options": [
+        "It has no colour.",
+        "It is very old.",
+        "It helps us a lot.",
+        "It is broken."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence is correct?",
+      "options": [
+        "The water isn’t enough warm for swimming.",
+        "The water isn’t warm enough for swimming.",
+        "The water isn’t as warm than the pool.",
+        "The water is too much warm enough."
+      ],
+      "marks": 1
     }
   ]
 }

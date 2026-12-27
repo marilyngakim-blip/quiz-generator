@@ -165,6 +165,46 @@
         "II, III, IV, I"
       ],
       "marks": 1
+    },
+    {
+      "q": "Rice ___ grown in Kedah.",
+      "options": [
+        "am",
+        "be",
+        "are",
+        "is"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "These cars ___ made in Japan.",
+      "options": [
+        "be",
+        "are",
+        "is",
+        "am"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘People speak English here.’ Choose the passive sentence.",
+      "options": [
+        "English is spoken here.",
+        "English speaks here.",
+        "English is speak here.",
+        "English are spoken here."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A pen is used for ___.",
+      "options": [
+        "to writing",
+        "wrote",
+        "writing",
+        "write"
+      ],
+      "marks": 1
     }
   ]
 }

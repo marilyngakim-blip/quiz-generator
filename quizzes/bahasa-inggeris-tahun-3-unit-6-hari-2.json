@@ -65,6 +65,46 @@
         "IV, II, III, I"
       ],
       "marks": 1
+    },
+    {
+      "q": "‘Would you like some juice?’ ‘No, ___.’",
+      "options": [
+        "please",
+        "thanks",
+        "sorry",
+        "yes"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A sandwich is RM4. A glass of milk is RM2. How much are they together?",
+      "options": [
+        "RM5",
+        "RM8",
+        "RM6",
+        "RM2"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which is the polite way to order food?",
+      "options": [
+        "I’d like some rice, please.",
+        "I want rice, no.",
+        "Give me rice!",
+        "Rice now."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "You have RM10. You buy noodles for RM6. How much money have you got now?",
+      "options": [
+        "RM6",
+        "RM3",
+        "RM16",
+        "RM4"
+      ],
+      "marks": 1
     }
   ]
 }

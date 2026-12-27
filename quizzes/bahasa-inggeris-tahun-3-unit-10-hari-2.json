@@ -64,6 +64,46 @@
         "Tom and Sam"
       ],
       "marks": 1
+    },
+    {
+      "q": "Ali is 9, Ben is 10 and Chong is 8. Who is the youngest?",
+      "options": [
+        "They are the same.",
+        "Ben",
+        "Chong",
+        "Ali"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The blue whale is the ___ animal in the world.",
+      "options": [
+        "most big",
+        "biggest",
+        "big",
+        "bigger"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "happy → happier → the ___",
+      "options": [
+        "happyest",
+        "happiest",
+        "happier",
+        "most happy"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The opposite of ‘the fastest’ is ___.",
+      "options": [
+        "the oldest",
+        "the tallest",
+        "the slowest",
+        "the biggest"
+      ],
+      "marks": 1
     }
   ]
 }

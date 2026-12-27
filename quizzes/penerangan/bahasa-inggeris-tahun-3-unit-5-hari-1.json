@@ -5,7 +5,11 @@
     "Fridge = peti sejuk.",
     "Mirror = cermin.",
     "Upstairs = tingkat atas. Downstairs = tingkat bawah.",
-    "‘There are two bedrooms and a bathroom upstairs.’"
+    "‘There are two bedrooms and a bathroom upstairs.’",
+    "We wash and take a bath in the bathroom.",
+    "There is a bed in the bedroom.",
+    "Wardrobe = almari pakaian.",
+    "Upstairs = tingkat atas. Downstairs = tingkat bawah."
   ],
   "jawapan": [
     "B",
@@ -13,6 +17,10 @@
     "A",
     "B",
     "C",
-    "C"
+    "C",
+    "D",
+    "A",
+    "D",
+    "A"
   ]
 }

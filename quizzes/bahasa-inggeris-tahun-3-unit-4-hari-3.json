@@ -44,16 +44,6 @@
       "marks": 1
     },
     {
-      "q": "‘When’s your birthday?’ ‘___’",
-      "options": [
-        "It’s hot.",
-        "It’s at school.",
-        "I’m nine.",
-        "It’s in May."
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which month comes between July and September?",
       "options": [
         "November",
@@ -67,9 +57,9 @@
       "q": "Today is Tuesday. Mei’s party is in three days. When is the party?",
       "options": [
         "on Wednesday",
-        "on Friday",
+        "on Thursday",
         "on Saturday",
-        "on Thursday"
+        "on Friday"
       ],
       "marks": 1
     },
@@ -77,8 +67,8 @@
       "q": "Which day comes before Monday?",
       "options": [
         "Tuesday",
-        "Saturday",
         "Sunday",
+        "Saturday",
         "Friday"
       ],
       "marks": 1
@@ -90,16 +80,6 @@
         "to",
         "in",
         "on"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is the last month of the year?",
-      "options": [
-        "October",
-        "January",
-        "November",
-        "December"
       ],
       "marks": 1
     }

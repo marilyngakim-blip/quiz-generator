@@ -129,64 +129,33 @@
       ]
     },
     {
-      "q": "🔨 《鸟儿筑巢》中，作者喜欢做什么？",
-      "options": [
-        "种花",
-        "做木工",
-        "唱歌",
-        "画画"
-      ],
-      "marks": 1,
-      "py": "niǎo ér zhù cháo zhōng zuò zhě xǐ huan zuò shén me",
-      "optionsPy": [
-        "zhòng huā",
-        "zuò mù gōng",
-        "chàng gē",
-        "huà huà"
-      ],
-      "ms": "🔨 Dalam 《鸟儿筑巢》, apakah yang penulis suka lakukan?",
-      "en": "🔨 In 《鸟儿筑巢》, what does the writer like doing?",
-      "optionsMs": [
-        "Menanam bunga",
-        "Membuat kerja kayu (pertukangan)",
-        "Menyanyi",
-        "Melukis"
-      ],
-      "optionsEn": [
-        "Planting flowers",
-        "Woodwork",
-        "Singing",
-        "Drawing"
-      ]
-    },
-    {
       "q": "《鸟儿筑巢》中，鸟儿为什么选九重葛筑巢？",
       "options": [
         "树长得很高",
-        "果子很好吃",
         "枝干较坚实",
+        "果子很好吃",
         "花儿很美丽"
       ],
       "marks": 1,
       "py": "niǎo ér zhù cháo zhōng niǎo ér wèi shén me xuǎn jiǔ chóng gé zhù cháo",
       "optionsPy": [
         "shù zhǎng de hěn gāo",
-        "guǒ zi hěn hǎo chī",
         "zhī gàn jiào jiān shí",
+        "guǒ zi hěn hǎo chī",
         "huā ér hěn měi lì"
       ],
       "ms": "Dalam 《鸟儿筑巢》, mengapakah burung memilih pokok bunga kertas untuk membina sarang?",
       "en": "In 《鸟儿筑巢》, why did the bird choose the bougainvillea for its nest?",
       "optionsMs": [
         "Pokoknya sangat tinggi",
-        "Buahnya sedap",
         "Dahannya lebih kukuh",
+        "Buahnya sedap",
         "Bunganya cantik"
       ],
       "optionsEn": [
         "The tree is very tall",
-        "Its fruit is tasty",
         "Its branches are sturdier",
+        "Its fruit is tasty",
         "Its flowers are pretty"
       ]
     },
@@ -195,8 +164,8 @@
       "options": [
         "方便找到虫子",
         "让人容易看见",
-        "让巢更加漂亮",
-        "避开猛烈的阳光"
+        "避开猛烈的阳光",
+        "让巢更加漂亮"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-03/Q9.png",
@@ -204,22 +173,22 @@
       "optionsPy": [
         "fāng biàn zhǎo dào chóng zi",
         "ràng rén róng yì kàn jiàn",
-        "ràng cháo gèng jiā piào liàng",
-        "bì kāi měng liè de yáng guāng"
+        "bì kāi měng liè de yáng guāng",
+        "ràng cháo gèng jiā piào liàng"
       ],
       "ms": "🌞 Lihat gambar. Mengapakah burung memilih dahan yang dilindungi daun untuk membina sarang?",
       "en": "🌞 Look at the picture. Why did the bird choose the branch covered by leaves to build its nest?",
       "optionsMs": [
         "Senang mencari serangga",
         "Supaya mudah dilihat orang",
-        "Supaya sarang lebih cantik",
-        "Mengelak cahaya matahari yang terik"
+        "Mengelak cahaya matahari yang terik",
+        "Supaya sarang lebih cantik"
       ],
       "optionsEn": [
         "To find insects easily",
         "So people can see it easily",
-        "To make the nest prettier",
-        "To avoid the strong sunlight"
+        "To avoid the strong sunlight",
+        "To make the nest prettier"
       ]
     },
     {
@@ -227,92 +196,61 @@
       "options": [
         "每天给鸟巢拍照",
         "每天给鸟儿喂食",
-        "每天抬头看鸟巢",
-        "把鸟巢拿回家"
+        "把鸟巢拿回家",
+        "每天抬头看鸟巢"
       ],
       "marks": 1,
       "py": "cóng nǎ lǐ kàn chū niǎo ér zhù cháo de zuò zhě duì niǎo cháo tè yǒu xìng qù",
       "optionsPy": [
         "měi tiān gěi niǎo cháo pāi zhào",
         "měi tiān gěi niǎo ér wèi shí",
-        "měi tiān tái tóu kàn niǎo cháo",
-        "bǎ niǎo cháo ná huí jiā"
+        "bǎ niǎo cháo ná huí jiā",
+        "měi tiān tái tóu kàn niǎo cháo"
       ],
       "ms": "👀 Dari manakah kita tahu penulis 《鸟儿筑巢》 sangat berminat dengan sarang burung?",
       "en": "👀 How do we know the writer of 《鸟儿筑巢》 is very interested in the nest?",
       "optionsMs": [
         "Mengambil gambar sarang setiap hari",
         "Memberi burung makan setiap hari",
-        "Setiap hari mendongak melihat sarang",
-        "Membawa sarang pulang"
+        "Membawa sarang pulang",
+        "Setiap hari mendongak melihat sarang"
       ],
       "optionsEn": [
         "Photographs the nest every day",
         "Feeds the bird every day",
-        "Looks up at the nest every day",
-        "Takes the nest home"
+        "Takes the nest home",
+        "Looks up at the nest every day"
       ]
     },
     {
       "q": "《鸟儿筑巢》告诉我们什么？",
       "options": [
-        "小动物也很有智慧",
-        "鸟巢可以随便拿",
         "鸟儿很喜欢吵闹",
+        "鸟巢可以随便拿",
+        "小动物也很有智慧",
         "筑巢一定要用钉"
       ],
       "marks": 1,
       "py": "niǎo ér zhù cháo gào su wǒ men shén me",
       "optionsPy": [
-        "xiǎo dòng wù yě hěn yǒu zhì huì",
-        "niǎo cháo kě yǐ suí biàn ná",
         "niǎo ér hěn xǐ huan chǎo nào",
+        "niǎo cháo kě yǐ suí biàn ná",
+        "xiǎo dòng wù yě hěn yǒu zhì huì",
         "zhù cháo yí dìng yào yòng dīng"
       ],
       "ms": "Apakah yang ingin disampaikan oleh 《鸟儿筑巢》?",
       "en": "What does 《鸟儿筑巢》 tell us?",
       "optionsMs": [
-        "Haiwan kecil juga sangat bijak",
-        "Sarang burung boleh diambil sesuka hati",
         "Burung suka membuat bising",
+        "Sarang burung boleh diambil sesuka hati",
+        "Haiwan kecil juga sangat bijak",
         "Membina sarang mesti guna paku"
       ],
       "optionsEn": [
-        "Small animals are clever too",
-        "We can take bird nests anytime",
         "Birds love making noise",
+        "We can take bird nests anytime",
+        "Small animals are clever too",
         "Nests must be built with nails"
-      ]
-    },
-    {
-      "q": "🤔 鸟儿为什么要静悄悄地筑巢？",
-      "options": [
-        "它在跟作者玩",
-        "不想被敌人发现",
-        "想吓作者一跳",
-        "因为它不会唱歌"
-      ],
-      "marks": 1,
-      "py": "niǎo ér wèi shén me yào jìng qiāo qiāo de zhù cháo",
-      "optionsPy": [
-        "tā zài gēn zuò zhě wán",
-        "bù xiǎng bèi dí rén fā xiàn",
-        "xiǎng xià zuò zhě yí tiào",
-        "yīn wèi tā bú huì chàng gē"
-      ],
-      "ms": "🤔 Mengapakah burung membina sarang secara senyap-senyap?",
-      "en": "🤔 Why does the bird build its nest quietly?",
-      "optionsMs": [
-        "Ia sedang bermain dengan penulis",
-        "Tidak mahu ditemui oleh musuh",
-        "Mahu mengejutkan penulis",
-        "Kerana ia tidak pandai menyanyi"
-      ],
-      "optionsEn": [
-        "It is playing with the writer",
-        "It doesn't want enemies to find it",
-        "To surprise the writer",
-        "Because it can't sing"
       ]
     }
   ]

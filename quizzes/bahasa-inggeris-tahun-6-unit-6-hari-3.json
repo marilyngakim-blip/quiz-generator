@@ -34,17 +34,6 @@
       "marks": 1
     },
     {
-      "q": "Read the advert. What is the SunCap made of?",
-      "options": [
-        "glass",
-        "plastic",
-        "cotton",
-        "leather"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q28.png"
-    },
-    {
       "q": "Why doesn’t the SunCap need batteries?",
       "options": [
         "It hasn’t got a fan.",
@@ -60,8 +49,8 @@
       "options": [
         "The SunCap costs RM39.",
         "The SunCap has a small fan at the front.",
-        "It comes in red, blue or green.",
-        "No other cap is as cool as the SunCap!"
+        "No other cap is as cool as the SunCap!",
+        "It comes in red, blue or green."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q28.png"
@@ -69,30 +58,19 @@
     {
       "q": "Who would find the SunCap most useful?",
       "options": [
-        "a gardener who works in the sun",
+        "a pupil who reads in a library",
         "a baker who works at night",
         "a diver who swims under water",
-        "a pupil who reads in a library"
+        "a gardener who works in the sun"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q28.png"
     },
     {
-      "q": "Look at the table. You have only RM30 and you need a bag for school tomorrow. Which bag can you buy?",
-      "options": [
-        "EcoPack or CityBag",
-        "CityBag",
-        "EcoPack",
-        "EasyBag"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q32.png"
-    },
-    {
       "q": "How much do you pay for one CityBag with delivery?",
       "options": [
-        "RM45",
         "RM40",
+        "RM45",
         "RM15",
         "RM25"
       ],
@@ -103,9 +81,9 @@
       "q": "Aina wants to help other people and to use less new plastic. Which bag is best for her?",
       "options": [
         "EasyBag",
-        "EcoPack",
+        "CityBag",
         "CityBag or EasyBag",
-        "CityBag"
+        "EcoPack"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q32.png"
@@ -121,22 +99,12 @@
       "marks": 1
     },
     {
-      "q": "Which are good ways to give old clothes a new life? I. Give them to a cousin. II. Throw them into a river. III. Make them into a bag. IV. Take them to a charity shop.",
-      "options": [
-        "II, III and IV",
-        "I, II and IV",
-        "I, II and III",
-        "I, III and IV"
-      ],
-      "marks": 1
-    },
-    {
       "q": "You want to know what your town was like 60 years ago. Where should you look?",
       "options": [
         "in today’s weather forecast",
-        "in a new cookery book",
+        "in old newspapers at the library",
         "in an advert for a new shop",
-        "in old newspapers at the library"
+        "in a new cookery book"
       ],
       "marks": 1
     },
@@ -144,8 +112,8 @@
       "q": "An advert says, ‘Everybody loves our toothbrush!’ What should a smart shopper do?",
       "options": [
         "Believe every word of the advert.",
-        "Buy ten toothbrushes at once.",
         "Check the facts before buying it.",
+        "Buy ten toothbrushes at once.",
         "Stop brushing his or her teeth."
       ],
       "marks": 1
@@ -153,20 +121,10 @@
     {
       "q": "Which of these is most likely from an advert?",
       "options": [
-        "Buy one, get one FREE! Hurry!",
+        "Once upon a time, there was a king.",
         "Turn left at the traffic lights.",
         "The pupils will have a test on Monday.",
-        "Once upon a time, there was a king."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Why do adverts use words like ‘amazing’ and ‘the best’?",
-      "options": [
-        "to give true facts only",
-        "to make people want to buy the product",
-        "to tell a story",
-        "to teach grammar"
+        "Buy one, get one FREE! Hurry!"
       ],
       "marks": 1
     },
@@ -184,8 +142,8 @@
       "q": "What does a smart shopper do before buying something?",
       "options": [
         "believes every advert",
-        "compares prices and checks the facts",
         "buys the first thing they see",
+        "compares prices and checks the facts",
         "spends all their money"
       ],
       "marks": 1
@@ -197,16 +155,6 @@
         "RM35",
         "RM20",
         "RM25"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is a good way to reuse an old T-shirt?",
-      "options": [
-        "Burn it.",
-        "Throw it into the river.",
-        "Cut it up and use it as a cleaning cloth.",
-        "Leave it on the road."
       ],
       "marks": 1
     }

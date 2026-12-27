@@ -98,51 +98,20 @@
       ]
     },
     {
-      "q": "“jǐng tì”是哪个词语？",
-      "options": [
-        "安静",
-        "惊吓",
-        "警告",
-        "警惕"
-      ],
-      "marks": 1,
-      "py": "shì nǎ ge cí yǔ",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Perkataan manakah yang disebut “jǐng tì”?",
-      "en": "Which word is read as “jǐng tì”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "哪个词语的意思是“sangat dekat, hanya sejengkal”？",
       "options": [
-        "咫尺之隔",
+        "不欢而散",
         "踌躇不前",
         "各执己见",
-        "不欢而散"
+        "咫尺之隔"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "zhǐ chǐ zhī gé",
+        "bù huān ér sàn",
         "chóu chú bù qián",
         "gè zhí jǐ jiàn",
-        "bù huān ér sàn"
+        "zhǐ chǐ zhī gé"
       ],
       "ms": "Perkataan manakah bermaksud “sangat dekat, hanya sejengkal”?",
       "en": "Which word means “only a short distance away”?",
@@ -162,9 +131,9 @@
     {
       "q": "“迁徙”在马来文里是什么意思？",
       "options": [
-        "berkumpulan",
-        "langkah",
         "berhijrah",
+        "langkah",
+        "berkumpulan",
         "meronta"
       ],
       "marks": 1,
@@ -194,8 +163,8 @@
       "q": "“佳肴”的正确拼音是哪一个？",
       "options": [
         "jiā yào",
-        "jiā yáo",
         "jiā xiáo",
+        "jiā yáo",
         "guī yáo"
       ],
       "marks": 1,
@@ -222,63 +191,32 @@
       ]
     },
     {
-      "q": "“挣扎”的正确拼音是哪一个？",
-      "options": [
-        "zhéng chá",
-        "zhēng zhá",
-        "zhèng zhā",
-        "zhēn zá"
-      ],
-      "marks": 1,
-      "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Manakah pinyin yang betul bagi “挣扎”?",
-      "en": "Which is the correct pinyin for “挣扎”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "在《动物大迁徙有感》中，成语“各执己见”是什么意思？",
       "options": [
-        "各人坚持自己的看法",
         "各人互相交换意见",
+        "各人坚持自己的看法",
         "各人拿着自己的东西",
         "各人认真完成工作"
       ],
       "marks": 1,
       "py": "zài dòng wù dà qiān xǐ yǒu gǎn zhōng chéng yǔ gè zhí jǐ jiàn shì shén me yì si",
       "optionsPy": [
-        "gè rén jiān chí zì jǐ de kàn fǎ",
         "gè rén hù xiāng jiāo huàn yì jiàn",
+        "gè rén jiān chí zì jǐ de kàn fǎ",
         "gè rén ná zhe zì jǐ de dōng xī",
         "gè rén rèn zhēn wán chéng gōng zuò"
       ],
       "ms": "Dalam 《动物大迁徙有感》, apakah maksud peribahasa \"各执己见\"?",
       "en": "In 'Reflections on the Great Animal Migration', what does the idiom '各执己见' mean?",
       "optionsMs": [
-        "Setiap orang berpegang pada pendapat sendiri",
         "Setiap orang saling bertukar pendapat",
+        "Setiap orang berpegang pada pendapat sendiri",
         "Setiap orang memegang barang sendiri",
         "Setiap orang menyiapkan kerja dengan tekun"
       ],
       "optionsEn": [
-        "Everyone sticks to their own opinion",
         "Everyone exchanges opinions",
+        "Everyone sticks to their own opinion",
         "Everyone holds their own things",
         "Everyone finishes their work carefully"
       ]
@@ -287,30 +225,30 @@
       "q": "“它们为了逃出杀机重重的河岸，必定铆足全力不断寻找出口。”句中“铆足全力”是什么意思？",
       "options": [
         "等待别人帮助",
-        "保存一点体力",
         "用尽全部力气",
+        "保存一点体力",
         "放弃所有努力"
       ],
       "marks": 1,
       "py": "tā men wèi le táo chū shā jī chóng chóng de hé àn bì dìng mǎo zú quán lì bú duàn xún zhǎo chū kǒu jù zhōng mǎo zú quán lì shì shén me yì si",
       "optionsPy": [
         "děng dài bié rén bāng zhù",
-        "bǎo cún yì diǎn tǐ lì",
         "yòng jìn quán bù lì qì",
+        "bǎo cún yì diǎn tǐ lì",
         "fàng qì suǒ yǒu nǔ lì"
       ],
       "ms": "\"它们为了逃出杀机重重的河岸，必定铆足全力不断寻找出口。\" Apakah maksud \"铆足全力\"?",
       "en": "'To escape the deadly riverbank, they must 铆足全力 to keep looking for a way out.' What does '铆足全力' mean?",
       "optionsMs": [
         "Menunggu bantuan orang lain",
-        "Menyimpan sedikit tenaga",
         "Menggunakan sepenuh tenaga",
+        "Menyimpan sedikit tenaga",
         "Berhenti berusaha sama sekali"
       ],
       "optionsEn": [
         "Waiting for others to help",
-        "Saving a little energy",
         "Using all one's strength",
+        "Saving a little energy",
         "Giving up all effort"
       ]
     },
@@ -346,74 +284,43 @@
       ]
     },
     {
-      "q": "“恐怖”的近义词是什么？",
-      "options": [
-        "有趣",
-        "安全",
-        "可怕",
-        "遥远"
-      ],
-      "marks": 1,
-      "py": "kǒng bù de jìn yì cí shì shén me",
-      "optionsPy": [
-        "yǒu qù",
-        "ān quán",
-        "kě pà",
-        "yáo yuǎn"
-      ],
-      "ms": "Apakah kata seerti bagi “恐怖”?",
-      "en": "What is a synonym of “恐怖”?",
-      "optionsMs": [
-        "menarik",
-        "selamat",
-        "menakutkan",
-        "jauh"
-      ],
-      "optionsEn": [
-        "interesting",
-        "safe",
-        "scary",
-        "far"
-      ]
-    },
-    {
       "q": "“当我们陷入困境，就像落单的角马……”这句话运用了什么修辞手法？",
       "options": [
         "拟人",
-        "比喻",
         "反问",
+        "比喻",
         "夸张"
       ],
       "marks": 1,
       "py": "dāng wǒ men xiàn rù kùn jìng jiù xiàng luò dān de jiǎo mǎ zhè jù huà yùn yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
         "nǐ rén",
-        "bǐ yù",
         "fǎn wèn",
+        "bǐ yù",
         "kuā zhāng"
       ],
       "ms": "\"当我们陷入困境，就像落单的角马……\" Ayat ini menggunakan gaya bahasa apa?",
       "en": "'When we are in difficulty, we are just like a wildebeest left alone…' Which figure of speech is used?",
       "optionsMs": [
         "Personifikasi",
-        "Perumpamaan (simile)",
         "Soalan retorik",
+        "Perumpamaan (simile)",
         "Hiperbola"
       ],
       "optionsEn": [
         "Personification",
-        "Simile",
         "Rhetorical question",
+        "Simile",
         "Hyperbole"
       ]
     },
     {
       "q": "“住了一宿”的“宿”应该读作什么？",
       "options": [
-        "xiù",
+        "xiǔ",
         "sù",
         "shǔ",
-        "xiǔ"
+        "xiù"
       ],
       "marks": 1,
       "py": "zhù le yì ？ de ？ yīng gāi dú zuò shén me",
@@ -470,74 +377,43 @@
       ]
     },
     {
-      "q": "“等待它们的就是岸边蠢蠢欲动的鳄鱼。”句中“蠢蠢欲动”是什么意思？",
-      "options": [
-        "害怕得发抖",
-        "正准备伺机行动",
-        "慢慢地游走了",
-        "懒洋洋地睡觉"
-      ],
-      "marks": 1,
-      "py": "děng dài tā men de jiù shì àn biān chǔn chǔn yù dòng de è yú jù zhōng chǔn chǔn yù dòng shì shén me yì si",
-      "optionsPy": [
-        "hài pà de fā dǒu",
-        "zhèng zhǔn bèi sì jī xíng dòng",
-        "màn màn de yóu zǒu le",
-        "lǎn yáng yáng de shuì jiào"
-      ],
-      "ms": "\"等待它们的就是岸边蠢蠢欲动的鳄鱼。\" Apakah maksud \"蠢蠢欲动\"?",
-      "en": "'Waiting for them are the crocodiles on the bank, 蠢蠢欲动.' What does '蠢蠢欲动' mean?",
-      "optionsMs": [
-        "Menggigil kerana takut",
-        "Bersedia untuk bertindak bila ada peluang",
-        "Berenang pergi perlahan-lahan",
-        "Tidur dengan malas"
-      ],
-      "optionsEn": [
-        "Trembling with fear",
-        "Getting ready to strike at the right moment",
-        "Slowly swimming away",
-        "Sleeping lazily"
-      ]
-    },
-    {
       "q": "“动物为了寻找食物和水源，会迁徙到大草原的另一端。”句中“为了”表示什么关系？",
       "options": [
         "并列",
-        "转折",
+        "目的",
         "假设",
-        "目的"
+        "转折"
       ],
       "marks": 1,
       "py": "dòng wù wèi le xún zhǎo shí wù hé shuǐ yuán huì qiān xǐ dào dà cǎo yuán de lìng yì duān jù zhōng wèi le biǎo shì shén me guān xì",
       "optionsPy": [
         "bìng liè",
-        "zhuǎn zhé",
+        "mù dì",
         "jiǎ shè",
-        "mù dì"
+        "zhuǎn zhé"
       ],
       "ms": "\"动物为了寻找食物和水源，会迁徙到大草原的另一端。\" Perkataan \"为了\" menunjukkan hubungan apa?",
       "en": "'In order to find food and water, the animals migrate to the other end of the grassland.' What relationship does '为了' show?",
       "optionsMs": [
         "Setara",
-        "Pertentangan",
+        "Tujuan",
         "Andaian",
-        "Tujuan"
+        "Pertentangan"
       ],
       "optionsEn": [
         "Parallel",
-        "Contrast",
+        "Purpose",
         "Supposition",
-        "Purpose"
+        "Contrast"
       ]
     },
     {
       "q": "“挣钱”的“挣”应该读作什么？",
       "options": [
-        "zhèng",
+        "zēng",
         "zhēng",
         "jìng",
-        "zēng"
+        "zhèng"
       ],
       "marks": 1,
       "py": "？ qián de ？ yīng gāi dú zuò shén me",
@@ -565,9 +441,9 @@
     {
       "q": "“住宿”的“宿”应该读作什么？",
       "options": [
-        "sù",
-        "xiù",
         "xiǔ",
+        "xiù",
+        "sù",
         "shù"
       ],
       "marks": 1,
@@ -591,37 +467,6 @@
         "",
         "",
         ""
-      ]
-    },
-    {
-      "q": "哪一句正确使用了“各执己见”？",
-      "options": [
-        "妈妈各执己见地做了一桌好菜。",
-        "小明各执己见，跑步得了第一名。",
-        "今天天气很好，我们都各执己见。",
-        "讨论时，他们各执己见，谁也不肯让步。"
-      ],
-      "marks": 1,
-      "py": "nǎ yí jù zhèng què shǐ yòng le gè zhí jǐ jiàn",
-      "optionsPy": [
-        "mā ma gè zhí jǐ jiàn de zuò le yì zhuō hǎo cài",
-        "xiǎo míng gè zhí jǐ jiàn pǎo bù dé le dì yī míng",
-        "jīn tiān tiān qì hěn hǎo wǒ men dōu gè zhí jǐ jiàn",
-        "tǎo lùn shí tā men gè zhí jǐ jiàn shuí yě bù kěn ràng bù"
-      ],
-      "ms": "Ayat manakah menggunakan “各执己见” dengan betul?",
-      "en": "Which sentence uses “各执己见” correctly?",
-      "optionsMs": [
-        "Ibu memasak banyak lauk dengan berkeras pendapat.",
-        "Xiao Ming berkeras pendapat dan menang tempat pertama dalam larian.",
-        "Cuaca hari ini baik, kami semua berkeras pendapat.",
-        "Semasa berbincang, mereka berkeras dengan pendapat masing-masing dan tidak mahu beralah."
-      ],
-      "optionsEn": [
-        "Mum stuck to her own view and cooked a big meal.",
-        "Xiao Ming stuck to his view and won the race.",
-        "The weather is fine today, so we all stick to our views.",
-        "In the discussion, they each stuck to their view and nobody gave in."
       ]
     }
   ]

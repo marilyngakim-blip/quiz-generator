@@ -98,43 +98,12 @@
       ]
     },
     {
-      "q": "哪个词语的意思是“bekerja sambil belajar”？",
-      "options": [
-        "倍感欣慰",
-        "不吝于",
-        "一传十，十传百",
-        "半工半读"
-      ],
-      "marks": 1,
-      "py": "nǎ ge cí yǔ de yì si shì",
-      "optionsPy": [
-        "bèi gǎn xīn wèi",
-        "bú lìn yú",
-        "yì chuán shí shí chuán bǎi",
-        "bàn gōng bàn dú"
-      ],
-      "ms": "Perkataan manakah bermaksud “bekerja sambil belajar”?",
-      "en": "Which word means “work while studying”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "“徐徐”的正确拼音是哪一个？",
       "options": [
-        "xú xú",
+        "xǔ xǔ",
         "xū xū",
         "sú sú",
-        "xǔ xǔ"
+        "xú xú"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -193,9 +162,9 @@
     {
       "q": "“ēn huì”是哪个词语？",
       "options": [
-        "讯息",
-        "年龄",
         "恩惠",
+        "年龄",
+        "讯息",
         "宗教"
       ],
       "marks": 1,
@@ -222,43 +191,12 @@
       ]
     },
     {
-      "q": "“chéng kěn”的正确写法是哪一个？",
-      "options": [
-        "城恳",
-        "成恳",
-        "诚恳",
-        "诚垦"
-      ],
-      "marks": 1,
-      "py": "de zhèng què xiě fǎ shì nǎ yí gè",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Manakah tulisan yang betul bagi “chéng kěn” (ikhlas)?",
-      "en": "Which is the correct way to write “chéng kěn” (sincere)?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "“羞涩”的正确拼音是哪一个？",
       "options": [
         "xiù sè",
         "xiū shè",
-        "chōu sè",
-        "xiū sè"
+        "xiū sè",
+        "chōu sè"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -287,8 +225,8 @@
       "q": "“宗教”在马来文里是什么意思？",
       "options": [
         "umur",
-        "agama",
         "saat yang susah",
+        "agama",
         "mesej"
       ],
       "marks": 1,
@@ -317,10 +255,10 @@
     {
       "q": "“氛围”在马来文里是什么意思？",
       "options": [
-        "suasana",
+        "berjanji",
         "budi baik",
         "tupai",
-        "berjanji"
+        "suasana"
       ],
       "marks": 1,
       "py": "fēn wéi zài mǎ lái wén lǐ shì shén me yì si",
@@ -346,73 +284,42 @@
       ]
     },
     {
-      "q": "“诚恳”的反义词是什么？",
-      "options": [
-        "年龄",
-        "虚伪",
-        "贫穷",
-        "勤劳"
-      ],
-      "marks": 1,
-      "py": "chéng kěn de fǎn yì cí shì shén me",
-      "optionsPy": [
-        "nián líng",
-        "xū wěi",
-        "pín qióng",
-        "qín láo"
-      ],
-      "ms": "Apakah lawan kata bagi “诚恳”?",
-      "en": "What is the opposite of “诚恳”?",
-      "optionsMs": [
-        "umur",
-        "berpura-pura",
-        "miskin",
-        "rajin"
-      ],
-      "optionsEn": [
-        "age",
-        "insincere",
-        "poor",
-        "hardworking"
-      ]
-    },
-    {
       "q": "选词填空：图书馆里充满安静的学习____。",
       "options": [
         "恩惠",
-        "难关",
+        "氛围",
         "承诺",
-        "氛围"
+        "难关"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng tú shū guǎn lǐ chōng mǎn ān jìng de xué xí",
       "optionsPy": [
         "ēn huì",
-        "nán guān",
+        "fēn wéi",
         "chéng nuò",
-        "fēn wéi"
+        "nán guān"
       ],
       "ms": "Isi tempat kosong: Perpustakaan dipenuhi ____ belajar yang tenang.",
       "en": "Fill in the blank: The library is filled with a quiet study ____.",
       "optionsMs": [
         "budi baik",
-        "saat yang susah",
+        "suasana",
         "berjanji",
-        "suasana"
+        "saat yang susah"
       ],
       "optionsEn": [
         "kindness",
-        "hard times",
+        "atmosphere",
         "promise",
-        "atmosphere"
+        "hard times"
       ]
     },
     {
       "q": "“倍感____慰”，空格应该填哪个字？",
       "options": [
-        "新",
-        "辛",
         "欣",
+        "辛",
+        "新",
         "心"
       ],
       "marks": 1,
@@ -442,123 +349,92 @@
       "q": "“效仿”的近义词是什么？",
       "options": [
         "忘记",
-        "拒绝",
         "模仿",
+        "拒绝",
         "责骂"
       ],
       "marks": 1,
       "py": "xiào fǎng de jìn yì cí shì shén me",
       "optionsPy": [
         "wàng jì",
-        "jù jué",
         "mó fǎng",
+        "jù jué",
         "zé mà"
       ],
       "ms": "Apakah kata seerti bagi “效仿”?",
       "en": "What is a synonym of “效仿”?",
       "optionsMs": [
         "lupa",
-        "menolak",
         "meniru",
+        "menolak",
         "memarahi"
       ],
       "optionsEn": [
         "forget",
-        "refuse",
         "imitate",
+        "refuse",
         "scold"
-      ]
-    },
-    {
-      "q": "“倘若明天下雨，我们就不去公园。”句中“倘若”的意思是什么？",
-      "options": [
-        "因为",
-        "所以",
-        "虽然",
-        "如果"
-      ],
-      "marks": 1,
-      "py": "tǎng ruò míng tiān xià yǔ wǒ men jiù bú qù gōng yuán jù zhōng tǎng ruò de yì si shì shén me",
-      "optionsPy": [
-        "yīn wèi",
-        "suǒ yǐ",
-        "suī rán",
-        "rú guǒ"
-      ],
-      "ms": "Apakah maksud “倘若” dalam “倘若明天下雨，我们就不去公园。”?",
-      "en": "What does “倘若” mean in “倘若明天下雨，我们就不去公园。”?",
-      "optionsMs": [
-        "kerana",
-        "oleh itu",
-        "walaupun",
-        "jika"
-      ],
-      "optionsEn": [
-        "because",
-        "therefore",
-        "although",
-        "if"
       ]
     },
     {
       "q": "选词填空：微风____吹来，让人感到很舒服。",
       "options": [
-        "徐徐",
+        "诚恳",
         "温情",
         "羞涩",
-        "诚恳"
+        "徐徐"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng wēi fēng chuī lái ràng rén gǎn dào hěn shū fu",
       "optionsPy": [
-        "xú xú",
+        "chéng kěn",
         "wēn qíng",
         "xiū sè",
-        "chéng kěn"
+        "xú xú"
       ],
       "ms": "Isi tempat kosong: Angin sepoi-sepoi bertiup ____, sungguh selesa.",
       "en": "Fill in the blank: A gentle breeze blew ____; it felt so nice.",
       "optionsMs": [
-        "perlahan-lahan",
+        "ikhlas",
         "kasih sayang",
         "malu-malu",
-        "ikhlas"
+        "perlahan-lahan"
       ],
       "optionsEn": [
-        "slowly and gently",
+        "sincere",
         "warm affection",
         "shy",
-        "sincere"
+        "slowly and gently"
       ]
     },
     {
       "q": "哪一句正确使用了“不吝于”？",
       "options": [
-        "王老师不吝于称赞努力的学生。",
-        "小狗不吝于在草地上睡觉。",
         "我不吝于忘记带雨伞上学。",
+        "小狗不吝于在草地上睡觉。",
+        "王老师不吝于称赞努力的学生。",
         "今天的太阳不吝于非常热。"
       ],
       "marks": 1,
       "py": "nǎ yí jù zhèng què shǐ yòng le bú lìn yú",
       "optionsPy": [
-        "wáng lǎo shī bú lìn yú chēng zàn nǔ lì de xué sheng",
-        "xiǎo gǒu bú lìn yú zài cǎo dì shàng shuì jiào",
         "wǒ bú lìn yú wàng jì dài yǔ sǎn shàng xué",
+        "xiǎo gǒu bú lìn yú zài cǎo dì shàng shuì jiào",
+        "wáng lǎo shī bú lìn yú chēng zàn nǔ lì de xué sheng",
         "jīn tiān de tài yáng bú lìn yú fēi cháng rè"
       ],
       "ms": "Ayat manakah menggunakan “不吝于” dengan betul?",
       "en": "Which sentence uses “不吝于” correctly?",
       "optionsMs": [
-        "Cikgu Wang tidak lokek memuji murid yang berusaha.",
-        "Anjing kecil tidak lokek tidur di atas rumput.",
         "Saya tidak lokek terlupa membawa payung.",
+        "Anjing kecil tidak lokek tidur di atas rumput.",
+        "Cikgu Wang tidak lokek memuji murid yang berusaha.",
         "Matahari hari ini tidak lokek sangat panas."
       ],
       "optionsEn": [
-        "Mr Wang is generous in praising hardworking pupils.",
-        "The puppy is generous in sleeping on the grass.",
         "I am generous in forgetting my umbrella.",
+        "The puppy is generous in sleeping on the grass.",
+        "Mr Wang is generous in praising hardworking pupils.",
         "The sun today is generous in being very hot."
       ]
     },
@@ -566,62 +442,31 @@
       "q": "消息“一传十，十传百”，结果会怎样？",
       "options": [
         "消息会变成秘密",
-        "很快就有很多人知道",
         "只有一个人能知道",
+        "很快就有很多人知道",
         "大家都不想听消息"
       ],
       "marks": 1,
       "py": "xiāo xi yì chuán shí shí chuán bǎi jié guǒ huì zěn yàng",
       "optionsPy": [
         "xiāo xi huì biàn chéng mì mì",
-        "hěn kuài jiù yǒu hěn duō rén zhī dào",
         "zhǐ yǒu yí gè rén néng zhī dào",
+        "hěn kuài jiù yǒu hěn duō rén zhī dào",
         "dà jiā dōu bù xiǎng tīng xiāo xi"
       ],
       "ms": "Jika berita “一传十，十传百”, apakah akibatnya?",
       "en": "If news spreads “one to ten, ten to a hundred”, what happens?",
       "optionsMs": [
         "berita menjadi rahsia",
-        "cepat diketahui ramai orang",
         "hanya seorang yang tahu",
+        "cepat diketahui ramai orang",
         "tiada siapa mahu dengar"
       ],
       "optionsEn": [
         "It becomes a secret",
-        "Many people soon know it",
         "Only one person can know it",
+        "Many people soon know it",
         "Nobody wants to hear it"
-      ]
-    },
-    {
-      "q": "同学不小心弄脏了你的书，他怎样道歉才算“诚恳”？",
-      "options": [
-        "笑着跑开，叫你再买一本新的",
-        "一边玩手机，一边说“好啦好啦”",
-        "看着你说对不起，并帮你擦干净",
-        "说是你自己把书放错了地方"
-      ],
-      "marks": 1,
-      "py": "tóng xué bù xiǎo xīn nòng zāng le nǐ de shū tā zěn yàng dào qiàn cái suàn chéng kěn",
-      "optionsPy": [
-        "xiào zhe pǎo kāi jiào nǐ zài mǎi yì běn xīn de",
-        "yì biān wán shǒu jī yì biān shuō hǎo la hǎo la",
-        "kàn zhe nǐ shuō duì bu qǐ bìng bāng nǐ cā gān jìng",
-        "shuō shì nǐ zì jǐ bǎ shū fàng cuò le dì fang"
-      ],
-      "ms": "Rakan mengotorkan buku kamu secara tidak sengaja. Bagaimanakah dia meminta maaf dengan ikhlas?",
-      "en": "A classmate accidentally stained your book. Which apology is sincere?",
-      "optionsMs": [
-        "lari sambil ketawa dan suruh kamu beli baharu",
-        "berkata “yalah, yalah” sambil main telefon",
-        "memandang kamu, meminta maaf dan membantu membersihkannya",
-        "kata kamu yang salah letak buku"
-      ],
-      "optionsEn": [
-        "runs off laughing and tells you to buy a new one",
-        "says “OK, OK” while on his phone",
-        "looks at you, says sorry and helps to clean it",
-        "says you put the book in the wrong place"
       ]
     }
   ]

@@ -129,41 +129,10 @@
       ]
     },
     {
-      "q": "“出没风____里”，空格应该填哪个字？",
-      "options": [
-        "波",
-        "玻",
-        "破",
-        "坡"
-      ],
-      "marks": 1,
-      "py": "chū mò fēng lǐ kòng gé yīng gāi tián nǎ ge zì",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Huruf manakah melengkapkan “出没风____里”?",
-      "en": "Which character completes “出没风____里”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "🧩 猜字谜：“顽皮的手”是哪个字？",
       "options": [
-        "坡",
         "披",
+        "坡",
         "破",
         "波"
       ],
@@ -193,30 +162,30 @@
     {
       "q": "📜 《江上渔者》的作者是谁？",
       "options": [
-        "范仲淹",
         "李白",
+        "范仲淹",
         "贾岛",
         "高鼎"
       ],
       "marks": 1,
       "py": "jiāng shàng yú zhě de zuò zhě shì shuí",
       "optionsPy": [
-        "fàn zhòng yān",
         "lǐ bái",
+        "fàn zhòng yān",
         "jiǎ dǎo",
         "gāo dǐng"
       ],
       "ms": "📜 Siapakah penulis 《江上渔者》?",
       "en": "📜 Who wrote 《江上渔者》?",
       "optionsMs": [
-        "Fan Zhongyan",
         "Li Bai",
+        "Fan Zhongyan",
         "Jia Dao",
         "Gao Ding"
       ],
       "optionsEn": [
-        "Fan Zhongyan",
         "Li Bai",
+        "Fan Zhongyan",
         "Jia Dao",
         "Gao Ding"
       ]
@@ -224,32 +193,32 @@
     {
       "q": "🍃 美美说观察树叶的过程时用了“首先……接着……最后……”，这能帮她说清楚什么？",
       "options": [
-        "心里的感受",
+        "做事的先后",
         "树叶的颜色",
         "天气的好坏",
-        "做事的先后"
+        "心里的感受"
       ],
       "marks": 1,
       "py": "měi měi shuō guān chá shù yè de guò chéng shí yòng le shǒu xiān jiē zhe zuì hòu zhè néng bāng tā shuō qīng chǔ shén me",
       "optionsPy": [
-        "xīn lǐ de gǎn shòu",
+        "zuò shì de xiān hòu",
         "shù yè de yán sè",
         "tiān qì de hǎo huài",
-        "zuò shì de xiān hòu"
+        "xīn lǐ de gǎn shòu"
       ],
       "ms": "🍃 Mei Mei menggunakan “mula-mula… kemudian… akhirnya…” semasa menceritakan aktiviti memerhati daun. Apakah yang menjadi jelas?",
       "en": "🍃 Mei Mei uses “first… then… finally…” when describing her leaf-observing activity. What does this help her make clear?",
       "optionsMs": [
-        "Perasaan dalam hati",
+        "Urutan langkah aktiviti",
         "Warna daun",
         "Cuaca baik atau buruk",
-        "Urutan langkah aktiviti"
+        "Perasaan dalam hati"
       ],
       "optionsEn": [
-        "Her feelings inside",
+        "The order of the steps",
         "The colour of the leaves",
         "Whether the weather is good",
-        "The order of the steps"
+        "Her feelings inside"
       ]
     },
     {
@@ -257,61 +226,30 @@
       "options": [
         "江上的风景",
         "大大的风浪",
-        "鲈鱼味道美",
-        "小小的渔船"
+        "小小的渔船",
+        "鲈鱼味道美"
       ],
       "marks": 1,
       "py": "jiāng shàng yú zhě lǐ jiāng shàng lái lái wǎng wǎng de rén dōu xǐ ài shén me",
       "optionsPy": [
         "jiāng shàng de fēng jǐng",
         "dà dà de fēng làng",
-        "lú yú wèi dào měi",
-        "xiǎo xiǎo de yú chuán"
+        "xiǎo xiǎo de yú chuán",
+        "lú yú wèi dào měi"
       ],
       "ms": "🐟 Dalam puisi 《江上渔者》(Nelayan di Sungai), orang yang lalu-lalang di tebing sungai semuanya suka apa?",
       "en": "🐟 In the poem 《江上渔者》(The Fisherman on the River), what do all the people coming and going by the river love?",
       "optionsMs": [
         "Pemandangan sungai",
         "Ombak yang besar",
-        "Ikan perch (鲈鱼) yang sedap",
-        "Perahu nelayan yang kecil"
+        "Perahu nelayan yang kecil",
+        "Ikan perch (鲈鱼) yang sedap"
       ],
       "optionsEn": [
         "The river scenery",
         "The big waves",
-        "The tasty perch fish",
-        "The small fishing boat"
-      ]
-    },
-    {
-      "q": "《江上渔者》里，诗人看见风浪中的小渔船，他心里会怎么想？",
-      "options": [
-        "想马上吃鲈鱼",
-        "渔夫捕鱼很辛苦",
-        "觉得风浪好玩",
-        "很想去游泳"
-      ],
-      "marks": 1,
-      "py": "jiāng shàng yú zhě lǐ shī rén kàn jiàn fēng làng zhōng de xiǎo yú chuán tā xīn lǐ huì zěn me xiǎng",
-      "optionsPy": [
-        "xiǎng mǎ shàng chī lú yú",
-        "yú fū bǔ yú hěn xīn kǔ",
-        "jué de fēng làng hǎo wán",
-        "hěn xiǎng qù yóu yǒng"
-      ],
-      "ms": "Dalam 《江上渔者》, penyair melihat perahu nelayan kecil di tengah ombak. Apakah yang mungkin difikirkannya?",
-      "en": "In 《江上渔者》, the poet sees a small fishing boat in the wind and waves. What might he be thinking?",
-      "optionsMs": [
-        "Mahu makan ikan perch (鲈鱼) segera",
-        "Nelayan bersusah payah menangkap ikan",
-        "Ombak itu seronok",
-        "Mahu pergi berenang"
-      ],
-      "optionsEn": [
-        "He wants to eat perch right away",
-        "The fisherman works so hard to catch fish",
-        "The waves look fun",
-        "He wants to go swimming"
+        "The small fishing boat",
+        "The tasty perch fish"
       ]
     }
   ]

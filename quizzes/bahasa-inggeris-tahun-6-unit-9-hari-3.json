@@ -34,21 +34,11 @@
       "marks": 1
     },
     {
-      "q": "Which phrase can introduce a second argument in an essay?",
-      "options": [
-        "In addition,",
-        "Once upon a time,",
-        "Yours sincerely,",
-        "Dear Sir,"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The motion is ‘We should have more sport at school.’ Jo says, ‘Sport teaches us to work in teams.’ What is Jo doing?",
       "options": [
-        "ending the debate",
-        "arguing against the motion",
         "arguing for the motion",
+        "arguing against the motion",
+        "ending the debate",
         "asking a question"
       ],
       "marks": 1
@@ -56,9 +46,9 @@
     {
       "q": "Read the forum. Why does kiki12 think that phones are useful at school?",
       "options": [
-        "for research and calling parents",
-        "for taking photos in class",
         "for playing games with friends",
+        "for taking photos in class",
+        "for research and calling parents",
         "for listening to music"
       ],
       "marks": 1,
@@ -67,21 +57,10 @@
     {
       "q": "What is bolaboy’s opinion?",
       "options": [
-        "Teachers should play more games.",
+        "Phones stop pupils from listening.",
         "Every pupil needs a new phone.",
         "Phones help pupils to learn faster.",
-        "Phones stop pupils from listening."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-9-what-s-your-opinion/S1_Q27.png"
-    },
-    {
-      "q": "What is Rina’s suggestion?",
-      "options": [
-        "Leave the phones at home.",
-        "Keep the phones in a box.",
-        "Use the phones all day.",
-        "Buy a phone for everyone."
+        "Teachers should play more games."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-9-what-s-your-opinion/S1_Q27.png"
@@ -120,16 +99,6 @@
       "image": "img/bahasa-inggeris-tahun-6-unit-9-what-s-your-opinion/S1_Q34.png"
     },
     {
-      "q": "Which is the best ending for an essay that SUPPORTS school uniforms?",
-      "options": [
-        "There are many different opinions about uniforms.",
-        "Firstly, uniforms are cheaper than other clothes.",
-        "To sum up, uniforms make all pupils feel equal.",
-        "In conclusion, pupils should wear what they like."
-      ],
-      "marks": 1
-    },
-    {
       "q": "Put the parts of an opinion essay in order. I. second argument II. introduction III. conclusion IV. first argument",
       "options": [
         "II, I, IV, III",
@@ -143,9 +112,9 @@
       "q": "Which are arguments AGAINST homework? I. Pupils get tired. II. Pupils have less time to play. III. Pupils remember their lessons better. IV. Some pupils have no one to help them.",
       "options": [
         "II, III and IV",
-        "I, II and IV",
+        "I, III and IV",
         "I, II and III",
-        "I, III and IV"
+        "I, II and IV"
       ],
       "marks": 1
     },
@@ -160,22 +129,12 @@
       "marks": 1
     },
     {
-      "q": "Why is it important to listen to other people’s opinions?",
-      "options": [
-        "We can learn new ideas from them.",
-        "We must always change our minds.",
-        "We don’t need our own ideas.",
-        "We can laugh at them later."
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which phrase can begin the conclusion of an essay?",
       "options": [
         "In addition,",
-        "Once upon a time,",
+        "In conclusion,",
         "Firstly,",
-        "In conclusion,"
+        "Once upon a time,"
       ],
       "marks": 1
     },
@@ -183,8 +142,8 @@
       "q": "In a debate, the topic that the teams talk about is called the ___.",
       "options": [
         "setting",
-        "caption",
         "motion",
+        "caption",
         "chorus"
       ],
       "marks": 1
@@ -192,20 +151,10 @@
     {
       "q": "Which phrase shows that you AGREE?",
       "options": [
-        "I agree with you because…",
-        "That’s not true.",
         "I see what you mean, but…",
+        "That’s not true.",
+        "I agree with you because…",
         "I don’t think so."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which word can introduce the first argument in an essay?",
-      "options": [
-        "In conclusion,",
-        "Firstly,",
-        "Finally,",
-        "To sum up,"
       ],
       "marks": 1
     }

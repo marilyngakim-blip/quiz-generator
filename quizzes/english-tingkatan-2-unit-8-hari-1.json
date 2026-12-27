@@ -34,20 +34,10 @@
       "marks": 1
     },
     {
-      "q": "They ___ swimming every weekend.",
-      "options": [
-        "make",
-        "go",
-        "do",
-        "play"
-      ],
-      "marks": 1
-    },
-    {
       "q": "A person who loves a team and cheers for it is a ___.",
       "options": [
-        "supporter",
         "loser",
+        "supporter",
         "coach",
         "opponent"
       ],
@@ -66,20 +56,10 @@
     {
       "q": "Oh no! I’ve ___ milk all over the table.",
       "options": [
-        "crossed",
+        "spilled",
         "opened",
         "picked",
-        "spilled"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Something that you do often, sometimes without thinking, is a ___.",
-      "options": [
-        "century",
-        "habit",
-        "legend",
-        "treasure"
+        "crossed"
       ],
       "marks": 1
     },
@@ -88,8 +68,8 @@
       "options": [
         "on Wednesday",
         "on Saturday",
-        "on Friday",
-        "on Monday"
+        "on Monday",
+        "on Friday"
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q31.png"
@@ -98,9 +78,9 @@
       "q": "How many times a week can people do yoga?",
       "options": [
         "four times",
-        "twice",
+        "three times",
         "once",
-        "three times"
+        "twice"
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q31.png"
@@ -110,19 +90,8 @@
       "options": [
         "RM20",
         "RM6",
-        "RM9",
-        "RM12"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q31.png"
-    },
-    {
-      "q": "Sofia wants to try a morning activity but she doesn’t want to pay for equipment. Which class should she choose?",
-      "options": [
-        "table tennis on Wednesday",
-        "archery on Wednesday",
-        "rollerblading on Saturday",
-        "yoga on Monday"
+        "RM12",
+        "RM9"
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q31.png"
@@ -132,8 +101,8 @@
       "options": [
         "do",
         "make",
-        "play",
-        "go"
+        "go",
+        "play"
       ],
       "marks": 1
     },
@@ -141,29 +110,19 @@
       "q": "My brother ___ cycling on Sundays.",
       "options": [
         "does",
-        "goes",
+        "makes",
         "plays",
-        "makes"
+        "goes"
       ],
       "marks": 1
     },
     {
       "q": "She ___ gymnastics three times a week.",
       "options": [
-        "does",
         "makes",
+        "does",
         "goes",
         "plays"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The person who makes sure that players follow the rules in a match is the ___.",
-      "options": [
-        "coach",
-        "opponent",
-        "supporter",
-        "referee"
       ],
       "marks": 1
     },
@@ -181,9 +140,9 @@
       "q": "The leader of a team is the ___.",
       "options": [
         "supporter",
-        "referee",
+        "captain",
         "opponent",
-        "captain"
+        "referee"
       ],
       "marks": 1
     },
@@ -194,16 +153,6 @@
         "routine",
         "habit",
         "stadium"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sport uses a bow and arrows?",
-      "options": [
-        "gymnastics",
-        "archery",
-        "yoga",
-        "judo"
       ],
       "marks": 1
     }

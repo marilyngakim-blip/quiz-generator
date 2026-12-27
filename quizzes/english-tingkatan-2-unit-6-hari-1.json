@@ -34,20 +34,10 @@
       "marks": 1
     },
     {
-      "q": "Which word means ‘to get money by working’?",
-      "options": [
-        "swap",
-        "earn",
-        "spend",
-        "lose"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Things that other people have used or owned before are ___.",
       "options": [
-        "second-hand",
         "brand-new",
+        "second-hand",
         "home-made",
         "up-to-date"
       ],
@@ -56,9 +46,9 @@
     {
       "q": "The jacket was RM80 but I paid only RM15. It was a real ___!",
       "options": [
-        "poverty",
-        "charity",
         "bargain",
+        "charity",
+        "poverty",
         "stall"
       ],
       "marks": 1
@@ -74,22 +64,12 @@
       "marks": 1
     },
     {
-      "q": "Which is the most polite way to ask for a favour?",
-      "options": [
-        "Would you mind helping me with the ironing?",
-        "You must help me with the ironing today.",
-        "I want you to finish the ironing.",
-        "Help me with the ironing right now."
-      ],
-      "marks": 1
-    },
-    {
       "q": "Read the forum. Why does DaniBoy need money?",
       "options": [
         "He wants to buy a car.",
         "He wants to buy some comics.",
-        "He has to pay Mrs Lim.",
-        "His bicycle is broken."
+        "His bicycle is broken.",
+        "He has to pay Mrs Lim."
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-6-money/S1_Q25.png"
@@ -97,8 +77,8 @@
     {
       "q": "How does Mei Ling earn money?",
       "options": [
-        "She babysits every Sunday.",
         "She washes a neighbour’s car.",
+        "She babysits every Sunday.",
         "She works in a shop.",
         "She sells her old comics."
       ],
@@ -116,21 +96,11 @@
       "marks": 1
     },
     {
-      "q": "‘Instead of earning more, why not try to spend less?’ What does the writer mean?",
-      "options": [
-        "People should never spend any of their money.",
-        "Working longer hours is the only way to be rich.",
-        "Spending more makes people work harder.",
-        "Being careful with money helps as much as earning it."
-      ],
-      "marks": 1
-    },
-    {
       "q": "Money that you keep and do not spend is your ___.",
       "options": [
         "debts",
-        "bills",
         "savings",
+        "bills",
         "prices"
       ],
       "marks": 1
@@ -139,9 +109,9 @@
       "q": "When you buy something, you ___ money.",
       "options": [
         "lend",
-        "spend",
+        "earn",
         "save",
-        "earn"
+        "spend"
       ],
       "marks": 1
     },
@@ -156,22 +126,12 @@
       "marks": 1
     },
     {
-      "q": "A shop that sells donated things and uses the money to help people in need is a ___.",
-      "options": [
-        "charity shop",
-        "swap shop",
-        "bank",
-        "supermarket"
-      ],
-      "marks": 1
-    },
-    {
       "q": "At a ___, people sell their old things from the back of their cars.",
       "options": [
         "charity shop",
         "shopping mall",
-        "bookshop",
-        "car boot sale"
+        "car boot sale",
+        "bookshop"
       ],
       "marks": 1
     },
@@ -179,8 +139,8 @@
       "q": "Which request is the most polite?",
       "options": [
         "I want your calculator.",
-        "Give me your calculator.",
         "Could you possibly lend me your calculator?",
+        "Give me your calculator.",
         "Calculator, now."
       ],
       "marks": 1
@@ -188,20 +148,10 @@
     {
       "q": "‘Would you mind closing the door?’ Which reply means ‘Yes, I will do it’?",
       "options": [
-        "No, not at all.",
+        "Yes, I mind.",
         "Yes, I would.",
         "I don’t want to.",
-        "Yes, I mind."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "To ___ money means to keep it so that you can use it later.",
-      "options": [
-        "waste",
-        "save",
-        "earn",
-        "borrow"
+        "No, not at all."
       ],
       "marks": 1
     }

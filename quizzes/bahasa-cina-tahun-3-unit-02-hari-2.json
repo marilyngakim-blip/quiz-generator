@@ -129,65 +129,34 @@
       ]
     },
     {
-      "q": "哪个词语的意思是“memaafkan”？",
-      "options": [
-        "道歉",
-        "原谅",
-        "发芽",
-        "浇水"
-      ],
-      "marks": 1,
-      "py": "nǎ ge cí yǔ de yì si shì",
-      "optionsPy": [
-        "dào qiàn",
-        "yuán liàng",
-        "fā yá",
-        "jiāo shuǐ"
-      ],
-      "ms": "Perkataan manakah bermaksud “memaafkan”?",
-      "en": "Which word means “forgive”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "词语“心爱”是什么意思？",
       "options": [
         "很便宜的",
-        "非常害怕的",
+        "非常喜爱的",
         "已经破旧的",
-        "非常喜爱的"
+        "非常害怕的"
       ],
       "marks": 1,
       "py": "cí yǔ xīn ài shì shén me yì si",
       "optionsPy": [
         "hěn pián yi de",
-        "fēi cháng hài pà de",
+        "fēi cháng xǐ ài de",
         "yǐ jīng pò jiù de",
-        "fēi cháng xǐ ài de"
+        "fēi cháng hài pà de"
       ],
       "ms": "Apakah maksud perkataan \"心爱\"?",
       "en": "What does the word \"心爱\" mean?",
       "optionsMs": [
         "Yang sangat murah",
-        "Yang sangat ditakuti",
+        "Yang sangat disayangi",
         "Yang sudah buruk",
-        "Yang sangat disayangi"
+        "Yang sangat ditakuti"
       ],
       "optionsEn": [
         "Very cheap",
-        "Greatly feared",
+        "Dearly loved",
         "Already old and worn",
-        "Dearly loved"
+        "Greatly feared"
       ]
     },
     {
@@ -195,8 +164,8 @@
       "options": [
         "terperinci",
         "baik",
-        "ajaib",
-        "cukup banyak"
+        "cukup banyak",
+        "ajaib"
       ],
       "marks": 1,
       "py": "shén qí zài mǎ lái wén lǐ shì shén me yì si",
@@ -225,30 +194,30 @@
       "q": "☀️ 魔豆罐子要放在阳光____的地方。",
       "options": [
         "详细",
-        "充足",
         "少量",
+        "充足",
         "心爱"
       ],
       "marks": 1,
       "py": "mó dòu guàn zi yào fàng zài yáng guāng de dì fāng",
       "optionsPy": [
         "xiáng xì",
-        "chōng zú",
         "shǎo liàng",
+        "chōng zú",
         "xīn ài"
       ],
       "ms": "☀️ Tin kacang ajaib perlu diletakkan di tempat yang cahaya mataharinya ____.",
       "en": "☀️ The magic bean can should be placed where sunlight is ____.",
       "optionsMs": [
         "Terperinci",
-        "Mencukupi",
         "Sedikit",
+        "Mencukupi",
         "Disayangi"
       ],
       "optionsEn": [
         "Detailed",
-        "Plentiful",
         "A small amount",
+        "Plentiful",
         "Dearly loved"
       ]
     },
@@ -256,8 +225,8 @@
       "q": "🧢 阿里出门前，____上一顶帽子。",
       "options": [
         "代",
-        "待",
         "戴",
+        "待",
         "载"
       ],
       "marks": 1,
@@ -272,46 +241,15 @@
       "en": "🧢 Before going out, Ali ____ a hat.",
       "optionsMs": [
         "代 (menggantikan)",
-        "待 (menunggu)",
         "戴 (memakai di kepala/badan)",
+        "待 (menunggu)",
         "载 (mengangkut)"
       ],
       "optionsEn": [
         "代 (to replace)",
-        "待 (to wait)",
         "戴 (to wear)",
+        "待 (to wait)",
         "载 (to carry by vehicle)"
-      ]
-    },
-    {
-      "q": "“与众不同”是什么意思？",
-      "options": [
-        "很多人一起",
-        "和大家一样",
-        "不喜欢别人",
-        "和别人不一样"
-      ],
-      "marks": 1,
-      "py": "yǔ zhòng bù tóng shì shén me yì si",
-      "optionsPy": [
-        "hěn duō rén yì qǐ",
-        "hé dà jiā yí yàng",
-        "bù xǐ huan bié rén",
-        "hé bié rén bù yí yàng"
-      ],
-      "ms": "Apakah maksud \"与众不同\"?",
-      "en": "What does \"与众不同\" mean?",
-      "optionsMs": [
-        "Ramai orang bersama-sama",
-        "Sama seperti semua orang",
-        "Tidak suka orang lain",
-        "Berbeza daripada orang lain"
-      ],
-      "optionsEn": [
-        "Many people together",
-        "The same as everyone",
-        "Dislikes other people",
-        "Different from everyone else"
       ]
     }
   ]

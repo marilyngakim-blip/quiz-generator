@@ -129,43 +129,12 @@
       ]
     },
     {
-      "q": "🧩 猜字谜：“停下就少一个人”是哪个字？",
-      "options": [
-        "高",
-        "京",
-        "丁",
-        "亭"
-      ],
-      "marks": 1,
-      "py": "cāi zì mí tíng xià jiù shǎo yí gè rén shì nǎ ge zì",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "🧩 Teka-teki huruf: “停下就少一个人” (停 tanpa 亻) ialah huruf apa?",
-      "en": "🧩 Riddle: which character is “停下就少一个人” (停 without the person)?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "📅 “我周____去看外婆。”空格应填哪个字？",
       "options": [
         "木",
         "未",
-        "末",
-        "本"
+        "本",
+        "末"
       ],
       "marks": 1,
       "py": "wǒ zhōu qù kàn wài pó kòng gé yīng tián nǎ ge zì",
@@ -194,8 +163,8 @@
       "q": "🚀 “我们要为____来努力。”空格应填哪个字？",
       "options": [
         "木",
-        "未",
         "术",
+        "未",
         "末"
       ],
       "marks": 1,
@@ -256,62 +225,31 @@
       "q": "🌈 诗歌《彩虹》说彩虹像“我的围巾”。彩虹和围巾有什么地方相似？",
       "options": [
         "都可以吃",
-        "都住在水里",
+        "都是长长的、彩色的",
         "都会发出声音",
-        "都是长长的、彩色的"
+        "都住在水里"
       ],
       "marks": 1,
       "py": "shī gē cǎi hóng shuō cǎi hóng xiàng wǒ de wéi jīn cǎi hóng hé wéi jīn yǒu shén me dì fang xiāng sì",
       "optionsPy": [
         "dōu kě yǐ chī",
-        "dōu zhù zài shuǐ lǐ",
+        "dōu shì cháng cháng de cǎi sè de",
         "dū huì fā chū shēng yīn",
-        "dōu shì cháng cháng de cǎi sè de"
+        "dōu zhù zài shuǐ lǐ"
       ],
       "ms": "🌈 Puisi 《彩虹》 mengatakan pelangi seperti selendang. Apakah persamaannya?",
       "en": "🌈 The poem says the rainbow is “my scarf”. How are they alike?",
       "optionsMs": [
         "boleh dimakan",
-        "hidup di dalam air",
+        "panjang dan berwarna-warni",
         "mengeluarkan bunyi",
-        "panjang dan berwarna-warni"
+        "hidup di dalam air"
       ],
       "optionsEn": [
         "both can be eaten",
-        "both live in water",
+        "both are long and colourful",
         "both make sounds",
-        "both are long and colourful"
-      ]
-    },
-    {
-      "q": "🧣 诗歌《彩虹》中，妹妹说彩虹是她的围巾，这说明妹妹怎样？",
-      "options": [
-        "很怕下雨天",
-        "很有想象力",
-        "没有围巾戴",
-        "很喜欢说谎"
-      ],
-      "marks": 1,
-      "py": "shī gē cǎi hóng zhōng mèi mei shuō cǎi hóng shì tā de wéi jīn zhè shuō míng mèi mei zěn yàng",
-      "optionsPy": [
-        "hěn pà xià yǔ tiān",
-        "hěn yǒu xiǎng xiàng lì",
-        "méi yǒu wéi jīn dài",
-        "hěn xǐ huan shuō huǎng"
-      ],
-      "ms": "🧣 Dalam puisi 《彩虹》, adik berkata pelangi ialah selendangnya. Ini menunjukkan adik bagaimana?",
-      "en": "🧣 In the poem 《彩虹》, little sister says the rainbow is her scarf. What does this show about her?",
-      "optionsMs": [
-        "Takut hari hujan",
-        "Kaya dengan daya imaginasi",
-        "Tiada selendang untuk dipakai",
-        "Suka berbohong"
-      ],
-      "optionsEn": [
-        "She is afraid of rainy days",
-        "She is very imaginative",
-        "She has no scarf to wear",
-        "She likes to lie"
+        "both live in water"
       ]
     }
   ]

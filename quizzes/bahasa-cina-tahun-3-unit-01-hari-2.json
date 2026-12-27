@@ -129,41 +129,10 @@
       ]
     },
     {
-      "q": "👨 阿里的爸爸每天____工作，从不偷懒。",
-      "options": [
-        "尽心",
-        "动听",
-        "鲜艳",
-        "金黄"
-      ],
-      "marks": 1,
-      "py": "ā lǐ de bà ba měi tiān gōng zuò cóng bù tōu lǎn",
-      "optionsPy": [
-        "jìn xīn",
-        "dòng tīng",
-        "xiān yàn",
-        "jīn huáng"
-      ],
-      "ms": "👨 Ayah Ali bekerja dengan ____ setiap hari dan tidak pernah malas.",
-      "en": "👨 Ali's father works ____ every day and is never lazy.",
-      "optionsMs": [
-        "Sepenuh hati",
-        "Merdu",
-        "Berwarna terang",
-        "Kuning keemasan"
-      ],
-      "optionsEn": [
-        "Wholeheartedly",
-        "Pleasant-sounding",
-        "Brightly coloured",
-        "Golden yellow"
-      ]
-    },
-    {
       "q": "🌺 看图，图中的花朵和衣服，可以用哪个词语形容？",
       "options": [
-        "疑问",
         "鲜艳",
+        "疑问",
         "动听",
         "尽心"
       ],
@@ -171,22 +140,22 @@
       "image": "img/bahasa-cina-tahun-3-unit-01/Q10.png",
       "py": "kàn tú tú zhōng de huā duǒ hé yī fú kě yǐ yòng nǎ ge cí yǔ xíng róng",
       "optionsPy": [
-        "yí wèn",
         "xiān yàn",
+        "yí wèn",
         "dòng tīng",
         "jìn xīn"
       ],
       "ms": "🌺 Lihat gambar. Perkataan manakah sesuai untuk menerangkan bunga dan baju dalam gambar?",
       "en": "🌺 Look at the picture. Which word describes the flowers and the dress?",
       "optionsMs": [
-        "Persoalan",
         "Berwarna terang dan cantik",
+        "Persoalan",
         "Merdu",
         "Bersungguh-sungguh"
       ],
       "optionsEn": [
-        "Question/doubt",
         "Bright and colourful",
+        "Question/doubt",
         "Pleasant to hear",
         "Wholehearted"
       ]
@@ -195,32 +164,32 @@
       "q": "🐦 看图，小鸟在树上唱歌，美美说：“鸟鸣真____！”",
       "options": [
         "鲜艳",
-        "尽心",
+        "动听",
         "光明",
-        "动听"
+        "尽心"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-01/Q9.png",
       "py": "kàn tú xiǎo niǎo zài shù shàng chàng gē měi měi shuō niǎo míng zhēn",
       "optionsPy": [
         "xiān yàn",
-        "jìn xīn",
+        "dòng tīng",
         "guāng míng",
-        "dòng tīng"
+        "jìn xīn"
       ],
       "ms": "🐦 Lihat gambar. Burung sedang menyanyi di atas dahan. Meimei berkata: \"Kicauan burung sungguh ____!\"",
       "en": "🐦 Look at the picture. The birds are singing on a branch. Meimei says: \"The birdsong is so ____!\"",
       "optionsMs": [
         "Berwarna terang",
-        "Bersungguh-sungguh",
+        "Merdu",
         "Cerah/terang",
-        "Merdu"
+        "Bersungguh-sungguh"
       ],
       "optionsEn": [
         "Brightly coloured",
-        "Wholehearted",
+        "Pleasant to hear",
         "Bright (future)",
-        "Pleasant to hear"
+        "Wholehearted"
       ]
     },
     {
@@ -228,92 +197,61 @@
       "options": [
         "带领",
         "教导",
-        "祝福",
-        "克服"
+        "克服",
+        "祝福"
       ],
       "marks": 1,
       "py": "yé ye shēng rì xiǎo míng xiě kǎ piàn yé ye shēn tǐ jiàn kāng",
       "optionsPy": [
         "dài lǐng",
         "jiào dǎo",
-        "zhù fú",
-        "kè fú"
+        "kè fú",
+        "zhù fú"
       ],
       "ms": "🎂 Pada hari jadi datuk, Xiaoming menulis kad untuk ____ datuk sentiasa sihat.",
       "en": "🎂 On Grandpa's birthday, Xiaoming writes a card to ____ Grandpa good health.",
       "optionsMs": [
         "Memimpin",
         "Mengajar",
-        "Mendoakan/mengucapkan selamat",
-        "Mengatasi"
+        "Mengatasi",
+        "Mendoakan/mengucapkan selamat"
       ],
       "optionsEn": [
         "Lead",
         "Teach",
-        "Wish (bless)",
-        "Overcome"
+        "Overcome",
+        "Wish (bless)"
       ]
     },
     {
       "q": "用“克服”组成短语，哪一个正确？",
       "options": [
-        "克服难题",
-        "克服校园",
         "克服花朵",
+        "克服校园",
+        "克服难题",
         "克服鸟鸣"
       ],
       "marks": 1,
       "py": "yòng kè fú zǔ chéng duǎn yǔ nǎ yí gè zhèng què",
       "optionsPy": [
-        "kè fú nán tí",
-        "kè fú xiào yuán",
         "kè fú huā duǒ",
+        "kè fú xiào yuán",
+        "kè fú nán tí",
         "kè fú niǎo míng"
       ],
       "ms": "Bentuk frasa dengan \"克服\" (mengatasi). Yang manakah betul?",
       "en": "Make a phrase with \"克服\" (overcome). Which one is correct?",
       "optionsMs": [
-        "Mengatasi soalan sukar",
-        "Mengatasi kawasan sekolah",
         "Mengatasi bunga",
+        "Mengatasi kawasan sekolah",
+        "Mengatasi soalan sukar",
         "Mengatasi kicauan burung"
       ],
       "optionsEn": [
-        "Overcome a difficult problem",
-        "Overcome the school grounds",
         "Overcome flowers",
+        "Overcome the school grounds",
+        "Overcome a difficult problem",
         "Overcome birdsong"
-      ]
-    },
-    {
-      "q": "🧮 美美做功课时遇到一道难题，她应该怎样做？",
-      "options": [
-        "把功课撕掉",
-        "抄同学的答案",
-        "想办法克服它",
-        "马上放弃不做"
-      ],
-      "marks": 1,
-      "py": "měi měi zuò gōng kè shí yù dào yí dào nán tí tā yīng gāi zěn yàng zuò",
-      "optionsPy": [
-        "bǎ gōng kè sī diào",
-        "chāo tóng xué de dá àn",
-        "xiǎng bàn fǎ kè fú tā",
-        "mǎ shàng fàng qì bú zuò"
-      ],
-      "ms": "🧮 Meimei menemui satu soalan sukar semasa membuat kerja rumah. Apakah yang patut dia lakukan?",
-      "en": "🧮 Meimei meets a hard question while doing homework. What should she do?",
-      "optionsMs": [
-        "Koyakkan kerja rumah",
-        "Tiru jawapan kawan",
-        "Cari jalan untuk mengatasinya",
-        "Terus berputus asa"
-      ],
-      "optionsEn": [
-        "Tear up the homework",
-        "Copy a classmate's answer",
-        "Find a way to overcome it",
-        "Give up at once"
       ]
     }
   ]

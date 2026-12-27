@@ -34,16 +34,6 @@
       "marks": 1
     },
     {
-      "q": "This bike is mine. I ___ it.",
-      "options": [
-        "lend",
-        "hurt",
-        "own",
-        "borrow"
-      ],
-      "marks": 1
-    },
-    {
       "q": "A person who becomes angry very quickly has a ___.",
       "options": [
         "long rope",
@@ -56,9 +46,9 @@
     {
       "q": "A ___ is a large white bird with a long neck.",
       "options": [
-        "swan",
-        "goat",
         "parrot",
+        "goat",
+        "swan",
         "bat"
       ],
       "marks": 1
@@ -66,70 +56,50 @@
     {
       "q": "I said sorry and Aida ___ me. Now we are friends again.",
       "options": [
-        "forgive",
+        "forgave",
         "forgiving",
         "forgived",
-        "forgave"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The robbers tied him up with a ___.",
-      "options": [
-        "rope",
-        "swan",
-        "brush",
-        "palace"
+        "forgive"
       ],
       "marks": 1
     },
     {
       "q": "‘Big’ and ‘large’ have the same meaning. They are ___.",
       "options": [
-        "synonyms",
+        "opposites",
         "prefixes",
         "verbs",
-        "opposites"
+        "synonyms"
       ],
       "marks": 1
     },
     {
       "q": "The opposite of ‘tell the truth’ is ‘___’.",
       "options": [
-        "tell the time",
+        "tell lies",
         "tell jokes",
         "tell a friend",
-        "tell lies"
+        "tell the time"
       ],
       "marks": 1
     },
     {
       "q": "When you rescue someone, you ___.",
       "options": [
-        "play a trick on them",
+        "save them from danger",
         "tie them up with a rope",
         "tell them a long story",
-        "save them from danger"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which word is a synonym of ‘strong’?",
-      "options": [
-        "lazy",
-        "gentle",
-        "powerful",
-        "tiny"
+        "play a trick on them"
       ],
       "marks": 1
     },
     {
       "q": "Which word is a synonym of ‘fantastic’?",
       "options": [
-        "wonderful",
+        "terrible",
         "careful",
         "ordinary",
-        "terrible"
+        "wonderful"
       ],
       "marks": 1
     },
@@ -147,19 +117,9 @@
       "q": "Which word is a synonym of ‘big’?",
       "options": [
         "thin",
-        "large",
         "short",
+        "large",
         "tiny"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which word is a synonym of ‘happy’?",
-      "options": [
-        "tired",
-        "sad",
-        "glad",
-        "angry"
       ],
       "marks": 1
     },
@@ -177,9 +137,9 @@
       "q": "‘Once upon a time…’ is often the beginning of a ___.",
       "options": [
         "recipe",
-        "fairy tale",
+        "timetable",
         "newspaper article",
-        "timetable"
+        "fairy tale"
       ],
       "marks": 1
     },
@@ -187,19 +147,9 @@
       "q": "The prince was very, very scared when he saw the dragon. He was ___.",
       "options": [
         "delighted",
-        "furious",
+        "terrified",
         "bored",
-        "terrified"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The robbers ___ the money and ran away.",
-      "options": [
-        "steal",
-        "stealed",
-        "stole",
-        "stolen"
+        "furious"
       ],
       "marks": 1
     }

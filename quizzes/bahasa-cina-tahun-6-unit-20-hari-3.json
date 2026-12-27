@@ -98,65 +98,34 @@
       ]
     },
     {
-      "q": "记录旅行见闻和感受的文章叫做什么？",
-      "options": [
-        "寓言",
-        "剧本",
-        "书信",
-        "游记"
-      ],
-      "marks": 1,
-      "py": "jì lù lǚ xíng jiàn wén hé gǎn shòu de wén zhāng jiào zuò shén me",
-      "optionsPy": [
-        "yù yán",
-        "jù běn",
-        "shū xìn",
-        "yóu jì"
-      ],
-      "ms": "Karangan yang mencatat pengalaman dan perasaan semasa melancong dipanggil apa?",
-      "en": "What do we call writing about what you saw and felt on a trip?",
-      "optionsMs": [
-        "cerita teladan",
-        "skrip drama",
-        "surat",
-        "catatan perjalanan"
-      ],
-      "optionsEn": [
-        "a fable",
-        "a play script",
-        "a letter",
-        "a travelogue"
-      ]
-    },
-    {
       "q": "“舞蹈员的动作非常____。”空格里应填入哪个词语？",
       "options": [
-        "流畅",
+        "泥泞",
         "粗糙",
         "浑浊",
-        "泥泞"
+        "流畅"
       ],
       "marks": 1,
       "py": "wǔ dǎo yuán de dòng zuò fēi cháng kòng gé lǐ yīng tián rù nǎ ge cí yǔ",
       "optionsPy": [
-        "liú chàng",
+        "ní nìng",
         "cū cāo",
         "hún zhuó",
-        "ní nìng"
+        "liú chàng"
       ],
       "ms": "“Gerakan penari sangat ____.” Perkataan manakah sesuai?",
       "en": "“The dancer’s movements were very ____.” Which word fits?",
       "optionsMs": [
-        "lancar",
+        "berlumpur",
         "kasar",
         "keruh",
-        "berlumpur"
+        "lancar"
       ],
       "optionsEn": [
-        "smooth",
+        "muddy",
         "rough",
         "cloudy",
-        "muddy"
+        "smooth"
       ]
     },
     {
@@ -193,9 +162,9 @@
     {
       "q": "“拉开帷幕”在马来文里是什么意思？",
       "options": [
-        "makan untuk mengisi perut (lucu)",
-        "berasa lapang dan segar",
         "bermula (seperti tirai dibuka)",
+        "berasa lapang dan segar",
+        "makan untuk mengisi perut (lucu)",
         "hanya pada nama"
       ],
       "marks": 1,
@@ -222,187 +191,125 @@
       ]
     },
     {
-      "q": "哪个词语的意思是“mural”？",
-      "options": [
-        "和平",
-        "热忱",
-        "壁画",
-        "淳朴"
-      ],
-      "marks": 1,
-      "py": "nǎ ge cí yǔ de yì si shì",
-      "optionsPy": [
-        "hé píng",
-        "rè chén",
-        "bì huà",
-        "chún pǔ"
-      ],
-      "ms": "Perkataan manakah bermaksud “mural”?",
-      "en": "Which word means “mural”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "“爷爷退休后，不是在种花，就是在看书。”这句话的意思是什么？",
       "options": [
-        "他常常种花或者看书",
-        "他从来不种花和看书",
         "他只种花，不看书",
+        "他从来不种花和看书",
+        "他常常种花或者看书",
         "他不知道要做什么"
       ],
       "marks": 1,
       "py": "yé ye tuì xiū hòu bú shì zài zhòng huā jiù shì zài kàn shū zhè jù huà de yì si shì shén me",
       "optionsPy": [
-        "tā cháng cháng zhòng huā huò zhě kàn shū",
-        "tā cóng lái bú zhòng huā hé kàn shū",
         "tā zhǐ zhòng huā bú kàn shū",
+        "tā cóng lái bú zhòng huā hé kàn shū",
+        "tā cháng cháng zhòng huā huò zhě kàn shū",
         "tā bù zhī dào yào zuò shén me"
       ],
       "ms": "“Selepas bersara, datuk 不是在种花，就是在看书.” Apakah maksudnya?",
       "en": "“After retiring, Grandpa is 不是在种花，就是在看书.” What does it mean?",
       "optionsMs": [
-        "dia selalu menanam bunga atau membaca",
-        "dia tidak pernah menanam bunga dan membaca",
         "dia hanya menanam bunga",
+        "dia tidak pernah menanam bunga dan membaca",
+        "dia selalu menanam bunga atau membaca",
         "dia tidak tahu mahu buat apa"
       ],
       "optionsEn": [
-        "He is always either gardening or reading",
-        "He never gardens or reads",
         "He only gardens",
+        "He never gardens or reads",
+        "He is always either gardening or reading",
         "He doesn’t know what to do"
       ]
     },
     {
       "q": "“居民们＿＿被军队百般欺凌、侮辱，＿＿被殴打或杀害。”应该填入哪一组关联词？",
       "options": [
-        "不是……就是",
-        "因为……所以",
         "虽然……却",
+        "因为……所以",
+        "不是……就是",
         "如果……就"
       ],
       "marks": 1,
       "py": "jū mín men bèi jūn duì bǎi bān qī líng wǔ rǔ bèi ōu dǎ huò shā hài yīng gāi tián rù nǎ yì zǔ guān lián cí",
       "optionsPy": [
-        "bú shì jiù shì",
-        "yīn wèi suǒ yǐ",
         "suī rán què",
+        "yīn wèi suǒ yǐ",
+        "bú shì jiù shì",
         "rú guǒ jiù"
       ],
       "ms": "Pasangan kata hubung manakah sesuai diisi: penduduk ___ dibuli dan dihina oleh tentera, ___ dipukul atau dibunuh?",
       "en": "Which pair of conjunctions fits: residents were ___ bullied and humiliated by the army, ___ beaten or killed?",
       "optionsMs": [
-        "不是……就是 (jika bukan… maka)",
-        "因为……所以 (kerana… maka)",
         "虽然……却 (walaupun… tetapi)",
+        "因为……所以 (kerana… maka)",
+        "不是……就是 (jika bukan… maka)",
         "如果……就 (jika… maka)"
       ],
       "optionsEn": [
-        "不是……就是 (either… or)",
-        "因为……所以 (because… so)",
         "虽然……却 (although… yet)",
+        "因为……所以 (because… so)",
+        "不是……就是 (either… or)",
         "如果……就 (if… then)"
       ]
     },
     {
       "q": "“知知港虽然名为‘港’，却空有港名。”句中用了哪一组关联词？",
       "options": [
-        "不是……就是",
         "虽然……却",
+        "不是……就是",
         "因为……所以",
         "又……又"
       ],
       "marks": 1,
       "py": "zhī zhī gǎng suī rán míng wèi gǎng què kōng yǒu gǎng míng jù zhōng yòng le nǎ yì zǔ guān lián cí",
       "optionsPy": [
-        "bú shì jiù shì",
         "suī rán què",
+        "bú shì jiù shì",
         "yīn wèi suǒ yǐ",
         "yòu yòu"
       ],
       "ms": "Ayat ini menggunakan kata hubung berpasangan yang manakah?",
       "en": "Which pair of conjunctions is used in this sentence?",
       "optionsMs": [
-        "不是……就是 (jika bukan… maka)",
         "虽然……却 (walaupun… tetapi)",
+        "不是……就是 (jika bukan… maka)",
         "因为……所以 (kerana… maka)",
         "又……又 (dan juga… dan juga)"
       ],
       "optionsEn": [
-        "不是……就是 (either… or)",
         "虽然……却 (although… yet)",
+        "不是……就是 (either… or)",
         "因为……所以 (because… so)",
         "又……又 (both… and)"
       ]
     },
     {
-      "q": "写游记时，按照什么顺序写最清楚？",
-      "options": [
-        "门票价钱的高低",
-        "朋友年龄的大小",
-        "地点名称的笔画",
-        "参观地点的先后"
-      ],
-      "marks": 1,
-      "py": "xiě yóu jì shí àn zhào shén me shùn xù xiě zuì qīng chu",
-      "optionsPy": [
-        "mén piào jià qián de gāo dī",
-        "péng you nián líng de dà xiǎo",
-        "dì diǎn míng chēng de bǐ huà",
-        "cān guān dì diǎn de xiān hòu"
-      ],
-      "ms": "Menulis catatan perjalanan mengikut susunan apa paling jelas?",
-      "en": "In what order is a travelogue clearest?",
-      "optionsMs": [
-        "harga tiket",
-        "umur kawan",
-        "bilangan coretan nama tempat",
-        "urutan tempat yang dilawati"
-      ],
-      "optionsEn": [
-        "the ticket prices",
-        "the friends’ ages",
-        "the strokes in the place names",
-        "the order of places visited"
-      ]
-    },
-    {
       "q": "写游记时，除了写风景，还一定要写什么？",
       "options": [
-        "考试的分数",
         "自己的感受",
+        "考试的分数",
         "朋友的地址",
         "汽车的号码"
       ],
       "marks": 1,
       "py": "xiě yóu jì shí chú le xiě fēng jǐng hái yí dìng yào xiě shén me",
       "optionsPy": [
-        "kǎo shì de fēn shù",
         "zì jǐ de gǎn shòu",
+        "kǎo shì de fēn shù",
         "péng you de dì zhǐ",
         "qì chē de hào mǎ"
       ],
       "ms": "Semasa menulis catatan perjalanan, selain pemandangan, apakah yang mesti ditulis?",
       "en": "Besides the scenery, what must a travelogue include?",
       "optionsMs": [
-        "markah peperiksaan",
         "perasaan sendiri",
+        "markah peperiksaan",
         "alamat kawan",
         "nombor kereta"
       ],
       "optionsEn": [
-        "exam marks",
         "your own feelings",
+        "exam marks",
         "a friend’s address",
         "the car’s number"
       ]
@@ -411,31 +318,31 @@
       "q": "“制藤具的工序又多又费时，____价格比较贵。”空格里应填入哪个关联词？",
       "options": [
         "虽然",
-        "如果",
+        "因此",
         "但是",
-        "因此"
+        "如果"
       ],
       "marks": 1,
       "py": "zhì téng jù de gōng xù yòu duō yòu fèi shí jià gé bǐ jiào guì kòng gé lǐ yīng tián rù nǎ ge guān lián cí",
       "optionsPy": [
         "suī rán",
-        "rú guǒ",
+        "yīn cǐ",
         "dàn shì",
-        "yīn cǐ"
+        "rú guǒ"
       ],
       "ms": "“Membuat perabot rotan rumit dan lama, ____ harganya lebih mahal.” Kata hubung manakah sesuai?",
       "en": "“Making rattan furniture takes many steps and much time; ____ it costs more.” Which conjunction fits?",
       "optionsMs": [
         "walaupun",
-        "jika",
+        "oleh itu",
         "tetapi",
-        "oleh itu"
+        "jika"
       ],
       "optionsEn": [
         "although",
-        "if",
+        "therefore",
         "but",
-        "therefore"
+        "if"
       ]
     },
     {
@@ -443,61 +350,30 @@
       "options": [
         "小镇的街上有八幅大壁画。",
         "知知港在森美兰州。",
-        "微风吹来，我觉得心里舒服极了。",
-        "史料馆早上九点开门。"
+        "史料馆早上九点开门。",
+        "微风吹来，我觉得心里舒服极了。"
       ],
       "marks": 1,
       "py": "nǎ yí jù xiě de shì zuò zhě de gǎn shòu",
       "optionsPy": [
         "xiǎo zhèn de jiē shàng yǒu bā fú dà bì huà",
         "zhī zhī gǎng zài sēn měi lán zhōu",
-        "wēi fēng chuī lái wǒ jué de xīn lǐ shū fu jí le",
-        "shǐ liào guǎn zǎo shàng jiǔ diǎn kāi mén"
+        "shǐ liào guǎn zǎo shàng jiǔ diǎn kāi mén",
+        "wēi fēng chuī lái wǒ jué de xīn lǐ shū fu jí le"
       ],
       "ms": "Ayat manakah menerangkan perasaan penulis?",
       "en": "Which sentence expresses the writer’s feelings?",
       "optionsMs": [
         "Ada lapan mural besar di jalan pekan.",
         "Titi terletak di Negeri Sembilan.",
-        "Angin bertiup, hati saya terasa sangat selesa.",
-        "Galeri dibuka pada pukul sembilan pagi."
+        "Galeri dibuka pada pukul sembilan pagi.",
+        "Angin bertiup, hati saya terasa sangat selesa."
       ],
       "optionsEn": [
         "There are eight big murals in town.",
         "Titi is in Negeri Sembilan.",
-        "A breeze blew and I felt so comfortable inside.",
-        "The gallery opens at nine."
-      ]
-    },
-    {
-      "q": "选词填空：要回家了，我____地望着美丽的小镇。",
-      "options": [
-        "恋恋不舍",
-        "凉风习习",
-        "美不胜收",
-        "人潮汹涌"
-      ],
-      "marks": 1,
-      "py": "xuǎn cí tián kòng yào huí jiā le wǒ dì wàng zhe měi lì de xiǎo zhèn",
-      "optionsPy": [
-        "liàn liàn bù shě",
-        "liáng fēng xí xí",
-        "měi bú shèng shōu",
-        "rén cháo xiōng yǒng"
-      ],
-      "ms": "Isi tempat kosong: Tiba masa untuk pulang, saya memandang pekan yang indah itu dengan ____.",
-      "en": "Fill in the blank: It was time to go home, and I looked back at the lovely town, ____.",
-      "optionsMs": [
-        "berat hati untuk pergi",
-        "angin sejuk bertiup lembut",
-        "terlalu banyak yang indah",
-        "orang sangat ramai"
-      ],
-      "optionsEn": [
-        "reluctant to leave",
-        "a cool breeze blows gently",
-        "too much beauty to take in",
-        "huge crowds"
+        "The gallery opens at nine.",
+        "A breeze blew and I felt so comfortable inside."
       ]
     },
     {
@@ -591,37 +467,6 @@
         "A small town is exactly like a big city.",
         "Small towns have unique stories waiting to be found.",
         "There is no mall, so it’s no fun."
-      ]
-    },
-    {
-      "q": "你去小镇旅行时，哪一种做法最能帮你写好游记？",
-      "options": [
-        "只顾着玩手机游戏",
-        "一直在车上睡觉",
-        "回家后随便编一个故事",
-        "和居民聊天，记下有趣的事"
-      ],
-      "marks": 1,
-      "py": "nǐ qù xiǎo zhèn lǚ xíng shí nǎ yì zhǒng zuò fǎ zuì néng bāng nǐ xiě hǎo yóu jì",
-      "optionsPy": [
-        "zhǐ gù zhe wán shǒu jī yóu xì",
-        "yì zhí zài chē shàng shuì jiào",
-        "huí jiā hòu suí biàn biān yí gè gù shi",
-        "hé jū mín liáo tiān jì xià yǒu qù de shì"
-      ],
-      "ms": "Semasa melawat pekan kecil, cara manakah paling membantu kamu menulis catatan perjalanan?",
-      "en": "On a trip to a small town, what helps you most to write a good travelogue?",
-      "optionsMs": [
-        "asyik bermain telefon",
-        "tidur sepanjang masa di dalam kereta",
-        "mereka cerita selepas pulang",
-        "berbual dengan penduduk dan mencatat hal menarik"
-      ],
-      "optionsEn": [
-        "just play phone games",
-        "sleep in the car all the time",
-        "make up a story afterwards",
-        "chat with residents and note interesting things"
       ]
     }
   ]

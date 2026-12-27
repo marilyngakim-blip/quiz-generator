@@ -34,21 +34,11 @@
       "marks": 1
     },
     {
-      "q": "Why does a reporter use direct speech in an article?",
-      "options": [
-        "to give the article a title",
-        "to hide the speaker’s name",
-        "to show a person’s exact words",
-        "to make the article very short"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Read the newspaper article. How long did the power cut last?",
       "options": [
-        "three hours",
-        "all night",
         "forty minutes",
+        "all night",
+        "three hours",
         "one hour"
       ],
       "marks": 1,
@@ -68,21 +58,10 @@
     {
       "q": "Why was Mr Kumar unhappy?",
       "options": [
-        "He hurt his hand.",
+        "He lost all his cakes.",
         "He couldn’t find the monkey.",
         "He missed the concert.",
-        "He lost all his cakes."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-1-it-s-an-emergency/S1_Q25.png"
-    },
-    {
-      "q": "What caused the power cut?",
-      "options": [
-        "a monkey on the power lines",
-        "a storm in the town",
-        "a fire in the school hall",
-        "a problem with an oven"
+        "He hurt his hand."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-1-it-s-an-emergency/S1_Q25.png"
@@ -92,18 +71,18 @@
       "options": [
         "I, II and III",
         "I, III and IV",
-        "I, II and IV",
-        "II, III and IV"
+        "II, III and IV",
+        "I, II and IV"
       ],
       "marks": 1
     },
     {
       "q": "Which is the best caption for a photo of the school hall that night?",
       "options": [
-        "A monkey plays the violin at the concert",
+        "Parents light up the concert with their phones",
         "Pupils go home before the concert starts",
         "Mr Kumar bakes forty cakes for the school",
-        "Parents light up the concert with their phones"
+        "A monkey plays the violin at the concert"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-1-it-s-an-emergency/S1_Q25.png"
@@ -115,17 +94,6 @@
         "It is too small.",
         "It is foggy.",
         "It is too slow."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-1-it-s-an-emergency/S1_Q33.png"
-    },
-    {
-      "q": "The climber needs a doctor as soon as possible. Which should go first at 4 a.m.?",
-      "options": [
-        "the helicopter",
-        "the motorbike",
-        "the walking team",
-        "the ambulance"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-1-it-s-an-emergency/S1_Q33.png"
@@ -145,8 +113,8 @@
       "q": "Which headline fits a story about a dog that woke a family during a fire?",
       "options": [
         "Family Buys a New Dog",
-        "Brave Dog Saves Family from Fire",
         "Dog Runs Away from Fire Engine",
+        "Brave Dog Saves Family from Fire",
         "How to Look After Your Dog"
       ],
       "marks": 1
@@ -155,29 +123,19 @@
       "q": "A person who writes news stories for a newspaper is a ___.",
       "options": [
         "reader",
-        "director",
         "reporter",
+        "director",
         "sailor"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which is the best headline?",
-      "options": [
-        "The End",
-        "It rained a lot and many shops got wet in our town yesterday.",
-        "Dear readers",
-        "Heavy Rain Floods Town Centre"
       ],
       "marks": 1
     },
     {
       "q": "Which sentence uses direct speech correctly?",
       "options": [
-        "‘I was scared,’ said Mia.",
+        "‘I was scared, said Mia.",
         "‘I was scared said Mia’.",
         "I was scared,’ said Mia.",
-        "‘I was scared, said Mia."
+        "‘I was scared,’ said Mia."
       ],
       "marks": 1
     },
@@ -185,9 +143,9 @@
       "q": "A newspaper article tells us about ___.",
       "options": [
         "a fairy tale",
-        "the words of a song",
+        "real events that happened",
         "a list of things to buy",
-        "real events that happened"
+        "the words of a song"
       ],
       "marks": 1
     },
@@ -195,19 +153,9 @@
       "q": "Which question words help a reporter to give all the facts?",
       "options": [
         "big, small, tall",
-        "who, what, where, when, why",
         "first, then, finally",
+        "who, what, where, when, why",
         "yes, no, maybe"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence is a quote from a witness?",
-      "options": [
-        "Firefighters arrived quickly.",
-        "Nobody was hurt.",
-        "‘I saw smoke coming from the roof,’ said Mr Tan.",
-        "The fire started at 9 pm."
       ],
       "marks": 1
     }

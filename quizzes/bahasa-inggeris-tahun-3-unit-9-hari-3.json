@@ -45,42 +45,31 @@
       "marks": 1
     },
     {
-      "q": "Dad caught a big fish but he put it back in the water. Why did he do that?",
-      "options": [
-        "He wanted the fish to live.",
-        "He didn’t have a boat.",
-        "He wanted to eat the fish.",
-        "He was afraid of the sea."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-9-on-holiday/S1_Q12.png"
-    },
-    {
       "q": "You find a bear cub alone in a cave. What should you do?",
       "options": [
-        "Give it some sweets and a drink.",
+        "Leave it there and tell an adult.",
         "Take it home and keep it as a pet.",
         "Shout at it and throw stones.",
-        "Leave it there and tell an adult."
+        "Give it some sweets and a drink."
       ],
       "marks": 1
     },
     {
       "q": "You are going to sleep in a forest tonight. What do you need?",
       "options": [
-        "a tent and a torch",
+        "a piano and a guitar",
         "a skateboard and a bat",
         "a sofa and a TV",
-        "a piano and a guitar"
+        "a tent and a torch"
       ],
       "marks": 1
     },
     {
       "q": "We sleep in a ___ when we go camping.",
       "options": [
-        "star",
-        "torch",
         "tent",
+        "torch",
+        "star",
         "island"
       ],
       "marks": 1
@@ -88,20 +77,10 @@
     {
       "q": "It is dark. You need a ___ to see.",
       "options": [
-        "torch",
-        "postcard",
         "fish",
-        "tent"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "On holiday, we write a ___ to our friends.",
-      "options": [
-        "tent",
-        "island",
         "postcard",
-        "torch"
+        "torch",
+        "tent"
       ],
       "marks": 1
     }

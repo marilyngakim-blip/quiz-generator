@@ -98,42 +98,11 @@
       ]
     },
     {
-      "q": "哪个词语的意思是“apalah kelebihan saya (merendah diri)”？",
-      "options": [
-        "岂有此理",
-        "何德何能",
-        "弃暗投明",
-        "三生有幸"
-      ],
-      "marks": 1,
-      "py": "nǎ ge cí yǔ de yì si shì",
-      "optionsPy": [
-        "qǐ yǒu cǐ lǐ",
-        "hé dé hé néng",
-        "qì àn tóu míng",
-        "sān shēng yǒu xìng"
-      ],
-      "ms": "Perkataan manakah bermaksud “apalah kelebihan saya (merendah diri)”?",
-      "en": "Which word means “how could I deserve this”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "“一____之力”，空格应该填哪个字？",
       "options": [
         "避",
-        "壁",
         "臂",
+        "壁",
         "背"
       ],
       "marks": 1,
@@ -164,8 +133,8 @@
       "options": [
         "六蓄兴旺",
         "六牲兴望",
-        "六畜兴忘",
-        "六畜兴旺"
+        "六畜兴旺",
+        "六畜兴忘"
       ],
       "marks": 1,
       "py": "de zhèng què xiě fǎ shì nǎ yí gè",
@@ -193,10 +162,10 @@
     {
       "q": "“wéi kàng”是哪个词语？",
       "options": [
-        "违抗",
+        "肥羊",
         "剧本",
         "孵蛋",
-        "肥羊"
+        "违抗"
       ],
       "marks": 1,
       "py": "shì nǎ ge cí yǔ",
@@ -222,42 +191,11 @@
       ]
     },
     {
-      "q": "“狼狈”在马来文里是什么意思？",
-      "options": [
-        "melawan perintah",
-        "teruk dan memalukan",
-        "mengeram telur",
-        "membayar cukai"
-      ],
-      "marks": 1,
-      "py": "láng bèi zài mǎ lái wén lǐ shì shén me yì si",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Apakah maksud “狼狈” dalam Bahasa Melayu?",
-      "en": "What does “狼狈” mean in Malay?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "“狼狈”的正确拼音是哪一个？",
       "options": [
-        "lāng bèi",
-        "liáng bèi",
         "láng bèi",
+        "liáng bèi",
+        "lāng bèi",
         "láng bài"
       ],
       "marks": 1,
@@ -287,30 +225,30 @@
       "q": "阿朗说：“能娶你为妻，是我三生有幸！”这句话表达了阿朗怎样的心情？",
       "options": [
         "感到很不耐烦",
-        "感到十分害怕",
         "感到非常荣幸",
+        "感到十分害怕",
         "感到非常失望"
       ],
       "marks": 1,
       "py": "ā lǎng shuō néng qǔ nǐ wèi qī shì wǒ sān shēng yǒu xìng zhè jù huà biǎo dá le ā lǎng zěn yàng de xīn qíng",
       "optionsPy": [
         "gǎn dào hěn bú nài fán",
-        "gǎn dào shí fēn hài pà",
         "gǎn dào fēi cháng róng xìng",
+        "gǎn dào shí fēn hài pà",
         "gǎn dào fēi cháng shī wàng"
       ],
       "ms": "A Lang berkata: \"Dapat memperisterikan kamu ialah tuah tiga keturunan bagiku!\" Ayat ini menunjukkan perasaan A Lang yang bagaimana?",
       "en": "A Lang said: \"To marry you is the greatest fortune of my three lifetimes!\" What feeling does this show?",
       "optionsMs": [
         "Berasa tidak sabar",
-        "Berasa sangat takut",
         "Berasa sangat bertuah dan berbesar hati",
+        "Berasa sangat takut",
         "Berasa sangat kecewa"
       ],
       "optionsEn": [
         "Feeling impatient",
-        "Feeling very afraid",
         "Feeling very honoured and lucky",
+        "Feeling very afraid",
         "Feeling very disappointed"
       ]
     },
@@ -318,62 +256,31 @@
       "q": "选词填空：两支球队实力相当，比赛打得____。",
       "options": [
         "何德何能",
-        "难分难解",
         "六畜兴旺",
+        "难分难解",
         "弃暗投明"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng liǎng zhī qiú duì shí lì xiāng dāng bǐ sài dǎ de",
       "optionsPy": [
         "hé dé hé néng",
-        "nán fēn nán jiě",
         "liù chù xīng wàng",
+        "nán fēn nán jiě",
         "qì àn tóu míng"
       ],
       "ms": "Isi tempat kosong: Kedua-dua pasukan sama hebat, perlawanan berlangsung dengan ____.",
       "en": "Fill in the blank: The two teams were equally strong; the match was ____.",
       "optionsMs": [
         "apalah kelebihan saya (merendah diri)",
-        "sengit, sukar dileraikan",
         "haiwan ternakan membiak",
+        "sengit, sukar dileraikan",
         "meninggalkan kejahatan, memilih kebaikan"
       ],
       "optionsEn": [
         "how could I deserve this",
-        "locked in a fierce struggle",
         "livestock thrive",
-        "leave evil for good"
-      ]
-    },
-    {
-      "q": "选词填空：你搬不动这张桌子吗？让我助你____。",
-      "options": [
-        "岂有此理",
-        "血盆大口",
-        "难分难解",
-        "一臂之力"
-      ],
-      "marks": 1,
-      "py": "xuǎn cí tián kòng nǐ bān bu dòng zhè zhāng zhuō zi ma ràng wǒ zhù nǐ",
-      "optionsPy": [
-        "qǐ yǒu cǐ lǐ",
-        "xuè pén dà kǒu",
-        "nán fēn nán jiě",
-        "yí bì zhī lì"
-      ],
-      "ms": "Isi tempat kosong: Kamu tidak larat mengangkat meja ini? Biar saya beri ____.",
-      "en": "Fill in the blank: Can’t move the table? Let me give you ____.",
-      "optionsMs": [
-        "melampau! mana boleh!",
-        "mulut besar yang menakutkan",
-        "sengit, sukar dileraikan",
-        "sedikit bantuan"
-      ],
-      "optionsEn": [
-        "how outrageous!",
-        "a huge, frightening mouth",
         "locked in a fierce struggle",
-        "a helping hand"
+        "leave evil for good"
       ]
     },
     {
@@ -410,30 +317,30 @@
     {
       "q": "“违抗”的反义词是什么？",
       "options": [
-        "服从",
         "孵蛋",
+        "服从",
         "寻找",
         "保护"
       ],
       "marks": 1,
       "py": "wéi kàng de fǎn yì cí shì shén me",
       "optionsPy": [
-        "fú cóng",
         "fū dàn",
+        "fú cóng",
         "xún zhǎo",
         "bǎo hù"
       ],
       "ms": "Apakah lawan kata bagi “违抗”?",
       "en": "What is the opposite of “违抗”?",
       "optionsMs": [
-        "mematuhi",
         "mengeram telur",
+        "mematuhi",
         "mencari",
         "melindungi"
       ],
       "optionsEn": [
-        "obey",
         "hatch eggs",
+        "obey",
         "look for",
         "protect"
       ]
@@ -442,62 +349,31 @@
       "q": "阿钟劝县官和家丁“弃暗投明”，这个词语的意思是什么？",
       "options": [
         "放弃家乡，投靠亲人",
-        "离开坏势力，投向正道",
+        "离开光明，走进黑暗",
         "晚上躲藏，白天出来",
-        "离开光明，走进黑暗"
+        "离开坏势力，投向正道"
       ],
       "marks": 1,
       "py": "ā zhōng quàn xiàn guān hé jiā dīng qì àn tóu míng zhè ge cí yǔ de yì si shì shén me",
       "optionsPy": [
         "fàng qì jiā xiāng tóu kào qīn rén",
-        "lí kāi huài shì lì tóu xiàng zhèng dào",
+        "lí kāi guāng míng zǒu jìn hēi àn",
         "wǎn shàng duǒ cáng bái tiān chū lái",
-        "lí kāi guāng míng zǒu jìn hēi àn"
+        "lí kāi huài shì lì tóu xiàng zhèng dào"
       ],
       "ms": "A Zhong menasihati majistret dan orang suruhannya supaya \"弃暗投明\". Apakah maksud ungkapan ini?",
       "en": "A Zhong urged the magistrate and his servants to \"弃暗投明\". What does this phrase mean?",
       "optionsMs": [
         "Meninggalkan kampung, menumpang saudara",
-        "Meninggalkan pihak jahat dan beralih ke jalan yang benar",
+        "Meninggalkan cahaya dan masuk ke kegelapan",
         "Bersembunyi waktu malam, keluar waktu siang",
-        "Meninggalkan cahaya dan masuk ke kegelapan"
+        "Meninggalkan pihak jahat dan beralih ke jalan yang benar"
       ],
       "optionsEn": [
         "To leave home and live with relatives",
-        "To leave the wrong side and turn to the right path",
+        "To leave the light and walk into darkness",
         "To hide at night and come out in the day",
-        "To leave the light and walk into darkness"
-      ]
-    },
-    {
-      "q": "《凤凰山传奇》中的“六畜兴旺”是什么意思？",
-      "options": [
-        "六座山都长满树木",
-        "六种粮食都收成好",
-        "六个人都身体健康",
-        "牲畜都养得很兴旺"
-      ],
-      "marks": 1,
-      "py": "fèng huáng shān chuán qí zhōng de liù chù xīng wàng shì shén me yì si",
-      "optionsPy": [
-        "liù zuò shān dōu zhǎng mǎn shù mù",
-        "liù zhǒng liáng shí dōu shōu chéng hǎo",
-        "liù gè rén dōu shēn tǐ jiàn kāng",
-        "shēng chù dōu yǎng de hěn xīng wàng"
-      ],
-      "ms": "Apakah maksud \"六畜兴旺\" dalam \"凤凰山传奇\"?",
-      "en": "What does \"六畜兴旺\" mean in \"The Legend of Phoenix Mountain\"?",
-      "optionsMs": [
-        "Enam buah gunung penuh pokok",
-        "Enam jenis bijirin hasilnya baik",
-        "Enam orang semuanya sihat",
-        "Semua binatang ternakan membiak dengan baik"
-      ],
-      "optionsEn": [
-        "Six mountains are all covered with trees",
-        "Six kinds of grain all have good harvests",
-        "Six people are all healthy",
-        "All the livestock are thriving"
+        "To leave the wrong side and turn to the right path"
       ]
     },
     {
@@ -565,63 +441,32 @@
     {
       "q": "有人插队，还骂排队的人。阿姨生气地说了一句话。哪一句最合适？",
       "options": [
-        "岂有此理",
         "六畜兴旺",
+        "岂有此理",
         "三生有幸",
         "何德何能"
       ],
       "marks": 1,
       "py": "yǒu rén chā duì hái mà pái duì de rén ā yí shēng qì de shuō le yí jù huà nǎ yí jù zuì hé shì",
       "optionsPy": [
-        "qǐ yǒu cǐ lǐ",
         "liù chù xīng wàng",
+        "qǐ yǒu cǐ lǐ",
         "sān shēng yǒu xìng",
         "hé dé hé néng"
       ],
       "ms": "Ada orang memotong barisan dan memarahi orang lain. Makcik berkata dengan marah. Ungkapan manakah sesuai?",
       "en": "Someone jumped the queue and scolded those in line. What would an angry auntie say?",
       "optionsMs": [
-        "melampau! mana boleh!",
         "haiwan ternakan membiak",
+        "melampau! mana boleh!",
         "sangat bertuah",
         "apalah kelebihan saya (merendah diri)"
       ],
       "optionsEn": [
-        "how outrageous!",
         "livestock thrive",
+        "how outrageous!",
         "extremely fortunate",
         "how could I deserve this"
-      ]
-    },
-    {
-      "q": "哪一句正确使用了“三生有幸”？",
-      "options": [
-        "我跌倒受伤了，真是三生有幸。",
-        "弟弟今年三生有幸，读一年级。",
-        "三生有幸的雨下了一整天。",
-        "能拜您为师，我真是三生有幸。"
-      ],
-      "marks": 1,
-      "py": "nǎ yí jù zhèng què shǐ yòng le sān shēng yǒu xìng",
-      "optionsPy": [
-        "wǒ diē dǎo shòu shāng le zhēn shì sān shēng yǒu xìng",
-        "dì di jīn nián sān shēng yǒu xìng dú yì nián jí",
-        "sān shēng yǒu xìng de yǔ xià le yì zhěng tiān",
-        "néng bài nín wèi shī wǒ zhēn shì sān shēng yǒu xìng"
-      ],
-      "ms": "Ayat manakah menggunakan “三生有幸” dengan betul?",
-      "en": "Which sentence uses “三生有幸” correctly?",
-      "optionsMs": [
-        "Saya jatuh dan cedera, sungguh bertuah.",
-        "Adik bertuah tahun ini, belajar Tahun 1.",
-        "Hujan yang bertuah turun sepanjang hari.",
-        "Dapat berguru dengan tuan, saya sungguh bertuah."
-      ],
-      "optionsEn": [
-        "I fell and got hurt; what great fortune.",
-        "My brother is greatly fortunate this year, in Year 1.",
-        "The fortunate rain fell all day.",
-        "To have you as my teacher is my great fortune."
       ]
     }
   ]

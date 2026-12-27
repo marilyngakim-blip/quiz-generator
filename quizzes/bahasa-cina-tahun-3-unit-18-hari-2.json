@@ -129,74 +129,43 @@
       ]
     },
     {
-      "q": "“飞禽走兽”指的是什么？",
-      "options": [
-        "鱼儿和虾子",
-        "太阳和月亮",
-        "花朵和小草",
-        "鸟类和野兽"
-      ],
-      "marks": 1,
-      "py": "fēi qín zǒu shòu zhǐ de shì shén me",
-      "optionsPy": [
-        "yú ér hé xiā zi",
-        "tài yáng hé yuè liàng",
-        "huā duǒ hé xiǎo cǎo",
-        "niǎo lèi hé yě shòu"
-      ],
-      "ms": "Apakah yang dimaksudkan dengan “飞禽走兽”?",
-      "en": "What does “飞禽走兽” refer to?",
-      "optionsMs": [
-        "Ikan dan udang",
-        "Matahari dan bulan",
-        "Bunga dan rumput",
-        "Burung dan binatang liar"
-      ],
-      "optionsEn": [
-        "Fish and shrimp",
-        "The sun and the moon",
-        "Flowers and grass",
-        "Birds and wild animals"
-      ]
-    },
-    {
       "q": "🌞 看图。《自然界的时钟》里，日正当空时才盛开的“？”是什么花？",
       "options": [
         "牵牛花",
-        "午时花",
+        "蒲公英",
         "夜来香",
-        "蒲公英"
+        "午时花"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-18/Q6.png",
       "py": "kàn tú zì rán jiè de shí zhōng lǐ rì zhèng dāng kōng shí cái shèng kāi de shì shén me huā",
       "optionsPy": [
         "qiān niú huā",
-        "wǔ shí huā",
+        "pú gōng yīng",
         "yè lái xiāng",
-        "pú gōng yīng"
+        "wǔ shí huā"
       ],
       "ms": "🌞 Lihat gambar. Dalam 《自然界的时钟》, bunga “？” yang hanya mekar apabila matahari tegak di atas kepala ialah bunga apa?",
       "en": "🌞 Look at the picture. In 《自然界的时钟》, which flower “？” only blooms when the sun is right overhead?",
       "optionsMs": [
         "Bunga morning glory (牵牛花)",
-        "Bunga pukul dua belas (午时花)",
+        "Bunga dandelion (蒲公英)",
         "Bunga harum malam (夜来香)",
-        "Bunga dandelion (蒲公英)"
+        "Bunga pukul dua belas (午时花)"
       ],
       "optionsEn": [
         "Morning glory (牵牛花)",
-        "Noon flower (午时花)",
+        "Dandelion (蒲公英)",
         "Night-blooming jasmine (夜来香)",
-        "Dandelion (蒲公英)"
+        "Noon flower (午时花)"
       ]
     },
     {
       "q": "🦉 看图。《自然界的时钟》里，哪种动物白天睡觉，夜间捕捉田鼠？",
       "options": [
         "啄木鸟",
-        "野鸭",
         "猫头鹰",
+        "野鸭",
         "麻雀"
       ],
       "marks": 1,
@@ -204,22 +173,22 @@
       "py": "kàn tú zì rán jiè de shí zhōng lǐ nǎ zhǒng dòng wù bái tiān shuì jiào yè jiān bǔ zhuō tián shǔ",
       "optionsPy": [
         "zhuó mù niǎo",
-        "yě yā",
         "māo tóu yīng",
+        "yě yā",
         "má què"
       ],
       "ms": "🦉 Lihat gambar. Dalam 《自然界的时钟》, haiwan manakah tidur pada waktu siang dan menangkap tikus sawah pada waktu malam?",
       "en": "🦉 Look at the picture. In 《自然界的时钟》, which animal sleeps in the day and catches field mice at night?",
       "optionsMs": [
         "Burung belatuk",
-        "Itik liar",
         "Burung hantu",
+        "Itik liar",
         "Burung pipit"
       ],
       "optionsEn": [
         "Woodpecker",
-        "Wild duck",
         "Owl",
+        "Wild duck",
         "Sparrow"
       ]
     },
@@ -227,30 +196,30 @@
       "q": "《自然界的时钟》第二段主要写什么？",
       "options": [
         "动物在夜间活动",
-        "植物按时开花结果",
         "海水会涨会落",
+        "植物按时开花结果",
         "闹钟会叫人起床"
       ],
       "marks": 1,
       "py": "zì rán jiè de shí zhōng dì èr duàn zhǔ yào xiě shén me",
       "optionsPy": [
         "dòng wù zài yè jiān huó dòng",
-        "zhí wù àn shí kāi huā jié guǒ",
         "hǎi shuǐ huì zhǎng huì luò",
+        "zhí wù àn shí kāi huā jié guǒ",
         "nào zhōng huì jiào rén qǐ chuáng"
       ],
       "ms": "Apakah isi utama perenggan kedua 《自然界的时钟》?",
       "en": "What is the main idea of paragraph 2 of 《自然界的时钟》?",
       "optionsMs": [
         "Haiwan aktif pada waktu malam",
-        "Tumbuhan berbunga dan berbuah mengikut masa",
         "Air laut pasang dan surut",
+        "Tumbuhan berbunga dan berbuah mengikut masa",
         "Jam loceng mengejutkan orang"
       ],
       "optionsEn": [
         "Animals are active at night",
-        "Plants bloom and bear fruit on time",
         "Sea water rises and falls",
+        "Plants bloom and bear fruit on time",
         "Alarm clocks wake people up"
       ]
     },
@@ -258,62 +227,31 @@
       "q": "选词填空：____，躲在地洞里的田鼠开始活动。",
       "options": [
         "太阳东升",
-        "万丈阳光",
+        "日落西山",
         "日正当空",
-        "日落西山"
+        "万丈阳光"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng duǒ zài de dòng lǐ de tián shǔ kāi shǐ huó dòng",
       "optionsPy": [
         "tài yáng dōng shēng",
-        "wàn zhàng yáng guāng",
+        "rì luò xī shān",
         "rì zhèng dāng kōng",
-        "rì luò xī shān"
+        "wàn zhàng yáng guāng"
       ],
       "ms": "Pilih perkataan yang sesuai: ____, tikus sawah yang bersembunyi dalam lubang mula keluar aktif.",
       "en": "Fill in the blank: ____, the field mice hiding in their holes start to move about.",
       "optionsMs": [
         "Matahari terbit di timur",
-        "Cahaya matahari terik",
+        "Matahari terbenam di barat",
         "Matahari tegak di atas kepala",
-        "Matahari terbenam di barat"
+        "Cahaya matahari terik"
       ],
       "optionsEn": [
         "When the sun rises in the east",
-        "Bright sunshine",
+        "When the sun sets in the west",
         "When the sun is overhead",
-        "When the sun sets in the west"
-      ]
-    },
-    {
-      "q": "⏰ 为什么生物不必用闹钟，到时候自然就醒了？",
-      "options": [
-        "有人叫醒它们",
-        "体内有生物钟",
-        "它们不睡觉",
-        "太阳会大叫"
-      ],
-      "marks": 1,
-      "py": "wèi shén me shēng wù bú bì yòng nào zhōng dào shí hou zì rán jiù xǐng le",
-      "optionsPy": [
-        "yǒu rén jiào xǐng tā men",
-        "tǐ nèi yǒu shēng wù zhōng",
-        "tā men bú shuì jiào",
-        "tài yáng huì dà jiào"
-      ],
-      "ms": "⏰ Mengapakah makhluk hidup tidak perlu jam loceng tetapi tetap bangun pada waktunya?",
-      "en": "⏰ Why do living things wake up on time without an alarm clock?",
-      "optionsMs": [
-        "Ada orang kejutkan mereka",
-        "Ada jam biologi dalam badan",
-        "Mereka tidak tidur",
-        "Matahari menjerit"
-      ],
-      "optionsEn": [
-        "Someone wakes them up",
-        "They have a body clock inside",
-        "They never sleep",
-        "The sun shouts"
+        "Bright sunshine"
       ]
     }
   ]

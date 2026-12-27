@@ -45,16 +45,6 @@
       "image": "img/bahasa-inggeris-tahun-3-unit-10-the-world-around-us/S1_Q12.png"
     },
     {
-      "q": "A snake is ___ than a crocodile.",
-      "options": [
-        "thiner",
-        "thin",
-        "thinner",
-        "thinnest"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Look at the table. Put the animals in order from the shortest to the tallest.",
       "options": [
         "giraffe, elephant, zebra, cat",
@@ -68,9 +58,9 @@
     {
       "q": "How much taller is the giraffe than the elephant?",
       "options": [
-        "2 m",
-        "5 m",
         "3 m",
+        "5 m",
+        "2 m",
         "8 m"
       ],
       "marks": 1,
@@ -79,10 +69,10 @@
     {
       "q": "An elephant is ___ than a mouse.",
       "options": [
-        "big",
+        "bigger",
         "more big",
         "biger",
-        "bigger"
+        "big"
       ],
       "marks": 1
     },
@@ -90,19 +80,9 @@
       "q": "My pencil is good, but your pencil is ___.",
       "options": [
         "best",
-        "better",
+        "gooder",
         "more good",
-        "gooder"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A cheetah is ___ than a cow.",
-      "options": [
-        "faster",
-        "more fast",
-        "fast",
-        "fastest"
+        "better"
       ],
       "marks": 1
     }

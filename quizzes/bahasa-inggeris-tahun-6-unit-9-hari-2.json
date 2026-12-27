@@ -34,21 +34,11 @@
       "marks": 1
     },
     {
-      "q": "‘I love fruit,’ said Adam. Choose the correct reported speech.",
-      "options": [
-        "Adam said he love fruit.",
-        "Adam said I loved fruit.",
-        "Adam said he loved fruit.",
-        "Adam said she loved fruit."
-      ],
-      "marks": 1
-    },
-    {
       "q": "‘I’m cooking soup,’ said Mum. → Mum said she ___ soup.",
       "options": [
-        "was cooking",
-        "were cooking",
         "am cooking",
+        "were cooking",
+        "was cooking",
         "is cook"
       ],
       "marks": 1
@@ -56,8 +46,8 @@
     {
       "q": "‘We are worried,’ said the doctors. → The doctors said they ___ worried.",
       "options": [
-        "was",
         "were",
+        "was",
         "be",
         "been"
       ],
@@ -67,28 +57,18 @@
       "q": "Zara said she was tired. What were Zara’s words?",
       "options": [
         "‘I tired am.’",
-        "‘I be tired.’",
         "‘I’m tired.’",
+        "‘I be tired.’",
         "‘You’re tired.’"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "___ knew the answer, so the teacher explained it again.",
-      "options": [
-        "Everyone",
-        "Anywhere",
-        "No one",
-        "Anyone"
       ],
       "marks": 1
     },
     {
       "q": "Have you told ___ else about the surprise party?",
       "options": [
-        "anyone",
-        "no one",
         "nowhere",
+        "no one",
+        "anyone",
         "nothing"
       ],
       "marks": 1
@@ -96,9 +76,9 @@
     {
       "q": "‘I am happy,’ said Lina. → Lina said she ___ happy.",
       "options": [
-        "was",
-        "is",
         "were",
+        "is",
+        "was",
         "be"
       ],
       "marks": 1
@@ -106,28 +86,18 @@
     {
       "q": "‘We play football every day,’ said the boys. → The boys said they ___ football every day.",
       "options": [
-        "plays",
+        "played",
         "playing",
         "play",
-        "played"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘I like durians,’ said Dad. → Dad said he ___ durians.",
-      "options": [
-        "liking",
-        "liked",
-        "like",
-        "likes"
+        "plays"
       ],
       "marks": 1
     },
     {
       "q": "‘They are late,’ said the teacher. → The teacher said they ___ late.",
       "options": [
-        "is",
         "were",
+        "is",
         "are",
         "was"
       ],
@@ -136,10 +106,10 @@
     {
       "q": "‘I’m reading a book,’ said Amir. → Amir said he ___ a book.",
       "options": [
-        "was reading",
+        "is reading",
         "were reading",
         "reads",
-        "is reading"
+        "was reading"
       ],
       "marks": 1
     },
@@ -147,27 +117,17 @@
       "q": "Mei said she was hungry. What were Mei’s exact words?",
       "options": [
         "‘You are hungry.’",
-        "‘She is hungry.’",
+        "‘I’m hungry.’",
         "‘They were hungry.’",
-        "‘I’m hungry.’"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Is there ___ in the box?",
-      "options": [
-        "nothing",
-        "no one",
-        "anything",
-        "nowhere"
+        "‘She is hungry.’"
       ],
       "marks": 1
     },
     {
       "q": "I knocked on the door, but ___ answered. The house was empty.",
       "options": [
-        "no one",
         "anything",
+        "no one",
         "someone",
         "anyone"
       ],
@@ -176,9 +136,9 @@
     {
       "q": "Let’s go ___ nice for our holiday.",
       "options": [
-        "nothing",
-        "nowhere",
         "somewhere",
+        "nowhere",
+        "nothing",
         "anywhere"
       ],
       "marks": 1
@@ -190,16 +150,6 @@
         "no one",
         "nothing",
         "anything"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "___ has taken my pen! I can’t find it.",
-      "options": [
-        "Nothing",
-        "Someone",
-        "Anyone",
-        "No one"
       ],
       "marks": 1
     }

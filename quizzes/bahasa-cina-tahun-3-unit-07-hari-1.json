@@ -130,63 +130,32 @@
       ]
     },
     {
-      "q": "🧒 较小的孩子自己折不成形，会怎么做？",
-      "options": [
-        "去看电视",
-        "求大人帮忙",
-        "哭着回家",
-        "放弃不折"
-      ],
-      "marks": 1,
-      "py": "jiào xiǎo de hái zi zì jǐ zhé bù chéng xíng huì zěn me zuò",
-      "optionsPy": [
-        "qù kàn diàn shì",
-        "qiú dà rén bāng máng",
-        "kū zhe huí jiā",
-        "fàng qì bù zhé"
-      ],
-      "ms": "Kanak-kanak yang lebih kecil tidak dapat melipat sendiri. Apakah yang mereka lakukan?",
-      "en": "The younger children can't fold the boats properly by themselves. What do they do?",
-      "optionsMs": [
-        "Pergi tonton TV",
-        "Minta bantuan orang dewasa",
-        "Menangis balik rumah",
-        "Berhenti melipat"
-      ],
-      "optionsEn": [
-        "Go watch TV",
-        "Ask adults for help",
-        "Go home crying",
-        "Give up folding"
-      ]
-    },
-    {
       "q": "⛵ 给小船加上遮篷，有什么好处？",
       "options": [
-        "人不会被雨淋湿",
         "船会开得更快",
+        "人不会被雨淋湿",
         "船会变得更美",
         "船不会沉下去"
       ],
       "marks": 1,
       "py": "gěi xiǎo chuán jiā shàng zhē péng yǒu shén me hǎo chù",
       "optionsPy": [
-        "rén bú huì bèi yǔ lín shī",
         "chuán huì kāi de gèng kuài",
+        "rén bú huì bèi yǔ lín shī",
         "chuán huì biàn de gèng měi",
         "chuán bú huì chén xià qù"
       ],
       "ms": "Apakah kebaikan menambah bumbung (遮篷) pada perahu kecil?",
       "en": "What is the benefit of adding a canopy to the little boat?",
       "optionsMs": [
-        "Orang tidak basah kena hujan",
         "Perahu bergerak lebih laju",
+        "Orang tidak basah kena hujan",
         "Perahu jadi lebih cantik",
         "Perahu tidak akan tenggelam"
       ],
       "optionsEn": [
-        "People won't get wet in the rain",
         "The boat goes faster",
+        "People won't get wet in the rain",
         "The boat looks prettier",
         "The boat won't sink"
       ]
@@ -194,32 +163,32 @@
     {
       "q": "🪵 小船在转弯的地方停住了，小孩儿用什么把船推下水？",
       "options": [
-        "扫把",
+        "小木棍",
         "铅笔",
         "雨伞",
-        "小木棍"
+        "扫把"
       ],
       "marks": 1,
       "py": "xiǎo chuán zài zhuǎn wān de dì fāng tíng zhù le xiǎo hái ér yòng shén me bǎ chuán tuī xià shuǐ",
       "optionsPy": [
-        "sào bǎ",
+        "xiǎo mù gùn",
         "qiān bǐ",
         "yǔ sǎn",
-        "xiǎo mù gùn"
+        "sào bǎ"
       ],
       "ms": "Perahu kecil tersangkut di selekoh. Budak itu menggunakan apa untuk menolaknya semula ke dalam air?",
       "en": "The little boat got stuck at a bend. What did the child use to push it back into the water?",
       "optionsMs": [
-        "Penyapu",
+        "Kayu kecil",
         "Pensel",
         "Payung",
-        "Kayu kecil"
+        "Penyapu"
       ],
       "optionsEn": [
-        "A broom",
+        "A small stick",
         "A pencil",
         "An umbrella",
-        "A small stick"
+        "A broom"
       ]
     },
     {
@@ -227,30 +196,30 @@
       "options": [
         "船身便歪斜了",
         "小船在水里摇荡",
-        "没关系，继续折",
-        "雨越下越大了"
+        "雨越下越大了",
+        "没关系，继续折"
       ],
       "marks": 1,
       "py": "nǎ ge jù zi xiǎn shì le zuò zhě lè guān bù huī xīn",
       "optionsPy": [
         "chuán shēn biàn wāi xié le",
         "xiǎo chuán zài shuǐ lǐ yáo dàng",
-        "méi guān xì jì xù zhé",
-        "yǔ yuè xià yuè dà le"
+        "yǔ yuè xià yuè dà le",
+        "méi guān xì jì xù zhé"
       ],
       "ms": "Ayat manakah menunjukkan penulis optimis dan tidak berputus asa?",
       "en": "Which sentence shows the writer is optimistic and doesn't give up?",
       "optionsMs": [
         "Badan perahu pun senget",
         "Perahu kecil terumbang-ambing di air",
-        "Tidak apa-apa, lipat lagi",
-        "Hujan makin lebat"
+        "Hujan makin lebat",
+        "Tidak apa-apa, lipat lagi"
       ],
       "optionsEn": [
         "The boat starts to tilt",
         "The little boat rocks in the water",
-        "Never mind, keep folding",
-        "The rain gets heavier"
+        "The rain gets heavier",
+        "Never mind, keep folding"
       ]
     },
     {
@@ -282,37 +251,6 @@
         "A child squats by the stream",
         "Older kids fold boats for the younger ones",
         "Raindrops hit the ground"
-      ]
-    },
-    {
-      "q": "🌟 《纸船》告诉我们什么道理？",
-      "options": [
-        "玩具要花钱买",
-        "失败了也不灰心",
-        "纸船很容易坏",
-        "下雨天不能出门"
-      ],
-      "marks": 1,
-      "py": "zhǐ chuán gào su wǒ men shén me dào lǐ",
-      "optionsPy": [
-        "wán jù yào huā qián mǎi",
-        "shī bài le yě bù huī xīn",
-        "zhǐ chuán hěn róng yì huài",
-        "xià yǔ tiān bù néng chū mén"
-      ],
-      "ms": "Apakah pengajaran daripada 《纸船》?",
-      "en": "What lesson does \"Paper Boats\" teach us?",
-      "optionsMs": [
-        "Mainan mesti dibeli",
-        "Jangan putus asa walaupun gagal",
-        "Perahu kertas mudah rosak",
-        "Hari hujan tak boleh keluar"
-      ],
-      "optionsEn": [
-        "Toys must be bought",
-        "Don't lose heart when you fail",
-        "Paper boats break easily",
-        "You can't go out on rainy days"
       ]
     }
   ]

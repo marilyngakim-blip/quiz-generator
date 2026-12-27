@@ -47,22 +47,12 @@
       "image": "img/bahasa-inggeris-tahun-3-unit-1-welcome/S1_Q11.png"
     },
     {
-      "q": "Put these numbers in order from small to big: fifty, twenty, ninety, seventy",
-      "options": [
-        "twenty, seventy, fifty, ninety",
-        "twenty, fifty, seventy, ninety",
-        "ninety, seventy, fifty, twenty",
-        "fifty, twenty, ninety, seventy"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Anna has got a hundred shells. She gives ten shells to Greg. How many shells has she got now?",
       "options": [
         "ten",
-        "sixty",
+        "ninety",
         "eighty",
-        "ninety"
+        "sixty"
       ],
       "marks": 1
     },
@@ -79,30 +69,20 @@
     {
       "q": "Which number is ‘sixty’?",
       "options": [
-        "60",
+        "6",
         "70",
         "16",
-        "6"
+        "60"
       ],
       "marks": 1
     },
     {
       "q": "It’s half past three. The long hand is on ___.",
       "options": [
-        "12",
         "6",
+        "12",
         "9",
         "3"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "twenty + thirty = ___",
-      "options": [
-        "seventy",
-        "sixty",
-        "forty",
-        "fifty"
       ],
       "marks": 1
     }

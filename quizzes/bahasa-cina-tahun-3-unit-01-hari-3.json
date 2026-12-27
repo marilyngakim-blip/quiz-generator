@@ -129,65 +129,34 @@
       ]
     },
     {
-      "q": "“钥”字的部首是什么？",
-      "options": [
-        "月",
-        "钅",
-        "日",
-        "目"
-      ],
-      "marks": 1,
-      "py": "yào zì de bù shǒu shì shén me",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Apakah radikal bagi huruf “钥”?",
-      "en": "What is the radical of “钥”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "🧩 猜字谜：“十个兄长”是哪个字？",
       "options": [
         "兄",
-        "古",
+        "克",
         "只",
-        "克"
+        "古"
       ],
       "marks": 1,
       "py": "cāi zì mí shí gè xiōng zhǎng shì nǎ ge zì",
       "optionsPy": [
         "xiōng",
-        "gǔ",
+        "kè",
         "zhǐ",
-        "kè"
+        "gǔ"
       ],
       "ms": "🧩 Teka aksara: \"Sepuluh (十) abang (兄)\" ialah aksara yang mana?",
       "en": "🧩 Character riddle: \"Ten (十) elder brothers (兄)\" – which character is it?",
       "optionsMs": [
         "兄 (abang)",
-        "古 (purba)",
+        "克 (mengatasi)",
         "只 (hanya)",
-        "克 (mengatasi)"
+        "古 (purba)"
       ],
       "optionsEn": [
         "兄 (elder brother)",
-        "古 (ancient)",
+        "克 (to overcome)",
         "只 (only)",
-        "克 (to overcome)"
+        "古 (ancient)"
       ]
     },
     {
@@ -195,8 +164,8 @@
       "options": [
         "丽",
         "彩",
-        "艳",
-        "绝"
+        "绝",
+        "艳"
       ],
       "marks": 1,
       "py": "cāi zì mí fēng fù de yán sè shì nǎ ge zì",
@@ -224,9 +193,9 @@
     {
       "q": "🌙 猜字谜：“金色的月亮”是哪个字？",
       "options": [
-        "钥",
-        "明",
         "朗",
+        "明",
+        "钥",
         "铜"
       ],
       "marks": 1,
@@ -255,63 +224,32 @@
     {
       "q": "“土”字有几笔横？",
       "options": [
-        "三笔",
-        "四笔",
         "两笔",
+        "四笔",
+        "三笔",
         "一笔"
       ],
       "marks": 1,
       "py": "tǔ zì yǒu jǐ bǐ héng",
       "optionsPy": [
-        "sān bǐ",
-        "sì bǐ",
         "liǎng bǐ",
+        "sì bǐ",
+        "sān bǐ",
         "yì bǐ"
       ],
       "ms": "Huruf “土” ada berapa coretan 横 (mendatar)?",
       "en": "How many horizontal strokes does “土” have?",
       "optionsMs": [
-        "tiga",
-        "empat",
         "dua",
+        "empat",
+        "tiga",
         "satu"
       ],
       "optionsEn": [
-        "three",
-        "four",
         "two",
+        "four",
+        "three",
         "one"
-      ]
-    },
-    {
-      "q": "🎒 开学第一天，你看见新同学一个人走路上学，你会怎样做？",
-      "options": [
-        "假装没有看见",
-        "自己先跑开了",
-        "笑他没有朋友",
-        "和新同学一起走"
-      ],
-      "marks": 1,
-      "py": "kāi xué dì yī tiān nǐ kàn jiàn xīn tóng xué yí gè rén zǒu lù shàng xué nǐ huì zěn yàng zuò",
-      "optionsPy": [
-        "jiǎ zhuāng méi yǒu kàn jiàn",
-        "zì jǐ xiān pǎo kāi le",
-        "xiào tā méi yǒu péng yǒu",
-        "hé xīn tóng xué yì qǐ zǒu"
-      ],
-      "ms": "🎒 Pada hari pertama persekolahan, kamu nampak seorang murid baharu berjalan seorang diri ke sekolah. Apakah yang akan kamu lakukan?",
-      "en": "🎒 On the first day of school, you see a new classmate walking to school alone. What will you do?",
-      "optionsMs": [
-        "Buat-buat tidak nampak",
-        "Lari dahulu meninggalkannya",
-        "Ejek dia tiada kawan",
-        "Berjalan bersama murid baharu itu"
-      ],
-      "optionsEn": [
-        "Pretend not to see",
-        "Run off first, leaving them",
-        "Laugh that they have no friends",
-        "Walk together with the new classmate"
       ]
     }
   ]

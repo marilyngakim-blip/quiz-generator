@@ -129,65 +129,33 @@
       ]
     },
     {
-      "q": "🚢 看图，《被子的大地》里，“我”的船队在哪里乘风破浪？",
-      "options": [
-        "床单的海洋",
-        "浴缸的水里",
-        "雨后的水沟",
-        "学校的池塘"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-3-unit-05/Q3.png",
-      "py": "kàn tú bèi zi de dà dì lǐ wǒ de chuán duì zài nǎ lǐ chéng fēng pò làng",
-      "optionsPy": [
-        "chuáng dān de hǎi yáng",
-        "yù gāng de shuǐ lǐ",
-        "yǔ hòu de shuǐ gōu",
-        "xué xiào de chí táng"
-      ],
-      "ms": "Lihat gambar. Dalam 《被子的大地》, di manakah armada kapal \"saya\" belayar mengharungi ombak?",
-      "en": "Look at the picture. In \"The Land of Counterpane\", where does my fleet of ships sail through the waves?",
-      "optionsMs": [
-        "Di lautan cadar katil",
-        "Di dalam air tab mandi",
-        "Di longkang selepas hujan",
-        "Di kolam sekolah"
-      ],
-      "optionsEn": [
-        "On the sea of bedsheets",
-        "In the bathtub water",
-        "In the drain after rain",
-        "In the school pond"
-      ]
-    },
-    {
       "q": "🏔️ 《被子的大地》里，“我”用什么堆成高山？",
       "options": [
-        "石头",
-        "泥土",
         "枕头",
+        "泥土",
+        "石头",
         "书本"
       ],
       "marks": 1,
       "py": "bèi zi de dà dì lǐ wǒ yòng shén me duī chéng gāo shān",
       "optionsPy": [
-        "shí tou",
-        "ní tǔ",
         "zhěn tou",
+        "ní tǔ",
+        "shí tou",
         "shū běn"
       ],
       "ms": "🏔️ Dalam 《被子的大地》, “saya” membuat gunung daripada apa?",
       "en": "🏔️ In 《被子的大地》, what is the mountain made of?",
       "optionsMs": [
-        "batu",
-        "tanah",
         "bantal",
+        "tanah",
+        "batu",
         "buku"
       ],
       "optionsEn": [
-        "stones",
-        "soil",
         "pillows",
+        "soil",
+        "stones",
         "books"
       ]
     },
@@ -195,60 +163,60 @@
       "q": "⛵ “我让我的船队在海洋上乘风破浪。”“乘风破浪”是什么意思？",
       "options": [
         "停在岸边不动",
-        "不怕风浪向前开",
         "沉到海底去了",
+        "不怕风浪向前开",
         "被大风吹翻了"
       ],
       "marks": 1,
       "py": "wǒ ràng wǒ de chuán duì zài hǎi yáng shàng chéng fēng pò làng chéng fēng pò làng shì shén me yì si",
       "optionsPy": [
         "tíng zài àn biān bú dòng",
-        "bú pà fēng làng xiàng qián kāi",
         "chén dào hǎi dǐ qù le",
+        "bú pà fēng làng xiàng qián kāi",
         "bèi dà fēng chuī fān le"
       ],
       "ms": "\"Saya biarkan armada saya 乘风破浪 di lautan.\" Apakah maksud \"乘风破浪\"?",
       "en": "\"I let my fleet 乘风破浪 on the ocean.\" What does \"乘风破浪\" mean?",
       "optionsMs": [
         "Berhenti di tepi pantai",
-        "Belayar ke depan tanpa takut angin dan ombak",
         "Tenggelam ke dasar laut",
+        "Belayar ke depan tanpa takut angin dan ombak",
         "Terbalik ditiup angin kencang"
       ],
       "optionsEn": [
         "Stopping at the shore",
-        "Sailing forward bravely through wind and waves",
         "Sinking to the seabed",
+        "Sailing forward bravely through wind and waves",
         "Overturned by strong wind"
       ]
     },
     {
       "q": "🏙️ 《被子的大地》里，“我”在床上筑起一___高楼大厦。",
       "options": [
-        "座",
         "只",
+        "座",
         "张",
         "件"
       ],
       "marks": 1,
       "py": "bèi zi de dà dì lǐ wǒ zài chuáng shàng zhù qǐ yī gāo lóu dà shà",
       "optionsPy": [
-        "zuò",
         "zhǐ",
+        "zuò",
         "zhāng",
         "jiàn"
       ],
       "ms": "Dalam 《被子的大地》, \"saya\" membina sebuah ___ bangunan tinggi di atas katil. Penjodoh bilangan manakah yang betul?",
       "en": "In \"The Land of Counterpane\", \"I\" build a ___ tall building on the bed. Which measure word is correct?",
       "optionsMs": [
-        "座 (untuk bangunan/gunung)",
         "只 (untuk haiwan)",
+        "座 (untuk bangunan/gunung)",
         "张 (untuk kertas/meja)",
         "件 (untuk barang/baju)"
       ],
       "optionsEn": [
-        "座 (for buildings/mountains)",
         "只 (for animals)",
+        "座 (for buildings/mountains)",
         "张 (for paper/tables)",
         "件 (for items/clothes)"
       ]
@@ -282,37 +250,6 @@
         "Do nothing at all",
         "Throw tantrums all day",
         "Keep nagging to go out"
-      ]
-    },
-    {
-      "q": "🌈 《被子的大地》告诉我们什么道理？",
-      "options": [
-        "生病时要一直哭闹",
-        "玩具比吃药重要",
-        "生病就可以不上学",
-        "生病也要保持乐观"
-      ],
-      "marks": 1,
-      "py": "bèi zi de dà dì gào su wǒ men shén me dào lǐ",
-      "optionsPy": [
-        "shēng bìng shí yào yì zhí kū nào",
-        "wán jù bǐ chī yào zhòng yào",
-        "shēng bìng jiù kě yǐ bú shàng xué",
-        "shēng bìng yě yào bǎo chí lè guān"
-      ],
-      "ms": "Apakah pengajaran daripada 《被子的大地》?",
-      "en": "What lesson does \"The Land of Counterpane\" teach us?",
-      "optionsMs": [
-        "Bila sakit, menangis saja",
-        "Mainan lebih penting daripada ubat",
-        "Bila sakit boleh ponteng sekolah",
-        "Walaupun sakit, tetap bersikap positif"
-      ],
-      "optionsEn": [
-        "Keep crying when sick",
-        "Toys are more important than medicine",
-        "Being sick means skipping school",
-        "Stay cheerful even when sick"
       ]
     }
   ]

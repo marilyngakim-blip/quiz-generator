@@ -34,22 +34,12 @@
       "marks": 1
     },
     {
-      "q": "A boat that carries people from one place to another is a ___.",
-      "options": [
-        "skateboard",
-        "taxi",
-        "ferry",
-        "helicopter"
-      ],
-      "marks": 1
-    },
-    {
       "q": "There were so many people on the bus that nobody could move. The bus was ___.",
       "options": [
         "fearless",
         "empty",
-        "colourful",
-        "crowded"
+        "crowded",
+        "colourful"
       ],
       "marks": 1
     },
@@ -58,8 +48,8 @@
       "options": [
         "pedal",
         "travel card",
-        "helmet",
-        "ticket"
+        "ticket",
+        "helmet"
       ],
       "marks": 1
     },
@@ -68,18 +58,8 @@
       "options": [
         "seats",
         "tickets",
-        "helmets",
-        "pedals"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The opposite of ‘forwards’ is ‘___’.",
-      "options": [
-        "backwards",
-        "quickly",
-        "upwards",
-        "outside"
+        "pedals",
+        "helmets"
       ],
       "marks": 1
     },
@@ -87,17 +67,17 @@
       "q": "With a ___ ticket, you can go to a place and come back again.",
       "options": [
         "single",
-        "return",
+        "discount",
         "virtual",
-        "discount"
+        "return"
       ],
       "marks": 1
     },
     {
       "q": "Which of these can make the air in a city cleaner? I. cycling to school II. using public transport III. driving one person in each car IV. planting more trees",
       "options": [
-        "I, III and IV",
         "I, II and IV",
+        "I, III and IV",
         "I, II and III",
         "II, III and IV"
       ],
@@ -110,16 +90,6 @@
         "the strong one, because it protects you better",
         "the cheap one, because helmets are toys",
         "neither, because cycling is never dangerous"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Kim lives 500 metres from school. Which is the best way for him to travel there every day?",
-      "options": [
-        "on foot",
-        "by ferry",
-        "by plane",
-        "by taxi"
       ],
       "marks": 1
     },
@@ -137,9 +107,9 @@
       "q": "We catch a plane at the ___.",
       "options": [
         "garage",
-        "harbour",
+        "airport",
         "station",
-        "airport"
+        "harbour"
       ],
       "marks": 1
     },
@@ -154,21 +124,11 @@
       "marks": 1
     },
     {
-      "q": "Which way of travelling is the cleanest for the air?",
-      "options": [
-        "riding a motorbike",
-        "taking a taxi",
-        "cycling",
-        "driving a car"
-      ],
-      "marks": 1
-    },
-    {
       "q": "With a ___ ticket, you can only go one way.",
       "options": [
         "free",
-        "double",
         "single",
+        "double",
         "return"
       ],
       "marks": 1
@@ -176,30 +136,20 @@
     {
       "q": "The roads are full of cars at 7 am. There is a lot of ___.",
       "options": [
-        "traffic",
+        "harvest",
         "wildlife",
         "rhythm",
-        "harvest"
+        "traffic"
       ],
       "marks": 1
     },
     {
       "q": "Why should you wear a helmet when you cycle?",
       "options": [
-        "to keep your hair dry",
+        "to protect your head",
         "to go faster",
         "to look taller",
-        "to protect your head"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which word is the opposite of ‘crowded’?",
-      "options": [
-        "noisy",
-        "empty",
-        "full",
-        "busy"
+        "to keep your hair dry"
       ],
       "marks": 1
     }

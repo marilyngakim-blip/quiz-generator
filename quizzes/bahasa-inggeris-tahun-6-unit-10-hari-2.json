@@ -34,21 +34,11 @@
       "marks": 1
     },
     {
-      "q": "We aren’t late, ___?",
-      "options": [
-        "can we",
-        "do we",
-        "are we",
-        "is we"
-      ],
-      "marks": 1
-    },
-    {
       "q": "You ___ stop at a red light. It’s the law.",
       "options": [
-        "must",
-        "could",
         "may",
+        "could",
+        "must",
         "might"
       ],
       "marks": 1
@@ -56,9 +46,9 @@
     {
       "q": "You look tired. You ___ go to bed early tonight.",
       "options": [
-        "mustn’t",
-        "can’t",
         "should",
+        "can’t",
+        "mustn’t",
         "shouldn’t"
       ],
       "marks": 1
@@ -67,27 +57,17 @@
       "q": "He can’t prove it, ___?",
       "options": [
         "does he",
-        "can he",
         "can’t he",
+        "can he",
         "is he"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Your job is to solve crimes, ___?",
-      "options": [
-        "isn’t you",
-        "doesn’t it",
-        "isn’t it",
-        "aren’t you"
       ],
       "marks": 1
     },
     {
       "q": "You don’t know where it is, ___?",
       "options": [
-        "do you",
         "don’t you",
+        "do you",
         "is it",
         "are you"
       ],
@@ -106,30 +86,19 @@
     {
       "q": "Which sentence shows that something is POSSIBLE?",
       "options": [
-        "You mustn’t run inside.",
+        "It might be cold in the museum.",
         "You must be quiet in the museum.",
         "You have to pay at the door.",
-        "It might be cold in the museum."
+        "You mustn’t run inside."
       ],
       "marks": 1
     },
     {
-      "q": "Look at the notice. What mustn’t the pupils do?",
-      "options": [
-        "touch the objects",
-        "eat in the cafeteria",
-        "take photos in the garden",
-        "bring a jacket"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-10-it-s-a-mystery/S1_Q28.png"
-    },
-    {
       "q": "Why should the pupils bring a jacket?",
       "options": [
-        "It might be cold.",
-        "They have to look smart.",
         "It is a museum rule.",
+        "They have to look smart.",
+        "It might be cold.",
         "It might be sunny."
       ],
       "marks": 1,
@@ -149,29 +118,19 @@
     {
       "q": "It’s a beautiful day, ___?",
       "options": [
-        "is it",
+        "isn’t it",
         "aren’t it",
         "doesn’t it",
-        "isn’t it"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "You like chocolate, ___?",
-      "options": [
-        "didn’t you",
-        "don’t you",
-        "aren’t you",
-        "do you"
+        "is it"
       ],
       "marks": 1
     },
     {
       "q": "He isn’t at home, ___?",
       "options": [
-        "was he",
-        "isn’t he",
         "is he",
+        "isn’t he",
+        "was he",
         "does he"
       ],
       "marks": 1
@@ -179,10 +138,10 @@
     {
       "q": "You ___ touch the paintings. It isn’t allowed.",
       "options": [
-        "mustn’t",
+        "should",
         "might",
         "don’t have to",
-        "should"
+        "mustn’t"
       ],
       "marks": 1
     },
@@ -190,19 +149,9 @@
       "q": "Tomorrow is a holiday, so we ___ go to school.",
       "options": [
         "must",
-        "don’t have to",
-        "should",
-        "mustn’t"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "It’s raining. You ___ take an umbrella.",
-      "options": [
-        "don’t have to",
         "mustn’t",
-        "can’t",
-        "should"
+        "should",
+        "don’t have to"
       ],
       "marks": 1
     }

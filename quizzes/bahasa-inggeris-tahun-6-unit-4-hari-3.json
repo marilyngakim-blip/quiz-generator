@@ -34,22 +34,12 @@
       "marks": 1
     },
     {
-      "q": "I’ve ___ had lunch, so I’m not hungry.",
-      "options": [
-        "since",
-        "already",
-        "yet",
-        "ago"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Sophia hasn’t been to the gym ___.",
       "options": [
         "since",
-        "already",
+        "yet",
         "for",
-        "yet"
+        "already"
       ],
       "marks": 1
     },
@@ -58,38 +48,27 @@
       "options": [
         "do a noise",
         "make the shopping",
-        "make a decision",
-        "do a decision"
+        "do a decision",
+        "make a decision"
       ],
       "marks": 1
     },
     {
       "q": "Which phrases use ‘make’ correctly? I. make a poster II. make the washing III. make a noise IV. make a model",
       "options": [
-        "I, III and IV",
-        "II, III and IV",
         "I, II and III",
+        "II, III and IV",
+        "I, III and IV",
         "I, II and IV"
       ],
       "marks": 1
     },
     {
-      "q": "Study the robot’s list. What has Robbie already done?",
-      "options": [
-        "done the washing and made dinner",
-        "made the beds and made dinner",
-        "cleaned the carpet and done the washing",
-        "watered the plants and cleaned the carpet"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-4-cool-jobs/S1_Q31.png"
-    },
-    {
       "q": "Which sentence is correct at 2 p.m.?",
       "options": [
-        "He has already watered the plants.",
-        "He hasn’t cleaned the carpet yet.",
         "He hasn’t made the beds yet.",
+        "He hasn’t cleaned the carpet yet.",
+        "He has already watered the plants.",
         "He has already made dinner."
       ],
       "marks": 1,
@@ -98,9 +77,9 @@
     {
       "q": "How many jobs does Robbie still have to do?",
       "options": [
-        "three",
-        "one",
         "two",
+        "one",
+        "three",
         "four"
       ],
       "marks": 1,
@@ -110,20 +89,9 @@
       "q": "Use the secret code. What job is RKNQV?",
       "options": [
         "BAKER",
-        "PILOT",
         "NURSE",
+        "PILOT",
         "COACH"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-4-cool-jobs/S1_Q34.png"
-    },
-    {
-      "q": "How do you write SAFE in the secret code?",
-      "options": [
-        "VDIH",
-        "UCHG",
-        "TBGF",
-        "QYDC"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-4-cool-jobs/S1_Q34.png"
@@ -152,29 +120,19 @@
       "q": "Please don’t ___ a noise. The baby is sleeping.",
       "options": [
         "doing",
-        "do",
+        "make",
         "does",
-        "make"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Has the bus arrived ___?",
-      "options": [
-        "already",
-        "for",
-        "yet",
-        "since"
+        "do"
       ],
       "marks": 1
     },
     {
       "q": "I don’t need to go to the shop. I’ve ___ bought the milk.",
       "options": [
-        "ever",
+        "already",
         "yet",
         "since",
-        "already"
+        "ever"
       ],
       "marks": 1
     },
@@ -191,20 +149,10 @@
     {
       "q": "Which phrase is correct?",
       "options": [
-        "do the washing",
+        "make the washing",
         "do a cake",
         "make your homework",
-        "make the washing"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Have you done your homework?’ ‘No, I haven’t done it ___.’",
-      "options": [
-        "already",
-        "since",
-        "yet",
-        "ever"
+        "do the washing"
       ],
       "marks": 1
     }

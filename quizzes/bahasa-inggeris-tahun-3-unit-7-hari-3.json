@@ -47,21 +47,10 @@
       "image": "img/bahasa-inggeris-tahun-3-unit-7-out-and-about/S1_Q13.png"
     },
     {
-      "q": "Look at the clock. What’s the time?",
-      "options": [
-        "It’s a quarter to two.",
-        "It’s a quarter to three.",
-        "It’s half past three.",
-        "It’s a quarter past two."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-7-out-and-about/S1_Q15.png"
-    },
-    {
       "q": "The film starts at a quarter past four. It’s four o’clock now. How many minutes must we wait?",
       "options": [
-        "15",
         "10",
+        "15",
         "30",
         "45"
       ],
@@ -80,10 +69,10 @@
     {
       "q": "It’s 6.15. It’s a quarter ___ six.",
       "options": [
-        "to",
+        "past",
         "half",
         "o’clock",
-        "past"
+        "to"
       ],
       "marks": 1
     },
@@ -91,19 +80,9 @@
       "q": "It’s 8.45. It’s a quarter to ___.",
       "options": [
         "ten",
-        "nine",
+        "seven",
         "eight",
-        "seven"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What do you do before you cross the street?",
-      "options": [
-        "Look left and right.",
-        "Run quickly.",
-        "Close your eyes.",
-        "Play with a ball."
+        "nine"
       ],
       "marks": 1
     }

@@ -129,43 +129,12 @@
       ]
     },
     {
-      "q": "🍃 古诗《村居》的作者是谁？",
-      "options": [
-        "贾岛",
-        "苏轼",
-        "李绅",
-        "高鼎"
-      ],
-      "marks": 1,
-      "py": "gǔ shī cūn jū de zuò zhě shì shuí",
-      "optionsPy": [
-        "jiǎ dǎo",
-        "sū shì",
-        "lǐ shēn",
-        "gāo dǐng"
-      ],
-      "ms": "🍃 Siapakah penulis puisi 《村居》?",
-      "en": "🍃 Who wrote the poem 《村居》?",
-      "optionsMs": [
-        "Jia Dao",
-        "Su Shi",
-        "Li Shen",
-        "Gao Ding"
-      ],
-      "optionsEn": [
-        "Jia Dao",
-        "Su Shi",
-        "Li Shen",
-        "Gao Ding"
-      ]
-    },
-    {
       "q": "“忙趁东风放纸____”，空格应该填哪个字？",
       "options": [
-        "鸢",
+        "鸟",
         "鸡",
         "鸭",
-        "鸟"
+        "鸢"
       ],
       "marks": 1,
       "py": "máng chèn dōng fēng fàng zhǐ kòng gé yīng gāi tián nǎ ge zì",
@@ -193,30 +162,30 @@
     {
       "q": "🌳 “高大的树木，好像____在看守着稻田。”哪个最合适？",
       "options": [
-        "石头",
         "士兵",
+        "石头",
         "白云",
         "小鸟"
       ],
       "marks": 1,
       "py": "gāo dà de shù mù hǎo xiàng zài kān shǒu zhe dào tián nǎ ge zuì hé shì",
       "optionsPy": [
-        "shí tou",
         "shì bīng",
+        "shí tou",
         "bái yún",
         "xiǎo niǎo"
       ],
       "ms": "🌳 “Pokok yang tinggi seperti ____ yang mengawal sawah.” Manakah paling sesuai?",
       "en": "🌳 “The tall trees are like ____ guarding the fields.” Which fits best?",
       "optionsMs": [
-        "batu",
         "askar",
+        "batu",
         "awan putih",
         "burung"
       ],
       "optionsEn": [
-        "stones",
         "soldiers",
+        "stones",
         "white clouds",
         "birds"
       ]
@@ -224,30 +193,30 @@
     {
       "q": "👂 “隆隆的雷声”是用什么感觉到的？",
       "options": [
-        "耳朵",
         "鼻子",
+        "耳朵",
         "舌头",
         "眼睛"
       ],
       "marks": 1,
       "py": "lóng lóng de léi shēng shì yòng shén me gǎn jué dào de",
       "optionsPy": [
-        "ěr duo",
         "bí zi",
+        "ěr duo",
         "shé tou",
         "yǎn jing"
       ],
       "ms": "👂 “隆隆的雷声” (bunyi guruh) dirasai dengan apa?",
       "en": "👂 Which sense do we use for “隆隆的雷声” (rumbling thunder)?",
       "optionsMs": [
-        "telinga",
         "hidung",
+        "telinga",
         "lidah",
         "mata"
       ],
       "optionsEn": [
-        "ears",
         "nose",
+        "ears",
         "tongue",
         "eyes"
       ]
@@ -255,63 +224,32 @@
     {
       "q": "❤️ 哪一句写出了对景物的感受？",
       "options": [
-        "稻田里有绿色的禾苗。",
+        "我真喜欢这片美丽的稻田！",
         "稻田里有三个农民。",
         "稻田在学校的旁边。",
-        "我真喜欢这片美丽的稻田！"
+        "稻田里有绿色的禾苗。"
       ],
       "marks": 1,
       "py": "nǎ yí jù xiě chū le duì jǐng wù de gǎn shòu",
       "optionsPy": [
-        "dào tián lǐ yǒu lǜ sè de hé miáo",
+        "wǒ zhēn xǐ huan zhè piàn měi lì de dào tián",
         "dào tián lǐ yǒu sān gè nóng mín",
         "dào tián zài xué xiào de páng biān",
-        "wǒ zhēn xǐ huan zhè piàn měi lì de dào tián"
+        "dào tián lǐ yǒu lǜ sè de hé miáo"
       ],
       "ms": "❤️ Ayat manakah menyatakan perasaan terhadap pemandangan?",
       "en": "❤️ Which sentence shows a feeling about the scenery?",
       "optionsMs": [
-        "Di sawah ada anak padi yang hijau.",
+        "Saya sungguh suka sawah yang indah ini!",
         "Di sawah ada tiga orang petani.",
         "Sawah itu di sebelah sekolah.",
-        "Saya sungguh suka sawah yang indah ini!"
+        "Di sawah ada anak padi yang hijau."
       ],
       "optionsEn": [
-        "There are green seedlings.",
+        "I really love these beautiful fields!",
         "There are three farmers.",
         "The fields are beside the school.",
-        "I really love these beautiful fields!"
-      ]
-    },
-    {
-      "q": "🌈 莎莉想写海边的彩虹，哪一句写得最生动？",
-      "options": [
-        "天上出现一道彩虹",
-        "我在海边看见彩虹",
-        "海边的天空有彩虹",
-        "彩虹像一座七彩的桥"
-      ],
-      "marks": 1,
-      "py": "shā lì xiǎng xiě hǎi biān de cǎi hóng nǎ yí jù xiě de zuì shēng dòng",
-      "optionsPy": [
-        "tiān shàng chū xiàn yí dào cǎi hóng",
-        "wǒ zài hǎi biān kàn jiàn cǎi hóng",
-        "hǎi biān de tiān kōng yǒu cǎi hóng",
-        "cǎi hóng xiàng yí zuò qī cǎi de qiáo"
-      ],
-      "ms": "🌈 Sally mahu menulis tentang pelangi di tepi pantai. Ayat manakah paling menarik?",
-      "en": "🌈 Sally wants to write about a rainbow by the sea. Which sentence is the most vivid?",
-      "optionsMs": [
-        "Pelangi muncul di langit",
-        "Saya nampak pelangi di tepi pantai",
-        "Ada pelangi di langit tepi pantai",
-        "Pelangi seperti jambatan tujuh warna"
-      ],
-      "optionsEn": [
-        "A rainbow appeared in the sky",
-        "I saw a rainbow by the sea",
-        "There is a rainbow in the sky by the sea",
-        "The rainbow is like a seven-coloured bridge"
+        "There are green seedlings."
       ]
     }
   ]

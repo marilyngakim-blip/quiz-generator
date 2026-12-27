@@ -129,64 +129,33 @@
       ]
     },
     {
-      "q": "“饥饿”可以扩展成哪个四字词语？",
-      "options": [
-        "千变万化",
-        "飞禽走兽",
-        "忍饥挨饿",
-        "地动山摇"
-      ],
-      "marks": 1,
-      "py": "jī è kě yǐ kuò zhǎn chéng nǎ ge sì zì cí yǔ",
-      "optionsPy": [
-        "qiān biàn wàn huà",
-        "fēi qín zǒu shòu",
-        "rěn jī ái è",
-        "dì dòng shān yáo"
-      ],
-      "ms": "Perkataan “饥饿” (lapar) boleh dikembangkan menjadi frasa empat aksara yang mana?",
-      "en": "The word “饥饿” (hungry) can be expanded into which four-character phrase?",
-      "optionsMs": [
-        "Berubah-ubah",
-        "Burung dan binatang",
-        "Menahan lapar",
-        "Bumi bergegar"
-      ],
-      "optionsEn": [
-        "Ever-changing",
-        "Birds and beasts",
-        "Endure hunger",
-        "The earth shakes"
-      ]
-    },
-    {
       "q": "🌳 “百年雨树枝繁叶茂。”“枝繁叶茂”的意思是什么？",
       "options": [
-        "树枝多叶子茂盛",
-        "叶子都掉光了",
         "树长得很矮",
+        "叶子都掉光了",
+        "树枝多叶子茂盛",
         "树枝都断了"
       ],
       "marks": 1,
       "py": "bǎi nián yǔ shù zhī fán yè mào zhī fán yè mào de yì si shì shén me",
       "optionsPy": [
-        "shù zhī duō yè zi mào shèng",
-        "yè zi dōu diào guāng le",
         "shù zhǎng de hěn ǎi",
+        "yè zi dōu diào guāng le",
+        "shù zhī duō yè zi mào shèng",
         "shù zhī dōu duàn le"
       ],
       "ms": "🌳 “Pokok hujan berusia seratus tahun itu 枝繁叶茂.” Apakah maksud “枝繁叶茂”?",
       "en": "🌳 “The hundred-year-old rain trees are 枝繁叶茂.” What does “枝繁叶茂” mean?",
       "optionsMs": [
-        "Dahan banyak dan daun rimbun",
-        "Semua daun sudah gugur",
         "Pokok itu sangat rendah",
+        "Semua daun sudah gugur",
+        "Dahan banyak dan daun rimbun",
         "Semua dahan sudah patah"
       ],
       "optionsEn": [
-        "Many branches and thick leaves",
-        "All the leaves have fallen",
         "The tree is very short",
+        "All the leaves have fallen",
+        "Many branches and thick leaves",
         "All the branches are broken"
       ]
     },
@@ -224,30 +193,30 @@
     {
       "q": "选择正确的关联词：太平____没有红砖绿瓦，____有迷人的湖光山色。",
       "options": [
-        "因为……所以",
         "虽然……但是",
+        "因为……所以",
         "一边……一边",
         "如果……就"
       ],
       "marks": 1,
       "py": "xuǎn zé zhèng què de guān lián cí tài píng méi yǒu hóng zhuān lǜ wǎ yǒu mí rén de hú guāng shān sè",
       "optionsPy": [
-        "yīn wèi suǒ yǐ",
         "suī rán dàn shì",
+        "yīn wèi suǒ yǐ",
         "yì biān yì biān",
         "rú guǒ jiù"
       ],
       "ms": "Pilih kata hubung yang betul: Taiping ____ tiada bangunan bata merah berjubin hijau, ____ ada pemandangan tasik dan bukit yang menawan.",
       "en": "Choose the correct connectors: Taiping ____ has no red-brick, green-tiled buildings, ____ it has charming lake and hill scenery.",
       "optionsMs": [
-        "Kerana…maka",
         "Walaupun…tetapi",
+        "Kerana…maka",
         "Sambil…sambil",
         "Jika…maka"
       ],
       "optionsEn": [
-        "Because…so",
         "Although…(but)",
+        "Because…so",
         "While…while",
         "If…then"
       ]
@@ -256,62 +225,31 @@
       "q": "“我鼻子一酸，热泪滴落。”这表示“我”当时怎样？",
       "options": [
         "闻到酸味",
-        "鼻子很痛",
+        "很感动想哭",
         "感冒了",
-        "很感动想哭"
+        "鼻子很痛"
       ],
       "marks": 1,
       "py": "wǒ bí zi yì suān rè lèi dī luò zhè biǎo shì wǒ dāng shí zěn yàng",
       "optionsPy": [
         "wén dào suān wèi",
-        "bí zi hěn tòng",
+        "hěn gǎn dòng xiǎng kū",
         "gǎn mào le",
-        "hěn gǎn dòng xiǎng kū"
+        "bí zi hěn tòng"
       ],
       "ms": "“Hidung saya terasa pedih, air mata pun menitis.” Apakah yang berlaku kepada “saya”?",
       "en": "“My nose stung and warm tears fell.” How was “I” feeling?",
       "optionsMs": [
         "Terbau sesuatu yang masam",
-        "Hidung sakit",
+        "Sangat terharu sehingga mahu menangis",
         "Selesema",
-        "Sangat terharu sehingga mahu menangis"
+        "Hidung sakit"
       ],
       "optionsEn": [
         "I smelled something sour",
-        "My nose hurt",
+        "So touched I wanted to cry",
         "I had a cold",
-        "So touched I wanted to cry"
-      ]
-    },
-    {
-      "q": "🐑 一大群羊儿一起在草地上奔跑。可以用哪个词语形容？",
-      "options": [
-        "成群结队",
-        "枝繁叶茂",
-        "一清二楚",
-        "湖光山色"
-      ],
-      "marks": 1,
-      "py": "yí dà qún yáng ér yì qǐ zài cǎo dì shàng bēn pǎo kě yǐ yòng nǎ ge cí yǔ xíng róng",
-      "optionsPy": [
-        "chéng qún jié duì",
-        "zhī fán yè mào",
-        "yì qīng èr chǔ",
-        "hú guāng shān sè"
-      ],
-      "ms": "🐑 Sekumpulan besar kambing berlari bersama-sama di padang rumput. Perkataan manakah yang sesuai?",
-      "en": "🐑 A big group of sheep run together on the grass. Which phrase describes this?",
-      "optionsMs": [
-        "Berkumpulan dan beramai-ramai",
-        "Pokok rimbun dan subur",
-        "Sangat jelas",
-        "Pemandangan tasik dan bukit"
-      ],
-      "optionsEn": [
-        "In groups and crowds",
-        "Lush branches and leaves",
-        "Perfectly clear",
-        "Lake and hill scenery"
+        "My nose hurt"
       ]
     }
   ]

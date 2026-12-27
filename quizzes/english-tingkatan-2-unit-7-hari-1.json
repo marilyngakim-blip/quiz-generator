@@ -34,21 +34,11 @@
       "marks": 1
     },
     {
-      "q": "The plane will ___ at 9 a.m. and land at 11 a.m.",
-      "options": [
-        "take off",
-        "fall",
-        "push",
-        "cross"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Look left and right before you ___ the road.",
       "options": [
-        "fly",
-        "land",
         "cross",
+        "land",
+        "fly",
         "sail"
       ],
       "marks": 1
@@ -57,8 +47,8 @@
       "q": "Which word means ‘not modern’?",
       "options": [
         "curious",
-        "old-fashioned",
         "fashionable",
+        "old-fashioned",
         "up-to-date"
       ],
       "marks": 1
@@ -67,19 +57,9 @@
       "q": "A small, useful electronic machine such as a smartwatch is a ___.",
       "options": [
         "carriage",
-        "scenery",
         "gadget",
+        "scenery",
         "version"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The plane ___ safely at the airport after a six-hour flight.",
-      "options": [
-        "landed",
-        "pushed",
-        "sailed",
-        "climbed"
       ],
       "marks": 1
     },
@@ -88,8 +68,8 @@
       "options": [
         "by car",
         "by motorbike",
-        "by bus",
-        "by bicycle"
+        "by bicycle",
+        "by bus"
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q25.png"
@@ -97,9 +77,9 @@
     {
       "q": "What happened yesterday?",
       "options": [
-        "They arrived at the Tip of Borneo.",
-        "They cooked noodles for a family.",
         "They stopped because of the rain.",
+        "They cooked noodles for a family.",
+        "They arrived at the Tip of Borneo.",
         "Jason’s bicycle broke down twice."
       ],
       "marks": 1,
@@ -111,16 +91,6 @@
         "garage",
         "station",
         "harbour",
-        "airport"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Ships and ferries stop at a ___.",
-      "options": [
-        "runway",
-        "harbour",
-        "stadium",
         "airport"
       ],
       "marks": 1
@@ -138,10 +108,10 @@
     {
       "q": "The opposite of ‘take off’ is ‘___’.",
       "options": [
-        "land",
+        "depart",
         "cross",
         "fly",
-        "depart"
+        "land"
       ],
       "marks": 1
     },
@@ -152,16 +122,6 @@
         "voyage",
         "timetable",
         "map"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which word is the opposite of ‘old-fashioned’?",
-      "options": [
-        "second-hand",
-        "ancient",
-        "traditional",
-        "modern"
       ],
       "marks": 1
     },
@@ -178,8 +138,8 @@
     {
       "q": "We put our suitcases in the ___ of the car before a long trip.",
       "options": [
-        "bonnet",
         "boot",
+        "bonnet",
         "seat belt",
         "wheel"
       ],
@@ -189,19 +149,9 @@
       "q": "You should always wear a ___ in a car.",
       "options": [
         "helmet",
-        "life jacket",
+        "seat belt",
         "caravan",
-        "seat belt"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Jason and his uncle are cycling around the country. It is a long ___.",
-      "options": [
-        "journey",
-        "lesson",
-        "errand",
-        "match"
+        "life jacket"
       ],
       "marks": 1
     }

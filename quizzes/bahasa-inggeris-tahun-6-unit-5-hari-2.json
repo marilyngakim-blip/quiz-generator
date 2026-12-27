@@ -34,16 +34,6 @@
       "marks": 1
     },
     {
-      "q": "Take a coat. This jacket isn’t warm ___.",
-      "options": [
-        "enough",
-        "too",
-        "more",
-        "very"
-      ],
-      "marks": 1
-    },
-    {
       "q": "‘Careful’ means ‘full of care’. What does ‘careless’ mean?",
       "options": [
         "without care",
@@ -56,9 +46,9 @@
     {
       "q": "A person who isn’t afraid of anything is ___.",
       "options": [
-        "homeless",
-        "fearful",
         "fearless",
+        "fearful",
+        "homeless",
         "tasteless"
       ],
       "marks": 1
@@ -74,21 +64,11 @@
       "marks": 1
     },
     {
-      "q": "This soup has no salt and no spices. It’s ___.",
-      "options": [
-        "colourful",
-        "fearless",
-        "powerful",
-        "tasteless"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Rina is 140 cm tall. Siti is 140 cm tall too. Which sentence is correct?",
       "options": [
-        "Rina is just as tall as Siti.",
-        "Rina isn’t as tall as Siti.",
         "Siti is the tallest of all.",
+        "Rina isn’t as tall as Siti.",
+        "Rina is just as tall as Siti.",
         "Rina is much taller than Siti."
       ],
       "marks": 1
@@ -96,39 +76,29 @@
     {
       "q": "The bus costs RM2. The taxi costs RM15. Which sentence is correct?",
       "options": [
-        "The bus isn’t as expensive as the taxi.",
+        "The taxi is just as cheap as the bus.",
         "The bus is just as expensive as the taxi.",
         "The taxi isn’t as expensive as the bus.",
-        "The taxi is just as cheap as the bus."
+        "The bus isn’t as expensive as the taxi."
       ],
       "marks": 1
     },
     {
       "q": "Which sentence is correct?",
       "options": [
-        "I’m enough not fit to cycle uphill.",
         "I’m not fit enough to cycle uphill.",
+        "I’m enough not fit to cycle uphill.",
         "I’m not fit to enough cycle uphill.",
         "I’m not enough fit to cycle uphill."
       ],
       "marks": 1
     },
     {
-      "q": "‘The street is too noisy.’ Which sentence has the same meaning?",
-      "options": [
-        "The street isn’t noisy enough.",
-        "The street is just as quiet.",
-        "The street is too quiet.",
-        "The street isn’t quiet enough."
-      ],
-      "marks": 1
-    },
-    {
       "q": "Your car has enough fuel for 50 km. The finish line is 100 km away and there is a fuel station after 40 km. What should you do?",
       "options": [
-        "Drive to the finish without stopping.",
-        "Go back to the start after 50 km.",
         "Stop at the fuel station for more fuel.",
+        "Go back to the start after 50 km.",
+        "Drive to the finish without stopping.",
         "Wait at the start for a new car."
       ],
       "marks": 1
@@ -147,28 +117,18 @@
       "q": "I can’t drink this tea. It’s ___ hot.",
       "options": [
         "enough",
-        "too",
+        "very enough",
         "as",
-        "very enough"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Is your brother old ___ to drive a car?",
-      "options": [
-        "as",
-        "so",
-        "too",
-        "enough"
+        "too"
       ],
       "marks": 1
     },
     {
       "q": "Be ___ when you cross the road.",
       "options": [
-        "careful",
-        "careless",
         "tasteless",
+        "careless",
+        "careful",
         "fearless"
       ],
       "marks": 1
@@ -177,9 +137,9 @@
       "q": "The boy threw his rubbish on the floor. He was ___.",
       "options": [
         "helpful",
-        "colourful",
+        "careless",
         "careful",
-        "careless"
+        "colourful"
       ],
       "marks": 1
     },
@@ -187,19 +147,9 @@
       "q": "‘This map is very useful.’ What does ‘useful’ mean?",
       "options": [
         "It has no colour.",
-        "It is very old.",
         "It helps us a lot.",
+        "It is very old.",
         "It is broken."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence is correct?",
-      "options": [
-        "The water isn’t enough warm for swimming.",
-        "The water isn’t warm enough for swimming.",
-        "The water isn’t as warm than the pool.",
-        "The water is too much warm enough."
       ],
       "marks": 1
     }

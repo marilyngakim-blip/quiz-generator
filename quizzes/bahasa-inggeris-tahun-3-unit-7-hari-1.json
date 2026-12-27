@@ -44,21 +44,11 @@
       "marks": 1
     },
     {
-      "q": "One child, many ___.",
-      "options": [
-        "childrens",
-        "childs",
-        "children",
-        "childes"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Uncle Sam has got 3 cows and 1 horse. How many legs have these animals got altogether?",
       "options": [
-        "16",
-        "12",
         "8",
+        "12",
+        "16",
         "14"
       ],
       "marks": 1
@@ -66,10 +56,10 @@
     {
       "q": "One horse, three ___.",
       "options": [
-        "horsies",
+        "horses",
         "horse",
         "horsen",
-        "horses"
+        "horsies"
       ],
       "marks": 1
     },
@@ -86,20 +76,10 @@
     {
       "q": "How many legs has a chicken got?",
       "options": [
-        "two",
+        "eight",
         "four",
         "six",
-        "eight"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Two goats have got ___ legs altogether.",
-      "options": [
-        "6",
-        "4",
-        "8",
-        "2"
+        "two"
       ],
       "marks": 1
     }

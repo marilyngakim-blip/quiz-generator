@@ -129,95 +129,64 @@
       ]
     },
     {
-      "q": "🦟 《爸爸的大手》中，大热天爸爸的大手做什么？",
-      "options": [
-        "洗车扫地",
-        "搬运东西",
-        "煮饭洗碗",
-        "拍打蚊子"
-      ],
-      "marks": 1,
-      "py": "bà ba de dà shǒu zhōng dà rè tiān bà ba de dà shǒu zuò shén me",
-      "optionsPy": [
-        "xǐ chē sǎo dì",
-        "bān yùn dōng xī",
-        "zhǔ fàn xǐ wǎn",
-        "pāi dǎ wén zi"
-      ],
-      "ms": "🦟 Dalam 《爸爸的大手》, apakah yang dilakukan oleh tangan besar ayah pada hari yang panas?",
-      "en": "🦟 In 《爸爸的大手》, what do Dad's big hands do on hot days?",
-      "optionsMs": [
-        "Mencuci kereta dan menyapu",
-        "Mengangkat barang",
-        "Memasak dan mencuci pinggan",
-        "Menepuk nyamuk"
-      ],
-      "optionsEn": [
-        "Wash the car and sweep",
-        "Carry things",
-        "Cook and wash dishes",
-        "Swat mosquitoes"
-      ]
-    },
-    {
       "q": "🛏️ 虽然百衲被没有棉被那么暖和，但是作者觉得百衲被比棉被怎样？",
       "options": [
-        "更有趣",
+        "更便宜",
         "更暖和",
         "更柔软",
-        "更便宜"
+        "更有趣"
       ],
       "marks": 1,
       "py": "suī rán bǎi nà bèi méi yǒu mián bèi nà me nuǎn huo dàn shì zuò zhě jué de bǎi nà bèi bǐ mián bèi zěn yàng",
       "optionsPy": [
-        "gèng yǒu qù",
+        "gèng pián yi",
         "gèng nuǎn huo",
         "gèng róu ruǎn",
-        "gèng pián yi"
+        "gèng yǒu qù"
       ],
       "ms": "🛏️ Walaupun selimut tampal-tampal tidak sehangat selimut kapas, penulis rasa ia lebih apa berbanding selimut kapas?",
       "en": "🛏️ Although the patchwork quilt is not as warm as a cotton quilt, how does the writer feel it compares?",
       "optionsMs": [
-        "Lebih menarik",
+        "Lebih murah",
         "Lebih hangat",
         "Lebih lembut",
-        "Lebih murah"
+        "Lebih menarik"
       ],
       "optionsEn": [
-        "More interesting",
+        "Cheaper",
         "Warmer",
         "Softer",
-        "Cheaper"
+        "More interesting"
       ]
     },
     {
       "q": "《百衲被的故事》告诉我们要学习奶奶的什么美德？",
       "options": [
-        "爱买新衣",
-        "贪吃贪玩",
         "惜福惜物",
+        "贪吃贪玩",
+        "爱买新衣",
         "浪费东西"
       ],
       "marks": 1,
       "py": "bǎi nà bèi de gù shì gào su wǒ men yào xué xí nǎi nai de shén me měi dé",
       "optionsPy": [
-        "ài mǎi xīn yī",
-        "tān chī tān wán",
         "xī fú xī wù",
+        "tān chī tān wán",
+        "ài mǎi xīn yī",
         "làng fèi dōng xī"
       ],
       "ms": "《百衲被的故事》 mengajar kita mencontohi nilai murni nenek yang mana?",
       "en": "《百衲被的故事》 teaches us to learn which good value from Grandma?",
       "optionsMs": [
-        "Suka membeli baju baharu",
-        "Kuat makan dan suka bermain",
         "Bersyukur dan menghargai barang",
+        "Kuat makan dan suka bermain",
+        "Suka membeli baju baharu",
         "Membazir barang"
       ],
       "optionsEn": [
-        "Loving to buy new clothes",
-        "Greedy and playful",
         "Being grateful and treasuring things",
+        "Greedy and playful",
+        "Loving to buy new clothes",
         "Wasting things"
       ]
     },
@@ -256,62 +225,31 @@
       "q": "👕 你的旧衣服太小了，穿不下，怎样做最好？",
       "options": [
         "丢进垃圾桶里",
-        "送给需要的人",
         "藏起来不让人用",
+        "送给需要的人",
         "剪成碎片丢掉"
       ],
       "marks": 1,
       "py": "nǐ de jiù yī fú tài xiǎo le chuān bú xià zěn yàng zuò zuì hǎo",
       "optionsPy": [
         "diū jìn lā jī tǒng lǐ",
-        "sòng gěi xū yào de rén",
         "cáng qǐ lái bú ràng rén yòng",
+        "sòng gěi xū yào de rén",
         "jiǎn chéng suì piàn diū diào"
       ],
       "ms": "👕 Baju lama kamu sudah terlalu kecil dan tidak muat dipakai. Apakah cara yang paling baik?",
       "en": "👕 Your old clothes are too small to wear. What is the best thing to do?",
       "optionsMs": [
         "Buang ke dalam tong sampah",
-        "Berikan kepada orang yang memerlukan",
         "Sorokkan supaya orang tidak guna",
+        "Berikan kepada orang yang memerlukan",
         "Gunting jadi cebisan dan buang"
       ],
       "optionsEn": [
         "Throw them in the bin",
-        "Give them to people who need them",
         "Hide them so no one uses them",
+        "Give them to people who need them",
         "Cut them up and throw away"
-      ]
-    },
-    {
-      "q": "“在几代人的脑海中，永远有那么一条百衲被”说明什么？",
-      "options": [
-        "大家都怀念百衲被",
-        "大家都讨厌百衲被",
-        "每家都有很多棉被",
-        "百衲被已经坏掉了"
-      ],
-      "marks": 1,
-      "py": "zài jǐ dài rén de nǎo hǎi zhōng yǒng yuǎn yǒu nà me yì tiáo bǎi nà bèi shuō míng shén me",
-      "optionsPy": [
-        "dà jiā dōu huái niàn bǎi nà bèi",
-        "dà jiā dōu tǎo yàn bǎi nà bèi",
-        "měi jiā dōu yǒu hěn duō mián bèi",
-        "bǎi nà bèi yǐ jīng huài diào le"
-      ],
-      "ms": "Ayat \"Dalam ingatan beberapa generasi, sentiasa ada sehelai selimut tampal-tampal\" menunjukkan apa?",
-      "en": "What does \"In the minds of several generations there is always a patchwork quilt\" show?",
-      "optionsMs": [
-        "Semua orang merindui selimut tampal-tampal",
-        "Semua orang benci selimut tampal-tampal",
-        "Setiap rumah ada banyak selimut kapas",
-        "Selimut tampal-tampal sudah rosak"
-      ],
-      "optionsEn": [
-        "Everyone remembers the patchwork quilt fondly",
-        "Everyone hates patchwork quilts",
-        "Every home has many cotton quilts",
-        "The quilt is already broken"
       ]
     }
   ]

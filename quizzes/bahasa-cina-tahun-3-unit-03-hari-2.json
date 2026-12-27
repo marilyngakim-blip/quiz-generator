@@ -129,64 +129,33 @@
       ]
     },
     {
-      "q": "“本领”在马来文里是什么意思？",
-      "options": [
-        "daun kering",
-        "kebolehan",
-        "sarang burung",
-        "tali"
-      ],
-      "marks": 1,
-      "py": "běn lǐng zài mǎ lái wén lǐ shì shén me yì si",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Apakah maksud “本领” dalam Bahasa Melayu?",
-      "en": "What does “本领” mean in Malay?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "✏️ 莎莉看见美美的新铅笔盒很漂亮，心里很____。",
       "options": [
         "猛烈",
-        "坚实",
         "羡慕",
+        "坚实",
         "精心"
       ],
       "marks": 1,
       "py": "shā lì kàn jiàn měi měi de xīn qiān bǐ hé hěn piào liàng xīn lǐ hěn",
       "optionsPy": [
         "měng liè",
-        "jiān shí",
         "xiàn mù",
+        "jiān shí",
         "jīng xīn"
       ],
       "ms": "✏️ Shali melihat kotak pensel baharu Meimei sangat cantik, hatinya berasa ____.",
       "en": "✏️ Sally sees that Meimei's new pencil case is very pretty and feels ____.",
       "optionsMs": [
         "Terik/hebat",
-        "Kukuh",
         "Cemburu (ingin memiliki juga)",
+        "Kukuh",
         "Teliti"
       ],
       "optionsEn": [
         "Fierce",
-        "Sturdy",
         "Envious",
+        "Sturdy",
         "Careful"
       ]
     },
@@ -226,30 +195,30 @@
       "options": [
         "坚实",
         "猛烈",
-        "羡慕",
-        "精心"
+        "精心",
+        "羡慕"
       ],
       "marks": 1,
       "py": "mā ma zhǔn bèi le yí gè shēng rì dàn gāo gěi wǒ",
       "optionsPy": [
         "jiān shí",
         "měng liè",
-        "xiàn mù",
-        "jīng xīn"
+        "jīng xīn",
+        "xiàn mù"
       ],
       "ms": "🎂 Ibu ____ menyediakan sebiji kek hari jadi untuk saya.",
       "en": "🎂 Mum ____ prepared a birthday cake for me.",
       "optionsMs": [
         "Kukuh",
         "Terik/hebat",
-        "Cemburu",
-        "Dengan teliti dan penuh usaha"
+        "Dengan teliti dan penuh usaha",
+        "Cemburu"
       ],
       "optionsEn": [
         "Sturdily",
         "Fiercely",
-        "Enviously",
-        "Carefully (with great care)"
+        "Carefully (with great care)",
+        "Enviously"
       ]
     },
     {
@@ -257,8 +226,8 @@
       "options": [
         "我能带小鸟回家玩吗？",
         "小鸟的羽毛漂亮吗？",
-        "我该怎样帮助小鸟？",
-        "树上的叶子多不多？"
+        "树上的叶子多不多？",
+        "我该怎样帮助小鸟？"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-03/Q13.png",
@@ -266,53 +235,22 @@
       "optionsPy": [
         "wǒ néng dài xiǎo niǎo huí jiā wán ma",
         "xiǎo niǎo de yǔ máo piào liàng ma",
-        "wǒ gāi zěn yàng bāng zhù xiǎo niǎo",
-        "shù shàng de yè zi duō bù duō"
+        "shù shàng de yè zi duō bù duō",
+        "wǒ gāi zěn yàng bāng zhù xiǎo niǎo"
       ],
       "ms": "🐣 Lihat gambar. Ada seekor anak burung yang belum pandai terbang di bawah pokok. Kamu mahu bertanya kepada guru. Soalan manakah paling sesuai?",
       "en": "🐣 Look at the picture. A baby bird that can't fly yet is under a tree. You want to ask your teacher. Which question is the most suitable?",
       "optionsMs": [
         "Bolehkah saya bawa anak burung balik untuk bermain?",
         "Adakah bulu anak burung itu cantik?",
-        "Bagaimanakah saya boleh membantu anak burung itu?",
-        "Adakah banyak daun di atas pokok?"
+        "Adakah banyak daun di atas pokok?",
+        "Bagaimanakah saya boleh membantu anak burung itu?"
       ],
       "optionsEn": [
         "Can I take the bird home to play?",
         "Are the bird's feathers pretty?",
-        "How should I help the baby bird?",
-        "Are there many leaves on the tree?"
-      ]
-    },
-    {
-      "q": "🌳 你在公园看见树上的鸟巢里有小鸟，你会怎样做？",
-      "options": [
-        "把小鸟带回家",
-        "静静地看不打扰",
-        "大声叫醒小鸟",
-        "用石头扔鸟巢"
-      ],
-      "marks": 1,
-      "py": "nǐ zài gōng yuán kàn jiàn shù shàng de niǎo cháo lǐ yǒu xiǎo niǎo nǐ huì zěn yàng zuò",
-      "optionsPy": [
-        "bǎ xiǎo niǎo dài huí jiā",
-        "jìng jìng de kàn bù dǎ rǎo",
-        "dà shēng jiào xǐng xiǎo niǎo",
-        "yòng shí tou rēng niǎo cháo"
-      ],
-      "ms": "🌳 Kamu nampak anak burung dalam sarang di atas pokok di taman. Apakah yang akan kamu lakukan?",
-      "en": "🌳 You see baby birds in a nest in a tree at the park. What will you do?",
-      "optionsMs": [
-        "Membawa anak burung pulang",
-        "Melihat dengan senyap tanpa mengganggu",
-        "Mengejutkan anak burung dengan kuat",
-        "Membaling batu ke sarang"
-      ],
-      "optionsEn": [
-        "Take the baby birds home",
-        "Watch quietly without disturbing",
-        "Wake the birds up loudly",
-        "Throw stones at the nest"
+        "Are there many leaves on the tree?",
+        "How should I help the baby bird?"
       ]
     }
   ]

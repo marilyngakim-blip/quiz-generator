@@ -129,191 +129,128 @@
       ]
     },
     {
-      "q": "🌾 看图，《丰收歌》里的农民弯着腰在做什么？",
-      "options": [
-        "放牛",
-        "钓鱼",
-        "插秧",
-        "割草"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-3-unit-13/Q5.png",
-      "py": "kàn tú fēng shōu gē lǐ de nóng mín wān zhe yāo zài zuò shén me",
-      "optionsPy": [
-        "fàng niú",
-        "diào yú",
-        "chā yāng",
-        "gē cǎo"
-      ],
-      "ms": "🌾 Lihat gambar. Dalam 《丰收歌》, apakah yang dilakukan oleh petani sambil membongkok?",
-      "en": "🌾 Look at the picture. In 《丰收歌》, what are the farmers doing while bending down?",
-      "optionsMs": [
-        "Menggembala lembu",
-        "Memancing ikan",
-        "Menanam anak padi",
-        "Memotong rumput"
-      ],
-      "optionsEn": [
-        "Herding cows",
-        "Fishing",
-        "Planting rice seedlings",
-        "Cutting grass"
-      ]
-    },
-    {
       "q": "⭐ 看图，《丰收歌》说北斗七星排成什么形状？",
       "options": [
-        "勺子形",
-        "三角形",
         "爱心形",
+        "三角形",
+        "勺子形",
         "圆圈形"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-13/Q6.png",
       "py": "kàn tú fēng shōu gē shuō běi dǒu qī xīng pái chéng shén me xíng zhuàng",
       "optionsPy": [
-        "sháo zi xíng",
-        "sān jiǎo xíng",
         "ài xīn xíng",
+        "sān jiǎo xíng",
+        "sháo zi xíng",
         "yuán quān xíng"
       ],
       "ms": "⭐ Lihat gambar. Menurut 《丰收歌》, tujuh bintang Biduk (北斗七星) tersusun dalam bentuk apa?",
       "en": "⭐ Look at the picture. According to 《丰收歌》, what shape do the seven stars of the Big Dipper form?",
       "optionsMs": [
-        "Bentuk senduk",
-        "Bentuk segi tiga",
         "Bentuk hati",
+        "Bentuk segi tiga",
+        "Bentuk senduk",
         "Bentuk bulatan"
       ],
       "optionsEn": [
-        "A spoon shape",
-        "A triangle",
         "A heart",
+        "A triangle",
+        "A spoon shape",
         "A circle"
       ]
     },
     {
       "q": "🤝 《丰收歌》中的“万众同心”是什么意思？",
       "options": [
-        "大家各做各的事",
+        "大家团结一条心",
         "很多人一起睡觉",
         "一万个人在唱歌",
-        "大家团结一条心"
+        "大家各做各的事"
       ],
       "marks": 1,
       "py": "fēng shōu gē zhōng de wàn zhòng tóng xīn shì shén me yì si",
       "optionsPy": [
-        "dà jiā gè zuò gè de shì",
+        "dà jiā tuán jié yì tiáo xīn",
         "hěn duō rén yì qǐ shuì jiào",
         "yī wàn gè rén zài chàng gē",
-        "dà jiā tuán jié yì tiáo xīn"
+        "dà jiā gè zuò gè de shì"
       ],
       "ms": "🤝 Apakah maksud “万众同心” dalam 《丰收歌》?",
       "en": "🤝 What does “万众同心” mean in 《丰收歌》?",
       "optionsMs": [
-        "Setiap orang buat hal sendiri",
+        "Semua orang bersatu hati",
         "Ramai orang tidur bersama",
         "Sepuluh ribu orang sedang menyanyi",
-        "Semua orang bersatu hati"
+        "Setiap orang buat hal sendiri"
       ],
       "optionsEn": [
-        "Everyone does their own thing",
+        "Everyone is united as one",
         "Many people sleep together",
         "Ten thousand people are singing",
-        "Everyone is united as one"
+        "Everyone does their own thing"
       ]
     },
     {
       "q": "✨ 哪一样东西最适合用“亮晶晶”来形容？",
       "options": [
         "黑黑的泥土",
-        "天上的星星",
+        "旧旧的鞋子",
         "软软的面包",
-        "旧旧的鞋子"
+        "天上的星星"
       ],
       "marks": 1,
       "py": "nǎ yí yàng dōng xī zuì shì hé yòng liàng jīng jīng lái xíng róng",
       "optionsPy": [
         "hēi hēi de ní tǔ",
-        "tiān shàng de xīng xīng",
+        "jiù jiù de xié zi",
         "ruǎn ruǎn de miàn bāo",
-        "jiù jiù de xié zi"
+        "tiān shàng de xīng xīng"
       ],
       "ms": "✨ Benda manakah paling sesuai digambarkan sebagai “亮晶晶” (berkilau-kilauan)?",
       "en": "✨ Which thing is best described as “亮晶晶” (sparkling)?",
       "optionsMs": [
         "Tanah yang hitam",
-        "Bintang di langit",
+        "Kasut yang lama",
         "Roti yang lembut",
-        "Kasut yang lama"
+        "Bintang di langit"
       ],
       "optionsEn": [
         "Dark soil",
-        "Stars in the sky",
+        "Old shoes",
         "Soft bread",
-        "Old shoes"
+        "Stars in the sky"
       ]
     },
     {
       "q": "🌳 《丰收歌》说“茂密森林近农村”，“茂密”是什么意思？",
       "options": [
         "小草又短又细",
-        "树木又少又矮",
         "树木又多又密",
+        "树木又少又矮",
         "树叶又黄又干"
       ],
       "marks": 1,
       "py": "fēng shōu gē shuō mào mì sēn lín jìn nóng cūn mào mì shì shén me yì si",
       "optionsPy": [
         "xiǎo cǎo yòu duǎn yòu xì",
-        "shù mù yòu shǎo yòu ǎi",
         "shù mù yòu duō yòu mì",
+        "shù mù yòu shǎo yòu ǎi",
         "shù yè yòu huáng yòu gàn"
       ],
       "ms": "🌳 《丰收歌》menyebut “茂密森林近农村”. Apakah maksud “茂密”?",
       "en": "🌳 《丰收歌》 says “茂密森林近农村”. What does “茂密” mean?",
       "optionsMs": [
         "Rumput pendek dan halus",
-        "Pokok sedikit dan rendah",
         "Pokok banyak dan rapat",
+        "Pokok sedikit dan rendah",
         "Daun kuning dan kering"
       ],
       "optionsEn": [
         "Grass is short and thin",
-        "Trees are few and short",
         "Trees are many and thick",
+        "Trees are few and short",
         "Leaves are yellow and dry"
-      ]
-    },
-    {
-      "q": "🌾 《丰收歌》说“众人团结一条心，泥土也会变黄金”，这告诉我们什么？",
-      "options": [
-        "泥土真的是黄金",
-        "团结就能有好收获",
-        "种田不用很努力",
-        "一个人做事最好"
-      ],
-      "marks": 1,
-      "py": "fēng shōu gē shuō zhòng rén tuán jié yì tiáo xīn ní tǔ yě huì biàn huáng jīn zhè gào su wǒ men shén me",
-      "optionsPy": [
-        "ní tǔ zhēn de shì huáng jīn",
-        "tuán jié jiù néng yǒu hǎo shōu huò",
-        "zhòng tián bú yòng hěn nǔ lì",
-        "yí gè rén zuò shì zuì hǎo"
-      ],
-      "ms": "🌾 《丰收歌》berkata “apabila semua orang bersatu hati, tanah pun boleh menjadi emas”. Apakah pengajarannya?",
-      "en": "🌾 《丰收歌》 says “when everyone is united, even soil can turn into gold”. What does this teach us?",
-      "optionsMs": [
-        "Tanah memang emas",
-        "Bersatu padu membawa hasil yang baik",
-        "Bertani tidak perlu rajin",
-        "Lebih baik bekerja seorang diri"
-      ],
-      "optionsEn": [
-        "Soil really is gold",
-        "Unity brings a good harvest",
-        "Farming needs no hard work",
-        "It is best to work alone"
       ]
     }
   ]

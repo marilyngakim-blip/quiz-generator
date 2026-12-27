@@ -34,16 +34,6 @@
       "marks": 1
     },
     {
-      "q": "A person who is always active and never tired is ___.",
-      "options": [
-        "safe",
-        "energetic",
-        "lazy",
-        "polite"
-      ],
-      "marks": 1
-    },
-    {
       "q": "We buy and eat our lunch in the school ___.",
       "options": [
         "locker",
@@ -57,8 +47,8 @@
       "q": "You can hang your jacket in the ___.",
       "options": [
         "gym",
-        "canteen",
         "cloakroom",
+        "canteen",
         "battery"
       ],
       "marks": 1
@@ -66,29 +56,19 @@
     {
       "q": "We play basketball indoors in the school ___.",
       "options": [
-        "gym",
-        "cloakroom",
         "canteen",
+        "cloakroom",
+        "gym",
         "library"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A person who says ‘please’ and ‘thank you’ is ___.",
-      "options": [
-        "polite",
-        "energetic",
-        "challenging",
-        "rude"
       ],
       "marks": 1
     },
     {
       "q": "People and machines make things in a ___.",
       "options": [
-        "canteen",
-        "locker",
         "factory",
+        "locker",
+        "canteen",
         "cloakroom"
       ],
       "marks": 1
@@ -96,10 +76,10 @@
     {
       "q": "Vanilla, chocolate and durian are ice cream ___.",
       "options": [
-        "lockers",
+        "flavours",
         "spoons",
         "batteries",
-        "flavours"
+        "lockers"
       ],
       "marks": 1
     },
@@ -114,22 +94,12 @@
       "marks": 1
     },
     {
-      "q": "Mia loves animals, enjoys being outdoors and is very energetic. Which job suits her best?",
-      "options": [
-        "a computer programmer",
-        "an office worker",
-        "a librarian",
-        "a zookeeper"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Why must a paramedic make decisions quickly?",
       "options": [
         "Hospitals close at noon.",
-        "People may be in danger.",
+        "The work is not important.",
         "Ambulances are very noisy.",
-        "The work is not important."
+        "People may be in danger."
       ],
       "marks": 1
     },
@@ -138,28 +108,18 @@
       "options": [
         "pilot",
         "chef",
-        "gardener",
-        "nurse"
+        "nurse",
+        "gardener"
       ],
       "marks": 1
     },
     {
       "q": "A ___ looks after the animals at a zoo.",
       "options": [
-        "zookeeper",
+        "librarian",
         "waiter",
         "pilot",
-        "librarian"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A ___ brings food to people in a restaurant.",
-      "options": [
-        "pilot",
-        "waiter",
-        "ranger",
-        "builder"
+        "zookeeper"
       ],
       "marks": 1
     },
@@ -167,8 +127,8 @@
       "q": "Farid moves the turtle eggs to a ___ place.",
       "options": [
         "crowded",
-        "noisy",
         "safe",
+        "noisy",
         "dangerous"
       ],
       "marks": 1
@@ -190,16 +150,6 @@
         "rude",
         "lazy",
         "careless"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Ravi loves cooking and making new dishes. Which job suits him best?",
-      "options": [
-        "a pilot",
-        "a chef",
-        "a ranger",
-        "a vet"
       ],
       "marks": 1
     }

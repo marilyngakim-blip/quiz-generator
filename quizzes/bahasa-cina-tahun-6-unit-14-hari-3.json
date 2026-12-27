@@ -98,103 +98,72 @@
       ]
     },
     {
-      "q": "哪个词语的意思是“gelisah”？",
-      "options": [
-        "灰尘",
-        "着急",
-        "搬家",
-        "友谊"
-      ],
-      "marks": 1,
-      "py": "nǎ ge cí yǔ de yì si shì",
-      "optionsPy": [
-        "huī chén",
-        "zháo jí",
-        "bān jiā",
-        "yǒu yì"
-      ],
-      "ms": "Perkataan manakah bermaksud “gelisah”?",
-      "en": "Which word means “anxious”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "介绍一件物品的作文叫做什么？",
       "options": [
         "书信",
-        "日记",
+        "状物作文",
         "剧本",
-        "状物作文"
+        "日记"
       ],
       "marks": 1,
       "py": "jiè shào yí jiàn wù pǐn de zuò wén jiào zuò shén me",
       "optionsPy": [
         "shū xìn",
-        "rì jì",
+        "zhuàng wù zuò wén",
         "jù běn",
-        "zhuàng wù zuò wén"
+        "rì jì"
       ],
       "ms": "Karangan yang menggambarkan sesuatu benda dipanggil apa?",
       "en": "What do we call a composition that describes an object?",
       "optionsMs": [
         "surat",
-        "diari",
+        "karangan menggambarkan benda",
         "skrip drama",
-        "karangan menggambarkan benda"
+        "diari"
       ],
       "optionsEn": [
         "a letter",
-        "a diary",
+        "an object description",
         "a play script",
-        "an object description"
+        "a diary"
       ]
     },
     {
       "q": "“它每天早上准时叫我起床。”这句话写的是闹钟的什么？",
       "options": [
         "形状",
-        "功能",
+        "大小",
         "颜色",
-        "大小"
+        "功能"
       ],
       "marks": 1,
       "py": "tā měi tiān zǎo shàng zhǔn shí jiào wǒ qǐ chuáng zhè jù huà xiě de shì nào zhōng de shén me",
       "optionsPy": [
         "xíng zhuàng",
-        "gōng néng",
+        "dà xiǎo",
         "yán sè",
-        "dà xiǎo"
+        "gōng néng"
       ],
       "ms": "“Ia membangunkan saya tepat pada masanya setiap pagi.” Ayat ini menulis tentang apa?",
       "en": "“It wakes me on time every morning.” What does it describe?",
       "optionsMs": [
         "bentuk",
-        "fungsi",
+        "saiz",
         "warna",
-        "saiz"
+        "fungsi"
       ],
       "optionsEn": [
         "its shape",
-        "its function",
+        "its size",
         "its colour",
-        "its size"
+        "its function"
       ]
     },
     {
       "q": "“绿意盎然”在马来文里是什么意思？",
       "options": [
-        "hijau dan segar",
         "berbeza sama sekali",
+        "hijau dan segar",
         "tiba-tiba faham",
         "melompat kegembiraan"
       ],
@@ -222,49 +191,18 @@
       ]
     },
     {
-      "q": "吃饭以前和上厕所以后，我们应该先做什么？",
-      "options": [
-        "把手放进口袋",
-        "喝一杯汽水",
-        "用手擦眼睛",
-        "用肥皂洗手"
-      ],
-      "marks": 1,
-      "py": "chī fàn yǐ qián hé shàng cè suǒ yǐ hòu wǒ men yīng gāi xiān zuò shén me",
-      "optionsPy": [
-        "bǎ shǒu fàng jìn kǒu dài",
-        "hē yì bēi qì shuǐ",
-        "yòng shǒu cā yǎn jing",
-        "yòng féi zào xǐ shǒu"
-      ],
-      "ms": "Sebelum makan dan selepas ke tandas, apakah yang perlu kita buat?",
-      "en": "What should we do before meals and after using the toilet?",
-      "optionsMs": [
-        "memasukkan tangan ke poket",
-        "minum air bergas",
-        "menggosok mata",
-        "membasuh tangan dengan sabun"
-      ],
-      "optionsEn": [
-        "put our hands in our pockets",
-        "drink a soft drink",
-        "rub our eyes",
-        "wash our hands with soap"
-      ]
-    },
-    {
       "q": "哪个词语的意思是“selesa apabila disentuh”？",
       "options": [
-        "材质坚固",
         "触感舒服",
+        "材质坚固",
         "雕工精致",
         "设计新颖"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "cái zhì jiān gù",
         "chù gǎn shū fu",
+        "cái zhì jiān gù",
         "diāo gōng jīng zhì",
         "shè jì xīn yǐng"
       ],
@@ -288,8 +226,8 @@
       "options": [
         "ukiran yang halus",
         "selesa apabila disentuh",
-        "bahan yang kukuh",
-        "reka bentuk yang baharu dan menarik"
+        "reka bentuk yang baharu dan menarik",
+        "bahan yang kukuh"
       ],
       "marks": 1,
       "py": "cái zhì jiān gù zài mǎ lái wén lǐ shì shén me yì si",
@@ -317,63 +255,32 @@
     {
       "q": "“这个水壶由不锈钢制成，摔不坏。”这句话写的是水壶的什么？",
       "options": [
-        "材质",
         "价钱",
+        "材质",
         "来历",
         "颜色"
       ],
       "marks": 1,
       "py": "zhè ge shuǐ hú yóu bú xiù gāng zhì chéng shuāi bú huài zhè jù huà xiě de shì shuǐ hú de shén me",
       "optionsPy": [
-        "cái zhì",
         "jià qián",
+        "cái zhì",
         "lái lì",
         "yán sè"
       ],
       "ms": "“Botol air ini dibuat daripada keluli tahan karat dan tidak pecah jika jatuh.” Ayat ini tentang apa?",
       "en": "“This bottle is made of stainless steel and won’t break if dropped.” What is this about?",
       "optionsMs": [
-        "bahan",
         "harga",
+        "bahan",
         "asal usul",
         "warna"
       ],
       "optionsEn": [
-        "its material",
         "its price",
+        "its material",
         "its origin",
         "its colour"
-      ]
-    },
-    {
-      "q": "写一件喜欢的物品，哪一个顺序最清楚？",
-      "options": [
-        "外形→特点→用途→喜欢的原因",
-        "用途→早餐→外形→天气",
-        "朋友→外形→早餐→用途",
-        "喜欢的原因→天气→外形"
-      ],
-      "marks": 1,
-      "py": "xiě yí jiàn xǐ huan de wù pǐn nǎ yí gè shùn xù zuì qīng chu",
-      "optionsPy": [
-        "wài xíng tè diǎn yòng tú xǐ huan de yuán yīn",
-        "yòng tú zǎo cān wài xíng tiān qì",
-        "péng you wài xíng zǎo cān yòng tú",
-        "xǐ huan de yuán yīn tiān qì wài xíng"
-      ],
-      "ms": "Semasa menulis tentang benda kesukaan, susunan manakah paling jelas?",
-      "en": "Which order is clearest when writing about a favourite object?",
-      "optionsMs": [
-        "bentuk → ciri → kegunaan → sebab suka",
-        "kegunaan → sarapan → bentuk → cuaca",
-        "kawan → bentuk → sarapan → kegunaan",
-        "sebab suka → cuaca → bentuk"
-      ],
-      "optionsEn": [
-        "appearance → features → use → why I like it",
-        "use → breakfast → appearance → weather",
-        "friend → appearance → breakfast → use",
-        "why I like it → weather → appearance"
       ]
     },
     {
@@ -381,59 +288,59 @@
       "options": [
         "对比",
         "引用",
-        "反问",
-        "拟人"
+        "拟人",
+        "反问"
       ],
       "marks": 1,
       "py": "xì jūn chéng zuò huī chén háng bān qù lǚ xíng zuò zhě bǎ xì jūn dàng zuò rén lái xiě zhè shì shén me xiū cí shǒu fǎ",
       "optionsPy": [
         "duì bǐ",
         "yǐn yòng",
-        "fǎn wèn",
-        "nǐ rén"
+        "nǐ rén",
+        "fǎn wèn"
       ],
       "ms": "“Bakteria menaiki penerbangan debu untuk melancong.” Penulis menulis bakteria seperti manusia. Apakah gaya bahasanya?",
       "en": "“The bacteria took a dust flight for a trip.” They are written as people. What technique is this?",
       "optionsMs": [
         "perbandingan",
         "petikan",
-        "soalan retorik",
-        "personifikasi"
+        "personifikasi",
+        "soalan retorik"
       ],
       "optionsEn": [
         "contrast",
         "quotation",
-        "rhetorical question",
-        "personification"
+        "personification",
+        "rhetorical question"
       ]
     },
     {
       "q": "为什么我们不能把所有的细菌都消灭？",
       "options": [
-        "人类从来没有见过细菌",
         "细菌到处都有，有的还有益处",
+        "人类从来没有见过细菌",
         "细菌长得又大又可爱",
         "细菌每年只出现一次"
       ],
       "marks": 1,
       "py": "wèi shén me wǒ men bù néng bǎ suǒ yǒu de xì jūn dōu xiāo miè",
       "optionsPy": [
-        "rén lèi cóng lái méi yǒu jiàn guò xì jūn",
         "xì jūn dào chù dōu yǒu yǒu de hái yǒu yì chù",
+        "rén lèi cóng lái méi yǒu jiàn guò xì jūn",
         "xì jūn zhǎng de yòu dà yòu kě ài",
         "xì jūn měi nián zhǐ chū xiàn yí cì"
       ],
       "ms": "Mengapakah kita tidak dapat menghapuskan semua bakteria?",
       "en": "Why can’t we get rid of all bacteria?",
       "optionsMs": [
-        "manusia tidak pernah melihat bakteria",
         "bakteria ada di mana-mana dan ada yang berguna",
+        "manusia tidak pernah melihat bakteria",
         "bakteria besar dan comel",
         "bakteria muncul sekali setahun"
       ],
       "optionsEn": [
-        "Humans have never seen them",
         "They are everywhere and some are helpful",
+        "Humans have never seen them",
         "They are big and cute",
         "They appear only once a year"
       ]
@@ -441,63 +348,32 @@
     {
       "q": "选词填空：这个木盒____，每一朵花都刻得很细。",
       "options": [
-        "触感舒服",
-        "绿意盎然",
         "雕工精致",
+        "绿意盎然",
+        "触感舒服",
         "来去自如"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng zhè ge mù hé měi yì duǒ huā dōu kè de hěn xì",
       "optionsPy": [
-        "chù gǎn shū fu",
-        "lǜ yì àng rán",
         "diāo gōng jīng zhì",
+        "lǜ yì àng rán",
+        "chù gǎn shū fu",
         "lái qù zì rú"
       ],
       "ms": "Isi tempat kosong: Kotak kayu ini ____, setiap bunga diukir dengan halus.",
       "en": "Fill in the blank: This wooden box is ____; every flower is carved in detail.",
       "optionsMs": [
-        "selesa apabila disentuh",
-        "hijau dan segar",
         "ukiran yang halus",
+        "hijau dan segar",
+        "selesa apabila disentuh",
         "bebas datang dan pergi"
       ],
       "optionsEn": [
-        "pleasant to touch",
-        "lush and green",
         "finely carved",
+        "lush and green",
+        "pleasant to touch",
         "come and go freely"
-      ]
-    },
-    {
-      "q": "“虽然我们和他们同为细菌，＿＿样貌不一样。”横线上应该填哪一个关联词？",
-      "options": [
-        "但是",
-        "而且",
-        "因为",
-        "所以"
-      ],
-      "marks": 1,
-      "py": "suī rán wǒ men hé tā men tóng wèi xì jūn yàng mào bù yí yàng héng xiàn shàng yīng gāi tián nǎ yí gè guān lián cí",
-      "optionsPy": [
-        "dàn shì",
-        "ér qiě",
-        "yīn wèi",
-        "suǒ yǐ"
-      ],
-      "ms": "\"Walaupun kami dan mereka sama-sama bakteria, ___ rupa kami tidak sama.\" Kata hubung manakah yang patut diisi?",
-      "en": "\"Although we and they are both bacteria, ___ we look different.\" Which conjunction should fill the blank?",
-      "optionsMs": [
-        "tetapi",
-        "tambahan pula",
-        "kerana",
-        "maka"
-      ],
-      "optionsEn": [
-        "but",
-        "moreover",
-        "because",
-        "so"
       ]
     },
     {
@@ -505,61 +381,61 @@
       "options": [
         "我把雨伞放在门的旁边。",
         "雨伞可以用来遮挡雨水。",
-        "打开的雨伞像一朵盛开的花。",
-        "这把雨伞是我去年买的。"
+        "这把雨伞是我去年买的。",
+        "打开的雨伞像一朵盛开的花。"
       ],
       "marks": 1,
       "py": "nǎ yí jù huà zuì shēng dòng de xiě chū le yǔ sǎn de yàng zi",
       "optionsPy": [
         "wǒ bǎ yǔ sǎn fàng zài mén de páng biān",
         "yǔ sǎn kě yǐ yòng lái zhē dǎng yǔ shuǐ",
-        "dǎ kāi de yǔ sǎn xiàng yì duǒ shèng kāi de huā",
-        "zhè bǎ yǔ sǎn shì wǒ qù nián mǎi de"
+        "zhè bǎ yǔ sǎn shì wǒ qù nián mǎi de",
+        "dǎ kāi de yǔ sǎn xiàng yì duǒ shèng kāi de huā"
       ],
       "ms": "Ayat manakah menggambarkan payung dengan paling hidup?",
       "en": "Which sentence describes the umbrella most vividly?",
       "optionsMs": [
         "Saya letak payung di tepi pintu.",
         "Payung digunakan untuk menahan hujan.",
-        "Payung yang terbuka seperti bunga yang kembang.",
-        "Payung ini saya beli tahun lepas."
+        "Payung ini saya beli tahun lepas.",
+        "Payung yang terbuka seperti bunga yang kembang."
       ],
       "optionsEn": [
         "I put the umbrella beside the door.",
         "An umbrella keeps off the rain.",
-        "The open umbrella is like a flower in full bloom.",
-        "I bought this umbrella last year."
+        "I bought this umbrella last year.",
+        "The open umbrella is like a flower in full bloom."
       ]
     },
     {
       "q": "写“我最喜欢的手表”，哪一句最能说出喜欢的原因？",
       "options": [
         "手表的带子是用黑色的皮做成的。",
-        "手表的上面有十二个数字和三根针。",
+        "它是爷爷留给我的，看见它就想起爷爷。",
         "很多同学的手上也戴着各种手表。",
-        "它是爷爷留给我的，看见它就想起爷爷。"
+        "手表的上面有十二个数字和三根针。"
       ],
       "marks": 1,
       "py": "xiě wǒ zuì xǐ huan de shǒu biǎo nǎ yí jù zuì néng shuō chū xǐ huan de yuán yīn",
       "optionsPy": [
         "shǒu biǎo de dài zi shì yòng hēi sè de pí zuò chéng de",
-        "shǒu biǎo de shàng miàn yǒu shí èr gè shù zì hé sān gēn zhēn",
+        "tā shì yé ye liú gěi wǒ de kàn jiàn tā jiù xiǎng qǐ yé ye",
         "hěn duō tóng xué de shǒu shàng yě dài zhe gè zhǒng shǒu biǎo",
-        "tā shì yé ye liú gěi wǒ de kàn jiàn tā jiù xiǎng qǐ yé ye"
+        "shǒu biǎo de shàng miàn yǒu shí èr gè shù zì hé sān gēn zhēn"
       ],
       "ms": "Untuk karangan “Jam tangan kesukaan saya”, ayat manakah paling jelas menerangkan sebabnya?",
       "en": "In “My Favourite Watch”, which sentence best gives the reason?",
       "optionsMs": [
         "Talinya diperbuat daripada kulit hitam.",
-        "Jam itu ada dua belas nombor dan tiga jarum.",
+        "Ia peninggalan datuk; setiap kali melihatnya saya teringat akan datuk.",
         "Ramai rakan juga memakai pelbagai jam.",
-        "Ia peninggalan datuk; setiap kali melihatnya saya teringat akan datuk."
+        "Jam itu ada dua belas nombor dan tiga jarum."
       ],
       "optionsEn": [
         "Its strap is made of black leather.",
-        "It has twelve numbers and three hands.",
+        "Grandpa left it to me; seeing it reminds me of him.",
         "Many classmates wear watches too.",
-        "Grandpa left it to me; seeing it reminds me of him."
+        "It has twelve numbers and three hands."
       ]
     },
     {
@@ -591,37 +467,6 @@
         "Its cloth is strong and rainproof.",
         "Last night I ate a bowl of chicken rice.",
         "Grandma gave it to me, and I treasure it."
-      ]
-    },
-    {
-      "q": "课文说细菌能随灰尘飘到各地。为了减少细菌感染，我们最应该怎么做？",
-      "options": [
-        "多吃零食补身",
-        "整天关紧门窗",
-        "常打扫并勤洗手",
-        "天天用显微镜"
-      ],
-      "marks": 1,
-      "py": "kè wén shuō xì jūn néng suí huī chén piāo dào gè dì wèi le jiǎn shǎo xì jūn gǎn rǎn wǒ men zuì yīng gāi zěn me zuò",
-      "optionsPy": [
-        "duō chī líng shí bǔ shēn",
-        "zhěng tiān guān jǐn mén chuāng",
-        "cháng dǎ sǎo bìng qín xǐ shǒu",
-        "tiān tiān yòng xiǎn wēi jìng"
-      ],
-      "ms": "Teks menyatakan bakteria boleh terbang ke merata tempat bersama habuk. Untuk mengurangkan jangkitan bakteria, apakah yang paling patut kita lakukan?",
-      "en": "The text says bacteria can drift everywhere with dust. To reduce bacterial infection, what should we do most?",
-      "optionsMs": [
-        "Banyak makan makanan ringan untuk kesihatan",
-        "Menutup pintu dan tingkap sepanjang hari",
-        "Kerap membersihkan rumah dan mencuci tangan",
-        "Menggunakan mikroskop setiap hari"
-      ],
-      "optionsEn": [
-        "Eat lots of snacks to stay healthy",
-        "Keep doors and windows shut all day",
-        "Clean often and wash our hands frequently",
-        "Use a microscope every day"
       ]
     }
   ]

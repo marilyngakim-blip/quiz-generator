@@ -44,16 +44,6 @@
       "marks": 1
     },
     {
-      "q": "The bedrooms are ___. We go up the stairs to sleep.",
-      "options": [
-        "under",
-        "downstairs",
-        "upstairs",
-        "outside"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Read about the house. What is upstairs?",
       "options": [
         "the living room and the kitchen",
@@ -69,38 +59,28 @@
       "options": [
         "bedroom",
         "living room",
-        "kitchen",
-        "bathroom"
+        "bathroom",
+        "kitchen"
       ],
       "marks": 1
     },
     {
       "q": "We sleep in the ___.",
       "options": [
-        "bedroom",
+        "bathroom",
         "garden",
         "kitchen",
-        "bathroom"
+        "bedroom"
       ],
       "marks": 1
     },
     {
       "q": "We put our clothes in a ___.",
       "options": [
-        "sink",
+        "wardrobe",
         "mirror",
         "fridge",
-        "wardrobe"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The opposite of upstairs is ___.",
-      "options": [
-        "downstairs",
-        "outside",
-        "inside",
-        "under"
+        "sink"
       ],
       "marks": 1
     }

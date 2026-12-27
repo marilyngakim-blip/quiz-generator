@@ -36,22 +36,11 @@
       "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q25.png"
     },
     {
-      "q": "Which word best describes Daniel before last month’s tournament?",
-      "options": [
-        "careless",
-        "selfish",
-        "superstitious",
-        "lazy"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q25.png"
-    },
-    {
       "q": "In Britain, people say that some of these bring BAD luck. Which ones? I. walking under a ladder II. breaking a mirror III. picking a four-leaf clover IV. opening an umbrella indoors",
       "options": [
         "II, III and IV",
-        "I, II and IV",
         "I, II and III",
+        "I, II and IV",
         "I, III and IV"
       ],
       "marks": 1
@@ -60,9 +49,9 @@
       "q": "‘Many athletes follow the same routine because it helps them relax.’ What can we conclude?",
       "options": [
         "Relaxed athletes don’t need to train.",
-        "A routine makes an athlete win every match.",
+        "A routine can help an athlete feel calm.",
         "Athletes never change their routine.",
-        "A routine can help an athlete feel calm."
+        "A routine makes an athlete win every match."
       ],
       "marks": 1
     },
@@ -71,18 +60,8 @@
       "options": [
         "She was unlucky.",
         "It was a Tuesday.",
-        "She didn’t study.",
-        "She broke a mirror."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Natalie writes: ‘We played it three times and I lost every time 😞’. What does the emoticon tell us?",
-      "options": [
-        "Natalie felt unhappy.",
-        "Natalie was laughing.",
-        "Natalie felt proud.",
-        "Natalie was sleepy."
+        "She broke a mirror.",
+        "She didn’t study."
       ],
       "marks": 1
     },
@@ -91,8 +70,8 @@
       "options": [
         "walking under a ladder",
         "a broken mirror",
-        "an umbrella opened indoors",
-        "a four-leaf clover"
+        "a four-leaf clover",
+        "an umbrella opened indoors"
       ],
       "marks": 1
     },
@@ -111,27 +90,17 @@
       "options": [
         "No way!",
         "That’s boring!",
-        "Sorry, I can’t. I’m busy on Saturday.",
-        "Never ask me again."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which phrase can we use to make a suggestion?",
-      "options": [
-        "I used to…",
-        "Why don’t we…?",
-        "Once upon a time…",
-        "In conclusion…"
+        "Never ask me again.",
+        "Sorry, I can’t. I’m busy on Saturday."
       ],
       "marks": 1
     },
     {
       "q": "What does the emoticon 😊 usually show in an email?",
       "options": [
-        "The writer is sad.",
-        "The writer is angry.",
         "The writer is happy.",
+        "The writer is angry.",
+        "The writer is sad.",
         "The writer is bored."
       ],
       "marks": 1
@@ -140,8 +109,8 @@
       "q": "Which is the best ending for a friendly email?",
       "options": [
         "Yours faithfully,",
-        "See you soon, Natalie",
         "Dear Sir,",
+        "See you soon, Natalie",
         "To whom it may concern,"
       ],
       "marks": 1
@@ -149,20 +118,10 @@
     {
       "q": "The coach says, ‘You win because you train hard.’ What does the coach mean?",
       "options": [
-        "Success comes from practice, not luck.",
         "Only lucky people win.",
+        "Success comes from practice, not luck.",
         "Luck is the most important thing.",
         "Training is not useful."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Something that you do in the same way every day is a ___.",
-      "options": [
-        "stadium",
-        "tournament",
-        "opponent",
-        "routine"
       ],
       "marks": 1
     },
@@ -170,8 +129,8 @@
       "q": "Some players wear ‘lucky socks’ in every match. What do they believe?",
       "options": [
         "The socks are new.",
-        "The socks help them to win.",
         "The socks are a rule.",
+        "The socks help them to win.",
         "The socks are cheaper."
       ],
       "marks": 1
@@ -180,9 +139,9 @@
       "q": "Which sentence describes a SUPERSTITION?",
       "options": [
         "Training hard helps you win.",
-        "Sleep is good for your body.",
+        "Opening an umbrella indoors brings bad luck.",
         "Breakfast gives you energy.",
-        "Opening an umbrella indoors brings bad luck."
+        "Sleep is good for your body."
       ],
       "marks": 1
     },
@@ -193,16 +152,6 @@
         "Find a four-leaf clover.",
         "Wear the same socks every day.",
         "Never walk under a ladder."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘What time shall we meet?’ ‘___’",
-      "options": [
-        "Yes, we shall.",
-        "Because it’s fun.",
-        "Let’s meet at ten outside the leisure centre.",
-        "I met him yesterday."
       ],
       "marks": 1
     }

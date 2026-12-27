@@ -129,96 +129,65 @@
       ]
     },
     {
-      "q": "🦿 课文说，三维打印可以为残疾者打印什么？",
-      "options": [
-        "眼镜",
-        "拐杖",
-        "轮椅",
-        "义肢"
-      ],
-      "marks": 1,
-      "py": "kè wén shuō sān wéi dǎ yìn kě yǐ wèi cán jí zhě dǎ yìn shén me",
-      "optionsPy": [
-        "yǎn jìng",
-        "guǎi zhàng",
-        "lún yǐ",
-        "yì zhī"
-      ],
-      "ms": "Menurut teks, pencetak 3D boleh mencetak apa untuk orang kurang upaya?",
-      "en": "According to the text, what can 3D printing make for disabled people?",
-      "optionsMs": [
-        "Cermin mata",
-        "Tongkat",
-        "Kerusi roda",
-        "Anggota palsu (kaki/tangan palsu)"
-      ],
-      "optionsEn": [
-        "Glasses",
-        "Walking sticks",
-        "Wheelchairs",
-        "Prosthetic limbs"
-      ]
-    },
-    {
       "q": "🏠 作者在谁的家里看见三维打印机？",
       "options": [
-        "舅舅",
+        "同学",
         "爷爷",
         "老师",
-        "同学"
+        "舅舅"
       ],
       "marks": 1,
       "py": "zuò zhě zài shéi de jiā lǐ kàn jiàn sān wéi dǎ yìn jī",
       "optionsPy": [
-        "jiù jiù",
+        "tóng xué",
         "yé ye",
         "lǎo shī",
-        "tóng xué"
+        "jiù jiù"
       ],
       "ms": "Di rumah siapakah penulis melihat pencetak 3D?",
       "en": "At whose house did the writer see the 3D printer?",
       "optionsMs": [
-        "Bapa saudara (abang/adik ibu)",
+        "Rakan sekelas",
         "Datuk",
         "Guru",
-        "Rakan sekelas"
+        "Bapa saudara (abang/adik ibu)"
       ],
       "optionsEn": [
-        "His uncle (mother's brother)",
+        "Classmate",
         "Grandfather",
         "Teacher",
-        "Classmate"
+        "His uncle (mother's brother)"
       ]
     },
     {
       "q": "✈️ 作者第一次亲手打印了什么？",
       "options": [
-        "机器人",
+        "袖珍飞机",
         "小汽车",
         "小房子",
-        "袖珍飞机"
+        "机器人"
       ],
       "marks": 1,
       "py": "zuò zhě dì yī cì qīn shǒu dǎ yìn le shén me",
       "optionsPy": [
-        "jī qì rén",
+        "xiù zhēn fēi jī",
         "xiǎo qì chē",
         "xiǎo fáng zi",
-        "xiù zhēn fēi jī"
+        "jī qì rén"
       ],
       "ms": "Apakah yang dicetak sendiri oleh penulis buat kali pertama?",
       "en": "What did the writer print by himself for the first time?",
       "optionsMs": [
-        "Robot",
+        "Kapal terbang mini",
         "Kereta kecil",
         "Rumah kecil",
-        "Kapal terbang mini"
+        "Robot"
       ],
       "optionsEn": [
-        "A robot",
+        "A mini aeroplane",
         "A small car",
         "A little house",
-        "A mini aeroplane"
+        "A robot"
       ]
     },
     {
@@ -226,30 +195,30 @@
       "options": [
         "打印很多垃圾",
         "打印同学的作业",
-        "为残疾者打印义肢",
-        "打印玩具枪吓人"
+        "打印玩具枪吓人",
+        "为残疾者打印义肢"
       ],
       "marks": 1,
       "py": "rú guǒ nǐ yǒu yì tái sān wéi dǎ yìn jī nǎ ge yòng fǎ zuì yǒu yì yì",
       "optionsPy": [
         "dǎ yìn hěn duō lā jī",
         "dǎ yìn tóng xué de zuò yè",
-        "wèi cán jí zhě dǎ yìn yì zhī",
-        "dǎ yìn wán jù qiāng xià rén"
+        "dǎ yìn wán jù qiāng xià rén",
+        "wèi cán jí zhě dǎ yìn yì zhī"
       ],
       "ms": "Jika kamu ada sebuah pencetak 3D, cara penggunaan manakah paling bermakna?",
       "en": "If you had a 3D printer, which use would be most meaningful?",
       "optionsMs": [
         "Cetak banyak sampah",
         "Cetak kerja rumah kawan",
-        "Cetak kaki/tangan palsu untuk OKU",
-        "Cetak pistol mainan untuk menakutkan orang"
+        "Cetak pistol mainan untuk menakutkan orang",
+        "Cetak kaki/tangan palsu untuk OKU"
       ],
       "optionsEn": [
         "Print lots of rubbish",
         "Print a classmate's homework",
-        "Print prosthetic limbs for the disabled",
-        "Print toy guns to scare people"
+        "Print toy guns to scare people",
+        "Print prosthetic limbs for the disabled"
       ]
     },
     {
@@ -281,37 +250,6 @@
         "A stingy person",
         "Happy to teach others",
         "A lazy person"
-      ]
-    },
-    {
-      "q": "🖨️ 三维打印机的发明，为我们的生活带来什么影响？",
-      "options": [
-        "让人不用上学",
-        "让东西变贵",
-        "让大家变懒",
-        "能打印所需物品"
-      ],
-      "marks": 1,
-      "py": "sān wéi dǎ yìn jī de fā míng wèi wǒ men de shēng huó dài lái shén me yǐng xiǎng",
-      "optionsPy": [
-        "ràng rén bú yòng shàng xué",
-        "ràng dōng xī biàn guì",
-        "ràng dà jiā biàn lǎn",
-        "néng dǎ yìn suǒ xū wù pǐn"
-      ],
-      "ms": "Ciptaan pencetak 3D membawa kesan apa kepada kehidupan kita?",
-      "en": "What impact does the invention of the 3D printer bring to our lives?",
-      "optionsMs": [
-        "Orang tak perlu ke sekolah",
-        "Barang jadi mahal",
-        "Semua orang jadi malas",
-        "Boleh mencetak barang yang diperlukan"
-      ],
-      "optionsEn": [
-        "People don't need school",
-        "Things become expensive",
-        "Everyone becomes lazy",
-        "We can print things we need"
       ]
     }
   ]

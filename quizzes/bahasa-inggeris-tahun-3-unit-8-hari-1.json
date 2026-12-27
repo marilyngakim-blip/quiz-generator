@@ -44,22 +44,12 @@
       "marks": 1
     },
     {
-      "q": "‘Was the film good?’ ‘No, it ___.’",
-      "options": [
-        "aren’t",
-        "weren’t",
-        "isn’t",
-        "wasn’t"
-      ],
-      "marks": 1
-    },
-    {
       "q": "There ___ many cars in the year 1900.",
       "options": [
         "wasn’t",
-        "weren’t",
+        "aren’t",
         "isn’t",
-        "aren’t"
+        "weren’t"
       ],
       "marks": 1
     },
@@ -67,8 +57,8 @@
       "q": "She ___ at the library yesterday.",
       "options": [
         "were",
-        "are",
         "was",
+        "are",
         "is"
       ],
       "marks": 1
@@ -76,9 +66,9 @@
     {
       "q": "We ___ happy at the party last night.",
       "options": [
-        "were",
-        "am",
         "was",
+        "am",
+        "were",
         "is"
       ],
       "marks": 1
@@ -86,20 +76,10 @@
     {
       "q": "‘Were they at school?’ ‘No, they ___.’",
       "options": [
-        "didn’t",
         "weren’t",
+        "didn’t",
         "wasn’t",
         "aren’t"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Weren’t’ is the short form of ___.",
-      "options": [
-        "will not",
-        "are not",
-        "were not",
-        "was not"
       ],
       "marks": 1
     }

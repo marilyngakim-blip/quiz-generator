@@ -45,22 +45,12 @@
       "marks": 1
     },
     {
-      "q": "Which word does NOT belong in the group?",
-      "options": [
-        "kitchen",
-        "baseball",
-        "volleyball",
-        "tennis"
-      ],
-      "marks": 1
-    },
-    {
       "q": "How do we make a cake? I. Eat the cake. II. Put the cake in the oven. III. Mix the flour, eggs and sugar.",
       "options": [
-        "I, II, III",
+        "III, II, I",
         "II, III, I",
         "III, I, II",
-        "III, II, I"
+        "I, II, III"
       ],
       "marks": 1
     },
@@ -69,8 +59,8 @@
       "options": [
         "Give the cup to the cat.",
         "Break another cup.",
-        "Ask what happened first.",
-        "Shout louder at Nancy."
+        "Shout louder at Nancy.",
+        "Ask what happened first."
       ],
       "marks": 1
     },
@@ -79,8 +69,8 @@
       "options": [
         "cake",
         "washing-up",
-        "kitchen",
-        "table tennis"
+        "table tennis",
+        "kitchen"
       ],
       "marks": 1
     },
@@ -89,18 +79,8 @@
       "options": [
         "in the garden",
         "at the park",
-        "in the kitchen",
-        "in the bathroom"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Nancy didn’t break the cup, but Tom was angry with her. How did Nancy feel?",
-      "options": [
-        "happy",
-        "sad",
-        "hungry",
-        "excited"
+        "in the bathroom",
+        "in the kitchen"
       ],
       "marks": 1
     }

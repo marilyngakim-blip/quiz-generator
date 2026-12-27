@@ -45,22 +45,11 @@
       "image": "img/bahasa-inggeris-tahun-3-unit-1-welcome/S1_Q12.png"
     },
     {
-      "q": "Who can do karate?",
-      "options": [
-        "Meera",
-        "Ravi",
-        "the writer",
-        "the teacher"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-1-welcome/S1_Q12.png"
-    },
-    {
       "q": "Which sentence is written correctly?",
       "options": [
         "she is my best friend.",
-        "she Is my best friend",
         "She is my best friend.",
+        "she Is my best friend",
         "She is my best friend"
       ],
       "marks": 1
@@ -68,9 +57,9 @@
     {
       "q": "Ali hides his friend’s shoes for fun. His friend is sad and late for class. What should Ali learn?",
       "options": [
-        "Don’t play tricks on your friends.",
-        "Never go to class with friends.",
         "Buy new shoes every day.",
+        "Never go to class with friends.",
+        "Don’t play tricks on your friends.",
         "Always hide your own shoes."
       ],
       "marks": 1
@@ -78,10 +67,10 @@
     {
       "q": "A cat can climb a tree, but it ___ fly.",
       "options": [
-        "is",
+        "can’t",
         "has",
         "can",
-        "can’t"
+        "is"
       ],
       "marks": 1
     },
@@ -92,16 +81,6 @@
         "do",
         "am",
         "can"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence starts and ends correctly?",
-      "options": [
-        "my name is Greg.",
-        "My name is Greg",
-        "My name is Greg.",
-        "my name is greg"
       ],
       "marks": 1
     }

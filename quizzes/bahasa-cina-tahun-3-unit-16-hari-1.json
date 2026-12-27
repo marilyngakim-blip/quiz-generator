@@ -129,126 +129,95 @@
       ]
     },
     {
-      "q": "🐜 蚂蚁们找到褪色的婴儿鞋，想用它来做什么？",
-      "options": [
-        "当装甲车打仗",
-        "当床来睡觉",
-        "当滑梯来玩",
-        "当小船去远航"
-      ],
-      "marks": 1,
-      "py": "mǎ yǐ men zhǎo dào tuì shǎi de yīng ér xié xiǎng yòng tā lái zuò shén me",
-      "optionsPy": [
-        "dāng zhuāng jiǎ chē dǎ zhàng",
-        "dāng chuáng lái shuì jiào",
-        "dāng huá tī lái wán",
-        "dāng xiǎo chuán qù yuǎn háng"
-      ],
-      "ms": "🐜 Semut-semut menjumpai kasut bayi yang pudar warnanya. Mereka mahu menggunakannya untuk apa?",
-      "en": "🐜 The ants found a faded baby shoe. What did they want to use it for?",
-      "optionsMs": [
-        "Jadikan kereta kebal untuk berperang",
-        "Jadikan katil untuk tidur",
-        "Jadikan gelongsor untuk bermain",
-        "Jadikan bot untuk belayar jauh"
-      ],
-      "optionsEn": [
-        "As an armoured car to fight",
-        "As a bed to sleep in",
-        "As a slide to play on",
-        "As a boat to sail far away"
-      ]
-    },
-    {
       "q": "🐌 《退休的鞋子》中，蜗牛在鞋子游乐场里怎样爬？",
       "options": [
         "你争我抢地爬",
-        "一心一意地爬",
+        "追追赶赶地爬",
         "跳来跳去地爬",
-        "追追赶赶地爬"
+        "一心一意地爬"
       ],
       "marks": 1,
       "py": "tuì xiū de xié zi zhōng wō niú zài xié zi yóu lè chǎng lǐ zěn yàng pá",
       "optionsPy": [
         "nǐ zhēng wǒ qiǎng de pá",
-        "yì xīn yí yì de pá",
+        "zhuī zhuī gǎn gǎn de pá",
         "tiào lái tiào qù de pá",
-        "zhuī zhuī gǎn gǎn de pá"
+        "yì xīn yí yì de pá"
       ],
       "ms": "🐌 Dalam 《退休的鞋子》, bagaimanakah siput merangkak di taman permainan kasut?",
       "en": "🐌 In 《退休的鞋子》, how did the snails crawl in the shoe playground?",
       "optionsMs": [
         "Merangkak sambil berebut-rebut",
-        "Merangkak dengan tekun",
+        "Merangkak sambil berkejaran",
         "Merangkak sambil melompat-lompat",
-        "Merangkak sambil berkejaran"
+        "Merangkak dengan tekun"
       ],
       "optionsEn": [
         "Crawling while grabbing and pushing",
-        "Crawling with full focus",
+        "Crawling while chasing each other",
         "Crawling while hopping about",
-        "Crawling while chasing each other"
+        "Crawling with full focus"
       ]
     },
     {
       "q": "🐭 老鼠们把裂开的皮鞋改装成什么？",
       "options": [
         "大滑梯",
-        "小木船",
         "装甲车",
+        "小木船",
         "小房子"
       ],
       "marks": 1,
       "py": "lǎo shǔ men bǎ liè kāi de pí xié gǎi zhuāng chéng shén me",
       "optionsPy": [
         "dà huá tī",
-        "xiǎo mù chuán",
         "zhuāng jiǎ chē",
+        "xiǎo mù chuán",
         "xiǎo fáng zi"
       ],
       "ms": "🐭 Tikus-tikus mengubah kasut kulit yang koyak menjadi apa?",
       "en": "🐭 What did the mice turn the split leather shoe into?",
       "optionsMs": [
         "Gelongsor besar",
-        "Bot kayu kecil",
         "Kereta kebal",
+        "Bot kayu kecil",
         "Rumah kecil"
       ],
       "optionsEn": [
         "A big slide",
-        "A little wooden boat",
         "An armoured car",
+        "A little wooden boat",
         "A little house"
       ]
     },
     {
       "q": "♻️ 为什么退休的鞋子们能过美好的新生活？",
       "options": [
-        "旧鞋有了新用处",
-        "主人又穿上它们",
         "垃圾站很漂亮",
+        "主人又穿上它们",
+        "旧鞋有了新用处",
         "鞋子变成新的了"
       ],
       "marks": 1,
       "py": "wèi shén me tuì xiū de xié zi men néng guò měi hǎo de xīn shēng huó",
       "optionsPy": [
-        "jiù xié yǒu le xīn yòng chǔ",
-        "zhǔ rén yòu chuān shàng tā men",
         "lā jī zhàn hěn piào liàng",
+        "zhǔ rén yòu chuān shàng tā men",
+        "jiù xié yǒu le xīn yòng chǔ",
         "xié zi biàn chéng xīn de le"
       ],
       "ms": "♻️ Mengapakah kasut-kasut yang “bersara” dapat menjalani hidup baru yang indah?",
       "en": "♻️ Why could the “retired” shoes enjoy a wonderful new life?",
       "optionsMs": [
-        "Kasut lama mendapat kegunaan baru",
-        "Tuannya memakainya semula",
         "Tempat sampah sangat cantik",
+        "Tuannya memakainya semula",
+        "Kasut lama mendapat kegunaan baru",
         "Kasut menjadi baru semula"
       ],
       "optionsEn": [
-        "Old shoes found new uses",
-        "Their owners wore them again",
         "The rubbish dump was pretty",
+        "Their owners wore them again",
+        "Old shoes found new uses",
         "The shoes became new again"
       ]
     },
@@ -281,38 +250,6 @@
         "The shoe could walk by itself",
         "Mice are very strong",
         "The dog got tired by itself"
-      ]
-    },
-    {
-      "q": "👠 看图，为什么高跟鞋很适合做滑梯？",
-      "options": [
-        "鞋子又软又香",
-        "鞋跟高，鞋面斜",
-        "鞋子有很多洞",
-        "鞋子是红色的"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-3-unit-16/Q17.png",
-      "py": "kàn tú wèi shén me gāo gēn xié hěn shì hé zuò huá tī",
-      "optionsPy": [
-        "xié zi yòu ruǎn yòu xiāng",
-        "xié gēn gāo xié miàn xié",
-        "xié zi yǒu hěn duō dòng",
-        "xié zi shì hóng sè de"
-      ],
-      "ms": "👠 Lihat gambar. Mengapakah kasut tumit tinggi sesuai dijadikan gelongsor?",
-      "en": "👠 Look at the picture. Why is a high-heeled shoe good for making a slide?",
-      "optionsMs": [
-        "Kasut itu lembut dan wangi",
-        "Tumitnya tinggi, permukaannya condong",
-        "Kasut itu banyak lubang",
-        "Kasut itu berwarna merah"
-      ],
-      "optionsEn": [
-        "The shoe is soft and smells nice",
-        "High heel and a sloping top",
-        "The shoe has many holes",
-        "The shoe is red"
       ]
     }
   ]

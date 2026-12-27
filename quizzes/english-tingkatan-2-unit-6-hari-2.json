@@ -34,22 +34,12 @@
       "marks": 1
     },
     {
-      "q": "Mum says, ‘These bags are heavy!’ Which reply shows a decision made at that moment?",
-      "options": [
-        "I’ll carry them for you.",
-        "I carried them yesterday.",
-        "I was carrying them at noon.",
-        "I carry bags every Monday."
-      ],
-      "marks": 1
-    },
-    {
       "q": "When we ___ to Kuala Lumpur, we will visit a second-hand market.",
       "options": [
-        "going",
+        "go",
         "went",
         "will go",
-        "go"
+        "going"
       ],
       "marks": 1
     },
@@ -68,21 +58,10 @@
       "options": [
         "What do you going to do with your money?",
         "What you are going to do with your money?",
-        "What are you going to do with your money?",
-        "What are you go to do with your money?"
+        "What are you go to do with your money?",
+        "What are you going to do with your money?"
       ],
       "marks": 1
-    },
-    {
-      "q": "What is Arjun going to do next Saturday?",
-      "options": [
-        "visit DaniBoy’s house",
-        "sell his old comics",
-        "buy a second-hand bicycle",
-        "wash Mrs Lim’s car"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-6-money/S1_Q25.png"
     },
     {
       "q": "Whose advice is DaniBoy going to follow?",
@@ -99,8 +78,8 @@
       "q": "Nurul writes, ‘When I will get paid, I will buy a bag.’ How should she correct the sentence?",
       "options": [
         "Change ‘When’ to ‘While’",
-        "Change ‘will buy’ to ‘bought’",
         "Change ‘will get’ to ‘get’",
+        "Change ‘will buy’ to ‘bought’",
         "Change ‘a bag’ to ‘an bag’"
       ],
       "marks": 1
@@ -108,20 +87,10 @@
     {
       "q": "Look at that long queue! We ___ be late for the film.",
       "options": [
-        "are going to",
-        "going",
         "would like",
+        "going",
+        "are going to",
         "will to"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘I’ve forgotten my wallet.’ ‘Don’t worry. I ___ pay for you.’",
-      "options": [
-        "am going to",
-        "will",
-        "am",
-        "would like"
       ],
       "marks": 1
     },
@@ -129,8 +98,8 @@
       "q": "We ___ open a savings account next month. We decided last week.",
       "options": [
         "will to",
-        "are going to",
         "would like",
+        "are going to",
         "going"
       ],
       "marks": 1
@@ -138,9 +107,9 @@
     {
       "q": "I’d like ___ some money for a new phone.",
       "options": [
-        "saving",
-        "saved",
         "to save",
+        "saved",
+        "saving",
         "save"
       ],
       "marks": 1
@@ -148,20 +117,10 @@
     {
       "q": "‘Would you like a drink?’ ‘___’",
       "options": [
-        "Yes, please.",
         "Yes, I do.",
+        "Yes, please.",
         "Yes, I would like.",
         "Yes, I like."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "When I ___ enough money, I will buy a new phone.",
-      "options": [
-        "had",
-        "having",
-        "will have",
-        "have"
       ],
       "marks": 1
     },
@@ -178,9 +137,9 @@
     {
       "q": "Which sentence shows a decision made at the moment of speaking?",
       "options": [
-        "It’s cold. I’ll close the window.",
-        "I’m going to study medicine next year.",
         "She’s going to buy a car.",
+        "I’m going to study medicine next year.",
+        "It’s cold. I’ll close the window.",
         "We are going to move house in June."
       ],
       "marks": 1
@@ -188,20 +147,10 @@
     {
       "q": "‘What are you going to do this weekend?’ ‘___’",
       "options": [
-        "I have cleaned my room.",
+        "I’m going to clean my room.",
         "I clean my room yesterday.",
         "I cleaned my room.",
-        "I’m going to clean my room."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Choose the correct negative form of ‘She will lend you the money.’",
-      "options": [
-        "She will lend not you the money.",
-        "She doesn’t will lend you the money.",
-        "She won’t lend you the money.",
-        "She willn’t lend you the money."
+        "I have cleaned my room."
       ],
       "marks": 1
     }

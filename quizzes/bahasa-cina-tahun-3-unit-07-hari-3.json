@@ -129,41 +129,10 @@
       ]
     },
     {
-      "q": "“浮____一道开”，空格应该填哪个字？",
-      "options": [
-        "瓶",
-        "萍",
-        "苹",
-        "平"
-      ],
-      "marks": 1,
-      "py": "fú yí dào kāi kòng gé yīng gāi tián nǎ ge zì",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Huruf manakah melengkapkan “浮____一道开”?",
-      "en": "Which character completes “浮____一道开”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "“偷采白____回”，空格应该填哪个字？",
       "options": [
-        "莲",
         "连",
+        "莲",
         "菜",
         "花"
       ],
@@ -224,32 +193,32 @@
     {
       "q": "🛶 看图，《池上》哪一句告诉我们小娃留下了踪迹？",
       "options": [
-        "小娃撑小艇",
-        "池中莲花开",
         "浮萍一道开",
+        "池中莲花开",
+        "小娃撑小艇",
         "偷采白莲回"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-07/Q11.png",
       "py": "kàn tú chí shàng nǎ yí jù gào su wǒ men xiǎo wá liú xià le zōng jì",
       "optionsPy": [
-        "xiǎo wá chēng xiǎo tǐng",
-        "chí zhōng lián huā kāi",
         "fú píng yí dào kāi",
+        "chí zhōng lián huā kāi",
+        "xiǎo wá chēng xiǎo tǐng",
         "tōu cǎi bái lián huí"
       ],
       "ms": "Lihat gambar. Baris manakah dalam 《池上》 menunjukkan budak itu meninggalkan kesan jejak?",
       "en": "Look at the picture. Which line of \"On the Pond\" tells us the child left a trail behind?",
       "optionsMs": [
-        "Budak kecil mendayung sampan",
-        "Teratai mekar di kolam",
         "Kiambang terbelah satu laluan",
+        "Teratai mekar di kolam",
+        "Budak kecil mendayung sampan",
         "Memetik teratai putih lalu pulang"
       ],
       "optionsEn": [
-        "A child rows a little boat",
-        "Lotus blooms in the pond",
         "The duckweed parts in a line",
+        "Lotus blooms in the pond",
+        "A child rows a little boat",
         "Secretly picks white lotus and returns"
       ]
     },
@@ -257,62 +226,31 @@
       "q": "🙈 “不解藏踪迹”说小娃怎样？",
       "options": [
         "不喜欢吃白莲",
-        "不懂得把痕迹藏起来",
         "不敢坐小艇",
+        "不懂得把痕迹藏起来",
         "找不到自己的小艇"
       ],
       "marks": 1,
       "py": "bù jiě cáng zōng jì shuō xiǎo wá zěn yàng",
       "optionsPy": [
         "bù xǐ huan chī bái lián",
-        "bù dǒng de bǎ hén jì cáng qǐ lái",
         "bù gǎn zuò xiǎo tǐng",
+        "bù dǒng de bǎ hén jì cáng qǐ lái",
         "zhǎo bu dào zì jǐ de xiǎo tǐng"
       ],
       "ms": "🙈 “不解藏踪迹” bermaksud budak itu bagaimana?",
       "en": "🙈 What does “不解藏踪迹” say about the child?",
       "optionsMs": [
         "tidak suka makan teratai",
-        "tidak tahu menyembunyikan kesannya",
         "takut naik sampan",
+        "tidak tahu menyembunyikan kesannya",
         "tidak jumpa sampannya"
       ],
       "optionsEn": [
         "He dislikes lotus",
-        "He doesn’t know to hide his trail",
         "He is afraid of boats",
+        "He doesn’t know to hide his trail",
         "He can’t find his boat"
-      ]
-    },
-    {
-      "q": "🧒 《池上》里的小娃是个怎样的孩子？",
-      "options": [
-        "凶恶自私",
-        "懒惰贪睡",
-        "胆小怕事",
-        "天真可爱"
-      ],
-      "marks": 1,
-      "py": "chí shàng lǐ de xiǎo wá shì gè zěn yàng de hái zi",
-      "optionsPy": [
-        "xiōng è zì sī",
-        "lǎn duò tān shuì",
-        "dǎn xiǎo pà shì",
-        "tiān zhēn kě ài"
-      ],
-      "ms": "Budak kecil dalam 《池上》 ialah kanak-kanak yang bagaimana?",
-      "en": "What kind of child is the little one in \"On the Pond\"?",
-      "optionsMs": [
-        "Garang dan pentingkan diri",
-        "Malas dan kuat tidur",
-        "Penakut",
-        "Naif dan comel"
-      ],
-      "optionsEn": [
-        "Fierce and selfish",
-        "Lazy and sleepy",
-        "Timid and fearful",
-        "Innocent and lovable"
       ]
     }
   ]

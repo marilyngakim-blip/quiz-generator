@@ -129,64 +129,33 @@
       ]
     },
     {
-      "q": "🎨 “小彩虹为我的生活涂上耀眼的色彩。”这句话的意思是什么？",
-      "options": [
-        "生活变得更精彩",
-        "我用颜料画画",
-        "生活变得很无聊",
-        "我的衣服变彩色"
-      ],
-      "marks": 1,
-      "py": "xiǎo cǎi hóng wèi wǒ de shēng huó tú shàng yào yǎn de sè cǎi zhè jù huà de yì si shì shén me",
-      "optionsPy": [
-        "shēng huó biàn de gèng jīng cǎi",
-        "wǒ yòng yán liào huà huà",
-        "shēng huó biàn de hěn wú liáo",
-        "wǒ de yī fú biàn cǎi sè"
-      ],
-      "ms": "🎨 “Pelangi kecil mewarnai hidup saya dengan warna yang terang.” Apakah maksud ayat ini?",
-      "en": "🎨 “The little rainbow painted my life with dazzling colours.” What does this sentence mean?",
-      "optionsMs": [
-        "Hidup menjadi lebih menarik",
-        "Saya melukis dengan cat",
-        "Hidup menjadi membosankan",
-        "Baju saya menjadi berwarna-warni"
-      ],
-      "optionsEn": [
-        "Life became more exciting",
-        "I painted with paint",
-        "Life became boring",
-        "My clothes became colourful"
-      ]
-    },
-    {
       "q": "🤔 爷爷说上天把小彩虹送到院子里，文文听了倍感（　　）。",
       "options": [
-        "生气",
-        "难过",
         "好奇",
+        "难过",
+        "生气",
         "害怕"
       ],
       "marks": 1,
       "py": "yé ye shuō shàng tiān bǎ xiǎo cǎi hóng sòng dào yuàn zi lǐ wén wén tīng le bèi gǎn",
       "optionsPy": [
-        "shēng qì",
-        "nán guò",
         "hào qí",
+        "nán guò",
+        "shēng qì",
         "hài pà"
       ],
       "ms": "🤔 Datuk berkata langit menghantar pelangi kecil ke halaman. Wenwen berasa sangat (　　).",
       "en": "🤔 Grandpa said the sky had sent a little rainbow to the yard. Wenwen felt very (　　).",
       "optionsMs": [
-        "生气 (marah)",
-        "难过 (sedih)",
         "好奇 (ingin tahu)",
+        "难过 (sedih)",
+        "生气 (marah)",
         "害怕 (takut)"
       ],
       "optionsEn": [
-        "生气 (angry)",
-        "难过 (sad)",
         "好奇 (curious)",
+        "难过 (sad)",
+        "生气 (angry)",
         "害怕 (scared)"
       ]
     },
@@ -195,123 +164,92 @@
       "options": [
         "很累不想走",
         "很生气想哭",
-        "很害怕想逃",
-        "很着急想看"
+        "很着急想看",
+        "很害怕想逃"
       ],
       "marks": 1,
       "py": "wǒ yí gè jiàn bù zǒu dào yuàn zi tàn kàn yí gè jiàn bù biǎo xiàn chū wǒ zěn yàng de xīn qíng",
       "optionsPy": [
         "hěn lèi bù xiǎng zǒu",
         "hěn shēng qì xiǎng kū",
-        "hěn hài pà xiǎng táo",
-        "hěn zháo jí xiǎng kàn"
+        "hěn zháo jí xiǎng kàn",
+        "hěn hài pà xiǎng táo"
       ],
       "ms": "🏃 “Saya melangkah sepantas anak panah ke halaman untuk melihat.” “一个箭步” menunjukkan perasaan “saya” yang bagaimana?",
       "en": "🏃 “I dashed to the yard like an arrow to take a look.” What feeling does “一个箭步” show?",
       "optionsMs": [
         "Penat dan tidak mahu jalan",
         "Marah dan mahu menangis",
-        "Takut dan mahu lari",
-        "Tidak sabar mahu melihat"
+        "Tidak sabar mahu melihat",
+        "Takut dan mahu lari"
       ],
       "optionsEn": [
         "Tired and not wanting to walk",
         "Angry and wanting to cry",
-        "Scared and wanting to run",
-        "Eager to see it"
+        "Eager to see it",
+        "Scared and wanting to run"
       ]
     },
     {
       "q": "🏡 小彩虹“装点了院子”，意思是什么？",
       "options": [
         "把院子弄脏了",
-        "把院子变美了",
+        "把院子扫干净",
         "把院子变大了",
-        "把院子扫干净"
+        "把院子变美了"
       ],
       "marks": 1,
       "py": "xiǎo cǎi hóng zhuāng diǎn le yuàn zi yì si shì shén me",
       "optionsPy": [
         "bǎ yuàn zi nòng zāng le",
-        "bǎ yuàn zi biàn měi le",
+        "bǎ yuàn zi sǎo gān jìng",
         "bǎ yuàn zi biàn dà le",
-        "bǎ yuàn zi sǎo gān jìng"
+        "bǎ yuàn zi biàn měi le"
       ],
       "ms": "🏡 Pelangi kecil “装点了院子”. Apakah maksudnya?",
       "en": "🏡 The little rainbow “装点了院子”. What does this mean?",
       "optionsMs": [
         "Mengotorkan halaman",
-        "Menjadikan halaman cantik",
+        "Menyapu halaman sampai bersih",
         "Membesarkan halaman",
-        "Menyapu halaman sampai bersih"
+        "Menjadikan halaman cantik"
       ],
       "optionsEn": [
         "Made the yard dirty",
-        "Made the yard beautiful",
+        "Swept the yard clean",
         "Made the yard bigger",
-        "Swept the yard clean"
+        "Made the yard beautiful"
       ]
     },
     {
       "q": "👀 爷爷指着小彩虹说：“看，这（　　）爷爷没说谎吧？”",
       "options": [
         "耀眼",
-        "装点",
         "证明",
+        "装点",
         "赠送"
       ],
       "marks": 1,
       "py": "yé ye zhǐ zhe xiǎo cǎi hóng shuō kàn zhè yé ye méi shuō huǎng ba",
       "optionsPy": [
         "yào yǎn",
-        "zhuāng diǎn",
         "zhèng míng",
+        "zhuāng diǎn",
         "zèng sòng"
       ],
       "ms": "👀 Datuk menunjuk pelangi kecil dan berkata: “Tengok, ini (　　) datuk tidak menipu, kan?”",
       "en": "👀 Grandpa pointed at the little rainbow: “Look, this (　　) Grandpa didn't lie, right?”",
       "optionsMs": [
         "耀眼 (menyilaukan)",
-        "装点 (menghiasi)",
         "证明 (membuktikan)",
+        "装点 (menghiasi)",
         "赠送 (menghadiahkan)"
       ],
       "optionsEn": [
         "耀眼 (dazzling)",
-        "装点 (decorates)",
         "证明 (proves)",
+        "装点 (decorates)",
         "赠送 (gives as a gift)"
-      ]
-    },
-    {
-      "q": "📝 莎莉觉得生活很平淡没趣，你会建议她怎么做？",
-      "options": [
-        "留心观察身边事物",
-        "整天待在房间里",
-        "一直玩手机游戏",
-        "只等别人送礼物"
-      ],
-      "marks": 1,
-      "py": "shā lì jué de shēng huó hěn píng dàn méi qù nǐ huì jiàn yì tā zěn me zuò",
-      "optionsPy": [
-        "liú xīn guān chá shēn biān shì wù",
-        "zhěng tiān dài zài fáng jiān lǐ",
-        "yì zhí wán shǒu jī yóu xì",
-        "zhǐ děng bié rén sòng lǐ wù"
-      ],
-      "ms": "📝 Sally rasa hidupnya biasa dan tidak menarik. Apakah cadangan kamu kepadanya?",
-      "en": "📝 Sally feels her life is plain and boring. What would you suggest she do?",
-      "optionsMs": [
-        "Perhatikan benda di sekeliling",
-        "Duduk dalam bilik sepanjang hari",
-        "Main permainan telefon sahaja",
-        "Tunggu orang beri hadiah sahaja"
-      ],
-      "optionsEn": [
-        "Look carefully at things around her",
-        "Stay in her room all day",
-        "Keep playing phone games",
-        "Just wait for presents"
       ]
     }
   ]

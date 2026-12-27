@@ -34,21 +34,11 @@
       "marks": 1
     },
     {
-      "q": "What is the past participle of ‘swim’?",
-      "options": [
-        "swam",
-        "swimmed",
-        "swum",
-        "swimming"
-      ],
-      "marks": 1
-    },
-    {
       "q": "‘Have you ever slept in a tent?’ ‘Yes, I ___.’",
       "options": [
-        "have",
-        "has",
         "do",
+        "has",
+        "have",
         "did"
       ],
       "marks": 1
@@ -56,9 +46,9 @@
     {
       "q": "Put the words in the correct order: ever / been / camping / Have / you",
       "options": [
-        "Have you been ever camping?",
-        "You have ever been camping?",
         "Have you ever been camping?",
+        "You have ever been camping?",
+        "Have you been ever camping?",
         "Have ever you been camping?"
       ],
       "marks": 1
@@ -68,36 +58,26 @@
       "options": [
         "wrote",
         "write",
-        "writing",
-        "written"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "He ___ Mount Kinabalu last year.",
-      "options": [
-        "climbed",
-        "climbs",
-        "have climbed",
-        "has climbed"
+        "written",
+        "writing"
       ],
       "marks": 1
     },
     {
       "q": "Which verb has a past participle that is different from its past simple?",
       "options": [
-        "see",
+        "sleep",
         "play",
         "make",
-        "sleep"
+        "see"
       ],
       "marks": 1
     },
     {
       "q": "Which sentences use the present perfect? I. I’ve tried skiing. II. She went to Paris. III. They have never flown. IV. Has he eaten yet?",
       "options": [
-        "I, II and IV",
         "I, III and IV",
+        "I, II and IV",
         "I, II and III",
         "II, III and IV"
       ],
@@ -106,21 +86,10 @@
     {
       "q": "Study the table. Who should get the job as a coach?",
       "options": [
-        "Nadia",
-        "Ravi",
         "Jessica",
+        "Ravi",
+        "Nadia",
         "Marcus"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-3-adventure-time/S1_Q32.png"
-    },
-    {
-      "q": "What does Marcus need to do before he can get the job?",
-      "options": [
-        "learn first aid",
-        "work with children",
-        "play basketball",
-        "coach football"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-3-adventure-time/S1_Q32.png"
@@ -129,9 +98,9 @@
       "q": "Which sentence about Nadia is true?",
       "options": [
         "She has coached badminton.",
-        "She has never worked with children.",
+        "She has never coached a sport.",
         "She has never learnt first aid.",
-        "She has never coached a sport."
+        "She has never worked with children."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-3-adventure-time/S1_Q32.png"
@@ -140,8 +109,8 @@
       "q": "Ahmad has been to three countries. Bella has been to five. Chen has been to two more countries than Ahmad. Who has visited the most countries?",
       "options": [
         "Bella only",
-        "Bella and Chen",
         "Chen only",
+        "Bella and Chen",
         "Ahmad and Bella"
       ],
       "marks": 1
@@ -149,20 +118,10 @@
     {
       "q": "Have you ever ___ a horse?",
       "options": [
-        "riding",
+        "ridden",
         "rode",
         "ride",
-        "ridden"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "He has ___ to Japan three times.",
-      "options": [
-        "being",
-        "be",
-        "been",
-        "was"
+        "riding"
       ],
       "marks": 1
     },
@@ -170,17 +129,17 @@
       "q": "I have never ___ durian.",
       "options": [
         "eat",
-        "eaten",
+        "ate",
         "eating",
-        "ate"
+        "eaten"
       ],
       "marks": 1
     },
     {
       "q": "‘Has she ever flown in a helicopter?’ ‘No, she ___.’",
       "options": [
-        "hasn’t",
         "haven’t",
+        "hasn’t",
         "isn’t",
         "didn’t"
       ],
@@ -191,18 +150,8 @@
       "options": [
         "wrote",
         "writed",
-        "written",
-        "writing"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence is correct?",
-      "options": [
-        "They has seen a dolphin.",
-        "They seen a dolphin.",
-        "They have saw a dolphin.",
-        "They have seen a dolphin."
+        "writing",
+        "written"
       ],
       "marks": 1
     }

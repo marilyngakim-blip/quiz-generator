@@ -98,63 +98,32 @@
       ]
     },
     {
-      "q": "船边的草把子用什么遮起来？",
-      "options": [
-        "布帘",
-        "树叶",
-        "渔网",
-        "雨伞"
-      ],
-      "marks": 1,
-      "py": "chuán biān de cǎo bǎ zi yòng shén me zhē qǐ lái",
-      "optionsPy": [
-        "bù lián",
-        "shù yè",
-        "yú wǎng",
-        "yǔ sǎn"
-      ],
-      "ms": "Berkas jerami di tepi kapal ditutup dengan apa?",
-      "en": "What covered the straw bundles on the boats?",
-      "optionsMs": [
-        "kain langsir",
-        "daun pokok",
-        "jala ikan",
-        "payung"
-      ],
-      "optionsEn": [
-        "cloth curtains",
-        "leaves",
-        "fishing nets",
-        "umbrellas"
-      ]
-    },
-    {
       "q": "在《草船借箭》中，周瑜为什么总是处处刁难诸葛亮？",
       "options": [
-        "诸葛亮常常骂他",
         "他妒忌诸葛亮的才干",
+        "诸葛亮常常骂他",
         "诸葛亮欠他很多钱",
         "诸葛亮是曹操的人"
       ],
       "marks": 1,
       "py": "zài cǎo chuán jiè jiàn zhōng zhōu yú wèi shén me zǒng shì chù chù diāo nàn zhū gě liàng",
       "optionsPy": [
-        "zhū gě liàng cháng cháng mà tā",
         "tā dù jì zhū gě liàng de cái gàn",
+        "zhū gě liàng cháng cháng mà tā",
         "zhū gě liàng qiàn tā hěn duō qián",
         "zhū gě liàng shì cáo cāo de rén"
       ],
       "ms": "Dalam 《草船借箭》, mengapakah Zhou Yu selalu menyusahkan Zhuge Liang?",
       "en": "In 'Borrowing Arrows with Straw Boats', why did Zhou Yu always make things hard for Zhuge Liang?",
       "optionsMs": [
-        "Zhuge Liang selalu memarahinya",
         "Dia cemburu akan kebolehan Zhuge Liang",
+        "Zhuge Liang selalu memarahinya",
         "Zhuge Liang berhutang banyak dengannya",
         "Zhuge Liang orang Cao Cao"
       ],
       "optionsEn": [
-        "Zhuge Liang often scolded him",
         "He was jealous of Zhuge Liang's talent",
+        "Zhuge Liang often scolded him",
         "Zhuge Liang owed him a lot of money",
         "Zhuge Liang worked for Cao Cao"
       ]
@@ -163,30 +132,30 @@
       "q": "课文《草船借箭》改编自哪一部古典小说？",
       "options": [
         "《水浒传》",
-        "《红楼梦》",
         "《三国演义》",
+        "《红楼梦》",
         "《西游记》"
       ],
       "marks": 1,
       "py": "kè wén cǎo chuán jiè jiàn gǎi biān zì nǎ yí bù gǔ diǎn xiǎo shuō",
       "optionsPy": [
         "shuǐ hǔ zhuàn",
-        "hóng lóu mèng",
         "sān guó yǎn yì",
+        "hóng lóu mèng",
         "xī yóu jì"
       ],
       "ms": "Teks 《草船借箭》 diadaptasi daripada novel klasik yang mana?",
       "en": "The text 'Borrowing Arrows with Straw Boats' is adapted from which classical novel?",
       "optionsMs": [
         "Water Margin (《水浒传》)",
-        "Dream of the Red Chamber (《红楼梦》)",
         "Romance of the Three Kingdoms (《三国演义》)",
+        "Dream of the Red Chamber (《红楼梦》)",
         "Journey to the West (《西游记》)"
       ],
       "optionsEn": [
         "Water Margin",
-        "Dream of the Red Chamber",
         "Romance of the Three Kingdoms",
+        "Dream of the Red Chamber",
         "Journey to the West"
       ]
     },
@@ -219,37 +188,6 @@
         "The tenth day",
         "The third day",
         "The second day"
-      ]
-    },
-    {
-      "q": "天亮以后，诸葛亮吩咐士兵们齐声喊什么？",
-      "options": [
-        "“请把船还给我们”",
-        "“快点儿放箭吧”",
-        "“周瑜将军来了”",
-        "“谢谢曹丞相的箭”"
-      ],
-      "marks": 1,
-      "py": "tiān liàng yǐ hòu zhū gě liàng fēn fù shì bīng men qí shēng hǎn shén me",
-      "optionsPy": [
-        "qǐng bǎ chuán huán gěi wǒ men",
-        "kuài diǎn ér fàng jiàn ba",
-        "zhōu yú jiāng jūn lái le",
-        "xiè xie cáo chéng xiàng de jiàn"
-      ],
-      "ms": "Selepas hari cerah, apakah yang dilaungkan oleh askar-askar?",
-      "en": "What did the soldiers shout together after dawn?",
-      "optionsMs": [
-        "“Pulangkan kapal kami”",
-        "“Cepat panah lagi”",
-        "“Jeneral Zhou Yu sudah tiba”",
-        "“Terima kasih atas anak panah Perdana Menteri Cao”"
-      ],
-      "optionsEn": [
-        "“Give us back our boats”",
-        "“Shoot faster”",
-        "“General Zhou Yu is here”",
-        "“Thank you for the arrows, Chancellor Cao”"
       ]
     },
     {
@@ -287,31 +225,31 @@
       "q": "在《草船借箭》中，周瑜要求诸葛亮在几天内赶造十万支箭？",
       "options": [
         "三天",
-        "十天",
+        "二十天",
         "五天",
-        "二十天"
+        "十天"
       ],
       "marks": 1,
       "py": "zài cǎo chuán jiè jiàn zhōng zhōu yú yāo qiú zhū gě liàng zài jǐ tiān nèi gǎn zào shí wàn zhī jiàn",
       "optionsPy": [
         "sān tiān",
-        "shí tiān",
+        "èr shí tiān",
         "wǔ tiān",
-        "èr shí tiān"
+        "shí tiān"
       ],
       "ms": "Dalam 《草船借箭》, dalam berapa hari Zhou Yu meminta Zhuge Liang membuat 100,000 batang anak panah?",
       "en": "In 'Borrowing Arrows with Straw Boats', within how many days did Zhou Yu ask Zhuge Liang to make 100,000 arrows?",
       "optionsMs": [
         "Tiga hari",
-        "Sepuluh hari",
+        "Dua puluh hari",
         "Lima hari",
-        "Dua puluh hari"
+        "Sepuluh hari"
       ],
       "optionsEn": [
         "Three days",
-        "Ten days",
+        "Twenty days",
         "Five days",
-        "Twenty days"
+        "Ten days"
       ]
     },
     {
@@ -319,92 +257,61 @@
       "options": [
         "让军匠们好好休息",
         "担心材料不够好",
-        "想自己造更多的箭",
-        "让诸葛亮不能按时交箭"
+        "让诸葛亮不能按时交箭",
+        "想自己造更多的箭"
       ],
       "marks": 1,
       "py": "zhōu yú fēn fù jūn jiàng men gù yì tuō yán zào jiàn de cái liào mù dì shì shén me",
       "optionsPy": [
         "ràng jūn jiàng men hǎo hǎo xiū xī",
         "dān xīn cái liào bú gòu hǎo",
-        "xiǎng zì jǐ zào gèng duō de jiàn",
-        "ràng zhū gě liàng bù néng àn shí jiāo jiàn"
+        "ràng zhū gě liàng bù néng àn shí jiāo jiàn",
+        "xiǎng zì jǐ zào gèng duō de jiàn"
       ],
       "ms": "Mengapakah Zhou Yu menyuruh tukang melambatkan bahan membuat panah?",
       "en": "Why did Zhou Yu tell the craftsmen to delay the materials?",
       "optionsMs": [
         "supaya tukang dapat berehat",
         "bimbang bahan tidak bermutu",
-        "mahu membuat lebih banyak panah sendiri",
-        "supaya Zhuge Liang tidak dapat menyerahkan panah tepat pada masanya"
+        "supaya Zhuge Liang tidak dapat menyerahkan panah tepat pada masanya",
+        "mahu membuat lebih banyak panah sendiri"
       ],
       "optionsEn": [
         "to let the craftsmen rest",
         "he worried about the quality",
-        "to make more arrows himself",
-        "so that Zhuge Liang couldn’t deliver on time"
-      ]
-    },
-    {
-      "q": "周瑜长叹一声道：“诸葛亮神机妙算，真叫人佩服！”这时周瑜的心情是怎样的？",
-      "options": [
-        "无奈又佩服",
-        "得意又开心",
-        "轻松又自在",
-        "生气又害怕"
-      ],
-      "marks": 1,
-      "py": "zhōu yú cháng tàn yì shēng dào zhū gě liàng shén jī miào suàn zhēn jiào rén pèi fú zhè shí zhōu yú de xīn qíng shì zěn yàng de",
-      "optionsPy": [
-        "wú nài yòu pèi fú",
-        "dé yì yòu kāi xīn",
-        "qīng sōng yòu zì zài",
-        "shēng qì yòu hài pà"
-      ],
-      "ms": "Zhou Yu mengeluh panjang, \"Zhuge Liang sungguh bijak merancang, sangat mengagumkan!\" Bagaimanakah perasaan Zhou Yu?",
-      "en": "Zhou Yu sighed, 'Zhuge Liang's planning is brilliant; truly admirable!' How did Zhou Yu feel?",
-      "optionsMs": [
-        "Tidak berdaya tetapi kagum",
-        "Bangga dan gembira",
-        "Lega dan selesa",
-        "Marah dan takut"
-      ],
-      "optionsEn": [
-        "Helpless yet full of admiration",
-        "Proud and happy",
-        "Relaxed and at ease",
-        "Angry and afraid"
+        "so that Zhuge Liang couldn’t deliver on time",
+        "to make more arrows himself"
       ]
     },
     {
       "q": "从“江上雾很大，不要轻易出动，以免其中有诈”这句话，可以看出曹操是个怎样的人？",
       "options": [
         "粗心大意",
-        "胆小爱哭",
+        "小心多疑",
         "热情大方",
-        "小心多疑"
+        "胆小爱哭"
       ],
       "marks": 1,
       "py": "cóng jiāng shàng wù hěn dà bú yào qīng yì chū dòng yǐ miǎn qí zhōng yǒu zhà zhè jù huà kě yǐ kàn chū cáo cāo shì gè zěn yàng de rén",
       "optionsPy": [
         "cū xīn dà yì",
-        "dǎn xiǎo ài kū",
+        "xiǎo xīn duō yí",
         "rè qíng dà fāng",
-        "xiǎo xīn duō yí"
+        "dǎn xiǎo ài kū"
       ],
       "ms": "Kata-kata Cao Cao ini menunjukkan dia seorang yang bagaimana?",
       "en": "What does this sentence tell us about Cao Cao?",
       "optionsMs": [
         "cuai",
-        "penakut dan suka menangis",
+        "berhati-hati dan banyak curiga",
         "mesra dan pemurah",
-        "berhati-hati dan banyak curiga"
+        "penakut dan suka menangis"
       ],
       "optionsEn": [
         "careless",
-        "timid and tearful",
+        "careful and suspicious",
         "warm and generous",
-        "careful and suspicious"
+        "timid and tearful"
       ]
     },
     {
@@ -441,94 +348,63 @@
     {
       "q": "鲁肃回去向周瑜复命时“只字不提借船之事”，这说明鲁肃是个怎样的人？",
       "options": [
-        "粗心大意",
         "信守承诺",
+        "粗心大意",
         "爱出风头",
         "胆小怕事"
       ],
       "marks": 1,
       "py": "lǔ sù huí qù xiàng zhōu yú fù mìng shí zhī zì bù tí jiè chuán zhī shì zhè shuō míng lǔ sù shì gè zěn yàng de rén",
       "optionsPy": [
-        "cū xīn dà yì",
         "xìn shǒu chéng nuò",
+        "cū xīn dà yì",
         "ài chū fēng tou",
         "dǎn xiǎo pà shì"
       ],
       "ms": "Lu Su melapor kepada Zhou Yu tetapi \"langsung tidak menyebut tentang meminjamkan kapal\". Apakah sifat Lu Su?",
       "en": "When reporting to Zhou Yu, Lu Su 'did not say a word about lending the boats'. What kind of person is Lu Su?",
       "optionsMs": [
-        "Cuai",
         "Menepati janji",
+        "Cuai",
         "Suka menunjuk-nunjuk",
         "Penakut"
       ],
       "optionsEn": [
-        "Careless",
         "He keeps his promise",
+        "Careless",
         "Likes to show off",
         "Timid"
       ]
     },
     {
-      "q": "诸葛亮笑着回答：“雾这样大，曹操必不敢贸然派兵迎战。”这表现了诸葛亮怎样的性格？",
-      "options": [
-        "胆小怕事",
-        "粗心大意",
-        "沉着冷静",
-        "惊慌失措"
-      ],
-      "marks": 1,
-      "py": "zhū gě liàng xiào zhe huí dá wù zhè yàng dà cáo cāo bì bù gǎn mào rán pài bīng yíng zhàn zhè biǎo xiàn le zhū gě liàng zěn yàng de xìng gé",
-      "optionsPy": [
-        "dǎn xiǎo pà shì",
-        "cū xīn dà yì",
-        "chén zhuó lěng jìng",
-        "jīng huāng shī cuò"
-      ],
-      "ms": "Zhuge Liang menjawab sambil tersenyum, \"Kabus begini tebal, Cao Cao pasti tidak berani menghantar askar.\" Sifat apakah yang ditunjukkan?",
-      "en": "Zhuge Liang answered with a smile, 'The fog is so thick, Cao Cao will not dare send troops.' What trait does this show?",
-      "optionsMs": [
-        "Penakut",
-        "Cuai",
-        "Tenang dan tidak gelabah",
-        "Panik"
-      ],
-      "optionsEn": [
-        "Timid",
-        "Careless",
-        "Calm and composed",
-        "Panicked"
-      ]
-    },
-    {
       "q": "在《草船借箭》中，曹操为什么不敢派兵出来迎战？",
       "options": [
-        "雾大怕其中有诈",
+        "他没有弓箭手",
         "他想和周瑜讲和",
         "他的士兵都睡了",
-        "他没有弓箭手"
+        "雾大怕其中有诈"
       ],
       "marks": 1,
       "py": "zài cǎo chuán jiè jiàn zhōng cáo cāo wèi shén me bù gǎn pài bīng chū lái yíng zhàn",
       "optionsPy": [
-        "wù dà pà qí zhōng yǒu zhà",
+        "tā méi yǒu gōng jiàn shǒu",
         "tā xiǎng hé zhōu yú jiǎng hé",
         "tā de shì bīng dōu shuì le",
-        "tā méi yǒu gōng jiàn shǒu"
+        "wù dà pà qí zhōng yǒu zhà"
       ],
       "ms": "Dalam 《草船借箭》, mengapakah Cao Cao tidak berani menghantar askar keluar berperang?",
       "en": "In 'Borrowing Arrows with Straw Boats', why did Cao Cao not dare to send troops out to fight?",
       "optionsMs": [
-        "Kabus tebal, dia takut ada helah",
+        "Dia tiada pemanah",
         "Dia mahu berdamai dengan Zhou Yu",
         "Askarnya semua tidur",
-        "Dia tiada pemanah"
+        "Kabus tebal, dia takut ada helah"
       ],
       "optionsEn": [
-        "The fog was thick and he feared a trick",
+        "He had no archers",
         "He wanted peace with Zhou Yu",
         "His soldiers were all asleep",
-        "He had no archers"
+        "The fog was thick and he feared a trick"
       ]
     },
     {
@@ -536,30 +412,30 @@
       "options": [
         "避开江上的大风",
         "准备向曹军投降",
-        "让另一边也受箭",
-        "让士兵看清曹军"
+        "让士兵看清曹军",
+        "让另一边也受箭"
       ],
       "marks": 1,
       "py": "zhū gě liàng xià lìng chuán tóu cháo dōng chuán wěi cháo xī bǎ chuán diào guò lái mù dì shì shén me",
       "optionsPy": [
         "bì kāi jiāng shàng de dà fēng",
         "zhǔn bèi xiàng cáo jūn tóu xiáng",
-        "ràng lìng yì biān yě shòu jiàn",
-        "ràng shì bīng kàn qīng cáo jūn"
+        "ràng shì bīng kàn qīng cáo jūn",
+        "ràng lìng yì biān yě shòu jiàn"
       ],
       "ms": "Zhuge Liang mengarahkan kapal dipusingkan, \"haluan ke timur, buritan ke barat\". Apakah tujuannya?",
       "en": "Zhuge Liang ordered the boats turned around, 'bows facing east, sterns facing west'. What was the purpose?",
       "optionsMs": [
         "Mengelak angin kencang di sungai",
         "Bersedia menyerah kepada Cao",
-        "Supaya sebelah lagi juga terkena anak panah",
-        "Supaya askar nampak tentera Cao"
+        "Supaya askar nampak tentera Cao",
+        "Supaya sebelah lagi juga terkena anak panah"
       ],
       "optionsEn": [
         "To avoid strong wind on the river",
         "To prepare to surrender to Cao",
-        "So the other side would also catch arrows",
-        "So the soldiers could see Cao's army"
+        "So the soldiers could see Cao's army",
+        "So the other side would also catch arrows"
       ]
     },
     {
@@ -591,37 +467,6 @@
         "Cao's army could not see clearly and dared not come out",
         "Boats move faster in fog",
         "Cao Cao sleeps on foggy days"
-      ]
-    },
-    {
-      "q": "如果那天没有大雾，诸葛亮的计划最可能怎样？",
-      "options": [
-        "会失败，因为曹军看得清船上的草把子",
-        "会更成功，因为士兵们不必击鼓",
-        "会取消，因为鲁肃不肯借船",
-        "没有分别，因为曹操不在军营里"
-      ],
-      "marks": 1,
-      "py": "rú guǒ nà tiān méi yǒu dà wù zhū gě liàng de jì huà zuì kě néng zěn yàng",
-      "optionsPy": [
-        "huì shī bài yīn wèi cáo jūn kàn de qīng chuán shàng de cǎo bǎ zi",
-        "huì gèng chéng gōng yīn wèi shì bīng men bú bì jī gǔ",
-        "huì qǔ xiāo yīn wèi lǔ sù bù kěn jiè chuán",
-        "méi yǒu fēn bié yīn wèi cáo cāo bú zài jūn yíng lǐ"
-      ],
-      "ms": "Jika hari itu tiada kabus, apakah yang paling mungkin berlaku pada rancangan Zhuge Liang?",
-      "en": "If there had been no fog that day, what would most likely have happened to the plan?",
-      "optionsMs": [
-        "gagal, kerana tentera Cao nampak jerami di kapal",
-        "lebih berjaya, kerana tidak perlu memukul gendang",
-        "dibatalkan, kerana Lu Su tidak meminjamkan kapal",
-        "tiada beza, kerana Cao Cao tiada di kem"
-      ],
-      "optionsEn": [
-        "It would fail, as the enemy could see the straw",
-        "It would work better without drums",
-        "It would be cancelled, as Lu Su wouldn’t lend boats",
-        "No difference, as Cao Cao wasn’t there"
       ]
     }
   ]

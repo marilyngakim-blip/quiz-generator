@@ -98,43 +98,12 @@
       ]
     },
     {
-      "q": "“憔悴”的正确拼音是哪一个？",
-      "options": [
-        "qiāo suì",
-        "qiáo zuì",
-        "jiāo cuì",
-        "qiáo cuì"
-      ],
-      "marks": 1,
-      "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Manakah pinyin yang betul bagi “憔悴”?",
-      "en": "Which is the correct pinyin for “憔悴”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "“慰藉”在马来文里是什么意思？",
       "options": [
-        "pelipur hati",
+        "peraturan, tatatertib",
         "angin dan hujan",
         "pucat dan letih",
-        "peraturan, tatatertib"
+        "pelipur hati"
       ],
       "marks": 1,
       "py": "wèi jiè zài mǎ lái wén lǐ shì shén me yì si",
@@ -162,8 +131,8 @@
     {
       "q": "“qìn rén xīn pí”的正确写法是哪一个？",
       "options": [
-        "沁入心啤",
         "沁人心脾",
+        "沁入心啤",
         "泌人心脾",
         "沁人心皮"
       ],
@@ -193,8 +162,8 @@
     {
       "q": "“疾风____雨”，空格应该填哪个字？",
       "options": [
-        "骤",
         "奏",
+        "骤",
         "聚",
         "皱"
       ],
@@ -222,51 +191,20 @@
       ]
     },
     {
-      "q": "“送餐员”在马来文里是什么意思？",
-      "options": [
-        "topi keledar",
-        "peluh",
-        "penghantar makanan",
-        "belakang badan"
-      ],
-      "marks": 1,
-      "py": "sòng cān yuán zài mǎ lái wén lǐ shì shén me yì si",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Apakah maksud “送餐员” dalam Bahasa Melayu?",
-      "en": "What does “送餐员” mean in Malay?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "哪个词语的意思是“berfikir masak-masak”？",
       "options": [
-        "疾风骤雨",
+        "思前想后",
         "大街小巷",
         "车水马龙",
-        "思前想后"
+        "疾风骤雨"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "jí fēng zhòu yǔ",
+        "sī qián xiǎng hòu",
         "dà jiē xiǎo xiàng",
         "chē shuǐ mǎ lóng",
-        "sī qián xiǎng hòu"
+        "jí fēng zhòu yǔ"
       ],
       "ms": "Perkataan manakah bermaksud “berfikir masak-masak”?",
       "en": "Which word means “think over carefully”?",
@@ -317,10 +255,10 @@
     {
       "q": "“慰藉”的正确拼音是哪一个？",
       "options": [
-        "wèi jiè",
+        "yù jiè",
         "wěi jiē",
         "wèi jí",
-        "yù jiè"
+        "wèi jiè"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -343,37 +281,6 @@
         "",
         "",
         ""
-      ]
-    },
-    {
-      "q": "“他在风里雨里　风尘仆仆”中，“风尘仆仆”形容什么？",
-      "options": [
-        "被大风吹倒",
-        "奔波忙碌很劳累",
-        "衣服干净整齐",
-        "悠闲地散步"
-      ],
-      "marks": 1,
-      "py": "tā zài fēng lǐ yǔ lǐ fēng chén pú pú zhōng fēng chén pú pú xíng róng shén me",
-      "optionsPy": [
-        "bèi dà fēng chuī dào",
-        "bēn bō máng lù hěn láo lèi",
-        "yī fú gān jìng zhěng qí",
-        "yōu xián de sàn bù"
-      ],
-      "ms": "Dalam \"dia dalam angin dan hujan, 风尘仆仆\", apakah yang digambarkan oleh \"风尘仆仆\"?",
-      "en": "In \"he is out in wind and rain, 风尘仆仆\", what does \"风尘仆仆\" describe?",
-      "optionsMs": [
-        "Ditiup jatuh oleh angin",
-        "Penat kerana sibuk berulang-alik",
-        "Pakaian bersih dan kemas",
-        "Bersiar-siar dengan santai"
-      ],
-      "optionsEn": [
-        "Blown over by the wind",
-        "Worn out from rushing about",
-        "Neat, clean clothes",
-        "Strolling leisurely"
       ]
     },
     {
@@ -410,124 +317,93 @@
     {
       "q": "“慰藉”的近义词是什么？",
       "options": [
-        "责骂",
+        "安慰",
         "命令",
         "打扰",
-        "安慰"
+        "责骂"
       ],
       "marks": 1,
       "py": "wèi jiè de jìn yì cí shì shén me",
       "optionsPy": [
-        "zé mà",
+        "ān wèi",
         "mìng lìng",
         "dǎ rǎo",
-        "ān wèi"
+        "zé mà"
       ],
       "ms": "Apakah kata seerti bagi “慰藉”?",
       "en": "What is a synonym of “慰藉”?",
       "optionsMs": [
-        "memarahi",
+        "memujuk, menenangkan",
         "perintah",
         "mengganggu",
-        "memujuk, menenangkan"
+        "memarahi"
       ],
       "optionsEn": [
-        "scold",
+        "comfort",
         "order",
         "disturb",
-        "comfort"
+        "scold"
       ]
     },
     {
       "q": "“憔悴”的反义词是什么？",
       "options": [
         "瘦小",
-        "勇敢",
         "红润",
+        "勇敢",
         "安静"
       ],
       "marks": 1,
       "py": "qiáo cuì de fǎn yì cí shì shén me",
       "optionsPy": [
         "shòu xiǎo",
-        "yǒng gǎn",
         "hóng rùn",
+        "yǒng gǎn",
         "ān jìng"
       ],
       "ms": "Apakah lawan kata bagi “憔悴”?",
       "en": "What is the opposite of “憔悴”?",
       "optionsMs": [
         "kurus kecil",
-        "berani",
         "segar dan kemerah-merahan",
+        "berani",
         "senyap"
       ],
       "optionsEn": [
         "skinny",
-        "brave",
         "rosy",
+        "brave",
         "quiet"
-      ]
-    },
-    {
-      "q": "“一（　）沁人心脾的饮料”括号里应该填哪个量词？",
-      "options": [
-        "条",
-        "罐",
-        "份",
-        "声"
-      ],
-      "marks": 1,
-      "py": "yī qìn rén xīn pí de yǐn liào kuò hào lǐ yīng gāi tián nǎ ge liàng cí",
-      "optionsPy": [
-        "tiáo",
-        "guàn",
-        "fèn",
-        "shēng"
-      ],
-      "ms": "\"Satu (  ) minuman yang menyegarkan\": penjodoh bilangan manakah yang sesuai?",
-      "en": "\"One (  ) of refreshing drink\": which measure word fits?",
-      "optionsMs": [
-        "条 (batang/helai)",
-        "罐 (tin)",
-        "份 (bahagian/hidangan)",
-        "声 (bunyi/ucapan)"
-      ],
-      "optionsEn": [
-        "条 (strip)",
-        "罐 (can)",
-        "份 (portion)",
-        "声 (sound)"
       ]
     },
     {
       "q": "选词填空：这位护士____地照顾病人，从来不喊累。",
       "options": [
-        "兢兢业业",
-        "车水马龙",
         "疾风骤雨",
+        "车水马龙",
+        "兢兢业业",
         "繁荣昌盛"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng zhè wèi hù shì dì zhào gù bìng rén cóng lái bù hǎn lèi",
       "optionsPy": [
-        "jīng jīng yè yè",
-        "chē shuǐ mǎ lóng",
         "jí fēng zhòu yǔ",
+        "chē shuǐ mǎ lóng",
+        "jīng jīng yè yè",
         "fán róng chāng shèng"
       ],
       "ms": "Isi tempat kosong: Jururawat ini menjaga pesakit dengan ____ dan tidak pernah mengeluh.",
       "en": "Fill in the blank: This nurse looks after her patients ____ and never complains.",
       "optionsMs": [
-        "bekerja dengan tekun dan teliti",
-        "jalan yang sibuk dengan kenderaan",
         "angin kencang dan hujan lebat",
+        "jalan yang sibuk dengan kenderaan",
+        "bekerja dengan tekun dan teliti",
         "makmur dan maju"
       ],
       "optionsEn": [
-        "diligent and careful",
-        "heavy traffic",
         "wind and heavy rain",
+        "heavy traffic",
+        "diligent and careful",
         "prosperous"
       ]
     },
@@ -535,31 +411,31 @@
       "q": "选词填空：警察叔叔在____巡逻，保护大家的安全。",
       "options": [
         "沁人心脾",
-        "大街小巷",
+        "容颜憔悴",
         "思前想后",
-        "容颜憔悴"
+        "大街小巷"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng jǐng chá shū shu zài xún luó bǎo hù dà jiā de ān quán",
       "optionsPy": [
         "qìn rén xīn pí",
-        "dà jiē xiǎo xiàng",
+        "róng yán qiáo cuì",
         "sī qián xiǎng hòu",
-        "róng yán qiáo cuì"
+        "dà jiē xiǎo xiàng"
       ],
       "ms": "Isi tempat kosong: Pakcik polis meronda di ____ untuk menjaga keselamatan kita.",
       "en": "Fill in the blank: The police patrol ____ to keep everyone safe.",
       "optionsMs": [
         "menyegarkan",
-        "setiap jalan dan lorong",
+        "wajah pucat dan letih",
         "berfikir masak-masak",
-        "wajah pucat dan letih"
+        "setiap jalan dan lorong"
       ],
       "optionsEn": [
         "refreshing",
-        "every street and lane",
+        "look worn and pale",
         "think over carefully",
-        "look worn and pale"
+        "every street and lane"
       ]
     },
     {
@@ -567,61 +443,30 @@
       "options": [
         "大街小巷",
         "沁人心脾",
-        "繁荣昌盛",
-        "风尘仆仆"
+        "风尘仆仆",
+        "繁荣昌盛"
       ],
       "marks": 1,
       "py": "biǎo gē dā le shí xiǎo shí de cháng tú bā shì yí dào jiā jiù gǎn lái kàn wài pó nǎ ge cí yǔ zuì shì hé xíng róng tā",
       "optionsPy": [
         "dà jiē xiǎo xiàng",
         "qìn rén xīn pí",
-        "fán róng chāng shèng",
-        "fēng chén pú pú"
+        "fēng chén pú pú",
+        "fán róng chāng shèng"
       ],
       "ms": "Abang sepupu menaiki bas selama sepuluh jam dan terus melawat nenek. Perkataan manakah paling sesuai?",
       "en": "My cousin rode a bus for ten hours and came straight to see Grandma. Which phrase describes him best?",
       "optionsMs": [
         "setiap jalan dan lorong",
         "menyegarkan",
-        "makmur dan maju",
-        "penat dan berdebu kerana perjalanan"
+        "penat dan berdebu kerana perjalanan",
+        "makmur dan maju"
       ],
       "optionsEn": [
         "every street and lane",
         "refreshing",
-        "prosperous",
-        "travel-worn"
-      ]
-    },
-    {
-      "q": "哪一句正确使用了“车水马龙”？",
-      "options": [
-        "爸爸车水马龙地修理水管。",
-        "下班时间，市中心车水马龙。",
-        "这条小河里有很多车水马龙。",
-        "深夜的乡村安静得车水马龙。"
-      ],
-      "marks": 1,
-      "py": "nǎ yí jù zhèng què shǐ yòng le chē shuǐ mǎ lóng",
-      "optionsPy": [
-        "bà ba chē shuǐ mǎ lóng de xiū lǐ shuǐ guǎn",
-        "xià bān shí jiān shì zhōng xīn chē shuǐ mǎ lóng",
-        "zhè tiáo xiǎo hé lǐ yǒu hěn duō chē shuǐ mǎ lóng",
-        "shēn yè de xiāng cūn ān jìng de chē shuǐ mǎ lóng"
-      ],
-      "ms": "Ayat manakah menggunakan “车水马龙” dengan betul?",
-      "en": "Which sentence uses “车水马龙” correctly?",
-      "optionsMs": [
-        "Ayah membaiki paip dengan sibuk kenderaan.",
-        "Waktu pulang kerja, pusat bandar sibuk dengan kenderaan.",
-        "Sungai kecil ini ada banyak kenderaan yang sibuk.",
-        "Kampung pada tengah malam senyap seperti jalan yang sibuk."
-      ],
-      "optionsEn": [
-        "Dad fixed the pipe in heavy traffic.",
-        "After work the city centre is full of traffic.",
-        "This stream has a lot of heavy traffic.",
-        "The village at midnight is as quiet as heavy traffic."
+        "travel-worn",
+        "prosperous"
       ]
     }
   ]

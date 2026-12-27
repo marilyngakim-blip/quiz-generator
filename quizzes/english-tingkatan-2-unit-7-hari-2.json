@@ -34,22 +34,12 @@
       "marks": 1
     },
     {
-      "q": "Farah isn’t at home now. She has ___ to the library.",
-      "options": [
-        "went",
-        "go",
-        "been",
-        "gone"
-      ],
-      "marks": 1
-    },
-    {
       "q": "I’ve ___ to Penang twice. It’s a beautiful place.",
       "options": [
         "go",
         "gone",
-        "been",
-        "went"
+        "went",
+        "been"
       ],
       "marks": 1
     },
@@ -57,8 +47,8 @@
       "q": "Which sentence is correct?",
       "options": [
         "We seen that film yesterday.",
-        "We saw that film yesterday.",
         "We have seen that film yesterday.",
+        "We saw that film yesterday.",
         "We have saw that film yesterday."
       ],
       "marks": 1
@@ -66,30 +56,19 @@
     {
       "q": "This is my first time in London. Which sentence has the same meaning?",
       "options": [
-        "I’ve never been to London before.",
         "I was in London last year.",
+        "I’ve never been to London before.",
         "I’ve gone to London many times.",
         "I’ve been to London before."
       ],
       "marks": 1
     },
     {
-      "q": "What haven’t Jason and his uncle done yet?",
-      "options": [
-        "crossed a bridge",
-        "seen the sea",
-        "met any people",
-        "climbed any hills"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q25.png"
-    },
-    {
       "q": "Which statement about the trip is true?",
       "options": [
-        "Jason has often travelled like this.",
-        "Jason’s bicycle has broken down.",
         "The uncle’s bicycle has had problems.",
+        "Jason’s bicycle has broken down.",
+        "Jason has often travelled like this.",
         "They have cycled for five days."
       ],
       "marks": 1,
@@ -99,9 +78,9 @@
       "q": "How does Jason feel about the trip?",
       "options": [
         "sad but calm",
-        "bored and lonely",
+        "tired but happy",
         "angry and hungry",
-        "tired but happy"
+        "bored and lonely"
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q25.png"
@@ -110,29 +89,19 @@
       "q": "‘Have you ever been to Japan?’ ‘No, but I’d love to!’ What do we know about the second speaker?",
       "options": [
         "The speaker doesn’t like travelling.",
-        "The speaker wants to visit Japan.",
         "The speaker lives in Japan now.",
+        "The speaker wants to visit Japan.",
         "The speaker has just come back from Japan."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is the mistake in ‘I have visited Melaka last year’?",
-      "options": [
-        "‘last year’ should be ‘since last year’",
-        "‘Melaka’ should be ‘to Melaka’",
-        "‘have visited’ should be ‘visited’",
-        "‘have visited’ should be ‘has visited’"
       ],
       "marks": 1
     },
     {
       "q": "She has ___ to Sabah three times.",
       "options": [
-        "been",
+        "gone",
         "went",
         "go",
-        "gone"
+        "been"
       ],
       "marks": 1
     },
@@ -157,16 +126,6 @@
       "marks": 1
     },
     {
-      "q": "I ___ to Langkawi last December.",
-      "options": [
-        "have gone",
-        "have been",
-        "go",
-        "went"
-      ],
-      "marks": 1
-    },
-    {
       "q": "We are still on the bus. We haven’t arrived ___.",
       "options": [
         "yet",
@@ -180,9 +139,9 @@
       "q": "‘Have you ever flown in a plane?’ ‘Yes, I ___.’",
       "options": [
         "did",
-        "has",
+        "have",
         "am",
-        "have"
+        "has"
       ],
       "marks": 1
     },
@@ -190,19 +149,9 @@
       "q": "What is the past participle of ‘fly’?",
       "options": [
         "flew",
-        "flown",
         "flying",
+        "flown",
         "flied"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence is correct?",
-      "options": [
-        "I have travelled by train many times last year.",
-        "I have travel by train many times.",
-        "I have travelled by train many times.",
-        "I has travelled by train many times."
       ],
       "marks": 1
     }

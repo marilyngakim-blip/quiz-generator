@@ -129,43 +129,12 @@
       ]
     },
     {
-      "q": "🎄 《不一样的表演》写的是什么音乐会？",
-      "options": [
-        "新年音乐会",
-        "开斋节音乐会",
-        "中秋音乐会",
-        "圣诞音乐会"
-      ],
-      "marks": 1,
-      "py": "bù yí yàng de biǎo yǎn xiě de shì shén me yīn yuè huì",
-      "optionsPy": [
-        "xīn nián yīn yuè huì",
-        "kāi zhāi jié yīn yuè huì",
-        "zhōng qiū yīn yuè huì",
-        "shèng dàn yīn yuè huì"
-      ],
-      "ms": "🎄 《不一样的表演》(Persembahan yang Berbeza) menceritakan konsert apa?",
-      "en": "🎄 《不一样的表演》(A Different Kind of Show) is about which concert?",
-      "optionsMs": [
-        "Konsert Tahun Baharu",
-        "Konsert Hari Raya",
-        "Konsert Pertengahan Musim Luruh",
-        "Konsert Krismas"
-      ],
-      "optionsEn": [
-        "A New Year concert",
-        "A Hari Raya concert",
-        "A Mid-Autumn concert",
-        "A Christmas concert"
-      ]
-    },
-    {
       "q": "🦒 看图。《特别任务》里，作者和姐姐最后选择去哪里旅行？",
       "options": [
         "华都牙也",
         "居銮",
-        "太平",
-        "吉隆坡"
+        "吉隆坡",
+        "太平"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-20/Q6.png",
@@ -173,22 +142,22 @@
       "optionsPy": [
         "huá dōu yá yě",
         "jū luán",
-        "tài píng",
-        "jí lóng pō"
+        "jí lóng pō",
+        "tài píng"
       ],
       "ms": "🦒 Lihat gambar. Dalam 《特别任务》, ke manakah penulis dan kakaknya akhirnya memilih untuk melancong?",
       "en": "🦒 Look at the picture. In 《特别任务》, where did the writer and the older sister finally choose to travel?",
       "optionsMs": [
         "Batu Gajah",
         "Kluang",
-        "Taiping",
-        "Kuala Lumpur"
+        "Kuala Lumpur",
+        "Taiping"
       ],
       "optionsEn": [
         "Batu Gajah",
         "Kluang",
-        "Taiping",
-        "Kuala Lumpur"
+        "Kuala Lumpur",
+        "Taiping"
       ]
     },
     {
@@ -196,123 +165,92 @@
       "options": [
         "海里的鱼儿",
         "大象和老虎",
-        "高高的双塔楼",
-        "成群的羊儿"
+        "成群的羊儿",
+        "高高的双塔楼"
       ],
       "marks": 1,
       "py": "zuò zhě xiǎng qù jū luán de nóng chǎng kàn shén me",
       "optionsPy": [
         "hǎi lǐ de yú ér",
         "dà xiàng hé lǎo hǔ",
-        "gāo gāo de shuāng tǎ lóu",
-        "chéng qún de yáng ér"
+        "chéng qún de yáng ér",
+        "gāo gāo de shuāng tǎ lóu"
       ],
       "ms": "🐑 Penulis mahu ke ladang di Kluang untuk melihat apa?",
       "en": "🐑 What did the writer want to see at the farm in Kluang?",
       "optionsMs": [
         "ikan di laut",
         "gajah dan harimau",
-        "menara berkembar",
-        "kawanan kambing"
+        "kawanan kambing",
+        "menara berkembar"
       ],
       "optionsEn": [
         "fish in the sea",
         "elephants and tigers",
-        "the tall Twin Towers",
-        "herds of goats"
+        "herds of goats",
+        "the tall Twin Towers"
       ]
     },
     {
       "q": "🗺️ 爸爸让作者和姐姐安排行程。这个特别任务让他们学会什么？",
       "options": [
         "想买什么就买",
-        "理财和分工合作",
+        "只听自己的意见",
         "让爸爸帮忙做完",
-        "只听自己的意见"
+        "理财和分工合作"
       ],
       "marks": 1,
       "py": "bà ba ràng zuò zhě hé jiě jie ān pái xíng chéng zhè ge tè bié rèn wù ràng tā men xué huì shén me",
       "optionsPy": [
         "xiǎng mǎi shén me jiù mǎi",
-        "lǐ cái hé fēn gōng hé zuò",
+        "zhǐ tīng zì jǐ de yì jiàn",
         "ràng bà ba bāng máng zuò wán",
-        "zhǐ tīng zì jǐ de yì jiàn"
+        "lǐ cái hé fēn gōng hé zuò"
       ],
       "ms": "🗺️ Ayah menyuruh penulis dan kakaknya merancang perjalanan. Apakah yang mereka pelajari daripada tugas istimewa ini?",
       "en": "🗺️ Dad asked the writer and the older sister to plan the trip. What did this special task teach them?",
       "optionsMs": [
         "Beli apa sahaja yang diingini",
-        "Mengurus wang dan bekerjasama",
+        "Dengar pendapat sendiri sahaja",
         "Minta ayah siapkan semuanya",
-        "Dengar pendapat sendiri sahaja"
+        "Mengurus wang dan bekerjasama"
       ],
       "optionsEn": [
         "Buy whatever they want",
-        "Managing money and working together",
+        "Only listen to themselves",
         "Let Dad do it all",
-        "Only listen to themselves"
+        "Managing money and working together"
       ]
     },
     {
       "q": "🤝 为什么作者和姐姐最后选择去太平？",
       "options": [
         "那里可以挤羊奶",
-        "那里的旅费最贵",
         "两人想看的都有",
+        "那里的旅费最贵",
         "爸爸不准去别处"
       ],
       "marks": 1,
       "py": "wèi shén me zuò zhě hé jiě jie zuì hòu xuǎn zé qù tài píng",
       "optionsPy": [
         "nà lǐ kě yǐ jǐ yáng nǎi",
-        "nà lǐ de lǚ fèi zuì guì",
         "liǎng rén xiǎng kàn de dōu yǒu",
+        "nà lǐ de lǚ fèi zuì guì",
         "bà ba bù zhǔn qù bié chù"
       ],
       "ms": "🤝 Mengapakah penulis dan kakaknya akhirnya memilih Taiping?",
       "en": "🤝 Why did the writer and the older sister finally choose Taiping?",
       "optionsMs": [
         "Boleh memerah susu kambing di sana",
-        "Kos perjalanan ke sana paling mahal",
         "Ada tempat yang kedua-duanya mahu lihat",
+        "Kos perjalanan ke sana paling mahal",
         "Ayah tidak benarkan ke tempat lain"
       ],
       "optionsEn": [
         "They can milk goats there",
-        "It is the most expensive trip",
         "It has what both of them want to see",
+        "It is the most expensive trip",
         "Dad would not allow other places"
-      ]
-    },
-    {
-      "q": "💡 主持人说“音乐是盲人心中的光”。这句话是什么意思？",
-      "options": [
-        "音乐让他们感受美",
-        "音乐会发出亮光",
-        "音乐能治好眼睛",
-        "盲人在黑暗中唱歌"
-      ],
-      "marks": 1,
-      "py": "zhǔ chí rén shuō yīn yuè shì máng rén xīn zhōng de guāng zhè jù huà shì shén me yì si",
-      "optionsPy": [
-        "yīn yuè ràng tā men gǎn shòu měi",
-        "yīn yuè huì fā chū liàng guāng",
-        "yīn yuè néng zhì hǎo yǎn jīng",
-        "máng rén zài hēi àn zhōng chàng gē"
-      ],
-      "ms": "💡 Pengacara berkata “Muzik ialah cahaya dalam hati orang buta”. Apakah maksudnya?",
-      "en": "💡 The host said “Music is the light in blind people's hearts”. What does this mean?",
-      "optionsMs": [
-        "Muzik membuat mereka merasai keindahan",
-        "Muzik mengeluarkan cahaya",
-        "Muzik boleh menyembuhkan mata",
-        "Orang buta menyanyi dalam gelap"
-      ],
-      "optionsEn": [
-        "Music lets them feel beauty",
-        "Music gives off light",
-        "Music can cure their eyes",
-        "Blind people sing in the dark"
       ]
     }
   ]

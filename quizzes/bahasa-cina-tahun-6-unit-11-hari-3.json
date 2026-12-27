@@ -98,82 +98,51 @@
       ]
     },
     {
-      "q": "“大呼小叫”在马来文里是什么意思？",
-      "options": [
-        "menjerit-jerit",
-        "terhuyung-hayang",
-        "meniru perbuatan orang",
-        "sangat ketakutan"
-      ],
-      "marks": 1,
-      "py": "dà hū xiǎo jiào zài mǎ lái wén lǐ shì shén me yì si",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Apakah maksud “大呼小叫” dalam Bahasa Melayu?",
-      "en": "What does “大呼小叫” mean in Malay?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "石灰是什么颜色的？",
       "options": [
-        "黑色",
+        "白色",
         "绿色",
         "红色",
-        "白色"
+        "黑色"
       ],
       "marks": 1,
       "py": "shí huī shì shén me yán sè de",
       "optionsPy": [
-        "hēi sè",
+        "bái sè",
         "lǜ sè",
         "hóng sè",
-        "bái sè"
+        "hēi sè"
       ],
       "ms": "Batu kapur berwarna apa?",
       "en": "What colour is lime?",
       "optionsMs": [
-        "hitam",
+        "putih",
         "hijau",
         "merah",
-        "putih"
+        "hitam"
       ],
       "optionsEn": [
-        "black",
+        "white",
         "green",
         "red",
-        "white"
+        "black"
       ]
     },
     {
       "q": "哪个词语的意思是“tanggungjawab”？",
       "options": [
         "束缚",
-        "责任",
+        "出走",
         "纠缠",
-        "出走"
+        "责任"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "shù fù",
-        "zé rèn",
+        "chū zǒu",
         "jiū chán",
-        "chū zǒu"
+        "zé rèn"
       ],
       "ms": "Perkataan manakah bermaksud “tanggungjawab”?",
       "en": "Which word means “responsibility”?",
@@ -194,51 +163,20 @@
       "q": "哪个词语的意思是“sangat ketakutan”？",
       "options": [
         "声势浩大",
-        "争先恐后",
         "惊恐万状",
+        "争先恐后",
         "马不停蹄"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "shēng shì hào dà",
-        "zhēng xiān kǒng hòu",
         "jīng kǒng wàn zhuàng",
+        "zhēng xiān kǒng hòu",
         "mǎ bù tíng tí"
       ],
       "ms": "Perkataan manakah bermaksud “sangat ketakutan”?",
       "en": "Which word means “terrified”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
-      "q": "“要留清____在人间”，空格应该填哪个字？",
-      "options": [
-        "白",
-        "百",
-        "拍",
-        "自"
-      ],
-      "marks": 1,
-      "py": "yào liú qīng zài rén jiān kòng gé yīng gāi tián nǎ ge zì",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Huruf manakah melengkapkan “要留清____在人间”?",
-      "en": "Which character completes “要留清____在人间”?",
       "optionsMs": [
         "",
         "",
@@ -318,92 +256,61 @@
       "q": "“高贵的皮鞋争先恐后地踏过水坑”运用了什么修辞手法？",
       "options": [
         "比喻",
-        "拟人",
         "设问",
+        "拟人",
         "夸张"
       ],
       "marks": 1,
       "py": "gāo guì de pí xié zhēng xiān kǒng hòu de tà guò shuǐ kēng yùn yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
         "bǐ yù",
-        "nǐ rén",
         "shè wèn",
+        "nǐ rén",
         "kuā zhāng"
       ],
       "ms": "\"Kasut kulit yang mewah berebut-rebut melangkah melepasi lopak air\" menggunakan gaya bahasa apa?",
       "en": "\"The fancy leather shoes scrambled to step over the puddles\" uses which figure of speech?",
       "optionsMs": [
         "Simile/metafora",
-        "Personifikasi",
         "Soal jawab sendiri",
+        "Personifikasi",
         "Hiperbola"
       ],
       "optionsEn": [
         "Metaphor/simile",
-        "Personification",
         "Self-answered question",
+        "Personification",
         "Exaggeration"
-      ]
-    },
-    {
-      "q": "把“风吹动树叶”改成拟人句，哪一句最好？",
-      "options": [
-        "风吹动了绿色的树叶。",
-        "树叶被风吹得很快很远。",
-        "风很大，树叶掉在地上。",
-        "风儿拉着树叶跳起舞来。"
-      ],
-      "marks": 1,
-      "py": "bǎ fēng chuī dòng shù yè gǎi chéng nǐ rén jù nǎ yí jù zuì hǎo",
-      "optionsPy": [
-        "fēng chuī dòng le lǜ sè de shù yè",
-        "shù yè bèi fēng chuī de hěn kuài hěn yuǎn",
-        "fēng hěn dà shù yè diào zài dì shàng",
-        "fēng ér lā zhe shù yè tiào qǐ wǔ lái"
-      ],
-      "ms": "Tukarkan “Angin meniup daun” kepada ayat personifikasi. Manakah terbaik?",
-      "en": "Turn “The wind blows the leaves” into personification. Which is best?",
-      "optionsMs": [
-        "Angin meniup daun yang hijau.",
-        "Daun diterbangkan jauh oleh angin.",
-        "Angin kuat, daun gugur ke tanah.",
-        "Angin memegang tangan daun lalu menari."
-      ],
-      "optionsEn": [
-        "The wind blew the green leaves.",
-        "The leaves were blown far and fast.",
-        "The wind was strong and leaves fell.",
-        "The wind took the leaves by the hand and danced."
       ]
     },
     {
       "q": "“想象是一双翅膀，它能带我们到任何地方。”这句话运用了什么修辞手法？",
       "options": [
-        "反问",
-        "排比",
         "比喻",
+        "排比",
+        "反问",
         "设问"
       ],
       "marks": 1,
       "py": "xiǎng xiàng shì yì shuāng chì bǎng tā néng dài wǒ men dào rèn hé dì fāng zhè jù huà yùn yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
-        "fǎn wèn",
-        "pái bǐ",
         "bǐ yù",
+        "pái bǐ",
+        "fǎn wèn",
         "shè wèn"
       ],
       "ms": "\"Imaginasi ialah sepasang sayap, ia boleh membawa kita ke mana-mana.\" Gaya bahasa apakah yang digunakan?",
       "en": "\"Imagination is a pair of wings that can take us anywhere.\" Which figure of speech is used?",
       "optionsMs": [
-        "Soalan retorik",
-        "Pengulangan selari",
         "Metafora (perbandingan)",
+        "Pengulangan selari",
+        "Soalan retorik",
         "Soal jawab sendiri"
       ],
       "optionsEn": [
-        "Rhetorical question",
-        "Parallelism",
         "Metaphor",
+        "Parallelism",
+        "Rhetorical question",
         "Self-answered question"
       ]
     },
@@ -411,93 +318,62 @@
       "q": "“烈火焚烧若等闲”中的“若等闲”是什么意思？",
       "options": [
         "等着休息的时间",
-        "非常害怕的样子",
+        "好像很平常的事",
         "没有事情可以做",
-        "好像很平常的事"
+        "非常害怕的样子"
       ],
       "marks": 1,
       "py": "liè huǒ fén shāo ruò děng xián zhōng de ruò děng xián shì shén me yì si",
       "optionsPy": [
         "děng zhe xiū xī de shí jiān",
-        "fēi cháng hài pà de yàng zi",
+        "hǎo xiàng hěn píng cháng de shì",
         "méi yǒu shì qing kě yǐ zuò",
-        "hǎo xiàng hěn píng cháng de shì"
+        "fēi cháng hài pà de yàng zi"
       ],
       "ms": "Apakah maksud “若等闲” dalam “烈火焚烧若等闲”?",
       "en": "What does “若等闲” mean in “烈火焚烧若等闲”?",
       "optionsMs": [
         "menunggu masa rehat",
-        "kelihatan sangat takut",
+        "seperti perkara biasa sahaja",
         "tiada kerja",
-        "seperti perkara biasa sahaja"
+        "kelihatan sangat takut"
       ],
       "optionsEn": [
         "waiting for a break",
-        "looking very afraid",
+        "as if it were nothing special",
         "having nothing to do",
-        "as if it were nothing special"
+        "looking very afraid"
       ]
     },
     {
       "q": "哪一句话运用了拟人手法？",
       "options": [
         "小草像一张绿色的大地毯。",
-        "小草从土里探出头来，向我微笑。",
+        "小草是绿色的，长在公园里。",
         "小草需要阳光、空气和水。",
-        "小草是绿色的，长在公园里。"
+        "小草从土里探出头来，向我微笑。"
       ],
       "marks": 1,
       "py": "nǎ yí jù huà yùn yòng le nǐ rén shǒu fǎ",
       "optionsPy": [
         "xiǎo cǎo xiàng yì zhāng lǜ sè de dà dì tǎn",
-        "xiǎo cǎo cóng tǔ lǐ tàn chū tóu lái xiàng wǒ wēi xiào",
+        "xiǎo cǎo shì lǜ sè de zhǎng zài gōng yuán lǐ",
         "xiǎo cǎo xū yào yáng guāng kōng qì hé shuǐ",
-        "xiǎo cǎo shì lǜ sè de zhǎng zài gōng yuán lǐ"
+        "xiǎo cǎo cóng tǔ lǐ tàn chū tóu lái xiàng wǒ wēi xiào"
       ],
       "ms": "Ayat manakah menggunakan personifikasi?",
       "en": "Which sentence uses personification?",
       "optionsMs": [
         "Rumput seperti permaidani hijau yang besar.",
-        "Rumput menjenguk dari tanah dan tersenyum kepada saya.",
+        "Rumput berwarna hijau dan tumbuh di taman.",
         "Rumput perlukan cahaya, udara dan air.",
-        "Rumput berwarna hijau dan tumbuh di taman."
+        "Rumput menjenguk dari tanah dan tersenyum kepada saya."
       ],
       "optionsEn": [
         "The grass is like a big green carpet.",
-        "The grass poked its head out and smiled at me.",
+        "The grass is green and grows in the park.",
         "Grass needs sunlight, air and water.",
-        "The grass is green and grows in the park."
-      ]
-    },
-    {
-      "q": "“橡皮____说：‘我天天擦呀擦，身体越来越小了！’”填入哪个词语最像人的表现？",
-      "options": [
-        "四方形",
-        "五毛钱",
-        "叹着气",
-        "白色的"
-      ],
-      "marks": 1,
-      "py": "xiàng pí shuō wǒ tiān tiān cā ya cā shēn tǐ yuè lái yuè xiǎo le tián rù nǎ ge cí yǔ zuì xiàng rén de biǎo xiàn",
-      "optionsPy": [
-        "sì fāng xíng",
-        "wǔ máo qián",
-        "tàn zhe qì",
-        "bái sè de"
-      ],
-      "ms": "“Pemadam ____ berkata: ‘Setiap hari saya memadam, badan saya semakin kecil!’” Perkataan manakah paling sesuai untuk personifikasi?",
-      "en": "“The eraser ____ said, ‘I rub every day and I’m getting smaller!’” Which word makes it most human?",
-      "optionsMs": [
-        "segi empat",
-        "lima puluh sen",
-        "sambil mengeluh",
-        "putih"
-      ],
-      "optionsEn": [
-        "square",
-        "fifty sen",
-        "with a sigh",
-        "white"
+        "The grass poked its head out and smiled at me."
       ]
     },
     {
@@ -535,31 +411,31 @@
       "q": "“粉身碎骨浑不怕，要留清白在人间”表达了诗人怎样的精神？",
       "options": [
         "只想卖个好的价钱",
-        "不怕牺牲，坚守清白",
+        "喜欢住在深山里面",
         "怕吃苦就躲起来了",
-        "喜欢住在深山里面"
+        "不怕牺牲，坚守清白"
       ],
       "marks": 1,
       "py": "fěn shēn suì gǔ hún bú pà yào liú qīng bái zài rén jiān biǎo dá le shī rén zěn yàng de jīng shén",
       "optionsPy": [
         "zhǐ xiǎng mài gè hǎo de jià qián",
-        "bú pà xī shēng jiān shǒu qīng bái",
+        "xǐ huan zhù zài shēn shān lǐ miàn",
         "pà chī kǔ jiù duǒ qǐ lái le",
-        "xǐ huan zhù zài shēn shān lǐ miàn"
+        "bú pà xī shēng jiān shǒu qīng bái"
       ],
       "ms": "\"Hancur badan pun tidak takut, asalkan nama bersih kekal di dunia.\" Semangat apakah yang ditunjukkan penyair?",
       "en": "\"Not afraid to be crushed to powder, so long as purity remains in the world.\" What spirit does the poet show?",
       "optionsMs": [
         "Hanya mahu jual dengan harga tinggi",
-        "Tidak takut berkorban, kekal jujur",
+        "Suka tinggal di gunung",
         "Takut susah lalu bersembunyi",
-        "Suka tinggal di gunung"
+        "Tidak takut berkorban, kekal jujur"
       ],
       "optionsEn": [
         "Only wants a good selling price",
-        "Unafraid of sacrifice, stays pure",
+        "Likes living deep in the mountains",
         "Fears hardship and hides",
-        "Likes living deep in the mountains"
+        "Unafraid of sacrifice, stays pure"
       ]
     },
     {
@@ -591,37 +467,6 @@
         "The owner learnt to care for his stationery, and it all came back.",
         "It all vanished and the owner bought new things.",
         "The pencil outran the eraser and won."
-      ]
-    },
-    {
-      "q": "同学想请小明帮忙作弊，小明拒绝了。哪一句诗最适合称赞他？",
-      "options": [
-        "要留清白在人间",
-        "西湖歌舞几时休",
-        "暖风熏得游人醉",
-        "但悲不见九州同"
-      ],
-      "marks": 1,
-      "py": "tóng xué xiǎng qǐng xiǎo míng bāng máng zuò bì xiǎo míng jù jué le nǎ yí jù shī zuì shì hé chēng zàn tā",
-      "optionsPy": [
-        "yào liú qīng bái zài rén jiān",
-        "xī hú gē wǔ jǐ shí xiū",
-        "nuǎn fēng xūn de yóu rén zuì",
-        "dàn bēi bú jiàn jiǔ zhōu tóng"
-      ],
-      "ms": "Rakan meminta Xiao Ming membantunya meniru dalam peperiksaan tetapi dia menolak. Baris puisi manakah sesuai memujinya?",
-      "en": "A classmate asked Xiaoming to help him cheat, but he refused. Which line best praises him?",
-      "optionsMs": [
-        "mahu meninggalkan kebersihan diri di dunia",
-        "bilakah tarian di Tasik Barat berhenti",
-        "angin hangat membuat pelancong leka",
-        "cuma sedih tidak melihat negara bersatu"
-      ],
-      "optionsEn": [
-        "to leave its purity in the world",
-        "when will the songs on West Lake end",
-        "the warm breeze leaves visitors drunk",
-        "I only grieve not to see the nation united"
       ]
     }
   ]

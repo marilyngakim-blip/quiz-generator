@@ -129,65 +129,34 @@
       ]
     },
     {
-      "q": "🐕 老鼠们一直想找机会（　　）棕狗。",
-      "options": [
-        "教训",
-        "点拨",
-        "录取",
-        "记录"
-      ],
-      "marks": 1,
-      "py": "lǎo shǔ men yì zhí xiǎng zhǎo jī huì zōng gǒu",
-      "optionsPy": [
-        "jiào xùn",
-        "diǎn bō",
-        "lù qǔ",
-        "jì lù"
-      ],
-      "ms": "🐕 Tikus-tikus sentiasa mencari peluang untuk (　　) anjing perang itu.",
-      "en": "🐕 The mice were always looking for a chance to (　　) the brown dog.",
-      "optionsMs": [
-        "教训 (memberi pengajaran)",
-        "点拨 (memberi petunjuk)",
-        "录取 (menerima masuk)",
-        "记录 (mencatat)"
-      ],
-      "optionsEn": [
-        "教训 (teach a lesson)",
-        "点拨 (give hints)",
-        "录取 (admit/enrol)",
-        "记录 (record)"
-      ]
-    },
-    {
       "q": "😄 蚂蚁们找到婴儿鞋，“心花怒放”。“心花怒放”是什么意思？",
       "options": [
-        "心里非常害怕",
+        "心里非常高兴",
         "花儿开得很美",
         "心里非常生气",
-        "心里非常高兴"
+        "心里非常害怕"
       ],
       "marks": 1,
       "py": "mǎ yǐ men zhǎo dào yīng ér xié xīn huā nù fàng xīn huā nù fàng shì shén me yì si",
       "optionsPy": [
-        "xīn lǐ fēi cháng hài pà",
+        "xīn lǐ fēi cháng gāo xìng",
         "huā ér kāi de hěn měi",
         "xīn lǐ fēi cháng shēng qì",
-        "xīn lǐ fēi cháng gāo xìng"
+        "xīn lǐ fēi cháng hài pà"
       ],
       "ms": "😄 Semut-semut menjumpai kasut bayi dan “心花怒放”. Apakah maksud “心花怒放”?",
       "en": "😄 The ants found the baby shoe and were “心花怒放”. What does “心花怒放” mean?",
       "optionsMs": [
-        "Sangat takut",
+        "Sangat gembira",
         "Bunga berkembang dengan cantik",
         "Sangat marah",
-        "Sangat gembira"
+        "Sangat takut"
       ],
       "optionsEn": [
-        "Very scared",
+        "Overjoyed",
         "Flowers bloom beautifully",
         "Very angry",
-        "Overjoyed"
+        "Very scared"
       ]
     },
     {
@@ -195,68 +164,68 @@
       "options": [
         "生气地大叫",
         "哭得很伤心",
-        "忍不住笑出来",
-        "说不出话来"
+        "说不出话来",
+        "忍不住笑出来"
       ],
       "marks": 1,
       "py": "kàn dào wō niú rèn zhēn de mú yàng wǒ men huì yǎ rán shī xiào yǎ rán shī xiào shì shén me yì si",
       "optionsPy": [
         "shēng qì de dà jiào",
         "kū de hěn shāng xīn",
-        "rěn bu zhù xiào chū lái",
-        "shuō bu chū huà lái"
+        "shuō bu chū huà lái",
+        "rěn bu zhù xiào chū lái"
       ],
       "ms": "🐌 Melihat siput yang bersungguh-sungguh, kita akan “哑然失笑”. Apakah maksud “哑然失笑”?",
       "en": "🐌 Seeing the serious little snail, we will “哑然失笑”. What does “哑然失笑” mean?",
       "optionsMs": [
         "Menjerit dengan marah",
         "Menangis dengan sedih",
-        "Tidak dapat menahan ketawa",
-        "Tidak dapat bercakap"
+        "Tidak dapat bercakap",
+        "Tidak dapat menahan ketawa"
       ],
       "optionsEn": [
         "Shout angrily",
         "Cry very sadly",
-        "Can't help laughing",
-        "Be unable to speak"
+        "Be unable to speak",
+        "Can't help laughing"
       ]
     },
     {
       "q": "🧒 小朋友们排队玩滑梯，没有（　　）。",
       "options": [
-        "你争我抢",
-        "万众同心",
         "心花怒放",
+        "万众同心",
+        "你争我抢",
         "哑然失笑"
       ],
       "marks": 1,
       "py": "xiǎo péng yǒu men pái duì wán huá tī méi yǒu",
       "optionsPy": [
-        "nǐ zhēng wǒ qiǎng",
-        "wàn zhòng tóng xīn",
         "xīn huā nù fàng",
+        "wàn zhòng tóng xīn",
+        "nǐ zhēng wǒ qiǎng",
         "yǎ rán shī xiào"
       ],
       "ms": "🧒 Kanak-kanak beratur untuk bermain gelongsor, tiada yang (　　).",
       "en": "🧒 The children queue up for the slide, and nobody is (　　).",
       "optionsMs": [
-        "你争我抢 (berebut-rebut)",
-        "万众同心 (bersatu hati)",
         "心花怒放 (sangat gembira)",
+        "万众同心 (bersatu hati)",
+        "你争我抢 (berebut-rebut)",
         "哑然失笑 (tergelak)"
       ],
       "optionsEn": [
-        "你争我抢 (scrambling and grabbing)",
-        "万众同心 (all united)",
         "心花怒放 (overjoyed)",
+        "万众同心 (all united)",
+        "你争我抢 (scrambling and grabbing)",
         "哑然失笑 (bursting into laughter)"
       ]
     },
     {
       "q": "🔤 看图，“把钟敲碎”“上山砍柴”“出海捕鱼”中的“敲”“砍”“捕”，都可以换成哪一个字？",
       "options": [
-        "抓",
         "打",
+        "抓",
         "拿",
         "推"
       ],
@@ -264,55 +233,24 @@
       "image": "img/bahasa-cina-tahun-3-unit-16/Q13.png",
       "py": "kàn tú bǎ zhōng qiāo suì shàng shān kǎn chái chū hǎi bǔ yú zhōng de qiāo kǎn bǔ dōu kě yǐ huàn chéng nǎ yí gè zì",
       "optionsPy": [
-        "zhuā",
         "dǎ",
+        "zhuā",
         "ná",
         "tuī"
       ],
       "ms": "🔤 Lihat gambar. Huruf “敲” (ketuk), “砍” (tebang) dan “捕” (tangkap) dalam tiga frasa ini boleh diganti dengan satu huruf yang mana?",
       "en": "🔤 Look at the picture. In these three phrases, “敲” (knock), “砍” (chop) and “捕” (catch) can all be replaced by which one character?",
       "optionsMs": [
-        "抓",
         "打",
+        "抓",
         "拿",
         "推"
       ],
       "optionsEn": [
-        "抓",
         "打",
+        "抓",
         "拿",
         "推"
-      ]
-    },
-    {
-      "q": "👟 如果你有一双穿不下的旧鞋子，你会怎么做？",
-      "options": [
-        "随便丢在路边",
-        "送给需要的人",
-        "藏在床底下",
-        "剪破它再丢掉"
-      ],
-      "marks": 1,
-      "py": "rú guǒ nǐ yǒu yì shuāng chuān bú xià de jiù xié zi nǐ huì zěn me zuò",
-      "optionsPy": [
-        "suí biàn diū zài lù biān",
-        "sòng gěi xū yào de rén",
-        "cáng zài chuáng dǐ xià",
-        "jiǎn pò tā zài diū diào"
-      ],
-      "ms": "👟 Jika kamu ada sepasang kasut lama yang sudah sempit, apakah yang akan kamu buat?",
-      "en": "👟 If you have an old pair of shoes that no longer fit, what would you do?",
-      "optionsMs": [
-        "Buang di tepi jalan",
-        "Berikan kepada orang yang memerlukan",
-        "Sorok di bawah katil",
-        "Gunting dan buang"
-      ],
-      "optionsEn": [
-        "Throw them by the roadside",
-        "Give them to someone who needs them",
-        "Hide them under the bed",
-        "Cut them up and throw away"
       ]
     }
   ]

@@ -129,63 +129,32 @@
       ]
     },
     {
-      "q": "🧩 猜字谜：“料一半，站一半”是哪个字？",
-      "options": [
-        "料",
-        "粘",
-        "斗",
-        "粒"
-      ],
-      "marks": 1,
-      "py": "cāi zì mí liào yí bàn zhàn yí bàn shì nǎ ge zì",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "🧩 Teka-teki huruf: “料一半，站一半” (separuh 料, separuh 站) ialah huruf apa?",
-      "en": "🧩 Riddle: which character is “half of 料, half of 站”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "“燃”和“煤”的部首都是“火”，它们的意思和什么有关？",
       "options": [
-        "火",
         "水",
+        "火",
         "木",
         "土"
       ],
       "marks": 1,
       "py": "rán hé méi de bù shǒu dōu shì huǒ tā men de yì si hé shén me yǒu guān",
       "optionsPy": [
-        "huǒ",
         "shuǐ",
+        "huǒ",
         "mù",
         "tǔ"
       ],
       "ms": "Radikal '燃' (bakar) dan '煤' (arang batu) ialah '火'. Maksudnya berkaitan dengan apa?",
       "en": "'燃' (burn) and '煤' (coal) both have the radical '火'. What are their meanings related to?",
       "optionsMs": [
-        "Api",
         "Air",
+        "Api",
         "Kayu",
         "Tanah"
       ],
       "optionsEn": [
-        "Fire",
         "Water",
+        "Fire",
         "Wood",
         "Earth"
       ]
@@ -224,31 +193,31 @@
     {
       "q": "🍛 选出适当的词语：妈妈煮的咖喱面______，我的口水都流出来了。",
       "options": [
-        "目不识丁",
-        "轻烟阵阵",
         "浓香扑鼻",
+        "轻烟阵阵",
+        "目不识丁",
         "偷工减料"
       ],
       "marks": 1,
       "py": "xuǎn chū shì dàng de cí yǔ mā ma zhǔ de gā lí miàn wǒ de kǒu shuǐ dōu liú chū lái le",
       "optionsPy": [
-        "mù bù shí dīng",
-        "qīng yān zhèn zhèn",
         "nóng xiāng pū bí",
+        "qīng yān zhèn zhèn",
+        "mù bù shí dīng",
         "tōu gōng jiǎn liào"
       ],
       "ms": "🍛 Pilih perkataan yang sesuai: Mi kari yang dimasak ibu ______, air liur saya pun meleleh.",
       "en": "🍛 Choose the suitable phrase: The curry noodles Mum cooked ______, and my mouth watered.",
       "optionsMs": [
-        "Buta huruf",
-        "Asap nipis berkepul-kepul",
         "Harum semerbak menusuk hidung",
+        "Asap nipis berkepul-kepul",
+        "Buta huruf",
         "Membuat kerja sambil lewa"
       ],
       "optionsEn": [
-        "Illiterate",
-        "Wisps of smoke rising",
         "Smell rich and fragrant",
+        "Wisps of smoke rising",
+        "Illiterate",
         "Cutting corners"
       ]
     },
@@ -256,61 +225,30 @@
       "q": "选出适当的关联词语：竹筒饭深受各族人民喜爱，______价钱合理。",
       "options": [
         "因为",
-        "而且",
         "但是",
+        "而且",
         "如果"
       ],
       "marks": 1,
       "py": "xuǎn chū shì dàng de guān lián cí yǔ zhú tǒng fàn shēn shòu gè zú rén mín xǐ ài jià qián hé lǐ",
       "optionsPy": [
         "yīn wèi",
-        "ér qiě",
         "dàn shì",
+        "ér qiě",
         "rú guǒ"
       ],
       "ms": "Pilih kata hubung yang sesuai: Lemang disukai semua kaum, ______ harganya berpatutan.",
       "en": "Choose the suitable conjunction: Lemang is loved by all races, ______ its price is reasonable.",
       "optionsMs": [
         "kerana (因为)",
-        "malahan (而且)",
         "tetapi (但是)",
+        "malahan (而且)",
         "jika (如果)"
       ],
       "optionsEn": [
         "because",
+        "but",
         "and also (而且)",
-        "but",
-        "if"
-      ]
-    },
-    {
-      "q": "🛍️ “这双鞋子很好看，____很便宜。”哪个词语最合适？",
-      "options": [
-        "但是",
-        "而且",
-        "因为",
-        "如果"
-      ],
-      "marks": 1,
-      "py": "zhè shuāng xié zi hěn hǎo kàn hěn pián yi nǎ ge cí yǔ zuì hé shì",
-      "optionsPy": [
-        "dàn shì",
-        "ér qiě",
-        "yīn wèi",
-        "rú guǒ"
-      ],
-      "ms": "🛍️ “Kasut ini cantik, ____ murah.” Perkataan manakah paling sesuai?",
-      "en": "🛍️ “These shoes are nice, ____ cheap.” Which word fits best?",
-      "optionsMs": [
-        "tetapi",
-        "dan juga",
-        "kerana",
-        "jika"
-      ],
-      "optionsEn": [
-        "but",
-        "and also",
-        "because",
         "if"
       ]
     }

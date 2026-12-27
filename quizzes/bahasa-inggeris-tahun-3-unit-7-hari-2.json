@@ -46,22 +46,12 @@
       "marks": 1
     },
     {
-      "q": "___ take photos in the museum. It isn’t allowed.",
-      "options": [
-        "Do",
-        "Not",
-        "Doesn’t",
-        "Don’t"
-      ],
-      "marks": 1
-    },
-    {
       "q": "‘Have a shower before you go in.’ Where can you read this rule?",
       "options": [
         "in the art museum",
         "at the train station",
-        "at the swimming pool",
-        "in the school library"
+        "in the school library",
+        "at the swimming pool"
       ],
       "marks": 1
     },
@@ -70,8 +60,8 @@
       "options": [
         "Please turn right.",
         "Please eat more.",
-        "Please run faster.",
-        "Please be quiet."
+        "Please be quiet.",
+        "Please run faster."
       ],
       "marks": 1
     },
@@ -80,8 +70,8 @@
       "options": [
         "Be",
         "Is",
-        "Don’t",
-        "Do"
+        "Do",
+        "Don’t"
       ],
       "marks": 1
     },
@@ -92,16 +82,6 @@
         "You must eat in class.",
         "You can’t eat in class.",
         "You can eat in class."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Where can you see the sign ‘Don’t feed the animals’?",
-      "options": [
-        "at home",
-        "at the library",
-        "at the cinema",
-        "at the zoo"
       ],
       "marks": 1
     }

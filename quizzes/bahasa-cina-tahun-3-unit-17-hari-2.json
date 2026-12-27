@@ -129,64 +129,33 @@
       ]
     },
     {
-      "q": "“他的眼里不是愤怒而是悲哀。”句中“悲哀”的意思最接近哪一个？",
-      "options": [
-        "害怕",
-        "生气",
-        "伤心",
-        "开心"
-      ],
-      "marks": 1,
-      "py": "tā de yǎn lǐ bú shì fèn nù ér shì bēi āi jù zhōng bēi āi de yì si zuì jiē jìn nǎ yí gè",
-      "optionsPy": [
-        "hài pà",
-        "shēng qì",
-        "shāng xīn",
-        "kāi xīn"
-      ],
-      "ms": "“Matanya bukan menunjukkan kemarahan tetapi 悲哀.” Apakah maksud yang paling dekat dengan “悲哀”?",
-      "en": "“In his eyes was not anger but 悲哀.” Which word is closest in meaning to “悲哀”?",
-      "optionsMs": [
-        "Takut",
-        "Marah",
-        "Sedih",
-        "Gembira"
-      ],
-      "optionsEn": [
-        "Scared",
-        "Angry",
-        "Sad",
-        "Happy"
-      ]
-    },
-    {
       "q": "选词填空：因为____，老师讲课“我”一句也没有听进去。",
       "options": [
         "优良",
-        "心烦",
         "和蔼",
+        "心烦",
         "开心"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng yīn wèi lǎo shī jiǎng kè wǒ yí jù yě méi yǒu tīng jìn qù",
       "optionsPy": [
         "yōu liáng",
-        "xīn fán",
         "hé ǎi",
+        "xīn fán",
         "kāi xīn"
       ],
       "ms": "Pilih perkataan yang sesuai: Kerana ____, “saya” tidak mendengar satu ayat pun pengajaran guru.",
       "en": "Fill in the blank: Because I felt ____, I did not take in a single word the teacher said.",
       "optionsMs": [
         "Cemerlang",
-        "Resah / gelisah",
         "Peramah",
+        "Resah / gelisah",
         "Gembira"
       ],
       "optionsEn": [
         "Excellent",
-        "Upset / troubled",
         "Kind",
+        "Upset / troubled",
         "Happy"
       ]
     },
@@ -194,124 +163,93 @@
       "q": "放学时，“我”紧握拳头站住等克莱谛。这表示“我”当时怎样？",
       "options": [
         "手冷得发抖",
-        "很想跟他握手",
         "准备好要打架",
+        "很想跟他握手",
         "想跟他赛跑"
       ],
       "marks": 1,
       "py": "fàng xué shí wǒ jǐn wò quán tou zhàn zhù děng kè lái dì zhè biǎo shì wǒ dāng shí zěn yàng",
       "optionsPy": [
         "shǒu lěng de fā dǒu",
-        "hěn xiǎng gēn tā wò shǒu",
         "zhǔn bèi hǎo yào dǎ jià",
+        "hěn xiǎng gēn tā wò shǒu",
         "xiǎng gēn tā sài pǎo"
       ],
       "ms": "Selepas sekolah, “saya” menggenggam penumbuk dan menunggu 克莱谛. Apakah yang ditunjukkan oleh perbuatan ini?",
       "en": "After school, “I” clenched my fists and waited for Garrone. What does this show about “me” at that moment?",
       "optionsMs": [
         "Tangan menggigil kesejukan",
-        "Sangat mahu bersalam dengannya",
         "Bersedia untuk bergaduh",
+        "Sangat mahu bersalam dengannya",
         "Mahu berlumba lari dengannya"
       ],
       "optionsEn": [
         "Hands shaking from cold",
-        "Really wanted to shake his hand",
         "Ready to fight",
+        "Really wanted to shake his hand",
         "Wanted to race him"
       ]
     },
     {
       "q": "《争吵》里，哪一组词语表示人的心理活动？",
       "options": [
-        "不安、后悔",
-        "吩咐、抄写",
         "微笑、点头",
+        "吩咐、抄写",
+        "不安、后悔",
         "举手、追上"
       ],
       "marks": 1,
       "py": "zhēng chǎo lǐ nǎ yì zǔ cí yǔ biǎo shì rén de xīn lǐ huó dòng",
       "optionsPy": [
-        "bù ān hòu huǐ",
-        "fēn fù chāo xiě",
         "wēi xiào diǎn tóu",
+        "fēn fù chāo xiě",
+        "bù ān hòu huǐ",
         "jǔ shǒu zhuī shàng"
       ],
       "ms": "Dalam 《争吵》, kumpulan perkataan manakah yang menunjukkan perasaan dalam hati seseorang?",
       "en": "In 《争吵》, which pair of words describes what a person feels inside?",
       "optionsMs": [
-        "Gelisah, menyesal",
-        "Menyuruh, menyalin",
         "Senyum, angguk",
+        "Menyuruh, menyalin",
+        "Gelisah, menyesal",
         "Angkat tangan, mengejar"
       ],
       "optionsEn": [
-        "Uneasy, regretful",
-        "Instruct, copy",
         "Smile, nod",
+        "Instruct, copy",
+        "Uneasy, regretful",
         "Raise hand, catch up"
       ]
     },
     {
       "q": "🍲 阿里打翻了汤，向来和蔼的爸爸“把脸一沉”。这表示爸爸怎样？",
       "options": [
-        "突然笑起来",
         "突然不高兴",
+        "突然笑起来",
         "突然睡着了",
         "突然很害怕"
       ],
       "marks": 1,
       "py": "ā lǐ dǎ fān le tāng xiàng lái hé ǎi de bà ba bǎ liǎn yì chén zhè biǎo shì bà ba zěn yàng",
       "optionsPy": [
-        "tū rán xiào qǐ lái",
         "tū rán bù gāo xìng",
+        "tū rán xiào qǐ lái",
         "tū rán shuì zháo le",
         "tū rán hěn hài pà"
       ],
       "ms": "🍲 Ali tertumpahkan sup. Ayah yang selalu peramah tiba-tiba “把脸一沉”. Apakah maksudnya?",
       "en": "🍲 Ali spilled the soup. Dad, who is usually kind, suddenly “把脸一沉”. What does this mean?",
       "optionsMs": [
-        "Tiba-tiba ketawa",
         "Tiba-tiba tidak gembira (masam muka)",
+        "Tiba-tiba ketawa",
         "Tiba-tiba tertidur",
         "Tiba-tiba sangat takut"
       ],
       "optionsEn": [
-        "Suddenly laughed",
         "Suddenly became displeased (stern face)",
+        "Suddenly laughed",
         "Suddenly fell asleep",
         "Suddenly became scared"
-      ]
-    },
-    {
-      "q": "《争吵》里，哪一句可以看出“我”和克莱谛曾经是好朋友？",
-      "options": [
-        "他只得了亚军",
-        "他的成绩很优良",
-        "老师吩咐我抄写",
-        "我曾经去过他家"
-      ],
-      "marks": 1,
-      "py": "zhēng chǎo lǐ nǎ yí jù kě yǐ kàn chū wǒ hé kè lái dì céng jīng shì hǎo péng yǒu",
-      "optionsPy": [
-        "tā zhǐ dé le yà jūn",
-        "tā de chéng jì hěn yōu liáng",
-        "lǎo shī fēn fù wǒ chāo xiě",
-        "wǒ céng jīng qù guò tā jiā"
-      ],
-      "ms": "Dalam 《争吵》, ayat manakah menunjukkan “saya” dan 克莱谛 pernah berkawan baik?",
-      "en": "In 《争吵》, which sentence shows that “I” and Garrone used to be good friends?",
-      "optionsMs": [
-        "Dia hanya dapat tempat kedua",
-        "Keputusannya sangat cemerlang",
-        "Cikgu menyuruh saya menyalin",
-        "Saya pernah pergi ke rumahnya"
-      ],
-      "optionsEn": [
-        "He only got second place",
-        "His results are excellent",
-        "The teacher told me to copy",
-        "I once went to his house"
       ]
     }
   ]

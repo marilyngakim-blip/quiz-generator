@@ -129,125 +129,94 @@
       ]
     },
     {
-      "q": "《上学的路》中，我们在谁的祝福下走在上学的路上？",
-      "options": [
-        "父母",
-        "老师",
-        "校长",
-        "同学"
-      ],
-      "marks": 1,
-      "py": "shàng xué de lù zhōng wǒ men zài shéi de zhù fú xià zǒu zài shàng xué de lù shàng",
-      "optionsPy": [
-        "fù mǔ",
-        "lǎo shī",
-        "xiào zhǎng",
-        "tóng xué"
-      ],
-      "ms": "Dalam 《上学的路》, kita berjalan ke sekolah dengan restu (doa baik) daripada siapa?",
-      "en": "In 《上学的路》, with whose blessing do we walk to school?",
-      "optionsMs": [
-        "Ibu bapa",
-        "Guru",
-        "Guru besar",
-        "Rakan sekelas"
-      ],
-      "optionsEn": [
-        "Parents",
-        "Teachers",
-        "Headmaster",
-        "Classmates"
-      ]
-    },
-    {
       "q": "😊 上学的路，你我相伴，我们____地走向我们的校园。",
       "options": [
-        "吵吵闹闹",
-        "慢慢吞吞",
         "开开心心",
+        "慢慢吞吞",
+        "吵吵闹闹",
         "伤伤心心"
       ],
       "marks": 1,
       "py": "shàng xué de lù nǐ wǒ xiāng bàn wǒ men de zǒu xiàng wǒ men de xiào yuán",
       "optionsPy": [
-        "chǎo chǎo nào nào",
-        "màn màn tūn tūn",
         "kāi kāi xīn xīn",
+        "màn màn tūn tūn",
+        "chǎo chǎo nào nào",
         "shāng shāng xīn xīn"
       ],
       "ms": "😊 Di jalan ke sekolah, kita berteman bersama dan berjalan ke sekolah dengan ____.",
       "en": "😊 On the road to school we keep each other company and walk ____ to our school.",
       "optionsMs": [
-        "Bising sekali",
-        "Lambat sekali",
         "Gembira sekali",
+        "Lambat sekali",
+        "Bising sekali",
         "Sedih sekali"
       ],
       "optionsEn": [
-        "Very noisily",
-        "Very slowly",
         "Very happily",
+        "Very slowly",
+        "Very noisily",
         "Very sadly"
       ]
     },
     {
       "q": "“太阳像巨大的橙子”这句话把太阳比作什么？",
       "options": [
-        "橙子",
-        "阳光",
         "山边",
+        "阳光",
+        "橙子",
         "草地"
       ],
       "marks": 1,
       "py": "tài yáng xiàng jù dà de chéng zi zhè jù huà bǎ tài yáng bǐ zuò shén me",
       "optionsPy": [
-        "chéng zi",
-        "yáng guāng",
         "shān biān",
+        "yáng guāng",
+        "chéng zi",
         "cǎo dì"
       ],
       "ms": "Ayat \"太阳像巨大的橙子\" menyamakan matahari dengan apa?",
       "en": "In the sentence \"太阳像巨大的橙子\", what is the sun compared to?",
       "optionsMs": [
-        "Oren",
-        "Cahaya matahari",
         "Tepi bukit",
+        "Cahaya matahari",
+        "Oren",
         "Padang rumput"
       ],
       "optionsEn": [
-        "An orange",
-        "Sunlight",
         "The hillside",
+        "Sunlight",
+        "An orange",
         "The grass field"
       ]
     },
     {
       "q": "📚 《上学的路》告诉我们什么道理？",
       "options": [
-        "上学可以不认真",
         "要珍惜上学的机会",
+        "上学可以不认真",
         "上学的路很辛苦",
         "只要会玩就够了"
       ],
       "marks": 1,
       "py": "shàng xué de lù gào su wǒ men shén me dào lǐ",
       "optionsPy": [
-        "shàng xué kě yǐ bú rèn zhēn",
         "yào zhēn xī shàng xué de jī huì",
+        "shàng xué kě yǐ bú rèn zhēn",
         "shàng xué de lù hěn xīn kǔ",
         "zhǐ yào huì wán jiù gòu le"
       ],
       "ms": "📚 Apakah pengajaran teks 《上学的路》?",
       "en": "📚 What lesson does 《上学的路》 teach us?",
       "optionsMs": [
-        "Boleh tidak bersungguh di sekolah",
         "Hargai peluang untuk bersekolah",
+        "Boleh tidak bersungguh di sekolah",
         "Jalan ke sekolah sangat memenatkan",
         "Cukup asalkan pandai bermain"
       ],
       "optionsEn": [
-        "We need not be serious at school",
         "Treasure the chance to go to school",
+        "We need not be serious at school",
         "The road to school is very tiring",
         "Knowing how to play is enough"
       ]
@@ -256,62 +225,31 @@
       "q": "🔑 《上学的路》中，“开启世界窗口的钥匙”是指什么？",
       "options": [
         "课室的窗户",
-        "学校的大门",
+        "学到的知识",
         "家里的钥匙",
-        "学到的知识"
+        "学校的大门"
       ],
       "marks": 1,
       "py": "shàng xué de lù zhōng kāi qǐ shì jiè chuāng kǒu de yào shi shì zhǐ shén me",
       "optionsPy": [
         "kè shì de chuāng hù",
-        "xué xiào de dà mén",
+        "xué dào de zhī shí",
         "jiā lǐ de yào shi",
-        "xué dào de zhī shí"
+        "xué xiào de dà mén"
       ],
       "ms": "🔑 Dalam 《上学的路》, apakah maksud \"kunci untuk membuka tingkap dunia\"?",
       "en": "🔑 In 《上学的路》, what does \"the key that opens the window to the world\" mean?",
       "optionsMs": [
         "Tingkap bilik darjah",
-        "Pintu pagar sekolah",
+        "Ilmu yang dipelajari",
         "Kunci rumah",
-        "Ilmu yang dipelajari"
+        "Pintu pagar sekolah"
       ],
       "optionsEn": [
         "The classroom window",
-        "The school gate",
+        "The knowledge we learn",
         "The house key",
-        "The knowledge we learn"
-      ]
-    },
-    {
-      "q": "“这条路，把我们和学校系在一起”说明了什么？",
-      "options": [
-        "路上有很多绳子",
-        "我们和学校很亲近",
-        "学校离我们家很远",
-        "我们不喜欢学校"
-      ],
-      "marks": 1,
-      "py": "zhè tiáo lù bǎ wǒ men hé xué xiào xì zài yì qǐ shuō míng le shén me",
-      "optionsPy": [
-        "lù shàng yǒu hěn duō shéng zi",
-        "wǒ men hé xué xiào hěn qīn jìn",
-        "xué xiào lí wǒ men jiā hěn yuǎn",
-        "wǒ men bù xǐ huan xué xiào"
-      ],
-      "ms": "Ayat \"Jalan ini mengikat kita dengan sekolah\" menunjukkan apa?",
-      "en": "What does \"This road ties us and the school together\" show?",
-      "optionsMs": [
-        "Ada banyak tali di jalan",
-        "Kita sangat rapat dengan sekolah",
-        "Sekolah jauh dari rumah kita",
-        "Kita tidak suka sekolah"
-      ],
-      "optionsEn": [
-        "There are many ropes on the road",
-        "We are very close to our school",
-        "School is far from home",
-        "We don't like school"
+        "The school gate"
       ]
     }
   ]

@@ -44,21 +44,11 @@
       "marks": 1
     },
     {
-      "q": "She ___ to be a farmer.",
-      "options": [
-        "want",
-        "is want",
-        "wants",
-        "wanting"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which question is written correctly?",
       "options": [
         "What does you do in the morning?",
-        "What do you do in the morning?",
         "what do you do in the morning?",
+        "What do you do in the morning?",
         "What do you do in the morning."
       ],
       "marks": 1
@@ -66,8 +56,8 @@
     {
       "q": "My brother ___ to be a doctor.",
       "options": [
-        "wants",
         "to want",
+        "wants",
         "want",
         "wanting"
       ],
@@ -86,20 +76,10 @@
     {
       "q": "___ your sister like apples?",
       "options": [
-        "Is",
+        "Does",
         "Do",
         "Are",
-        "Does"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Do you play football?’ ‘Yes, I ___.’",
-      "options": [
-        "play",
-        "do",
-        "does",
-        "am"
+        "Is"
       ],
       "marks": 1
     }

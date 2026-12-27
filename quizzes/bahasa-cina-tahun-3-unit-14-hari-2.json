@@ -130,96 +130,65 @@
       ]
     },
     {
-      "q": "🚣 宝剑掉进江里后，武夫在船边做了什么？",
-      "options": [
-        "大声叫人救命",
-        "马上把船停下",
-        "刻了一个记号",
-        "跳下江去游泳"
-      ],
-      "marks": 1,
-      "py": "bǎo jiàn diào jìn jiāng lǐ hòu wǔ fū zài chuán biān zuò le shén me",
-      "optionsPy": [
-        "dà shēng jiào rén jiù mìng",
-        "mǎ shàng bǎ chuán tíng xià",
-        "kè le yí gè jì hào",
-        "tiào xià jiāng qù yóu yǒng"
-      ],
-      "ms": "🚣 Selepas pedangnya jatuh ke sungai, apakah yang dilakukan oleh pahlawan itu di tepi bot?",
-      "en": "🚣 After the sword fell into the river, what did the swordsman do on the side of the boat?",
-      "optionsMs": [
-        "Menjerit minta tolong",
-        "Terus memberhentikan bot",
-        "Mengukir satu tanda",
-        "Terjun ke sungai untuk berenang"
-      ],
-      "optionsEn": [
-        "Shouted for help",
-        "Stopped the boat at once",
-        "Carved a mark",
-        "Jumped into the river to swim"
-      ]
-    },
-    {
       "q": "🪙 “财”“贵”“贪”都有部首“贝”。“贝”部的字多和什么有关？",
       "options": [
-        "钱财宝物",
-        "花草树木",
         "手的动作",
+        "花草树木",
+        "钱财宝物",
         "河水湖海"
       ],
       "marks": 1,
       "py": "cái guì tān dōu yǒu bù shǒu bèi bèi bù de zì duō hé shén me yǒu guān",
       "optionsPy": [
-        "qián cái bǎo wù",
-        "huā cǎo shù mù",
         "shǒu de dòng zuò",
+        "huā cǎo shù mù",
+        "qián cái bǎo wù",
         "hé shuǐ hú hǎi"
       ],
       "ms": "🪙 “财”, “贵” dan “贪” semuanya ada radikal “贝”. Huruf dengan radikal “贝” biasanya berkaitan dengan apa?",
       "en": "🪙 “财”, “贵” and “贪” all have the radical “贝”. Characters with “贝” are usually about what?",
       "optionsMs": [
-        "Wang dan harta",
-        "Bunga dan pokok",
         "Gerakan tangan",
+        "Bunga dan pokok",
+        "Wang dan harta",
         "Sungai dan laut"
       ],
       "optionsEn": [
-        "Money and treasure",
-        "Flowers and trees",
         "Hand actions",
+        "Flowers and trees",
+        "Money and treasure",
         "Rivers and seas"
       ]
     },
     {
       "q": "📖 不知道一个字的读音，要用哪种方法查字典？",
       "options": [
-        "看图猜字法",
+        "部首查字法",
         "音序查字法",
         "随便翻一翻",
-        "部首查字法"
+        "看图猜字法"
       ],
       "marks": 1,
       "py": "bù zhī dào yí gè zì de dú yīn yào yòng nǎ zhǒng fāng fǎ chá zì diǎn",
       "optionsPy": [
-        "kàn tú cāi zì fǎ",
+        "bù shǒu chá zì fǎ",
         "yīn xù chá zì fǎ",
         "suí biàn fān yì fān",
-        "bù shǒu chá zì fǎ"
+        "kàn tú cāi zì fǎ"
       ],
       "ms": "📖 Jika tidak tahu sebutan sesuatu huruf, kaedah apakah yang digunakan untuk mencarinya dalam kamus?",
       "en": "📖 If you don't know how a character is read, which way should you use to look it up in a dictionary?",
       "optionsMs": [
-        "Teka berdasarkan gambar",
+        "Kaedah radikal",
         "Kaedah susunan pinyin",
         "Selak kamus sesuka hati",
-        "Kaedah radikal"
+        "Teka berdasarkan gambar"
       ],
       "optionsEn": [
-        "Guess from pictures",
+        "Look up by radical",
         "Look up by pinyin order",
         "Flip pages at random",
-        "Look up by radical"
+        "Guess from pictures"
       ]
     },
     {
@@ -257,63 +226,32 @@
     {
       "q": "🐘 《盲人摸象》告诉我们什么道理？",
       "options": [
-        "要看清事情的全部",
+        "摸一下就知道全部",
         "大象的耳朵很大",
         "盲人不能摸大象",
-        "摸一下就知道全部"
+        "要看清事情的全部"
       ],
       "marks": 1,
       "py": "máng rén mō xiàng gào su wǒ men shén me dào lǐ",
       "optionsPy": [
-        "yào kàn qīng shì qíng de quán bù",
+        "mō yí xià jiù zhī dào quán bù",
         "dà xiàng de ěr duǒ hěn dà",
         "máng rén bù néng mō dà xiàng",
-        "mō yí xià jiù zhī dào quán bù"
+        "yào kàn qīng shì qíng de quán bù"
       ],
       "ms": "🐘 Apakah pengajaran cerita 《盲人摸象》?",
       "en": "🐘 What lesson does 《盲人摸象》 teach us?",
       "optionsMs": [
-        "Lihat keseluruhan sesuatu perkara",
+        "Sentuh sedikit sudah tahu semua",
         "Telinga gajah sangat besar",
         "Orang buta tidak boleh sentuh gajah",
-        "Sentuh sedikit sudah tahu semua"
+        "Lihat keseluruhan sesuatu perkara"
       ],
       "optionsEn": [
-        "Look at the whole picture",
+        "One touch tells you everything",
         "The elephant's ears are big",
         "Blind people can't touch elephants",
-        "One touch tells you everything"
-      ]
-    },
-    {
-      "q": "⚽ 莎莉把球留在公园，只记住“球在那朵白云下面”。她犯了和谁一样的错误？",
-      "options": [
-        "摸大象的盲人",
-        "寻隐者的童子",
-        "刻舟求剑的武夫",
-        "掩耳盗铃的小贼"
-      ],
-      "marks": 1,
-      "py": "shā lì bǎ qiú liú zài gōng yuán zhǐ jì zhù qiú zài nà duǒ bái yún xià miàn tā fàn le hé shuí yí yàng de cuò wù",
-      "optionsPy": [
-        "mō dà xiàng de máng rén",
-        "xún yǐn zhě de tóng zi",
-        "kè zhōu qiú jiàn de wǔ fū",
-        "yǎn ěr dào líng de xiǎo zéi"
-      ],
-      "ms": "⚽ Sally meninggalkan bola di taman dan hanya ingat “bola itu di bawah awan putih itu”. Kesilapannya sama seperti siapa?",
-      "en": "⚽ Sally left her ball in the park and only remembered “the ball is under that white cloud”. Whose mistake is she repeating?",
-      "optionsMs": [
-        "Orang buta yang raba gajah",
-        "Budak dalam 寻隐者不遇",
-        "Pahlawan dalam 刻舟求剑",
-        "Pencuri dalam 掩耳盗铃"
-      ],
-      "optionsEn": [
-        "The blind men touching the elephant",
-        "The boy in 寻隐者不遇",
-        "The swordsman in 刻舟求剑",
-        "The thief in 掩耳盗铃"
+        "Look at the whole picture"
       ]
     }
   ]

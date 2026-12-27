@@ -35,23 +35,12 @@
       "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q31.png"
     },
     {
-      "q": "How many stops is it from the Stadium to the Hospital?",
-      "options": [
-        "four stops",
-        "five stops",
-        "three stops",
-        "two stops"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q31.png"
-    },
-    {
       "q": "Which journey can you make without changing trams?",
       "options": [
         "the Stadium to the Zoo",
         "the Airport to the Hospital",
-        "the Library to the Beach",
-        "City Centre to the Beach"
+        "City Centre to the Beach",
+        "the Library to the Beach"
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q31.png"
@@ -61,8 +50,8 @@
       "options": [
         "Ferry D",
         "Ferry A",
-        "Ferry B",
-        "Ferry C"
+        "Ferry C",
+        "Ferry B"
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q34.png"
@@ -70,39 +59,29 @@
     {
       "q": "Mr and Mrs Lee take Ferry A with their children, aged 7 and 9. How much do they pay altogether?",
       "options": [
-        "RM36",
-        "RM24",
         "RM48",
+        "RM24",
+        "RM36",
         "RM30"
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q34.png"
     },
     {
-      "q": "There are newer highways in the USA. Why do many tourists still travel on Route 66?",
-      "options": [
-        "It is an important part of American history.",
-        "It is the newest highway in the USA.",
-        "It is the longest road in the whole world.",
-        "It is the only road to New York City."
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which question asks for directions politely?",
       "options": [
-        "Tell me the station.",
+        "Excuse me, could you tell me where the station is?",
         "Station where?",
         "Where’s the station?!",
-        "Excuse me, could you tell me where the station is?"
+        "Tell me the station."
       ],
       "marks": 1
     },
     {
       "q": "‘Go straight on and take the second turning on the left.’ What is the speaker doing?",
       "options": [
-        "ordering food",
         "giving directions",
+        "ordering food",
         "asking for a ticket",
         "describing a holiday"
       ],
@@ -113,26 +92,16 @@
       "options": [
         "1 hour",
         "40 minutes",
-        "50 minutes",
-        "55 minutes"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A train leaves at 2.40 p.m. The journey takes 1 hour 30 minutes. When does it arrive?",
-      "options": [
-        "4.10 p.m.",
-        "3.10 p.m.",
-        "3.70 p.m.",
-        "4.30 p.m."
+        "55 minutes",
+        "50 minutes"
       ],
       "marks": 1
     },
     {
       "q": "An adult ticket is RM12 and a child ticket is RM6. How much do 1 adult and 3 children pay?",
       "options": [
-        "RM30",
         "RM24",
+        "RM30",
         "RM36",
         "RM18"
       ],
@@ -143,38 +112,28 @@
       "options": [
         "at the end of every line",
         "in the middle of the tram",
-        "at any stop",
-        "at a stop where two lines meet"
+        "at a stop where two lines meet",
+        "at any stop"
       ],
       "marks": 1
     },
     {
       "q": "What does ‘change lines’ mean?",
       "options": [
-        "walk home",
         "get off one train or tram and get on another",
+        "walk home",
         "buy a new ticket",
         "sit in a different seat"
       ],
       "marks": 1
     },
     {
-      "q": "A ticket that lets you travel there and back is a ___ ticket.",
-      "options": [
-        "single",
-        "lucky",
-        "return",
-        "one-way"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Route 66 is a famous old ___ in the USA.",
       "options": [
-        "river",
+        "road",
         "airport",
         "railway",
-        "road"
+        "river"
       ],
       "marks": 1
     },
@@ -182,29 +141,19 @@
       "q": "Which information is NOT usually on a bus timetable?",
       "options": [
         "the names of the stops",
-        "the driver’s name",
+        "arrival times",
         "departure times",
-        "arrival times"
+        "the driver’s name"
       ],
       "marks": 1
     },
     {
       "q": "‘Could you tell me what time the next bus leaves?’ Which reply is correct?",
       "options": [
-        "It leaves at half past four.",
         "It left yesterday.",
+        "It leaves at half past four.",
         "The bus is red.",
         "Yes, I could."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "You are lost in a new city. What is the safest thing to do?",
-      "options": [
-        "Walk around alone at night for hours.",
-        "Throw away your map.",
-        "Ask a police officer or someone in a shop for help.",
-        "Get into a stranger’s car."
       ],
       "marks": 1
     }

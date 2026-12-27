@@ -101,44 +101,12 @@
       ]
     },
     {
-      "q": "休息时，作者先去了哪里？",
-      "options": [
-        "办公室",
-        "食堂",
-        "厕所",
-        "操场"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
-      "py": "xiū xī shí zuò zhě xiān qù le nǎ lǐ",
-      "ms": "Semasa rehat, ke manakah penulis pergi dahulu?",
-      "en": "During the break, where did the writer go first?",
-      "optionsPy": [
-        "bàn gōng shì",
-        "shí táng",
-        "cè suǒ",
-        "cāo chǎng"
-      ],
-      "optionsMs": [
-        "pejabat",
-        "kantin",
-        "tandas",
-        "padang"
-      ],
-      "optionsEn": [
-        "office",
-        "canteen",
-        "toilet",
-        "field"
-      ]
-    },
-    {
       "q": "作者洗了脸后感觉怎样？",
       "options": [
         "十分疲惫",
         "闷闷不乐",
-        "头昏脑胀",
-        "神清气爽"
+        "神清气爽",
+        "头昏脑胀"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
@@ -148,29 +116,29 @@
       "optionsPy": [
         "shí fēn pí bèi",
         "mèn mèn bú lè",
-        "tóu hūn nǎo zhàng",
-        "shén qīng qì shuǎng"
+        "shén qīng qì shuǎng",
+        "tóu hūn nǎo zhàng"
       ],
       "optionsMs": [
         "sangat letih",
         "murung",
-        "pening kepala",
-        "segar dan cergas"
+        "segar dan cergas",
+        "pening kepala"
       ],
       "optionsEn": [
         "very tired",
         "gloomy",
-        "dizzy",
-        "fresh and alert"
+        "fresh and alert",
+        "dizzy"
       ]
     },
     {
       "q": "贩卖机在哪里？",
       "options": [
         "食堂旁边",
-        "厕所不远处",
+        "实验室里面",
         "学校门口",
-        "实验室里面"
+        "厕所不远处"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
@@ -179,30 +147,30 @@
       "en": "Where is the vending machine?",
       "optionsPy": [
         "shí táng páng biān",
-        "cè suǒ bù yuǎn chù",
+        "shí yàn shì lǐ miàn",
         "xué xiào mén kǒu",
-        "shí yàn shì lǐ miàn"
+        "cè suǒ bù yuǎn chù"
       ],
       "optionsMs": [
         "di sebelah kantin",
-        "tidak jauh dari tandas",
+        "di dalam makmal",
         "di pintu sekolah",
-        "di dalam makmal"
+        "tidak jauh dari tandas"
       ],
       "optionsEn": [
         "beside the canteen",
-        "not far from the toilet",
+        "inside the laboratory",
         "at the school gate",
-        "inside the laboratory"
+        "not far from the toilet"
       ]
     },
     {
       "q": "作者最后买了什么饮料？",
       "options": [
         "新鲜果汁",
-        "绿茶",
+        "咖啡",
         "矿泉水",
-        "咖啡"
+        "绿茶"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
@@ -211,53 +179,21 @@
       "en": "Which drink did the writer buy in the end?",
       "optionsPy": [
         "xīn xiān guǒ zhī",
-        "lǜ chá",
+        "kā fēi",
         "kuàng quán shuǐ",
-        "kā fēi"
+        "lǜ chá"
       ],
       "optionsMs": [
         "jus buah segar",
-        "teh hijau",
+        "kopi",
         "air mineral",
-        "kopi"
+        "teh hijau"
       ],
       "optionsEn": [
         "fresh fruit juice",
-        "green tea",
+        "coffee",
         "mineral water",
-        "coffee"
-      ]
-    },
-    {
-      "q": "作者买了饮料后，往哪里走去？",
-      "options": [
-        "实验室",
-        "厕所",
-        "食堂",
-        "图书馆"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
-      "py": "zuò zhě mǎi le yǐn liào hòu wǎng nǎ lǐ zǒu qù",
-      "ms": "Selepas membeli minuman, ke manakah penulis berjalan?",
-      "en": "After buying the drink, where did the writer walk to?",
-      "optionsPy": [
-        "shí yàn shì",
-        "cè suǒ",
-        "shí táng",
-        "tú shū guǎn"
-      ],
-      "optionsMs": [
-        "makmal",
-        "tandas",
-        "kantin",
-        "perpustakaan"
-      ],
-      "optionsEn": [
-        "laboratory",
-        "toilet",
-        "canteen",
-        "library"
+        "green tea"
       ]
     },
     {
@@ -328,9 +264,9 @@
       "q": "“我犹疑不决”中，“犹疑不决”的意思是什么？",
       "options": [
         "十分高兴",
-        "拿不定主意",
+        "非常生气",
         "很快做决定",
-        "非常生气"
+        "拿不定主意"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
@@ -339,60 +275,28 @@
       "en": "In “我犹疑不决”, what does “犹疑不决” mean?",
       "optionsPy": [
         "shí fēn gāo xìng",
-        "ná bú dìng zhǔ yì",
+        "fēi cháng shēng qì",
         "hěn kuài zuò jué dìng",
-        "fēi cháng shēng qì"
+        "ná bú dìng zhǔ yì"
       ],
       "optionsMs": [
         "sangat gembira",
-        "tidak dapat membuat keputusan",
+        "sangat marah",
         "cepat membuat keputusan",
-        "sangat marah"
+        "tidak dapat membuat keputusan"
       ],
       "optionsEn": [
         "very happy",
-        "unable to decide",
+        "very angry",
         "decide quickly",
-        "very angry"
-      ]
-    },
-    {
-      "q": "“有的同学马上闭目养神”中，“闭目养神”的意思是什么？",
-      "options": [
-        "站起来走动",
-        "低头看书",
-        "闭上眼睛休息",
-        "睁大眼睛看"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
-      "py": "yǒu de tóng xué mǎ shàng bì mù yǎng shén zhōng bì mù yǎng shén de yì si shì shén me",
-      "ms": "Dalam “有的同学马上闭目养神”, apakah maksud “闭目养神”?",
-      "en": "In “有的同学马上闭目养神”, what does “闭目养神” mean?",
-      "optionsPy": [
-        "zhàn qǐ lái zǒu dòng",
-        "dī tóu kàn shū",
-        "bì shàng yǎn jīng xiū xī",
-        "zhēng dà yǎn jīng kàn"
-      ],
-      "optionsMs": [
-        "bangun dan berjalan-jalan",
-        "menunduk membaca buku",
-        "memejamkan mata untuk berehat",
-        "membuka mata luas-luas"
-      ],
-      "optionsEn": [
-        "get up and walk around",
-        "look down and read",
-        "close the eyes to rest",
-        "open the eyes wide"
+        "unable to decide"
       ]
     },
     {
       "q": "“我感觉十分疲惫”中，“疲惫”的近义词是什么？",
       "options": [
-        "兴奋",
         "疲倦",
+        "兴奋",
         "精神",
         "轻松"
       ],
@@ -402,20 +306,20 @@
       "ms": "Dalam “我感觉十分疲惫”, apakah kata seerti bagi “疲惫”?",
       "en": "In “我感觉十分疲惫”, which word is similar in meaning to “疲惫”?",
       "optionsPy": [
-        "xīng fèn",
         "pí juàn",
+        "xīng fèn",
         "jīng shén",
         "qīng sōng"
       ],
       "optionsMs": [
-        "teruja",
         "letih",
+        "teruja",
         "bertenaga",
         "santai"
       ],
       "optionsEn": [
-        "excited",
         "tired",
+        "excited",
         "energetic",
         "relaxed"
       ]
@@ -424,9 +328,9 @@
       "q": "作者认为选新鲜果汁或绿茶有什么好处？",
       "options": [
         "味道很甜",
-        "价钱便宜",
+        "有利于健康",
         "可以提神",
-        "有利于健康"
+        "价钱便宜"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
@@ -435,21 +339,21 @@
       "en": "What does the writer think is good about choosing fresh juice or green tea?",
       "optionsPy": [
         "wèi dào hěn tián",
-        "jià qián pián yi",
+        "yǒu lì yú jiàn kāng",
         "kě yǐ tí shén",
-        "yǒu lì yú jiàn kāng"
+        "jià qián pián yi"
       ],
       "optionsMs": [
         "rasanya sangat manis",
-        "harganya murah",
+        "baik untuk kesihatan",
         "dapat menyegarkan diri",
-        "baik untuk kesihatan"
+        "harganya murah"
       ],
       "optionsEn": [
         "it tastes very sweet",
-        "it is cheap",
+        "it is good for health",
         "it keeps one alert",
-        "it is good for health"
+        "it is cheap"
       ]
     },
     {
@@ -482,38 +386,6 @@
         "a classmate told him to buy coffee",
         "he needed energy to go on with the experiment",
         "coffee is cheaper than juice"
-      ]
-    },
-    {
-      "q": "“有选择困难症的我”说明作者是一个怎样的人？",
-      "options": [
-        "很难在几样东西中做决定的人",
-        "生了病要去看医生的人",
-        "一点也不喜欢喝饮料的人",
-        "选东西总是很快的人"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
-      "py": "yǒu xuǎn zé kùn nán zhèng de wǒ shuō míng zuò zhě shì yí gè zěn yàng de rén",
-      "ms": "“有选择困难症的我” menunjukkan penulis seorang yang bagaimana?",
-      "en": "What does “有选择困难症的我” tell us about the writer?",
-      "optionsPy": [
-        "hěn nán zài jǐ yàng dōng xī zhōng zuò jué dìng de rén",
-        "shēng le bìng yào qù kàn yī shēng de rén",
-        "yì diǎn yě bù xǐ huān hē yǐn liào de rén",
-        "xuǎn dōng xī zǒng shì hěn kuài de rén"
-      ],
-      "optionsMs": [
-        "orang yang sukar memilih antara beberapa benda",
-        "orang yang sakit dan perlu berjumpa doktor",
-        "orang yang langsung tidak suka minum minuman",
-        "orang yang sentiasa cepat memilih barang"
-      ],
-      "optionsEn": [
-        "someone who finds it hard to choose between things",
-        "someone who is ill and must see a doctor",
-        "someone who does not like drinks at all",
-        "someone who always chooses quickly"
       ]
     },
     {
@@ -553,8 +425,8 @@
       "options": [
         "买饮料的时候应该慢慢地挑选",
         "喝咖啡对身体一点好处也没有啊",
-        "保持冷静才能在瞬间做出明智的决定",
-        "实验课太长了，学生们会很疲惫"
+        "实验课太长了，学生们会很疲惫",
+        "保持冷静才能在瞬间做出明智的决定"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
@@ -564,20 +436,20 @@
       "optionsPy": [
         "mǎi yǐn liào de shí hòu yīng gāi màn màn de tiāo xuǎn",
         "hē kā fēi duì shēn tǐ yì diǎn hǎo chù yě méi yǒu a",
-        "bǎo chí lěng jìng cái néng zài shùn jiān zuò chū míng zhì de jué dìng",
-        "shí yàn kè tài cháng le xué shēng men huì hěn pí bèi"
+        "shí yàn kè tài cháng le xué shēng men huì hěn pí bèi",
+        "bǎo chí lěng jìng cái néng zài shùn jiān zuò chū míng zhì de jué dìng"
       ],
       "optionsMs": [
         "semasa membeli minuman, kita patut memilih perlahan-lahan",
         "minum kopi langsung tidak baik untuk badan",
-        "hanya dengan bertenang kita dapat membuat keputusan bijak dalam sekelip mata",
-        "kelas eksperimen terlalu lama dan murid akan letih"
+        "kelas eksperimen terlalu lama dan murid akan letih",
+        "hanya dengan bertenang kita dapat membuat keputusan bijak dalam sekelip mata"
       ],
       "optionsEn": [
         "we should choose slowly when buying drinks",
         "coffee does the body no good at all",
-        "only by staying calm can we make a wise decision in an instant",
-        "experiment lessons are too long and tire the pupils"
+        "experiment lessons are too long and tire the pupils",
+        "only by staying calm can we make a wise decision in an instant"
       ]
     },
     {
@@ -585,8 +457,8 @@
       "options": [
         "干脆放弃选择，什么也不买就走",
         "慌慌张张地随便乱按一个按键",
-        "一直犹豫不决，等到时间都过去",
-        "冷静想想自己最需要什么，再做决定"
+        "冷静想想自己最需要什么，再做决定",
+        "一直犹豫不决，等到时间都过去"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
@@ -596,52 +468,20 @@
       "optionsPy": [
         "gān cuì fàng qì xuǎn zé shén me yě bù mǎi jiù zǒu",
         "huāng huāng zhāng zhāng de suí biàn luàn àn yí gè àn jiàn",
-        "yì zhí yóu yù bù jué děng dào shí jiān dōu guò qù",
-        "lěng jìng xiǎng xiǎng zì jǐ zuì xū yào shén me zài zuò jué dìng"
+        "lěng jìng xiǎng xiǎng zì jǐ zuì xū yào shén me zài zuò jué dìng",
+        "yì zhí yóu yù bù jué děng dào shí jiān dōu guò qù"
       ],
       "optionsMs": [
         "terus tidak memilih dan pergi tanpa membeli apa-apa",
         "kelam-kabut menekan mana-mana butang",
-        "terus teragak-agak sehingga masa tamat",
-        "bertenang, fikirkan apa yang paling diperlukan, kemudian buat keputusan"
+        "bertenang, fikirkan apa yang paling diperlukan, kemudian buat keputusan",
+        "terus teragak-agak sehingga masa tamat"
       ],
       "optionsEn": [
         "give up and leave without buying anything",
         "press any button in a panic",
-        "keep hesitating until time runs out",
-        "calmly think about what you need most, then decide"
-      ]
-    },
-    {
-      "q": "范文的题目“仅剩一分钟”指的是什么？",
-      "options": [
-        "作者在贩卖机前只剩一分钟做选择",
-        "实验课只剩下一分钟就要结束",
-        "作者只用了一分钟去厕所洗脸",
-        "老师只给同学们一分钟的休息"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
-      "py": "fàn wén de tí mù jǐn shèng yì fēn zhōng zhǐ de shì shén me",
-      "ms": "Apakah maksud tajuk karangan “仅剩一分钟”?",
-      "en": "What does the essay title “仅剩一分钟” refer to?",
-      "optionsPy": [
-        "zuò zhě zài fàn mài jī qián zhǐ shèng yì fēn zhōng zuò xuǎn zé",
-        "shí yàn kè zhǐ shèng xià yì fēn zhōng jiù yào jié shù",
-        "zuò zhě zhǐ yòng le yì fēn zhōng qù cè suǒ xǐ liǎn",
-        "lǎo shī zhǐ gěi tóng xué men yì fēn zhōng de xiū xī"
-      ],
-      "optionsMs": [
-        "penulis hanya tinggal satu minit untuk memilih di depan mesin layan diri",
-        "kelas eksperimen akan tamat dalam satu minit",
-        "penulis mengambil hanya satu minit untuk mencuci muka di tandas",
-        "guru hanya memberi murid rehat satu minit"
-      ],
-      "optionsEn": [
-        "the writer had only one minute left to choose at the vending machine",
-        "the experiment lesson would end in one minute",
-        "the writer took only one minute to wash his face in the toilet",
-        "the teacher gave the pupils only one minute's rest"
+        "calmly think about what you need most, then decide",
+        "keep hesitating until time runs out"
       ]
     }
   ]

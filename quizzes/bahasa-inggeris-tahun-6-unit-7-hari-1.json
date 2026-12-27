@@ -34,22 +34,12 @@
       "marks": 1
     },
     {
-      "q": "We look at a ___ to check the date of a concert.",
-      "options": [
-        "tune",
-        "rehearsal",
-        "drum",
-        "calendar"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Twelve o’clock at night is ___.",
       "options": [
         "sunset",
-        "midnight",
+        "noon",
         "morning",
-        "noon"
+        "midnight"
       ],
       "marks": 1
     },
@@ -57,9 +47,9 @@
       "q": "The orchestra practises for the concert at a ___.",
       "options": [
         "verse",
-        "chorus",
+        "rehearsal",
         "tour",
-        "rehearsal"
+        "chorus"
       ],
       "marks": 1
     },
@@ -68,27 +58,17 @@
       "options": [
         "quiet",
         "boring",
-        "catchy",
-        "sad"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The people who watch and listen to a concert are the ___.",
-      "options": [
-        "actors",
-        "musicians",
-        "audience",
-        "orchestra"
+        "sad",
+        "catchy"
       ],
       "marks": 1
     },
     {
       "q": "The band is going on ___. They will play in ten different cities.",
       "options": [
-        "tour",
-        "tune",
         "time",
+        "tune",
+        "tour",
         "stage"
       ],
       "marks": 1
@@ -97,8 +77,8 @@
       "q": "Read the interview. Why did Mei Ling start to play the violin?",
       "options": [
         "She heard it in a pop song.",
-        "Her grandfather used to play it.",
         "She wanted to be in a magazine.",
+        "Her grandfather used to play it.",
         "Her brother gave her one."
       ],
       "marks": 1,
@@ -116,16 +96,6 @@
       "image": "img/bahasa-inggeris-tahun-6-unit-7-music-and-song/S1_Q25.png"
     },
     {
-      "q": "A person who plays music is a ___.",
-      "options": [
-        "orchestra",
-        "director",
-        "audience",
-        "musician"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The words of a song are called the ___.",
       "options": [
         "orchestra",
@@ -138,9 +108,9 @@
     {
       "q": "A ___ has strings and you play it with a bow.",
       "options": [
-        "flute",
-        "drum",
         "violin",
+        "drum",
+        "flute",
         "trumpet"
       ],
       "marks": 1
@@ -148,20 +118,10 @@
     {
       "q": "You hit a ___ with sticks to make music.",
       "options": [
-        "drum",
+        "flute",
         "guitar",
         "violin",
-        "flute"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘This song is catchy.’ What does ‘catchy’ mean?",
-      "options": [
-        "very quiet",
-        "very boring",
-        "impossible to sing",
-        "easy to remember"
+        "drum"
       ],
       "marks": 1
     },
@@ -169,9 +129,9 @@
       "q": "At the end of the concert, the audience ___ loudly.",
       "options": [
         "cried",
-        "slept",
+        "clapped",
         "whispered",
-        "clapped"
+        "slept"
       ],
       "marks": 1
     },
@@ -179,8 +139,8 @@
       "q": "A ___ is a group of people who sing together.",
       "options": [
         "crew",
-        "choir",
         "class",
+        "choir",
         "audience"
       ],
       "marks": 1
@@ -188,20 +148,10 @@
     {
       "q": "Music from long ago that is often played by an orchestra is ___ music.",
       "options": [
-        "pop",
-        "rap",
         "classical",
+        "rap",
+        "pop",
         "rock"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Twelve o’clock in the day is ___.",
-      "options": [
-        "midday",
-        "morning",
-        "midnight",
-        "evening"
       ],
       "marks": 1
     }

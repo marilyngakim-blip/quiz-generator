@@ -129,66 +129,35 @@
       ]
     },
     {
-      "q": "🎋 台北101大楼的外观像什么？",
-      "options": [
-        "一朵沙漠之花",
-        "两个巨大的玉米",
-        "一根长长的香蕉",
-        "一节一节的竹子"
-      ],
-      "marks": 1,
-      "py": "tái běi dà lóu de wài guān xiàng shén me",
-      "optionsPy": [
-        "yì duǒ shā mò zhī huā",
-        "liǎng gè jù dà de yù mǐ",
-        "yì gēn cháng cháng de xiāng jiāo",
-        "yì jié yì jié de zhú zi"
-      ],
-      "ms": "🎋 Rupa luar bangunan Taipei 101 seperti apa?",
-      "en": "🎋 What does the outside of Taipei 101 look like?",
-      "optionsMs": [
-        "Sekuntum bunga padang pasir",
-        "Dua batang jagung gergasi",
-        "Sebiji pisang yang panjang",
-        "Buluh yang beruas-ruas"
-      ],
-      "optionsEn": [
-        "A desert flower",
-        "Two giant corn cobs",
-        "A long banana",
-        "Bamboo, section by section"
-      ]
-    },
-    {
       "q": "🌈 看图。这座有空中天桥的双塔楼在哪里？",
       "options": [
         "槟城",
-        "吉隆坡",
+        "迪拜",
         "台北",
-        "迪拜"
+        "吉隆坡"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-19/Q4.png",
       "py": "kàn tú zhè zuò yǒu kòng zhōng tiān qiáo de shuāng tǎ lóu zài nǎ lǐ",
       "optionsPy": [
         "bīn chéng",
-        "jí lóng pō",
+        "dí bài",
         "tái běi",
-        "dí bài"
+        "jí lóng pō"
       ],
       "ms": "🌈 Lihat gambar. Di manakah menara berkembar yang mempunyai jambatan udara ini?",
       "en": "🌈 Look at the picture. Where are these twin towers with a sky bridge?",
       "optionsMs": [
         "Pulau Pinang",
-        "Kuala Lumpur",
+        "Dubai",
         "Taipei",
-        "Dubai"
+        "Kuala Lumpur"
       ],
       "optionsEn": [
         "Penang",
-        "Kuala Lumpur",
+        "Dubai",
         "Taipei",
-        "Dubai"
+        "Kuala Lumpur"
       ]
     },
     {
@@ -225,30 +194,30 @@
     {
       "q": "🤔 作者为什么把高楼大厦比作“长颈鹿”？",
       "options": [
-        "因为它们很高",
         "因为它们会走路",
+        "因为它们很高",
         "因为它们有斑点",
         "因为它们吃树叶"
       ],
       "marks": 1,
       "py": "zuò zhě wèi shén me bǎ gāo lóu dà shà bǐ zuò cháng jǐng lù",
       "optionsPy": [
-        "yīn wèi tā men hěn gāo",
         "yīn wèi tā men huì zǒu lù",
+        "yīn wèi tā men hěn gāo",
         "yīn wèi tā men yǒu bān diǎn",
         "yīn wèi tā men chī shù yè"
       ],
       "ms": "🤔 Mengapakah penulis mengumpamakan bangunan tinggi sebagai “zirafah”?",
       "en": "🤔 Why does the writer compare tall buildings to “giraffes”?",
       "optionsMs": [
-        "Kerana ia sangat tinggi",
         "Kerana ia boleh berjalan",
+        "Kerana ia sangat tinggi",
         "Kerana ia bertompok-tompok",
         "Kerana ia makan daun"
       ],
       "optionsEn": [
-        "Because they are very tall",
         "Because they can walk",
+        "Because they are very tall",
         "Because they have spots",
         "Because they eat leaves"
       ]
@@ -256,63 +225,32 @@
     {
       "q": "作者说具代表性的建筑物能“点亮一座城市”。这是什么意思？",
       "options": [
-        "让城市晚上不黑",
-        "让城市装满电灯",
         "让城市更独特美丽",
+        "让城市装满电灯",
+        "让城市晚上不黑",
         "让城市变得很热"
       ],
       "marks": 1,
       "py": "zuò zhě shuō jù dài biǎo xìng de jiàn zhù wù néng diǎn liàng yí zuò chéng shì zhè shì shén me yì si",
       "optionsPy": [
-        "ràng chéng shì wǎn shàng bù hēi",
-        "ràng chéng shì zhuāng mǎn diàn dēng",
         "ràng chéng shì gèng dú tè měi lì",
+        "ràng chéng shì zhuāng mǎn diàn dēng",
+        "ràng chéng shì wǎn shàng bù hēi",
         "ràng chéng shì biàn de hěn rè"
       ],
       "ms": "Penulis berkata bangunan mercu tanda boleh “menerangi sebuah bandar”. Apakah maksudnya?",
       "en": "The writer says a landmark building can “light up a city”. What does this mean?",
       "optionsMs": [
-        "Bandar tidak gelap pada waktu malam",
-        "Memenuhi bandar dengan lampu",
         "Menjadikan bandar lebih unik dan cantik",
+        "Memenuhi bandar dengan lampu",
+        "Bandar tidak gelap pada waktu malam",
         "Menjadikan bandar sangat panas"
       ],
       "optionsEn": [
-        "Keeps the city bright at night",
-        "Fills the city with lamps",
         "Makes the city more special and beautiful",
+        "Fills the city with lamps",
+        "Keeps the city bright at night",
         "Makes the city very hot"
-      ]
-    },
-    {
-      "q": "🏗️ 如果你是建筑师，要为沙巴设计一座高楼，哪个想法最好？",
-      "options": [
-        "有沙巴特色的外形",
-        "随便盖就可以了",
-        "跟别人的一模一样",
-        "没有窗也没有门"
-      ],
-      "marks": 1,
-      "py": "rú guǒ nǐ shì jiàn zhù shī yào wèi shā bā shè jì yí zuò gāo lóu nǎ ge xiǎng fǎ zuì hǎo",
-      "optionsPy": [
-        "yǒu shā bā tè sè de wài xíng",
-        "suí biàn gài jiù kě yǐ le",
-        "gēn bié rén de yì mú yí yàng",
-        "méi yǒu chuāng yě méi yǒu mén"
-      ],
-      "ms": "🏗️ Jika kamu seorang arkitek yang mereka bangunan tinggi untuk Sabah, idea manakah paling baik?",
-      "en": "🏗️ If you were an architect designing a tall building for Sabah, which idea is best?",
-      "optionsMs": [
-        "Bentuk yang ada ciri khas Sabah",
-        "Bina sesuka hati sahaja",
-        "Sama persis dengan bangunan lain",
-        "Tiada tingkap dan pintu"
-      ],
-      "optionsEn": [
-        "A shape with Sabah's special features",
-        "Just build it any way",
-        "Exactly like other buildings",
-        "No windows and no doors"
       ]
     }
   ]

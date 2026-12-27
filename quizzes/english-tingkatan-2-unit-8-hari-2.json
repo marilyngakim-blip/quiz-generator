@@ -34,20 +34,10 @@
       "marks": 1
     },
     {
-      "q": "Which time expression can we use with ‘since’?",
-      "options": [
-        "last Monday",
-        "many years",
-        "two hours",
-        "a long time"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Our team ___ the final last night.",
       "options": [
-        "wins",
         "won",
+        "wins",
         "has won",
         "have won"
       ],
@@ -56,8 +46,8 @@
     {
       "q": "Look! I ___ a four-leaf clover!",
       "options": [
-        "have just found",
         "was just find",
+        "have just found",
         "am just found",
         "just finds"
       ],
@@ -66,30 +56,19 @@
     {
       "q": "‘Anna and Jack have been friends since they were four.’ What does this tell us?",
       "options": [
-        "They have only four friends in their class.",
         "They met at the age of four and are still friends.",
+        "They have only four friends in their class.",
         "They were friends for four years and then stopped.",
         "They became friends four years ago at school."
       ],
       "marks": 1
     },
     {
-      "q": "Read the text. How long has Daniel played badminton?",
-      "options": [
-        "for two years",
-        "for a month",
-        "for seven years",
-        "for fourteen years"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q25.png"
-    },
-    {
       "q": "What happened two years ago?",
       "options": [
         "Daniel lost his yellow socks.",
-        "Daniel became the state champion.",
         "Daniel won his first tournament.",
+        "Daniel became the state champion.",
         "Daniel started playing badminton."
       ],
       "marks": 1,
@@ -98,9 +77,9 @@
     {
       "q": "Which sentence tells us that Maya is still the captain now?",
       "options": [
-        "Maya has been the captain for two years.",
-        "Maya wanted to be the captain.",
         "Maya became the captain and then left.",
+        "Maya wanted to be the captain.",
+        "Maya has been the captain for two years.",
         "Maya was the captain for two years."
       ],
       "marks": 1
@@ -110,16 +89,6 @@
       "options": [
         "in",
         "ago",
-        "for",
-        "since"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "I’ve known my best friend ___ six years.",
-      "options": [
-        "from",
-        "ago",
         "since",
         "for"
       ],
@@ -128,9 +97,9 @@
     {
       "q": "‘How long have you played chess?’ ‘___ I was eight.’",
       "options": [
-        "Ago",
-        "When",
         "Since",
+        "When",
+        "Ago",
         "For"
       ],
       "marks": 1
@@ -149,28 +118,18 @@
       "q": "The match has ___ started. Hurry up!",
       "options": [
         "ever",
-        "just",
+        "yet",
         "since",
-        "yet"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "We ___ the cup two years ago.",
-      "options": [
-        "won",
-        "have just won",
-        "have won",
-        "win"
+        "just"
       ],
       "marks": 1
     },
     {
       "q": "Which sentence is correct?",
       "options": [
-        "I have just finished my homework.",
-        "I have just finish my homework.",
         "I have finished just my homework last night.",
+        "I have just finish my homework.",
+        "I have just finished my homework.",
         "I just have finished my homework yesterday."
       ],
       "marks": 1
@@ -189,19 +148,9 @@
       "q": "How long ___ she been the captain?",
       "options": [
         "is",
-        "did",
         "has",
+        "did",
         "have"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence uses the past simple correctly?",
-      "options": [
-        "We have play a friendly match last Sunday.",
-        "We played a friendly match last Sunday.",
-        "We have played a friendly match last Sunday.",
-        "We play a friendly match last Sunday."
       ],
       "marks": 1
     }

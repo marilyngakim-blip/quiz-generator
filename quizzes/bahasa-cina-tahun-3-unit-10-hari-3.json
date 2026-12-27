@@ -129,97 +129,65 @@
       ]
     },
     {
-      "q": "🏠 古字“寒”像屋里有人，脚下有冰，周围有草。“寒”最早是什么意思？",
-      "options": [
-        "饿",
-        "热",
-        "冷",
-        "远"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-3-unit-10/Q8.png",
-      "py": "gǔ zì hán xiàng wū lǐ yǒu rén jiǎo xià yǒu bīng zhōu wéi yǒu cǎo hán zuì zǎo shì shén me yì si",
-      "optionsPy": [
-        "è",
-        "rè",
-        "lěng",
-        "yuǎn"
-      ],
-      "ms": "🏠 Aksara purba '寒' seperti orang di dalam rumah, ada ais di bawah kaki dan rumput di sekeliling. Apakah maksud asal '寒'?",
-      "en": "🏠 The ancient form of '寒' looks like a person in a house with ice under the feet and grass around. What did '寒' first mean?",
-      "optionsMs": [
-        "Lapar",
-        "Panas",
-        "Sejuk",
-        "Jauh"
-      ],
-      "optionsEn": [
-        "Hungry",
-        "Hot",
-        "Cold",
-        "Far"
-      ]
-    },
-    {
       "q": "“寒”和“灾”的部首相同，它们是什么部首？",
       "options": [
         "口部",
         "心部",
-        "木部",
-        "宀部"
+        "宀部",
+        "木部"
       ],
       "marks": 1,
       "py": "hán hé zāi de bù shǒu xiàng tóng tā men shì shén me bù shǒu",
       "optionsPy": [
         "kǒu bù",
         "xīn bù",
-        "mù bù",
-        "mián bù"
+        "mián bù",
+        "mù bù"
       ],
       "ms": "'寒' dan '灾' mempunyai radikal yang sama. Apakah radikal itu?",
       "en": "'寒' and '灾' share the same radical. Which radical is it?",
       "optionsMs": [
         "Radikal 口 (mulut)",
         "Radikal 心 (hati)",
-        "Radikal 木 (kayu)",
-        "Radikal 宀 (bumbung)"
+        "Radikal 宀 (bumbung)",
+        "Radikal 木 (kayu)"
       ],
       "optionsEn": [
         "口 (mouth) radical",
         "心 (heart) radical",
-        "木 (wood) radical",
-        "The 宀 (roof) radical"
+        "The 宀 (roof) radical",
+        "木 (wood) radical"
       ]
     },
     {
       "q": "🌾 “四海无闲田”是什么意思？",
       "options": [
-        "到处的田都种了庄稼",
+        "四个大海里没有鱼",
         "田里长满了野草",
         "农夫都不用工作",
-        "四个大海里没有鱼"
+        "到处的田都种了庄稼"
       ],
       "marks": 1,
       "py": "sì hǎi wú xián tián shì shén me yì si",
       "optionsPy": [
-        "dào chù de tián dōu zhòng le zhuāng jià",
+        "sì gè dà hǎi lǐ méi yǒu yú",
         "tián lǐ zhǎng mǎn le yě cǎo",
         "nóng fū dōu bú yòng gōng zuò",
-        "sì gè dà hǎi lǐ méi yǒu yú"
+        "dào chù de tián dōu zhòng le zhuāng jià"
       ],
       "ms": "🌾 Apakah maksud “四海无闲田”?",
       "en": "🌾 What does “四海无闲田” mean?",
       "optionsMs": [
-        "semua sawah ditanam",
+        "tiada ikan di empat lautan",
         "sawah penuh dengan rumput liar",
         "petani tidak perlu bekerja",
-        "tiada ikan di empat lautan"
+        "semua sawah ditanam"
       ],
       "optionsEn": [
-        "Every field everywhere is planted",
+        "There are no fish in the four seas",
         "The fields are full of weeds",
         "Farmers needn’t work",
-        "There are no fish in the four seas"
+        "Every field everywhere is planted"
       ]
     },
     {
@@ -256,63 +224,32 @@
     {
       "q": "🍚 美美吃饭时把一大半饭倒掉。读了《悯农（二）》，你会怎样劝她？",
       "options": [
-        "倒掉就不用洗碗",
         "粮食得来不容易",
+        "倒掉就不用洗碗",
         "饭不好吃就倒掉",
         "下次买多一点"
       ],
       "marks": 1,
       "py": "měi měi chī fàn shí bǎ yí dà bàn fàn dào diào dú le mǐn nóng èr nǐ huì zěn yàng quàn tā",
       "optionsPy": [
-        "dào diào jiù bú yòng xǐ wǎn",
         "liáng shí de lái bù róng yì",
+        "dào diào jiù bú yòng xǐ wǎn",
         "fàn bù hǎo chī jiù dào diào",
         "xià cì mǎi duō yì diǎn"
       ],
       "ms": "🍚 Mei Mei membuang lebih separuh nasinya. Selepas membaca 'Kasihan Petani (2)', bagaimanakah kamu menasihatinya?",
       "en": "🍚 Mei Mei throws away more than half of her rice. After reading 'Pity the Farmers (2)', how would you advise her?",
       "optionsMs": [
-        "Buang supaya tak perlu basuh pinggan",
         "Makanan bukan mudah diperoleh",
+        "Buang supaya tak perlu basuh pinggan",
         "Nasi tak sedap, buang saja",
         "Lain kali beli lebih banyak"
       ],
       "optionsEn": [
-        "Throw it so no dishes to wash",
         "Food is not easy to get",
+        "Throw it so no dishes to wash",
         "If it is not tasty, throw it away",
         "Buy more next time"
-      ]
-    },
-    {
-      "q": "《悯农（二）》说到处都种满了田，农夫却还饿死。这首诗让我们感受到什么？",
-      "options": [
-        "种田很好玩",
-        "秋天不用收割",
-        "农民生活很苦",
-        "农夫很懒惰"
-      ],
-      "marks": 1,
-      "py": "mǐn nóng èr shuō dào chù dōu zhòng mǎn le tián nóng fū què hái è sǐ zhè shǒu shī ràng wǒ men gǎn shòu dào shén me",
-      "optionsPy": [
-        "zhòng tián hěn hǎo wán",
-        "qiū tiān bú yòng shōu gē",
-        "nóng mín shēng huó hěn kǔ",
-        "nóng fū hěn lǎn duò"
-      ],
-      "ms": "Puisi 'Kasihan Petani (2)' berkata semua tanah ditanam, tetapi petani masih mati kelaparan. Apakah yang kita rasai daripada puisi ini?",
-      "en": "'Pity the Farmers (2)' says every field is farmed, yet farmers still starve. What does the poem make us feel?",
-      "optionsMs": [
-        "Bertani sangat seronok",
-        "Musim luruh tidak perlu menuai",
-        "Hidup petani sangat susah",
-        "Petani malas"
-      ],
-      "optionsEn": [
-        "Farming is fun",
-        "No harvest needed in autumn",
-        "Farmers' lives are very hard",
-        "Farmers are lazy"
       ]
     }
   ]

@@ -34,20 +34,10 @@
       "marks": 1
     },
     {
-      "q": "The long, thin thread that is used to make cloth is called ___.",
-      "options": [
-        "yarn",
-        "dye",
-        "dough",
-        "denim"
-      ],
-      "marks": 1
-    },
-    {
       "q": "When farmers ___ the rice, they cut and collect it from the field.",
       "options": [
-        "plant",
         "harvest",
+        "plant",
         "pack",
         "water"
       ],
@@ -66,29 +56,19 @@
     {
       "q": "You can see through this bottle because it is made of ___.",
       "options": [
-        "glass",
         "wood",
+        "glass",
         "leather",
         "denim"
       ],
       "marks": 1
     },
     {
-      "q": "The opposite of ‘light blue’ is ‘___ blue’.",
-      "options": [
-        "cheap",
-        "soft",
-        "useful",
-        "dark"
-      ],
-      "marks": 1
-    },
-    {
       "q": "A pillow is ___, but a stone is hard.",
       "options": [
-        "light",
-        "strong",
         "soft",
+        "strong",
+        "light",
         "dark"
       ],
       "marks": 1
@@ -97,9 +77,9 @@
       "q": "About 10,000 litres of water are used to make one pair of jeans. How much water is used to make three pairs?",
       "options": [
         "3,000 litres",
-        "30,000 litres",
+        "13,000 litres",
         "10,003 litres",
-        "13,000 litres"
+        "30,000 litres"
       ],
       "marks": 1
     },
@@ -114,20 +94,10 @@
       "marks": 1
     },
     {
-      "q": "A jumper made from sheep’s hair is made of ___.",
-      "options": [
-        "leather",
-        "glass",
-        "denim",
-        "wool"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Paper is made from ___.",
       "options": [
-        "wood",
         "stone",
+        "wood",
         "glass",
         "plastic"
       ],
@@ -137,8 +107,8 @@
       "q": "Drink cans are usually made of ___.",
       "options": [
         "wool",
-        "metal",
         "paper",
+        "metal",
         "cotton"
       ],
       "marks": 1
@@ -148,27 +118,17 @@
       "options": [
         "wool",
         "cotton",
-        "glass",
-        "rubber"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Where does cotton come from?",
-      "options": [
-        "an animal",
-        "the sea",
-        "a rock",
-        "a plant"
+        "rubber",
+        "glass"
       ],
       "marks": 1
     },
     {
       "q": "Which of these keeps you dry in the rain?",
       "options": [
-        "a wool hat",
-        "a cotton T-shirt",
         "a plastic raincoat",
+        "a cotton T-shirt",
+        "a wool hat",
         "a paper bag"
       ],
       "marks": 1
@@ -186,20 +146,10 @@
     {
       "q": "Why is it good to wear our jeans for many years?",
       "options": [
-        "It saves a lot of water.",
-        "It makes jeans dirty.",
         "It makes more rubbish.",
+        "It makes jeans dirty.",
+        "It saves a lot of water.",
         "It uses more cotton."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which thing is made of rubber?",
-      "options": [
-        "a T-shirt",
-        "a window",
-        "a book",
-        "a tyre"
       ],
       "marks": 1
     }

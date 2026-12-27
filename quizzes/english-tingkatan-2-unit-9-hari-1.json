@@ -34,22 +34,12 @@
       "marks": 1
     },
     {
-      "q": "Which item helps to keep mosquitoes away?",
-      "options": [
-        "antiseptic cream",
-        "sun cream",
-        "insect repellent",
-        "a bandage"
-      ],
-      "marks": 1
-    },
-    {
       "q": "You have a small cut on your finger. What should you put on it?",
       "options": [
         "sun cream",
         "a mint",
-        "insect repellent",
-        "a plaster"
+        "a plaster",
+        "insect repellent"
       ],
       "marks": 1
     },
@@ -57,9 +47,9 @@
       "q": "What does ‘remote’ mean in ‘a remote village’?",
       "options": [
         "full of tall buildings",
-        "far away from other places",
+        "easy to get to by train",
         "close to a big city",
-        "easy to get to by train"
+        "far away from other places"
       ],
       "marks": 1
     },
@@ -67,30 +57,19 @@
       "q": "‘My back hurts.’ Which is the best advice?",
       "options": [
         "You should listen to louder music.",
-        "You should sit at the computer longer.",
+        "You should carry fewer books in your bag.",
         "You should eat a lot more sweets.",
-        "You should carry fewer books in your bag."
+        "You should sit at the computer longer."
       ],
       "marks": 1
     },
     {
-      "q": "Teenagers should exercise for at least one hour every day. Study the chart. Who followed this advice last week?",
-      "options": [
-        "Chong",
-        "Bala",
-        "Devi",
-        "Ali"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-9-take-care/S1_Q34.png"
-    },
-    {
       "q": "How many more hours does Devi need to reach one hour of exercise a day?",
       "options": [
-        "two hours",
+        "three hours",
         "one hour",
         "five hours",
-        "three hours"
+        "two hours"
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-9-take-care/S1_Q34.png"
@@ -99,8 +78,8 @@
       "q": "If you eat too much food too fast, you may get a ___.",
       "options": [
         "sore throat",
-        "backache",
         "stomach ache",
+        "backache",
         "sunburn"
       ],
       "marks": 1
@@ -116,21 +95,11 @@
       "marks": 1
     },
     {
-      "q": "If you look at a screen for too long, you may get a ___.",
-      "options": [
-        "toothache",
-        "headache",
-        "sore knee",
-        "sunburn"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which item protects your skin from the sun?",
       "options": [
         "cough syrup",
-        "sun cream",
         "a plaster",
+        "sun cream",
         "insect repellent"
       ],
       "marks": 1
@@ -149,19 +118,9 @@
       "q": "You can buy medicine at a ___.",
       "options": [
         "stadium",
-        "bakery",
         "pharmacy",
+        "bakery",
         "library"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "When you have a cold, you often ___.",
-      "options": [
-        "whistle",
-        "sing",
-        "jump",
-        "sneeze"
       ],
       "marks": 1
     },
@@ -169,9 +128,9 @@
       "q": "What is the best way to avoid toothache?",
       "options": [
         "Drink lots of cola.",
-        "Eat sweets before bed.",
+        "Brush your teeth twice a day.",
         "Never see a dentist.",
-        "Brush your teeth twice a day."
+        "Eat sweets before bed."
       ],
       "marks": 1
     },
@@ -192,16 +151,6 @@
         "six hours",
         "one hour",
         "five minutes"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Devi exercises for 30 minutes a day. How much more should she do each day to reach one hour?",
-      "options": [
-        "one hour",
-        "30 minutes",
-        "10 minutes",
-        "two hours"
       ],
       "marks": 1
     }

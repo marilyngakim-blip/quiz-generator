@@ -98,51 +98,20 @@
       ]
     },
     {
-      "q": "哪个词语的意思是“langit mula cerah (subuh)”？",
-      "options": [
-        "无所不知",
-        "神气十足",
-        "愁眉不展",
-        "天色泛起鱼肚白"
-      ],
-      "marks": 1,
-      "py": "nǎ ge cí yǔ de yì si shì",
-      "optionsPy": [
-        "wú suǒ bù zhī",
-        "shén qì shí zú",
-        "chóu méi bù zhǎn",
-        "tiān sè fàn qǐ yú dù bái"
-      ],
-      "ms": "Perkataan manakah bermaksud “langit mula cerah (subuh)”?",
-      "en": "Which word means “dawn is breaking”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "哪个词语的意思是“lampu berkelip-kelip”？",
       "options": [
         "高耸",
-        "灯光闪烁",
+        "明净",
         "碧波粼粼",
-        "明净"
+        "灯光闪烁"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "gāo sǒng",
-        "dēng guāng shǎn shuò",
+        "míng jìng",
         "bì bō lín lín",
-        "míng jìng"
+        "dēng guāng shǎn shuò"
       ],
       "ms": "Perkataan manakah bermaksud “lampu berkelip-kelip”?",
       "en": "Which word means “twinkling lights”?",
@@ -163,9 +132,9 @@
       "q": "“洞穴”在马来文里是什么意思？",
       "options": [
         "kering kontang",
-        "kemarau",
+        "gua",
         "menyulam",
-        "gua"
+        "kemarau"
       ],
       "marks": 1,
       "py": "dòng xué zài mǎ lái wén lǐ shì shén me yì si",
@@ -193,10 +162,10 @@
     {
       "q": "“高耸”在马来文里是什么意思？",
       "options": [
-        "tinggi menjulang",
+        "longgar dan lembut",
         "bersih dan jernih",
         "lampu berkelip-kelip",
-        "longgar dan lembut"
+        "tinggi menjulang"
       ],
       "marks": 1,
       "py": "gāo sǒng zài mǎ lái wén lǐ shì shén me yì si",
@@ -222,63 +191,32 @@
       ]
     },
     {
-      "q": "选择正确的关联词：这座城市____富有历史价值，____拥有许多自然景观。",
-      "options": [
-        "不但……还",
-        "因为……所以",
-        "虽然……却",
-        "如果……就"
-      ],
-      "marks": 1,
-      "py": "xuǎn zé zhèng què de guān lián cí zhè zuò chéng shì fù yǒu lì shǐ jià zhí yōng yǒu xǔ duō zì rán jǐng guān",
-      "optionsPy": [
-        "bú dàn hái",
-        "yīn wèi suǒ yǐ",
-        "suī rán què",
-        "rú guǒ jiù"
-      ],
-      "ms": "Pilih kata hubung yang betul: Bandar ini ____ kaya dengan nilai sejarah, ____ mempunyai banyak pemandangan semula jadi.",
-      "en": "Choose the correct conjunction: This city ____ is rich in history ____ has many natural sights.",
-      "optionsMs": [
-        "bukan sahaja … malah",
-        "kerana … maka",
-        "walaupun … tetapi",
-        "jika … maka"
-      ],
-      "optionsEn": [
-        "not only … but also",
-        "because … so",
-        "although … yet",
-        "if … then"
-      ]
-    },
-    {
       "q": "“老天降旱灾，大家都如同受刑啊！”这个句子使用了什么修辞手法？",
       "options": [
-        "排比",
         "比喻",
+        "排比",
         "设问",
         "反问"
       ],
       "marks": 1,
       "py": "lǎo tiān jiàng hàn zāi dà jiā dōu rú tóng shòu xíng a zhè ge jù zi shǐ yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
-        "pái bǐ",
         "bǐ yù",
+        "pái bǐ",
         "shè wèn",
         "fǎn wèn"
       ],
       "ms": "\"Langit menurunkan kemarau, semua orang seperti sedang dihukum!\" Ayat ini menggunakan gaya bahasa apa?",
       "en": "\"Heaven has sent a drought; everyone is as if being punished!\" Which rhetorical device does this sentence use?",
       "optionsMs": [
-        "Paralelisme",
         "Simile/metafora",
+        "Paralelisme",
         "Soal jawab sendiri",
         "Soalan retorik"
       ],
       "optionsEn": [
-        "Parallelism",
         "Simile/metaphor",
+        "Parallelism",
         "Self-answered question",
         "Rhetorical question"
       ]
@@ -286,31 +224,31 @@
     {
       "q": "“一阵淡淡的花香飘来。”这句话写的是用什么感受到的？",
       "options": [
-        "舌头",
-        "耳朵",
         "鼻子",
+        "耳朵",
+        "舌头",
         "眼睛"
       ],
       "marks": 1,
       "py": "yí zhèn dàn dàn de huā xiāng piāo lái zhè jù huà xiě de shì yòng shén me gǎn shòu dào de",
       "optionsPy": [
-        "shé tou",
-        "ěr duo",
         "bí zi",
+        "ěr duo",
+        "shé tou",
         "yǎn jing"
       ],
       "ms": "“Bau bunga yang lembut datang.” Kita merasainya dengan apa?",
       "en": "“A faint scent of flowers drifts by.” Which sense is used?",
       "optionsMs": [
-        "lidah",
-        "telinga",
         "hidung",
+        "telinga",
+        "lidah",
         "mata"
       ],
       "optionsEn": [
-        "the tongue",
-        "the ears",
         "the nose",
+        "the ears",
+        "the tongue",
         "the eyes"
       ]
     },
@@ -318,92 +256,61 @@
       "q": "“今晚的月亮好比一艘发亮的小船。”句中把月亮比作什么？",
       "options": [
         "星星",
-        "小河",
+        "小船",
         "灯笼",
-        "小船"
+        "小河"
       ],
       "marks": 1,
       "py": "jīn wǎn de yuè liàng hǎo bǐ yì sōu fā liàng de xiǎo chuán jù zhōng bǎ yuè liàng bǐ zuò shén me",
       "optionsPy": [
         "xīng xing",
-        "xiǎo hé",
+        "xiǎo chuán",
         "dēng lóng",
-        "xiǎo chuán"
+        "xiǎo hé"
       ],
       "ms": "“Bulan malam ini umpama sebuah perahu kecil yang bersinar.” Bulan diumpamakan dengan apa?",
       "en": "“Tonight’s moon is like a shining little boat.” What is the moon compared to?",
       "optionsMs": [
         "bintang",
-        "sungai kecil",
+        "perahu kecil",
         "tanglung",
-        "perahu kecil"
+        "sungai kecil"
       ],
       "optionsEn": [
         "a star",
-        "a stream",
+        "a little boat",
         "a lantern",
-        "a little boat"
-      ]
-    },
-    {
-      "q": "选词填空：站在沙滩上，望着____的大海，心情真舒畅。",
-      "options": [
-        "高耸",
-        "错落有致",
-        "灯光闪烁",
-        "碧波粼粼"
-      ],
-      "marks": 1,
-      "py": "xuǎn cí tián kòng zhàn zài shā tān shàng wàng zhe de dà hǎi xīn qíng zhēn shū chàng",
-      "optionsPy": [
-        "gāo sǒng",
-        "cuò luò yǒu zhì",
-        "dēng guāng shǎn shuò",
-        "bì bō lín lín"
-      ],
-      "ms": "Isi tempat kosong: Berdiri di pantai, memandang laut yang ____, hati terasa lapang.",
-      "en": "Fill in the blank: Standing on the beach looking at the ____ sea, I felt so relaxed.",
-      "optionsMs": [
-        "tinggi menjulang",
-        "tersusun indah walaupun tidak sama tinggi",
-        "lampu berkelip-kelip",
-        "air biru berkilau-kilau"
-      ],
-      "optionsEn": [
-        "towering",
-        "charmingly uneven",
-        "twinkling lights",
-        "sparkling blue ripples"
+        "a stream"
       ]
     },
     {
       "q": "“海浪哗啦哗啦地拍打着岩石。”这句话主要写了什么？",
       "options": [
-        "听到的声音",
-        "尝到的味道",
         "摸到的感觉",
+        "尝到的味道",
+        "听到的声音",
         "闻到的气味"
       ],
       "marks": 1,
       "py": "hǎi làng huā lā huā lā de pāi dǎ zhe yán shí zhè jù huà zhǔ yào xiě le shén me",
       "optionsPy": [
-        "tīng dào de shēng yīn",
-        "cháng dào de wèi dào",
         "mō dào de gǎn jué",
+        "cháng dào de wèi dào",
+        "tīng dào de shēng yīn",
         "wén dào de qì wèi"
       ],
       "ms": "“Ombak memukul batu, berdesir-desir.” Ayat ini terutamanya menulis tentang apa?",
       "en": "“The waves crash, whoosh, against the rocks.” What does it mainly describe?",
       "optionsMs": [
-        "bunyi yang didengar",
-        "rasa yang dikecap",
         "rasa sentuhan",
+        "rasa yang dikecap",
+        "bunyi yang didengar",
         "bau yang dihidu"
       ],
       "optionsEn": [
-        "a sound heard",
-        "a taste",
         "a touch",
+        "a taste",
+        "a sound heard",
         "a smell"
       ]
     },
@@ -411,93 +318,62 @@
       "q": "“每次遇到紧急关头时，我都会告诉自己：‘一定要冷静，一定要冷静。’”这个句子使用了什么修辞手法？",
       "options": [
         "比喻",
-        "反复",
+        "夸张",
         "设问",
-        "夸张"
+        "反复"
       ],
       "marks": 1,
       "py": "měi cì yù dào jǐn jí guān tóu shí wǒ dū huì gào su zì jǐ yí dìng yào lěng jìng yí dìng yào lěng jìng zhè ge jù zi shǐ yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
         "bǐ yù",
-        "fǎn fù",
+        "kuā zhāng",
         "shè wèn",
-        "kuā zhāng"
+        "fǎn fù"
       ],
       "ms": "\"Setiap kali menghadapi saat genting, saya akan berkata kepada diri sendiri: 'Mesti bertenang, mesti bertenang.'\" Ayat ini menggunakan gaya bahasa apa?",
       "en": "\"Every time I face an emergency, I tell myself: 'Stay calm, stay calm.'\" Which rhetorical device does this sentence use?",
       "optionsMs": [
         "Simile/metafora",
-        "Pengulangan",
+        "Hiperbola",
         "Soal jawab sendiri",
-        "Hiperbola"
+        "Pengulangan"
       ],
       "optionsEn": [
         "Simile/metaphor",
-        "Repetition",
+        "Hyperbole",
         "Self-answered question",
-        "Hyperbole"
+        "Repetition"
       ]
     },
     {
       "q": "“我还没走进课室，吵闹声已经震破我的耳膜了。”这句话运用了什么修辞手法？",
       "options": [
-        "夸张",
+        "引用",
         "反问",
         "对比",
-        "引用"
+        "夸张"
       ],
       "marks": 1,
       "py": "wǒ hái méi zǒu jìn kè shì chǎo nào shēng yǐ jīng zhèn pò wǒ de ěr mó le zhè jù huà yùn yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
-        "kuā zhāng",
+        "yǐn yòng",
         "fǎn wèn",
         "duì bǐ",
-        "yǐn yòng"
+        "kuā zhāng"
       ],
       "ms": "“Belum masuk kelas, bunyi bising sudah memecahkan gegendang telinga saya.” Apakah gaya bahasanya?",
       "en": "“Before I even entered the class, the noise had burst my eardrums.” What technique is this?",
       "optionsMs": [
-        "hiperbola",
+        "petikan",
         "soalan retorik",
         "perbandingan",
-        "petikan"
+        "hiperbola"
       ],
       "optionsEn": [
-        "exaggeration",
+        "quotation",
         "rhetorical question",
         "contrast",
-        "quotation"
-      ]
-    },
-    {
-      "q": "“＿＿我们真心对待他人，别人＿＿会感受到我们的善意。”横线上应填哪一组关联词？",
-      "options": [
-        "因为……所以",
-        "虽然……但是",
-        "如果……就",
-        "不但……还"
-      ],
-      "marks": 1,
-      "py": "wǒ men zhēn xīn duì dài tā rén bié rén huì gǎn shòu dào wǒ men de shàn yì héng xiàn shàng yīng tián nǎ yì zǔ guān lián cí",
-      "optionsPy": [
-        "yīn wèi suǒ yǐ",
-        "suī rán dàn shì",
-        "rú guǒ jiù",
-        "bú dàn hái"
-      ],
-      "ms": "\"___ kita ikhlas melayan orang lain, orang lain ___ akan merasai niat baik kita.\" Pasangan kata hubung manakah yang sesuai?",
-      "en": "\"___ we treat others sincerely, others ___ feel our kindness.\" Which pair of conjunctions fits the blanks?",
-      "optionsMs": [
-        "kerana……maka",
-        "walaupun……tetapi",
-        "jika……maka",
-        "bukan sahaja……malah"
-      ],
-      "optionsEn": [
-        "because……so",
-        "although……but",
-        "if……then",
-        "not only……but also"
+        "exaggeration"
       ]
     },
     {
@@ -535,93 +411,62 @@
       "q": "哪一句写景最生动？",
       "options": [
         "那天去海边的人一共有二十个。",
-        "我们下午五点到达海边的旅馆。",
+        "夕阳给海面铺上了一层金色的地毯。",
         "海边有很多沙，沙是浅黄色的。",
-        "夕阳给海面铺上了一层金色的地毯。"
+        "我们下午五点到达海边的旅馆。"
       ],
       "marks": 1,
       "py": "nǎ yí jù xiě jǐng zuì shēng dòng",
       "optionsPy": [
         "nà tiān qù hǎi biān de rén yí gòng yǒu èr shí gè",
-        "wǒ men xià wǔ wǔ diǎn dào dá hǎi biān de lǚ guǎn",
+        "xī yáng gěi hǎi miàn pù shàng le yì céng jīn sè de dì tǎn",
         "hǎi biān yǒu hěn duō shā shā shì qiǎn huáng sè de",
-        "xī yáng gěi hǎi miàn pù shàng le yì céng jīn sè de dì tǎn"
+        "wǒ men xià wǔ wǔ diǎn dào dá hǎi biān de lǚ guǎn"
       ],
       "ms": "Ayat manakah menggambarkan pemandangan dengan paling hidup?",
       "en": "Which sentence describes the scenery most vividly?",
       "optionsMs": [
         "Dua puluh orang pergi ke pantai hari itu.",
-        "Kami sampai di hotel tepi laut pada pukul lima.",
+        "Matahari terbenam menghamparkan permaidani emas di atas laut.",
         "Di pantai ada banyak pasir berwarna kuning muda.",
-        "Matahari terbenam menghamparkan permaidani emas di atas laut."
+        "Kami sampai di hotel tepi laut pada pukul lima."
       ],
       "optionsEn": [
         "Twenty people went to the beach that day.",
-        "We reached the seaside hotel at five.",
+        "The setting sun spread a golden carpet over the sea.",
         "There is a lot of light yellow sand at the beach.",
-        "The setting sun spread a golden carpet over the sea."
+        "We reached the seaside hotel at five."
       ]
     },
     {
       "q": "写“拉哇岛”的风景时，哪一个顺序最清楚？",
       "options": [
-        "昨晚的晚餐→沙滩→学校的操场",
-        "我的感受→昨晚的晚餐→大海",
         "远处的大海→近处的沙滩→我的感受",
+        "我的感受→昨晚的晚餐→大海",
+        "昨晚的晚餐→沙滩→学校的操场",
         "学校的操场→我的感受→沙滩"
       ],
       "marks": 1,
       "py": "xiě lā wa dǎo de fēng jǐng shí nǎ yí gè shùn xù zuì qīng chu",
       "optionsPy": [
-        "zuó wǎn de wǎn cān shā tān xué xiào de cāo chǎng",
-        "wǒ de gǎn shòu zuó wǎn de wǎn cān dà hǎi",
         "yuǎn chù de dà hǎi jìn chù de shā tān wǒ de gǎn shòu",
+        "wǒ de gǎn shòu zuó wǎn de wǎn cān dà hǎi",
+        "zuó wǎn de wǎn cān shā tān xué xiào de cāo chǎng",
         "xué xiào de cāo chǎng wǒ de gǎn shòu shā tān"
       ],
       "ms": "Semasa menulis tentang pemandangan Pulau Rawa, susunan manakah paling jelas?",
       "en": "Which order is clearest for describing Rawa Island?",
       "optionsMs": [
-        "makan malam semalam → pantai → padang sekolah",
-        "perasaan saya → makan malam semalam → laut",
         "laut di kejauhan → pantai yang dekat → perasaan saya",
+        "perasaan saya → makan malam semalam → laut",
+        "makan malam semalam → pantai → padang sekolah",
         "padang sekolah → perasaan saya → pantai"
       ],
       "optionsEn": [
-        "last night’s dinner → the beach → the school field",
-        "my feelings → last night’s dinner → the sea",
         "the sea far away → the beach nearby → my feelings",
+        "my feelings → last night’s dinner → the sea",
+        "last night’s dinner → the beach → the school field",
         "the school field → my feelings → the beach"
-      ]
-    },
-    {
-      "q": "要用夸张手法写“天气很热”，哪一句最合适？",
-      "options": [
-        "今天很热，我喝了两杯水。",
-        "太阳把马路都烤熔了。",
-        "今天的气温是三十五度。",
-        "天气热，像坐在火炉旁边。"
-      ],
-      "marks": 1,
-      "py": "yào yòng kuā zhāng shǒu fǎ xiě tiān qì hěn rè nǎ yí jù zuì hé shì",
-      "optionsPy": [
-        "jīn tiān hěn rè wǒ hē le liǎng bēi shuǐ",
-        "tài yáng bǎ mǎ lù dōu kǎo róng le",
-        "jīn tiān de qì wēn shì sān shí wǔ dù",
-        "tiān qì rè xiàng zuò zài huǒ lú páng biān"
-      ],
-      "ms": "Untuk menulis “cuaca sangat panas” dengan hiperbola, ayat manakah paling sesuai?",
-      "en": "Which sentence uses exaggeration to say “it is very hot”?",
-      "optionsMs": [
-        "Hari ini panas, saya minum dua gelas air.",
-        "Matahari membakar jalan raya sampai cair.",
-        "Suhu hari ini tiga puluh lima darjah.",
-        "Cuaca panas, seperti duduk di tepi dapur api."
-      ],
-      "optionsEn": [
-        "It’s hot today; I drank two glasses of water.",
-        "The sun has melted the road.",
-        "It is thirty-five degrees today.",
-        "It’s hot, like sitting by a stove."
       ]
     }
   ]

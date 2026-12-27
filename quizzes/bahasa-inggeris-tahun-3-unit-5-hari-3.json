@@ -44,21 +44,11 @@
       "marks": 1
     },
     {
-      "q": "In a traditional Japanese house, people take off their shoes and wear slippers. Why?",
-      "options": [
-        "to keep the floor clean",
-        "to run around very fast",
-        "to play football inside",
-        "to walk to the shops"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Emily eats crisps in the living room. There are crisps all over the floor. What should she do?",
       "options": [
-        "Watch more TV.",
-        "Go to sleep.",
         "Clean the floor.",
+        "Go to sleep.",
+        "Watch more TV.",
         "Open more crisps."
       ],
       "marks": 1
@@ -68,8 +58,8 @@
       "options": [
         "his",
         "her",
-        "mine",
-        "hers"
+        "hers",
+        "mine"
       ],
       "marks": 1
     },
@@ -77,9 +67,9 @@
       "q": "These are my shoes. They’re ___.",
       "options": [
         "my",
-        "mine",
+        "hers",
         "his",
-        "hers"
+        "mine"
       ],
       "marks": 1
     },
@@ -87,19 +77,9 @@
       "q": "‘Whose ball is this?’ ‘It’s ___.’ (Tom)",
       "options": [
         "Tom",
-        "Toms",
+        "Tom’s",
         "Tom is",
-        "Tom’s"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "This is Tony’s cap. It’s ___.",
-      "options": [
-        "him",
-        "hers",
-        "his",
-        "mine"
+        "Toms"
       ],
       "marks": 1
     }

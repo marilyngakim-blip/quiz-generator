@@ -45,21 +45,11 @@
       "marks": 1
     },
     {
-      "q": "I grow fruit and vegetables. I have got cows and chickens. Who am I?",
-      "options": [
-        "a dentist",
-        "a farmer",
-        "a teacher",
-        "a pilot"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Mei Ling loves taking pictures of birds and flowers. What job is good for her?",
       "options": [
         "lifeguard",
-        "dentist",
         "photographer",
+        "dentist",
         "firefighter"
       ],
       "marks": 1
@@ -67,9 +57,9 @@
     {
       "q": "Firefighters, chefs, farmers and teachers all help us. What can we say?",
       "options": [
-        "Every job is important.",
-        "Only one job is important.",
         "All jobs are easy.",
+        "Only one job is important.",
+        "Every job is important.",
         "Nobody likes to work."
       ],
       "marks": 1
@@ -77,10 +67,10 @@
     {
       "q": "Who cooks food in a restaurant?",
       "options": [
-        "a dentist",
+        "a chef",
         "a lifeguard",
         "a farmer",
-        "a chef"
+        "a dentist"
       ],
       "marks": 1
     },
@@ -91,16 +81,6 @@
         "a firefighter",
         "a dentist",
         "a photographer"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "There is a big fire! Who do we call?",
-      "options": [
-        "a photographer",
-        "a firefighter",
-        "a chef",
-        "a farmer"
       ],
       "marks": 1
     }

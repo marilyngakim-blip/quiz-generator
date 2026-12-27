@@ -34,53 +34,32 @@
       "marks": 1
     },
     {
-      "q": "Which question is correct?",
-      "options": [
-        "Do you used to have a pet?",
-        "Were you use to have a pet?",
-        "Did you use to have a pet?",
-        "Did you used to have a pet?"
-      ],
-      "marks": 1
-    },
-    {
       "q": "‘Where did you use to live?’ ‘___’",
       "options": [
         "I was used live in Ipoh.",
         "I’m use to live in Ipoh.",
-        "I use to live in Ipoh.",
-        "I used to live in Ipoh."
+        "I used to live in Ipoh.",
+        "I use to live in Ipoh."
       ],
       "marks": 1
     },
     {
       "q": "‘Grandpa used to walk to school.’ What does this mean?",
       "options": [
-        "He walked to school in the past.",
+        "He is walking to school now.",
         "He will walk to school soon.",
         "He walks to school every day.",
-        "He is walking to school now."
+        "He walked to school in the past."
       ],
       "marks": 1
     },
     {
       "q": "Read about Grandma. What did she use to do before school?",
       "options": [
-        "do her homework",
-        "listen to stories",
         "feed the chickens",
+        "listen to stories",
+        "do her homework",
         "watch television"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-2-life-in-the-past/S1_Q25.png"
-    },
-    {
-      "q": "How did Grandma go to school?",
-      "options": [
-        "by bicycle",
-        "on foot",
-        "by boat",
-        "by bus"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-2-life-in-the-past/S1_Q25.png"
@@ -112,19 +91,8 @@
       "options": [
         "feed the chickens",
         "walk to the school",
-        "play video games",
-        "listen to stories"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-2-life-in-the-past/S1_Q25.png"
-    },
-    {
-      "q": "What can we say about Grandma as a girl?",
-      "options": [
-        "She was hard-working.",
-        "She was often rude.",
-        "She was very lonely.",
-        "She was a little lazy."
+        "listen to stories",
+        "play video games"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-2-life-in-the-past/S1_Q25.png"
@@ -133,9 +101,9 @@
       "q": "Read about Grandma again. Why did she never feel bored?",
       "options": [
         "She watched films every night.",
-        "She slept all evening.",
+        "She enjoyed the family stories.",
         "She had a lot of new toys.",
-        "She enjoyed the family stories."
+        "She slept all evening."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-2-life-in-the-past/S1_Q25.png"
@@ -145,8 +113,8 @@
       "options": [
         "People used to play video games.",
         "People didn’t use to ride bicycles.",
-        "People used to send letters.",
-        "People used to have electric lights."
+        "People used to have electric lights.",
+        "People used to send letters."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-2-life-in-the-past/S1_Q33.png"
@@ -154,23 +122,13 @@
     {
       "q": "Look at the table. Which sentence is true?",
       "options": [
-        "Families used to drive cars to work.",
+        "Children didn’t use to have video games.",
         "People didn’t use to make toys.",
         "People still use only oil lamps.",
-        "Children didn’t use to have video games."
+        "Families used to drive cars to work."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-2-life-in-the-past/S1_Q33.png"
-    },
-    {
-      "q": "When I was five, I ___ be afraid of the dark.",
-      "options": [
-        "uses to",
-        "used to",
-        "using to",
-        "use to"
-      ],
-      "marks": 1
     },
     {
       "q": "Did your father ___ play football?",
@@ -196,19 +154,9 @@
       "q": "Which sentence is about something that is NOT true now?",
       "options": [
         "I have long hair.",
-        "I used to have long hair.",
+        "I am growing my hair.",
         "My hair is long now.",
-        "I am growing my hair."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Grandpa used to write letters to his friends. What does he do now?",
-      "options": [
-        "He sends emails.",
-        "He uses to send emails.",
-        "He didn’t use to write.",
-        "He used to send emails."
+        "I used to have long hair."
       ],
       "marks": 1
     }

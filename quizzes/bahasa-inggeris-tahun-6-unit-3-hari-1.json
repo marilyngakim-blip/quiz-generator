@@ -34,22 +34,12 @@
       "marks": 1
     },
     {
-      "q": "Campers sleep in a ___ to keep warm at night.",
-      "options": [
-        "compass",
-        "hot-air balloon",
-        "sleeping bag",
-        "rucksack"
-      ],
-      "marks": 1
-    },
-    {
       "q": "A ___ shows you where north, south, east and west are.",
       "options": [
         "paddle",
         "rucksack",
-        "flame",
-        "compass"
+        "compass",
+        "flame"
       ],
       "marks": 1
     },
@@ -58,8 +48,8 @@
       "options": [
         "paddle",
         "tent",
-        "rucksack",
-        "mosquito"
+        "mosquito",
+        "rucksack"
       ],
       "marks": 1
     },
@@ -67,19 +57,9 @@
       "q": "We ___ the tent near the river.",
       "options": [
         "looked up",
-        "put up",
         "put on",
+        "put up",
         "got on"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Someone who travels to unknown places to learn about them is an ___.",
-      "options": [
-        "explorer",
-        "instructor",
-        "artist",
-        "engineer"
       ],
       "marks": 1
     },
@@ -87,8 +67,8 @@
       "q": "The soup was ___! I asked for more.",
       "options": [
         "strange",
-        "horrible",
         "delicious",
+        "horrible",
         "terrifying"
       ],
       "marks": 1
@@ -96,8 +76,8 @@
     {
       "q": "A small flying insect that bites people is a ___.",
       "options": [
-        "dolphin",
         "mosquito",
+        "dolphin",
         "snake",
         "bear"
       ],
@@ -115,21 +95,10 @@
       "image": "img/bahasa-inggeris-tahun-6-unit-3-adventure-time/S1_Q25.png"
     },
     {
-      "q": "What made the strange noises at night?",
-      "options": [
-        "a waterfall",
-        "frogs",
-        "her brother",
-        "mosquitoes"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-3-adventure-time/S1_Q25.png"
-    },
-    {
       "q": "What did Aisyah do without any help?",
       "options": [
-        "put up the tent",
         "scared the frogs",
+        "put up the tent",
         "crossed the river",
         "cooked dinner"
       ],
@@ -141,36 +110,26 @@
       "options": [
         "compass",
         "paddle",
-        "rucksack",
-        "torch"
+        "torch",
+        "rucksack"
       ],
       "marks": 1
     },
     {
       "q": "A ___ is a small, light boat that you move with a paddle.",
       "options": [
-        "kayak",
         "helicopter",
+        "kayak",
         "ferry",
         "ship"
       ],
       "marks": 1
     },
     {
-      "q": "We cooked our dinner on a ___ at the campsite.",
-      "options": [
-        "sleeping bag",
-        "compass",
-        "rucksack",
-        "campfire"
-      ],
-      "marks": 1
-    },
-    {
       "q": "‘Aisyah put up the tent by herself.’ What does this mean?",
       "options": [
-        "The instructor did it.",
         "Nobody helped her.",
+        "The instructor did it.",
         "Her friends helped her.",
         "She didn’t put up the tent."
       ],
@@ -193,16 +152,6 @@
         "instructor",
         "ambulance",
         "emergency"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Rafting means travelling down a river on a ___.",
-      "options": [
-        "plane",
-        "bicycle",
-        "raft",
-        "bus"
       ],
       "marks": 1
     }

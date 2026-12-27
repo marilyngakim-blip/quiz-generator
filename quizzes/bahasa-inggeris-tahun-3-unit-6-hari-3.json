@@ -44,21 +44,11 @@
       "marks": 1
     },
     {
-      "q": "Which word does NOT belong in the group?",
-      "options": [
-        "onions",
-        "peas",
-        "biscuits",
-        "carrots"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Fay isn’t good at cooking. She practises with her dad every evening. Then she wins the cooking competition! What do we learn?",
       "options": [
         "Cooking is only for dads.",
-        "Practice makes us better.",
         "Competitions are boring.",
+        "Practice makes us better.",
         "We must never try again."
       ],
       "marks": 1
@@ -67,8 +57,8 @@
       "q": "Which sentence has the commas (,) in the correct places?",
       "options": [
         "I, like carrots peas and onions.",
-        "I like carrots peas, and, onions.",
         "I like carrots, peas and onions.",
+        "I like carrots peas, and, onions.",
         "I like, carrots peas and onions."
       ],
       "marks": 1
@@ -78,8 +68,8 @@
       "options": [
         "lemonade",
         "pineapple",
-        "lettuce",
-        "flour"
+        "flour",
+        "lettuce"
       ],
       "marks": 1
     },
@@ -88,18 +78,8 @@
       "options": [
         "lemonade",
         "coconut",
-        "lettuce",
-        "pineapple"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "I like apples, bananas ___ grapes.",
-      "options": [
-        "but",
-        "or",
-        "so",
-        "and"
+        "pineapple",
+        "lettuce"
       ],
       "marks": 1
     }

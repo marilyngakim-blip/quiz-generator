@@ -129,42 +129,11 @@
       ]
     },
     {
-      "q": "🌾 “木”字上面加一撇，变成哪个字？",
-      "options": [
-        "本",
-        "禾",
-        "未",
-        "末"
-      ],
-      "marks": 1,
-      "py": "mù zì shàng miàn jiā yì piē biàn chéng nǎ ge zì",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "🌾 “木” ditambah satu coretan 撇 di atas menjadi huruf apa?",
-      "en": "🌾 Add a left stroke on top of “木”. Which character do you get?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "🎵 哪一句的书名号用得对？",
       "options": [
         "我会唱小星《星》。",
-        "《我》会唱小星星。",
         "我会唱《小星星》。",
+        "《我》会唱小星星。",
         "我《会唱》小星星。"
       ],
       "marks": 1,
@@ -179,14 +148,14 @@
       "en": "🎵 In which sentence are the marks 《》 used correctly?",
       "optionsMs": [
         "《》 pada satu huruf sahaja.",
-        "《》 pada perkataan “saya”.",
         "Saya boleh menyanyikan lagu itu (tajuk dalam 《》).",
+        "《》 pada perkataan “saya”.",
         "《》 pada perkataan “boleh menyanyi”."
       ],
       "optionsEn": [
         "《》 around one character only.",
-        "《》 around “I”.",
         "I can sing the song (title inside 《》).",
+        "《》 around “I”.",
         "《》 around “can sing”."
       ]
     },
@@ -226,30 +195,30 @@
       "q": "📚 书名号《》用来标明书籍、歌曲等作品的名称。哪一句用得对？",
       "options": [
         "我们吃《椰浆饭》。",
-        "我爱读《丰收歌》。",
         "我在《学校》读书。",
+        "我爱读《丰收歌》。",
         "《美美》是我的好朋友。"
       ],
       "marks": 1,
       "py": "shū míng hào yòng lái biāo míng shū jí gē qǔ děng zuò pǐn de míng chēng nǎ yí jù yòng de duì",
       "optionsPy": [
         "wǒ men chī yē jiāng fàn",
-        "wǒ ài dú fēng shōu gē",
         "wǒ zài xué xiào dú shū",
+        "wǒ ài dú fēng shōu gē",
         "měi měi shì wǒ de hǎo péng yǒu"
       ],
       "ms": "📚 Tanda judul 《》 digunakan untuk nama buku, lagu dan karya lain. Ayat manakah yang menggunakannya dengan betul?",
       "en": "📚 Title marks 《》 are used for names of books, songs and other works. Which sentence uses them correctly?",
       "optionsMs": [
         "Kami makan 《nasi lemak》.",
-        "Saya suka membaca 《丰收歌》 (Lagu Tuaian).",
         "Saya belajar di 《sekolah》.",
+        "Saya suka membaca 《丰收歌》 (Lagu Tuaian).",
         "《Meimei》 kawan baik saya."
       ],
       "optionsEn": [
         "We eat 《nasi lemak》.",
-        "I love reading 《丰收歌》 (The Harvest Song).",
         "I study at 《school》.",
+        "I love reading 《丰收歌》 (The Harvest Song).",
         "《Meimei》 is my good friend."
       ]
     },
@@ -257,63 +226,31 @@
       "q": "✏️ 美美总是忘记“林”字怎么写，你会怎样帮她？",
       "options": [
         "叫她抄在手上",
-        "请妈妈替她写",
         "说“两木成林”",
+        "请妈妈替她写",
         "叫她不要写了"
       ],
       "marks": 1,
       "py": "měi měi zǒng shì wàng jì lín zì zěn me xiě nǐ huì zěn yàng bāng tā",
       "optionsPy": [
         "jiào tā chāo zài shǒu shàng",
-        "qǐng mā ma tì tā xiě",
         "shuō liǎng mù chéng lín",
+        "qǐng mā ma tì tā xiě",
         "jiào tā bú yào xiě le"
       ],
       "ms": "✏️ Meimei selalu lupa cara menulis huruf “林” (hutan). Bagaimana kamu akan membantunya?",
       "en": "✏️ Meimei always forgets how to write “林” (woods). How would you help her?",
       "optionsMs": [
         "Suruh dia salin pada tangan",
-        "Minta ibu tuliskan untuknya",
         "Beritahu: “dua 木 menjadi 林”",
+        "Minta ibu tuliskan untuknya",
         "Suruh dia jangan tulis lagi"
       ],
       "optionsEn": [
         "Tell her to copy it on her hand",
-        "Ask Mum to write it for her",
         "Say: “two 木 make 林”",
+        "Ask Mum to write it for her",
         "Tell her to stop writing it"
-      ]
-    },
-    {
-      "q": "🐷 看图，古人在房屋里养猪，说明他们怎么样了？",
-      "options": [
-        "要搬家了",
-        "定居下来了",
-        "开始种稻了",
-        "很喜欢吃肉"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-3-unit-13/Q17.png",
-      "py": "kàn tú gǔ rén zài fáng wū lǐ yǎng zhū shuō míng tā men zěn me yàng le",
-      "optionsPy": [
-        "yào bān jiā le",
-        "dìng jū xià lái le",
-        "kāi shǐ zhòng dào le",
-        "hěn xǐ huan chī ròu"
-      ],
-      "ms": "🐷 Lihat gambar. Orang zaman dahulu membela babi di dalam rumah. Ini menunjukkan mereka sudah bagaimana?",
-      "en": "🐷 Look at the picture. People long ago kept pigs in their houses. What does this show about them?",
-      "optionsMs": [
-        "Mahu berpindah rumah",
-        "Sudah menetap di satu tempat",
-        "Mula menanam padi",
-        "Sangat suka makan daging"
-      ],
-      "optionsEn": [
-        "They wanted to move house",
-        "They had settled down",
-        "They started growing rice",
-        "They loved eating meat"
       ]
     }
   ]

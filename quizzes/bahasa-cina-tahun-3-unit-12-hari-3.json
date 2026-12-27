@@ -129,126 +129,95 @@
       ]
     },
     {
-      "q": "🐝 古诗《蜂》的作者是谁？",
-      "options": [
-        "李白",
-        "李绅",
-        "罗隐",
-        "苏轼"
-      ],
-      "marks": 1,
-      "py": "gǔ shī fēng de zuò zhě shì shuí",
-      "optionsPy": [
-        "lǐ bái",
-        "lǐ shēn",
-        "luó yǐn",
-        "sū shì"
-      ],
-      "ms": "🐝 Siapakah penulis puisi klasik 'Lebah'?",
-      "en": "🐝 Who wrote the classical poem 'The Bee'?",
-      "optionsMs": [
-        "Li Bai",
-        "Li Shen",
-        "Luo Yin",
-        "Su Shi"
-      ],
-      "optionsEn": [
-        "Li Bai",
-        "Li Shen",
-        "Luo Yin",
-        "Su Shi"
-      ]
-    },
-    {
       "q": "🗒️ “昨天早上，在学校礼堂”说明了什么？",
       "options": [
         "人物和心情",
         "天气和衣服",
-        "原因和结果",
-        "时间和地点"
+        "时间和地点",
+        "原因和结果"
       ],
       "marks": 1,
       "py": "zuó tiān zǎo shàng zài xué xiào lǐ táng shuō míng le shén me",
       "optionsPy": [
         "rén wù hé xīn qíng",
         "tiān qì hé yī fú",
-        "yuán yīn hé jié guǒ",
-        "shí jiān hé dì diǎn"
+        "shí jiān hé dì diǎn",
+        "yuán yīn hé jié guǒ"
       ],
       "ms": "🗒️ “Pagi semalam, di dewan sekolah” menerangkan apa?",
       "en": "🗒️ What does “yesterday morning, in the school hall” tell us?",
       "optionsMs": [
         "orang dan perasaan",
         "cuaca dan pakaian",
-        "sebab dan akibat",
-        "masa dan tempat"
+        "masa dan tempat",
+        "sebab dan akibat"
       ],
       "optionsEn": [
         "people and feelings",
         "weather and clothes",
-        "cause and result",
-        "time and place"
+        "time and place",
+        "cause and result"
       ]
     },
     {
       "q": "🥤 泡美禄，哪个顺序是对的？",
       "options": [
-        "放美禄粉→倒热水→搅拌→喝",
+        "搅拌→喝→倒热水→放美禄粉",
         "喝→放美禄粉→搅拌→倒热水",
         "倒热水→喝→放美禄粉→搅拌",
-        "搅拌→喝→倒热水→放美禄粉"
+        "放美禄粉→倒热水→搅拌→喝"
       ],
       "marks": 1,
       "py": "pào měi lù nǎ ge shùn xù shì duì de",
       "optionsPy": [
-        "fàng měi lù fěn dào rè shuǐ jiǎo bàn hē",
+        "jiǎo bàn hē dào rè shuǐ fàng měi lù fěn",
         "hē fàng měi lù fěn jiǎo bàn dào rè shuǐ",
         "dào rè shuǐ hē fàng měi lù fěn jiǎo bàn",
-        "jiǎo bàn hē dào rè shuǐ fàng měi lù fěn"
+        "fàng měi lù fěn dào rè shuǐ jiǎo bàn hē"
       ],
       "ms": "🥤 Manakah susunan yang betul untuk membancuh Milo?",
       "en": "🥤 What is the right order for making Milo?",
       "optionsMs": [
-        "masuk serbuk Milo → tuang air panas → kacau → minum",
+        "kacau → minum → tuang air → masuk serbuk",
         "minum → masuk serbuk → kacau → tuang air",
         "tuang air → minum → masuk serbuk → kacau",
-        "kacau → minum → tuang air → masuk serbuk"
+        "masuk serbuk Milo → tuang air panas → kacau → minum"
       ],
       "optionsEn": [
-        "add Milo → pour hot water → stir → drink",
+        "stir → drink → pour water → add Milo",
         "drink → add Milo → stir → pour water",
         "pour water → drink → add Milo → stir",
-        "stir → drink → pour water → add Milo"
+        "add Milo → pour hot water → stir → drink"
       ]
     },
     {
       "q": "选出适当的词语：做竹筒饭时，首先砍下竹子，______在竹筒内围一圈香蕉叶，接着倒入糯米，最后烧烤。",
       "options": [
-        "首先",
-        "因为",
         "然后",
+        "因为",
+        "首先",
         "最后"
       ],
       "marks": 1,
       "py": "xuǎn chū shì dàng de cí yǔ zuò zhú tǒng fàn shí shǒu xiān kǎn xià zhú zi zài zhú tǒng nèi wéi yì quān xiāng jiāo yè jiē zhe dào rù nuò mǐ zuì hòu shāo kǎo",
       "optionsPy": [
-        "shǒu xiān",
-        "yīn wèi",
         "rán hòu",
+        "yīn wèi",
+        "shǒu xiān",
         "zuì hòu"
       ],
       "ms": "Pilih perkataan yang sesuai: Semasa membuat lemang, mula-mula potong buluh, ______ lapik daun pisang dalam buluh, seterusnya masukkan pulut, akhir sekali bakar.",
       "en": "Choose the suitable word: To make lemang, first cut the bamboo, ______ line it with banana leaf, next pour in the rice, and finally roast it.",
       "optionsMs": [
-        "mula-mula (首先)",
-        "kerana (因为)",
         "kemudian (然后)",
+        "kerana (因为)",
+        "mula-mula (首先)",
         "akhir sekali (最后)"
       ],
       "optionsEn": [
-        "first",
-        "because",
         "then (然后)",
+        "because",
+        "first",
         "finally"
       ]
     },
@@ -256,62 +225,31 @@
       "q": "🐝 《蜂》说“为谁辛苦为谁甜”，诗人借蜜蜂赞美哪些人？",
       "options": [
         "爱吃蜂蜜的人",
-        "辛勤的劳动者",
         "不劳而获的人",
+        "辛勤的劳动者",
         "会唱歌的人"
       ],
       "marks": 1,
       "py": "fēng shuō wèi shuí xīn kǔ wèi shuí tián shī rén jiè mì fēng zàn měi nǎ xiē rén",
       "optionsPy": [
         "ài chī fēng mì de rén",
-        "xīn qín de láo dòng zhě",
         "bù láo ér huò de rén",
+        "xīn qín de láo dòng zhě",
         "huì chàng gē de rén"
       ],
       "ms": "🐝 Puisi 'Lebah' berkata 'untuk siapa bersusah payah, untuk siapa manisnya'. Penyair memuji siapa melalui lebah?",
       "en": "🐝 'The Bee' says 'for whom the hard work, for whom the sweetness'. Whom does the poet praise through the bee?",
       "optionsMs": [
         "Orang yang suka makan madu",
-        "Pekerja yang rajin",
         "Orang yang dapat tanpa bekerja",
+        "Pekerja yang rajin",
         "Orang yang pandai menyanyi"
       ],
       "optionsEn": [
         "People who love honey",
-        "Hard-working labourers",
         "People who gain without working",
+        "Hard-working labourers",
         "People who can sing"
-      ]
-    },
-    {
-      "q": "🏮 美美要写《我喜欢的节日——中秋节》，哪一组材料最合适？",
-      "options": [
-        "书包、课本、考试",
-        "月饼、灯笼、赏月",
-        "红包、年糕、舞狮",
-        "粽子、龙舟、竹叶"
-      ],
-      "marks": 1,
-      "py": "měi měi yào xiě wǒ xǐ huan de jié rì zhōng qiū jié nǎ yì zǔ cái liào zuì hé shì",
-      "optionsPy": [
-        "shū bāo kè běn kǎo shì",
-        "yuè bǐng dēng lóng shǎng yuè",
-        "hóng bāo nián gāo wǔ shī",
-        "zòng zi lóng zhōu zhú yè"
-      ],
-      "ms": "🏮 Mei Mei mahu menulis 'Perayaan Kegemaran Saya – Pesta Kuih Bulan'. Bahan manakah paling sesuai?",
-      "en": "🏮 Mei Mei wants to write 'My Favourite Festival – Mid-Autumn Festival'. Which set of ideas fits best?",
-      "optionsMs": [
-        "Beg sekolah, buku teks, peperiksaan",
-        "Kuih bulan, tanglung, melihat bulan",
-        "Angpau, kuih bakul, tarian singa",
-        "Bakcang, perahu naga, daun buluh"
-      ],
-      "optionsEn": [
-        "School bag, textbooks, exams",
-        "Mooncakes, lanterns, moon-gazing",
-        "Red packets, New Year cake, lion dance",
-        "Rice dumplings, dragon boats, bamboo leaves"
       ]
     }
   ]

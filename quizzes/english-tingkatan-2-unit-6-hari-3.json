@@ -36,22 +36,11 @@
       "image": "img/english-tingkatan-2-unit-6-money/S1_Q31.png"
     },
     {
-      "q": "Which statement about the chart is true?",
-      "options": [
-        "Half of the students get money from their parents.",
-        "A tenth of the students sell their things online.",
-        "A quarter of the students have part-time jobs.",
-        "A third of the students do chores for money."
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-6-money/S1_Q31.png"
-    },
-    {
       "q": "Which two groups together make a quarter of the students?",
       "options": [
-        "part-time workers and chore helpers",
-        "online sellers and chore helpers",
         "online sellers and part-time workers",
+        "online sellers and chore helpers",
+        "part-time workers and chore helpers",
         "part-time workers and those with parents’ money"
       ],
       "marks": 1,
@@ -60,9 +49,9 @@
     {
       "q": "Look at the price list. Hani is going to buy a second-hand jacket and two second-hand storybooks. How much will she pay?",
       "options": [
-        "RM46",
-        "RM55",
         "RM140",
+        "RM55",
+        "RM46",
         "RM38"
       ],
       "marks": 1,
@@ -71,8 +60,8 @@
     {
       "q": "Which item gives the biggest saving if you buy it second-hand?",
       "options": [
-        "the trainers",
         "the jacket",
+        "the trainers",
         "the storybook",
         "the school bag"
       ],
@@ -80,21 +69,11 @@
       "image": "img/english-tingkatan-2-unit-6-money/S1_Q34.png"
     },
     {
-      "q": "Faiz gets RM20 pocket money a week and spends RM8 of it. He saves the rest for a RM300 phone. How long will it take him?",
-      "options": [
-        "15 weeks",
-        "25 weeks",
-        "30 weeks",
-        "38 weeks"
-      ],
-      "marks": 1
-    },
-    {
       "q": "What is 25% of RM80?",
       "options": [
         "RM40",
-        "RM25",
         "RM20",
+        "RM25",
         "RM8"
       ],
       "marks": 1
@@ -102,8 +81,8 @@
     {
       "q": "What is 10% of 300?",
       "options": [
-        "30",
         "3",
+        "30",
         "10",
         "33"
       ],
@@ -113,29 +92,19 @@
       "q": "Which fraction is the same as 25%?",
       "options": [
         "a half",
-        "a quarter",
         "a tenth",
+        "a quarter",
         "three quarters"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A T-shirt costs RM40. Today it is 50% off. How much do you pay?",
-      "options": [
-        "RM40",
-        "RM10",
-        "RM30",
-        "RM20"
       ],
       "marks": 1
     },
     {
       "q": "Half of the 120 students walk to school. How many students is that?",
       "options": [
-        "12",
+        "60",
         "40",
         "50",
-        "60"
+        "12"
       ],
       "marks": 1
     },
@@ -143,8 +112,8 @@
       "q": "What does 75% mean?",
       "options": [
         "a quarter",
-        "a half",
         "three quarters",
+        "a half",
         "a tenth"
       ],
       "marks": 1
@@ -153,19 +122,9 @@
       "q": "A pie chart shows that 10% of 200 students save nothing. How many students is that?",
       "options": [
         "40",
-        "20",
+        "2",
         "10",
-        "2"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which word means ‘out of a hundred’?",
-      "options": [
-        "percent",
-        "double",
-        "dozen",
-        "pair"
+        "20"
       ],
       "marks": 1
     },
@@ -182,9 +141,9 @@
     {
       "q": "A bag was RM100. Now it is RM75. How much cheaper is it?",
       "options": [
-        "25%",
-        "50%",
         "75%",
+        "50%",
+        "25%",
         "10%"
       ],
       "marks": 1
@@ -193,19 +152,9 @@
       "q": "In a bar chart, the tallest bar shows ___.",
       "options": [
         "the title",
-        "the date",
         "the biggest number",
+        "the date",
         "the smallest number"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Faiz saves RM10 a week. How many weeks does he need to save RM150?",
-      "options": [
-        "12 weeks",
-        "15 weeks",
-        "10 weeks",
-        "25 weeks"
       ],
       "marks": 1
     }

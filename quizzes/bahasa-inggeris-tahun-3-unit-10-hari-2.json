@@ -45,32 +45,21 @@
       "image": "img/bahasa-inggeris-tahun-3-unit-10-the-world-around-us/S1_Q12.png"
     },
     {
-      "q": "Look at the table. Who is the oldest?",
-      "options": [
-        "Chong",
-        "Ali and Chong",
-        "Ali",
-        "Ben"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-10-the-world-around-us/S1_Q12.png"
-    },
-    {
       "q": "Tom is faster than Sam. Sam is faster than Ken. Who is the slowest?",
       "options": [
-        "Ken",
+        "Tom and Sam",
         "Sam",
         "Tom",
-        "Tom and Sam"
+        "Ken"
       ],
       "marks": 1
     },
     {
       "q": "Ali is 9, Ben is 10 and Chong is 8. Who is the youngest?",
       "options": [
-        "They are the same.",
-        "Ben",
         "Chong",
+        "Ben",
+        "They are the same.",
         "Ali"
       ],
       "marks": 1
@@ -79,8 +68,8 @@
       "q": "The blue whale is the ___ animal in the world.",
       "options": [
         "most big",
-        "biggest",
         "big",
+        "biggest",
         "bigger"
       ],
       "marks": 1
@@ -92,16 +81,6 @@
         "happiest",
         "happier",
         "most happy"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The opposite of ‘the fastest’ is ___.",
-      "options": [
-        "the oldest",
-        "the tallest",
-        "the slowest",
-        "the biggest"
       ],
       "marks": 1
     }

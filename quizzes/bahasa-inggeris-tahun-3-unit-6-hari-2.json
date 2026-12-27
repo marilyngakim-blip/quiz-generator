@@ -47,30 +47,20 @@
       "image": "img/bahasa-inggeris-tahun-3-unit-6-food-please/S1_Q12.png"
     },
     {
-      "q": "Waiter: ‘What would you like to drink?’ Girl: ‘___’",
-      "options": [
-        "Milk comes from cows.",
-        "There’s some milk in it.",
-        "I drink very fast.",
-        "I’d like some milk, please."
-      ],
-      "marks": 1
-    },
-    {
       "q": "How do we make vegetable soup? I. Cook it for 15 minutes. II. Cut the vegetables. III. Eat the soup. IV. Put the vegetables in a pot.",
       "options": [
-        "II, IV, I, III",
+        "IV, II, III, I",
         "II, I, III, IV",
         "I, II, IV, III",
-        "IV, II, III, I"
+        "II, IV, I, III"
       ],
       "marks": 1
     },
     {
       "q": "‘Would you like some juice?’ ‘No, ___.’",
       "options": [
-        "please",
         "thanks",
+        "please",
         "sorry",
         "yes"
       ],
@@ -80,8 +70,8 @@
       "q": "A sandwich is RM4. A glass of milk is RM2. How much are they together?",
       "options": [
         "RM5",
-        "RM8",
         "RM6",
+        "RM8",
         "RM2"
       ],
       "marks": 1
@@ -89,20 +79,10 @@
     {
       "q": "Which is the polite way to order food?",
       "options": [
-        "I’d like some rice, please.",
-        "I want rice, no.",
         "Give me rice!",
+        "I want rice, no.",
+        "I’d like some rice, please.",
         "Rice now."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "You have RM10. You buy noodles for RM6. How much money have you got now?",
-      "options": [
-        "RM6",
-        "RM3",
-        "RM16",
-        "RM4"
       ],
       "marks": 1
     }

@@ -47,23 +47,12 @@
       "image": "img/bahasa-inggeris-tahun-3-unit-5-my-new-house/S1_Q13.png"
     },
     {
-      "q": "Where does the cat sleep?",
-      "options": [
-        "behind the clock",
-        "on the sofa",
-        "under the bed",
-        "in the kitchen"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-5-my-new-house/S1_Q13.png"
-    },
-    {
       "q": "Look at the picture again. Which sentence is true?",
       "options": [
         "The clock is under the table.",
-        "The cat is behind the door.",
+        "The books are on the table.",
         "The dog is in the box.",
-        "The books are on the table."
+        "The cat is behind the door."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-5-my-new-house/S1_Q4.png"
@@ -71,40 +60,30 @@
     {
       "q": "Which sentence is correct?",
       "options": [
-        "There is a big window in my bedroom.",
+        "There are one bed in my bedroom.",
         "There are a big window in my bedroom.",
         "There is three chairs in my bedroom.",
-        "There are one bed in my bedroom."
+        "There is a big window in my bedroom."
       ],
       "marks": 1
     },
     {
       "q": "There are three bedrooms in the house. There are two beds in each bedroom. How many beds are there?",
       "options": [
-        "five",
+        "six",
         "two",
         "three",
-        "six"
+        "five"
       ],
       "marks": 1
     },
     {
       "q": "There ___ two chairs in the kitchen.",
       "options": [
-        "are",
+        "be",
         "is",
         "am",
-        "be"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The dog is ___ the door. It is beside the door.",
-      "options": [
-        "on",
-        "in",
-        "next to",
-        "under"
+        "are"
       ],
       "marks": 1
     }

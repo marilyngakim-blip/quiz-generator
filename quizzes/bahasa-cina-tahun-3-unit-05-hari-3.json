@@ -129,37 +129,6 @@
       ]
     },
     {
-      "q": "🎨 美美画了一幅很美的画，哪一句是赞美？",
-      "options": [
-        "这是谁画的？",
-        "你快点收起来。",
-        "我不想看了。",
-        "你画得真好！"
-      ],
-      "marks": 1,
-      "py": "měi měi huà le yì fú hěn měi de huà nǎ yí jù shì zàn měi",
-      "optionsPy": [
-        "zhè shì shuí huà de",
-        "nǐ kuài diǎn shōu qǐ lái",
-        "wǒ bù xiǎng kàn le",
-        "nǐ huà de zhēn hǎo"
-      ],
-      "ms": "🎨 Mei Mei melukis gambar yang cantik. Ayat manakah satu pujian?",
-      "en": "🎨 Meimei drew a lovely picture. Which is praise?",
-      "optionsMs": [
-        "Siapa yang lukis ini?",
-        "Cepat simpan.",
-        "Saya tidak mahu tengok lagi.",
-        "Kamu melukis dengan sangat cantik!"
-      ],
-      "optionsEn": [
-        "Who drew this?",
-        "Put it away quickly.",
-        "I don’t want to look.",
-        "You draw so well!"
-      ]
-    },
-    {
       "q": "🍎 美美带水果去医院看生病的同学，她应该说哪句有礼貌的话？",
       "options": [
         "你真是太弱了！",
@@ -196,123 +165,92 @@
       "options": [
         "你的糖真难吃！",
         "我才不稀罕呢！",
-        "谢谢，我不能吃。",
-        "走开，我不要吃！"
+        "走开，我不要吃！",
+        "谢谢，我不能吃。"
       ],
       "marks": 1,
       "py": "ā lǐ qǐng xiǎo míng chī táng kě shì xiǎo míng yá tòng xiǎo míng zěn yàng jù jué cái yǒu lǐ mào",
       "optionsPy": [
         "nǐ de táng zhēn nán chī",
         "wǒ cái bù xī hǎn ne",
-        "xiè xiè wǒ bù néng chī",
-        "zǒu kāi wǒ bú yào chī"
+        "zǒu kāi wǒ bú yào chī",
+        "xiè xiè wǒ bù néng chī"
       ],
       "ms": "Ali mempelawa Xiao Ming makan gula-gula, tetapi Xiao Ming sakit gigi. Bagaimanakah Xiao Ming menolak dengan sopan?",
       "en": "Ali offers Xiao Ming a sweet, but Xiao Ming has a toothache. How can Xiao Ming refuse politely?",
       "optionsMs": [
         "Gula-gula kamu tak sedap!",
         "Saya tak hairan pun!",
-        "Terima kasih, saya tidak boleh makan.",
-        "Pergi, saya tak mahu makan!"
+        "Pergi, saya tak mahu makan!",
+        "Terima kasih, saya tidak boleh makan."
       ],
       "optionsEn": [
         "Your sweets taste awful!",
         "I don't care for it!",
-        "Thank you, but I can't eat it.",
-        "Go away, I don't want it!"
+        "Go away, I don't want it!",
+        "Thank you, but I can't eat it."
       ]
     },
     {
       "q": "🚪 客人来到你家，你应该说什么？",
       "options": [
-        "欢迎，请进！",
-        "祝你早日康复！",
         "对不起，再见！",
+        "祝你早日康复！",
+        "欢迎，请进！",
         "你真棒，恭喜你！"
       ],
       "marks": 1,
       "py": "kè rén lái dào nǐ jiā nǐ yīng gāi shuō shén me",
       "optionsPy": [
-        "huān yíng qǐng jìn",
-        "zhù nǐ zǎo rì kāng fù",
         "duì bu qǐ zài jiàn",
+        "zhù nǐ zǎo rì kāng fù",
+        "huān yíng qǐng jìn",
         "nǐ zhēn bàng gōng xǐ nǐ"
       ],
       "ms": "🚪 Tetamu datang ke rumah kamu. Apakah yang patut kamu katakan?",
       "en": "🚪 A guest arrives at your home. What should you say?",
       "optionsMs": [
-        "Selamat datang, sila masuk!",
-        "Semoga cepat sembuh!",
         "Maaf, jumpa lagi!",
+        "Semoga cepat sembuh!",
+        "Selamat datang, sila masuk!",
         "Hebat, tahniah!"
       ],
       "optionsEn": [
-        "Welcome, please come in!",
-        "Get well soon!",
         "Sorry, goodbye!",
+        "Get well soon!",
+        "Welcome, please come in!",
         "Well done, congratulations!"
       ]
     },
     {
       "q": "🌊 “汪洋大海”的“汪”有什么意思？",
       "options": [
-        "小",
-        "冷",
         "大",
+        "冷",
+        "小",
         "黑"
       ],
       "marks": 1,
       "py": "wāng yáng dà hǎi de wāng yǒu shén me yì si",
       "optionsPy": [
-        "xiǎo",
-        "lěng",
         "dà",
+        "lěng",
+        "xiǎo",
         "hēi"
       ],
       "ms": "Dalam \"汪洋大海\", apakah maksud perkataan \"汪\"?",
       "en": "In \"汪洋大海\", what does \"汪\" mean?",
       "optionsMs": [
-        "Kecil",
-        "Sejuk",
         "Besar",
+        "Sejuk",
+        "Kecil",
         "Hitam"
       ],
       "optionsEn": [
-        "Small",
-        "Cold",
         "Big / vast",
+        "Cold",
+        "Small",
         "Black"
-      ]
-    },
-    {
-      "q": "🏅 阿里在比赛中得了第一名，你应该怎样赞美他？",
-      "options": [
-        "这有什么了不起！",
-        "你真棒，恭喜你！",
-        "你一定是运气好！",
-        "下次你会输的！"
-      ],
-      "marks": 1,
-      "py": "ā lǐ zài bǐ sài zhōng de le dì yì míng nǐ yīng gāi zěn yàng zàn měi tā",
-      "optionsPy": [
-        "zhè yǒu shén me liǎo bu qǐ",
-        "nǐ zhēn bàng gōng xǐ nǐ",
-        "nǐ yí dìng shì yùn qì hǎo",
-        "xià cì nǐ huì shū de"
-      ],
-      "ms": "Ali mendapat tempat pertama dalam pertandingan. Bagaimanakah kamu patut memujinya?",
-      "en": "Ali won first place in a competition. How should you praise him?",
-      "optionsMs": [
-        "Apa yang hebat sangat!",
-        "Kamu hebat, tahniah!",
-        "Kamu mesti bernasib baik saja!",
-        "Lain kali kamu akan kalah!"
-      ],
-      "optionsEn": [
-        "What's so great about that!",
-        "You're great, congratulations!",
-        "You must have just been lucky!",
-        "You'll lose next time!"
       ]
     }
   ]

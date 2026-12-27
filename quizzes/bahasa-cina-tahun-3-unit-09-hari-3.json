@@ -129,42 +129,11 @@
       ]
     },
     {
-      "q": "“只缘身在此山____”，空格应该填哪个字？",
-      "options": [
-        "中",
-        "忠",
-        "种",
-        "钟"
-      ],
-      "marks": 1,
-      "py": "zhǐ yuán shēn zài cǐ shān kòng gé yīng gāi tián nǎ ge zì",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Huruf manakah melengkapkan “只缘身在此山____”?",
-      "en": "Which character completes “只缘身在此山____”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "✒️ 哪一个外国人的名字，间隔号写对了？",
       "options": [
-        "托·马斯爱迪生",
-        "托马斯爱迪·生",
         "托马斯·爱迪生",
+        "托马斯爱迪·生",
+        "托·马斯爱迪生",
         "·托马斯爱迪生"
       ],
       "marks": 1,
@@ -225,30 +194,30 @@
       "q": "🔍 诗人为什么看不清庐山真正的样子？",
       "options": [
         "因为他没有去过",
-        "因为他就在山里面",
         "因为他闭着眼睛",
+        "因为他就在山里面",
         "因为山已经不见了"
       ],
       "marks": 1,
       "py": "shī rén wéi shén me kàn bu qīng lú shān zhēn zhèng de yàng zi",
       "optionsPy": [
         "yīn wèi tā méi yǒu qù guò",
-        "yīn wèi tā jiù zài shān lǐ miàn",
         "yīn wèi tā bì zhe yǎn jīng",
+        "yīn wèi tā jiù zài shān lǐ miàn",
         "yīn wèi shān yǐ jīng bú jiàn le"
       ],
       "ms": "🔍 Mengapakah penyair tidak dapat melihat rupa sebenar Gunung Lu?",
       "en": "🔍 Why couldn’t the poet see Mount Lu’s true shape?",
       "optionsMs": [
         "kerana dia tidak pernah pergi",
-        "kerana dia berada di dalam gunung",
         "kerana dia menutup mata",
+        "kerana dia berada di dalam gunung",
         "kerana gunung sudah hilang"
       ],
       "optionsEn": [
         "because he had never been there",
-        "because he was inside the mountain",
         "because his eyes were closed",
+        "because he was inside the mountain",
         "because the mountain was gone"
       ]
     },
@@ -256,63 +225,31 @@
       "q": "在“亨利·黎特立”这个名字中，“·”是什么标点符号？",
       "options": [
         "冒号",
-        "顿号",
+        "间隔号",
         "句号",
-        "间隔号"
+        "顿号"
       ],
       "marks": 1,
       "py": "zài hēng lì lí tè lì zhè ge míng zì zhōng shì shén me biāo diǎn fú hào",
       "optionsPy": [
         "mào hào",
-        "dùn hào",
+        "jiàn gé hào",
         "jù hào",
-        "jiàn gé hào"
+        "dùn hào"
       ],
       "ms": "Dalam nama '亨利·黎特立' (Henry Ridley), tanda '·' itu tanda baca apa?",
       "en": "In the name '亨利·黎特立' (Henry Ridley), what punctuation mark is '·'?",
       "optionsMs": [
         "Titik bertindih (冒号)",
-        "Tanda koma senarai (顿号)",
+        "Tanda pemisah nama (间隔号)",
         "Noktah (句号)",
-        "Tanda pemisah nama (间隔号)"
+        "Tanda koma senarai (顿号)"
       ],
       "optionsEn": [
         "Colon",
-        "Enumeration comma",
+        "Interpunct (name separator)",
         "Full stop",
-        "Interpunct (name separator)"
-      ]
-    },
-    {
-      "q": "⛰️ 《题西林壁》说“横看成岭侧成峰，远近高低各不同”。这告诉我们什么？",
-      "options": [
-        "山越高就越漂亮",
-        "庐山只有一座山峰",
-        "爬山一定要很快",
-        "位置不同看到的不同"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-3-unit-09/Q19.png",
-      "py": "tí xī lín bì shuō héng kàn chéng lǐng cè chéng fēng yuǎn jìn gāo dī gè bù tóng zhè gào su wǒ men shén me",
-      "optionsPy": [
-        "shān yuè gāo jiù yuè piào liàng",
-        "lú shān zhǐ yǒu yí zuò shān fēng",
-        "pá shān yí dìng yào hěn kuài",
-        "wèi zhì bù tóng kàn dào de bù tóng"
-      ],
-      "ms": "⛰️ Puisi 'Tertulis di Dinding Kuil Xilin' berkata 'dilihat dari depan seperti banjaran, dari sisi seperti puncak; jauh, dekat, tinggi, rendah semuanya berbeza'. Apakah maksudnya?",
-      "en": "⛰️ The poem 'Written on the Wall of Xilin Temple' says 'seen from the front it is a ridge, from the side a peak; far, near, high, low, each looks different'. What does it tell us?",
-      "optionsMs": [
-        "Lagi tinggi gunung lagi cantik",
-        "Gunung Lu hanya ada satu puncak",
-        "Mendaki gunung mesti laju",
-        "Kedudukan berbeza, pemandangan berbeza"
-      ],
-      "optionsEn": [
-        "The higher the mountain, the prettier",
-        "Mount Lu has only one peak",
-        "You must climb mountains fast",
-        "Different positions, different views"
+        "Enumeration comma"
       ]
     }
   ]

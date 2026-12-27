@@ -129,37 +129,6 @@
       ]
     },
     {
-      "q": "☀️ 太阳又大又圆，“太阳像____”。哪个最合适？",
-      "options": [
-        "一本厚书",
-        "一条长绳子",
-        "一个大火球",
-        "一把小刀"
-      ],
-      "marks": 1,
-      "py": "tài yáng yòu dà yòu yuán tài yáng xiàng nǎ ge zuì hé shì",
-      "optionsPy": [
-        "yì běn hòu shū",
-        "yì tiáo zhǎng shéng zi",
-        "yí gè dà huǒ qiú",
-        "yì bǎ xiǎo dāo"
-      ],
-      "ms": "☀️ Matahari besar dan bulat, “matahari seperti ____”. Manakah paling sesuai?",
-      "en": "☀️ The sun is big and round: “The sun is like ____.” Which fits best?",
-      "optionsMs": [
-        "buku yang tebal",
-        "tali yang panjang",
-        "bola api yang besar",
-        "pisau kecil"
-      ],
-      "optionsEn": [
-        "a thick book",
-        "a long rope",
-        "a big ball of fire",
-        "a small knife"
-      ]
-    },
-    {
       "q": "🥴 “歪”是会意字，它的意思是什么？",
       "options": [
         "很新",
@@ -194,30 +163,30 @@
       "q": "👥 三个“人”合起来，是哪个会意字？",
       "options": [
         "品",
-        "众",
         "森",
+        "众",
         "从"
       ],
       "marks": 1,
       "py": "sān gè rén hé qǐ lái shì nǎ ge huì yì zì",
       "optionsPy": [
         "pǐn",
-        "zhòng",
         "sēn",
+        "zhòng",
         "cóng"
       ],
       "ms": "Tiga perkataan \"人\" (orang) digabungkan menjadi perkataan 会意字 yang mana?",
       "en": "Three \"人\" (person) combined make which compound-meaning character?",
       "optionsMs": [
         "品 (tiga mulut)",
-        "众 (orang ramai)",
         "森 (tiga pokok)",
+        "众 (orang ramai)",
         "从 (dua orang)"
       ],
       "optionsEn": [
         "品 (three mouths)",
-        "众 (crowd)",
         "森 (three trees)",
+        "众 (crowd)",
         "从 (two people)"
       ]
     },
@@ -225,31 +194,31 @@
       "q": "🐦 哪个句子用了想象？",
       "options": [
         "小鸟在树上吃虫子。",
-        "小鸟的羽毛是黄色的。",
+        "小鸟叫着，好像要叫醒睡觉的人。",
         "小鸟有两只脚和一对翅膀。",
-        "小鸟叫着，好像要叫醒睡觉的人。"
+        "小鸟的羽毛是黄色的。"
       ],
       "marks": 1,
       "py": "nǎ ge jù zi yòng le xiǎng xiàng",
       "optionsPy": [
         "xiǎo niǎo zài shù shàng chī chóng zi",
-        "xiǎo niǎo de yǔ máo shì huáng sè de",
+        "xiǎo niǎo jiào zhe hǎo xiàng yào jiào xǐng shuì jiào de rén",
         "xiǎo niǎo yǒu liǎng zhī jiǎo hé yí duì chì bǎng",
-        "xiǎo niǎo jiào zhe hǎo xiàng yào jiào xǐng shuì jiào de rén"
+        "xiǎo niǎo de yǔ máo shì huáng sè de"
       ],
       "ms": "🐦 Ayat manakah menggunakan imaginasi?",
       "en": "🐦 Which sentence uses imagination?",
       "optionsMs": [
         "Burung makan ulat di atas pokok.",
-        "Bulu burung berwarna kuning.",
+        "Burung berkicau, seolah-olah mahu mengejutkan orang tidur.",
         "Burung ada dua kaki dan sepasang sayap.",
-        "Burung berkicau, seolah-olah mahu mengejutkan orang tidur."
+        "Bulu burung berwarna kuning."
       ],
       "optionsEn": [
         "The bird eats worms in the tree.",
-        "The bird’s feathers are yellow.",
+        "The bird sings as if to wake sleepers.",
         "The bird has two feet and a pair of wings.",
-        "The bird sings as if to wake sleepers."
+        "The bird’s feathers are yellow."
       ]
     },
     {
@@ -281,37 +250,6 @@
         "The tiger was very afraid.",
         "The tiger got a fright.",
         "The tiger was scared out of its wits."
-      ]
-    },
-    {
-      "q": "🐒 弟弟在游乐场爬上爬下，动作灵活得像什么？",
-      "options": [
-        "一只小猴子",
-        "一头大象",
-        "一只乌龟",
-        "一块石头"
-      ],
-      "marks": 1,
-      "py": "dì di zài yóu lè chǎng pá shàng pá xià dòng zuò líng huó de xiàng shén me",
-      "optionsPy": [
-        "yì zhī xiǎo hóu zi",
-        "yì tóu dà xiàng",
-        "yì zhī wū guī",
-        "yí kuài shí tou"
-      ],
-      "ms": "Adik memanjat naik turun di taman permainan. Pergerakannya yang lincah seperti apa?",
-      "en": "Little brother climbs up and down at the playground. His nimble moves are like what?",
-      "optionsMs": [
-        "Seekor monyet kecil",
-        "Seekor gajah",
-        "Seekor kura-kura",
-        "Seketul batu"
-      ],
-      "optionsEn": [
-        "A little monkey",
-        "An elephant",
-        "A tortoise",
-        "A stone"
       ]
     }
   ]

@@ -34,23 +34,12 @@
       "marks": 1
     },
     {
-      "q": "Read the story. What did the king ask Suri to make?",
-      "options": [
-        "a small table",
-        "a bag of gold",
-        "a golden cup",
-        "a clay cup"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-8-tell-me-a-story/S1_Q25.png"
-    },
-    {
       "q": "Why was the king furious at first?",
       "options": [
         "The cup was full of water.",
-        "The cup looked too plain.",
+        "The cup was broken.",
         "The cup was too expensive.",
-        "The cup was broken."
+        "The cup looked too plain."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-8-tell-me-a-story/S1_Q25.png"
@@ -59,8 +48,8 @@
       "q": "What happened to the golden cups in the desert?",
       "options": [
         "They fell into the sand.",
-        "A servant sold them.",
         "They became very hot.",
+        "A servant sold them.",
         "A thief stole them."
       ],
       "marks": 1,
@@ -69,23 +58,13 @@
     {
       "q": "What did Suri do at the end of the story?",
       "options": [
-        "She forgave the king.",
-        "She shouted at the king.",
         "She broke the clay cup.",
+        "She shouted at the king.",
+        "She forgave the king.",
         "She asked for more gold."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-8-tell-me-a-story/S1_Q25.png"
-    },
-    {
-      "q": "What should you include in a summary of a story?",
-      "options": [
-        "pictures of the author",
-        "the most important events",
-        "every small detail",
-        "all the conversations"
-      ],
-      "marks": 1
     },
     {
       "q": "What is the moral of the story?",
@@ -102,8 +81,8 @@
       "q": "How do we know that the story is told in the third person?",
       "options": [
         "The narrator is the king.",
-        "The narrator talks to the reader.",
         "The narrator uses ‘he’ and ‘she’.",
+        "The narrator talks to the reader.",
         "The narrator uses ‘I’ and ‘we’."
       ],
       "marks": 1,
@@ -112,30 +91,20 @@
     {
       "q": "Complete the summary: ‘A king wanted a clay cup, but ___, so he sent it away. Then he learnt that he was wrong.’",
       "options": [
-        "the water in it was too hot",
-        "he lost it in the desert",
         "he thought that it was ugly",
+        "he lost it in the desert",
+        "the water in it was too hot",
         "the potter ran away with it"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-8-tell-me-a-story/S1_Q25.png"
     },
     {
-      "q": "A boy often shouted ‘Lion!’ as a joke. One day a real lion came. He shouted again, but nobody helped him. Why not?",
-      "options": [
-        "People were afraid of the boy.",
-        "People didn’t believe him anymore.",
-        "People wanted to see the lion.",
-        "People couldn’t understand him."
-      ],
-      "marks": 1
-    },
-    {
       "q": "Put the events in order. I. A real lion comes, but nobody helps. II. A boy looks after some goats. III. He shouts ‘Lion!’ as a joke. IV. His parents run to help and are angry.",
       "options": [
-        "II, III, IV, I",
-        "I, III, II, IV",
         "II, IV, III, I",
+        "I, III, II, IV",
+        "II, III, IV, I",
         "III, II, IV, I"
       ],
       "marks": 1
@@ -144,8 +113,8 @@
       "q": "Look at the books. Farah says, ‘I love stories about machines and the future.’ Which book is best for her?",
       "options": [
         "The Silent Island",
-        "Robot 9",
         "none of these books",
+        "Robot 9",
         "The Last Drum"
       ],
       "marks": 1,
@@ -155,20 +124,9 @@
       "q": "Jason enjoys history and brave heroes. Which book is best for him?",
       "options": [
         "The Silent Island",
-        "Robot 9",
         "The Last Drum",
+        "Robot 9",
         "none of these books"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-8-tell-me-a-story/S1_Q36.png"
-    },
-    {
-      "q": "What type of story is ‘The Silent Island’?",
-      "options": [
-        "a mystery",
-        "a fairy tale",
-        "a biography",
-        "science fiction"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-8-tell-me-a-story/S1_Q36.png"
@@ -176,9 +134,9 @@
     {
       "q": "An emperor was angry because an artist painted a perfect swan in two minutes. Later he found thousands of swan paintings in the artist’s room. What did he understand?",
       "options": [
-        "The artist wanted to leave the palace.",
-        "The artist had been lazy all the time.",
         "The artist had practised for a long time.",
+        "The artist had been lazy all the time.",
+        "The artist wanted to leave the palace.",
         "The artist didn’t like painting swans."
       ],
       "marks": 1
@@ -187,9 +145,9 @@
       "q": "The person or animal that a story is mostly about is the ___.",
       "options": [
         "setting",
-        "summary",
+        "main character",
         "moral",
-        "main character"
+        "summary"
       ],
       "marks": 1
     },
@@ -198,18 +156,8 @@
       "options": [
         "a play script",
         "first person",
-        "a diary",
-        "third person"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A ___ is a short version of a story with only the main events.",
-      "options": [
-        "summary",
-        "setting",
-        "caption",
-        "moral"
+        "third person",
+        "a diary"
       ],
       "marks": 1
     }

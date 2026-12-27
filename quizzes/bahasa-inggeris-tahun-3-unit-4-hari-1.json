@@ -45,21 +45,11 @@
       "marks": 1
     },
     {
-      "q": "It isn’t very hot and it isn’t snowing. There are new flowers all around. Which season is it?",
-      "options": [
-        "spring",
-        "winter",
-        "summer",
-        "autumn"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The weather in Thailand is always warm. What do you NOT need there?",
       "options": [
-        "a bottle of water",
-        "a T-shirt and shorts",
         "a scarf and gloves",
+        "a T-shirt and shorts",
+        "a bottle of water",
         "a hat and sunglasses"
       ],
       "marks": 1
@@ -69,8 +59,8 @@
       "options": [
         "summer",
         "winter",
-        "spring",
-        "autumn"
+        "autumn",
+        "spring"
       ],
       "marks": 1
     },
@@ -78,9 +68,9 @@
       "q": "In which season is it very hot and sunny?",
       "options": [
         "winter",
-        "summer",
+        "spring",
         "autumn",
-        "spring"
+        "summer"
       ],
       "marks": 1
     },
@@ -88,18 +78,8 @@
       "q": "Which one is NOT a season?",
       "options": [
         "winter",
-        "spring",
+        "Monday",
         "autumn",
-        "Monday"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which is the coldest season?",
-      "options": [
-        "winter",
-        "autumn",
-        "summer",
         "spring"
       ],
       "marks": 1

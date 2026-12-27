@@ -44,22 +44,11 @@
       "marks": 1
     },
     {
-      "q": "Is Ben watching TV?",
-      "options": [
-        "No, she isn’t.",
-        "No, he isn’t.",
-        "Yes, he is.",
-        "Yes, they are."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-3-right-now/S1_Q11.png"
-    },
-    {
       "q": "‘Is she doing gymnastics?’ ‘No, she ___.’",
       "options": [
         "aren’t",
-        "doesn’t",
         "isn’t",
+        "doesn’t",
         "don’t"
       ],
       "marks": 1
@@ -67,9 +56,9 @@
     {
       "q": "swim → ___",
       "options": [
-        "swimming",
-        "swiming",
         "swimeing",
+        "swiming",
+        "swimming",
         "swims"
       ],
       "marks": 1
@@ -77,9 +66,9 @@
     {
       "q": "write → ___",
       "options": [
-        "writeing",
-        "writes",
         "writing",
+        "writes",
+        "writeing",
         "writting"
       ],
       "marks": 1
@@ -89,18 +78,8 @@
       "options": [
         "sings",
         "singeing",
-        "singging",
-        "singing"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Are they playing?’ ‘Yes, they ___.’",
-      "options": [
-        "am",
-        "do",
-        "are",
-        "is"
+        "singing",
+        "singging"
       ],
       "marks": 1
     }

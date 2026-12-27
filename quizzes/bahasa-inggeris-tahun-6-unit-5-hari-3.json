@@ -34,22 +34,11 @@
       "marks": 1
     },
     {
-      "q": "Read the story. Why did Danial hate the old school bus?",
-      "options": [
-        "It was too noisy.",
-        "It was too slow.",
-        "It was too old.",
-        "It was too crowded."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-5-getting-around/S1_Q25.png"
-    },
-    {
       "q": "How did the silver bus travel?",
       "options": [
         "across the river",
-        "along the street",
         "through the air",
+        "along the street",
         "under the ground"
       ],
       "marks": 1,
@@ -60,8 +49,8 @@
       "options": [
         "Danial was at the wrong school.",
         "It was a school holiday.",
-        "The pupils were in class.",
-        "Danial arrived too early."
+        "Danial arrived too early.",
+        "The pupils were in class."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-5-getting-around/S1_Q25.png"
@@ -70,20 +59,9 @@
       "q": "Look at the timetable. What time does the 10.00 am ferry reach Turtle Beach?",
       "options": [
         "10.50 am",
-        "10.30 am",
+        "10.15 am",
         "8.30 am",
-        "10.15 am"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-5-getting-around/S1_Q28.png"
-    },
-    {
-      "q": "How long is the journey from Kuala Bay to Coral Island?",
-      "options": [
-        "50 minutes",
-        "15 minutes",
-        "30 minutes",
-        "2 hours"
+        "10.30 am"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-5-getting-around/S1_Q28.png"
@@ -92,9 +70,9 @@
       "q": "Why did Danial choose the old bus the next day?",
       "options": [
         "He had lost his ticket.",
-        "He wanted to arrive early.",
+        "He liked being with friends.",
         "He was afraid of the robot.",
-        "He liked being with friends."
+        "He wanted to arrive early."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-5-getting-around/S1_Q25.png"
@@ -102,9 +80,9 @@
     {
       "q": "What is the main message of the story?",
       "options": [
-        "School buses should be much faster.",
-        "Pupils should always arrive early.",
         "Fun with friends can be better than speed.",
+        "Pupils should always arrive early.",
+        "School buses should be much faster.",
         "Robots are better drivers than people."
       ],
       "marks": 1,
@@ -113,21 +91,10 @@
     {
       "q": "It is 3 pm on Friday. You are at Kuala Bay. Which sentence is true?",
       "options": [
-        "There are no more ferries today.",
+        "The next ferry leaves at 5.00 pm.",
         "The next ferry leaves at 2.00 pm.",
         "You can reach Coral Island at 5.50 pm.",
-        "The next ferry leaves at 5.00 pm."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-5-getting-around/S1_Q28.png"
-    },
-    {
-      "q": "You must be at Coral Island by 11.15 am. Which is the latest ferry that you can take from Kuala Bay?",
-      "options": [
-        "2.00 pm",
-        "10.50 am",
-        "8.00 am",
-        "10.00 am"
+        "There are no more ferries today."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-5-getting-around/S1_Q28.png"
@@ -137,8 +104,8 @@
       "options": [
         "by ferry",
         "by train there and ferry back",
-        "by train",
-        "by bus"
+        "by bus",
+        "by train"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-5-getting-around/S1_Q35.png"
@@ -158,19 +125,9 @@
       "q": "Put the parts of a story in order. I. The problem is solved. II. We meet the characters. III. A problem happens.",
       "options": [
         "III, I, II",
-        "II, III, I",
+        "II, I, III",
         "I, II, III",
-        "II, I, III"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A ___ tells you when buses, trains and ferries leave and arrive.",
-      "options": [
-        "calendar",
-        "timetable",
-        "map",
-        "menu"
+        "II, III, I"
       ],
       "marks": 1
     },
@@ -187,9 +144,9 @@
     {
       "q": "A single ticket costs RM5. How much do two single tickets cost?",
       "options": [
-        "RM7",
-        "RM5",
         "RM10",
+        "RM5",
+        "RM7",
         "RM15"
       ],
       "marks": 1
@@ -201,16 +158,6 @@
         "9.15 am",
         "10.00 am",
         "9.30 am"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "In a story, the person or animal that the story is mostly about is the ___.",
-      "options": [
-        "main character",
-        "chorus",
-        "setting",
-        "timetable"
       ],
       "marks": 1
     }

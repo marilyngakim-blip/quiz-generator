@@ -34,22 +34,12 @@
       "marks": 1
     },
     {
-      "q": "A knife is used for ___ food.",
-      "options": [
-        "cut",
-        "cutting",
-        "cuts",
-        "to cut"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which sentence is in the passive?",
       "options": [
         "She baked bread yesterday.",
-        "The baker bakes the bread.",
+        "Bread is baked every morning.",
         "They are baking some bread.",
-        "Bread is baked every morning."
+        "The baker bakes the bread."
       ],
       "marks": 1
     },
@@ -57,9 +47,9 @@
       "q": "‘They sell fresh fish here.’ Choose the correct passive sentence.",
       "options": [
         "Fresh fish are selling here.",
-        "Fresh fish is sold here.",
+        "Fresh fish is sell here.",
         "Fresh fish is sells here.",
-        "Fresh fish is sell here."
+        "Fresh fish is sold here."
       ],
       "marks": 1
     },
@@ -67,28 +57,18 @@
       "q": "Which sentence is correct?",
       "options": [
         "The T-shirts are take to the shops.",
-        "The T-shirts is taken to the shops.",
         "The T-shirts are taken to the shops.",
+        "The T-shirts is taken to the shops.",
         "The T-shirts are took to the shops."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "create → creation, decide → ___",
-      "options": [
-        "decision",
-        "decition",
-        "decidation",
-        "decidion"
       ],
       "marks": 1
     },
     {
       "q": "Which noun comes from the verb ‘explode’?",
       "options": [
-        "explosion",
-        "explotion",
         "explodation",
+        "explotion",
+        "explosion",
         "explodement"
       ],
       "marks": 1
@@ -96,9 +76,9 @@
     {
       "q": "The teacher ___ the children. A good ___ is important.",
       "options": [
-        "education / educates",
-        "educate / education",
         "educates / education",
+        "educate / education",
+        "education / educates",
         "educates / educasion"
       ],
       "marks": 1
@@ -114,21 +94,11 @@
       "marks": 1
     },
     {
-      "q": "Which words help to show the order of a process?",
-      "options": [
-        "always, never, often, usually",
-        "here, there, above, below",
-        "because, so, but, or",
-        "first, then, after that, finally"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Look at the infographic. What happens just after the beans are dried?",
       "options": [
-        "They are roasted.",
-        "They are packed.",
         "They are harvested.",
+        "They are packed.",
+        "They are roasted.",
         "They are poured."
       ],
       "marks": 1,
@@ -137,10 +107,10 @@
     {
       "q": "When are milk and sugar added?",
       "options": [
-        "after the bars are packed",
+        "after the beans are ground into a paste",
         "before the beans are roasted",
         "before the beans are dried in the sun",
-        "after the beans are ground into a paste"
+        "after the bars are packed"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q25.png"
@@ -157,22 +127,12 @@
       "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q25.png"
     },
     {
-      "q": "How is bread made? Put the steps in order. I. The dough is baked. II. The wheat is harvested. III. Water is added to the flour. IV. The wheat is made into flour.",
-      "options": [
-        "III, IV, II, I",
-        "IV, II, I, III",
-        "II, IV, III, I",
-        "II, III, IV, I"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Rice ___ grown in Kedah.",
       "options": [
-        "am",
+        "is",
         "be",
         "are",
-        "is"
+        "am"
       ],
       "marks": 1
     },
@@ -180,29 +140,19 @@
       "q": "These cars ___ made in Japan.",
       "options": [
         "be",
-        "are",
+        "am",
         "is",
-        "am"
+        "are"
       ],
       "marks": 1
     },
     {
       "q": "‘People speak English here.’ Choose the passive sentence.",
       "options": [
-        "English is spoken here.",
+        "English are spoken here.",
         "English speaks here.",
         "English is speak here.",
-        "English are spoken here."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A pen is used for ___.",
-      "options": [
-        "to writing",
-        "wrote",
-        "writing",
-        "write"
+        "English is spoken here."
       ],
       "marks": 1
     }

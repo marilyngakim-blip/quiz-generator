@@ -24,32 +24,12 @@
       "marks": 1
     },
     {
-      "q": "Di manakah ibu Shreeda sedang berbaring? (Mudah)",
-      "options": [
-        "Di atas katil",
-        "Di atas sofa",
-        "Di dapur",
-        "Di ruang tamu"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Apakah yang dilakukan oleh Shreeda untuk membantu ibunya? (Mudah)",
       "options": [
-        "Bermain permainan",
+        "Melakukan kerja-kerja rumah",
         "Menonton televisyen",
         "Keluar bersama kawan",
-        "Melakukan kerja-kerja rumah"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Apakah yang disediakan oleh Shreeda untuk minum petang? (Mudah)",
-      "options": [
-        "Kek",
-        "Sandwic",
-        "Bubur",
-        "Biskut"
+        "Bermain permainan"
       ],
       "marks": 1
     },
@@ -58,38 +38,18 @@
       "options": [
         "Makanan",
         "Air",
-        "Ubat-ubatan",
-        "Pakaian"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Pilih perkataan yang mempunyai maksud berlawanan dengan perkataan sakit. (Sederhana)",
-      "options": [
-        "Lemah",
-        "Sihat",
-        "Letih",
-        "Penat"
+        "Pakaian",
+        "Ubat-ubatan"
       ],
       "marks": 1
     },
     {
       "q": "Apakah maksud perkataan teruk dalam petikan? (Sederhana)",
       "options": [
-        "Sangat serius",
         "Sangat ringan",
+        "Sangat serius",
         "Sangat kecil",
         "Sangat baik"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Pilih perkataan yang sesuai untuk menggantikan perkataan elok dalam ayat \"Rumah itu menjadi elok.\" (Sederhana)",
-      "options": [
-        "Kotor",
-        "Rosak",
-        "Bersih",
-        "Gelap"
       ],
       "marks": 1
     },
@@ -98,58 +58,28 @@
       "options": [
         "Cantik",
         "Sihat",
-        "Gembira",
-        "Menyapu"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Pilih kata nama khas yang terdapat dalam petikan. (Sederhana)",
-      "options": [
-        "Ibu",
-        "Rumah",
-        "Shreeda",
-        "Katil"
+        "Menyapu",
+        "Gembira"
       ],
       "marks": 1
     },
     {
       "q": "Pilih kata adjektif yang terdapat dalam ayat \"Ibu Shreeda mengalami sakit kepala yang teruk.\" (Sederhana)",
       "options": [
-        "Teruk",
         "Mengalami",
+        "Teruk",
         "Sedang",
         "Kepala"
       ],
       "marks": 1
     },
     {
-      "q": "Mengapakah Shreeda melakukan kerja-kerja rumah ketika ibunya sakit? (Susah)",
-      "options": [
-        "Kerana dia ingin bermain di luar",
-        "Kerana dia ingin membantu dan meringankan beban ibunya",
-        "Kerana ibunya menyuruhnya membersihkan rumah",
-        "Kerana dia ingin menerima hadiah"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Jika ibu Shreeda masih belum sihat selepas berehat, apakah tindakan paling sesuai yang perlu dilakukan? (Susah)",
       "options": [
-        "Membiarkan ibunya bersendirian",
-        "Menyuruh ibunya membuat kerja rumah",
         "Membawa ibunya mendapatkan pemeriksaan doktor",
+        "Menyuruh ibunya membuat kerja rumah",
+        "Membiarkan ibunya bersendirian",
         "Membiarkan ibunya terus tidur tanpa bantuan"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Apakah kesimpulan paling tepat tentang sikap Shreeda berdasarkan tindakannya? (Susah)",
-      "options": [
-        "Seorang anak yang penyayang dan bertanggungjawab",
-        "Seorang anak yang suka bermain",
-        "Seorang anak yang mementingkan diri",
-        "Seorang anak yang tidak mendengar nasihat"
       ],
       "marks": 1
     }

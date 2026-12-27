@@ -98,64 +98,33 @@
       ]
     },
     {
-      "q": "在《网课新态度》中，甲为什么唉声叹气？",
-      "options": [
-        "就快要回校上课了",
-        "功课太多做不完",
-        "被妈妈责骂了",
-        "网课被取消了"
-      ],
-      "marks": 1,
-      "py": "zài wǎng kè xīn tài dù zhōng jiǎ wèi shén me āi shēng tàn qì",
-      "optionsPy": [
-        "jiù kuài yào huí xiào shàng kè le",
-        "gōng kè tài duō zuò bù wán",
-        "bèi mā ma zé mà le",
-        "wǎng kè bèi qǔ xiāo le"
-      ],
-      "ms": "Dalam 《网课新态度》, mengapakah Jia mengeluh?",
-      "en": "In 'A New Attitude to Online Classes', why does Jia keep sighing?",
-      "optionsMs": [
-        "Tidak lama lagi akan kembali ke sekolah",
-        "Terlalu banyak kerja rumah",
-        "Dimarahi oleh ibu",
-        "Kelas dalam talian dibatalkan"
-      ],
-      "optionsEn": [
-        "School is about to reopen soon",
-        "Too much homework to finish",
-        "He was scolded by Mum",
-        "Online classes were cancelled"
-      ]
-    },
-    {
       "q": "在《网课新态度》中，乙说自己是谁派来的间谍？",
       "options": [
-        "爸爸",
-        "妈妈",
         "陈老师",
+        "妈妈",
+        "爸爸",
         "校长"
       ],
       "marks": 1,
       "py": "zài wǎng kè xīn tài dù zhōng yǐ shuō zì jǐ shì shuí pài lái de jiàn dié",
       "optionsPy": [
-        "bà ba",
-        "mā ma",
         "chén lǎo shī",
+        "mā ma",
+        "bà ba",
         "xiào zhǎng"
       ],
       "ms": "Dalam 《网课新态度》, Yi mengaku dia pengintip yang dihantar oleh siapa?",
       "en": "In the text, Yi says she is a spy sent by whom?",
       "optionsMs": [
-        "Bapa",
-        "Ibu",
         "Cikgu Chen",
+        "Ibu",
+        "Bapa",
         "Pengetua"
       ],
       "optionsEn": [
-        "Dad",
-        "Mum",
         "Teacher Chen",
+        "Mum",
+        "Dad",
         "The principal"
       ]
     },
@@ -164,30 +133,30 @@
       "options": [
         "同学",
         "兄妹",
-        "师生",
-        "姐弟"
+        "姐弟",
+        "师生"
       ],
       "marks": 1,
       "py": "zài wǎng kè xīn tài dù zhōng jiǎ hé yǐ shì shén me guān xì",
       "optionsPy": [
         "tóng xué",
         "xiōng mèi",
-        "shī shēng",
-        "jiě dì"
+        "jiě dì",
+        "shī shēng"
       ],
       "ms": "Dalam 《网课新态度》, apakah hubungan antara Jia dan Yi?",
       "en": "In the text, what is the relationship between Jia and Yi?",
       "optionsMs": [
         "Rakan sekelas",
         "Abang dan adik perempuan",
-        "Guru dan murid",
-        "Kakak dan adik lelaki"
+        "Kakak dan adik lelaki",
+        "Guru dan murid"
       ],
       "optionsEn": [
         "Classmates",
         "Elder brother and younger sister",
-        "Teacher and pupil",
-        "Elder sister and younger brother"
+        "Elder sister and younger brother",
+        "Teacher and pupil"
       ]
     },
     {
@@ -195,185 +164,123 @@
       "options": [
         "收音机",
         "电灯",
-        "摄像头",
-        "电风扇"
+        "电风扇",
+        "摄像头"
       ],
       "marks": 1,
       "py": "dì di jué de zhǐ yào bù kāi qǐ shén me lǎo shī jiù bù zhī dào tā zài zuò shén me",
       "optionsPy": [
         "shōu yīn jī",
         "diàn dēng",
-        "shè xiàng tóu",
-        "diàn fēng shàn"
+        "diàn fēng shàn",
+        "shè xiàng tóu"
       ],
       "ms": "Adik fikir cikgu tidak tahu apa yang dia buat jika apa tidak dihidupkan?",
       "en": "What does the brother leave off so the teacher can’t see what he’s doing?",
       "optionsMs": [
         "radio",
         "lampu",
-        "kamera",
-        "kipas"
+        "kipas",
+        "kamera"
       ],
       "optionsEn": [
         "the radio",
         "the light",
-        "the camera",
-        "the fan"
-      ]
-    },
-    {
-      "q": "在《网课新态度》中，乙说甲是“披着人皮的虫”，那是什么虫？",
-      "options": [
-        "懒惰虫",
-        "糊涂虫",
-        "瞌睡虫",
-        "书虫"
-      ],
-      "marks": 1,
-      "py": "zài wǎng kè xīn tài dù zhōng yǐ shuō jiǎ shì pī zhe rén pí de chóng nà shì shén me chóng",
-      "optionsPy": [
-        "lǎn duò chóng",
-        "hú tú chóng",
-        "kē shuì chóng",
-        "shū chóng"
-      ],
-      "ms": "Dalam 《网课新态度》, Yi berkata Jia ialah \"cacing berkulit manusia\". Cacing apakah itu?",
-      "en": "In the text, Yi says Jia is a \"bug in human skin\". What kind of bug?",
-      "optionsMs": [
-        "Ulat pemalas",
-        "Ulat keliru",
-        "Ulat mengantuk",
-        "Ulat buku"
-      ],
-      "optionsEn": [
-        "Lazy bug",
-        "Muddle-headed bug",
-        "Sleepy bug",
-        "Bookworm"
+        "the fan",
+        "the camera"
       ]
     },
     {
       "q": "在《网课新态度》中，“网课三部曲”的第一部是什么？",
       "options": [
-        "课前预习课文",
-        "上课前打开摄像头",
         "课后准时完成功课",
+        "上课前打开摄像头",
+        "课前预习课文",
         "上课时要有四到"
       ],
       "marks": 1,
       "py": "zài wǎng kè xīn tài dù zhōng wǎng kè sān bù qǔ de dì yī bù shì shén me",
       "optionsPy": [
-        "kè qián yù xí kè wén",
-        "shàng kè qián dǎ kāi shè xiàng tóu",
         "kè hòu zhǔn shí wán chéng gōng kè",
+        "shàng kè qián dǎ kāi shè xiàng tóu",
+        "kè qián yù xí kè wén",
         "shàng kè shí yào yǒu sì dào"
       ],
       "ms": "Dalam 《网课新态度》, apakah bahagian pertama \"tiga langkah kelas dalam talian\"?",
       "en": "In the text, what is the first part of the \"three steps for online classes\"?",
       "optionsMs": [
-        "Membuat persediaan membaca teks sebelum kelas",
-        "Buka kamera sebelum kelas",
         "Siapkan kerja rumah tepat pada masa selepas kelas",
+        "Buka kamera sebelum kelas",
+        "Membuat persediaan membaca teks sebelum kelas",
         "Ada \"empat hadir\" semasa kelas"
       ],
       "optionsEn": [
-        "Preview the lesson text before class",
-        "Turn on the camera before class",
         "Finish homework on time after class",
+        "Turn on the camera before class",
+        "Preview the lesson text before class",
         "Have the \"four presences\" during class"
       ]
     },
     {
       "q": "《网课新态度》是以什么形式写成的？",
       "options": [
-        "诗歌",
+        "相声",
         "童话",
         "寓言",
-        "相声"
+        "诗歌"
       ],
       "marks": 1,
       "py": "wǎng kè xīn tài dù shì yǐ shén me xíng shì xiě chéng de",
       "optionsPy": [
-        "shī gē",
+        "xiàng shēng",
         "tóng huà",
         "yù yán",
-        "xiàng shēng"
+        "shī gē"
       ],
       "ms": "《网课新态度》 ditulis dalam bentuk apa?",
       "en": "In what form is 'A New Attitude to Online Classes' written?",
       "optionsMs": [
-        "Puisi",
+        "Xiangsheng (dialog lucu berdua)",
         "Cerita dongeng",
         "Fabel",
-        "Xiangsheng (dialog lucu berdua)"
+        "Puisi"
       ],
       "optionsEn": [
-        "Poem",
+        "Crosstalk (comic dialogue)",
         "Fairy tale",
         "Fable",
-        "Crosstalk (comic dialogue)"
+        "Poem"
       ]
     },
     {
       "q": "“四到”中的“口到”是指什么？",
       "options": [
-        "唱歌给老师听",
+        "遇到问题就发问",
         "大声和朋友聊天",
         "上课时吃零食",
-        "遇到问题就发问"
+        "唱歌给老师听"
       ],
       "marks": 1,
       "py": "sì dào zhōng de kǒu dào shì zhǐ shén me",
       "optionsPy": [
-        "chàng gē gěi lǎo shī tīng",
+        "yù dào wèn tí jiù fā wèn",
         "dà shēng hé péng you liáo tiān",
         "shàng kè shí chī líng shí",
-        "yù dào wèn tí jiù fā wèn"
+        "chàng gē gěi lǎo shī tīng"
       ],
       "ms": "Apakah maksud “口到” dalam “四到”?",
       "en": "What does “口到” mean in the “four arrivals”?",
       "optionsMs": [
-        "menyanyi untuk guru",
+        "bertanya apabila ada soalan",
         "berbual kuat dengan kawan",
         "makan snek semasa kelas",
-        "bertanya apabila ada soalan"
+        "menyanyi untuk guru"
       ],
       "optionsEn": [
-        "sing to the teacher",
+        "ask when we have a question",
         "chat loudly with friends",
         "eat snacks in class",
-        "ask when we have a question"
-      ]
-    },
-    {
-      "q": "弟弟不想回校上课，真正的原因是什么？",
-      "options": [
-        "学校离家实在太远",
-        "没有时间玩电子游戏",
-        "他想帮妈妈做家务",
-        "学校的食物不好吃"
-      ],
-      "marks": 1,
-      "py": "dì di bù xiǎng huí xiào shàng kè zhēn zhèng de yuán yīn shì shén me",
-      "optionsPy": [
-        "xué xiào lí jiā shí zài tài yuǎn",
-        "méi yǒu shí jiān wán diàn zǐ yóu xì",
-        "tā xiǎng bāng mā ma zuò jiā wù",
-        "xué xiào de shí wù bù hǎo chī"
-      ],
-      "ms": "Apakah sebab sebenar adik tidak mahu kembali ke sekolah?",
-      "en": "What is the real reason the brother doesn’t want to go back to school?",
-      "optionsMs": [
-        "sekolah terlalu jauh",
-        "tiada masa bermain permainan elektronik",
-        "dia mahu membantu ibu",
-        "makanan sekolah tidak sedap"
-      ],
-      "optionsEn": [
-        "school is too far away",
-        "no time for computer games",
-        "he wants to help Mum",
-        "school food isn’t tasty"
+        "sing to the teacher"
       ]
     },
     {
@@ -381,61 +288,61 @@
       "options": [
         "天气很奇怪",
         "反应很迟钝",
-        "表现很反常",
-        "起床很早"
+        "起床很早",
+        "表现很反常"
       ],
       "marks": 1,
       "py": "yǐ shuō tài yáng dǎ xī biān chū lái ma shì yīn wèi tā jué de jiǎ jīn tiān zěn yàng",
       "optionsPy": [
         "tiān qì hěn qí guài",
         "fǎn yìng hěn chí dùn",
-        "biǎo xiàn hěn fǎn cháng",
-        "qǐ chuáng hěn zǎo"
+        "qǐ chuáng hěn zǎo",
+        "biǎo xiàn hěn fǎn cháng"
       ],
       "ms": "Yi berkata \"Adakah matahari terbit dari barat?\" kerana dia rasa Jia hari ini bagaimana?",
       "en": "Yi asks \"Did the sun rise in the west?\" because she feels Jia is how today?",
       "optionsMs": [
         "Cuaca pelik",
         "Lambat bertindak balas",
-        "Berkelakuan luar biasa",
-        "Bangun awal"
+        "Bangun awal",
+        "Berkelakuan luar biasa"
       ],
       "optionsEn": [
         "The weather is strange",
         "Slow to react",
-        "Acting unusually",
-        "Got up early"
+        "Got up early",
+        "Acting unusually"
       ]
     },
     {
       "q": "乙说，上网课时的衣着和坐姿应该怎样？",
       "options": [
         "穿着睡衣，边走边听",
-        "衣着整齐，坐姿端正",
+        "穿上雨衣，坐在地上",
         "赤裸上身，躺在床上",
-        "穿上雨衣，坐在地上"
+        "衣着整齐，坐姿端正"
       ],
       "marks": 1,
       "py": "yǐ shuō shàng wǎng kè shí de yī zhuó hé zuò zī yīng gāi zěn yàng",
       "optionsPy": [
         "chuān zhe shuì yī biān zǒu biān tīng",
-        "yī zhuó zhěng qí zuò zī duān zhèng",
+        "chuān shàng yǔ yī zuò zài dì shàng",
         "chì luǒ shàng shēn tǎng zài chuáng shàng",
-        "chuān shàng yǔ yī zuò zài dì shàng"
+        "yī zhuó zhěng qí zuò zī duān zhèng"
       ],
       "ms": "Menurut kakak, bagaimanakah pakaian dan cara duduk semasa kelas dalam talian?",
       "en": "According to the sister, how should we dress and sit for online classes?",
       "optionsMs": [
         "berbaju tidur, berjalan sambil dengar",
-        "pakaian kemas, duduk tegak",
+        "berbaju hujan, duduk di lantai",
         "tidak berbaju, berbaring di katil",
-        "berbaju hujan, duduk di lantai"
+        "pakaian kemas, duduk tegak"
       ],
       "optionsEn": [
         "in pyjamas, walking about",
-        "dress neatly and sit up straight",
+        "in a raincoat, sitting on the floor",
         "bare-chested, lying in bed",
-        "in a raincoat, sitting on the floor"
+        "dress neatly and sit up straight"
       ]
     },
     {
@@ -470,96 +377,65 @@
       ]
     },
     {
-      "q": "乙揭穿甲在老师点名时故意下线，甲当时的心情是怎样的？",
-      "options": [
-        "心虚",
-        "骄傲",
-        "平静",
-        "开心"
-      ],
-      "marks": 1,
-      "py": "yǐ jiē chuān jiǎ zài lǎo shī diǎn míng shí gù yì xià xiàn jiǎ dāng shí de xīn qíng shì zěn yàng de",
-      "optionsPy": [
-        "xīn xū",
-        "jiāo ào",
-        "píng jìng",
-        "kāi xīn"
-      ],
-      "ms": "Apabila Yi mendedahkan Jia sengaja log keluar ketika dipanggil guru, bagaimanakah perasaan Jia?",
-      "en": "When Yi exposes Jia for logging off on purpose when called on, how does Jia feel?",
-      "optionsMs": [
-        "Rasa bersalah dan takut terbongkar",
-        "Bangga",
-        "Tenang",
-        "Gembira"
-      ],
-      "optionsEn": [
-        "Guilty and nervous",
-        "Proud",
-        "Calm",
-        "Happy"
-      ]
-    },
-    {
       "q": "乙问还有哪一“到”，甲抢着说“迟到”。这里为什么好笑？",
       "options": [
         "他真的不会说话",
         "他在向姐姐道歉",
-        "他说出了正确答案",
-        "他用坏习惯来凑数"
+        "他用坏习惯来凑数",
+        "他说出了正确答案"
       ],
       "marks": 1,
       "py": "yǐ wèn hái yǒu nǎ yī dào jiǎ qiǎng zhe shuō chí dào zhè lǐ wèi shén me hǎo xiào",
       "optionsPy": [
         "tā zhēn de bú huì shuō huà",
         "tā zài xiàng jiě jie dào qiàn",
-        "tā shuō chū le zhèng què dá àn",
-        "tā yòng huài xí guàn lái còu shù"
+        "tā yòng huài xí guàn lái còu shù",
+        "tā shuō chū le zhèng què dá àn"
       ],
       "ms": "Kakak bertanya tentang “到” yang terakhir, adik menjawab “迟到” (lewat). Mengapakah ia lucu?",
       "en": "The sister asks for the last “到” and the brother says “迟到” (late). Why is it funny?",
       "optionsMs": [
         "dia memang tidak pandai bercakap",
         "dia meminta maaf",
-        "dia memberi jawapan betul",
-        "dia guna tabiat buruk untuk mencukupkan bilangan"
+        "dia guna tabiat buruk untuk mencukupkan bilangan",
+        "dia memberi jawapan betul"
       ],
       "optionsEn": [
         "He really can’t speak",
         "He is apologising",
-        "He gives the right answer",
-        "He uses a bad habit to make up the number"
+        "He uses a bad habit to make up the number",
+        "He gives the right answer"
       ]
     },
     {
       "q": "乙为什么把甲上网课的坏习惯都拍下来、说出来？",
       "options": [
         "想得到老师奖励",
-        "想向妈妈告状",
+        "希望弟弟改过",
         "讨厌自己的弟弟",
-        "希望弟弟改过"
+        "想向妈妈告状"
       ],
       "marks": 1,
       "py": "yǐ wèi shén me bǎ jiǎ shàng wǎng kè de huài xí guàn dōu pāi xià lái shuō chū lái",
       "optionsPy": [
         "xiǎng de dào lǎo shī jiǎng lì",
-        "xiǎng xiàng mā ma gào zhuàng",
+        "xī wàng dì di gǎi guò",
         "tǎo yàn zì jǐ de dì di",
-        "xī wàng dì di gǎi guò"
+        "xiǎng xiàng mā ma gào zhuàng"
       ],
       "ms": "Mengapakah Yi merakam dan mendedahkan tabiat buruk Jia semasa kelas dalam talian?",
       "en": "Why does Yi record and reveal Jia's bad online-class habits?",
       "optionsMs": [
         "Mahu mendapat hadiah guru",
-        "Mahu mengadu kepada ibu",
+        "Mahu adiknya berubah",
         "Membenci adiknya",
-        "Mahu adiknya berubah"
+        "Mahu mengadu kepada ibu"
       ],
       "optionsEn": [
         "Wants a reward from the teacher",
-        "Wants to tell on him to Mum",
+        "Wants her brother to improve",
         "Hates her brother",
-        "Wants her brother to improve"
+        "Wants to tell on him to Mum"
       ]
     },
     {
@@ -591,37 +467,6 @@
         "He is willing to change",
         "He doesn't want online classes anymore",
         "He thinks he did nothing wrong"
-      ]
-    },
-    {
-      "q": "《网课新态度》主要想告诉我们什么？",
-      "options": [
-        "吃饭比读书更重要",
-        "上网课要有好的态度",
-        "网课比回校上课好",
-        "姐弟之间常常吵架"
-      ],
-      "marks": 1,
-      "py": "wǎng kè xīn tài dù zhǔ yào xiǎng gào su wǒ men shén me",
-      "optionsPy": [
-        "chī fàn bǐ dú shū gèng zhòng yào",
-        "shàng wǎng kè yào yǒu hǎo de tài dù",
-        "wǎng kè bǐ huí xiào shàng kè hǎo",
-        "jiě dì zhī jiān cháng cháng chǎo jià"
-      ],
-      "ms": "Apakah mesej utama 《网课新态度》?",
-      "en": "What is the main message of 'A New Attitude to Online Classes'?",
-      "optionsMs": [
-        "Makan lebih penting daripada belajar",
-        "Perlu ada sikap betul semasa kelas dalam talian",
-        "Kelas dalam talian lebih baik daripada di sekolah",
-        "Adik-beradik selalu bergaduh"
-      ],
-      "optionsEn": [
-        "Eating is more important than studying",
-        "We need the right attitude in online classes",
-        "Online classes are better than school",
-        "Siblings often quarrel"
       ]
     }
   ]

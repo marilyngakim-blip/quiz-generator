@@ -98,42 +98,11 @@
       ]
     },
     {
-      "q": "《秋夜将晓出篱门迎凉有感》的作者是谁？",
-      "options": [
-        "于谦",
-        "郑燮",
-        "陆游",
-        "林升"
-      ],
-      "marks": 1,
-      "py": "qiū yè jiāng xiǎo chū lí mén yíng liáng yǒu gǎn de zuò zhě shì shuí",
-      "optionsPy": [
-        "yú qiān",
-        "zhèng xiè",
-        "lù yóu",
-        "lín shēng"
-      ],
-      "ms": "Siapakah penulis 《秋夜将晓出篱门迎凉有感》?",
-      "en": "Who wrote 《秋夜将晓出篱门迎凉有感》?",
-      "optionsMs": [
-        "Yu Qian",
-        "Zheng Xie",
-        "Lu You",
-        "Lin Sheng"
-      ],
-      "optionsEn": [
-        "Yu Qian",
-        "Zheng Xie",
-        "Lu You",
-        "Lin Sheng"
-      ]
-    },
-    {
       "q": "“六畜兴旺”的“畜”应该读作什么？",
       "options": [
         "chòu",
-        "chù",
         "xù",
+        "chù",
         "shù"
       ],
       "marks": 1,
@@ -162,8 +131,8 @@
     {
       "q": "“五千仞岳上____天”，空格应该填哪个字？",
       "options": [
-        "摩",
         "模",
+        "摩",
         "魔",
         "磨"
       ],
@@ -222,42 +191,11 @@
       ]
     },
     {
-      "q": "“血盆大口”在马来文里是什么意思？",
-      "options": [
-        "haiwan ternakan membiak",
-        "mulut besar yang menakutkan",
-        "sedikit bantuan",
-        "sengit, sukar dileraikan"
-      ],
-      "marks": 1,
-      "py": "xuè pén dà kǒu zài mǎ lái wén lǐ shì shén me yì si",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Apakah maksud “血盆大口” dalam Bahasa Melayu?",
-      "en": "What does “血盆大口” mean in Malay?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "“遗民____尽胡尘里”，空格应该填哪个字？",
       "options": [
-        "累",
-        "类",
         "泪",
+        "类",
+        "累",
         "雷"
       ],
       "marks": 1,
@@ -287,93 +225,62 @@
       "q": "题目中的“秋夜将晓”是指什么时候？",
       "options": [
         "冬天刚下雪的时候",
-        "春天太阳下山时",
+        "秋天夜里天快亮时",
         "秋天的中午时分",
-        "秋天夜里天快亮时"
+        "春天太阳下山时"
       ],
       "marks": 1,
       "py": "tí mù zhōng de qiū yè jiāng xiǎo shì zhǐ shén me shí hou",
       "optionsPy": [
         "dōng tiān gāng xià xuě de shí hou",
-        "chūn tiān tài yáng xià shān shí",
+        "qiū tiān yè lǐ tiān kuài liàng shí",
         "qiū tiān de zhōng wǔ shí fēn",
-        "qiū tiān yè lǐ tiān kuài liàng shí"
+        "chūn tiān tài yáng xià shān shí"
       ],
       "ms": "Apakah maksud “秋夜将晓” dalam tajuk puisi itu?",
       "en": "When is “秋夜将晓” in the title?",
       "optionsMs": [
         "ketika salji mula turun",
-        "matahari terbenam musim bunga",
+        "malam musim luruh, hampir siang",
         "tengah hari musim luruh",
-        "malam musim luruh, hampir siang"
+        "matahari terbenam musim bunga"
       ],
       "optionsEn": [
         "when winter snow starts",
-        "sunset in spring",
+        "just before dawn on an autumn night",
         "noon in autumn",
-        "just before dawn on an autumn night"
+        "sunset in spring"
       ]
     },
     {
       "q": "“五千仞岳上摩天”中的“岳”是指什么？",
       "options": [
         "古老的树",
-        "高大的山",
         "宽阔的河",
+        "高大的山",
         "热闹的城市"
       ],
       "marks": 1,
       "py": "wǔ qiān rèn yuè shàng mó tiān zhōng de yuè shì zhǐ shén me",
       "optionsPy": [
         "gǔ lǎo de shù",
-        "gāo dà de shān",
         "kuān kuò de hé",
+        "gāo dà de shān",
         "rè nào de chéng shì"
       ],
       "ms": "Apakah maksud “岳” dalam “五千仞岳上摩天”?",
       "en": "What does “岳” mean in “五千仞岳上摩天”?",
       "optionsMs": [
         "pokok yang tua",
-        "gunung yang tinggi",
         "sungai yang luas",
+        "gunung yang tinggi",
         "bandar yang meriah"
       ],
       "optionsEn": [
         "an old tree",
-        "great mountains",
         "a wide river",
+        "great mountains",
         "a lively city"
-      ]
-    },
-    {
-      "q": "“三万里”“五千仞”是用来写山河怎样？",
-      "options": [
-        "河很短，山很远",
-        "河很长，山很高",
-        "河很冷，山很热",
-        "河很脏，山很小"
-      ],
-      "marks": 1,
-      "py": "sān wàn lǐ wǔ qiān rèn shì yòng lái xiě shān hé zěn yàng",
-      "optionsPy": [
-        "hé hěn duǎn shān hěn yuǎn",
-        "hé hěn cháng shān hěn gāo",
-        "hé hěn lěng shān hěn rè",
-        "hé hěn zāng shān hěn xiǎo"
-      ],
-      "ms": "“三万里” dan “五千仞” menggambarkan gunung dan sungai bagaimana?",
-      "en": "What do “三万里” and “五千仞” tell us about the river and mountains?",
-      "optionsMs": [
-        "sungai pendek, gunung jauh",
-        "sungai sangat panjang, gunung sangat tinggi",
-        "sungai sejuk, gunung panas",
-        "sungai kotor, gunung kecil"
-      ],
-      "optionsEn": [
-        "The river is short and the hills far",
-        "The river is very long and the mountains very high",
-        "The river is cold and the hills hot",
-        "The river is dirty and the hills small"
       ]
     },
     {
@@ -381,39 +288,39 @@
       "options": [
         "每一句都有很多数字",
         "句子里没有任何动物",
-        "h 和 f 容易混淆",
-        "每一个字都要唱出来"
+        "每一个字都要唱出来",
+        "h 和 f 容易混淆"
       ],
       "marks": 1,
       "py": "rào kǒu lìng hóng fèng huáng lán fèng huáng fěn hóng fèng huáng huáng fèng huáng wèi shén me nán niàn",
       "optionsPy": [
         "měi yí jù dōu yǒu hěn duō shù zì",
         "jù zi lǐ méi yǒu rèn hé dòng wù",
-        "hé róng yì hùn xiáo",
-        "měi yí gè zì dōu yào chàng chū lái"
+        "měi yí gè zì dōu yào chàng chū lái",
+        "hé róng yì hùn xiáo"
       ],
       "ms": "Mengapakah pembelit lidah “红凤凰，蓝凤凰，粉红凤凰，黄凤凰” susah disebut?",
       "en": "Why is the tongue twister “红凤凰，蓝凤凰，粉红凤凰，黄凤凰” hard to say?",
       "optionsMs": [
         "setiap ayat ada banyak nombor",
         "tiada haiwan dalam ayat",
-        "bunyi h dan f mudah tertukar",
-        "setiap huruf mesti dinyanyikan"
+        "setiap huruf mesti dinyanyikan",
+        "bunyi h dan f mudah tertukar"
       ],
       "optionsEn": [
         "Every line has many numbers",
         "There are no animals in it",
-        "The h and f sounds are easily mixed up",
-        "Every word must be sung"
+        "Every word must be sung",
+        "The h and f sounds are easily mixed up"
       ]
     },
     {
       "q": "“一块儿”中的“块儿”应该怎样读？",
       "options": [
         "kuài ér",
-        "kuàn",
+        "kuàr",
         "kuài èr",
-        "kuàr"
+        "kuàn"
       ],
       "marks": 1,
       "py": "yí kuài ér zhōng de kuài ér yīng gāi zěn yàng dú",
@@ -441,63 +348,32 @@
     {
       "q": "“只见潭水翻腾，如洪水般涌向家丁。”这个句子使用了什么修辞手法？",
       "options": [
-        "比喻",
         "排比",
+        "比喻",
         "拟人",
         "反问"
       ],
       "marks": 1,
       "py": "zhǐ jiàn tán shuǐ fān téng rú hóng shuǐ bān yǒng xiàng jiā dīng zhè ge jù zi shǐ yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
-        "bǐ yù",
         "pái bǐ",
+        "bǐ yù",
         "nǐ rén",
         "fǎn wèn"
       ],
       "ms": "\"Kelihatan air kolam bergelora, menerpa ke arah orang suruhan seperti banjir.\" Ayat ini menggunakan gaya bahasa apa?",
       "en": "\"The pool water churned and surged toward the servants like a flood.\" Which rhetorical device does this sentence use?",
       "optionsMs": [
-        "Simile/metafora",
         "Paralelisme",
+        "Simile/metafora",
         "Personifikasi",
         "Soalan retorik"
       ],
       "optionsEn": [
-        "Simile/metaphor",
         "Parallelism",
+        "Simile/metaphor",
         "Personification",
         "Rhetorical question"
-      ]
-    },
-    {
-      "q": "“真痛快！县太爷等人受到惩罚了，真痛快！”这句话运用了什么修辞手法？",
-      "options": [
-        "夸张",
-        "引用",
-        "比喻",
-        "反复"
-      ],
-      "marks": 1,
-      "py": "zhēn tòng kuài xiàn tài yé děng rén shòu dào chéng fá le zhēn tòng kuài zhè jù huà yùn yòng le shén me xiū cí shǒu fǎ",
-      "optionsPy": [
-        "kuā zhāng",
-        "yǐn yòng",
-        "bǐ yù",
-        "fǎn fù"
-      ],
-      "ms": "“真痛快！……真痛快！” Apakah gaya bahasa yang digunakan?",
-      "en": "“真痛快！…… 真痛快！” What technique is used?",
-      "optionsMs": [
-        "hiperbola",
-        "petikan",
-        "perumpamaan",
-        "pengulangan"
-      ],
-      "optionsEn": [
-        "exaggeration",
-        "quotation",
-        "simile",
-        "repetition"
       ]
     },
     {
@@ -505,30 +381,30 @@
       "options": [
         "排比",
         "比喻",
-        "拟人",
-        "夸张"
+        "夸张",
+        "拟人"
       ],
       "marks": 1,
       "py": "bù zhī bù jué guāng yīn zhǎ yǎn jiān jiù guò qù le zhè ge jù zi shǐ yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
         "pái bǐ",
         "bǐ yù",
-        "nǐ rén",
-        "kuā zhāng"
+        "kuā zhāng",
+        "nǐ rén"
       ],
       "ms": "\"Tanpa disedari, masa berlalu dalam sekelip mata.\" Ayat ini menggunakan gaya bahasa apa?",
       "en": "\"Without anyone noticing, time passed in the blink of an eye.\" Which rhetorical device does this sentence use?",
       "optionsMs": [
         "Paralelisme",
         "Simile/metafora",
-        "Personifikasi",
-        "Hiperbola"
+        "Hiperbola",
+        "Personifikasi"
       ],
       "optionsEn": [
         "Parallelism",
         "Simile/metaphor",
-        "Personification",
-        "Hyperbole"
+        "Hyperbole",
+        "Personification"
       ]
     },
     {
@@ -536,30 +412,30 @@
       "options": [
         "遗民害怕王师会到来",
         "王师每年都向南出发",
-        "遗民盼望王师来收复",
-        "诗人想去南方看风景"
+        "诗人想去南方看风景",
+        "遗民盼望王师来收复"
       ],
       "marks": 1,
       "py": "zài gǔ shī qiū yè jiāng xiǎo chū lí mén yíng liáng yǒu gǎn zhōng nán wàng wáng shī yòu yì nián biǎo dá le shén me",
       "optionsPy": [
         "yí mín hài pà wáng shī huì dào lái",
         "wáng shī měi nián dōu xiàng nán chū fā",
-        "yí mín pàn wàng wáng shī lái shōu fù",
-        "shī rén xiǎng qù nán fāng kàn fēng jǐng"
+        "shī rén xiǎng qù nán fāng kàn fēng jǐng",
+        "yí mín pàn wàng wáng shī lái shōu fù"
       ],
       "ms": "Dalam puisi klasik \"秋夜将晓出篱门迎凉有感\", baris \"南望王师又一年\" menyatakan apa?",
       "en": "In the classical poem \"秋夜将晓出篱门迎凉有感\", what does the line \"南望王师又一年\" express?",
       "optionsMs": [
         "Rakyat takut tentera diraja akan datang",
         "Tentera diraja bertolak ke selatan setiap tahun",
-        "Rakyat yang tertinggal menanti tentera diraja datang merampas kembali tanah mereka",
-        "Penyair mahu pergi melihat pemandangan di selatan"
+        "Penyair mahu pergi melihat pemandangan di selatan",
+        "Rakyat yang tertinggal menanti tentera diraja datang merampas kembali tanah mereka"
       ],
       "optionsEn": [
         "The people fear the imperial army will come",
         "The imperial army sets off south every year",
-        "The people left behind long for the imperial army to come and recover their land",
-        "The poet wants to see the scenery in the south"
+        "The poet wants to see the scenery in the south",
+        "The people left behind long for the imperial army to come and recover their land"
       ]
     },
     {
@@ -591,37 +467,6 @@
         "(Cat) Don’t be afraid: I’ll save you! anxiously",
         "Scene: Don’t be afraid, cat is coming! Characters",
         "Cat anxiously says don’t be afraid narrator"
-      ]
-    },
-    {
-      "q": "《示儿》和《秋夜将晓出篱门迎凉有感》有什么共同点？",
-      "options": [
-        "都劝人每天早早起床读书",
-        "都描写诗人和儿子去旅行",
-        "都盼望国家的军队收复失地",
-        "都赞美西湖的歌舞和美酒"
-      ],
-      "marks": 1,
-      "py": "shì ér hé qiū yè jiāng xiǎo chū lí mén yíng liáng yǒu gǎn yǒu shén me gòng tóng diǎn",
-      "optionsPy": [
-        "dōu quàn rén měi tiān zǎo zǎo qǐ chuáng dú shū",
-        "dōu miáo xiě shī rén hé ér zi qù lǚ xíng",
-        "dōu pàn wàng guó jiā de jūn duì shōu fù shī de",
-        "dōu zàn měi xī hú de gē wǔ hé měi jiǔ"
-      ],
-      "ms": "Apakah persamaan 《示儿》 dengan 《秋夜将晓出篱门迎凉有感》?",
-      "en": "What do 《示儿》 and 《秋夜将晓出篱门迎凉有感》 have in common?",
-      "optionsMs": [
-        "menasihati orang bangun awal membaca",
-        "menggambarkan penyair melancong dengan anaknya",
-        "mengharapkan tentera merebut kembali tanah yang hilang",
-        "memuji tarian dan arak di Tasik Barat"
-      ],
-      "optionsEn": [
-        "Both urge people to rise early and read",
-        "Both describe a trip with his son",
-        "Both hope the army will win back lost land",
-        "Both praise the songs and wine of West Lake"
       ]
     }
   ]

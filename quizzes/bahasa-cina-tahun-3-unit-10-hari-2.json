@@ -129,41 +129,10 @@
       ]
     },
     {
-      "q": "🌟 选出适当的词语：______，天上的星星一颗颗亮了起来。",
-      "options": [
-        "知恩图报",
-        "夜幕来临",
-        "束紧腰带",
-        "挨饥受冻"
-      ],
-      "marks": 1,
-      "py": "xuǎn chū shì dàng de cí yǔ tiān shàng de xīng xīng yì kē kē liàng le qǐ lái",
-      "optionsPy": [
-        "zhī ēn tú bào",
-        "yè mù lái lín",
-        "shù jǐn yāo dài",
-        "āi jī shòu dòng"
-      ],
-      "ms": "🌟 Pilih perkataan yang sesuai: ______, bintang di langit mula bersinar satu demi satu.",
-      "en": "🌟 Choose the suitable phrase: ______, the stars in the sky lit up one by one.",
-      "optionsMs": [
-        "Membalas budi",
-        "Malam pun tiba",
-        "Mengikat tali pinggang",
-        "Menahan lapar dan sejuk"
-      ],
-      "optionsEn": [
-        "Repaying kindness",
-        "Night fell",
-        "Tightening the belt",
-        "Suffering hunger and cold"
-      ]
-    },
-    {
       "q": "📖 用音序查字法查“标”字，要先找哪个字母？",
       "options": [
-        "B",
         "P",
+        "B",
         "H",
         "D"
       ],
@@ -193,31 +162,31 @@
     {
       "q": "选出适当的词语：那段时间居民生活贫穷，______从没中断饲养天鹅。",
       "options": [
-        "把",
-        "和",
         "却",
+        "和",
+        "把",
         "跟"
       ],
       "marks": 1,
       "py": "xuǎn chū shì dàng de cí yǔ nà duàn shí jiān jū mín shēng huó pín qióng cóng méi zhōng duàn sì yǎng tiān é",
       "optionsPy": [
-        "bǎ",
-        "hé",
         "què",
+        "hé",
+        "bǎ",
         "gēn"
       ],
       "ms": "Pilih perkataan yang sesuai: Pada masa itu penduduk hidup miskin, ______ mereka tidak pernah berhenti memberi makan angsa.",
       "en": "Choose the suitable word: At that time the people were poor, ______ they never stopped feeding the swan.",
       "optionsMs": [
-        "(penanda objek 把)",
-        "dan (和)",
         "namun (却)",
+        "dan (和)",
+        "(penanda objek 把)",
         "dengan (跟)"
       ],
       "optionsEn": [
-        "(object marker 把)",
-        "and",
         "yet (却)",
+        "and",
+        "(object marker 把)",
         "with"
       ]
     },
@@ -226,30 +195,30 @@
       "options": [
         "穿上漂亮的衣服",
         "把腰带绑得很紧",
-        "努力运动减肥",
-        "省吃俭用过日子"
+        "省吃俭用过日子",
+        "努力运动减肥"
       ],
       "marks": 1,
       "py": "kè wén shuō dāng nián shī wū jū mín bèi pò shù jǐn yāo dài zhè shì shén me yì si",
       "optionsPy": [
         "chuān shàng piào liàng de yī fú",
         "bǎ yāo dài bǎng de hěn jǐn",
-        "nǔ lì yùn dòng jiǎn féi",
-        "shěng chī jiǎn yòng guò rì zi"
+        "shěng chī jiǎn yòng guò rì zi",
+        "nǔ lì yùn dòng jiǎn féi"
       ],
       "ms": "Teks menyatakan penduduk Sibu dahulu 'terpaksa mengikat tali pinggang'. Apakah maksudnya?",
       "en": "The text says the people of Sibu were 'forced to tighten their belts'. What does it mean?",
       "optionsMs": [
         "Memakai baju cantik",
         "Mengikat tali pinggang dengan ketat",
-        "Bersenam untuk kurus",
-        "Berjimat cermat kerana kekurangan makanan"
+        "Berjimat cermat kerana kekurangan makanan",
+        "Bersenam untuk kurus"
       ],
       "optionsEn": [
         "Wearing pretty clothes",
         "Tying the belt very tightly",
-        "Exercising to lose weight",
-        "Living frugally with little food"
+        "Living frugally with little food",
+        "Exercising to lose weight"
       ]
     },
     {
@@ -281,37 +250,6 @@
         "Giving up halfway",
         "Days passing by",
         "Repaying kindness"
-      ]
-    },
-    {
-      "q": "📚 用“音序查字法”查字典，是根据汉字的什么来查？",
-      "options": [
-        "读音",
-        "部首",
-        "字形",
-        "笔画"
-      ],
-      "marks": 1,
-      "py": "yòng yīn xù chá zì fǎ chá zì diǎn shì gēn jù hàn zì de shén me lái chá",
-      "optionsPy": [
-        "dú yīn",
-        "bù shǒu",
-        "zì xíng",
-        "bǐ huà"
-      ],
-      "ms": "📚 Kaedah 'mencari mengikut urutan bunyi' dalam kamus berdasarkan apa pada aksara Cina?",
-      "en": "📚 The 'sound-order lookup method' in a dictionary is based on what part of a Chinese character?",
-      "optionsMs": [
-        "Sebutan",
-        "Radikal",
-        "Bentuk aksara",
-        "Bilangan strok"
-      ],
-      "optionsEn": [
-        "Pronunciation",
-        "Radical",
-        "Shape",
-        "Strokes"
       ]
     }
   ]

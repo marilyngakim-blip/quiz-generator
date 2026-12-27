@@ -34,16 +34,6 @@
       "marks": 1
     },
     {
-      "q": "What is the opposite of ‘honest’?",
-      "options": [
-        "dishonest",
-        "unhonest",
-        "inhonest",
-        "imhonest"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The jacket has a hole in it. It isn’t perfect. It’s ___.",
       "options": [
         "imperfect",
@@ -66,20 +56,10 @@
     {
       "q": "Next Saturday, our bus ___ at 6.30 am. It’s on the timetable.",
       "options": [
-        "leaving",
         "leaves",
+        "leaving",
         "left",
         "leave"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence tells us about a PLAN?",
-      "options": [
-        "I learnt the accordion last year.",
-        "I play the accordion very well.",
-        "I’ve never seen an accordion.",
-        "I’m going to learn the accordion."
       ],
       "marks": 1
     },
@@ -87,8 +67,8 @@
       "q": "Which sentence is a PREDICTION?",
       "options": [
         "My brother wrote a song last night.",
-        "He writes a song every week.",
         "Robots will write songs in the future.",
+        "He writes a song every week.",
         "She is writing a new song now."
       ],
       "marks": 1
@@ -98,8 +78,8 @@
       "options": [
         "I want to be your friend.",
         "I can’t hear your voice.",
-        "I don’t have the same opinion.",
-        "I have the same opinion."
+        "I have the same opinion.",
+        "I don’t have the same opinion."
       ],
       "marks": 1
     },
@@ -107,22 +87,11 @@
       "q": "We put ‘im-’ before words that begin with ___.",
       "options": [
         "e or r",
-        "p or m",
         "s or t",
+        "p or m",
         "h or a"
       ],
       "marks": 1
-    },
-    {
-      "q": "What is she going to do next year?",
-      "options": [
-        "learn the piano",
-        "play with the orchestra",
-        "write for a magazine",
-        "start the violin"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-7-music-and-song/S1_Q25.png"
     },
     {
       "q": "Look at the trip plan. How long is the rehearsal?",
@@ -138,8 +107,8 @@
     {
       "q": "What time does the bus leave the concert hall?",
       "options": [
-        "4.30 pm",
         "4.00 pm",
+        "4.30 pm",
         "6.00 pm",
         "7.30 am"
       ],
@@ -149,21 +118,10 @@
     {
       "q": "Which sentence about the trip is correct?",
       "options": [
-        "The bus leaves school at 9.00 am.",
+        "The concert starts at 2.00 pm.",
         "The rehearsal starts at 9.00 am.",
         "The concert finishes at 4.30 pm.",
-        "The concert starts at 2.00 pm."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-7-music-and-song/S1_Q28.png"
-    },
-    {
-      "q": "Dad wants to meet the bus when it gets back to school. The drive from home takes 20 minutes. When should he leave home?",
-      "options": [
-        "at 6.20 pm",
-        "at 6.00 pm",
-        "at 5.40 pm",
-        "at 4.10 pm"
+        "The bus leaves school at 9.00 am."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-7-music-and-song/S1_Q28.png"
@@ -173,16 +131,16 @@
       "options": [
         "Tickets will be free for everyone.",
         "There will be more ticket offices.",
-        "People won’t go to concerts.",
-        "There won’t be any ticket offices."
+        "There won’t be any ticket offices.",
+        "People won’t go to concerts."
       ],
       "marks": 1
     },
     {
       "q": "What is the opposite of ‘possible’?",
       "options": [
-        "dispossible",
         "impossible",
+        "dispossible",
         "inpossible",
         "unpossible"
       ],
@@ -192,19 +150,9 @@
       "q": "The magician made the rabbit ___. We couldn’t see it any more!",
       "options": [
         "unappear",
-        "disappear",
+        "imappear",
         "appear",
-        "imappear"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "I’m ___ visit my grandparents this weekend. I’ve already bought the bus ticket.",
-      "options": [
-        "going to",
-        "going",
-        "will to",
-        "go to"
+        "disappear"
       ],
       "marks": 1
     }

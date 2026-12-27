@@ -98,64 +98,33 @@
       ]
     },
     {
-      "q": "哪个词语的意思是“tepat masa”？",
-      "options": [
-        "准时",
-        "预习",
-        "蜕变",
-        "唠叨"
-      ],
-      "marks": 1,
-      "py": "nǎ ge cí yǔ de yì si shì",
-      "optionsPy": [
-        "zhǔn shí",
-        "yù xí",
-        "tuì biàn",
-        "láo dao"
-      ],
-      "ms": "Perkataan manakah bermaksud “tepat masa”?",
-      "en": "Which word means “on time”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "在辩论会里，负责开篇立论的是哪一位辩手？",
       "options": [
-        "四辩",
-        "三辩",
         "一辩",
+        "三辩",
+        "四辩",
         "二辩"
       ],
       "marks": 1,
       "py": "zài biàn lùn huì lǐ fù zé kāi piān lì lùn de shì nǎ yí wèi biàn shǒu",
       "optionsPy": [
-        "sì biàn",
-        "sān biàn",
         "yí biàn",
+        "sān biàn",
+        "sì biàn",
         "èr biàn"
       ],
       "ms": "Dalam pertandingan bahas, siapakah yang membuka hujah?",
       "en": "In a debate, who opens the argument?",
       "optionsMs": [
-        "pembahas keempat",
-        "pembahas ketiga",
         "pembahas pertama",
+        "pembahas ketiga",
+        "pembahas keempat",
         "pembahas kedua"
       ],
       "optionsEn": [
-        "the fourth speaker",
-        "the third speaker",
         "the first speaker",
+        "the third speaker",
+        "the fourth speaker",
         "the second speaker"
       ]
     },
@@ -164,8 +133,8 @@
       "options": [
         "tepat masa",
         "sangat sopan",
-        "kelas dalam talian",
-        "si pemalas"
+        "si pemalas",
+        "kelas dalam talian"
       ],
       "marks": 1,
       "py": "lǎn duò chóng zài mǎ lái wén lǐ shì shén me yì si",
@@ -222,43 +191,12 @@
       ]
     },
     {
-      "q": "哪个词语的意思是“baca awal sebelum kelas”？",
-      "options": [
-        "蜕变",
-        "预习",
-        "网课",
-        "准时"
-      ],
-      "marks": 1,
-      "py": "nǎ ge cí yǔ de yì si shì",
-      "optionsPy": [
-        "tuì biàn",
-        "yù xí",
-        "wǎng kè",
-        "zhǔn shí"
-      ],
-      "ms": "Perkataan manakah bermaksud “baca awal sebelum kelas”?",
-      "en": "Which word means “preview the lesson”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "“直把杭州作____州”，空格应该填哪个字？",
       "options": [
-        "汴",
+        "广",
         "扬",
         "苏",
-        "广"
+        "汴"
       ],
       "marks": 1,
       "py": "zhí bǎ háng zhōu zuò zhōu kòng gé yīng gāi tián nǎ ge zì",
@@ -287,153 +225,122 @@
       "q": "古诗《题临安邸》的作者是谁？",
       "options": [
         "杜甫",
-        "王维",
+        "林升",
         "李白",
-        "林升"
+        "王维"
       ],
       "marks": 1,
       "py": "gǔ shī tí lín ān dǐ de zuò zhě shì shuí",
       "optionsPy": [
         "dù fǔ",
-        "wáng wéi",
+        "lín shēng",
         "lǐ bái",
-        "lín shēng"
+        "wáng wéi"
       ],
       "ms": "Siapakah penulis puisi klasik 《题临安邸》?",
       "en": "Who wrote the classical poem 'Written on a Wall in Lin'an'?",
       "optionsMs": [
         "Du Fu",
-        "Wang Wei",
+        "Lin Sheng",
         "Li Bai",
-        "Lin Sheng"
+        "Wang Wei"
       ],
       "optionsEn": [
         "Du Fu",
-        "Wang Wei",
+        "Lin Sheng",
         "Li Bai",
-        "Lin Sheng"
+        "Wang Wei"
       ]
     },
     {
       "q": "“西湖歌舞几时休”中的“几时休”是什么意思？",
       "options": [
-        "什么时候开始",
         "什么时候停止",
+        "什么时候开始",
         "什么时候放假",
         "什么时候睡觉"
       ],
       "marks": 1,
       "py": "xī hú gē wǔ jǐ shí xiū zhōng de jǐ shí xiū shì shén me yì si",
       "optionsPy": [
-        "shén me shí hou kāi shǐ",
         "shén me shí hou tíng zhǐ",
+        "shén me shí hou kāi shǐ",
         "shén me shí hou fàng jià",
         "shén me shí hou shuì jiào"
       ],
       "ms": "Apakah maksud “几时休” dalam “西湖歌舞几时休”?",
       "en": "What does “几时休” mean in “西湖歌舞几时休”?",
       "optionsMs": [
-        "bilakah bermula",
         "bilakah berhenti",
+        "bilakah bermula",
         "bilakah cuti",
         "bilakah tidur"
       ],
       "optionsEn": [
-        "when will it start",
         "when will it stop",
+        "when will it start",
         "when is the holiday",
         "when is bedtime"
       ]
     },
     {
-      "q": "下面哪一项是网课的优点？",
-      "options": [
-        "网络常常断线",
-        "很少见到同学",
-        "上课时间比较自由",
-        "眼睛容易疲劳"
-      ],
-      "marks": 1,
-      "py": "xià miàn nǎ yí xiàng shì wǎng kè de yōu diǎn",
-      "optionsPy": [
-        "wǎng luò cháng cháng duàn xiàn",
-        "hěn shǎo jiàn dào tóng xué",
-        "shàng kè shí jiān bǐ jiào zì yóu",
-        "yǎn jing róng yì pí láo"
-      ],
-      "ms": "Manakah kelebihan kelas dalam talian?",
-      "en": "Which is an advantage of online classes?",
-      "optionsMs": [
-        "talian sering terputus",
-        "jarang berjumpa rakan",
-        "masa kelas lebih bebas",
-        "mata mudah letih"
-      ],
-      "optionsEn": [
-        "the connection often drops",
-        "you seldom see classmates",
-        "class time is more flexible",
-        "eyes tire easily"
-      ]
-    },
-    {
       "q": "“直把杭州作汴州”是说那些人怎样？",
       "options": [
-        "忘记了失去的旧都",
+        "找不到回家的路",
         "想把杭州卖掉",
         "不认识杭州的字",
-        "找不到回家的路"
+        "忘记了失去的旧都"
       ],
       "marks": 1,
       "py": "zhí bǎ háng zhōu zuò biàn zhōu shì shuō nà xiē rén zěn yàng",
       "optionsPy": [
-        "wàng jì le shī qù de jiù dū",
+        "zhǎo bu dào huí jiā de lù",
         "xiǎng bǎ háng zhōu mài diào",
         "bú rèn shí háng zhōu de zì",
-        "zhǎo bu dào huí jiā de lù"
+        "wàng jì le shī qù de jiù dū"
       ],
       "ms": "“直把杭州作汴州” bermaksud orang-orang itu bagaimana?",
       "en": "What does “直把杭州作汴州” say about those people?",
       "optionsMs": [
-        "melupakan ibu kota lama yang hilang",
+        "tidak jumpa jalan pulang",
         "mahu menjual Hangzhou",
         "tidak kenal tulisan “Hangzhou”",
-        "tidak jumpa jalan pulang"
+        "melupakan ibu kota lama yang hilang"
       ],
       "optionsEn": [
-        "They forgot the old capital they had lost",
+        "They couldn’t find the way home",
         "They wanted to sell Hangzhou",
         "They couldn’t read “Hangzhou”",
-        "They couldn’t find the way home"
+        "They forgot the old capital they had lost"
       ]
     },
     {
       "q": "写“网课的优点与缺点”时，结尾最好写什么？",
       "options": [
-        "自己的立场和原因",
         "弟弟吃了几碗饭",
+        "自己的立场和原因",
         "老师的电话号码",
         "明天上课的时间"
       ],
       "marks": 1,
       "py": "xiě wǎng kè de yōu diǎn yǔ quē diǎn shí jié wěi zuì hǎo xiě shén me",
       "optionsPy": [
-        "zì jǐ de lì chǎng hé yuán yīn",
         "dì di chī le jǐ wǎn fàn",
+        "zì jǐ de lì chǎng hé yuán yīn",
         "lǎo shī de diàn huà hào mǎ",
         "míng tiān shàng kè de shí jiān"
       ],
       "ms": "Semasa menulis “Kebaikan dan keburukan kelas dalam talian”, apakah yang baik ditulis di penutup?",
       "en": "What should the ending of “Pros and Cons of Online Classes” contain?",
       "optionsMs": [
-        "pendirian sendiri dan sebabnya",
         "berapa mangkuk nasi adik makan",
+        "pendirian sendiri dan sebabnya",
         "nombor telefon guru",
         "waktu kelas esok"
       ],
       "optionsEn": [
-        "my own stand and the reason",
         "how many bowls of rice my brother ate",
+        "my own stand and the reason",
         "the teacher’s phone number",
         "tomorrow’s class time"
       ]
@@ -443,61 +350,30 @@
       "options": [
         "可以重看上课录像",
         "在家也能学习",
-        "不用在路上塞车",
-        "过于依赖电子设备"
+        "过于依赖电子设备",
+        "不用在路上塞车"
       ],
       "marks": 1,
       "py": "xià miàn nǎ yí xiàng shì wǎng kè de quē diǎn",
       "optionsPy": [
         "kě yǐ zhòng kàn shàng kè lù xiàng",
         "zài jiā yě néng xué xí",
-        "bú yòng zài lù shàng sāi chē",
-        "guò yú yī lài diàn zi shè bèi"
+        "guò yú yī lài diàn zi shè bèi",
+        "bú yòng zài lù shàng sāi chē"
       ],
       "ms": "Manakah kekurangan kelas dalam talian?",
       "en": "Which is a disadvantage of online classes?",
       "optionsMs": [
         "boleh menonton semula rakaman",
         "boleh belajar di rumah",
-        "tidak perlu tersekat di jalan",
-        "terlalu bergantung pada alat elektronik"
+        "terlalu bergantung pada alat elektronik",
+        "tidak perlu tersekat di jalan"
       ],
       "optionsEn": [
         "lessons can be watched again",
         "you can learn at home",
-        "no traffic jams",
-        "too much reliance on devices"
-      ]
-    },
-    {
-      "q": "“网课很方便，____长时间看屏幕会伤害眼睛。”空格里应填入哪个关联词？",
-      "options": [
-        "所以",
-        "而且",
-        "但是",
-        "因为"
-      ],
-      "marks": 1,
-      "py": "wǎng kè hěn fāng biàn zhǎng shí jiān kàn píng mù huì shāng hài yǎn jing kòng gé lǐ yīng tián rù nǎ ge guān lián cí",
-      "optionsPy": [
-        "suǒ yǐ",
-        "ér qiě",
-        "dàn shì",
-        "yīn wèi"
-      ],
-      "ms": "“Kelas dalam talian mudah, ____ melihat skrin terlalu lama merosakkan mata.” Kata hubung manakah sesuai?",
-      "en": "“Online classes are convenient, ____ long screen time harms the eyes.” Which conjunction fits?",
-      "optionsMs": [
-        "oleh itu",
-        "dan juga",
-        "tetapi",
-        "kerana"
-      ],
-      "optionsEn": [
-        "so",
-        "and also",
-        "but",
-        "because"
+        "too much reliance on devices",
+        "no traffic jams"
       ]
     },
     {
@@ -534,32 +410,32 @@
     {
       "q": "上网课时，老师点名要你回答问题，可是你不会回答，你应该怎么做？",
       "options": [
-        "关掉摄像头装睡",
+        "诚实地向老师说明",
         "故意下线不回答",
         "说网络出了问题",
-        "诚实地向老师说明"
+        "关掉摄像头装睡"
       ],
       "marks": 1,
       "py": "shàng wǎng kè shí lǎo shī diǎn míng yào nǐ huí dá wèn tí kě shì nǐ bú huì huí dá nǐ yīng gāi zěn me zuò",
       "optionsPy": [
-        "guān diào shè xiàng tóu zhuāng shuì",
+        "chéng shí dì xiàng lǎo shī shuō míng",
         "gù yì xià xiàn bù huí dá",
         "shuō wǎng luò chū le wèn tí",
-        "chéng shí dì xiàng lǎo shī shuō míng"
+        "guān diào shè xiàng tóu zhuāng shuì"
       ],
       "ms": "Semasa kelas dalam talian, guru memanggil nama anda untuk menjawab tetapi anda tidak tahu jawapan. Apakah yang patut anda buat?",
       "en": "In an online class, the teacher calls on you but you don't know the answer. What should you do?",
       "optionsMs": [
-        "Tutup kamera dan pura-pura tidur",
+        "Jujur memberitahu guru",
         "Sengaja log keluar",
         "Kata rangkaian bermasalah",
-        "Jujur memberitahu guru"
+        "Tutup kamera dan pura-pura tidur"
       ],
       "optionsEn": [
-        "Turn off the camera and pretend to sleep",
+        "Honestly tell the teacher",
         "Log off on purpose",
         "Say the network has a problem",
-        "Honestly tell the teacher"
+        "Turn off the camera and pretend to sleep"
       ]
     },
     {
@@ -567,61 +443,30 @@
       "options": [
         "懒惰的人都长得很高。",
         "你们说得真难听，快点坐下。",
-        "只要自律，在家也能认真学习。",
-        "我不喜欢你，所以你一定错。"
+        "我不喜欢你，所以你一定错。",
+        "只要自律，在家也能认真学习。"
       ],
       "marks": 1,
       "py": "biàn lùn shí duì fāng shuō wǎng kè ràng xué sheng gèng lǎn duò nǎ yí jù shì yǒu lǐ de fǎn bó",
       "optionsPy": [
         "lǎn duò de rén dōu zhǎng de hěn gāo",
         "nǐ men shuō de zhēn nán tīng kuài diǎn zuò xià",
-        "zhǐ yào zì lǜ zài jiā yě néng rèn zhēn xué xí",
-        "wǒ bù xǐ huan nǐ suǒ yǐ nǐ yí dìng cuò"
+        "wǒ bù xǐ huan nǐ suǒ yǐ nǐ yí dìng cuò",
+        "zhǐ yào zì lǜ zài jiā yě néng rèn zhēn xué xí"
       ],
       "ms": "Lawan berkata “kelas dalam talian membuat murid malas”. Manakah bantahan yang munasabah?",
       "en": "Your opponent says “online classes make pupils lazy.” Which reply is reasonable?",
       "optionsMs": [
         "Orang malas semuanya tinggi.",
         "Kata-kata kamu buruk, cepat duduk.",
-        "Asalkan berdisiplin, kita boleh belajar dengan serius di rumah.",
-        "Saya tidak suka kamu, jadi kamu mesti salah."
+        "Saya tidak suka kamu, jadi kamu mesti salah.",
+        "Asalkan berdisiplin, kita boleh belajar dengan serius di rumah."
       ],
       "optionsEn": [
         "Lazy people are all tall.",
         "What you said sounds awful; sit down.",
-        "With self-discipline we can study seriously at home too.",
-        "I don’t like you, so you must be wrong."
-      ]
-    },
-    {
-      "q": "《题临安邸》表达了诗人怎样的心情？",
-      "options": [
-        "陶醉在歌舞之中，很快乐",
-        "为国家担忧，十分气愤",
-        "想念住在汴州的朋友",
-        "旅行累了，想早点休息"
-      ],
-      "marks": 1,
-      "py": "tí lín ān dǐ biǎo dá le shī rén zěn yàng de xīn qíng",
-      "optionsPy": [
-        "táo zuì zài gē wǔ zhī zhōng hěn kuài lè",
-        "wèi guó jiā dān yōu shí fēn qì fèn",
-        "xiǎng niàn zhù zài biàn zhōu de péng you",
-        "lǚ xíng lèi le xiǎng zǎo diǎn xiū xī"
-      ],
-      "ms": "Apakah perasaan penyair dalam 《题临安邸》?",
-      "en": "What feeling does the poet express in 《题临安邸》?",
-      "optionsMs": [
-        "gembira menikmati tarian",
-        "risau akan negara dan marah",
-        "rindu kawan di Bianzhou",
-        "letih melancong dan mahu berehat"
-      ],
-      "optionsEn": [
-        "happily enjoying the shows",
-        "worried for the country and angry",
-        "missing a friend in Bianzhou",
-        "tired from travel and wanting rest"
+        "I don’t like you, so you must be wrong.",
+        "With self-discipline we can study seriously at home too."
       ]
     }
   ]

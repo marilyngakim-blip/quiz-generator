@@ -130,37 +130,6 @@
       ]
     },
     {
-      "q": "🌳 在《马来亚橡胶之父——陈齐贤》中，1896年之前，我国有多少棵橡胶树？",
-      "options": [
-        "有四十棵",
-        "只有一棵",
-        "有很多棵",
-        "一棵也没有"
-      ],
-      "marks": 1,
-      "py": "zài mǎ lái yà xiàng jiāo zhī fù chén qí xián zhōng nián zhī qián wǒ guó yǒu duō shǎo kē xiàng jiāo shù",
-      "optionsPy": [
-        "yǒu sì shí kē",
-        "zhǐ yǒu yì kē",
-        "yǒu hěn duō kē",
-        "yì kē yě méi yǒu"
-      ],
-      "ms": "🌳 Dalam teks 'Bapa Getah Malaya – Tan Chay Yan', berapa batang pokok getah yang ada di negara kita sebelum tahun 1896?",
-      "en": "🌳 In 'Father of Malayan Rubber – Tan Chay Yan', how many rubber trees did our country have before 1896?",
-      "optionsMs": [
-        "Empat puluh batang",
-        "Hanya sebatang",
-        "Banyak batang",
-        "Tiada sebatang pun"
-      ],
-      "optionsEn": [
-        "Forty",
-        "Only one",
-        "Many",
-        "Not even one"
-      ]
-    },
-    {
       "q": "🌱 在《马来亚橡胶之父——陈齐贤》中，谁为陈齐贤提供帮助和供应橡胶苗？",
       "options": [
         "南美洲农夫",
@@ -195,31 +164,31 @@
       "q": "“我国能成为橡胶王国，陈齐贤功不可没。”“功不可没”是什么意思？",
       "options": [
         "做事常常不认真",
-        "功劳大，不可忘记",
+        "没有做出任何功劳",
         "功课还没有做完",
-        "没有做出任何功劳"
+        "功劳大，不可忘记"
       ],
       "marks": 1,
       "py": "wǒ guó néng chéng wéi xiàng jiāo wáng guó chén qí xián gōng bù kě méi gōng bù kě méi shì shén me yì si",
       "optionsPy": [
         "zuò shì cháng cháng bú rèn zhēn",
-        "gōng láo dà bù kě wàng jì",
+        "méi yǒu zuò chū rèn hé gōng láo",
         "gōng kè hái méi yǒu zuò wán",
-        "méi yǒu zuò chū rèn hé gōng láo"
+        "gōng láo dà bù kě wàng jì"
       ],
       "ms": "'Negara kita menjadi kerajaan getah, jasa Tan Chay Yan tidak boleh dilupakan.' Apakah maksud '功不可没'?",
       "en": "'Our country became a rubber kingdom; Tan Chay Yan's contribution cannot be ignored.' What does '功不可没' mean?",
       "optionsMs": [
         "Selalu tidak bersungguh-sungguh",
-        "Jasanya besar, tidak boleh dilupakan",
+        "Tidak berjasa langsung",
         "Kerja rumah belum siap",
-        "Tidak berjasa langsung"
+        "Jasanya besar, tidak boleh dilupakan"
       ],
       "optionsEn": [
         "Often careless",
-        "Great contribution, must not be forgotten",
+        "Made no contribution",
         "Homework not finished yet",
-        "Made no contribution"
+        "Great contribution, must not be forgotten"
       ]
     },
     {
@@ -257,62 +226,31 @@
       "q": "读了《马来亚橡胶之父——陈齐贤》，我们可以学到什么？",
       "options": [
         "遇到困难就放弃",
-        "只要靠运气就行",
         "要勇敢尝试新事物",
+        "只要靠运气就行",
         "做事要等别人先做"
       ],
       "marks": 1,
       "py": "dú le mǎ lái yà xiàng jiāo zhī fù chén qí xián wǒ men kě yǐ xué dào shén me",
       "optionsPy": [
         "yù dào kùn nán jiù fàng qì",
-        "zhǐ yào kào yùn qì jiù xíng",
         "yào yǒng gǎn cháng shì xīn shì wù",
+        "zhǐ yào kào yùn qì jiù xíng",
         "zuò shì yào děng bié rén xiān zuò"
       ],
       "ms": "Selepas membaca teks 'Bapa Getah Malaya – Tan Chay Yan', apakah yang boleh kita pelajari?",
       "en": "After reading 'Father of Malayan Rubber – Tan Chay Yan', what can we learn?",
       "optionsMs": [
         "Berputus asa apabila susah",
-        "Bergantung pada nasib sahaja",
         "Berani mencuba perkara baharu",
+        "Bergantung pada nasib sahaja",
         "Tunggu orang lain buat dahulu"
       ],
       "optionsEn": [
         "Give up when it is hard",
-        "Just rely on luck",
         "Be brave to try new things",
+        "Just rely on luck",
         "Wait for others to do it first"
-      ]
-    },
-    {
-      "q": "为什么后来许多英国种植家也前来大量种植橡胶？",
-      "options": [
-        "因为马六甲很好玩",
-        "因为橡胶树很漂亮",
-        "看到陈齐贤成功了",
-        "因为南美洲太冷了"
-      ],
-      "marks": 1,
-      "py": "wèi shén me hòu lái xǔ duō yīng guó zhòng zhí jiā yě qián lái dà liàng zhòng zhí xiàng jiāo",
-      "optionsPy": [
-        "yīn wèi mǎ liù jiǎ hěn hǎo wán",
-        "yīn wèi xiàng jiāo shù hěn piào liàng",
-        "kàn dào chén qí xián chéng gōng le",
-        "yīn wèi nán měi zhōu tài lěng le"
-      ],
-      "ms": "Mengapakah kemudiannya ramai pekebun British juga datang menanam getah secara besar-besaran?",
-      "en": "Why did many British planters later also come to plant rubber on a large scale?",
-      "optionsMs": [
-        "Melaka seronok",
-        "Pokok getah cantik",
-        "Mereka nampak Tan Chay Yan berjaya",
-        "Amerika Selatan terlalu sejuk"
-      ],
-      "optionsEn": [
-        "Malacca was fun",
-        "Rubber trees are pretty",
-        "They saw Tan Chay Yan succeed",
-        "South America was too cold"
       ]
     }
   ]

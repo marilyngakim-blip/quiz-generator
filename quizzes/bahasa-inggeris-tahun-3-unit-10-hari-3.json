@@ -46,22 +46,11 @@
       "image": "img/bahasa-inggeris-tahun-3-unit-10-the-world-around-us/S1_Q5.png"
     },
     {
-      "q": "Which is the biggest planet?",
-      "options": [
-        "Mars",
-        "Jupiter",
-        "Venus",
-        "Mercury"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-10-the-world-around-us/S1_Q5.png"
-    },
-    {
       "q": "Neptune is the farthest planet from the sun. What do you think it is like there?",
       "options": [
         "very hot",
-        "full of people",
         "very cold",
+        "full of people",
         "full of flowers"
       ],
       "marks": 1,
@@ -70,9 +59,9 @@
     {
       "q": "Papigo wasn’t strong or funny, but he was very fast. He ran after the horse and saved the Princess! What do we learn?",
       "options": [
-        "Believe in yourself.",
-        "Horses are always slow.",
         "Never try to help.",
+        "Horses are always slow.",
+        "Believe in yourself.",
         "Only strong people win."
       ],
       "marks": 1
@@ -80,10 +69,10 @@
     {
       "q": "Which planet is the farthest from the sun?",
       "options": [
-        "Earth",
+        "Neptune",
         "Jupiter",
         "Mercury",
-        "Neptune"
+        "Earth"
       ],
       "marks": 1
     },
@@ -91,19 +80,9 @@
       "q": "Mercury is the closest planet to the sun. What do you think it is like there?",
       "options": [
         "rainy",
-        "very hot",
+        "snowy",
         "very cold",
-        "snowy"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Jupiter is ___ than Earth.",
-      "options": [
-        "bigger",
-        "shorter",
-        "thinner",
-        "smaller"
+        "very hot"
       ],
       "marks": 1
     }

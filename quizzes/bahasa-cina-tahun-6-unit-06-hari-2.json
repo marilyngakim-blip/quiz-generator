@@ -98,42 +98,11 @@
       ]
     },
     {
-      "q": "在《暖心小铺》中，“当时的老奶奶身怀六甲”，“身怀六甲”是什么意思？",
-      "options": [
-        "怀有身孕",
-        "力大无穷",
-        "年纪老迈",
-        "身体虚弱"
-      ],
-      "marks": 1,
-      "py": "zài nuǎn xīn xiǎo pù zhōng dāng shí de lǎo nǎi nai shēn huái liù jiǎ shēn huái liù jiǎ shì shén me yì si",
-      "optionsPy": [
-        "huái yǒu shēn yùn",
-        "lì dà wú qióng",
-        "nián jì lǎo mài",
-        "shēn tǐ xū ruò"
-      ],
-      "ms": "Dalam 《暖心小铺》, “nenek tua pada masa itu 身怀六甲”. Apakah maksud “身怀六甲”?",
-      "en": "In the text, “the old lady was 身怀六甲 at that time”. What does “身怀六甲” mean?",
-      "optionsMs": [
-        "Sedang mengandung",
-        "Sangat kuat",
-        "Sudah tua",
-        "Badan lemah"
-      ],
-      "optionsEn": [
-        "Pregnant",
-        "Extremely strong",
-        "Very old",
-        "Physically weak"
-      ]
-    },
-    {
       "q": "“闲话家____”，空格应该填哪个字？",
       "options": [
-        "长",
-        "尝",
         "常",
+        "尝",
+        "长",
         "裳"
       ],
       "marks": 1,
@@ -163,8 +132,8 @@
       "q": "“zhù zú”是哪个词语？",
       "options": [
         "情谊",
-        "驻足",
         "杂货",
+        "驻足",
         "水患"
       ],
       "marks": 1,
@@ -222,37 +191,6 @@
       ]
     },
     {
-      "q": "“zhòu wén”是哪个词语？",
-      "options": [
-        "门帘",
-        "街坊",
-        "女婿",
-        "皱纹"
-      ],
-      "marks": 1,
-      "py": "shì nǎ ge cí yǔ",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Perkataan manakah yang disebut “zhòu wén”?",
-      "en": "Which word is read as “zhòu wén”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "“水患”在马来文里是什么意思？",
       "options": [
         "tirai pintu",
@@ -288,8 +226,8 @@
       "options": [
         "左顾右拌",
         "左雇右盼",
-        "左顾右盼",
-        "左顾右判"
+        "左顾右判",
+        "左顾右盼"
       ],
       "marks": 1,
       "py": "de zhèng què xiě fǎ shì nǎ yí gè",
@@ -318,8 +256,8 @@
       "q": "“凝望”的正确拼音是哪一个？",
       "options": [
         "nín wàng",
-        "yí wàng",
         "níng wàng",
+        "yí wàng",
         "níng wǎng"
       ],
       "marks": 1,
@@ -346,158 +284,96 @@
       ]
     },
     {
-      "q": "“女婿”的“婿”应该怎样读？",
-      "options": [
-        "读轻声",
-        "读第二声",
-        "读第一声",
-        "读第三声"
-      ],
-      "marks": 1,
-      "py": "nǚ xù de xù yīng gāi zěn yàng dú",
-      "optionsPy": [
-        "dú qīng shēng",
-        "dú dì èr shēng",
-        "dú dì yī shēng",
-        "dú dì sān shēng"
-      ],
-      "ms": "Bagaimanakah “婿” dibaca dalam “女婿”?",
-      "en": "How should “婿” be read in “女婿”?",
-      "optionsMs": [
-        "nada ringan",
-        "nada kedua",
-        "nada pertama",
-        "nada ketiga"
-      ],
-      "optionsEn": [
-        "in the neutral tone",
-        "in the second tone",
-        "in the first tone",
-        "in the third tone"
-      ]
-    },
-    {
       "q": "选词填空：在旅游景点，游客都____观看美丽的壁画。",
       "options": [
         "凝结",
         "遭殃",
-        "闲聊",
-        "驻足"
+        "驻足",
+        "闲聊"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng zài lǚ yóu jǐng diǎn yóu kè dōu guān kàn měi lì de bì huà",
       "optionsPy": [
         "níng jié",
         "zāo yāng",
-        "xián liáo",
-        "zhù zú"
+        "zhù zú",
+        "xián liáo"
       ],
       "ms": "Isi tempat kosong: Di tempat pelancongan, pelawat ____ untuk melihat mural yang cantik.",
       "en": "Fill in the blank: At the tourist spot, visitors ____ to look at the beautiful mural.",
       "optionsMs": [
         "membeku",
         "ditimpa bencana",
-        "berbual kosong",
-        "berhenti berjalan"
+        "berhenti berjalan",
+        "berbual kosong"
       ],
       "optionsEn": [
         "freeze",
         "suffer",
-        "chat",
-        "stop walking"
+        "stop walking",
+        "chat"
       ]
     },
     {
       "q": "选词填空：毕业那天，大家又高兴又不舍，心里____。",
       "options": [
-        "百感交集",
-        "左顾右盼",
         "从天而降",
+        "左顾右盼",
+        "百感交集",
         "不拘小节"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng bì yè nà tiān dà jiā yòu gāo xìng yòu bù shě xīn lǐ",
       "optionsPy": [
-        "bǎi gǎn jiāo jí",
-        "zuǒ gù yòu pàn",
         "cóng tiān ér jiàng",
+        "zuǒ gù yòu pàn",
+        "bǎi gǎn jiāo jí",
         "bù jū xiǎo jié"
       ],
       "ms": "Isi tempat kosong: Pada hari graduasi, semua gembira tetapi berat hati, ____ dalam hati.",
       "en": "Fill in the blank: On graduation day everyone was happy yet sad to leave; they had ____.",
       "optionsMs": [
-        "pelbagai perasaan bercampur",
-        "memandang kiri dan kanan",
         "turun dari langit",
+        "memandang kiri dan kanan",
+        "pelbagai perasaan bercampur",
         "tidak kisah hal kecil, mudah mesra"
       ],
       "optionsEn": [
-        "mixed feelings",
-        "look left and right",
         "drop from the sky",
+        "look left and right",
+        "mixed feelings",
         "easy-going"
       ]
     },
     {
       "q": "“仓皇失措”的反义词是什么？",
       "options": [
-        "高兴",
-        "冷漠",
         "镇定",
+        "冷漠",
+        "高兴",
         "骄傲"
       ],
       "marks": 1,
       "py": "cāng huáng shī cuò de fǎn yì cí shì shén me",
       "optionsPy": [
-        "gāo xìng",
-        "lěng mò",
         "zhèn dìng",
+        "lěng mò",
+        "gāo xìng",
         "jiāo ào"
       ],
       "ms": "Apakah lawan kata bagi “仓皇失措”?",
       "en": "What is the opposite of “仓皇失措”?",
       "optionsMs": [
-        "gembira",
-        "dingin, tidak peduli",
         "tenang",
+        "dingin, tidak peduli",
+        "gembira",
         "sombong"
       ],
       "optionsEn": [
-        "happy",
-        "cold and uncaring",
         "calm",
+        "cold and uncaring",
+        "happy",
         "proud"
-      ]
-    },
-    {
-      "q": "“味道带点儿辛辣”中的“点儿”应该怎样读？",
-      "options": [
-        "“儿”要读得最重最长",
-        "“点”和“儿”分开慢慢读",
-        "“儿”和“点”连着卷舌读",
-        "只读“儿”，不读“点”"
-      ],
-      "marks": 1,
-      "py": "wèi dào dài diǎn ér xīn là zhōng de diǎn ér yīng gāi zěn yàng dú",
-      "optionsPy": [
-        "ér yào dú de zuì zhòng zuì zhǎng",
-        "diǎn hé ér fēn kāi màn màn dú",
-        "ér hé diǎn lián zhe juǎn shé dú",
-        "zhǐ dú ér bù dú diǎn"
-      ],
-      "ms": "Bagaimanakah “点儿” dibaca dalam “味道带点儿辛辣”?",
-      "en": "How should “点儿” be read in “味道带点儿辛辣”?",
-      "optionsMs": [
-        "“儿” disebut paling kuat dan panjang",
-        "“点” dan “儿” disebut berasingan",
-        "“儿” disebut bersama “点” dengan lidah digulung",
-        "sebut “儿” sahaja, bukan “点”"
-      ],
-      "optionsEn": [
-        "Read “儿” the loudest and longest",
-        "Read “点” and “儿” separately",
-        "Join “儿” to “点” with a curled tongue",
-        "Read only “儿”, not “点”"
       ]
     },
     {
@@ -567,61 +443,30 @@
       "options": [
         "我见到了一位老人",
         "我觉得十分无聊",
-        "我在里面迷路了",
-        "我觉得什么都新奇"
+        "我觉得什么都新奇",
+        "我在里面迷路了"
       ],
       "marks": 1,
       "py": "wǒ dì yī cì zǒu jìn kē jì guǎn xiàng liú lǎo lao guàng dà guān yuán yí yàng zhè jù huà xiǎng shuō míng shén me",
       "optionsPy": [
         "wǒ jiàn dào le yí wèi lǎo rén",
         "wǒ jué de shí fēn wú liáo",
-        "wǒ zài lǐ miàn mí lù le",
-        "wǒ jué de shén me dōu xīn qí"
+        "wǒ jué de shén me dōu xīn qí",
+        "wǒ zài lǐ miàn mí lù le"
       ],
       "ms": "“Kali pertama masuk muzium sains, saya seperti 刘姥姥逛大观园.” Apakah maksudnya?",
       "en": "“On my first visit to the science centre I was like Granny Liu in the Grand View Garden.” What does it mean?",
       "optionsMs": [
         "saya bertemu orang tua",
         "saya sangat bosan",
-        "saya tersesat di dalam",
-        "semuanya baharu dan menarik bagi saya"
+        "semuanya baharu dan menarik bagi saya",
+        "saya tersesat di dalam"
       ],
       "optionsEn": [
         "I met an old person",
         "I was very bored",
-        "I got lost inside",
-        "Everything was new and amazing to me"
-      ]
-    },
-    {
-      "q": "隔壁店失火，阿明的店也被烧坏了。可以用哪个词语形容阿明？",
-      "options": [
-        "遭池鱼之殃",
-        "左顾右盼",
-        "不拘小节",
-        "闲话家常"
-      ],
-      "marks": 1,
-      "py": "gé bì diàn shī huǒ ā míng de diàn yě bèi shāo huài le kě yǐ yòng nǎ ge cí yǔ xíng róng ā míng",
-      "optionsPy": [
-        "zāo chí yú zhī yāng",
-        "zuǒ gù yòu pàn",
-        "bù jū xiǎo jié",
-        "xián huà jiā cháng"
-      ],
-      "ms": "Kedai sebelah terbakar dan kedai Ah Ming turut rosak. Perkataan manakah sesuai untuk Ah Ming?",
-      "en": "The shop next door caught fire and Ah Ming’s shop was damaged too. Which phrase describes his case?",
-      "optionsMs": [
-        "terkena bencana yang bukan salah sendiri",
-        "memandang kiri dan kanan",
-        "tidak kisah hal kecil, mudah mesra",
-        "berbual hal harian"
-      ],
-      "optionsEn": [
-        "suffer for no fault of one’s own",
-        "look left and right",
-        "easy-going",
-        "chat about everyday things"
+        "Everything was new and amazing to me",
+        "I got lost inside"
       ]
     }
   ]

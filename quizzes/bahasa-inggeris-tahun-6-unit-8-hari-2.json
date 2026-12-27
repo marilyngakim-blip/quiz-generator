@@ -34,21 +34,11 @@
       "marks": 1
     },
     {
-      "q": "I’ll be late for school ___ I don’t find my bag.",
-      "options": [
-        "so",
-        "if",
-        "but",
-        "or"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which sentence has the correct punctuation?",
       "options": [
         "If, it’s sunny we’ll go sailing.",
-        "If it’s sunny we’ll, go sailing.",
         "If it’s sunny, we’ll go sailing.",
+        "If it’s sunny we’ll, go sailing.",
         "We’ll go sailing, if, it’s sunny."
       ],
       "marks": 1
@@ -58,8 +48,8 @@
       "options": [
         "might to",
         "mights",
-        "is might",
-        "might"
+        "might",
+        "is might"
       ],
       "marks": 1
     },
@@ -68,18 +58,8 @@
       "options": [
         "The ship saw her yesterday.",
         "The ship has already seen her.",
-        "Perhaps the ship won’t see her.",
-        "The ship will certainly see her."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Take an umbrella. It ___ rain later.",
-      "options": [
-        "shouldn’t",
-        "could",
-        "mustn’t",
-        "can’t"
+        "The ship will certainly see her.",
+        "Perhaps the ship won’t see her."
       ],
       "marks": 1
     },
@@ -96,8 +76,8 @@
     {
       "q": "If you study hard, you ___ pass the test.",
       "options": [
-        "will",
         "are",
+        "will",
         "was",
         "did"
       ],
@@ -106,20 +86,10 @@
     {
       "q": "If it ___ tomorrow, we won’t go to the beach.",
       "options": [
-        "rains",
-        "raining",
         "will rain",
+        "raining",
+        "rains",
         "rained"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "If Ali ___ his homework, the teacher will be happy.",
-      "options": [
-        "finish",
-        "will finish",
-        "finished",
-        "finishes"
       ],
       "marks": 1
     },
@@ -148,36 +118,26 @@
       "options": [
         "If she come, I tell her.",
         "If she will come, I will tell her.",
-        "If she comes, I will tell her.",
-        "If she came, I will tells her."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Look at the dark clouds. It ___ rain soon, but I’m not sure.",
-      "options": [
-        "did",
-        "might",
-        "will certainly",
-        "was"
+        "If she came, I will tells her.",
+        "If she comes, I will tell her."
       ],
       "marks": 1
     },
     {
       "q": "Which word shows that something is CERTAIN?",
       "options": [
-        "could",
+        "will",
         "might",
         "may",
-        "will"
+        "could"
       ],
       "marks": 1
     },
     {
       "q": "‘She may come to the party.’ What does this mean?",
       "options": [
-        "She can’t come.",
         "Perhaps she will come.",
+        "She can’t come.",
         "She will certainly come.",
         "She came yesterday."
       ],
@@ -186,20 +146,10 @@
     {
       "q": "We ___ go to Penang next month. We haven’t decided yet.",
       "options": [
-        "might",
-        "will",
         "did",
+        "will",
+        "might",
         "must"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence has the correct punctuation?",
-      "options": [
-        "If you’re hungry you can, eat an apple.",
-        "If you’re hungry you can eat, an apple.",
-        "If you’re hungry, you can eat an apple.",
-        "If, you’re hungry you can eat an apple."
       ],
       "marks": 1
     }

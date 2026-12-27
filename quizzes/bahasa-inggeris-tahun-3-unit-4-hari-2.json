@@ -47,20 +47,10 @@
       "image": "img/bahasa-inggeris-tahun-3-unit-4-year-in-year-out/S1_Q10.png"
     },
     {
-      "q": "People ___ skiing in the winter.",
-      "options": [
-        "make",
-        "go",
-        "are",
-        "play"
-      ],
-      "marks": 1
-    },
-    {
       "q": "What do people wear in very cold weather?",
       "options": [
-        "coats and gloves",
         "slippers and sunglasses",
+        "coats and gloves",
         "T-shirts and shorts",
         "swimsuits and caps"
       ],
@@ -69,10 +59,10 @@
     {
       "q": "Look at the table. Jim needs sun and wind to go sailing. Which day is the best?",
       "options": [
-        "Thursday",
+        "Monday",
         "Wednesday",
         "Tuesday",
-        "Monday"
+        "Thursday"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-4-year-in-year-out/S1_Q20.png"
@@ -81,9 +71,9 @@
       "q": "It is ___ today. Take your umbrella!",
       "options": [
         "snowing",
-        "raining",
+        "sunny",
         "hot",
-        "sunny"
+        "raining"
       ],
       "marks": 1
     },
@@ -91,19 +81,9 @@
       "q": "The sun is out and it is hot. What’s the weather like?",
       "options": [
         "It’s raining.",
-        "It’s cloudy.",
         "It’s sunny.",
+        "It’s cloudy.",
         "It’s snowing."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which temperature is the coldest?",
-      "options": [
-        "10 °C",
-        "-5 °C",
-        "20 °C",
-        "33 °C"
       ],
       "marks": 1
     }

@@ -129,37 +129,6 @@
       ]
     },
     {
-      "q": "“泥融飞____子”，空格应该填哪个字？",
-      "options": [
-        "燕",
-        "蚊",
-        "狮",
-        "兔"
-      ],
-      "marks": 1,
-      "py": "ní róng fēi zi kòng gé yīng gāi tián nǎ ge zì",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Huruf manakah melengkapkan “泥融飞____子”?",
-      "en": "Which character completes “泥融飞____子”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "“禁止”的“禁”应该读作什么？",
       "options": [
         "jìn",
@@ -193,126 +162,94 @@
     {
       "q": "📜 古诗《绝句》的作者是谁？",
       "options": [
-        "王维",
+        "杜甫",
         "李白",
         "白居易",
-        "杜甫"
+        "王维"
       ],
       "marks": 1,
       "py": "gǔ shī jué jù de zuò zhě shì shuí",
       "optionsPy": [
-        "wáng wéi",
+        "dù fǔ",
         "lǐ bái",
         "bái jū yì",
-        "dù fǔ"
+        "wáng wéi"
       ],
       "ms": "📜 Siapakah penulis puisi 《绝句》?",
       "en": "📜 Who wrote the poem 《绝句》?",
       "optionsMs": [
-        "Wang Wei",
+        "Du Fu",
         "Li Bai",
         "Bai Juyi",
-        "Du Fu"
+        "Wang Wei"
       ],
       "optionsEn": [
-        "Wang Wei",
+        "Du Fu",
         "Li Bai",
         "Bai Juyi",
-        "Du Fu"
+        "Wang Wei"
       ]
     },
     {
       "q": "🌸 杜甫的《绝句》中，“迟日”指的是哪个季节？",
       "options": [
         "冬天",
-        "春天",
+        "夏天",
         "秋天",
-        "夏天"
+        "春天"
       ],
       "marks": 1,
       "py": "dù fǔ de jué jù zhōng chí rì zhǐ de shì nǎ ge jì jié",
       "optionsPy": [
         "dōng tiān",
-        "chūn tiān",
+        "xià tiān",
         "qiū tiān",
-        "xià tiān"
+        "chūn tiān"
       ],
       "ms": "🌸 Dalam puisi 《绝句》 karya Du Fu, \"迟日\" merujuk kepada musim apa?",
       "en": "🌸 In Du Fu's poem 《绝句》, which season does \"迟日\" refer to?",
       "optionsMs": [
         "Musim sejuk",
-        "Musim bunga",
+        "Musim panas",
         "Musim luruh",
-        "Musim panas"
+        "Musim bunga"
       ],
       "optionsEn": [
         "Winter",
-        "Spring",
+        "Summer",
         "Autumn",
-        "Summer"
+        "Spring"
       ]
     },
     {
       "q": "🦆 “沙暖睡鸳鸯”写的是谁在睡觉？",
       "options": [
         "诗人",
-        "燕子",
         "鸳鸯",
+        "燕子",
         "小猫"
       ],
       "marks": 1,
       "py": "shā nuǎn shuì yuān yāng xiě de shì shuí zài shuì jiào",
       "optionsPy": [
         "shī rén",
-        "yàn zi",
         "yuān yāng",
+        "yàn zi",
         "xiǎo māo"
       ],
       "ms": "🦆 “沙暖睡鸳鸯” menulis tentang siapa yang tidur?",
       "en": "🦆 Who is sleeping in “沙暖睡鸳鸯”?",
       "optionsMs": [
         "penyair",
-        "burung layang-layang",
         "itik mandarin",
+        "burung layang-layang",
         "anak kucing"
       ],
       "optionsEn": [
         "the poet",
-        "swallows",
         "mandarin ducks",
+        "swallows",
         "a kitten"
-      ]
-    },
-    {
-      "q": "🐿️ 看图，松鼠在巢里垫羽毛和枯叶，是为了什么？",
-      "options": [
-        "让巢变得更重",
-        "当作食物来吃",
-        "让巢更加漂亮",
-        "让巢柔软又温暖"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tahun-3-unit-03/Q20.png",
-      "py": "kàn tú sōng shǔ zài cháo lǐ diàn yǔ máo hé kū yè shì wèi le shén me",
-      "optionsPy": [
-        "ràng cháo biàn de gèng zhòng",
-        "dàng zuò shí wù lái chī",
-        "ràng cháo gèng jiā piào liàng",
-        "ràng cháo róu ruǎn yòu wēn nuǎn"
-      ],
-      "ms": "🐿️ Lihat gambar. Mengapakah tupai melapik sarangnya dengan bulu pelepah dan daun kering?",
-      "en": "🐿️ Look at the picture. Why does the squirrel line its nest with feathers and dry leaves?",
-      "optionsMs": [
-        "Supaya sarang lebih berat",
-        "Untuk dijadikan makanan",
-        "Supaya sarang lebih cantik",
-        "Supaya sarang lembut dan hangat"
-      ],
-      "optionsEn": [
-        "To make the nest heavier",
-        "To eat as food",
-        "To make the nest prettier",
-        "To make the nest soft and warm"
       ]
     }
   ]

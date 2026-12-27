@@ -130,65 +130,34 @@
       ]
     },
     {
-      "q": "🏙️ “一座座高楼大厦”表示有多少座？",
-      "options": [
-        "只有一座",
-        "一座也没有",
-        "刚好两座",
-        "很多座"
-      ],
-      "marks": 1,
-      "py": "yí zuò zuò gāo lóu dà shà biǎo shì yǒu duō shǎo zuò",
-      "optionsPy": [
-        "zhǐ yǒu yí zuò",
-        "yí zuò yě méi yǒu",
-        "gāng hǎo liǎng zuò",
-        "hěn duō zuò"
-      ],
-      "ms": "\"一座座 bangunan tinggi\" menunjukkan berapa banyak bangunan?",
-      "en": "\"一座座 tall buildings\" means how many buildings?",
-      "optionsMs": [
-        "Hanya sebuah",
-        "Tiada langsung",
-        "Tepat dua buah",
-        "Banyak bangunan"
-      ],
-      "optionsEn": [
-        "Only one",
-        "None at all",
-        "Exactly two",
-        "Many buildings"
-      ]
-    },
-    {
       "q": "🔁 “绕了一圈又一圈”表示绕了多少次？",
       "options": [
         "一次也没有",
-        "很多次",
+        "两次",
         "只有一次",
-        "两次"
+        "很多次"
       ],
       "marks": 1,
       "py": "rào le yì quān yòu yì quān biǎo shì rào le duō shǎo cì",
       "optionsPy": [
         "yí cì yě méi yǒu",
-        "hěn duō cì",
+        "liǎng cì",
         "zhǐ yǒu yí cì",
-        "liǎng cì"
+        "hěn duō cì"
       ],
       "ms": "🔁 “绕了一圈又一圈” bermaksud berapa kali?",
       "en": "🔁 How many times is “绕了一圈又一圈”?",
       "optionsMs": [
         "tidak pernah",
-        "banyak kali",
+        "dua kali",
         "sekali sahaja",
-        "dua kali"
+        "banyak kali"
       ],
       "optionsEn": [
         "not at all",
-        "many times",
+        "twice",
         "only once",
-        "twice"
+        "many times"
       ]
     },
     {
@@ -226,8 +195,8 @@
     {
       "q": "📓 看图，写日记时，第一行（问号的地方）要写什么？",
       "options": [
-        "日期、星期、天气",
         "自己的名字和班级",
+        "日期、星期、天气",
         "题目和作者名字",
         "今天做了什么事"
       ],
@@ -235,22 +204,22 @@
       "image": "img/bahasa-cina-tahun-3-unit-08/Q9.png",
       "py": "kàn tú xiě rì jì shí dì yī háng wèn hào de dì fāng yào xiě shén me",
       "optionsPy": [
-        "rì qī xīng qī tiān qì",
         "zì jǐ de míng zì hé bān jí",
+        "rì qī xīng qī tiān qì",
         "tí mù hé zuò zhě míng zì",
         "jīn tiān zuò le shén me shì"
       ],
       "ms": "Lihat gambar. Semasa menulis diari, apakah yang perlu ditulis pada baris pertama (tempat tanda soal)?",
       "en": "Look at the picture. When writing a diary, what goes on the first line (where the question marks are)?",
       "optionsMs": [
-        "Tarikh, hari dan cuaca",
         "Nama sendiri dan kelas",
+        "Tarikh, hari dan cuaca",
         "Tajuk dan nama penulis",
         "Apa yang dibuat hari ini"
       ],
       "optionsEn": [
-        "Date, day and weather",
         "Your name and class",
+        "Date, day and weather",
         "Title and author's name",
         "What you did today"
       ]
@@ -258,63 +227,32 @@
     {
       "q": "✍️ 哪一件事最适合写进日记？",
       "options": [
-        "课本一共有一百页",
-        "太阳从东边升起",
         "今天我第一次学会游泳",
+        "太阳从东边升起",
+        "课本一共有一百页",
         "一加一等于二"
       ],
       "marks": 1,
       "py": "nǎ yí jiàn shì zuì shì hé xiě jìn rì jì",
       "optionsPy": [
-        "kè běn yí gòng yǒu yì bǎi yè",
-        "tài yáng cóng dōng biān shēng qǐ",
         "jīn tiān wǒ dì yī cì xué huì yóu yǒng",
+        "tài yáng cóng dōng biān shēng qǐ",
+        "kè běn yí gòng yǒu yì bǎi yè",
         "yì jiā yì děng yú èr"
       ],
       "ms": "✍️ Perkara manakah paling sesuai ditulis dalam diari?",
       "en": "✍️ Which is best to write in a diary?",
       "optionsMs": [
-        "buku teks ada seratus halaman",
-        "matahari terbit dari timur",
         "hari ini pertama kali saya pandai berenang",
+        "matahari terbit dari timur",
+        "buku teks ada seratus halaman",
         "satu tambah satu sama dengan dua"
       ],
       "optionsEn": [
-        "The textbook has a hundred pages",
-        "The sun rises in the east",
         "Today I learnt to swim for the first time",
+        "The sun rises in the east",
+        "The textbook has a hundred pages",
         "One plus one is two"
-      ]
-    },
-    {
-      "q": "📱 科技改变了世界，小朋友应该怎样使用平板电脑？",
-      "options": [
-        "用来学习不沉迷",
-        "吃饭时也要玩",
-        "不睡觉一直看",
-        "整天都玩游戏"
-      ],
-      "marks": 1,
-      "py": "kē jì gǎi biàn le shì jiè xiǎo péng yǒu yīng gāi zěn yàng shǐ yòng píng bǎn diàn nǎo",
-      "optionsPy": [
-        "yòng lái xué xí bù chén mí",
-        "chī fàn shí yě yào wán",
-        "bú shuì jiào yì zhí kàn",
-        "zhěng tiān dōu wán yóu xì"
-      ],
-      "ms": "Teknologi telah mengubah dunia. Bagaimanakah kanak-kanak patut menggunakan tablet?",
-      "en": "Technology has changed the world. How should children use tablets?",
-      "optionsMs": [
-        "Untuk belajar, tidak ketagih",
-        "Main walaupun sedang makan",
-        "Tak tidur, asyik menonton",
-        "Main permainan sepanjang hari"
-      ],
-      "optionsEn": [
-        "Use it to learn, don't get addicted",
-        "Play even while eating",
-        "Keep watching instead of sleeping",
-        "Play games all day"
       ]
     }
   ]

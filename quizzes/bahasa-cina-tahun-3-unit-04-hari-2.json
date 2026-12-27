@@ -129,64 +129,33 @@
       ]
     },
     {
-      "q": "👁️ “眨”的部首是“目”，所以“眨”和什么有关？",
-      "options": [
-        "眼睛的动作",
-        "脚的动作",
-        "嘴巴的动作",
-        "手的动作"
-      ],
-      "marks": 1,
-      "py": "zhǎ de bù shǒu shì mù suǒ yǐ zhǎ hé shén me yǒu guān",
-      "optionsPy": [
-        "yǎn jīng de dòng zuò",
-        "jiǎo de dòng zuò",
-        "zuǐ bā de dòng zuò",
-        "shǒu de dòng zuò"
-      ],
-      "ms": "👁️ Radikal bagi \"眨\" ialah \"目\" (mata). Jadi \"眨\" berkaitan dengan apa?",
-      "en": "👁️ The radical of \"眨\" is \"目\" (eye). So what is \"眨\" related to?",
-      "optionsMs": [
-        "Perbuatan mata",
-        "Perbuatan kaki",
-        "Perbuatan mulut",
-        "Perbuatan tangan"
-      ],
-      "optionsEn": [
-        "An action of the eyes",
-        "An action of the feet",
-        "An action of the mouth",
-        "An action of the hands"
-      ]
-    },
-    {
       "q": "☔ 不管是下雨____出太阳，阿里都准时上学。",
       "options": [
-        "所以",
-        "还有",
         "还是",
+        "还有",
+        "所以",
         "而且"
       ],
       "marks": 1,
       "py": "bù guǎn shì xià yǔ chū tài yáng ā lǐ dōu zhǔn shí shàng xué",
       "optionsPy": [
-        "suǒ yǐ",
-        "hái yǒu",
         "hái shì",
+        "hái yǒu",
+        "suǒ yǐ",
         "ér qiě"
       ],
       "ms": "☔ Tidak kira hujan ____ panas, Ali tetap pergi ke sekolah tepat pada masanya.",
       "en": "☔ Whether it rains ____ the sun shines, Ali always goes to school on time.",
       "optionsMs": [
-        "Oleh itu",
-        "Juga ada",
         "Atau",
+        "Juga ada",
+        "Oleh itu",
         "Lagipun"
       ],
       "optionsEn": [
-        "So",
-        "Also have",
         "Or",
+        "Also have",
+        "So",
         "Moreover"
       ]
     },
@@ -224,40 +193,40 @@
     {
       "q": "🍎 看图，除了苹果，篮子里____香蕉。",
       "options": [
-        "还有",
-        "因为",
         "还是",
+        "因为",
+        "还有",
         "但是"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-3-unit-04/Q11.png",
       "py": "kàn tú chú le píng guǒ lán zi lǐ xiāng jiāo",
       "optionsPy": [
-        "hái yǒu",
-        "yīn wèi",
         "hái shì",
+        "yīn wèi",
+        "hái yǒu",
         "dàn shì"
       ],
       "ms": "🍎 Lihat gambar. Selain epal, di dalam bakul ____ pisang.",
       "en": "🍎 Look at the picture. Besides apples, the basket ____ bananas.",
       "optionsMs": [
-        "Juga ada",
-        "Kerana",
         "Atau",
+        "Kerana",
+        "Juga ada",
         "Tetapi"
       ],
       "optionsEn": [
-        "Also has",
-        "Because",
         "Or",
+        "Because",
+        "Also has",
         "But"
       ]
     },
     {
       "q": "🐴 看图，爸爸用一张废纸折了一____驴子。",
       "options": [
-        "张",
         "匹",
+        "张",
         "条",
         "把"
       ],
@@ -265,55 +234,24 @@
       "image": "img/bahasa-cina-tahun-3-unit-04/Q9.png",
       "py": "kàn tú bà ba yòng yì zhāng fèi zhǐ zhé le yī lǘ zi",
       "optionsPy": [
-        "zhāng",
         "pǐ",
+        "zhāng",
         "tiáo",
         "bǎ"
       ],
       "ms": "🐴 Lihat gambar. Ayah melipat sehelai kertas terpakai menjadi ____ keldai.",
       "en": "🐴 Look at the picture. Dad folded a piece of waste paper into a donkey. Which measure word fits?",
       "optionsMs": [
-        "张 (untuk benda nipis rata)",
         "匹 (penjodoh bilangan untuk kuda/keldai)",
+        "张 (untuk benda nipis rata)",
         "条 (untuk benda panjang)",
         "把 (untuk benda berpemegang)"
       ],
       "optionsEn": [
-        "张 (for flat things)",
         "匹 (measure word for horses/donkeys)",
+        "张 (for flat things)",
         "条 (for long things)",
         "把 (for things with handles)"
-      ]
-    },
-    {
-      "q": "🪡 奶奶用针线____衣服。",
-      "options": [
-        "缝",
-        "修",
-        "戴",
-        "投"
-      ],
-      "marks": 1,
-      "py": "nǎi nai yòng zhēn xiàn yī fú",
-      "optionsPy": [
-        "féng",
-        "xiū",
-        "dài",
-        "tóu"
-      ],
-      "ms": "🪡 Nenek ____ baju dengan jarum dan benang.",
-      "en": "🪡 Grandma ____ clothes with a needle and thread.",
-      "optionsMs": [
-        "Menjahit",
-        "Membaiki (alat)",
-        "Memakai",
-        "Melontar"
-      ],
-      "optionsEn": [
-        "Sews",
-        "Repairs (devices)",
-        "Wears",
-        "Throws"
       ]
     }
   ]

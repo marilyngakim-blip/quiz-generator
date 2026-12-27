@@ -34,21 +34,11 @@
       "marks": 1
     },
     {
-      "q": "This old watch is my favourite ___. It belonged to my grandfather.",
-      "options": [
-        "servant",
-        "office",
-        "possession",
-        "kilometre"
-      ],
-      "marks": 1
-    },
-    {
       "q": "They ___ a hole in the garden yesterday.",
       "options": [
-        "dug",
-        "dig",
         "digged",
+        "dig",
+        "dug",
         "digging"
       ],
       "marks": 1
@@ -66,29 +56,19 @@
     {
       "q": "We can use a ___ to do maths quickly.",
       "options": [
-        "vacuum",
-        "candle",
         "calculator",
+        "candle",
+        "vacuum",
         "carpet"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Before there was electricity, people used ___ at night.",
-      "options": [
-        "calculators",
-        "oil lamps",
-        "vacuums",
-        "torches with batteries"
       ],
       "marks": 1
     },
     {
       "q": "There was a big fire and the old wooden house ___.",
       "options": [
-        "burned down",
-        "dug up",
         "tidied up",
+        "dug up",
+        "burned down",
         "switched on"
       ],
       "marks": 1
@@ -106,20 +86,10 @@
     {
       "q": "Mr Brock lived 300 years ago. Which sentence is from the WRONG time?",
       "options": [
-        "He lit a candle and read his book.",
+        "He switched on the lamp to read.",
         "He rode his horse to the village.",
         "He wrote a letter with pen and ink.",
-        "He switched on the lamp to read."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "In 1666 a great fire moved very quickly through London. What was the main reason?",
-      "options": [
-        "The houses were made of stone.",
-        "The houses were made of wood.",
-        "There was a lot of snow.",
-        "The river was full of ships."
+        "He lit a candle and read his book."
       ],
       "marks": 1
     },
@@ -127,8 +97,8 @@
       "q": "During the fire, soldiers pulled down some houses in front of it. Why?",
       "options": [
         "to punish the owners",
-        "to look for hidden cheese",
         "to stop the fire spreading",
+        "to look for hidden cheese",
         "to build a new palace"
       ],
       "marks": 1
@@ -137,9 +107,9 @@
       "q": "Samuel buried a block of cheese in his garden during the fire. What does this tell us?",
       "options": [
         "The cheese was old and bad.",
-        "The cheese was valuable to him.",
+        "He didn’t like cheese at all.",
         "He wanted to feed the birds.",
-        "He didn’t like cheese at all."
+        "The cheese was valuable to him."
       ],
       "marks": 1
     },
@@ -147,19 +117,9 @@
       "q": "Long ago, people cooked food over a ___ because there were no electric cookers.",
       "options": [
         "phone",
-        "calculator",
         "wood fire",
+        "calculator",
         "fridge"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘It’s freezing outside!’ What does ‘freezing’ mean?",
-      "options": [
-        "very windy",
-        "very hot",
-        "very wet",
-        "very cold"
       ],
       "marks": 1
     },
@@ -168,8 +128,8 @@
       "options": [
         "with a washing machine",
         "with a vacuum cleaner",
-        "with a dishwasher",
-        "by hand"
+        "by hand",
+        "with a dishwasher"
       ],
       "marks": 1
     },
@@ -177,8 +137,8 @@
       "q": "Before there were cars, people travelled long distances by ___.",
       "options": [
         "aeroplane",
-        "motorbike",
         "horse and carriage",
+        "motorbike",
         "electric train"
       ],
       "marks": 1
@@ -187,19 +147,9 @@
       "q": "What is the past tense of ‘bury’?",
       "options": [
         "buryed",
-        "buried",
         "burried",
+        "buried",
         "bury"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "In which year was the Great Fire of London?",
-      "options": [
-        "1666",
-        "1966",
-        "1606",
-        "1766"
       ],
       "marks": 1
     }

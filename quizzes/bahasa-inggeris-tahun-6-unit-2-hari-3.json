@@ -34,20 +34,10 @@
       "marks": 1
     },
     {
-      "q": "Someone who shows visitors around a museum is a ___.",
-      "options": [
-        "guide",
-        "soldier",
-        "servant",
-        "painter"
-      ],
-      "marks": 1
-    },
-    {
       "q": "You couldn’t hear the speaker clearly. What should you say?",
       "options": [
-        "I’m going to talk about food.",
         "Could you repeat that, please?",
+        "I’m going to talk about food.",
         "Welcome to our museum.",
         "What a wonderful day!"
       ],
@@ -57,8 +47,8 @@
       "q": "You don’t understand the word ‘servant’. What should you ask?",
       "options": [
         "Who called the servant?",
-        "How old is the servant?",
         "What do you mean by ‘servant’?",
+        "How old is the servant?",
         "Where does the servant live?"
       ],
       "marks": 1
@@ -74,21 +64,11 @@
       "marks": 1
     },
     {
-      "q": "Gemma writes ‘I HATE snakes!’ in her diary. Why does she write HATE in capital letters?",
-      "options": [
-        "to begin a new paragraph",
-        "to ask a question",
-        "to name a kind of snake",
-        "to show a strong feeling"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which things did people NOT have 300 years ago? I. mobile phones II. candles III. cars IV. vacuum cleaners",
       "options": [
-        "I, III and IV",
-        "I, II and IV",
         "I, II and III",
+        "I, II and IV",
+        "I, III and IV",
         "II, III and IV"
       ],
       "marks": 1
@@ -96,38 +76,28 @@
     {
       "q": "‘In 2120 there won’t be any shops. People will buy everything online.’ What kind of sentence is this?",
       "options": [
-        "a prediction",
+        "a rule",
         "an order",
         "a memory",
-        "a rule"
+        "a prediction"
       ],
       "marks": 1
     },
     {
       "q": "What is the best reason for learning about the past?",
       "options": [
-        "It helps us to forget our history.",
         "It helps us to understand how life has changed.",
+        "It helps us to forget our history.",
         "It shows us that everything was easier before.",
         "It proves that old things are always better."
       ],
       "marks": 1
     },
     {
-      "q": "A person who teaches is a ___.",
-      "options": [
-        "teaching",
-        "teachor",
-        "teachman",
-        "teacher"
-      ],
-      "marks": 1
-    },
-    {
       "q": "A person who visits a place is a ___.",
       "options": [
-        "visiter",
         "visitor",
+        "visiter",
         "visitman",
         "visiting"
       ],
@@ -136,8 +106,8 @@
     {
       "q": "A person who invents new things is an ___.",
       "options": [
-        "inventor",
         "inventman",
+        "inventor",
         "inventer",
         "invention"
       ],
@@ -154,21 +124,11 @@
       "marks": 1
     },
     {
-      "q": "Which is the best way to begin a diary entry?",
-      "options": [
-        "To whom it may concern,",
-        "Ingredients:",
-        "Dear Diary, today was amazing!",
-        "Chapter One"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Why do people write a diary?",
       "options": [
         "to give news to the whole country",
-        "to sell things",
         "to write about their own day and feelings",
+        "to sell things",
         "to write the rules of a game"
       ],
       "marks": 1
@@ -176,8 +136,8 @@
     {
       "q": "You didn’t hear the teacher’s question. What is the polite thing to say?",
       "options": [
-        "Say it again!",
         "Sorry, could you say that again, please?",
+        "Say it again!",
         "I don’t care.",
         "What?!"
       ],
@@ -186,20 +146,10 @@
     {
       "q": "You don’t know what ‘cottage’ means. What do you ask?",
       "options": [
-        "What does ‘cottage’ mean?",
+        "Why cottage?",
         "Cottage is what?",
         "Where is cottage?",
-        "Why cottage?"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which diary sentence shows a strong feeling?",
-      "options": [
-        "I had rice for lunch.",
-        "I went to school.",
-        "It was a day.",
-        "It was the BEST day EVER!"
+        "What does ‘cottage’ mean?"
       ],
       "marks": 1
     }

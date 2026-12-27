@@ -37,44 +37,12 @@
       ]
     },
     {
-      "q": "佑旭在什么时候还在玩游戏？",
-      "options": [
-        "清晨的时候",
-        "午饭的时候",
-        "放学的路上",
-        "夜深的时候"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "yòu xù zài shén me shí hòu hái zài wán yóu xì",
-      "ms": "Bilakah You Xu masih bermain?",
-      "en": "At what time was You Xu still playing games?",
-      "optionsPy": [
-        "qīng chén de shí hòu",
-        "wǔ fàn de shí hòu",
-        "fàng xué de lù shàng",
-        "yè shēn de shí hòu"
-      ],
-      "optionsMs": [
-        "pada awal pagi",
-        "semasa makan tengah hari",
-        "dalam perjalanan pulang dari sekolah",
-        "pada larut malam"
-      ],
-      "optionsEn": [
-        "in the early morning",
-        "at lunchtime",
-        "on the way home from school",
-        "late at night"
-      ]
-    },
-    {
       "q": "谁问佑旭是否已经完成功课？",
       "options": [
         "父亲",
-        "母亲",
+        "哥哥",
         "老师",
-        "哥哥"
+        "母亲"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
@@ -83,53 +51,21 @@
       "en": "Who asked You Xu whether he had finished his homework?",
       "optionsPy": [
         "fù qīn",
-        "mǔ qīn",
+        "gē gē",
         "lǎo shī",
-        "gē gē"
+        "mǔ qīn"
       ],
       "optionsMs": [
         "bapa",
-        "ibu",
+        "abang",
         "guru",
-        "abang"
+        "ibu"
       ],
       "optionsEn": [
         "father",
-        "mother",
+        "elder brother",
         "teacher",
-        "elder brother"
-      ]
-    },
-    {
-      "q": "母亲提醒佑旭做什么？",
-      "options": [
-        "早一点休息",
-        "多吃一点饭",
-        "去做运动",
-        "早一点起床"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "mǔ qīn tí xǐng yòu xù zuò shén me",
-      "ms": "Apakah yang diingatkan oleh ibu kepada You Xu?",
-      "en": "What did Mother remind You Xu to do?",
-      "optionsPy": [
-        "zǎo yì diǎn xiū xī",
-        "duō chī yì diǎn fàn",
-        "qù zuò yùn dòng",
-        "zǎo yì diǎn qǐ chuáng"
-      ],
-      "optionsMs": [
-        "berehat lebih awal",
-        "makan lebih banyak",
-        "pergi bersenam",
-        "bangun lebih awal"
-      ],
-      "optionsEn": [
-        "rest earlier",
-        "eat more",
-        "go and exercise",
-        "get up earlier"
+        "mother"
       ]
     },
     {
@@ -165,42 +101,10 @@
       ]
     },
     {
-      "q": "沉迷手机游戏打乱了佑旭的什么？",
-      "options": [
-        "朋友的计划",
-        "家里的摆设",
-        "正常的生活作息",
-        "学校的课程表"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "chén mí shǒu jī yóu xì dǎ luàn le yòu xù de shén me",
-      "ms": "Ketagihan permainan telefon telah mengganggu apa dalam hidup You Xu?",
-      "en": "What of You Xu's did the mobile game obsession upset?",
-      "optionsPy": [
-        "péng yǒu de jì huà",
-        "jiā lǐ de bǎi shè",
-        "zhèng cháng de shēng huó zuò xī",
-        "xué xiào de kè chéng biǎo"
-      ],
-      "optionsMs": [
-        "rancangan rakan",
-        "susunan barang di rumah",
-        "rutin harian yang normal",
-        "jadual waktu sekolah"
-      ],
-      "optionsEn": [
-        "his friends' plans",
-        "the way things are arranged at home",
-        "his normal daily routine",
-        "the school timetable"
-      ]
-    },
-    {
       "q": "如果佑旭继续沉迷手机游戏，他的学业成绩会怎样？",
       "options": [
-        "名列前茅",
         "下滑",
+        "名列前茅",
         "保持不变",
         "进步"
       ],
@@ -210,61 +114,29 @@
       "ms": "Jika You Xu terus ketagih permainan telefon, bagaimanakah prestasi pelajarannya?",
       "en": "If You Xu stays hooked on mobile games, what will happen to his school results?",
       "optionsPy": [
-        "míng liè qián máo",
         "xià huá",
+        "míng liè qián máo",
         "bǎo chí bú biàn",
         "jìn bù"
       ],
       "optionsMs": [
-        "antara yang terbaik",
         "merosot",
+        "antara yang terbaik",
         "kekal sama",
         "meningkat"
       ],
       "optionsEn": [
-        "among the top",
         "drop",
+        "among the top",
         "stay the same",
         "improve"
       ]
     },
     {
-      "q": "佑旭以什么态度回应妈妈？",
-      "options": [
-        "礼貌的态度",
-        "敷衍的态度",
-        "热情的态度",
-        "诚恳的态度"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "yòu xù yǐ shén me tài dù huí yìng mā mā",
-      "ms": "Bagaimanakah sikap You Xu ketika menjawab ibu?",
-      "en": "What was You Xu's attitude when replying to his mother?",
-      "optionsPy": [
-        "lǐ mào de tài dù",
-        "fū yǎn de tài dù",
-        "rè qíng de tài dù",
-        "chéng kěn de tài dù"
-      ],
-      "optionsMs": [
-        "sikap sopan",
-        "sikap sambil lewa",
-        "sikap mesra",
-        "sikap ikhlas"
-      ],
-      "optionsEn": [
-        "polite",
-        "half-hearted",
-        "warm",
-        "sincere"
-      ]
-    },
-    {
       "q": "佑旭的态度会造成他与谁之间的隔阂？",
       "options": [
-        "父母",
         "老师",
+        "父母",
         "同学",
         "邻居"
       ],
@@ -274,54 +146,22 @@
       "ms": "Sikap You Xu akan mewujudkan jurang antara dia dengan siapa?",
       "en": "You Xu's attitude will create distance between him and whom?",
       "optionsPy": [
-        "fù mǔ",
         "lǎo shī",
+        "fù mǔ",
         "tóng xué",
         "lín jū"
       ],
       "optionsMs": [
-        "ibu bapa",
         "guru",
+        "ibu bapa",
         "rakan sekelas",
         "jiran"
       ],
       "optionsEn": [
-        "parents",
         "teachers",
+        "parents",
         "classmates",
         "neighbours"
-      ]
-    },
-    {
-      "q": "作者认为沉迷手机游戏带来的负面影响怎样？",
-      "options": [
-        "没有影响",
-        "只是一点点",
-        "很大",
-        "很小"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "zuò zhě rèn wéi chén mí shǒu jī yóu xì dài lái de fù miàn yǐng xiǎng zěn yàng",
-      "ms": "Pada pendapat penulis, bagaimanakah kesan negatif ketagihan permainan telefon?",
-      "en": "How does the writer see the negative effects of being hooked on mobile games?",
-      "optionsPy": [
-        "méi yǒu yǐng xiǎng",
-        "zhǐ shì yì diǎn diǎn",
-        "hěn dà",
-        "hěn xiǎo"
-      ],
-      "optionsMs": [
-        "tiada kesan",
-        "sedikit sahaja",
-        "sangat besar",
-        "sangat kecil"
-      ],
-      "optionsEn": [
-        "no effect",
-        "only a little",
-        "very great",
-        "very small"
       ]
     },
     {
@@ -329,8 +169,8 @@
       "options": [
         "说明有关问题的危害",
         "说明佑旭的爱好",
-        "说明问题所带来的影响",
-        "说明佑旭的问题"
+        "说明佑旭的问题",
+        "说明问题所带来的影响"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
@@ -340,60 +180,28 @@
       "optionsPy": [
         "shuō míng yǒu guān wèn tí de wēi hài",
         "shuō míng yòu xù de ài hào",
-        "shuō míng wèn tí suǒ dài lái de yǐng xiǎng",
-        "shuō míng yòu xù de wèn tí"
+        "shuō míng yòu xù de wèn tí",
+        "shuō míng wèn tí suǒ dài lái de yǐng xiǎng"
       ],
       "optionsMs": [
         "menerangkan bahaya masalah itu",
         "menerangkan hobi You Xu",
-        "menerangkan kesan masalah itu",
-        "menerangkan masalah You Xu"
+        "menerangkan masalah You Xu",
+        "menerangkan kesan masalah itu"
       ],
       "optionsEn": [
         "explain the dangers of the problem",
         "explain You Xu's hobbies",
-        "explain the effects of the problem",
-        "explain You Xu's problem"
-      ]
-    },
-    {
-      "q": "“废寝忘食”的意思是",
-      "options": [
-        "因为生病而吃不下饭",
-        "睡得很早，吃得很饱",
-        "每天按时睡觉和吃饭",
-        "专心得忘了睡觉和吃饭"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "fèi qǐn wàng shí de yì si shì",
-      "ms": "Apakah maksud “废寝忘食”?",
-      "en": "What does “废寝忘食” mean?",
-      "optionsPy": [
-        "yīn wèi shēng bìng ér chī bú xià fàn",
-        "shuì de hěn zǎo chī de hěn bǎo",
-        "měi tiān àn shí shuì jiào hé chī fàn",
-        "zhuān xīn de wàng le shuì jiào hé chī fàn"
-      ],
-      "optionsMs": [
-        "tidak lalu makan kerana sakit",
-        "tidur awal dan makan kenyang",
-        "tidur dan makan tepat pada waktunya setiap hari",
-        "terlalu asyik sehingga lupa tidur dan makan"
-      ],
-      "optionsEn": [
-        "unable to eat because of illness",
-        "sleep early and eat well",
-        "sleep and eat on time every day",
-        "so absorbed that one forgets to sleep and eat"
+        "explain You Xu's problem",
+        "explain the effects of the problem"
       ]
     },
     {
       "q": "与“痴迷”意思最接近的词语是",
       "options": [
         "放弃",
-        "害怕",
         "沉迷",
+        "害怕",
         "讨厌"
       ],
       "marks": 1,
@@ -403,61 +211,29 @@
       "en": "Which word is closest in meaning to “痴迷”?",
       "optionsPy": [
         "fàng qì",
-        "hài pà",
         "chén mí",
+        "hài pà",
         "tǎo yàn"
       ],
       "optionsMs": [
         "melepaskan",
-        "takut",
         "ketagih",
+        "takut",
         "benci"
       ],
       "optionsEn": [
         "give up",
-        "fear",
         "be hooked on",
+        "fear",
         "hate"
-      ]
-    },
-    {
-      "q": "“敷衍”的意思是",
-      "options": [
-        "做事不认真，随便应付",
-        "说话很有礼貌",
-        "热情地帮助别人",
-        "做事非常认真负责"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "fū yǎn de yì si shì",
-      "ms": "Apakah maksud “敷衍”?",
-      "en": "What does “敷衍” mean?",
-      "optionsPy": [
-        "zuò shì bú rèn zhēn suí biàn yìng fù",
-        "shuō huà hěn yǒu lǐ mào",
-        "rè qíng de bāng zhù bié rén",
-        "zuò shì fēi cháng rèn zhēn fù zé"
-      ],
-      "optionsMs": [
-        "tidak bersungguh-sungguh, buat sekadar melepaskan batuk di tangga",
-        "bercakap dengan sopan",
-        "membantu orang dengan mesra",
-        "bekerja dengan sangat tekun dan bertanggungjawab"
-      ],
-      "optionsEn": [
-        "not serious, doing things carelessly",
-        "speaking politely",
-        "helping others warmly",
-        "working very seriously and responsibly"
       ]
     },
     {
       "q": "“隔阂”的意思是",
       "options": [
         "大家互相帮助",
-        "一家人一起旅行",
         "彼此感情不通，有距离",
+        "一家人一起旅行",
         "彼此非常亲密友好"
       ],
       "marks": 1,
@@ -467,62 +243,30 @@
       "en": "What does “隔阂” mean?",
       "optionsPy": [
         "dà jiā hù xiāng bāng zhù",
-        "yì jiā rén yì qǐ lǚ xíng",
         "bǐ cǐ gǎn qíng bù tōng yǒu jù lí",
+        "yì jiā rén yì qǐ lǚ xíng",
         "bǐ cǐ fēi cháng qīn mì yǒu hǎo"
       ],
       "optionsMs": [
         "semua orang saling membantu",
-        "sekeluarga melancong bersama-sama",
         "tidak saling memahami dan ada jarak",
+        "sekeluarga melancong bersama-sama",
         "sangat mesra dan rapat"
       ],
       "optionsEn": [
         "everyone helps one another",
-        "a family travels together",
         "no understanding between each other, a distance",
+        "a family travels together",
         "very close and friendly"
-      ]
-    },
-    {
-      "q": "“耽误”的意思是",
-      "options": [
-        "准时把事情完成",
-        "认真地复习功课",
-        "提早到达目的地",
-        "因拖延或错过而误了事"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "dān wù de yì si shì",
-      "ms": "Apakah maksud “耽误”?",
-      "en": "What does “耽误” mean?",
-      "optionsPy": [
-        "zhǔn shí bǎ shì qíng wán chéng",
-        "rèn zhēn de fù xí gōng kè",
-        "tí zǎo dào dá mù dì dì",
-        "yīn tuō yán huò cuò guò ér wù le shì"
-      ],
-      "optionsMs": [
-        "menyiapkan sesuatu tepat pada masanya",
-        "mengulang kaji dengan tekun",
-        "tiba di destinasi lebih awal",
-        "sesuatu terjejas kerana berlengah atau terlepas peluang"
-      ],
-      "optionsEn": [
-        "finish something on time",
-        "revise lessons seriously",
-        "arrive at a place early",
-        "spoil something through delay or missing the chance"
       ]
     },
     {
       "q": "“不堪设想”的意思是",
       "options": [
-        "这个想法非常有创意",
+        "后果非常严重，不敢想象",
         "结果很好，不用担心",
         "事情很容易就能完成",
-        "后果非常严重，不敢想象"
+        "这个想法非常有创意"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
@@ -530,62 +274,30 @@
       "ms": "Apakah maksud “不堪设想”?",
       "en": "What does “不堪设想” mean?",
       "optionsPy": [
-        "zhè ge xiǎng fǎ fēi cháng yǒu chuàng yì",
+        "hòu guǒ fēi cháng yán zhòng bù gǎn xiǎng xiàng",
         "jié guǒ hěn hǎo bú yòng dān xīn",
         "shì qíng hěn róng yì jiù néng wán chéng",
-        "hòu guǒ fēi cháng yán zhòng bù gǎn xiǎng xiàng"
+        "zhè ge xiǎng fǎ fēi cháng yǒu chuàng yì"
       ],
       "optionsMs": [
-        "idea ini sangat kreatif",
+        "akibatnya sangat teruk sehingga tidak berani dibayangkan",
         "hasilnya baik dan tidak perlu risau",
         "perkara itu mudah disiapkan",
-        "akibatnya sangat teruk sehingga tidak berani dibayangkan"
+        "idea ini sangat kreatif"
       ],
       "optionsEn": [
-        "this idea is very creative",
+        "the consequences are too serious to imagine",
         "the result is good, no need to worry",
         "it can be done very easily",
-        "the consequences are too serious to imagine"
-      ]
-    },
-    {
-      "q": "第5段的“总而言之”在文章中的作用是",
-      "options": [
-        "举出例子",
-        "总结全文",
-        "描写人物",
-        "提出问题"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "dì duàn de zǒng ér yán zhī zài wén zhāng zhōng de zuò yòng shì",
-      "ms": "Apakah fungsi “总而言之” dalam perenggan 5?",
-      "en": "What is the function of “总而言之” in paragraph 5?",
-      "optionsPy": [
-        "jǔ chū lì zi",
-        "zǒng jié quán wén",
-        "miáo xiě rén wù",
-        "tí chū wèn tí"
-      ],
-      "optionsMs": [
-        "memberi contoh",
-        "merumuskan keseluruhan karangan",
-        "menggambarkan watak",
-        "mengemukakan soalan"
-      ],
-      "optionsEn": [
-        "give an example",
-        "sum up the whole passage",
-        "describe a person",
-        "raise a question"
+        "this idea is very creative"
       ]
     },
     {
       "q": "“佑旭这样不但耽误了学习，同时也打乱了正常的生活作息。”句中“不但……同时也……”表示什么关系？",
       "options": [
         "转折关系",
-        "递进关系",
         "假设关系",
+        "递进关系",
         "因果关系"
       ],
       "marks": 1,
@@ -595,53 +307,21 @@
       "en": "“佑旭这样不但耽误了学习，同时也打乱了正常的生活作息。” What relationship does “不但……同时也……” show in this sentence?",
       "optionsPy": [
         "zhuǎn zhé guān xì",
-        "dì jìn guān xì",
         "jiǎ shè guān xì",
+        "dì jìn guān xì",
         "yīn guǒ guān xì"
       ],
       "optionsMs": [
         "hubungan pertentangan",
-        "hubungan peningkatan",
         "hubungan andaian",
+        "hubungan peningkatan",
         "hubungan sebab dan akibat"
       ],
       "optionsEn": [
         "contrast",
-        "progression",
         "condition (supposition)",
+        "progression",
         "cause and effect"
-      ]
-    },
-    {
-      "q": "“如果他继续沉迷于手机游戏……他的学业成绩就会下滑。”句中“如果……就……”表示什么关系？",
-      "options": [
-        "并列关系",
-        "转折关系",
-        "选择关系",
-        "假设关系"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "rú guǒ tā jì xù chén mí yú shǒu jī yóu xì tā de xué yè chéng jì jiù huì xià huá jù zhōng rú guǒ jiù biǎo shì shén me guān xì",
-      "ms": "“如果他继续沉迷于手机游戏……他的学业成绩就会下滑。” Dalam ayat ini, apakah hubungan yang ditunjukkan oleh “如果……就……”?",
-      "en": "“如果他继续沉迷于手机游戏……他的学业成绩就会下滑。” What relationship does “如果……就……” show in this sentence?",
-      "optionsPy": [
-        "bìng liè guān xì",
-        "zhuǎn zhé guān xì",
-        "xuǎn zé guān xì",
-        "jiǎ shè guān xì"
-      ],
-      "optionsMs": [
-        "hubungan setara",
-        "hubungan pertentangan",
-        "hubungan pilihan",
-        "hubungan andaian"
-      ],
-      "optionsEn": [
-        "parallel",
-        "contrast",
-        "choice",
-        "condition (supposition)"
       ]
     },
     {
@@ -677,44 +357,12 @@
       ]
     },
     {
-      "q": "“负面影响”的反义词是",
-      "options": [
-        "直接影响",
-        "正面影响",
-        "严重影响",
-        "不良影响"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "fù miàn yǐng xiǎng de fǎn yì cí shì",
-      "ms": "Apakah lawan bagi “负面影响”?",
-      "en": "What is the opposite of “负面影响”?",
-      "optionsPy": [
-        "zhí jiē yǐng xiǎng",
-        "zhèng miàn yǐng xiǎng",
-        "yán zhòng yǐng xiǎng",
-        "bù liáng yǐng xiǎng"
-      ],
-      "optionsMs": [
-        "kesan langsung",
-        "kesan positif",
-        "kesan serius",
-        "kesan buruk"
-      ],
-      "optionsEn": [
-        "direct effect",
-        "positive effect",
-        "serious effect",
-        "bad effect"
-      ]
-    },
-    {
       "q": "从佑旭说的“晚一点睡也无妨啦”，可以看出他",
       "options": [
-        "觉得晚睡没关系",
+        "很关心自己的健康",
         "很听妈妈的话",
         "已经完成了功课",
-        "很关心自己的健康"
+        "觉得晚睡没关系"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
@@ -722,54 +370,22 @@
       "ms": "Apakah yang dapat dilihat daripada kata-kata You Xu, “晚一点睡也无妨啦”?",
       "en": "What do You Xu's words “晚一点睡也无妨啦” show about him?",
       "optionsPy": [
-        "jué de wǎn shuì méi guān xì",
+        "hěn guān xīn zì jǐ de jiàn kāng",
         "hěn tīng mā mā de huà",
         "yǐ jīng wán chéng le gōng kè",
-        "hěn guān xīn zì jǐ de jiàn kāng"
+        "jué de wǎn shuì méi guān xì"
       ],
       "optionsMs": [
-        "dia berasa tidur lewat tidak mengapa",
+        "dia sangat menjaga kesihatannya",
         "dia sangat mendengar kata ibu",
         "dia sudah menyiapkan kerja sekolah",
-        "dia sangat menjaga kesihatannya"
+        "dia berasa tidur lewat tidak mengapa"
       ],
       "optionsEn": [
-        "he thinks it is fine to sleep late",
+        "he cares a lot about his health",
         "he listens to his mother",
         "he has finished his homework",
-        "he cares a lot about his health"
-      ]
-    },
-    {
-      "q": "这篇文章的主旨是",
-      "options": [
-        "沉迷手机游戏的坏处很大",
-        "晚一点睡对身体有好处",
-        "手机游戏能提高学习成绩",
-        "父母应陪孩子一起玩游戏"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "zhè piān wén zhāng de zhǔ zhǐ shì",
-      "ms": "Apakah tema karangan ini?",
-      "en": "What is the main idea of this passage?",
-      "optionsPy": [
-        "chén mí shǒu jī yóu xì de huài chù hěn dà",
-        "wǎn yì diǎn shuì duì shēn tǐ yǒu hǎo chù",
-        "shǒu jī yóu xì néng tí gāo xué xí chéng jì",
-        "fù mǔ yīng péi hái zi yì qǐ wán yóu xì"
-      ],
-      "optionsMs": [
-        "ketagihan permainan telefon membawa banyak keburukan",
-        "tidur lewat sedikit baik untuk badan",
-        "permainan telefon dapat meningkatkan prestasi pelajaran",
-        "ibu bapa patut bermain bersama anak"
-      ],
-      "optionsEn": [
-        "being hooked on mobile games does great harm",
-        "sleeping later is good for the body",
-        "mobile games can improve school results",
-        "parents should play games with their children"
+        "he thinks it is fine to sleep late"
       ]
     },
     {
@@ -805,38 +421,6 @@
       ]
     },
     {
-      "q": "如果你是佑旭，你应该怎么做？",
-      "options": [
-        "偷偷玩，不让妈妈知道",
-        "不理会妈妈的提醒",
-        "合理安排时间，先完成功课",
-        "继续玩游戏到深夜"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "rú guǒ nǐ shì yòu xù nǐ yīng gāi zěn me zuò",
-      "ms": "Jika kamu ialah You Xu, apakah yang patut kamu lakukan?",
-      "en": "If you were You Xu, what should you do?",
-      "optionsPy": [
-        "tōu tōu wán bú ràng mā mā zhī dào",
-        "bù lǐ huì mā mā de tí xǐng",
-        "hé lǐ ān pái shí jiān xiān wán chéng gōng kè",
-        "jì xù wán yóu xì dào shēn yè"
-      ],
-      "optionsMs": [
-        "bermain secara senyap tanpa pengetahuan ibu",
-        "tidak mempedulikan peringatan ibu",
-        "mengatur masa dengan baik dan siapkan kerja sekolah dahulu",
-        "terus bermain hingga larut malam"
-      ],
-      "optionsEn": [
-        "play secretly without telling Mother",
-        "ignore Mother's reminders",
-        "plan time well and finish homework first",
-        "keep playing until late at night"
-      ]
-    },
-    {
       "q": "佑旭的妈妈提醒他早点休息，说明妈妈",
       "options": [
         "关心佑旭",
@@ -869,38 +453,6 @@
       ]
     },
     {
-      "q": "“无形中也耽误了自己的前程”，句中“前程”指的是",
-      "options": [
-        "将来的发展",
-        "前面的道路",
-        "过去的成绩",
-        "今天的功课"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "wú xíng zhōng yě dān wù le zì jǐ de qián chéng jù zhōng qián chéng zhǐ de shì",
-      "ms": "“无形中也耽误了自己的前程” — dalam ayat ini, “前程” merujuk kepada apa?",
-      "en": "“无形中也耽误了自己的前程” — what does “前程” refer to in this sentence?",
-      "optionsPy": [
-        "jiāng lái de fā zhǎn",
-        "qián miàn de dào lù",
-        "guò qù de chéng jì",
-        "jīn tiān de gōng kè"
-      ],
-      "optionsMs": [
-        "perkembangan pada masa depan",
-        "jalan di hadapan",
-        "pencapaian yang lalu",
-        "kerja sekolah hari ini"
-      ],
-      "optionsEn": [
-        "one's future development",
-        "the road ahead",
-        "past results",
-        "today's homework"
-      ]
-    },
-    {
       "q": "“佑旭应该及时醒悟”，句中“醒悟”的意思是",
       "options": [
         "继续坚持下去",
@@ -930,38 +482,6 @@
         "wake up from sleep",
         "realise a mistake and correct it",
         "feel very happy"
-      ]
-    },
-    {
-      "q": "根据拟定提纲，结尾要“说明有关问题的危害”。文中哪一句属于结尾？",
-      "options": [
-        "佑旭是非常痴迷于手机游戏的孩子",
-        "沉迷于手机游戏所带来的负面影响是很大的",
-        "这显示他已过度沉迷于手机游戏",
-        "他没有如实回答，而只顾着玩游戏"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-cina-tingkatan-2-pemahaman-ketagihan-permainan/S1_Q1.png",
-      "py": "gēn jù nǐ dìng tí gāng jié wěi yào shuō míng yǒu guān wèn tí de wēi hài wén zhōng nǎ yí jù shǔ yú jié wěi",
-      "ms": "Berdasarkan rangka karangan, penutup perlu “menerangkan bahaya masalah itu”. Ayat manakah dalam karangan yang merupakan penutup?",
-      "en": "According to the outline, the ending should “explain the dangers of the problem”. Which sentence belongs to the ending?",
-      "optionsPy": [
-        "yòu xù shì fēi cháng chī mí yú shǒu jī yóu xì de hái zi",
-        "chén mí yú shǒu jī yóu xì suǒ dài lái de fù miàn yǐng xiǎng shì hěn dà de",
-        "zhè xiǎn shì tā yǐ guò dù chén mí yú shǒu jī yóu xì",
-        "tā méi yǒu rú shí huí dá ér zhǐ gù zhe wán yóu xì"
-      ],
-      "optionsMs": [
-        "You Xu ialah anak yang sangat ketagih permainan telefon",
-        "kesan negatif ketagihan permainan telefon sangat besar",
-        "ini menunjukkan dia sudah terlalu ketagih permainan telefon",
-        "dia tidak menjawab dengan jujur dan hanya asyik bermain"
-      ],
-      "optionsEn": [
-        "You Xu is a child who is crazy about mobile games",
-        "the negative effects of being hooked on mobile games are very great",
-        "this shows he is already too hooked on mobile games",
-        "he did not answer truthfully and only kept playing"
       ]
     }
   ]

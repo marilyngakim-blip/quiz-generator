@@ -6,8 +6,8 @@
     {
       "q": "A meteoroid is",
       "options": [
-        "a big planet with many moons and rings around it",
         "a star that gives out its own light and heat energy",
+        "a big planet with many moons and rings around it",
         "a floating piece of stone and metal that moves in space",
         "a large ball of ice, gas and frozen dust with a tail"
       ],
@@ -18,8 +18,8 @@
       "options": [
         "many meteors enter the atmosphere at the same time",
         "an asteroid hits the surface of the Moon at night",
-        "rain falls heavily during a thunderstorm at night",
-        "a comet passes very close to the Sun and melts"
+        "a comet passes very close to the Sun and melts",
+        "rain falls heavily during a thunderstorm at night"
       ],
       "marks": 1
     },
@@ -37,9 +37,9 @@
       "q": "Asteroids are also known as",
       "options": [
         "natural satellites",
-        "shooting stars",
+        "dwarf stars",
         "small planets",
-        "dwarf stars"
+        "shooting stars"
       ],
       "marks": 1
     },
@@ -56,9 +56,9 @@
     {
       "q": "Meteoroids and asteroids are made up of",
       "options": [
-        "water vapour and carbon dioxide gas",
-        "stones and metals such as iron and nickel",
         "hydrogen and helium gases like the Sun",
+        "stones and metals such as iron and nickel",
+        "water vapour and carbon dioxide gas",
         "ice, gas and frozen dust with a tail"
       ],
       "marks": 1
@@ -66,9 +66,9 @@
     {
       "q": "Which of the following is a large asteroid?",
       "options": [
-        "Titan",
         "Phobos",
         "Halley",
+        "Titan",
         "Ceres"
       ],
       "marks": 1
@@ -76,18 +76,18 @@
     {
       "q": "Which agency is responsible for space science development in Malaysia?",
       "options": [
-        "National Planetarium",
         "Malaysian Meteorological Department",
+        "Department of Environment",
         "National Space Agency (ANGKASA)",
-        "Department of Environment"
+        "National Planetarium"
       ],
       "marks": 1
     },
     {
       "q": "The diagram shows the movement of a meteoroid. What is X?",
       "options": [
-        "Comet",
         "Meteorite",
+        "Comet",
         "Asteroid",
         "Meteor"
       ],
@@ -97,9 +97,9 @@
     {
       "q": "Based on the same diagram, what is Y?",
       "options": [
+        "Meteor",
         "Meteor shower",
         "Meteoroid",
-        "Meteor",
         "Meteorite"
       ],
       "marks": 1,
@@ -109,9 +109,9 @@
       "q": "The table compares a meteoroid and an asteroid. What is X?",
       "options": [
         "10 μm to 1 m",
-        "1 cm to 10 cm",
+        "1 000 km to 10 000 km",
         "1 m to 1 000 km",
-        "1 000 km to 10 000 km"
+        "1 cm to 10 cm"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-13-set-1/S1_Q15.png"
@@ -132,28 +132,27 @@
       "options": [
         "Q",
         "The orbit of Jupiter",
-        "The orbit of Mars",
-        "P"
+        "P",
+        "The orbit of Mars"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-13-set-1/S1_Q17.png"
     },
     {
-      "q": "Asteroid orbits outside the asteroid belt that can be near or cross the Earth's orbit include",
+      "q": "Which statement correctly compares a meteoroid, a meteor and a meteorite?",
       "options": [
-        "Kuiper, Oort and Halley",
-        "Apollo, Amor and Aten",
-        "Phobos, Deimos and Titan",
-        "Ceres, Pallas and Juno"
+        "A meteoroid is the part that reaches the Earth's surface",
+        "A meteorite is the part that reaches the Earth's surface",
+        "A meteor is a rock that is still floating in outer space",
+        "A meteorite is a rock that burns up completely in the air"
       ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-13-set-1/S1_Q17.png"
+      "marks": 1
     },
     {
       "q": "The diagram shows the Earth and the Moon. Why does the Moon have more craters than the Earth?",
       "options": [
-        "The Moon is bigger, so more meteoroids hit it",
         "The Moon produces its own meteoroids",
+        "The Moon is bigger, so more meteoroids hit it",
         "The Moon is closer to the asteroid belt than the Earth",
         "The Moon has no atmosphere, so meteoroids do not burn up"
       ],
@@ -161,12 +160,22 @@
       "image": "img/science-tingkatan-2-bab-13-set-1/S1_Q21.png"
     },
     {
-      "q": "Paleontologists believe that the extinction of dinosaurs was caused by",
+      "q": "Why are meteorites useful to petrologists?",
       "options": [
-        "a small meteorite that hit the surface of the Moon",
-        "a meteor shower that lasted for one whole night",
-        "the collision of a 10 km sized asteroid with the Earth",
-        "the tail of a comet passing very near the Earth"
+        "They are used to make the fuel for rockets",
+        "They show the whole shape of the Milky Way",
+        "They show what objects from space are made of",
+        "They show the exact age of the Sun"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A huge asteroid throws a thick layer of dust into the atmosphere. Which chain of events is the most logical?",
+      "options": [
+        "Less sunlight, plants die, herbivores die, carnivores die",
+        "More sunlight, carnivores die, plants die, herbivores increase",
+        "Less sunlight, plants grow faster, herbivores increase",
+        "More sunlight, plants die, carnivores increase, herbivores die"
       ],
       "marks": 1
     },
@@ -174,8 +183,8 @@
       "q": "The fastest meteoroid travels at 42 km s⁻¹. How long does it take to travel 2 100 km?",
       "options": [
         "50 s",
-        "5 s",
         "500 s",
+        "5 s",
         "88 200 s"
       ],
       "marks": 1
@@ -183,9 +192,9 @@
     {
       "q": "Predict the most likely effect if a very large asteroid hits the Earth.",
       "options": [
+        "The Sun would become brighter",
         "Many living things could be destroyed",
         "The Earth would stop rotating at once",
-        "The Sun would become brighter",
         "The Earth would gain a new moon"
       ],
       "marks": 1
@@ -193,20 +202,10 @@
     {
       "q": "What is a problem scientists may face when trying to change the direction of an asteroid that comes close to the Earth?",
       "options": [
-        "The asteroid gives out too much light to be seen",
-        "The asteroid is very large and moves at a very high speed",
         "The asteroid is made of ice that melts very quickly",
-        "The asteroid has no mass at all, so it cannot be hit"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Why are meteorites useful to petrologists?",
-      "options": [
-        "They are used to make the fuel for rockets",
-        "They show what objects from space are made of",
-        "They show the exact age of the Sun",
-        "They show the whole shape of the Milky Way"
+        "The asteroid is very large and moves at a very high speed",
+        "The asteroid has no mass at all, so it cannot be hit",
+        "The asteroid gives out too much light to be seen"
       ],
       "marks": 1
     }

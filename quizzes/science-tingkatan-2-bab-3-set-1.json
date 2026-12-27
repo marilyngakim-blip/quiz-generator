@@ -7,8 +7,8 @@
       "q": "Which class of food is a non-organic substance needed in small quantities to regulate body processes?",
       "options": [
         "Mineral",
-        "Protein",
         "Fibre",
+        "Protein",
         "Vitamin"
       ],
       "marks": 1
@@ -16,10 +16,10 @@
     {
       "q": "Carbohydrate contains the elements",
       "options": [
-        "carbon, nitrogen and oxygen only",
+        "carbon, hydrogen, oxygen and nitrogen",
         "carbon, hydrogen and oxygen",
-        "hydrogen and oxygen only",
-        "carbon, hydrogen, oxygen and nitrogen"
+        "carbon, nitrogen and oxygen only",
+        "hydrogen and oxygen only"
       ],
       "marks": 1
     },
@@ -28,18 +28,18 @@
       "options": [
         "Maltose",
         "Cellulose",
-        "Starch",
-        "Glycogen"
+        "Glycogen",
+        "Starch"
       ],
       "marks": 1
     },
     {
       "q": "Food is stored in animals in the form of",
       "options": [
+        "fibre",
         "cellulose",
-        "starch",
         "glycogen",
-        "fibre"
+        "starch"
       ],
       "marks": 1
     },
@@ -47,8 +47,8 @@
       "q": "Kwashiorkor is a disease caused by a deficiency of",
       "options": [
         "iron",
-        "carbohydrate",
         "vitamin C",
+        "carbohydrate",
         "protein"
       ],
       "marks": 1
@@ -56,18 +56,18 @@
     {
       "q": "Fibre is important in our diet because it",
       "options": [
-        "builds haemoglobin in the red blood cells",
+        "repairs damaged tissues and replaces dead cells",
         "stimulates peristalsis and prevents constipation",
         "supplies a lot of energy to the body cells",
-        "repairs damaged tissues and replaces dead cells"
+        "builds haemoglobin in the red blood cells"
       ],
       "marks": 1
     },
     {
       "q": "Which reagent is used to test for the presence of protein?",
       "options": [
-        "Ethanol",
         "Iodine solution",
+        "Ethanol",
         "Benedict's solution",
         "Millon's reagent"
       ],
@@ -77,8 +77,8 @@
       "q": "What is a balanced diet?",
       "options": [
         "A diet with all food classes in the right quantities",
-        "A diet with a lot of carbohydrate and fat for energy",
         "A diet with only protein, vitamins and minerals",
+        "A diet with a lot of carbohydrate and fat for energy",
         "A diet that avoids all fat, oil and sugar completely"
       ],
       "marks": 1
@@ -86,9 +86,9 @@
     {
       "q": "The diagram shows a food pyramid. What is Q?",
       "options": [
-        "Butter, coconut oil and palm oil",
         "Sweets, cakes, soft drinks and syrup",
         "Fish, chicken, meat, eggs and nuts",
+        "Butter, coconut oil and palm oil",
         "Rice, noodles, bread, grains and potatoes"
       ],
       "marks": 1,
@@ -108,10 +108,10 @@
     {
       "q": "The table shows the results of food tests on four samples. Which sample is most likely albumen (egg white)?",
       "options": [
-        "Q",
         "S",
+        "P",
         "R",
-        "P"
+        "Q"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-3-set-1/S1_Q15.png"
@@ -120,9 +120,9 @@
       "q": "The table shows some nutrients. What is X?",
       "options": [
         "Night blindness",
-        "Osteoporosis",
         "Goitre",
-        "Beri-beri"
+        "Beri-beri",
+        "Osteoporosis"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-3-set-1/S1_Q17.png"
@@ -130,10 +130,10 @@
     {
       "q": "Based on the same table, what is Y?",
       "options": [
-        "Calcium",
+        "Vitamin K",
         "Vitamin D",
         "Vitamin B",
-        "Vitamin K"
+        "Calcium"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-3-set-1/S1_Q17.png"
@@ -141,20 +141,20 @@
     {
       "q": "Which statements about fat are correct? I. It is formed from glycerol and fatty acid. II. Each gram supplies two times the energy of carbohydrate. III. It transports vitamins B and C. IV. It is stored under the skin as a heat insulator.",
       "options": [
-        "I and III only",
         "I, II, III and IV",
+        "II, III and IV only",
         "I, II and IV only",
-        "II, III and IV only"
+        "I and III only"
       ],
       "marks": 1
     },
     {
       "q": "The table shows Nadia's breakfast. What is the total calorific value of her breakfast?",
       "options": [
+        "830 kcal",
         "950 kcal",
-        "770 kcal",
         "890 kcal",
-        "830 kcal"
+        "770 kcal"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-3-set-1/S1_Q22.png"
@@ -162,9 +162,9 @@
     {
       "q": "Based on the same table, what is the total calorific value in kilojoules? (1 kcal = 4.2 kJ)",
       "options": [
-        "211.9 kJ",
-        "890 kJ",
         "3 486 kJ",
+        "890 kJ",
+        "211.9 kJ",
         "3 738 kJ"
       ],
       "marks": 1,
@@ -173,9 +173,9 @@
     {
       "q": "Mr. Robert moved from Switzerland to Malaysia. He finds that he needs less food now. Why?",
       "options": [
-        "He eats more fat in Malaysia than in Switzerland",
         "His body grows faster in a hot climate country",
         "Malaysia is cold, so his body needs less energy",
+        "He eats more fat in Malaysia than in Switzerland",
         "Malaysia is hot, so his body loses heat more slowly"
       ],
       "marks": 1
@@ -195,9 +195,9 @@
       "q": "The table shows the mass and height of four students. Which student has the highest Body Mass Index (BMI)? (BMI = mass ÷ (height × height))",
       "options": [
         "Q",
-        "P",
         "R",
-        "S"
+        "S",
+        "P"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-3-set-1/S1_Q26.png"
@@ -206,8 +206,8 @@
       "q": "A vegetarian does not eat meat, fish or chicken but eats milk and cheese. Which burger is the most balanced for him?",
       "options": [
         "Soya bean patty with cheese and lettuce in a bun",
-        "Potato patty with lettuce and tomato in a bun",
         "Fried onion and mayonnaise only in a bun",
+        "Potato patty with lettuce and tomato in a bun",
         "Chicken patty with cheese and lettuce in a bun"
       ],
       "marks": 1

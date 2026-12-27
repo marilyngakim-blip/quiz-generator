@@ -6,9 +6,9 @@
     {
       "q": "The diagram shows a rectangle and the formula for its perimeter, P = 2l + 2w. What is the subject of the formula?",
       "options": [
-        "l",
-        "2",
         "w",
+        "2",
+        "l",
         "P"
       ],
       "marks": 1,
@@ -17,9 +17,9 @@
     {
       "q": "Which of the following are the variables in the formula A = ½bh?",
       "options": [
-        "½, b and h",
         "b and h only",
         "A only",
+        "½, b and h",
         "A, b and h"
       ],
       "marks": 1
@@ -28,9 +28,9 @@
       "q": "Which of the following is an algebraic formula?",
       "options": [
         "v = u + at",
-        "x + 5 > 9",
+        "2(a + b) = 2a + 2b",
         "3x + 2y",
-        "2(a + b) = 2a + 2b"
+        "x + 5 > 9"
       ],
       "marks": 1
     },
@@ -38,8 +38,8 @@
       "q": "The coefficient of the subject of a formula must be",
       "options": [
         "1",
-        "0",
         "2",
+        "0",
         "any number"
       ],
       "marks": 1
@@ -47,8 +47,8 @@
     {
       "q": "Given w = 7t − 5u, find the value of w when t = 3 and u = −2.",
       "options": [
-        "11",
         "16",
+        "11",
         "41",
         "31"
       ],
@@ -57,19 +57,19 @@
     {
       "q": "Express m as the subject of the formula q = m + p.",
       "options": [
+        "m = q + p",
         "m = p − q",
-        "m = pq",
         "m = q − p",
-        "m = q + p"
+        "m = pq"
       ],
       "marks": 1
     },
     {
       "q": "Badrul receives RM5 pocket money each school day and spends RM4.50. Which formula gives his savings, S, after d school days?",
       "options": [
-        "S = 5d",
         "S = 4.5d",
         "S = 9.5d",
+        "S = 5d",
         "S = 0.5d"
       ],
       "marks": 1
@@ -77,10 +77,10 @@
     {
       "q": "A pen costs RMx and a book costs RMy. Which formula gives the total cost, T, of 3 pens and 2 books?",
       "options": [
-        "T = 2x + 3y",
+        "T = 5xy",
         "T = 3x + 2y",
-        "T = 6xy",
-        "T = 5xy"
+        "T = 2x + 3y",
+        "T = 6xy"
       ],
       "marks": 1
     },
@@ -107,9 +107,9 @@
     {
       "q": "Given m = ¼(p − q)², find the possible values of q when m = 16 and p = 3.",
       "options": [
-        "−5 only",
-        "−5 or 11",
         "5 or −11",
+        "−5 or 11",
+        "−5 only",
         "11 only"
       ],
       "marks": 1
@@ -129,9 +129,9 @@
       "q": "Acceleration is given by a = (v₂ − v₁)/t. Express v₂ as the subject of the formula.",
       "options": [
         "v₂ = at + v₁",
-        "v₂ = v₁ − at",
         "v₂ = a/t + v₁",
-        "v₂ = at − v₁"
+        "v₂ = at − v₁",
+        "v₂ = v₁ − at"
       ],
       "marks": 1
     },
@@ -149,18 +149,29 @@
       "q": "Given √(4m) = n − 5, find the value of m when n = 9.",
       "options": [
         "4",
-        "2",
         "16",
+        "2",
         "1"
       ],
       "marks": 1
     },
     {
+      "q": "The perimeter of the isosceles triangle in the diagram is P = a + 2b. Express b as the subject of the formula.",
+      "options": [
+        "b = (P + a)/2",
+        "b = 2(P − a)",
+        "b = (P − a)/2",
+        "b = P − a/2"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-3.1/S1_Q26.png"
+    },
+    {
       "q": "The table shows the prices of cakes at Suzi's shop. A 10% discount is given for all cakes. Which formula gives the selling price, z (in RM), of m slices of chocolate cake and n slices of cheese cake?",
       "options": [
+        "z = 2.7m + 5.4n",
         "z = 2.7m + 2.7n",
         "z = 0.3m + 0.6n",
-        "z = 2.7m + 5.4n",
         "z = 3m + 6n"
       ],
       "marks": 1,
@@ -169,42 +180,31 @@
     {
       "q": "The table shows prices at a school canteen. With RM5, Azman bought 2 buns and 1 fried chicken and had RM1 left. If he has RM12 and buys 2 buns, how many fried chickens can he buy with the rest of the money?",
       "options": [
-        "5",
-        "3",
         "6",
-        "4"
+        "4",
+        "5",
+        "3"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-3.1/S1_Q24.png"
     },
     {
-      "q": "The perimeter of the isosceles triangle in the diagram is P = a + 2b. Express b as the subject of the formula.",
+      "q": "The formula C = 50 + 30h gives the cost, C (in RM), of repairing a car for h hours. Mr Lee has only RM200. What is the longest time he can pay for?",
       "options": [
-        "b = (P + a)/2",
-        "b = P − a/2",
-        "b = (P − a)/2",
-        "b = 2(P − a)"
-      ],
-      "marks": 1,
-      "image": "img/mathematics-tingkatan-2-3.1/S1_Q26.png"
-    },
-    {
-      "q": "The kinetic energy of an object is E = ½mv². Find the value of v (v > 0) when E = 100 and m = 8.",
-      "options": [
-        "25",
-        "⁠12.5",
-        "10",
-        "5"
+        "7 hours",
+        "4 hours",
+        "6 hours",
+        "5 hours"
       ],
       "marks": 1
     },
     {
       "q": "Temperature is converted using F = 9C/5 + 32. At what temperature are the values in °C and °F the same?",
       "options": [
-        "32",
         "40",
+        "0",
         "−40",
-        "0"
+        "32"
       ],
       "marks": 1
     }

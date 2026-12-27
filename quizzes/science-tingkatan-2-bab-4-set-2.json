@@ -16,9 +16,9 @@
     {
       "q": "Immunity is",
       "options": [
-        "the ability of pathogens to enter the body through a wound",
         "the process of white blood cells being destroyed by pathogens",
         "the spread of pathogens from one host to a new host",
+        "the ability of pathogens to enter the body through a wound",
         "the ability of the body to resist pathogens before it is infected"
       ],
       "marks": 1
@@ -36,10 +36,10 @@
     {
       "q": "The skin secretes ____ which contain chemicals that kill microorganisms.",
       "options": [
-        "mucus and blood",
         "enzymes and hormones",
+        "bile and saliva",
         "sweat and sebum",
-        "bile and saliva"
+        "mucus and blood"
       ],
       "marks": 1
     },
@@ -47,9 +47,9 @@
       "q": "A vaccine contains",
       "options": [
         "antigens from weakened or dead pathogens",
-        "white blood cells from a blood donor",
+        "antibiotics that kill all bacteria",
         "antibodies taken from another person",
-        "antibiotics that kill all bacteria"
+        "white blood cells from a blood donor"
       ],
       "marks": 1
     },
@@ -76,9 +76,9 @@
     {
       "q": "Active immunity happens when",
       "options": [
+        "antibiotics are taken at the right dose",
         "the body receives antibodies from outside",
         "the skin stops all pathogens from entering",
-        "antibiotics are taken at the right dose",
         "the body produces its own antibodies"
       ],
       "marks": 1
@@ -86,19 +86,30 @@
     {
       "q": "The diagram shows the body defence mechanism. What is X?",
       "options": [
+        "Production of antibodies",
         "Mucus in the respiratory tract",
-        "Sweat and sebum on the skin",
         "Phagocytosis by white blood cells",
-        "Production of antibodies"
+        "Sweat and sebum on the skin"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-4-set-2/S1_Q13.png"
     },
     {
+      "q": "The table shows part of the vaccination schedule. How many doses of DTaP does a child receive, including the booster?",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "2"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-4-set-2/S1_Q17.png"
+    },
+    {
       "q": "Based on the same diagram, what is Y?",
       "options": [
-        "Nasal hairs and mucus",
         "Tears and earwax",
+        "Nasal hairs and mucus",
         "Production of antibodies",
         "Phagocytosis by white blood cells"
       ],
@@ -110,46 +121,13 @@
       "options": [
         "They carry the pathogens out of the body in sweat",
         "They engulf and digest the pathogens using enzymes",
-        "They attach to pathogens and make them clump together",
-        "They make the skin tougher so pathogens cannot enter"
+        "They make the skin tougher so pathogens cannot enter",
+        "They attach to pathogens and make them clump together"
       ],
       "marks": 1
     },
     {
-      "q": "The table shows part of the vaccination schedule. How many doses of DTaP does a child receive, including the booster?",
-      "options": [
-        "3",
-        "2",
-        "5",
-        "4"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-4-set-2/S1_Q17.png"
-    },
-    {
-      "q": "Based on the same table, Siti is 10 months old and has received all her vaccines on schedule. Which vaccine will she receive next?",
-      "options": [
-        "MMR dose 2",
-        "BCG dose 1",
-        "HPV dose 1",
-        "Hepatitis B dose 3"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-4-set-2/S1_Q17.png"
-    },
-    {
       "q": "The graphs show two types of immunity. What is immunity P?",
-      "options": [
-        "Artificial passive immunity",
-        "Natural passive immunity",
-        "Artificial active immunity",
-        "Natural active immunity"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-4-set-2/S1_Q19.png"
-    },
-    {
-      "q": "Based on the same graphs, what is immunity Q?",
       "options": [
         "Artificial passive immunity",
         "Natural active immunity",
@@ -160,43 +138,65 @@
       "image": "img/science-tingkatan-2-bab-4-set-2/S1_Q19.png"
     },
     {
-      "q": "The table shows four cases. Which case shows artificial active immunity?",
+      "q": "Based on the same graphs, what is immunity Q?",
       "options": [
-        "P",
-        "S",
-        "R",
-        "Q"
+        "Natural active immunity",
+        "Artificial passive immunity",
+        "Artificial active immunity",
+        "Natural passive immunity"
       ],
       "marks": 1,
-      "image": "img/science-tingkatan-2-bab-4-set-2/S1_Q23.png"
+      "image": "img/science-tingkatan-2-bab-4-set-2/S1_Q19.png"
     },
     {
       "q": "Which practices strengthen the immune system? I. Getting enough sleep II. Excessive intake of sugar III. Exercising and inhaling fresh air IV. Not smoking",
       "options": [
+        "II and III only",
         "I, III and IV only",
-        "II, III and IV only",
         "I and II only",
-        "II and III only"
+        "II, III and IV only"
       ],
       "marks": 1
     },
     {
       "q": "The graph shows the antibody level of a person exposed to virus A. How many days did it take to reach the immunity level?",
       "options": [
-        "10 days",
         "25 days",
         "5 days",
-        "15 days"
+        "15 days",
+        "10 days"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-4-set-2/S1_Q25.png"
     },
     {
+      "q": "Based on the same table, Siti is 10 months old and has received all her vaccines on schedule. Which vaccine will she receive next?",
+      "options": [
+        "MMR dose 2",
+        "HPV dose 1",
+        "Hepatitis B dose 3",
+        "BCG dose 1"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-4-set-2/S1_Q17.png"
+    },
+    {
+      "q": "The table shows four cases. Which case shows artificial active immunity?",
+      "options": [
+        "Q",
+        "S",
+        "P",
+        "R"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-4-set-2/S1_Q23.png"
+    },
+    {
       "q": "Based on the same graph, why does the antibody level drop after day 15?",
       "options": [
-        "Virus A has destroyed all the white blood cells in the body",
         "The person has stopped eating a balanced diet every day",
         "The antibodies have changed into antigens in the blood",
+        "Virus A has destroyed all the white blood cells in the body",
         "Virus A has been destroyed, so fewer antibodies are made"
       ],
       "marks": 1,
@@ -205,10 +205,10 @@
     {
       "q": "Measles, a controlled disease, has started to spread again in a community. What is the most likely cause?",
       "options": [
-        "Many people covered their mouths when coughing",
+        "Many children received the MMR booster dose",
         "Many parents did not get their children vaccinated",
         "Many children ate too much fruit and vegetables",
-        "Many children received the MMR booster dose"
+        "Many people covered their mouths when coughing"
       ],
       "marks": 1
     }

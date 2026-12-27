@@ -6,30 +6,30 @@
     {
       "q": "What is heat?",
       "options": [
-        "A form of force",
+        "A type of matter",
         "A unit of temperature",
         "A form of energy",
-        "A type of matter"
+        "A form of force"
       ],
       "marks": 1
     },
     {
       "q": "What is the S.I. unit of heat?",
       "options": [
+        "Degree Celsius (°C)",
         "Kelvin (K)",
-        "Newton (N)",
         "Joule (J)",
-        "Degree Celsius (°C)"
+        "Newton (N)"
       ],
       "marks": 1
     },
     {
       "q": "Temperature is",
       "options": [
-        "the rate of heat flow through a medium",
+        "the total amount of energy in an object",
         "the amount of heat that flows in a solid",
         "the degree of hotness or coldness of an object",
-        "the total amount of energy in an object"
+        "the rate of heat flow through a medium"
       ],
       "marks": 1
     },
@@ -37,17 +37,17 @@
       "q": "Heat flows from",
       "options": [
         "a hotter region to a colder region",
-        "a lighter object to a heavier object",
+        "a smaller object to a bigger object",
         "a colder region to a hotter region",
-        "a smaller object to a bigger object"
+        "a lighter object to a heavier object"
       ],
       "marks": 1
     },
     {
       "q": "The transfer of heat without any medium is called",
       "options": [
-        "conduction",
         "condensation",
+        "conduction",
         "convection",
         "radiation"
       ],
@@ -56,9 +56,9 @@
     {
       "q": "Which material is a good heat insulator?",
       "options": [
-        "Iron",
         "Copper",
         "Aluminium",
+        "Iron",
         "Polystyrene"
       ],
       "marks": 1
@@ -66,9 +66,9 @@
     {
       "q": "Two objects that are in thermal equilibrium have the same",
       "options": [
+        "colour",
         "mass",
         "volume",
-        "colour",
         "temperature"
       ],
       "marks": 1
@@ -76,8 +76,8 @@
     {
       "q": "Heat from the Sun reaches the Earth by",
       "options": [
-        "conduction",
         "evaporation",
+        "conduction",
         "radiation",
         "convection"
       ],
@@ -97,9 +97,9 @@
     {
       "q": "Based on the same diagram, how is heat transferred along the copper rod?",
       "options": [
-        "Evaporation",
-        "Convection",
         "Radiation",
+        "Convection",
+        "Evaporation",
         "Conduction"
       ],
       "marks": 1,
@@ -131,8 +131,8 @@
       "q": "The graph shows the temperatures of hot tea and cold juice left in the same room. What is the temperature of the room?",
       "options": [
         "28°C",
-        "40°C",
         "5°C",
+        "40°C",
         "80°C"
       ],
       "marks": 1,
@@ -141,9 +141,9 @@
     {
       "q": "The table shows the results of an experiment using four flasks of boiling water. Which material is the best heat insulator?",
       "options": [
-        "Aluminium foil",
-        "No covering",
         "Cotton",
+        "No covering",
+        "Aluminium foil",
         "Felt"
       ],
       "marks": 1,
@@ -152,24 +152,13 @@
     {
       "q": "Based on the same table, what is the purpose of flask K, which is not covered?",
       "options": [
-        "To measure the room temperature",
+        "To keep the water hotter than the other flasks",
         "As a control for comparison",
-        "To make the experiment finish faster",
-        "To keep the water hotter than the other flasks"
+        "To measure the room temperature",
+        "To make the experiment finish faster"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-9-set-1/S1_Q21.png"
-    },
-    {
-      "q": "Based on the graph, why does the temperature of the tea stop decreasing after about 40 minutes?",
-      "options": [
-        "The thermometer cannot measure any temperature below 28°C",
-        "The tea is in thermal equilibrium with the room, so no net heat flows",
-        "The tea starts to absorb heat from the cold juice in the room",
-        "The heat in the tea has changed into a different form of energy"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-9-set-1/S1_Q19.png"
     },
     {
       "q": "Based on the flask table, how much more did the temperature of flask K drop than flask M?",
@@ -183,32 +172,43 @@
       "image": "img/science-tingkatan-2-bab-9-set-1/S1_Q21.png"
     },
     {
+      "q": "Based on the graph, why does the temperature of the tea stop decreasing after about 40 minutes?",
+      "options": [
+        "The thermometer cannot measure any temperature below 28°C",
+        "The tea is in thermal equilibrium with the room, so no net heat flows",
+        "The heat in the tea has changed into a different form of energy",
+        "The tea starts to absorb heat from the cold juice in the room"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-9-set-1/S1_Q19.png"
+    },
+    {
       "q": "Is the sense of touch a reliable way to find out whether a person has a fever?",
       "options": [
         "No, touch only compares hotness, so a thermometer is needed",
+        "Yes, because the hand can measure the exact body temperature",
         "No, because a fever does not change the body temperature at all",
-        "Yes, because a hot forehead always means that there is a fever",
-        "Yes, because the hand can measure the exact body temperature"
+        "Yes, because a hot forehead always means that there is a fever"
       ],
       "marks": 1
     },
     {
-      "q": "Amirah uses a thick blanket when sleeping in cold weather. How does the blanket help?",
+      "q": "Two identical ice cubes are left on a metal plate and on a wooden plate at room temperature. Which ice cube melts first, and why?",
       "options": [
-        "It is a heat insulator, so less heat leaves her body",
-        "It produces its own heat to warm her body",
-        "It conducts heat from the cold air to her body",
-        "It absorbs the cold from the surroundings at night"
+        "On metal, because it conducts heat to the ice faster",
+        "On metal, because it is always colder than wood",
+        "On wood, because it conducts heat to the ice faster",
+        "On wood, because it is always hotter than metal"
       ],
       "marks": 1
     },
     {
       "q": "Beaker P has 100 ml of water and beaker Q has 200 ml of water. Both are heated until they boil. Which statement is correct?",
       "options": [
-        "P needs more heat because it has less water",
+        "Both need the same amount of heat to boil",
         "Both boil at 100°C, but Q needs more heat",
-        "Q boils at a higher temperature than P",
-        "Both need the same amount of heat to boil"
+        "P needs more heat because it has less water",
+        "Q boils at a higher temperature than P"
       ],
       "marks": 1
     }

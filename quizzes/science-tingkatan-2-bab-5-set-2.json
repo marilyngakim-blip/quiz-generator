@@ -6,19 +6,19 @@
     {
       "q": "Solubility of a solute is",
       "options": [
-        "the time taken for a solute to dissolve completely in 100 ml of solvent",
+        "the minimum amount of solute that can dissolve in 100 ml of solvent at any temperature",
         "the maximum amount of solute that dissolves in 100 ml of solvent at a set temperature",
-        "the amount of solvent needed to dissolve 100 g of solute at room temperature",
-        "the minimum amount of solute that can dissolve in 100 ml of solvent at any temperature"
+        "the time taken for a solute to dissolve completely in 100 ml of solvent",
+        "the amount of solvent needed to dissolve 100 g of solute at room temperature"
       ],
       "marks": 1
     },
     {
       "q": "Water is known as a universal solvent because it",
       "options": [
-        "is colourless, odourless and tasteless",
-        "has a density of exactly 1 g cm⁻³",
         "boils at exactly 100°C at sea level",
+        "has a density of exactly 1 g cm⁻³",
+        "is colourless, odourless and tasteless",
         "can dissolve almost all substances"
       ],
       "marks": 1
@@ -28,8 +28,8 @@
       "options": [
         "colloid",
         "solution",
-        "saturated solution",
-        "suspension"
+        "suspension",
+        "saturated solution"
       ],
       "marks": 1
     },
@@ -47,9 +47,9 @@
       "q": "In the coagulation stage, alum is added to",
       "options": [
         "make mud particles stick together and sink",
-        "kill the microorganisms in the water",
         "prevent tooth decay among users",
-        "reduce the acidity of the water"
+        "reduce the acidity of the water",
+        "kill the microorganisms in the water"
       ],
       "marks": 1
     },
@@ -57,19 +57,19 @@
       "q": "Slaked lime (calcium hydroxide) is added in the water treatment plant to",
       "options": [
         "reduce the acidity of water",
+        "make mud particles sink",
         "kill microorganisms in water",
-        "increase the oxygen content",
-        "make mud particles sink"
+        "increase the oxygen content"
       ],
       "marks": 1
     },
     {
       "q": "Which action increases the rate of solubility of sugar in water?",
       "options": [
+        "Leaving the mixture to stand",
         "Using colder water in the beaker",
-        "Using sugar cubes instead",
         "Stirring the mixture faster",
-        "Leaving the mixture to stand"
+        "Using sugar cubes instead"
       ],
       "marks": 1
     },
@@ -77,84 +77,19 @@
       "q": "What is the main source of water in Malaysia?",
       "options": [
         "Rivers",
-        "Seawater",
+        "Glaciers",
         "Fog",
-        "Glaciers"
+        "Seawater"
       ],
       "marks": 1
-    },
-    {
-      "q": "Based on the same experiment, which are the constant variables?",
-      "options": [
-        "Volume of water, temperature of water and time taken",
-        "Time taken to dissolve, volume and temperature of water",
-        "Volume of water, rate of stirring and size of salt",
-        "Temperature of water, rate of stirring and size of salt"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q13.png"
-    },
-    {
-      "q": "The table shows examples of three types of mixtures. What is X?",
-      "options": [
-        "Sand in water",
-        "Copper(II) sulphate solution",
-        "Sugar water",
-        "Milk"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q15.png"
-    },
-    {
-      "q": "Which statement about a colloid is correct?",
-      "options": [
-        "It is a clear mixture that lets light pass through",
-        "It is a cloudy mixture that settles quickly",
-        "It neither forms a clear mixture nor a precipitate",
-        "It leaves a residue on the filter paper"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The diagram shows the results of Activity 5.7. Which conclusion is correct?",
-      "options": [
-        "Chlorine helps microorganisms grow",
-        "Boiling does not kill microorganisms",
-        "Filtration does not remove microorganisms",
-        "Filtration removes all microorganisms"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q17.png"
-    },
-    {
-      "q": "Based on the same diagram, which Petri dishes show water that is free from microorganisms?",
-      "options": [
-        "A and B only",
-        "C, D and E only",
-        "A, B and E only",
-        "B and C only"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q17.png"
     },
     {
       "q": "The diagram shows the water supply system. What is stage X?",
       "options": [
+        "Evaporation",
         "Distillation",
         "Coagulation",
-        "Evaporation",
         "Condensation"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q19.png"
-    },
-    {
-      "q": "Based on the same diagram, what is added to the water at stage Y?",
-      "options": [
-        "Chlorine and sodium fluoride",
-        "Oxygen and carbon dioxide",
-        "Alum and slaked lime",
-        "Salt and sugar"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q19.png"
@@ -162,21 +97,86 @@
     {
       "q": "The table shows some organic solvents and their uses. What is X?",
       "options": [
+        "Fertiliser for plants",
         "Antiseptic for wounds",
         "Lamp oil for lighting",
-        "Fertiliser for plants",
         "Nail varnish remover"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q23.png"
     },
     {
+      "q": "Based on the same experiment, which are the constant variables?",
+      "options": [
+        "Time taken to dissolve, volume and temperature of water",
+        "Temperature of water, rate of stirring and size of salt",
+        "Volume of water, rate of stirring and size of salt",
+        "Volume of water, temperature of water and time taken"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q13.png"
+    },
+    {
+      "q": "The table shows examples of three types of mixtures. What is X?",
+      "options": [
+        "Copper(II) sulphate solution",
+        "Sugar water",
+        "Milk",
+        "Sand in water"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q15.png"
+    },
+    {
+      "q": "Which statement about a colloid is correct?",
+      "options": [
+        "It leaves a residue on the filter paper",
+        "It neither forms a clear mixture nor a precipitate",
+        "It is a clear mixture that lets light pass through",
+        "It is a cloudy mixture that settles quickly"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The diagram shows the results of Activity 5.7. Which conclusion is correct?",
+      "options": [
+        "Filtration removes all microorganisms",
+        "Filtration does not remove microorganisms",
+        "Chlorine helps microorganisms grow",
+        "Boiling does not kill microorganisms"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q17.png"
+    },
+    {
+      "q": "Based on the same diagram, which Petri dishes show water that is free from microorganisms?",
+      "options": [
+        "C, D and E only",
+        "A, B and E only",
+        "A and B only",
+        "B and C only"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q17.png"
+    },
+    {
+      "q": "Based on the same diagram, what is added to the water at stage Y?",
+      "options": [
+        "Oxygen and carbon dioxide",
+        "Alum and slaked lime",
+        "Salt and sugar",
+        "Chlorine and sodium fluoride"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q19.png"
+    },
+    {
       "q": "Which is the best way to overcome water pollution caused by industrial waste?",
       "options": [
-        "Educate farmers to use biodegradable fertilisers only",
-        "Enforce laws so waste is treated before it is discharged",
         "Upgrade the sewerage systems of homes in towns",
-        "Surround and contain the oil spilled at sea quickly"
+        "Enforce laws so waste is treated before it is discharged",
+        "Surround and contain the oil spilled at sea quickly",
+        "Educate farmers to use biodegradable fertilisers only"
       ],
       "marks": 1
     },
@@ -185,8 +185,8 @@
       "options": [
         "P",
         "R",
-        "S",
-        "Q"
+        "Q",
+        "S"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-5-set-2/S1_Q25.png"
@@ -195,9 +195,9 @@
       "q": "Vicki treats cloudy river water: A is filtered, B is boiled, C is distilled and D has chlorine added. Which sample still contains living microorganisms?",
       "options": [
         "Samples B and D",
-        "Sample C only",
+        "Samples A and B",
         "Sample A only",
-        "Samples A and B"
+        "Sample C only"
       ],
       "marks": 1
     },

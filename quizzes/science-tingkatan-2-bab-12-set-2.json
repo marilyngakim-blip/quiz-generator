@@ -6,10 +6,10 @@
     {
       "q": "Natural satellites are objects that",
       "options": [
+        "give out their own light like stars",
         "fall onto the surface of the Earth",
-        "move around the Sun between Mars and Jupiter",
         "move around planets in their own orbits",
-        "give out their own light like stars"
+        "move around the Sun between Mars and Jupiter"
       ],
       "marks": 1
     },
@@ -18,18 +18,18 @@
       "options": [
         "The Moon",
         "The Sun",
-        "Mars",
-        "A comet"
+        "A comet",
+        "Mars"
       ],
       "marks": 1
     },
     {
       "q": "About how long does the Moon take to orbit the Earth once?",
       "options": [
+        "7 days",
         "24 hours",
-        "365 days",
         "27 days",
-        "7 days"
+        "365 days"
       ],
       "marks": 1
     },
@@ -37,19 +37,19 @@
       "q": "The Earth rotates from west to east. What do we see because of this?",
       "options": [
         "The Sun rises in the east and sets in the west",
-        "The Moon rises in the south",
+        "The Sun stays in the same place all day",
         "The Sun rises in the west and sets in the east",
-        "The Sun stays in the same place all day"
+        "The Moon rises in the south"
       ],
       "marks": 1
     },
     {
       "q": "Which two planets have a different direction of rotation from the other planets?",
       "options": [
-        "Jupiter and Saturn",
         "Earth and Mars",
+        "Mercury and Neptune",
         "Venus and Uranus",
-        "Mercury and Neptune"
+        "Jupiter and Saturn"
       ],
       "marks": 1
     },
@@ -57,8 +57,8 @@
       "q": "What is the gravity of the Earth?",
       "options": [
         "3.7 m s⁻²",
-        "1.0 m s⁻²",
         "24.79 m s⁻²",
+        "1.0 m s⁻²",
         "9.8 m s⁻²"
       ],
       "marks": 1
@@ -76,9 +76,9 @@
     {
       "q": "The Earth's atmosphere protects its surface from",
       "options": [
-        "heavy rain, strong winds and thick clouds in the sky",
-        "oxygen, water vapour and minerals in the air",
         "plants, animals and microorganisms from other planets",
+        "oxygen, water vapour and minerals in the air",
+        "heavy rain, strong winds and thick clouds in the sky",
         "solar wind, harmful ultraviolet rays and radiation"
       ],
       "marks": 1
@@ -88,29 +88,29 @@
       "options": [
         "Datuk Dr. Mazlan Othman",
         "Dr. Mahathir Mohamad",
-        "Dato' Dr. Sheikh Muszaphar Shukor",
-        "Tan Sri Dr. Jemilah Mahmood"
+        "Tan Sri Dr. Jemilah Mahmood",
+        "Dato' Dr. Sheikh Muszaphar Shukor"
       ],
       "marks": 1
     },
     {
-      "q": "The table shows the distance of some planets from the Sun and the time they take to orbit the Sun. What is the relationship?",
+      "q": "Based on the table, how long does Jupiter take to orbit the Sun?",
       "options": [
-        "The distance does not affect the time to orbit the Sun",
-        "The further the planet, the shorter the time to orbit the Sun",
-        "All the planets take the same time to orbit the Sun",
-        "The further the planet, the longer the time to orbit the Sun"
+        "365 days",
+        "164.8 years",
+        "88 days",
+        "11.9 years"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-12-set-2/S1_Q13.png"
     },
     {
-      "q": "Based on the same table, how long does Jupiter take to orbit the Sun?",
+      "q": "The table shows the distance of some planets from the Sun and the time they take to orbit the Sun. What is the relationship?",
       "options": [
-        "164.8 years",
-        "11.9 years",
-        "365 days",
-        "88 days"
+        "The further the planet, the shorter the time to orbit the Sun",
+        "The further the planet, the longer the time to orbit the Sun",
+        "The distance does not affect the time to orbit the Sun",
+        "All the planets take the same time to orbit the Sun"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-12-set-2/S1_Q13.png"
@@ -119,20 +119,9 @@
       "q": "The chart shows the average surface temperatures of the planets. Which planet does not follow the pattern of temperature and distance?",
       "options": [
         "Mars",
-        "Neptune",
         "Mercury",
+        "Neptune",
         "Venus"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-12-set-2/S1_Q15.png"
-    },
-    {
-      "q": "Why is Venus hotter than Mercury even though Venus is further from the Sun?",
-      "options": [
-        "It rotates faster than any other planet",
-        "It has no atmosphere to reflect sunlight",
-        "Its thick carbon dioxide atmosphere traps heat",
-        "It is closer to the Sun than Mercury"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-12-set-2/S1_Q15.png"
@@ -140,9 +129,9 @@
     {
       "q": "The table shows the mass, density and gravity of four planets. Why is the gravity of Jupiter much higher than the Earth's?",
       "options": [
+        "Jupiter is closer to the Sun than the Earth",
         "Jupiter has a higher density than the Earth",
         "Jupiter has an extremely high mass",
-        "Jupiter is closer to the Sun than the Earth",
         "Jupiter has more water than the Earth"
       ],
       "marks": 1,
@@ -151,49 +140,19 @@
     {
       "q": "The table shows the tilt and direction of rotation of some planets. What is X?",
       "options": [
-        "North to south",
+        "It does not rotate",
         "East to west",
         "West to east",
-        "It does not rotate"
+        "North to south"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-12-set-2/S1_Q19.png"
     },
     {
-      "q": "Mercury is extremely hot on the side facing the Sun but extremely cold on the dark side. Why?",
-      "options": [
-        "It has a thick atmosphere of carbon dioxide",
-        "It rotates very fast, once every hour",
-        "It is the furthest planet from the Sun",
-        "It has no atmosphere to trap and spread the heat"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Mars has an atmosphere, but its surface temperature changes greatly between −143°C and 35°C. Why?",
-      "options": [
-        "The pressure of its atmosphere is extremely low",
-        "It is closer to the Sun than the Earth",
-        "It has no atmosphere at all",
-        "Its atmosphere is thicker than the Earth's"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Predict what would happen if the Earth stopped rotating on its axis.",
-      "options": [
-        "The Earth would move much closer to the Sun and burn",
-        "Day and night would happen twice as fast as they do today",
-        "One side would have very long days, the other very long nights",
-        "The Moon would stop orbiting around the Earth at once"
-      ],
-      "marks": 1
-    },
-    {
       "q": "What will happen if the ecological footprint exceeds the ability of the Earth to renew its resources?",
       "options": [
-        "The Earth will be depleted of its resources",
         "The Earth will move further from the Sun",
+        "The Earth will be depleted of its resources",
         "The Earth will produce more resources",
         "The Earth will absorb all human wastes"
       ],
@@ -202,10 +161,51 @@
     {
       "q": "Which action helps to reduce our ecological footprint?",
       "options": [
-        "Burning more fossil fuels for energy",
-        "Using public transport and recycling waste",
         "Throwing away food every day",
-        "Cutting down forests for new houses"
+        "Cutting down forests for new houses",
+        "Burning more fossil fuels for energy",
+        "Using public transport and recycling waste"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Why is Venus hotter than Mercury even though Venus is further from the Sun?",
+      "options": [
+        "Its thick carbon dioxide atmosphere traps heat",
+        "It has no atmosphere to reflect sunlight",
+        "It is closer to the Sun than Mercury",
+        "It rotates faster than any other planet"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-12-set-2/S1_Q15.png"
+    },
+    {
+      "q": "Mercury is extremely hot on the side facing the Sun but extremely cold on the dark side. Why?",
+      "options": [
+        "It is the furthest planet from the Sun",
+        "It rotates very fast, once every hour",
+        "It has no atmosphere to trap and spread the heat",
+        "It has a thick atmosphere of carbon dioxide"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mars has an atmosphere, but its surface temperature changes greatly between −143°C and 35°C. Why?",
+      "options": [
+        "The pressure of its atmosphere is extremely low",
+        "It is closer to the Sun than the Earth",
+        "Its atmosphere is thicker than the Earth's",
+        "It has no atmosphere at all"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Predict what would happen if the Earth stopped rotating on its axis.",
+      "options": [
+        "The Earth would move much closer to the Sun and burn",
+        "One side would have very long days, the other very long nights",
+        "The Moon would stop orbiting around the Earth at once",
+        "Day and night would happen twice as fast as they do today"
       ],
       "marks": 1
     }

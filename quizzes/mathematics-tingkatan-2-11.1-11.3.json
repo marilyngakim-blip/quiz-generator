@@ -6,10 +6,10 @@
     {
       "q": "Before a transformation takes place, the original figure is called the",
       "options": [
-        "image",
+        "vector",
         "object",
-        "axis",
-        "vector"
+        "image",
+        "axis"
       ],
       "marks": 1
     },
@@ -26,18 +26,18 @@
     {
       "q": "Two objects are congruent if they have the same",
       "options": [
-        "position and orientation",
+        "size only",
         "shape and size",
         "shape only",
-        "size only"
+        "position and orientation"
       ],
       "marks": 1
     },
     {
       "q": "Under a reflection, which property of the image is NOT the same as the object?",
       "options": [
-        "Length of sides",
         "Shape",
+        "Length of sides",
         "Size",
         "Orientation"
       ],
@@ -46,8 +46,8 @@
     {
       "q": "Under a reflection, the image of a point that lies on the axis of reflection is",
       "options": [
-        "a point twice as far away",
         "a point on the x-axis",
+        "a point twice as far away",
         "the point itself",
         "the origin"
       ],
@@ -57,9 +57,9 @@
       "q": "Point P moves 3 units to the right and 4 units upwards. Translation vectors are written [horizontal, vertical]. Write this translation in vector form.",
       "options": [
         "[3, 4]",
-        "[3, −4]",
+        "[4, 3]",
         "[−3, 4]",
-        "[4, 3]"
+        "[3, −4]"
       ],
       "marks": 1
     },
@@ -67,9 +67,9 @@
       "q": "The diagram shows shape A and shapes P, Q, R and S drawn on a grid. Which shape is the image of A under a translation?",
       "options": [
         "P",
-        "Q",
+        "R",
         "S",
-        "R"
+        "Q"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q10.png"
@@ -78,20 +78,9 @@
       "q": "Based on the same diagram, which shape is NOT congruent to A?",
       "options": [
         "S",
+        "P",
         "R",
-        "P",
         "Q"
-      ],
-      "marks": 1,
-      "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q10.png"
-    },
-    {
-      "q": "Based on the same diagram, which shape is the image of A under a reflection?",
-      "options": [
-        "P",
-        "S",
-        "Q",
-        "R"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q10.png"
@@ -99,20 +88,41 @@
     {
       "q": "Find the translation that maps P (2, 9) to P' (3, 6).",
       "options": [
-        "[1, −3]",
         "[5, 15]",
-        "[1, 3]",
-        "[−1, 3]"
+        "[−1, 3]",
+        "[1, −3]",
+        "[1, 3]"
       ],
       "marks": 1
+    },
+    {
+      "q": "Which statement is a property of a reflection?",
+      "options": [
+        "The object and image are the same distance from the axis",
+        "The image is always bigger than the object",
+        "The image has the same orientation as the object",
+        "The object and image are on the same side of the axis"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Based on the same diagram, which shape is the image of A under a reflection?",
+      "options": [
+        "S",
+        "Q",
+        "P",
+        "R"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q10.png"
     },
     {
       "q": "The diagram shows triangle M and its image M' under a reflection. State the axis of reflection.",
       "options": [
         "x = 1",
+        "y = −1",
         "y = 1",
-        "y = 0",
-        "y = −1"
+        "y = 0"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q16.png"
@@ -120,10 +130,10 @@
     {
       "q": "Based on the same diagram, find the image of P (−3, 3) under the same reflection.",
       "options": [
-        "(3, 3)",
+        "(−3, 1)",
         "(−3, −3)",
-        "(−3, −1)",
-        "(−3, 1)"
+        "(3, 3)",
+        "(−3, −1)"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q16.png"
@@ -131,28 +141,18 @@
     {
       "q": "D (2, 2) is mapped to D' (4, 2) under a reflection. State the axis of reflection.",
       "options": [
-        "x = 2",
-        "y = 2",
         "x = 6",
-        "x = 3"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which statement is a property of a reflection?",
-      "options": [
-        "The image is always bigger than the object",
-        "The object and image are the same distance from the axis",
-        "The object and image are on the same side of the axis",
-        "The image has the same orientation as the object"
+        "x = 3",
+        "y = 2",
+        "x = 2"
       ],
       "marks": 1
     },
     {
       "q": "The diagram shows checker pieces A, B and C on a board. Agnes moves her piece from A to B. State this translation in the form [horizontal, vertical].",
       "options": [
-        "[−4, 2]",
         "[4, 2]",
+        "[−4, 2]",
         "[4, −2]",
         "[2, −4]"
       ],
@@ -160,32 +160,32 @@
       "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q22.png"
     },
     {
+      "q": "Point R (−2, 5) is reflected in the line x = 1. Find its image.",
+      "options": [
+        "(0, 5)",
+        "(4, 5)",
+        "(2, 5)",
+        "(−2, −3)"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Based on the same diagram, which single translation moves the piece directly from A to C?",
       "options": [
-        "[1, 4]",
-        "[1, −4]",
+        "[7, 0]",
         "[−1, 4]",
-        "[7, 0]"
+        "[1, 4]",
+        "[1, −4]"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q22.png"
     },
     {
-      "q": "Point R (−2, 5) is reflected in the line x = 1. Find its image.",
-      "options": [
-        "(−2, −3)",
-        "(2, 5)",
-        "(0, 5)",
-        "(4, 5)"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The diagram shows triangle ABC and its image A'B'C'. Describe the transformation.",
       "options": [
-        "Reflection in the line x = −1",
         "Reflection in the x-axis",
         "Translation [−5, 0]",
+        "Reflection in the line x = −1",
         "Reflection in the y-axis"
       ],
       "marks": 1,
@@ -194,8 +194,8 @@
     {
       "q": "A shape is translated by [3, 2] and then by [−5, 4]. Which single translation gives the same final image?",
       "options": [
-        "[−2, 2]",
         "[8, −2]",
+        "[−2, 2]",
         "[−15, 8]",
         "[−2, 6]"
       ],

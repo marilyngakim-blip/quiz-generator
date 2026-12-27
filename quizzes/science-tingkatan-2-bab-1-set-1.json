@@ -46,9 +46,9 @@
     {
       "q": "Which act bans the killing or trade of endemic and endangered animals and plants in Malaysia?",
       "options": [
-        "Fisheries Act 1985",
         "Environmental Quality Act 1974",
         "National Forestry Act 1984",
+        "Fisheries Act 1985",
         "Wildlife Protection Act 1972"
       ],
       "marks": 1
@@ -57,8 +57,8 @@
       "q": "Which of the following is an example of ex situ conservation?",
       "options": [
         "Botanical park",
-        "Marine park",
         "Forest reserve",
+        "Marine park",
         "National park"
       ],
       "marks": 1
@@ -67,40 +67,50 @@
       "q": "Invertebrates are animals",
       "options": [
         "without a backbone",
-        "covered with fur or hair",
+        "with a backbone",
         "that breathe through lungs",
-        "with a backbone"
+        "covered with fur or hair"
       ],
       "marks": 1
     },
     {
       "q": "A poikilotherm is an animal whose body temperature",
       "options": [
-        "is always lower than 0°C",
+        "is always higher than the surrounding temperature",
         "changes according to the surrounding temperature",
         "stays constant at all times",
-        "is always higher than the surrounding temperature"
+        "is always lower than 0°C"
       ],
       "marks": 1
     },
     {
       "q": "The diagram shows the classification of invertebrates. Which animal is most suitable for X?",
       "options": [
-        "Cockroach",
-        "Tapeworm",
         "Centipede",
+        "Tapeworm",
+        "Cockroach",
         "Snail"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-1-set-1/S1_Q13.png"
     },
     {
+      "q": "Mammals are different from birds because mammals",
+      "options": [
+        "are homeothermic",
+        "undergo internal fertilisation",
+        "breathe through lungs",
+        "give birth and nurse their young"
+      ],
+      "marks": 1
+    },
+    {
       "q": "The table shows the characteristics of four groups of vertebrates. Which animal belongs to group R?",
       "options": [
+        "Crocodile",
         "Duck",
-        "Eel",
         "Frog",
-        "Crocodile"
+        "Eel"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-1-set-1/S1_Q15.png"
@@ -108,10 +118,10 @@
     {
       "q": "Based on the same table, which groups undergo external fertilisation?",
       "options": [
-        "P and S",
+        "P and R",
         "Q and S",
-        "Q and R",
-        "P and R"
+        "P and S",
+        "Q and R"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-1-set-1/S1_Q15.png"
@@ -119,10 +129,10 @@
     {
       "q": "Based on the chart, how many more local bird species are there than migratory species?",
       "options": [
+        "140",
         "714",
         "470",
-        "330",
-        "140"
+        "330"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-1-set-1/S1_Q17.png"
@@ -131,9 +141,9 @@
       "q": "Based on the same chart, what is the total number of local species and local species with migratory characteristics?",
       "options": [
         "714",
-        "244",
         "470",
-        "574"
+        "574",
+        "244"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-1-set-1/S1_Q17.png"
@@ -141,10 +151,10 @@
     {
       "q": "The table shows the importance of biodiversity. What is X?",
       "options": [
-        "Education",
-        "Balance in nature",
         "Medical",
-        "Recreational places"
+        "Recreational places",
+        "Balance in nature",
+        "Education"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-1-set-1/S1_Q21.png"
@@ -152,61 +162,51 @@
     {
       "q": "Based on the same table, what is Y?",
       "options": [
-        "Recreational places",
-        "Medical",
         "Sources of food",
+        "Medical",
+        "Recreational places",
         "Balance in nature"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-1-set-1/S1_Q21.png"
     },
     {
-      "q": "Mammals are different from birds because mammals",
-      "options": [
-        "are homeothermic",
-        "breathe through lungs",
-        "give birth and nurse their young",
-        "undergo internal fertilisation"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Animal K is poikilothermic, breathes through lungs, has scales and lays eggs with a shell. Animal K is most likely a",
       "options": [
         "salamander",
         "turtle",
-        "grouper",
-        "frog"
+        "frog",
+        "grouper"
       ],
       "marks": 1
     },
     {
       "q": "A student says that a bat is a bird because it has wings and can fly. Which statement is correct?",
       "options": [
-        "The student is right because a bat lays eggs with a hard shell",
         "The student is right because all animals with wings are birds",
         "The student is wrong because a bat is a poikilothermic reptile",
+        "The student is right because a bat lays eggs with a hard shell",
         "The student is wrong because a bat has fur and nurses its young"
       ],
       "marks": 1
     },
     {
-      "q": "How does uncontrolled deforestation affect biodiversity?",
+      "q": "A forest is divided by a highway and the number of tapirs drops quickly. Which solution helps the tapirs the most without closing the highway?",
       "options": [
-        "Animals lose their habitats and may become extinct",
-        "The number of animal species in the forest increases rapidly",
-        "Endemic plants spread to more habitats around the world",
-        "The climate becomes more suitable for every organism"
+        "Build a wildlife crossing over the highway",
+        "Move all the tapirs to a small zoo",
+        "Build more rest areas along the highway",
+        "Cut more trees beside the highway"
       ],
       "marks": 1
     },
     {
       "q": "Frog spawn has no shell. Why must frogs lay their eggs in water?",
       "options": [
+        "The eggs need sunlight that only reaches water",
         "The eggs can only be fertilised by fish",
-        "The eggs are too heavy to stay on land",
         "The eggs would dry out on land",
-        "The eggs need sunlight that only reaches water"
+        "The eggs are too heavy to stay on land"
       ],
       "marks": 1
     }

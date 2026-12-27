@@ -16,8 +16,8 @@
     {
       "q": "What is the S.I. unit of force?",
       "options": [
-        "Newton metre (N m)",
         "Kilogram (kg)",
+        "Newton metre (N m)",
         "Joule (J)",
         "Newton (N)"
       ],
@@ -26,10 +26,10 @@
     {
       "q": "Which instrument is used to measure force?",
       "options": [
+        "Ammeter",
         "Metre rule",
-        "Thermometer",
         "Spring balance",
-        "Ammeter"
+        "Thermometer"
       ],
       "marks": 1
     },
@@ -37,27 +37,27 @@
       "q": "Gravitational force is the force that",
       "options": [
         "points towards the centre of the Earth",
-        "exists when a material is stretched",
+        "acts on objects floating on a fluid",
         "resists movement between two surfaces",
-        "acts on objects floating on a fluid"
+        "exists when a material is stretched"
       ],
       "marks": 1
     },
     {
       "q": "Frictional force acts",
       "options": [
-        "in the same direction of motion",
+        "towards the centre of the Earth",
         "only on objects floating in water",
         "in the opposite direction of motion",
-        "towards the centre of the Earth"
+        "in the same direction of motion"
       ],
       "marks": 1
     },
     {
       "q": "The force that exists when a spring is stretched or compressed is",
       "options": [
-        "buoyant force",
         "frictional force",
+        "buoyant force",
         "normal force",
         "elastic force"
       ],
@@ -66,18 +66,18 @@
     {
       "q": "Which of the following is an effect of force?",
       "options": [
-        "Changing the temperature of the air",
+        "Changing the colour of an object",
         "Changing the shape and size of an object",
-        "Changing the density of water",
-        "Changing the colour of an object"
+        "Changing the temperature of the air",
+        "Changing the density of water"
       ],
       "marks": 1
     },
     {
       "q": "What is a lever?",
       "options": [
-        "A spring that stores elastic energy",
         "A liquid that transmits pressure",
+        "A spring that stores elastic energy",
         "A wheel that turns on an axle",
         "A bar that rotates on a fixed point"
       ],
@@ -86,21 +86,31 @@
     {
       "q": "The diagram shows a book resting on a table. What is force P?",
       "options": [
+        "Elastic force",
         "Frictional force",
-        "Buoyant force",
         "Normal force",
-        "Elastic force"
+        "Buoyant force"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-8-set-1/S1_Q13.png"
     },
     {
+      "q": "The moment of force depends on",
+      "options": [
+        "the force applied and its perpendicular distance from the pivot",
+        "the mass of the pivot and the colour of the bar that is used",
+        "the length of the bar only and not on the force that is applied",
+        "the speed of the object and the density of the bar that is used"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Based on the same diagram, why does the book remain stationary?",
       "options": [
         "The weight and force P have the same magnitude but opposite directions",
-        "The weight is larger than force P, so the book stays on the table",
         "Force P is larger than the weight of the book resting on the table",
-        "There is no force acting on the book when it is not moving"
+        "There is no force acting on the book when it is not moving",
+        "The weight is larger than force P, so the book stays on the table"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-8-set-1/S1_Q13.png"
@@ -108,10 +118,10 @@
     {
       "q": "The table shows the densities of some materials. Which material floats on water?",
       "options": [
-        "Cork",
-        "Mercury",
         "Glycerine",
-        "Iron"
+        "Mercury",
+        "Iron",
+        "Cork"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-8-set-1/S1_Q16.png"
@@ -120,9 +130,9 @@
       "q": "The table shows the results of Activity 8.4. Which object floats on water?",
       "options": [
         "Glass bottle lid",
+        "Squash ball",
         "Rubber stopper",
-        "Plasticine",
-        "Squash ball"
+        "Plasticine"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-8-set-1/S1_Q19.png"
@@ -130,41 +140,42 @@
     {
       "q": "The diagram shows a lever. Which tool uses the same class of lever?",
       "options": [
-        "Scissors",
         "Fishing rod",
-        "Wheelbarrow",
-        "Can opener"
+        "Scissors",
+        "Can opener",
+        "Wheelbarrow"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-8-set-1/S1_Q20.png"
     },
     {
-      "q": "The moment of force depends on",
-      "options": [
-        "the force applied and its perpendicular distance from the pivot",
-        "the mass of the pivot and the colour of the bar that is used",
-        "the speed of the object and the density of the bar that is used",
-        "the length of the bar only and not on the force that is applied"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The table shows the positions of the fulcrum (F), load (L) and effort (E) in three levers. Which statement about lever Q is correct?",
       "options": [
-        "It is a first class lever, like a pair of scissors",
         "It is a second class lever, like a pair of ice tongs",
         "It is a third class lever, like a fishing rod",
+        "It is a first class lever, like a pair of scissors",
         "It is a second class lever, like a wheelbarrow"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-8-set-1/S1_Q22.png"
     },
     {
+      "q": "Based on the density table, which statement is correct?",
+      "options": [
+        "Gold floats on mercury",
+        "Iron floats on mercury",
+        "Glycerine floats on water",
+        "Cork sinks in water"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-8-set-1/S1_Q16.png"
+    },
+    {
       "q": "The diagram shows a spanner used to tighten a nut. What is the moment of force?",
       "options": [
+        "1.6 N m",
         "1 000 N m",
         "10 N m",
-        "1.6 N m",
         "65 N m"
       ],
       "marks": 1,
@@ -173,18 +184,18 @@
     {
       "q": "Two identical trolleys touching each other with a compressed spring between them are released. What happens?",
       "options": [
-        "They move the same distance in the same direction",
-        "They move different distances in the same direction",
         "They move the same distance in opposite directions",
-        "Only the first trolley moves while the other stays"
+        "They move different distances in the same direction",
+        "Only the first trolley moves while the other stays",
+        "They move the same distance in the same direction"
       ],
       "marks": 1
     },
     {
       "q": "The diagram shows a stone hung on a spring balance in air and in water. What is the buoyant force on the stone?",
       "options": [
-        "2 N",
         "8 N",
+        "2 N",
         "15 N",
         "1.67 N"
       ],
@@ -192,23 +203,12 @@
       "image": "img/science-tingkatan-2-bab-8-set-1/S1_Q25.png"
     },
     {
-      "q": "Based on the density table, which statement is correct?",
-      "options": [
-        "Cork sinks in water",
-        "Iron floats on mercury",
-        "Glycerine floats on water",
-        "Gold floats on mercury"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-8-set-1/S1_Q16.png"
-    },
-    {
       "q": "The diagram shows two children on a balanced see-saw. What is the distance d?",
       "options": [
         "1.1 m",
         "2.0 m",
-        "1.5 m",
-        "0.5 m"
+        "0.5 m",
+        "1.5 m"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-8-set-1/S1_Q27.png"

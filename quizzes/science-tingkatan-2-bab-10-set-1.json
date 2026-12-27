@@ -18,8 +18,8 @@
       "options": [
         "a vacuum",
         "air",
-        "water",
-        "steel"
+        "steel",
+        "water"
       ],
       "marks": 1
     },
@@ -27,19 +27,19 @@
       "q": "Which surface is a good sound absorber?",
       "options": [
         "Glass window",
-        "Marble tile",
+        "Concrete wall",
         "Carpet",
-        "Concrete wall"
+        "Marble tile"
       ],
       "marks": 1
     },
     {
       "q": "Hard and smooth surfaces are",
       "options": [
-        "poor sound reflectors",
-        "good sound reflectors",
         "not affected by sound",
-        "good sound absorbers"
+        "good sound reflectors",
+        "good sound absorbers",
+        "poor sound reflectors"
       ],
       "marks": 1
     },
@@ -57,9 +57,9 @@
       "q": "What is the unit of frequency?",
       "options": [
         "Hertz (Hz)",
+        "Decibel (dB)",
         "Metre (m)",
-        "Joule (J)",
-        "Decibel (dB)"
+        "Joule (J)"
       ],
       "marks": 1
     },
@@ -68,8 +68,8 @@
       "options": [
         "Vocal cords",
         "Tongue",
-        "Lungs",
-        "Eardrum"
+        "Eardrum",
+        "Lungs"
       ],
       "marks": 1
     },
@@ -77,19 +77,40 @@
       "q": "The Doppler effect is",
       "options": [
         "an apparent change in frequency caused by a moving source or observer",
+        "a sound that is reflected from a hard surface back to the listener",
         "a sound with a frequency of more than 20 000 Hz",
-        "the loss of hearing sensitivity as a person grows older",
-        "a sound that is reflected from a hard surface back to the listener"
+        "the loss of hearing sensitivity as a person grows older"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The table shows the results of Activity 10.2. What is X?",
+      "options": [
+        "Increases",
+        "Becomes zero",
+        "Decreases",
+        "No change"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-10-set-1/S1_Q19.png"
+    },
+    {
+      "q": "Compared with the mooing of a cow, the squeaking of a rat has",
+      "options": [
+        "a lower pitch",
+        "a higher frequency",
+        "a lower frequency",
+        "no vibration"
       ],
       "marks": 1
     },
     {
       "q": "The diagram shows an alarm clock ringing in a bell jar. When the air is pumped out, the sound becomes softer. Why?",
       "options": [
-        "Sound needs a medium to propagate",
-        "The bell jar absorbs the sound",
+        "Sound travels faster in a vacuum",
         "The alarm clock stops vibrating",
-        "Sound travels faster in a vacuum"
+        "The bell jar absorbs the sound",
+        "Sound needs a medium to propagate"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-10-set-1/S1_Q13.png"
@@ -97,9 +118,9 @@
     {
       "q": "The chart shows the speed of sound in three media, P, Q and R. Which medium is most likely steel?",
       "options": [
+        "P and Q",
         "Q",
         "R",
-        "P and Q",
         "P"
       ],
       "marks": 1,
@@ -108,8 +129,8 @@
     {
       "q": "The diagram shows four sound waveforms. Which waveform produces the loudest sound?",
       "options": [
-        "S",
         "P",
+        "S",
         "R",
         "Q"
       ],
@@ -117,22 +138,11 @@
       "image": "img/science-tingkatan-2-bab-10-set-1/S1_Q17.png"
     },
     {
-      "q": "The table shows the results of Activity 10.2. What is X?",
-      "options": [
-        "Becomes zero",
-        "Decreases",
-        "Increases",
-        "No change"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-10-set-1/S1_Q19.png"
-    },
-    {
       "q": "Based on the same table, what is Y?",
       "options": [
         "Softer sound",
-        "No sound",
         "Lower pitch",
+        "No sound",
         "Higher pitch"
       ],
       "marks": 1,
@@ -141,9 +151,9 @@
     {
       "q": "The table shows the results of Activity 10.1 B. Which surface is the best sound absorber?",
       "options": [
+        "All the same",
         "Wooden plank",
         "Metal sheet",
-        "All the same",
         "Towel"
       ],
       "marks": 1,
@@ -153,19 +163,9 @@
       "q": "The walls of cinema halls are covered with softboards. What is the purpose?",
       "options": [
         "To change the pitch of the sound",
-        "To reflect sound so it becomes louder",
         "To make the sound travel faster",
+        "To reflect sound so it becomes louder",
         "To absorb sound and reduce echoes"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Compared with the mooing of a cow, the squeaking of a rat has",
-      "options": [
-        "a lower pitch",
-        "no vibration",
-        "a lower frequency",
-        "a higher frequency"
       ],
       "marks": 1
     },
@@ -174,8 +174,8 @@
       "options": [
         "Observer A hears a softer sound with a lower pitch",
         "Observer A hears a higher pitch than observer B",
-        "Observer B hears a higher pitch than observer A",
-        "Both observers hear the same pitch"
+        "Both observers hear the same pitch",
+        "Observer B hears a higher pitch than observer A"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-10-set-1/S1_Q23.png"
@@ -183,10 +183,10 @@
     {
       "q": "Based on the chart, P is air. How long does sound take to travel 1 700 m in air?",
       "options": [
-        "0.2 s",
         "1.1 s",
+        "578 000 s",
         "5 s",
-        "578 000 s"
+        "0.2 s"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-10-set-1/S1_Q15.png"
@@ -194,20 +194,20 @@
     {
       "q": "An astronaut in space cannot hear an explosion outside the spacecraft. Why?",
       "options": [
-        "Sound travels too fast in space to be heard",
-        "There is no medium in space for sound to travel",
         "The spacecraft reflects all the sound",
+        "There is no medium in space for sound to travel",
+        "Sound travels too fast in space to be heard",
         "The explosion does not produce any vibration"
       ],
       "marks": 1
     },
     {
-      "q": "Which statements about sound waves are correct? I. Sound requires a medium to propagate II. Sound travels slowest in gases III. Sound can be reflected and absorbed IV. Sound travels fastest in a vacuum",
+      "q": "A man sees lightning and hears the thunder 3 s later. The speed of sound is 340 m s⁻¹. How far away is the lightning, and why is it seen first?",
       "options": [
-        "I, III and IV only",
-        "II and IV only",
-        "I, II and III only",
-        "I and IV only"
+        "113 m, because light travels faster than sound",
+        "113 m, because sound travels faster than light",
+        "1 020 m, because light travels faster than sound",
+        "1 020 m, because sound travels faster than light"
       ],
       "marks": 1
     }

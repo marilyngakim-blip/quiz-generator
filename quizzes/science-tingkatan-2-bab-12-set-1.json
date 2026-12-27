@@ -6,10 +6,10 @@
     {
       "q": "Which planet is the closest to the Sun?",
       "options": [
-        "Mars",
         "Earth",
+        "Venus",
         "Mercury",
-        "Venus"
+        "Mars"
       ],
       "marks": 1
     },
@@ -17,8 +17,8 @@
       "q": "What is one light year?",
       "options": [
         "The distance travelled by light in one year",
-        "The time taken by the Earth to orbit the Sun",
         "The average distance between the Earth and the Sun",
+        "The time taken by the Earth to orbit the Sun",
         "The time taken by light to reach the Earth"
       ],
       "marks": 1
@@ -26,20 +26,20 @@
     {
       "q": "Which planet is known as the 'Red Planet'?",
       "options": [
-        "Venus",
-        "Mars",
         "Mercury",
-        "Jupiter"
+        "Mars",
+        "Jupiter",
+        "Venus"
       ],
       "marks": 1
     },
     {
       "q": "Since 2006, Pluto has been known as a",
       "options": [
-        "moon",
+        "giant planet",
         "comet",
         "dwarf planet",
-        "giant planet"
+        "moon"
       ],
       "marks": 1
     },
@@ -47,9 +47,9 @@
       "q": "1 astronomical unit (A.U.) is equal to",
       "options": [
         "1.5 × 10⁸ km",
-        "3.0 × 10⁵ km",
         "1.5 × 10¹² km",
-        "9.5 × 10¹² km"
+        "9.5 × 10¹² km",
+        "3.0 × 10⁵ km"
       ],
       "marks": 1
     },
@@ -57,9 +57,9 @@
       "q": "Light travels at a speed of about",
       "options": [
         "300 000 km every second",
-        "300 km every second",
+        "9.5 km every second",
         "150 million km every second",
-        "9.5 km every second"
+        "300 km every second"
       ],
       "marks": 1
     },
@@ -67,8 +67,8 @@
       "q": "How many moons does Mars have?",
       "options": [
         "One",
-        "Sixty-two",
         "None",
+        "Sixty-two",
         "Two"
       ],
       "marks": 1
@@ -88,8 +88,8 @@
       "options": [
         "Jupiter",
         "Saturn",
-        "Uranus",
-        "Mars"
+        "Mars",
+        "Uranus"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-12-set-1/S1_Q13.png"
@@ -98,9 +98,9 @@
       "q": "Based on the same diagram, the asteroid belt lies between which two planets?",
       "options": [
         "Jupiter and Saturn",
-        "Earth and Mars",
+        "Venus and Earth",
         "Mars and Jupiter",
-        "Venus and Earth"
+        "Earth and Mars"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-12-set-1/S1_Q13.png"
@@ -108,9 +108,9 @@
     {
       "q": "The table shows the distances of some planets from the Sun. What is X?",
       "options": [
-        "3.42 A.U.",
-        "0.66 A.U.",
         "2.28 A.U.",
+        "0.66 A.U.",
+        "3.42 A.U.",
         "1.52 A.U."
       ],
       "marks": 1,
@@ -130,10 +130,10 @@
     {
       "q": "The table shows the main atmospheric content of four planets. Which planet is P?",
       "options": [
-        "Venus",
+        "Earth",
         "Mercury",
-        "Jupiter",
-        "Earth"
+        "Venus",
+        "Jupiter"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-12-set-1/S1_Q19.png"
@@ -141,9 +141,9 @@
     {
       "q": "Based on the same table, which planet is R?",
       "options": [
+        "Mars",
         "Jupiter",
         "Venus",
-        "Mars",
         "Earth"
       ],
       "marks": 1,
@@ -161,12 +161,23 @@
       "image": "img/science-tingkatan-2-bab-12-set-1/S1_Q21.png"
     },
     {
+      "q": "Based on the distance table, what is Y?",
+      "options": [
+        "7.78 A.U.",
+        "11.67 A.U.",
+        "1.93 A.U.",
+        "5.19 A.U."
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-12-set-1/S1_Q15.png"
+    },
+    {
       "q": "Why does the sky on Mercury appear dark even though it is close to the Sun?",
       "options": [
-        "The Sun does not shine on Mercury at all",
         "It rotates much too fast for light to reach it",
-        "It is covered with very thick and dark clouds",
-        "It has no atmosphere, so light cannot be scattered"
+        "It has no atmosphere, so light cannot be scattered",
+        "The Sun does not shine on Mercury at all",
+        "It is covered with very thick and dark clouds"
       ],
       "marks": 1
     },
@@ -174,40 +185,29 @@
       "q": "Jupiter is said to be the protector of the Earth. Why?",
       "options": [
         "It gives the Earth the oxygen that we breathe",
-        "Its strong gravity deflects huge objects from the Earth",
         "It blocks the heat of the Sun from reaching the Earth",
-        "Its rings shield the Earth from ultraviolet rays"
+        "Its rings shield the Earth from ultraviolet rays",
+        "Its strong gravity deflects huge objects from the Earth"
       ],
       "marks": 1
-    },
-    {
-      "q": "Based on the distance table, what is Y?",
-      "options": [
-        "1.93 A.U.",
-        "7.78 A.U.",
-        "11.67 A.U.",
-        "5.19 A.U."
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-12-set-1/S1_Q15.png"
     },
     {
       "q": "A star is 1.9 × 10¹³ km away from the Earth. What is its distance in light years? (1 ly = 9.5 × 10¹² km)",
       "options": [
-        "20 ly",
         "1.8 ly",
+        "0.5 ly",
         "2 ly",
-        "0.5 ly"
+        "20 ly"
       ],
       "marks": 1
     },
     {
-      "q": "Which statements about the planets are correct? I. Mercury is the smallest planet II. Venus rotates from east to west III. Uranus has a ring system IV. Neptune takes the shortest time to orbit the Sun",
+      "q": "A new planet is found between Mars and Jupiter. Using the pattern in the solar system, which prediction is the most reasonable?",
       "options": [
-        "II and IV only",
-        "I and IV only",
-        "I, II and III only",
-        "I, III and IV only"
+        "It takes a shorter time than Mars to orbit the Sun",
+        "It is closer to the Sun than Mars and the Earth",
+        "It takes longer than Mars to orbit the Sun",
+        "It takes a longer time than Jupiter to orbit the Sun"
       ],
       "marks": 1
     }

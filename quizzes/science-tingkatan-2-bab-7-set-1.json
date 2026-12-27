@@ -17,8 +17,8 @@
       "q": "What is the S.I. unit for energy?",
       "options": [
         "Joule (J)",
-        "Volt (V)",
         "Watt (W)",
+        "Volt (V)",
         "Ampere (A)"
       ],
       "marks": 1
@@ -27,9 +27,9 @@
       "q": "Which form of energy is stored in a compressed spring?",
       "options": [
         "Elastic potential energy",
-        "Gravitational potential energy",
+        "Kinetic energy",
         "Chemical energy",
-        "Kinetic energy"
+        "Gravitational potential energy"
       ],
       "marks": 1
     },
@@ -37,19 +37,19 @@
       "q": "Energy obtained from hot rocks deep under the surface of the Earth is called",
       "options": [
         "nuclear energy",
-        "wave energy",
+        "biomass energy",
         "geothermal energy",
-        "biomass energy"
+        "wave energy"
       ],
       "marks": 1
     },
     {
       "q": "Electric charges consist of",
       "options": [
+        "protons and neutrons",
         "atoms and molecules",
-        "neutrons and electrons",
         "protons and electrons",
-        "protons and neutrons"
+        "neutrons and electrons"
       ],
       "marks": 1
     },
@@ -77,29 +77,18 @@
       "q": "Which instrument is used to measure electric current?",
       "options": [
         "Ammeter",
-        "Electroscope",
         "Rheostat",
+        "Electroscope",
         "Voltmeter"
       ],
       "marks": 1
     },
     {
-      "q": "The diagram shows the charges on three objects, P, Q and R. Which object is positively charged?",
+      "q": "Based on the diagram, which object is neutral?",
       "options": [
-        "P and Q",
-        "Q",
-        "P",
-        "R"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-7-set-1/S1_Q13.png"
-    },
-    {
-      "q": "Based on the same diagram, which object is neutral?",
-      "options": [
-        "R",
-        "P",
         "P and R",
+        "P",
+        "R",
         "Q"
       ],
       "marks": 1,
@@ -108,21 +97,32 @@
     {
       "q": "The diagram shows a negatively charged rod brought near an electroscope. What is X?",
       "options": [
-        "Gold leaf",
-        "Glass case",
+        "Metal cap",
         "Insulator",
-        "Metal cap"
+        "Glass case",
+        "Gold leaf"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-7-set-1/S1_Q15.png"
     },
     {
+      "q": "The diagram shows the charges on three objects, P, Q and R. Which object is positively charged?",
+      "options": [
+        "R",
+        "P",
+        "Q",
+        "P and Q"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-7-set-1/S1_Q13.png"
+    },
+    {
       "q": "Based on the same diagram, why does X diverge?",
       "options": [
         "The gold leaf and its stem receive the same charges, which repel",
-        "Electric current flows from the rod through the insulator",
         "The gold leaf and its stem receive opposite charges, which attract",
-        "The gold leaf becomes heavier because of the extra charges"
+        "The gold leaf becomes heavier because of the extra charges",
+        "Electric current flows from the rod through the insulator"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-7-set-1/S1_Q15.png"
@@ -130,9 +130,9 @@
     {
       "q": "The diagram shows a building during a thunderstorm. What is the function of X?",
       "options": [
-        "To produce electric charges in the clouds above the building",
         "To store the electric charges from lightning for later use",
         "To push the charged clouds away from the building",
+        "To produce electric charges in the clouds above the building",
         "To provide a path for electric charges to flow into the ground"
       ],
       "marks": 1,
@@ -141,10 +141,10 @@
     {
       "q": "The table shows the results of Experiment 7.1. What can be concluded?",
       "options": [
-        "The longer the wire, the higher the voltage of the dry cell",
+        "The length of the wire does not affect the current at all",
         "The longer the wire, the higher the resistance and the smaller the current",
         "The longer the wire, the lower the resistance and the larger the current",
-        "The length of the wire does not affect the current at all"
+        "The longer the wire, the higher the voltage of the dry cell"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-7-set-1/S1_Q19.png"
@@ -152,10 +152,10 @@
     {
       "q": "How should a voltmeter be connected to measure the voltage across a bulb?",
       "options": [
-        "In series with the bulb",
+        "In series with the dry cell only",
         "In parallel with the bulb",
-        "Between the switch and the ammeter",
-        "In series with the dry cell only"
+        "In series with the bulb",
+        "Between the switch and the ammeter"
       ],
       "marks": 1
     },
@@ -173,10 +173,10 @@
     {
       "q": "The graph shows the relationship between current and voltage for a conductor. What is the resistance of the conductor?",
       "options": [
-        "45 Ω",
+        "0.05 Ω",
         "20 Ω",
         "0.45 Ω",
-        "0.05 Ω"
+        "45 Ω"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-7-set-1/S1_Q24.png"
@@ -184,21 +184,21 @@
     {
       "q": "Based on the pattern in the table of Experiment 7.1, predict the ammeter reading when the length of the nichrome wire is 80 cm.",
       "options": [
+        "0.18 A",
         "0.10 A",
-        "0.80 A",
         "0.15 A",
-        "0.18 A"
+        "0.80 A"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-7-set-1/S1_Q19.png"
     },
     {
-      "q": "Which statements about lightning are correct? I. Friction between clouds and air charges the clouds II. The bottom part of the cloud is negatively charged III. Negative charges in the cloud are attracted to positive charges on the ground IV. A lightning conductor stores the electric charges",
+      "q": "A student doubles the voltage across a fixed resistor. What happens to the current, and why?",
       "options": [
-        "I, III and IV only",
-        "II and IV only",
-        "I, II and III only",
-        "I and IV only"
+        "It stays the same, because the resistor does not change",
+        "It halves, because current is inversely proportional to voltage",
+        "It doubles, because current is proportional to voltage",
+        "It becomes zero, because the resistance becomes too high"
       ],
       "marks": 1
     },
@@ -207,8 +207,8 @@
       "options": [
         "0.25 A",
         "0.5 A",
-        "18 A",
-        "2.0 A"
+        "2.0 A",
+        "18 A"
       ],
       "marks": 1
     }

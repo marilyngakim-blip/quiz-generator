@@ -7,8 +7,8 @@
       "q": "What is the density of pure water?",
       "options": [
         "0.5 g cm⁻³",
-        "1.5 g cm⁻³",
         "10 g cm⁻³",
+        "1.5 g cm⁻³",
         "1 g cm⁻³"
       ],
       "marks": 1
@@ -16,10 +16,10 @@
     {
       "q": "Pure water is",
       "options": [
-        "colourless, odourless and slightly salty",
+        "light blue, odourless and tasteless",
         "colourless, odourless and slightly sweet",
         "colourless, odourless and tasteless",
-        "light blue, odourless and tasteless"
+        "colourless, odourless and slightly salty"
       ],
       "marks": 1
     },
@@ -28,8 +28,8 @@
       "options": [
         "evaporation",
         "surface tension",
-        "density of air",
-        "capillary action"
+        "capillary action",
+        "density of air"
       ],
       "marks": 1
     },
@@ -37,8 +37,8 @@
       "q": "The attractive force between different molecules is called",
       "options": [
         "surface tension",
-        "frictional force",
         "cohesive force",
+        "frictional force",
         "adhesive force"
       ],
       "marks": 1
@@ -47,9 +47,9 @@
       "q": "Water is a compound made up of the elements",
       "options": [
         "hydrogen and oxygen",
+        "carbon and oxygen",
         "oxygen and nitrogen",
-        "hydrogen and carbon",
-        "carbon and oxygen"
+        "hydrogen and carbon"
       ],
       "marks": 1
     },
@@ -66,9 +66,9 @@
     {
       "q": "Dry cobalt chloride paper is ____ and turns ____ when wet.",
       "options": [
-        "white; blue",
-        "pink; blue",
         "blue; white",
+        "pink; blue",
+        "white; blue",
         "blue; pink"
       ],
       "marks": 1
@@ -77,9 +77,9 @@
       "q": "Which of the following is an application of the evaporation of water?",
       "options": [
         "Getting sea salt from seawater",
-        "Stirring sugar into hot tea",
         "Making ice cubes in a freezer",
-        "Melting butter in a hot pan"
+        "Melting butter in a hot pan",
+        "Stirring sugar into hot tea"
       ],
       "marks": 1
     },
@@ -87,20 +87,9 @@
       "q": "The diagram shows changes in the state of water. What is process P?",
       "options": [
         "Sublimation",
-        "Condensation",
+        "Freezing",
         "Melting",
-        "Freezing"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q13.png"
-    },
-    {
-      "q": "Based on the same diagram, what is process Q, and is heat absorbed or released?",
-      "options": [
-        "Boiling; heat is absorbed",
-        "Condensation; heat is released",
-        "Condensation; heat is absorbed",
-        "Evaporation; heat is released"
+        "Condensation"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q13.png"
@@ -108,19 +97,30 @@
     {
       "q": "The diagram shows the electrolysis of water. Which gas is collected in cylinder K?",
       "options": [
+        "Carbon dioxide",
         "Oxygen",
-        "Chlorine",
         "Hydrogen",
-        "Carbon dioxide"
+        "Chlorine"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q15.png"
     },
     {
+      "q": "Based on the same diagram, what is process Q, and is heat absorbed or released?",
+      "options": [
+        "Condensation; heat is released",
+        "Condensation; heat is absorbed",
+        "Boiling; heat is absorbed",
+        "Evaporation; heat is released"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q13.png"
+    },
+    {
       "q": "The graph shows the temperatures of K and L when they are heated. What is the boiling point of L?",
       "options": [
-        "98°C",
         "100°C",
+        "98°C",
         "102°C",
         "80°C"
       ],
@@ -128,23 +128,12 @@
       "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q17.png"
     },
     {
-      "q": "Based on the same graph, what can be concluded?",
-      "options": [
-        "Impurities do not affect the boiling point",
-        "Impurities raise the boiling point of water",
-        "Salt water boils faster than distilled water",
-        "Impurities lower the boiling point of water"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q17.png"
-    },
-    {
       "q": "The table shows the results of an experiment. What is the manipulated variable?",
       "options": [
-        "Temperature of the surroundings",
+        "Time taken for the paper to dry",
         "Exposed surface area of water",
         "Humidity of the surrounding air",
-        "Time taken for the paper to dry"
+        "Temperature of the surroundings"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q20.png"
@@ -153,20 +142,9 @@
       "q": "The diagram shows three beakers of copper(II) sulphate solution. Which beaker contains a saturated solution?",
       "options": [
         "P and Q",
-        "P",
         "R",
+        "P",
         "Q"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q22.png"
-    },
-    {
-      "q": "Based on the same diagram, which statement about the solution in P is correct?",
-      "options": [
-        "It is a dilute solution that can dissolve more solute",
-        "It is a concentrated solution with excess solute",
-        "It is a saturated solution that forms a precipitate",
-        "It is a suspension that does not let light through"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q22.png"
@@ -174,10 +152,10 @@
     {
       "q": "The table shows the properties of two mixtures, X and Y. Which could be mixture Y?",
       "options": [
-        "Chalk powder in water",
-        "Table salt in water",
         "Copper(II) sulphate in water",
-        "Sugar in water"
+        "Sugar in water",
+        "Chalk powder in water",
+        "Table salt in water"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q24.png"
@@ -185,18 +163,39 @@
     {
       "q": "Why are a few drops of dilute hydrochloric acid added to the distilled water in the electrolysis of water?",
       "options": [
-        "To produce chlorine gas at the anode quickly",
-        "To change the colour of the water so it can be seen",
         "To let electric current flow through the water easily",
+        "To change the colour of the water so it can be seen",
+        "To produce chlorine gas at the anode quickly",
         "To lower the boiling point of the water in the cell"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Based on the same graph, what can be concluded?",
+      "options": [
+        "Impurities raise the boiling point of water",
+        "Impurities do not affect the boiling point",
+        "Impurities lower the boiling point of water",
+        "Salt water boils faster than distilled water"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-5-set-1/S1_Q17.png"
+    },
+    {
+      "q": "Salt water boils at 102°C and pure water at 100°C. A student heats a clear liquid and it boils at 104°C. What is the best conclusion?",
+      "options": [
+        "The liquid contains no dissolved solids",
+        "The liquid is distilled water with ice",
+        "The liquid contains dissolved impurities",
+        "The liquid is pure water at sea level"
       ],
       "marks": 1
     },
     {
       "q": "Why do we feel cold when sweat evaporates from our skin?",
       "options": [
-        "Water molecules release heat to the body as they evaporate",
         "Sweat raises the temperature of the surrounding air",
+        "Water molecules release heat to the body as they evaporate",
         "Sweat makes the skin a better conductor of heat",
         "Water molecules absorb heat from the body to evaporate"
       ],
@@ -205,9 +204,9 @@
     {
       "q": "A farmer wants his wet paddy to dry as quickly as possible. What is the best condition?",
       "options": [
-        "Pile it up high in a cool and closed store",
-        "Pile it up high on a hot, dry and windy day",
         "Spread it thinly on a cool, humid and still day",
+        "Pile it up high on a hot, dry and windy day",
+        "Pile it up high in a cool and closed store",
         "Spread it thinly on a hot, dry and windy day"
       ],
       "marks": 1

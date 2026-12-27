@@ -6,10 +6,10 @@
     {
       "q": "Plants are classified into two main groups, namely",
       "options": [
-        "vertebrates and invertebrates",
+        "producers and decomposers",
         "flowering and non-flowering plants",
-        "poikilotherms and homeotherms",
-        "producers and decomposers"
+        "vertebrates and invertebrates",
+        "poikilotherms and homeotherms"
       ],
       "marks": 1
     },
@@ -17,18 +17,18 @@
       "q": "Moss is a plant that",
       "options": [
         "is non-vascular and reproduces by spores",
-        "is vascular and reproduces by cones",
+        "has flowers that become fruits",
         "has true roots, stems and leaves",
-        "has flowers that become fruits"
+        "is vascular and reproduces by cones"
       ],
       "marks": 1
     },
     {
       "q": "A conifer reproduces by",
       "options": [
-        "producing flowers",
-        "budding",
         "producing spores",
+        "budding",
+        "producing flowers",
         "bearing cones"
       ],
       "marks": 1
@@ -36,8 +36,8 @@
     {
       "q": "Vascular plants have a vascular system that",
       "options": [
-        "absorbs sunlight to carry out photosynthesis",
         "stores food in the seed for germination later",
+        "absorbs sunlight to carry out photosynthesis",
         "produces spores for reproduction in damp places",
         "transports water and food throughout the plant"
       ],
@@ -46,10 +46,10 @@
     {
       "q": "A seed with one cotyledon is known as a",
       "options": [
-        "conifer",
+        "dicotyledon",
         "monocotyledon",
         "fern",
-        "dicotyledon"
+        "conifer"
       ],
       "marks": 1
     },
@@ -58,8 +58,8 @@
       "options": [
         "no veins",
         "parallel veins",
-        "needle-like veins",
-        "network-like veins"
+        "network-like veins",
+        "needle-like veins"
       ],
       "marks": 1
     },
@@ -67,9 +67,9 @@
       "q": "Which plant is a dicotyledon?",
       "options": [
         "Maize plant",
-        "Orchid plant",
+        "Paddy plant",
         "Tomato plant",
-        "Paddy plant"
+        "Orchid plant"
       ],
       "marks": 1
     },
@@ -84,12 +84,33 @@
       "marks": 1
     },
     {
+      "q": "The table compares monocotyledons and dicotyledons. What is X?",
+      "options": [
+        "Fibrous root",
+        "Woody root",
+        "Network-like root",
+        "Tap root"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-1-set-2/S1_Q17.png"
+    },
+    {
+      "q": "Gnetum sp. (melinjo) is a plant that is",
+      "options": [
+        "non-flowering, non-vascular and produces spores",
+        "flowering, dicotyledon and has tap roots",
+        "non-flowering, vascular and produces seeds",
+        "flowering, monocotyledon and woody"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Based on the dichotomous key, which animal is poikilothermic, has scaly skin and does not have fins?",
       "options": [
-        "Crocodile",
-        "Tilapia",
         "Eagle",
-        "Frog"
+        "Frog",
+        "Tilapia",
+        "Crocodile"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-1-set-2/S1_Q13.png"
@@ -97,10 +118,10 @@
     {
       "q": "Based on the same key, which characteristic separates the eagle from the cat?",
       "options": [
-        "Scaly or moist skin",
         "Presence of fins",
-        "Feathers or fur",
-        "Body temperature"
+        "Scaly or moist skin",
+        "Body temperature",
+        "Feathers or fur"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-1-set-2/S1_Q13.png"
@@ -108,32 +129,21 @@
     {
       "q": "Based on the dichotomous key, what is plant P?",
       "options": [
+        "Fern",
         "Maize plant",
         "Moss",
-        "Fern",
         "Pine tree"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-1-set-2/S1_Q15.png"
     },
     {
-      "q": "The table compares monocotyledons and dicotyledons. What is X?",
-      "options": [
-        "Network-like root",
-        "Woody root",
-        "Tap root",
-        "Fibrous root"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-1-set-2/S1_Q17.png"
-    },
-    {
       "q": "Based on the same comparison table, what is Y?",
       "options": [
-        "Parallel",
         "Non-woody",
-        "Fibrous",
-        "Network-like"
+        "Parallel",
+        "Network-like",
+        "Fibrous"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-1-set-2/S1_Q17.png"
@@ -141,9 +151,9 @@
     {
       "q": "The diagram shows the leaves and roots of plants P and Q. Which plant is most likely P?",
       "options": [
+        "Maize plant",
         "Tomato plant",
         "Durian tree",
-        "Maize plant",
         "Sunflower plant"
       ],
       "marks": 1,
@@ -152,41 +162,31 @@
     {
       "q": "Based on the same diagram, which feature would plant Q most likely have?",
       "options": [
-        "A woody stem",
-        "One cotyledon",
         "Fibrous roots",
-        "Parallel veins"
+        "Parallel veins",
+        "A woody stem",
+        "One cotyledon"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-1-set-2/S1_Q19.png"
     },
     {
-      "q": "Gnetum sp. (melinjo) is a plant that is",
-      "options": [
-        "flowering, monocotyledon and woody",
-        "flowering, dicotyledon and has tap roots",
-        "non-flowering, vascular and produces seeds",
-        "non-flowering, non-vascular and produces spores"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which characteristic is most suitable to separate a spider from an ant in a dichotomous key?",
       "options": [
-        "Presence of a backbone",
-        "Number of pairs of legs",
         "Presence of an exoskeleton",
-        "Presence of a segmented body"
+        "Number of pairs of legs",
+        "Presence of a segmented body",
+        "Presence of a backbone"
       ],
       "marks": 1
     },
     {
-      "q": "Can a dichotomous key be used to classify non-living things such as stationery?",
+      "q": "A student finds a plant without flowers. It has leaves, vascular tissue and brown spots of spores under the leaves. Which group does it belong to?",
       "options": [
-        "Yes, because objects can be grouped by characteristics",
-        "No, because a dichotomous key is only used for animals",
-        "Yes, but only if the objects are made from plants",
-        "No, because only living things have any characteristics"
+        "Fern, because it is vascular and reproduces by spores",
+        "Dicotyledon, because it has leaves and vascular tissue",
+        "Moss, because it is vascular and reproduces by spores",
+        "Conifer, because it reproduces by cones and spores"
       ],
       "marks": 1
     },
@@ -194,19 +194,19 @@
       "q": "A plant has network-like veins, a tap root and a woody stem. The plant is most likely a",
       "options": [
         "mango tree",
-        "orchid plant",
         "paddy plant",
-        "maize plant"
+        "maize plant",
+        "orchid plant"
       ],
       "marks": 1
     },
     {
       "q": "Which pair of statements is NOT suitable as a couplet in a dichotomous key?",
       "options": [
-        "Three pairs of legs / More than three pairs of legs",
+        "Has feathers / No feathers",
         "Big body / Small body",
-        "Parallel veins / Network-like veins",
-        "Has feathers / No feathers"
+        "Three pairs of legs / More than three pairs of legs",
+        "Parallel veins / Network-like veins"
       ],
       "marks": 1
     }

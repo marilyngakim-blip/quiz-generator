@@ -16,20 +16,20 @@
     {
       "q": "Find the mode of the data: 2, 4, 6, 8, 10",
       "options": [
-        "2",
+        "10",
         "No mode",
-        "6",
-        "10"
+        "2",
+        "6"
       ],
       "marks": 1
     },
     {
       "q": "Find the median of the data: 4, 7, 2, 3, 4, 9, 6, 2, 1",
       "options": [
-        "3",
         "⁠4.2",
+        "6",
         "4",
-        "6"
+        "3"
       ],
       "marks": 1
     },
@@ -57,8 +57,8 @@
       "q": "An extreme value in a set of data is a value that is",
       "options": [
         "much larger or smaller than the rest",
-        "a value equal to the mean of the data",
         "the value exactly in the middle",
+        "a value equal to the mean of the data",
         "the value that appears most often"
       ],
       "marks": 1
@@ -66,10 +66,10 @@
     {
       "q": "The times (minutes) taken by 7 students are 5, 6, 7, 7, 8, 9, 20. Which is the extreme value?",
       "options": [
-        "5",
         "7",
+        "9",
         "20",
-        "9"
+        "5"
       ],
       "marks": 1
     },
@@ -77,30 +77,41 @@
       "q": "In a frequency table of grouped data, the class with the highest frequency is called the",
       "options": [
         "modal class",
+        "class interval",
         "median value",
-        "class midpoint",
-        "class interval"
+        "class midpoint"
       ],
       "marks": 1
     },
     {
-      "q": "The table shows the time taken by 12 groups of students to solve a crossword puzzle. Find the median.",
+      "q": "Based on the table, state the mode.",
       "options": [
-        "30 minutes",
         "20 minutes",
-        "25 minutes",
-        "22.5 minutes"
+        "5 minutes",
+        "30 minutes",
+        "40 minutes"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-12.1/S1_Q12.png"
     },
     {
-      "q": "Based on the same table, state the mode.",
+      "q": "Based on the same dot plot, state the mode.",
       "options": [
-        "30 minutes",
+        "4 cans",
+        "6 cans",
+        "3 cans",
+        "7 cans"
+      ],
+      "marks": 1,
+      "image": "img/mathematics-tingkatan-2-12.1/S1_Q16.png"
+    },
+    {
+      "q": "The table shows the time taken by 12 groups of students to solve a crossword puzzle. Find the median.",
+      "options": [
         "20 minutes",
-        "40 minutes",
-        "5 minutes"
+        "22.5 minutes",
+        "30 minutes",
+        "25 minutes"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-12.1/S1_Q12.png"
@@ -108,9 +119,9 @@
     {
       "q": "Based on the same table, calculate the mean time.",
       "options": [
+        "25 minutes",
         "72.5 minutes",
         "100 minutes",
-        "25 minutes",
         "24.17 minutes"
       ],
       "marks": 1,
@@ -119,9 +130,9 @@
     {
       "q": "The table shows the daily Internet usage of 35 Form 2 students. Calculate the mean, correct to 2 decimal places.",
       "options": [
-        "7 hours",
         "24 hours",
         "3 hours",
+        "7 hours",
         "3.43 hours"
       ],
       "marks": 1,
@@ -130,21 +141,10 @@
     {
       "q": "The dot plot shows the number of cans of drinks consumed per day by 26 students. Calculate the mean.",
       "options": [
-        "3.5 cans",
-        "13 cans",
         "4 cans",
-        "3 cans"
-      ],
-      "marks": 1,
-      "image": "img/mathematics-tingkatan-2-12.1/S1_Q16.png"
-    },
-    {
-      "q": "Based on the same dot plot, state the mode.",
-      "options": [
         "3 cans",
-        "4 cans",
-        "7 cans",
-        "6 cans"
+        "3.5 cans",
+        "13 cans"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-12.1/S1_Q16.png"
@@ -153,41 +153,41 @@
       "q": "The table shows the marks of a group of students. State the modal class.",
       "options": [
         "60 − 64",
-        "40 − 44",
         "50 − 54",
-        "65 − 69"
+        "65 − 69",
+        "40 − 44"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-12.1/S1_Q18.png"
     },
     {
-      "q": "The pocket money of 5 students is RM3, RM4, RM4, RM6 and RM8. If RM8 is changed to RM32, which statement is true?",
-      "options": [
-        "Both the mean and the median increase",
-        "The median increases but the mean stays the same",
-        "The mode changes from RM4 to RM32",
-        "The mean increases but the median stays the same"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The table shows the heights of 25 trees. Calculate the mean height.",
       "options": [
-        "17 cm",
         "22 cm",
         "88 cm",
+        "17 cm",
         "17.6 cm"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-12.1/S1_Q25.png"
     },
     {
+      "q": "The pocket money of 5 students is RM3, RM4, RM4, RM6 and RM8. If RM8 is changed to RM32, which statement is true?",
+      "options": [
+        "The median increases but the mean stays the same",
+        "The mode changes from RM4 to RM32",
+        "Both the mean and the median increase",
+        "The mean increases but the median stays the same"
+      ],
+      "marks": 1
+    },
+    {
       "q": "A shoe shop wants to know which shoe size to order the most. Which measure should it use?",
       "options": [
         "Mode",
         "Range",
-        "Median",
-        "Mean"
+        "Mean",
+        "Median"
       ],
       "marks": 1
     },
@@ -196,18 +196,18 @@
       "options": [
         "Mean, because it is the largest value",
         "Median, because of the extreme value",
-        "Mean, because it uses all the data",
-        "Mode, because it appears most often"
+        "Mode, because it appears most often",
+        "Mean, because it uses all the data"
       ],
       "marks": 1
     },
     {
       "q": "The mean mark of 10 students is 60. When the mark of one more student is added, the mean becomes 62. Find the mark of the new student.",
       "options": [
-        "62",
         "72",
+        "122",
         "82",
-        "122"
+        "62"
       ],
       "marks": 1
     }

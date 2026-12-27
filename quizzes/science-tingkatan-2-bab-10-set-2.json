@@ -6,19 +6,19 @@
     {
       "q": "What is an echo?",
       "options": [
-        "A sound that cannot be heard by any human",
+        "A sound with a very high frequency and pitch",
         "A sound that travels only through a vacuum",
         "A reflected sound heard after the original sound",
-        "A sound with a very high frequency and pitch"
+        "A sound that cannot be heard by any human"
       ],
       "marks": 1
     },
     {
       "q": "An echo is produced when sound waves are reflected from",
       "options": [
-        "a soft surface",
         "a vacuum",
         "a rough carpet",
+        "a soft surface",
         "a hard surface"
       ],
       "marks": 1
@@ -26,29 +26,29 @@
     {
       "q": "Which animal uses ultrasound for navigation?",
       "options": [
-        "Elephant",
+        "Cow",
         "Bat",
-        "Horse",
-        "Cow"
+        "Elephant",
+        "Horse"
       ],
       "marks": 1
     },
     {
       "q": "In which place is an echo most likely to be heard?",
       "options": [
-        "A room full of curtains",
+        "A thick forest",
         "An open field",
         "An empty hall",
-        "A thick forest"
+        "A room full of curtains"
       ],
       "marks": 1
     },
     {
       "q": "Why can humans not hear ultrasound?",
       "options": [
+        "It cannot travel through air",
         "Its frequency is lower than 20 Hz",
         "It has no amplitude",
-        "It cannot travel through air",
         "Its frequency is higher than 20 000 Hz"
       ],
       "marks": 1
@@ -56,9 +56,9 @@
     {
       "q": "The image of a baby in the womb produced using ultrasound is called a",
       "options": [
+        "radiogram",
         "photograph",
         "thermogram",
-        "radiogram",
         "sonogram"
       ],
       "marks": 1
@@ -66,10 +66,10 @@
     {
       "q": "Ultrasound is used in the fisheries sector to",
       "options": [
+        "keep fish fresh",
         "catch fish with nets",
-        "feed the fish",
         "detect schools of fish",
-        "keep fish fresh"
+        "feed the fish"
       ],
       "marks": 1
     },
@@ -77,19 +77,41 @@
       "q": "As a person grows older, the range of frequencies he can hear becomes",
       "options": [
         "narrower",
-        "wider",
+        "higher",
         "the same",
-        "higher"
+        "wider"
       ],
       "marks": 1
     },
     {
+      "q": "The diagram shows a ship using sonar. What is sonar used for?",
+      "options": [
+        "To detect underwater objects",
+        "To communicate with aeroplanes",
+        "To measure the temperature of the sea",
+        "To produce electricity for the ship"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-10-set-2/S1_Q15.png"
+    },
+    {
+      "q": "The table shows devices that help to overcome the limitations of hearing. What is X?",
+      "options": [
+        "Hearing aid",
+        "Megaphone",
+        "Microphone",
+        "Stethoscope"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-10-set-2/S1_Q19.png"
+    },
+    {
       "q": "The diagram shows a boy shouting near a cliff. Why does he hear an echo?",
       "options": [
+        "The cliff produces its own sound",
         "The sound is reflected by the hard surface of the cliff",
-        "The sound changes its frequency at the cliff",
         "The sound is absorbed by the soft surface of the cliff",
-        "The cliff produces its own sound"
+        "The sound changes its frequency at the cliff"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-10-set-2/S1_Q13.png"
@@ -97,53 +119,31 @@
     {
       "q": "Based on the same diagram, what happens if the boy moves closer to the cliff?",
       "options": [
-        "He cannot hear any echo",
-        "He hears the echo later",
         "The echo has a lower pitch",
-        "He hears the echo sooner"
+        "He hears the echo sooner",
+        "He hears the echo later",
+        "He cannot hear any echo"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-10-set-2/S1_Q13.png"
-    },
-    {
-      "q": "The diagram shows a ship using sonar. What is sonar used for?",
-      "options": [
-        "To measure the temperature of the sea",
-        "To detect underwater objects",
-        "To communicate with aeroplanes",
-        "To produce electricity for the ship"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-10-set-2/S1_Q15.png"
     },
     {
       "q": "The table shows the hearing ranges of some animals and humans. Which animal can hear the lowest frequency?",
       "options": [
         "Dolphin",
         "Elephant",
-        "Horse",
-        "Dog"
+        "Dog",
+        "Horse"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-10-set-2/S1_Q17.png"
     },
     {
-      "q": "The table shows devices that help to overcome the limitations of hearing. What is X?",
-      "options": [
-        "Hearing aid",
-        "Stethoscope",
-        "Megaphone",
-        "Microphone"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-10-set-2/S1_Q19.png"
-    },
-    {
       "q": "Based on the same table, what is Y?",
       "options": [
         "Amplifies the sound entering the ear",
-        "Listens to the heartbeat of a patient",
         "Produces ultrasound for navigation",
+        "Listens to the heartbeat of a patient",
         "Reduces all the sound around the user"
       ],
       "marks": 1,
@@ -153,41 +153,41 @@
       "q": "The table shows the time taken for echoes to return at four locations. At which location is the sea deepest?",
       "options": [
         "R",
-        "Q",
         "S",
+        "Q",
         "P"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-10-set-2/S1_Q21.png"
     },
     {
+      "q": "Which sector uses ultrasound to scan the internal organs of the body?",
+      "options": [
+        "Medical sector",
+        "Shipping sector",
+        "Fisheries sector",
+        "Agricultural sector"
+      ],
+      "marks": 1
+    },
+    {
       "q": "A dog whistle produces a sound of 25 000 Hz. Why can a dog hear it but a boy cannot?",
       "options": [
-        "It is above the boy's hearing range but within the dog's range",
         "The boy's ears are not able to hear any loud sound",
         "It is below the boy's hearing range but within the dog's range",
-        "The dog can hear the whistle because it is closer"
+        "The dog can hear the whistle because it is closer",
+        "It is above the boy's hearing range but within the dog's range"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-10-set-2/S1_Q17.png"
     },
     {
-      "q": "Which sector uses ultrasound to scan the internal organs of the body?",
-      "options": [
-        "Agricultural sector",
-        "Fisheries sector",
-        "Shipping sector",
-        "Medical sector"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Based on the sonar table, the speed of sound in sea water is 1 500 m/s. What is the depth of the sea at location P?",
       "options": [
-        "3 750 m",
         "600 m",
+        "150 m",
         "300 m",
-        "150 m"
+        "3 750 m"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-10-set-2/S1_Q21.png"
@@ -195,10 +195,10 @@
     {
       "q": "Based on the hearing range table, which of them can hear an 18 Hz sound made by elephants?",
       "options": [
-        "Elephants and dolphins only",
+        "Elephants and humans only",
         "Elephants only",
-        "All the animals in the table",
-        "Elephants and humans only"
+        "Elephants and dolphins only",
+        "All the animals in the table"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-10-set-2/S1_Q17.png"
@@ -206,10 +206,10 @@
     {
       "q": "A bat flying in a dark cave hears the echoes from a wall coming back faster and faster. What does this show?",
       "options": [
-        "The wall is absorbing more sound",
         "The bat is flying away from the wall",
+        "The bat is producing louder sounds",
         "The bat is getting closer to the wall",
-        "The bat is producing louder sounds"
+        "The wall is absorbing more sound"
       ],
       "marks": 1
     }

@@ -6,10 +6,10 @@
     {
       "q": "Which of the solids in the diagram is a pyramid?",
       "options": [
-        "P",
+        "Q",
         "R",
         "S",
-        "Q"
+        "P"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-6.1-6.4/S1_Q1.png"
@@ -17,30 +17,30 @@
     {
       "q": "How many vertices does a cuboid have?",
       "options": [
+        "4",
         "12",
-        "6",
         "8",
-        "4"
+        "6"
       ],
       "marks": 1
     },
     {
       "q": "Which solid has only a curved surface and no flat face?",
       "options": [
-        "Prism",
+        "Cylinder",
         "Sphere",
-        "Cone",
-        "Cylinder"
+        "Prism",
+        "Cone"
       ],
       "marks": 1
     },
     {
       "q": "Which statement about a cone is correct?",
       "options": [
-        "It has two circular bases",
         "It has one square base and one vertex",
+        "It has no base and no vertex",
         "It has one circular base and one vertex",
-        "It has no base and no vertex"
+        "It has two circular bases"
       ],
       "marks": 1
     },
@@ -58,10 +58,10 @@
     {
       "q": "Find the surface area of a cube with sides of 5 cm.",
       "options": [
-        "25 cm²",
         "125 cm²",
+        "100 cm²",
         "150 cm²",
-        "100 cm²"
+        "25 cm²"
       ],
       "marks": 1
     },
@@ -69,8 +69,8 @@
       "q": "Find the volume of a cuboid measuring 6 cm × 4 cm × 3 cm.",
       "options": [
         "36 cm³",
-        "13 cm³",
         "108 cm³",
+        "13 cm³",
         "72 cm³"
       ],
       "marks": 1
@@ -88,31 +88,31 @@
     {
       "q": "Which solid can be formed by folding the net in the diagram?",
       "options": [
-        "Cube",
-        "Triangular prism",
         "Cone",
+        "Triangular prism",
+        "Cube",
         "Square-based pyramid"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-6.1-6.4/S1_Q12.png"
     },
     {
-      "q": "Find the total surface area of a closed cylinder with radius 7 cm and height 10 cm. (Use π = 22/7)",
+      "q": "Find the volume of a cone with radius 7 cm and height 12 cm. (Use π = 22/7)",
       "options": [
-        "594 cm²",
-        "748 cm²",
-        "440 cm²",
-        "1 540 cm²"
+        "308 cm³",
+        "616 cm³",
+        "924 cm³",
+        "1 848 cm³"
       ],
       "marks": 1
     },
     {
-      "q": "Find the volume of a cone with radius 7 cm and height 12 cm. (Use π = 22/7)",
+      "q": "Find the total surface area of a closed cylinder with radius 7 cm and height 10 cm. (Use π = 22/7)",
       "options": [
-        "616 cm³",
-        "308 cm³",
-        "1 848 cm³",
-        "924 cm³"
+        "748 cm²",
+        "440 cm²",
+        "594 cm²",
+        "1 540 cm²"
       ],
       "marks": 1
     },
@@ -120,9 +120,9 @@
       "q": "Find the volume of a sphere with radius 6 cm. (Use π = 3.142, give the answer to 2 decimal places)",
       "options": [
         "904.90 cm³",
-        "678.67 cm³",
         "2 714.69 cm³",
-        "452.45 cm³"
+        "452.45 cm³",
+        "678.67 cm³"
       ],
       "marks": 1
     },
@@ -130,8 +130,8 @@
       "q": "The diagram shows a prism with a right-angled triangle as its cross section. Find its volume.",
       "options": [
         "60 cm³",
-        "50 cm³",
         "120 cm³",
+        "50 cm³",
         "75 cm³"
       ],
       "marks": 1,
@@ -140,10 +140,10 @@
     {
       "q": "Find the total surface area of the prism in the diagram.",
       "options": [
-        "144 cm²",
-        "132 cm²",
         "120 cm²",
-        "126 cm²"
+        "132 cm²",
+        "126 cm²",
+        "144 cm²"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-6.1-6.4/S1_Q20.png"
@@ -161,9 +161,9 @@
     {
       "q": "A water tank in the shape of a cuboid measures 50 cm × 40 cm × 30 cm. How many litres of water can it hold when full? (1 litre = 1 000 cm³)",
       "options": [
+        "60 000 litres",
         "600 litres",
         "6 litres",
-        "60 000 litres",
         "60 litres"
       ],
       "marks": 1
@@ -172,8 +172,8 @@
       "q": "A cone and a cylinder have the same radius and the same height. The volume of the cylinder is 900 cm³. What is the volume of the cone?",
       "options": [
         "300 cm³",
-        "2 700 cm³",
         "900 cm³",
+        "2 700 cm³",
         "450 cm³"
       ],
       "marks": 1
@@ -192,9 +192,9 @@
     {
       "q": "The outside of a closed cylindrical tank with radius 7 m and height 5 m is to be painted. One litre of paint covers 11 m². How many litres of paint are needed? (Use π = 22/7)",
       "options": [
-        "28 litres",
-        "20 litres",
         "96 litres",
+        "20 litres",
+        "28 litres",
         "48 litres"
       ],
       "marks": 1
@@ -202,10 +202,10 @@
     {
       "q": "If every side of a cube is doubled, its volume becomes",
       "options": [
-        "6 times larger",
         "4 times larger",
+        "2 times larger",
         "8 times larger",
-        "2 times larger"
+        "6 times larger"
       ],
       "marks": 1
     }

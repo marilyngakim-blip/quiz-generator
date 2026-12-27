@@ -16,9 +16,9 @@
     {
       "q": "A population is a group of organisms",
       "options": [
+        "that break down dead plants and animals",
         "of different species living in different habitats",
         "that eat the same type of food in a food chain",
-        "that break down dead plants and animals",
         "of the same species living in the same habitat"
       ],
       "marks": 1
@@ -26,9 +26,9 @@
     {
       "q": "An ecosystem consists of",
       "options": [
-        "only water, air and soil without organisms",
-        "communities together with non-living components",
         "only plants that carry out photosynthesis",
+        "communities together with non-living components",
+        "only water, air and soil without organisms",
         "one population of animals in a habitat"
       ],
       "marks": 1
@@ -46,30 +46,30 @@
     {
       "q": "In parasitism, the organism that is harmed is called the",
       "options": [
-        "prey",
-        "host",
         "commensal",
-        "parasite"
+        "host",
+        "parasite",
+        "prey"
       ],
       "marks": 1
     },
     {
       "q": "What is biological control?",
       "options": [
-        "Using machines to remove weeds from the field",
+        "Using chemical pesticides to kill all insects in a farm",
         "Using natural enemies such as predators to reduce pests",
-        "Using fertilisers to increase the yield of crops",
-        "Using chemical pesticides to kill all insects in a farm"
+        "Using machines to remove weeds from the field",
+        "Using fertilisers to increase the yield of crops"
       ],
       "marks": 1
     },
     {
       "q": "Guppies are kept in ponds to control",
       "options": [
+        "rhinoceros beetles",
         "aphids",
-        "rats",
         "mosquito larvae",
-        "rhinoceros beetles"
+        "rats"
       ],
       "marks": 1
     },
@@ -77,8 +77,8 @@
       "q": "Bacillus thuringiensis is used in oil palm plantations to control",
       "options": [
         "aphids on leaves",
-        "rats in the plantation",
         "snails and slugs",
+        "rats in the plantation",
         "rhinoceros beetles"
       ],
       "marks": 1
@@ -95,12 +95,22 @@
       "image": "img/science-tingkatan-2-bab-2-set-2/S1_Q13.png"
     },
     {
+      "q": "In the 5R practice, 'refuse' means",
+      "options": [
+        "using a material for a different purpose",
+        "not using materials that cannot be recycled",
+        "using a material again for the same purpose",
+        "processing a material into a new product"
+      ],
+      "marks": 1
+    },
+    {
       "q": "The table shows four pairs of organisms. Which pair shows mutualism?",
       "options": [
         "P",
-        "R",
+        "Q",
         "S",
-        "Q"
+        "R"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-2-set-2/S1_Q15.png"
@@ -108,27 +118,16 @@
     {
       "q": "Based on the same table, which pairs show commensalism?",
       "options": [
+        "P and S",
         "R and S",
         "Q and R",
-        "P and Q",
-        "P and S"
+        "P and Q"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-2-set-2/S1_Q15.png"
     },
     {
-      "q": "The table shows the results of three experiments on woodlice. Which conclusion is correct?",
-      "options": [
-        "Woodlice prefer dark and damp places with room temperature",
-        "Woodlice prefer bright and dry places with high temperature",
-        "Woodlice are not affected by light, temperature or humidity",
-        "Woodlice prefer hot places that are bright and dry"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-2-set-2/S1_Q17.png"
-    },
-    {
-      "q": "Based on the same table, why is anhydrous calcium chloride used in experiment C?",
+      "q": "Based on the table, why is anhydrous calcium chloride used in experiment C?",
       "options": [
         "To make the air damp",
         "To block the light",
@@ -142,9 +141,9 @@
       "q": "The table shows the effects of human activities. What is X?",
       "options": [
         "Extinction of species and soil erosion",
+        "Overuse of pesticides and fertilisers",
         "Acid rain from factory smoke",
-        "Foul odour from decaying organic waste",
-        "Overuse of pesticides and fertilisers"
+        "Foul odour from decaying organic waste"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-2-set-2/S1_Q21.png"
@@ -152,10 +151,10 @@
     {
       "q": "Based on the same table, what is Y?",
       "options": [
+        "Soil erosion and extinction",
         "Acid rain and greenhouse effect",
-        "Loss of minerals in soil",
         "Foul odour and flash floods",
-        "Soil erosion and extinction"
+        "Loss of minerals in soil"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-2-set-2/S1_Q21.png"
@@ -164,28 +163,29 @@
       "q": "The cattle egret migrates to Kuala Gula, Perak from September to April. What is the effect on the insect population there?",
       "options": [
         "It increases because the egrets bring food",
-        "It increases because the egrets protect them",
+        "It stays the same because egrets eat fish only",
         "It decreases because the egrets eat them",
-        "It stays the same because egrets eat fish only"
+        "It increases because the egrets protect them"
       ],
       "marks": 1
     },
     {
-      "q": "In the 5R practice, 'refuse' means",
+      "q": "The table shows the results of three experiments on woodlice. Which conclusion is correct?",
       "options": [
-        "processing a material into a new product",
-        "using a material again for the same purpose",
-        "using a material for a different purpose",
-        "not using materials that cannot be recycled"
+        "Woodlice prefer hot places that are bright and dry",
+        "Woodlice prefer bright and dry places with high temperature",
+        "Woodlice are not affected by light, temperature or humidity",
+        "Woodlice prefer dark and damp places with room temperature"
       ],
-      "marks": 1
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-2-set-2/S1_Q17.png"
     },
     {
       "q": "Razak shot all the hawk-eagles that ate his chickens. A year later, the rat population increased. Why?",
       "options": [
         "The natural predator of the rats was removed",
-        "The rats became the prey of the chickens",
         "The chickens started to eat the rats",
+        "The rats became the prey of the chickens",
         "The rats competed with the hawk-eagles for food"
       ],
       "marks": 1
@@ -194,19 +194,19 @@
       "q": "A cucumber plant wraps around the branch of a papaya tree to get sunlight. What type of interaction is this?",
       "options": [
         "Parasitism",
-        "Mutualism",
+        "Prey-predator",
         "Commensalism",
-        "Prey-predator"
+        "Mutualism"
       ],
       "marks": 1
     },
     {
-      "q": "Why is a city forest important in maintaining a balanced ecosystem?",
+      "q": "A farmer brings in a foreign bird to eat insects in his field. The bird has no natural predator there. What is the greatest risk?",
       "options": [
-        "Trees increase the temperature of the city",
-        "Trees absorb carbon dioxide and provide habitats",
-        "Trees produce more carbon dioxide at night only",
-        "Trees reduce the oxygen content in the air"
+        "The birds may turn into producers in the food chain",
+        "The birds may multiply and upset the local ecosystem",
+        "The insects may multiply because of the birds",
+        "The plants may stop carrying out photosynthesis"
       ],
       "marks": 1
     }

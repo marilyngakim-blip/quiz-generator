@@ -6,10 +6,10 @@
     {
       "q": "An alkali tastes",
       "options": [
-        "salty",
         "sweet",
+        "sour",
         "bitter",
-        "sour"
+        "salty"
       ],
       "marks": 1
     },
@@ -17,8 +17,8 @@
       "q": "What happens to blue litmus paper when a drop of dilute acid is added?",
       "options": [
         "It turns red",
-        "It turns green",
         "It turns pink",
+        "It turns green",
         "It remains blue"
       ],
       "marks": 1
@@ -26,9 +26,9 @@
     {
       "q": "Which gas is produced when an acid reacts with magnesium?",
       "options": [
-        "Oxygen",
-        "Nitrogen",
         "Carbon dioxide",
+        "Nitrogen",
+        "Oxygen",
         "Hydrogen"
       ],
       "marks": 1
@@ -37,19 +37,19 @@
       "q": "Which of the following is an alkaline substance?",
       "options": [
         "Coffee",
-        "Lemon juice",
+        "Vinegar",
         "Toothpaste",
-        "Vinegar"
+        "Lemon juice"
       ],
       "marks": 1
     },
     {
       "q": "The pH scale ranges from",
       "options": [
-        "1 to 10",
-        "0 to 14",
         "7 to 14",
-        "0 to 7"
+        "0 to 14",
+        "0 to 7",
+        "1 to 10"
       ],
       "marks": 1
     },
@@ -57,9 +57,9 @@
       "q": "Which property is shown by both concentrated acids and concentrated alkalis?",
       "options": [
         "React with metals",
-        "Sour taste",
+        "Bitter taste",
         "Corrosive",
-        "Bitter taste"
+        "Sour taste"
       ],
       "marks": 1
     },
@@ -67,8 +67,8 @@
       "q": "The word 'acid' comes from the Latin word 'acidus', which means",
       "options": [
         "sour",
-        "ashes of plants",
         "bitter",
+        "ashes of plants",
         "salty"
       ],
       "marks": 1
@@ -78,29 +78,18 @@
       "options": [
         "a colouring that changes colour based on the substance tested",
         "a substance that reacts with metals to produce hydrogen gas",
-        "a salt that is produced from neutralisation",
-        "a solution that has a pH value of exactly 7"
+        "a solution that has a pH value of exactly 7",
+        "a salt that is produced from neutralisation"
       ],
       "marks": 1
     },
     {
-      "q": "The diagram shows substances P, Q, R and S on the pH scale. Which substance is the strongest acid?",
-      "options": [
-        "Q",
-        "S",
-        "P",
-        "R"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-6-set-1/S1_Q13.png"
-    },
-    {
       "q": "The table shows the colours of some indicators. What is X?",
       "options": [
-        "Red",
         "Yellow",
         "Blue",
-        "Pink"
+        "Pink",
+        "Red"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-6-set-1/S1_Q15.png"
@@ -108,20 +97,31 @@
     {
       "q": "Based on the same table, what is Y?",
       "options": [
+        "Green",
         "Colourless",
-        "Yellow",
         "Red",
-        "Green"
+        "Yellow"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-6-set-1/S1_Q15.png"
     },
     {
+      "q": "The diagram shows substances P, Q, R and S on the pH scale. Which substance is the strongest acid?",
+      "options": [
+        "S",
+        "P",
+        "Q",
+        "R"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-6-set-1/S1_Q13.png"
+    },
+    {
       "q": "The table shows the results of litmus tests on three solutions. Which solution is alkaline?",
       "options": [
         "P",
-        "P and R",
         "R",
+        "P and R",
         "Q"
       ],
       "marks": 1,
@@ -132,8 +132,8 @@
       "options": [
         "Salt solution",
         "Vinegar",
-        "Soap water",
-        "Toothpaste"
+        "Toothpaste",
+        "Soap water"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-6-set-1/S1_Q17.png"
@@ -141,10 +141,10 @@
     {
       "q": "The table shows the effect of water on acids and alkalis. What can be concluded?",
       "options": [
-        "Water changes acids into alkalis and alkalis into acids",
+        "Water makes litmus paper change colour by itself",
         "Acids and alkalis show their properties only with water",
         "Acids show their properties only without water",
-        "Water makes litmus paper change colour by itself"
+        "Water changes acids into alkalis and alkalis into acids"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-6-set-1/S1_Q20.png"
@@ -154,19 +154,8 @@
       "options": [
         "Ethanoic acid",
         "Ammonia solution",
-        "Sodium hydroxide solution",
-        "Salt solution"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-6-set-1/S1_Q22.png"
-    },
-    {
-      "q": "Based on the same table, which statement is correct?",
-      "options": [
-        "The lower the pH value, the stronger the alkali",
-        "The higher the pH value, the stronger the acid",
-        "The lower the pH value, the stronger the acid",
-        "All acids have the same strength"
+        "Salt solution",
+        "Sodium hydroxide solution"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-6-set-1/S1_Q22.png"
@@ -174,13 +163,23 @@
     {
       "q": "The table shows some products and the acids or alkalis in them. What is X?",
       "options": [
-        "Carbonic acid",
-        "Ethanoic acid",
         "Sodium hydroxide",
-        "Sulphuric acid"
+        "Ethanoic acid",
+        "Sulphuric acid",
+        "Carbonic acid"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-6-set-1/S1_Q24.png"
+    },
+    {
+      "q": "Solution J has a pH of 2 and solution K has a pH of 5. Equal volumes of both react with magnesium. What will be observed?",
+      "options": [
+        "K produces gas bubbles faster than J",
+        "Neither of them produces any gas bubbles",
+        "Both produce gas bubbles at the same rate",
+        "J produces gas bubbles faster than K"
+      ],
+      "marks": 1
     },
     {
       "q": "Grace added phenolphthalein to colourless solution M and it remained colourless. What is the best conclusion?",
@@ -195,9 +194,9 @@
     {
       "q": "Shida wants to find the pH value of ammonia gas using pH paper. What should she do?",
       "options": [
-        "Mix the gas with hydrochloric acid, then test it",
         "Heat the pH paper before putting it in the gas",
         "Put dry pH paper into the gas directly",
+        "Mix the gas with hydrochloric acid, then test it",
         "Dissolve the gas in distilled water, then test it"
       ],
       "marks": 1
@@ -206,9 +205,9 @@
       "q": "A magnesium ribbon is put into potassium hydroxide solution and tested with a lighted wooden splinter. What is observed?",
       "options": [
         "No 'pop' sound, because alkalis do not react with metals",
+        "The splinter glows brighter, because oxygen is produced",
         "A 'pop' sound, because hydrogen gas is produced",
-        "The splinter goes out, because carbon dioxide is produced",
-        "The splinter glows brighter, because oxygen is produced"
+        "The splinter goes out, because carbon dioxide is produced"
       ],
       "marks": 1
     }

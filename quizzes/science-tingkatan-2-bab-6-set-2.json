@@ -6,10 +6,10 @@
     {
       "q": "What is the reaction between an acid and an alkali called?",
       "options": [
+        "Electrolysis",
         "Evaporation",
-        "Corrosion",
         "Neutralisation",
-        "Electrolysis"
+        "Corrosion"
       ],
       "marks": 1
     },
@@ -26,9 +26,9 @@
     {
       "q": "The method used to carry out neutralisation in the laboratory is called",
       "options": [
+        "electrolysis",
         "distillation",
         "filtration",
-        "electrolysis",
         "titration"
       ],
       "marks": 1
@@ -36,9 +36,9 @@
     {
       "q": "During neutralisation, an acid",
       "options": [
-        "produces hydrogen gas",
-        "becomes more acidic",
         "turns into an alkali",
+        "becomes more acidic",
+        "produces hydrogen gas",
         "loses its acidity"
       ],
       "marks": 1
@@ -47,9 +47,9 @@
       "q": "In Activity 6.5, the colour of the solution in the conical flask changes from",
       "options": [
         "pink to colourless",
-        "red to yellow",
         "colourless to pink",
-        "blue to red"
+        "blue to red",
+        "red to yellow"
       ],
       "marks": 1
     },
@@ -57,29 +57,29 @@
       "q": "Toothpaste contains an alkaline substance to",
       "options": [
         "neutralise the acid produced by bacteria in the mouth",
+        "kill all the bacteria in the mouth with a strong acid",
         "produce hydrogen gas that cleans between the teeth",
-        "make the teeth more acidic so they become stronger",
-        "kill all the bacteria in the mouth with a strong acid"
+        "make the teeth more acidic so they become stronger"
       ],
       "marks": 1
     },
     {
       "q": "Acidic soil is treated by adding",
       "options": [
-        "vinegar",
+        "lime juice",
         "slaked lime",
         "sulphuric acid",
-        "lime juice"
+        "vinegar"
       ],
       "marks": 1
     },
     {
       "q": "Acidic waste from factories is treated with ____ before it is discharged into the river.",
       "options": [
-        "water",
         "salt",
+        "acids",
         "alkalis",
-        "acids"
+        "water"
       ],
       "marks": 1
     },
@@ -87,20 +87,31 @@
       "q": "The diagram shows the apparatus for a titration. What is P?",
       "options": [
         "Burette",
-        "Measuring cylinder",
+        "Pipette",
         "Retort stand",
-        "Pipette"
+        "Measuring cylinder"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-6-set-2/S1_Q13.png"
     },
     {
+      "q": "Based on the table, what is Y?",
+      "options": [
+        "Sodium hydroxide",
+        "Potassium hydroxide",
+        "Ammonia",
+        "Magnesium hydroxide"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-6-set-2/S1_Q19.png"
+    },
+    {
       "q": "Based on the same diagram, why is the conical flask Q placed on the white tile R?",
       "options": [
-        "To see the colour change clearly",
-        "To keep the solution warm",
         "To speed up the reaction",
-        "To stop the flask from breaking"
+        "To see the colour change clearly",
+        "To stop the flask from breaking",
+        "To keep the solution warm"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-6-set-2/S1_Q13.png"
@@ -109,9 +120,9 @@
       "q": "The graph shows the pH value of the mixture as hydrochloric acid is added. What volume of acid is needed to neutralise the sodium hydroxide solution?",
       "options": [
         "15 ml",
-        "25 ml",
         "30 ml",
-        "20 ml"
+        "20 ml",
+        "25 ml"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-6-set-2/S1_Q17.png"
@@ -119,10 +130,10 @@
     {
       "q": "Based on the same graph, what is the colour of phenolphthalein in the mixture after 35 ml of acid is added?",
       "options": [
-        "Yellow",
-        "Pink",
         "Red",
-        "Colourless"
+        "Colourless",
+        "Pink",
+        "Yellow"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-6-set-2/S1_Q17.png"
@@ -130,21 +141,10 @@
     {
       "q": "The table shows the salts formed from some acids and alkalis. What is X?",
       "options": [
-        "Potassium nitrate",
         "Potassium sulphate",
-        "Potassium chloride",
-        "Sodium sulphate"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-6-set-2/S1_Q19.png"
-    },
-    {
-      "q": "Based on the same table, what is Y?",
-      "options": [
-        "Sodium hydroxide",
-        "Potassium hydroxide",
-        "Magnesium hydroxide",
-        "Ammonia"
+        "Sodium sulphate",
+        "Potassium nitrate",
+        "Potassium chloride"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-6-set-2/S1_Q19.png"
@@ -162,9 +162,9 @@
     {
       "q": "The table shows two tests on a soil sample. What can be concluded?",
       "options": [
-        "The soil is neutral",
         "The soil is alkaline",
         "The soil contains vinegar",
+        "The soil is neutral",
         "The soil is acidic"
       ],
       "marks": 1,
@@ -173,10 +173,10 @@
     {
       "q": "Based on the soil test in the table, what should the farmer do to make his land fertile again?",
       "options": [
-        "Add sulphuric acid to the soil",
-        "Add slaked lime to neutralise the soil",
         "Stop watering the soil completely",
-        "Add vinegar to make the soil more acidic"
+        "Add slaked lime to neutralise the soil",
+        "Add vinegar to make the soil more acidic",
+        "Add sulphuric acid to the soil"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-6-set-2/S1_Q23.png"
@@ -184,9 +184,9 @@
     {
       "q": "A bee sting is acidic. Which substance is the most suitable to relieve the pain?",
       "options": [
+        "Vinegar",
         "Lemon juice",
         "Lime juice",
-        "Vinegar",
         "Baking soda"
       ],
       "marks": 1
@@ -195,17 +195,17 @@
       "q": "Amran's jellyfish sting became more painful when soap and toothpaste were applied. Which substance should be applied instead?",
       "options": [
         "Soap water",
-        "Ammonia solution",
+        "Baking soda",
         "Vinegar",
-        "Baking soda"
+        "Ammonia solution"
       ],
       "marks": 1
     },
     {
       "q": "Which word equation is correct?",
       "options": [
-        "Sulphuric acid + sodium hydroxide → sodium nitrate + water",
         "Sulphuric acid + sodium hydroxide → sodium sulphate + hydrogen",
+        "Sulphuric acid + sodium hydroxide → sodium nitrate + water",
         "Sulphuric acid + sodium hydroxide → sodium sulphate + water",
         "Sulphuric acid + sodium hydroxide → sodium chloride + water"
       ],

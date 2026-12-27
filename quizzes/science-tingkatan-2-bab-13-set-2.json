@@ -6,20 +6,20 @@
     {
       "q": "A comet is made up of",
       "options": [
-        "iron and nickel",
+        "hydrogen and helium only",
         "ice, gas and frozen dust",
-        "stones and metals",
-        "hydrogen and helium only"
+        "iron and nickel",
+        "stones and metals"
       ],
       "marks": 1
     },
     {
       "q": "What are the two main parts of a comet?",
       "options": [
-        "A head and a ring",
+        "A ring and a tail",
         "A core and a ring",
         "A head and a tail",
-        "A ring and a tail"
+        "A head and a ring"
       ],
       "marks": 1
     },
@@ -27,9 +27,9 @@
       "q": "What is the shape of the orbit of a comet around the Sun?",
       "options": [
         "Elliptical",
-        "Straight line",
+        "Triangular",
         "Square",
-        "Triangular"
+        "Straight line"
       ],
       "marks": 1
     },
@@ -37,9 +37,9 @@
       "q": "Most comets come from",
       "options": [
         "the Kuiper belt and the Oort cloud",
-        "the atmosphere of the Earth",
+        "the asteroid belt between Mars and Jupiter",
         "the surface of the Moon",
-        "the asteroid belt between Mars and Jupiter"
+        "the atmosphere of the Earth"
       ],
       "marks": 1
     },
@@ -58,49 +58,38 @@
       "options": [
         "the Shoemaker-Levy 9 comet and Mars",
         "the Shoemaker-Levy 9 comet and Jupiter",
-        "Halley's Comet and the Moon",
-        "Halley's Comet and the Earth"
+        "Halley's Comet and the Earth",
+        "Halley's Comet and the Moon"
       ],
       "marks": 1
     },
     {
       "q": "What happens to a comet as it gets closer to the Sun?",
       "options": [
-        "It slows down and its tail disappears completely",
+        "It freezes and then becomes a hard meteorite",
         "It speeds up, melts and appears to have a long tail",
-        "It stops moving and slowly becomes a new planet",
-        "It freezes and then becomes a hard meteorite"
+        "It slows down and its tail disappears completely",
+        "It stops moving and slowly becomes a new planet"
       ],
       "marks": 1
     },
     {
       "q": "The tail of a comet always points",
       "options": [
-        "towards Jupiter",
         "towards the Sun",
         "towards the Earth",
+        "towards Jupiter",
         "away from the Sun"
       ],
       "marks": 1
     },
     {
-      "q": "The diagram shows a comet at different positions in its orbit. Why does the tail always point away from the Sun?",
+      "q": "Based on the diagram, when is the tail of the comet the longest?",
       "options": [
-        "The Earth's gravity pulls the tail",
-        "The solar wind blows from the Sun",
-        "The comet moves backwards",
-        "The Moon reflects the tail"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-13-set-2/S1_Q13.png"
-    },
-    {
-      "q": "Based on the same diagram, when is the tail of the comet the longest?",
-      "options": [
-        "When it is closest to Jupiter",
         "The tail length never changes",
-        "When it is furthest from the Sun",
-        "When it is closest to the Sun"
+        "When it is closest to the Sun",
+        "When it is closest to Jupiter",
+        "When it is furthest from the Sun"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-13-set-2/S1_Q13.png"
@@ -108,21 +97,32 @@
     {
       "q": "The table compares three objects in the solar system. What is X?",
       "options": [
-        "Comet",
         "Star",
+        "Meteor",
         "Planet",
-        "Meteor"
+        "Comet"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-13-set-2/S1_Q17.png"
     },
     {
+      "q": "The diagram shows a comet at different positions in its orbit. Why does the tail always point away from the Sun?",
+      "options": [
+        "The solar wind blows from the Sun",
+        "The Moon reflects the tail",
+        "The Earth's gravity pulls the tail",
+        "The comet moves backwards"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-13-set-2/S1_Q13.png"
+    },
+    {
       "q": "Based on the same table, what is Y?",
       "options": [
-        "Hydrogen and helium",
+        "Water and oxygen",
         "Stones and metals",
         "Ice and frozen dust",
-        "Water and oxygen"
+        "Hydrogen and helium"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-13-set-2/S1_Q17.png"
@@ -150,21 +150,11 @@
       "image": "img/science-tingkatan-2-bab-13-set-2/S1_Q21.png"
     },
     {
-      "q": "Why can a comet easily slip out of its orbit?",
-      "options": [
-        "The solar wind stops all of its movement",
-        "The Moon pulls it strongly towards the Earth",
-        "The heat of the Sun pushes it far away",
-        "The strong gravitational pull of the outer planets"
-      ],
-      "marks": 1
-    },
-    {
       "q": "What is one difference between a comet and an asteroid?",
       "options": [
-        "A comet is made of rock and metal, but an asteroid is made of ice and dust",
-        "A comet is much bigger than the Sun, but an asteroid is small",
         "A comet has no orbit, but an asteroid has its own orbit",
+        "A comet is much bigger than the Sun, but an asteroid is small",
+        "A comet is made of rock and metal, but an asteroid is made of ice and dust",
         "A comet is made of ice and dust, but an asteroid is made of rock and metal"
       ],
       "marks": 1
@@ -172,10 +162,20 @@
     {
       "q": "What is one similarity between a comet and an asteroid?",
       "options": [
-        "Both travel around the Sun in their own orbits",
-        "Both move freely in space without any orbit",
+        "Both have a head and a very long tail",
         "Both are made of ice, gas and frozen dust",
-        "Both have a head and a very long tail"
+        "Both move freely in space without any orbit",
+        "Both travel around the Sun in their own orbits"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A comet passes near the Sun many times. What will most likely happen to it after thousands of years, and why?",
+      "options": [
+        "It becomes smaller because its ice keeps turning into gas",
+        "It becomes bigger because it collects heat from the Sun",
+        "It stays the same because space has no temperature",
+        "It becomes a planet because its orbit becomes circular"
       ],
       "marks": 1
     },
@@ -203,10 +203,10 @@
     {
       "q": "Which action can scientists take if an asteroid is found to be on a collision course with the Earth?",
       "options": [
-        "Move the Earth to a new orbit",
+        "Let it pass because it is harmless",
         "Pull it closer with a magnet",
         "Destroy it or change its course",
-        "Let it pass because it is harmless"
+        "Move the Earth to a new orbit"
       ],
       "marks": 1
     }

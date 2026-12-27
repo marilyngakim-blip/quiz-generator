@@ -16,18 +16,18 @@
     {
       "q": "Expansion of matter is",
       "options": [
-        "the decrease in the volume of matter when it is heated",
+        "the change of a solid into a liquid when it is cooled",
         "the increase in the mass of matter when it is heated",
         "the increase in the volume of matter when it is heated",
-        "the change of a solid into a liquid when it is cooled"
+        "the decrease in the volume of matter when it is heated"
       ],
       "marks": 1
     },
     {
       "q": "The particles of which state of matter vibrate at fixed positions?",
       "options": [
-        "Liquid",
         "Liquid and gas",
+        "Liquid",
         "Gas",
         "Solid"
       ],
@@ -36,19 +36,19 @@
     {
       "q": "Why is mercury used in thermometers?",
       "options": [
-        "It changes colour when the temperature changes",
+        "It is a heat insulator that always keeps its volume",
         "It is a good heat conductor that expands and contracts",
-        "It does not expand at all when it is heated",
-        "It is a heat insulator that always keeps its volume"
+        "It changes colour when the temperature changes",
+        "It does not expand at all when it is heated"
       ],
       "marks": 1
     },
     {
       "q": "A bimetallic strip is made of",
       "options": [
+        "a metal and a plastic that do not expand at all",
         "two pieces of the same metal joined together",
         "two different metals that expand at the same rate",
-        "a metal and a plastic that do not expand at all",
         "two different metals that expand at different rates"
       ],
       "marks": 1
@@ -57,18 +57,18 @@
       "q": "Which surface is the best heat absorber?",
       "options": [
         "Silver and shiny surface",
-        "White and shiny surface",
+        "White and dull surface",
         "Dark and dull surface",
-        "White and dull surface"
+        "White and shiny surface"
       ],
       "marks": 1
     },
     {
       "q": "Why are fuel tanks usually painted white or silver?",
       "options": [
-        "Bright colours conduct heat to the fuel",
-        "Bright colours do not absorb a lot of heat",
         "Bright colours absorb a lot of heat",
+        "Bright colours do not absorb a lot of heat",
+        "Bright colours conduct heat to the fuel",
         "Bright colours make the fuel heavier"
       ],
       "marks": 1
@@ -76,9 +76,9 @@
     {
       "q": "Which is a feature of a green building?",
       "options": [
-        "It has no windows for air circulation",
-        "It uses solar energy or renewable energy",
         "It uses air-conditioners all day and night",
+        "It uses solar energy or renewable energy",
+        "It has no windows for air circulation",
         "It uses only new materials, never recycled ones"
       ],
       "marks": 1
@@ -86,8 +86,8 @@
     {
       "q": "The table shows the results of Activity 9.4. What is X?",
       "options": [
-        "The bar becomes shorter",
         "The bar melts in the gauge",
+        "The bar becomes shorter",
         "The bar fits easily into the gauge",
         "The bar cannot fit into the gauge"
       ],
@@ -97,9 +97,9 @@
     {
       "q": "Based on the same table, what is Y?",
       "options": [
+        "The water turns into ice",
         "The water level rises",
         "The water level stays the same",
-        "The water turns into ice",
         "The water level drops"
       ],
       "marks": 1,
@@ -109,9 +109,9 @@
       "q": "The diagram shows part of a railway track. What is the purpose of gap X?",
       "options": [
         "To allow the rails to expand in hot weather",
-        "To allow rain water to flow away quickly",
+        "To save the cost of building the rails",
         "To make the train move faster on the rails",
-        "To save the cost of building the rails"
+        "To allow rain water to flow away quickly"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-9-set-2/S1_Q15.png"
@@ -120,30 +120,19 @@
       "q": "The diagram shows a steel bridge. What is the function of roller Y?",
       "options": [
         "To let the bridge move as it expands and contracts",
-        "To stop the bridge from expanding in hot weather",
         "To make the bridge heavier and much stronger",
+        "To stop the bridge from expanding in hot weather",
         "To conduct heat away from the bridge quickly"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-9-set-2/S1_Q17.png"
     },
     {
-      "q": "The diagram shows a fire alarm with a bimetallic strip. Why does the alarm ring when there is a fire?",
-      "options": [
-        "Copper expands faster than iron, so the strip bends and completes the circuit",
-        "The heat melts the strip and closes the circuit",
-        "Iron expands faster than copper, so the strip bends away from the contact",
-        "The fire produces electricity that rings the bell"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-9-set-2/S1_Q19.png"
-    },
-    {
       "q": "The table shows the temperatures of air in two cans placed near a Bunsen burner. Which conclusion is correct?",
       "options": [
+        "Dark surfaces absorb heat better than white surfaces",
         "White surfaces absorb heat better than dark surfaces",
         "Dark surfaces radiate heat but do not absorb it",
-        "Dark surfaces absorb heat better than white surfaces",
         "The colour of a surface does not affect heat absorption"
       ],
       "marks": 1,
@@ -163,10 +152,10 @@
     {
       "q": "The table shows two cans filled with hot water. Which can radiates heat better?",
       "options": [
+        "J, because its temperature drops more",
         "K, because its temperature drops less",
         "K, because its temperature drops more",
-        "J, because its temperature drops less",
-        "J, because its temperature drops more"
+        "J, because its temperature drops less"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-9-set-2/S1_Q23.png"
@@ -183,12 +172,23 @@
       "image": "img/science-tingkatan-2-bab-9-set-2/S1_Q23.png"
     },
     {
-      "q": "Why do people wear bright coloured clothing in hot weather?",
+      "q": "The diagram shows a fire alarm with a bimetallic strip. Why does the alarm ring when there is a fire?",
       "options": [
-        "Bright colours absorb less heat, so the body stays cooler",
-        "Bright colours make sweat evaporate slower",
-        "Bright colours absorb more heat, so the body stays warm",
-        "Bright colours radiate heat into the body"
+        "The fire produces electricity that rings the bell",
+        "Copper expands faster than iron, so the strip bends and completes the circuit",
+        "The heat melts the strip and closes the circuit",
+        "Iron expands faster than copper, so the strip bends away from the contact"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-9-set-2/S1_Q19.png"
+    },
+    {
+      "q": "The metal lid of a glass jar is too tight to open. Why does running hot water over the lid help?",
+      "options": [
+        "The metal expands more than the glass",
+        "The glass melts and becomes softer",
+        "The glass expands more than the metal",
+        "The metal contracts and becomes smaller"
       ],
       "marks": 1
     },
@@ -196,18 +196,18 @@
       "q": "The walls of a thermos flask are silvered and shiny. Why?",
       "options": [
         "To reduce heat loss by radiation",
-        "To increase heat loss by radiation",
         "To absorb more heat from the surroundings",
-        "To conduct heat out of the flask quickly"
+        "To conduct heat out of the flask quickly",
+        "To increase heat loss by radiation"
       ],
       "marks": 1
     },
     {
       "q": "Which roof is the most suitable to keep a house cool in hot weather?",
       "options": [
-        "A black, dull roof",
-        "A dark, rough zinc roof",
         "A dark brown roof",
+        "A dark, rough zinc roof",
+        "A black, dull roof",
         "A white, shiny roof"
       ],
       "marks": 1

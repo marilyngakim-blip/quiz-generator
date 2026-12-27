@@ -6,9 +6,9 @@
     {
       "q": "What is the source of energy in all ecosystems?",
       "options": [
-        "The wind",
-        "The decomposers",
         "The soil",
+        "The decomposers",
+        "The wind",
         "The Sun"
       ],
       "marks": 1
@@ -17,18 +17,18 @@
       "q": "A producer is an organism that",
       "options": [
         "produces its own food through photosynthesis",
+        "eats other organisms to get its energy",
         "hunts secondary consumers for food",
-        "breaks down dead plants and animals",
-        "eats other organisms to get its energy"
+        "breaks down dead plants and animals"
       ],
       "marks": 1
     },
     {
       "q": "The interaction in which decomposers break down dead organisms is known as",
       "options": [
-        "commensalism",
-        "parasitism",
         "mutualism",
+        "parasitism",
+        "commensalism",
         "saprophytism"
       ],
       "marks": 1
@@ -46,9 +46,9 @@
     {
       "q": "Primary consumers are",
       "options": [
-        "organisms that make their own food",
         "organisms that break down dead matter",
         "carnivores that eat secondary consumers",
+        "organisms that make their own food",
         "herbivores and omnivores that eat producers"
       ],
       "marks": 1
@@ -56,19 +56,19 @@
     {
       "q": "During photosynthesis, green plants convert light energy into",
       "options": [
-        "sound energy",
+        "electrical energy",
         "chemical energy",
         "heat energy",
-        "electrical energy"
+        "sound energy"
       ],
       "marks": 1
     },
     {
       "q": "Which of the following are examples of nutrient cycles in an ecosystem?",
       "options": [
-        "Rock cycle, water cycle and life cycle",
-        "Water cycle, carbon cycle and oxygen cycle",
         "Life cycle, food chain and food web",
+        "Water cycle, carbon cycle and oxygen cycle",
+        "Rock cycle, water cycle and life cycle",
         "Nitrogen cycle, rock cycle and moon cycle"
       ],
       "marks": 1
@@ -76,42 +76,20 @@
     {
       "q": "Plants release water vapour into the atmosphere through",
       "options": [
-        "respiration only",
         "condensation",
+        "photosynthesis",
         "transpiration",
-        "photosynthesis"
+        "respiration only"
       ],
       "marks": 1
     },
     {
-      "q": "The diagram shows a food web in a paddy field. How many food chains are there in the food web?",
-      "options": [
-        "6",
-        "4",
-        "3",
-        "5"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-2-set-1/S1_Q13.png"
-    },
-    {
-      "q": "Based on the same food web, which organism is both a primary consumer and a secondary consumer?",
-      "options": [
-        "Sparrow",
-        "Rat",
-        "Grasshopper",
-        "Frog"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-2-set-1/S1_Q13.png"
-    },
-    {
       "q": "The diagram shows part of the water cycle. What is process P?",
       "options": [
-        "Transpiration",
         "Condensation",
+        "Respiration",
         "Evaporation",
-        "Respiration"
+        "Transpiration"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-2-set-1/S1_Q17.png"
@@ -120,15 +98,37 @@
       "q": "Based on the same diagram, what is process Q?",
       "options": [
         "Condensation",
+        "Photosynthesis",
         "Evaporation",
-        "Transpiration",
-        "Photosynthesis"
+        "Transpiration"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-2-set-1/S1_Q17.png"
     },
     {
-      "q": "Based on the same chart, why does the snake receive the least energy?",
+      "q": "The diagram shows a food web in a paddy field. How many food chains are there in the food web?",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "6"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-2-set-1/S1_Q13.png"
+    },
+    {
+      "q": "Based on the same food web, which organism is both a primary consumer and a secondary consumer?",
+      "options": [
+        "Sparrow",
+        "Grasshopper",
+        "Frog",
+        "Rat"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-2-set-1/S1_Q13.png"
+    },
+    {
+      "q": "Based on the chart, why does the snake receive the least energy?",
       "options": [
         "The paddy gives all its energy to the snake",
         "The snake does not eat any other animals",
@@ -141,8 +141,8 @@
     {
       "q": "The table shows human activities that affect the nutrient cycle. What is X?",
       "options": [
-        "Use public transport",
         "Burn more fossil fuels",
+        "Use public transport",
         "Replant trees and tighten laws",
         "Store rainwater for daily use"
       ],
@@ -153,9 +153,9 @@
       "q": "Based on the same table, what is Y?",
       "options": [
         "Use public transport",
-        "Open more factories",
         "Replant trees and tighten laws",
-        "Store rainwater for daily use"
+        "Store rainwater for daily use",
+        "Open more factories"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-2-set-1/S1_Q21.png"
@@ -163,10 +163,10 @@
     {
       "q": "E. coli bacteria that break down food molecules in the human large intestine act as",
       "options": [
-        "primary consumers",
         "tertiary consumers",
+        "producers",
         "decomposers",
-        "producers"
+        "primary consumers"
       ],
       "marks": 1
     },
@@ -184,29 +184,29 @@
     {
       "q": "What will happen if there are no decomposers in an ecosystem?",
       "options": [
-        "Consumers will no longer need food",
+        "Producers will make more food than before",
         "Energy from the Sun will increase",
         "Nutrients are not returned to the soil",
-        "Producers will make more food than before"
+        "Consumers will no longer need food"
       ],
       "marks": 1
     },
     {
       "q": "Why are there usually fewer tertiary consumers than primary consumers in an ecosystem?",
       "options": [
-        "Tertiary consumers are smaller in size",
+        "Tertiary consumers eat only producers",
         "Less energy is available at higher levels",
         "Primary consumers eat tertiary consumers",
-        "Tertiary consumers eat only producers"
+        "Tertiary consumers are smaller in size"
       ],
       "marks": 1
     },
     {
       "q": "Shikin says producers can live without decomposers. Azah says producers cannot get enough nutrients without decomposers. Who is correct?",
       "options": [
-        "Shikin, because producers do not need nutrients",
-        "Azah, because decomposers return nutrients to the soil",
         "Shikin, because producers make their own food",
+        "Azah, because decomposers return nutrients to the soil",
+        "Shikin, because producers do not need nutrients",
         "Azah, because decomposers carry out photosynthesis"
       ],
       "marks": 1

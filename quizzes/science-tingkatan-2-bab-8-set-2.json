@@ -6,30 +6,30 @@
     {
       "q": "What is the S.I. unit for pressure?",
       "options": [
-        "Newton metre (N m)",
+        "Newton (N)",
         "Joule (J)",
         "Pascal (Pa)",
-        "Newton (N)"
+        "Newton metre (N m)"
       ],
       "marks": 1
     },
     {
       "q": "1 Pa is equal to",
       "options": [
-        "1 kg m⁻³",
-        "1 N m⁻²",
         "1 J s⁻¹",
-        "1 N m"
+        "1 N m⁻²",
+        "1 N m",
+        "1 kg m⁻³"
       ],
       "marks": 1
     },
     {
       "q": "The same force applied on a smaller surface area produces",
       "options": [
+        "the same pressure as a larger area",
         "a smaller pressure",
-        "no pressure at all",
         "a larger pressure",
-        "the same pressure as a larger area"
+        "no pressure at all"
       ],
       "marks": 1
     },
@@ -47,9 +47,9 @@
       "q": "Which two factors affect gas pressure?",
       "options": [
         "Volume and temperature",
+        "Mass and colour",
         "Length and width",
-        "Colour and shape",
-        "Mass and colour"
+        "Colour and shape"
       ],
       "marks": 1
     },
@@ -57,8 +57,8 @@
       "q": "Liquid pressure ___ as depth increases.",
       "options": [
         "decreases",
-        "becomes zero",
         "stays the same",
+        "becomes zero",
         "increases"
       ],
       "marks": 1
@@ -68,8 +68,8 @@
       "options": [
         "Bourdon gauge",
         "Ammeter",
-        "Spring balance",
-        "Thermometer"
+        "Thermometer",
+        "Spring balance"
       ],
       "marks": 1
     },
@@ -86,31 +86,31 @@
     {
       "q": "The wall of a dam is thicker at the base in order to",
       "options": [
-        "reduce the speed of the river below the dam",
         "store more water at the top of the dam",
         "make the dam look stronger and more attractive",
+        "reduce the speed of the river below the dam",
         "withstand the high water pressure at the base"
       ],
       "marks": 1
     },
     {
-      "q": "The diagram shows an experiment using two metal blocks of the same mass. Which block makes the deeper dent in the plasticine?",
+      "q": "Based on the same experiment, what is the manipulated variable?",
       "options": [
-        "P, because it is heavier than block Q",
-        "P, because its surface area is smaller",
-        "Both blocks make dents of the same depth",
-        "Q, because its surface area is larger"
+        "Type of plasticine",
+        "Surface area",
+        "Mass of the metal block",
+        "Depth of the dent"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-8-set-2/S1_Q13.png"
     },
     {
-      "q": "Based on the same experiment, what is the manipulated variable?",
+      "q": "The diagram shows an experiment using two metal blocks of the same mass. Which block makes the deeper dent in the plasticine?",
       "options": [
-        "Mass of the metal block",
-        "Depth of the dent",
-        "Type of plasticine",
-        "Surface area"
+        "Both blocks make dents of the same depth",
+        "Q, because its surface area is larger",
+        "P, because it is heavier than block Q",
+        "P, because its surface area is smaller"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-8-set-2/S1_Q13.png"
@@ -120,16 +120,16 @@
       "options": [
         "To increase the surface area of the blade",
         "To produce a high pressure for cutting",
-        "To make the axe heavier to lift",
-        "To reduce the pressure on the wood"
+        "To reduce the pressure on the wood",
+        "To make the axe heavier to lift"
       ],
       "marks": 1
     },
     {
       "q": "Why do tractors have big and wide wheels?",
       "options": [
-        "To make the tractor move faster across the farm field",
         "To increase the pressure exerted on the soft muddy ground",
+        "To make the tractor move faster across the farm field",
         "To reduce the weight of the tractor on the ground below",
         "To reduce the pressure so they do not sink into soft ground"
       ],
@@ -138,42 +138,52 @@
     {
       "q": "When a drink is sucked out of its packet, the packet becomes compressed. Why?",
       "options": [
-        "Gravity pulls the sides of the packet towards each other",
-        "The atmospheric pressure outside is higher than the pressure inside",
         "The drink produces a force that pulls the packet inwards",
-        "The air pressure inside the packet becomes higher than outside"
+        "The atmospheric pressure outside is higher than the pressure inside",
+        "The air pressure inside the packet becomes higher than outside",
+        "Gravity pulls the sides of the packet towards each other"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The graph shows the atmospheric pressure at different altitudes. What is the atmospheric pressure at an altitude of 3 000 m?",
+      "options": [
+        "62 kPa",
+        "101 kPa",
+        "80 kPa",
+        "70 kPa"
+      ],
+      "marks": 1,
+      "image": "img/science-tingkatan-2-bab-8-set-2/S1_Q24.png"
+    },
+    {
+      "q": "Why do football boots have studs on their soles?",
+      "options": [
+        "To increase the pressure so the boots grip the field",
+        "To increase the surface area touching the field",
+        "To make the boots lighter for running",
+        "To decrease the pressure so the boots slide easily"
       ],
       "marks": 1
     },
     {
       "q": "The diagram shows a siphon. Why does water keep flowing out through end B?",
       "options": [
-        "Air from outside flows into the basin through end B of the tube",
         "The tube produces its own suction force that pulls water",
         "Water pressure at end B is higher than the pressure at end A",
-        "Atmospheric pressure pushes the water into the tube at end A"
+        "Atmospheric pressure pushes the water into the tube at end A",
+        "Air from outside flows into the basin through end B of the tube"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-8-set-2/S1_Q20.png"
     },
     {
-      "q": "The graph shows the atmospheric pressure at different altitudes. What is the atmospheric pressure at an altitude of 3 000 m?",
-      "options": [
-        "70 kPa",
-        "80 kPa",
-        "62 kPa",
-        "101 kPa"
-      ],
-      "marks": 1,
-      "image": "img/science-tingkatan-2-bab-8-set-2/S1_Q24.png"
-    },
-    {
       "q": "The diagram shows a cuboid with a weight of 6 N. Which surface exerts the greatest pressure when the cuboid rests on it?",
       "options": [
-        "C",
-        "All surfaces exert the same pressure",
         "B",
-        "A"
+        "All surfaces exert the same pressure",
+        "A",
+        "C"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-8-set-2/S1_Q25.png"
@@ -181,10 +191,10 @@
     {
       "q": "Based on the same diagram, what is the pressure exerted by surface B?",
       "options": [
-        "1 200 Pa",
-        "200 Pa",
+        "0.12 Pa",
         "400 Pa",
-        "0.12 Pa"
+        "1 200 Pa",
+        "200 Pa"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-8-set-2/S1_Q25.png"
@@ -192,23 +202,13 @@
     {
       "q": "The diagram shows water spurting out of three holes, P, Q and R. Which statement explains the observation?",
       "options": [
-        "All the jets are equal because pressure is the same at all depths",
         "Water from Q shoots furthest because it is in the middle of the tank",
         "Water from R shoots furthest because pressure increases with depth",
-        "Water from P shoots furthest because pressure is highest at the top"
+        "Water from P shoots furthest because pressure is highest at the top",
+        "All the jets are equal because pressure is the same at all depths"
       ],
       "marks": 1,
       "image": "img/science-tingkatan-2-bab-8-set-2/S1_Q27.png"
-    },
-    {
-      "q": "Why do football boots have studs on their soles?",
-      "options": [
-        "To decrease the pressure so the boots slide easily",
-        "To increase the pressure so the boots grip the field",
-        "To make the boots lighter for running",
-        "To increase the surface area touching the field"
-      ],
-      "marks": 1
     }
   ]
 }

@@ -7,17 +7,17 @@
       "q": "Aida walks 100 m to a shop in 5 minutes. Calculate her speed.",
       "options": [
         "500 m/min",
-        "0.05 m/min",
+        "95 m/min",
         "20 m/min",
-        "95 m/min"
+        "0.05 m/min"
       ],
       "marks": 1
     },
     {
       "q": "Acceleration is the rate of change of",
       "options": [
-        "time with respect to speed",
         "distance with respect to time",
+        "time with respect to speed",
         "distance with respect to speed",
         "speed with respect to time"
       ],
@@ -57,18 +57,18 @@
     {
       "q": "Khairul Hafiz runs 100 m in 10.18 seconds. Calculate his speed, correct to 2 decimal places.",
       "options": [
+        "0.10 m/s",
         "9.76 m/s",
-        "10.18 m/s",
         "9.82 m/s",
-        "0.10 m/s"
+        "10.18 m/s"
       ],
       "marks": 1
     },
     {
       "q": "Convert 90 km/h to m/s.",
       "options": [
-        "324 m/s",
         "1.5 m/s",
+        "324 m/s",
         "25 m/s",
         "250 m/s"
       ],
@@ -77,9 +77,9 @@
     {
       "q": "A motorcycle starts from rest and accelerates uniformly to 20 m/s in 5 seconds. Find its acceleration.",
       "options": [
+        "100 m/s²",
         "0.25 m/s²",
         "15 m/s²",
-        "100 m/s²",
         "4 m/s²"
       ],
       "marks": 1
@@ -87,9 +87,9 @@
     {
       "q": "The diagram shows a golf ball hit from pole P to pole S. Find the speed of the ball from Q to R.",
       "options": [
-        "0.05 m/s",
         "245 m/s",
         "23.33 m/s",
+        "0.05 m/s",
         "20 m/s"
       ],
       "marks": 1,
@@ -138,21 +138,10 @@
       "image": "img/mathematics-tingkatan-2-9.1-9.2/S1_Q18.png"
     },
     {
-      "q": "Based on the same graph, how long did the bus stop at B?",
-      "options": [
-        "3 hours",
-        "1 hour",
-        "2 hours",
-        "5 hours"
-      ],
-      "marks": 1,
-      "image": "img/mathematics-tingkatan-2-9.1-9.2/S1_Q18.png"
-    },
-    {
       "q": "Samy increases his speed from 70 km/h to 100 km/h in 30 minutes. Find the acceleration in km/h per hour.",
       "options": [
-        "60 km/h per hour",
         "15 km/h per hour",
+        "60 km/h per hour",
         "30 km/h per hour",
         "1 km/h per hour"
       ],
@@ -161,10 +150,10 @@
     {
       "q": "The speed-time graph shows the motion of an object for 16 seconds. Find the acceleration in the first 4 seconds.",
       "options": [
-        "0.33 m/s²",
         "3 m/s²",
-        "12 m/s²",
-        "48 m/s²"
+        "48 m/s²",
+        "0.33 m/s²",
+        "12 m/s²"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-9.1-9.2/S1_Q23.png"
@@ -172,21 +161,31 @@
     {
       "q": "Based on the same graph, for how long does the object move at a uniform speed?",
       "options": [
-        "12 s",
+        "10 s",
         "6 s",
         "4 s",
-        "10 s"
+        "12 s"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-9.1-9.2/S1_Q23.png"
     },
     {
+      "q": "Car A travels 120 km in 1.5 hours. Car B travels 150 km in 2 hours. Which car is faster, and by how much?",
+      "options": [
+        "Car B, by 5 km/h",
+        "Car A, by 5 km/h",
+        "Car B, by 30 km/h",
+        "Car A, by 30 km/h"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Based on the same graph, find the deceleration in the last 6 seconds.",
       "options": [
-        "0.5 m/s²",
+        "0.75 m/s²",
         "72 m/s²",
         "2 m/s²",
-        "0.75 m/s²"
+        "0.5 m/s²"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-9.1-9.2/S1_Q23.png"
@@ -195,9 +194,9 @@
       "q": "Based on the same graph, the area under a speed-time graph gives the distance travelled. Find the total distance travelled.",
       "options": [
         "132 m",
-        "96 m",
+        "72 m",
         "192 m",
-        "72 m"
+        "96 m"
       ],
       "marks": 1,
       "image": "img/mathematics-tingkatan-2-9.1-9.2/S1_Q23.png"
@@ -205,9 +204,9 @@
     {
       "q": "Shu Mei cycles 4 km from home to the post office, then 5 km to school, at an average speed of 18 km/h. She leaves home at 6:40 a.m. At what time does she reach school?",
       "options": [
+        "⁠7:00 a.m.",
         "⁠7:30 a.m.",
         "⁠6:58 a.m.",
-        "⁠7:00 a.m.",
         "⁠7:10 a.m."
       ],
       "marks": 1

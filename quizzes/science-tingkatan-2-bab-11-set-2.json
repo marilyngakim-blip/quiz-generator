@@ -6,19 +6,19 @@
     {
       "q": "What is a galaxy?",
       "options": [
+        "A huge and extremely bright explosion of a massive star",
         "A large cloud of gas and dust where new stars are born",
-        "A group of eight planets that orbit around the Sun",
         "A set of millions of stars with gas and dust particles",
-        "A huge and extremely bright explosion of a massive star"
+        "A group of eight planets that orbit around the Sun"
       ],
       "marks": 1
     },
     {
       "q": "What are the three types of galaxies?",
       "options": [
-        "Spiral, round and square",
         "Irregular, circular and triangular",
         "Elliptical, oval and flat",
+        "Spiral, round and square",
         "Spiral, elliptical and irregular"
       ],
       "marks": 1
@@ -27,8 +27,8 @@
       "q": "How many planets are there in our solar system?",
       "options": [
         "Nine",
-        "Ten",
         "Seven",
+        "Ten",
         "Eight"
       ],
       "marks": 1
@@ -37,18 +37,18 @@
       "q": "Who was the first Malaysian to venture into outer space?",
       "options": [
         "Tan Sri Dr. Jemilah Mahmood",
-        "Tun Dr. Mahathir Mohamad",
+        "Nur Adlyka Ainul Annuar",
         "Dato' Dr. Sheikh Muszaphar Shukor",
-        "Nur Adlyka Ainul Annuar"
+        "Tun Dr. Mahathir Mohamad"
       ],
       "marks": 1
     },
     {
       "q": "Which space telescope was launched in April 1990?",
       "options": [
-        "Galileo telescope",
-        "Newton telescope",
         "Stellarium telescope",
+        "Newton telescope",
+        "Galileo telescope",
         "Hubble space telescope"
       ],
       "marks": 1
@@ -57,8 +57,8 @@
       "q": "Where is the National Planetarium located?",
       "options": [
         "Kuala Lumpur",
-        "Kota Kinabalu",
         "Melaka",
+        "Kota Kinabalu",
         "Kuching"
       ],
       "marks": 1
@@ -66,10 +66,10 @@
     {
       "q": "Which of the following is an irregular galaxy?",
       "options": [
-        "The Milky Way galaxy",
         "The Messier 87 galaxy",
+        "The Andromeda galaxy",
         "The Large Magellanic Cloud",
-        "The Andromeda galaxy"
+        "The Milky Way galaxy"
       ],
       "marks": 1
     },
@@ -78,8 +78,8 @@
       "options": [
         "an irregular galaxy",
         "a spiral galaxy",
-        "a nebula",
-        "an elliptical galaxy"
+        "an elliptical galaxy",
+        "a nebula"
       ],
       "marks": 1
     },
@@ -108,9 +108,9 @@
     {
       "q": "The diagram compares the relative sizes of some objects in the universe. What is X?",
       "options": [
-        "Nebula",
-        "Solar system",
         "Galaxy cluster",
+        "Solar system",
+        "Nebula",
         "Moon"
       ],
       "marks": 1,
@@ -131,8 +131,8 @@
       "q": "The table shows some events in space science. What is X?",
       "options": [
         "The first Malaysian goes into outer space",
-        "Nur Adlyka proves the existence of a black hole",
         "The Melaka Planetarium is opened",
+        "Nur Adlyka proves the existence of a black hole",
         "The Hubble space telescope is launched"
       ],
       "marks": 1,
@@ -142,8 +142,8 @@
       "q": "Based on the same table, what did Nur Adlyka Ainul Annuar help to prove in 2017?",
       "options": [
         "The death of the Sun in the near future",
-        "The birth of a new galaxy near the Milky Way",
         "The existence of a new planet near the Sun",
+        "The birth of a new galaxy near the Milky Way",
         "The existence of a supermassive black hole"
       ],
       "marks": 1,
@@ -152,9 +152,9 @@
     {
       "q": "Why is technology important in the study of outer space?",
       "options": [
-        "Technology moves the planets much closer to the Earth",
-        "Technology makes all the stars shine much brighter",
         "Technology changes the shape of the galaxies in space",
+        "Technology makes all the stars shine much brighter",
+        "Technology moves the planets much closer to the Earth",
         "Telescopes and other devices give a clearer view of space"
       ],
       "marks": 1
@@ -163,8 +163,8 @@
       "q": "The Earth is described as smaller than a speck of dust in the universe. What does this show?",
       "options": [
         "The universe is extremely vast",
-        "The Earth is the biggest planet",
         "The universe is very small",
+        "The Earth is the biggest planet",
         "Dust is bigger than the Earth"
       ],
       "marks": 1
@@ -172,10 +172,10 @@
     {
       "q": "A spaceship mission to the Andromeda galaxy is unlikely to succeed. Why?",
       "options": [
-        "Andromeda is much too hot for any spaceship to enter",
+        "Andromeda moves away from us faster than light",
         "Andromeda is located inside our own solar system",
         "Andromeda is still extremely far away from the Earth",
-        "Andromeda moves away from us faster than light"
+        "Andromeda is much too hot for any spaceship to enter"
       ],
       "marks": 1
     },
@@ -192,10 +192,10 @@
     {
       "q": "An astronomer designs a vehicle to travel close to the Sun. Which feature is the most important?",
       "options": [
+        "It is painted black to absorb more heat from the Sun",
         "It has large windows so the astronauts can see clearly",
-        "It is made of thin plastic so that it is very light",
         "It is made of materials that resist very high temperatures",
-        "It is painted black to absorb more heat from the Sun"
+        "It is made of thin plastic so that it is very light"
       ],
       "marks": 1
     },
@@ -203,8 +203,8 @@
       "q": "Galaxy K is oval in shape and has no spiral arms. Which galaxy is the same type as K?",
       "options": [
         "Messier 87",
-        "Andromeda",
         "Small Magellanic Cloud",
+        "Andromeda",
         "Milky Way"
       ],
       "marks": 1

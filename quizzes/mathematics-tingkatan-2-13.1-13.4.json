@@ -8,18 +8,18 @@
       "options": [
         "−1 to 1",
         "0 to 1",
-        "1 to 100",
-        "0 to 10"
+        "0 to 10",
+        "1 to 100"
       ],
       "marks": 1
     },
     {
       "q": "The experimental probability of an event is",
       "options": [
-        "frequency of the event × number of trials",
+        "number of outcomes ÷ 2",
         "frequency of the event ÷ number of trials",
         "number of trials ÷ frequency of the event",
-        "number of outcomes ÷ 2"
+        "frequency of the event × number of trials"
       ],
       "marks": 1
     },
@@ -27,37 +27,37 @@
       "q": "What is the sample space when a coin is flipped once?",
       "options": [
         "{Head, Tail}",
-        "{1, 2}",
         "{Head}",
-        "{Head, Head, Tail, Tail}"
+        "{Head, Head, Tail, Tail}",
+        "{1, 2}"
       ],
       "marks": 1
     },
     {
       "q": "A coin is flipped 50 times and heads appear 22 times. What is the experimental probability of getting heads?",
       "options": [
-        "⁠25/11",
+        "⁠1/2",
         "⁠11/25",
         "⁠11/14",
-        "⁠1/2"
+        "⁠25/11"
       ],
       "marks": 1
     },
     {
       "q": "What is the probability of an event that will certainly happen?",
       "options": [
-        "2",
+        "0",
         "⁠0.5",
         "1",
-        "0"
+        "2"
       ],
       "marks": 1
     },
     {
       "q": "For any event A, P(A) + P(A') is equal to",
       "options": [
-        "2",
         "0",
+        "2",
         "1",
         "P(A)"
       ],
@@ -66,10 +66,10 @@
     {
       "q": "A box contains 25 green apples and 35 red apples. An apple is picked at random. Find the probability of getting a green apple.",
       "options": [
-        "⁠1/25",
-        "⁠5/12",
         "⁠5/7",
-        "⁠7/12"
+        "⁠5/12",
+        "⁠7/12",
+        "⁠1/25"
       ],
       "marks": 1
     },
@@ -77,9 +77,9 @@
       "q": "A number is chosen at random from the prime numbers between 20 and 40. State n(S).",
       "options": [
         "3",
-        "6",
+        "5",
         "4",
-        "5"
+        "6"
       ],
       "marks": 1
     },
@@ -87,8 +87,8 @@
       "q": "The probability of choosing a blue pen from a container of red and blue pens is 3/5. Find the probability of choosing a red pen.",
       "options": [
         "⁠2/5",
-        "⁠3/5",
         "⁠1/5",
+        "⁠3/5",
         "⁠5/3"
       ],
       "marks": 1
@@ -96,9 +96,9 @@
     {
       "q": "Pramjit gets pocket money every Tuesday, Wednesday and Thursday. A day in a 4-week period is chosen at random. Find the probability that he gets pocket money on that day.",
       "options": [
+        "⁠4/7",
         "⁠3/4",
         "⁠1/7",
-        "⁠4/7",
         "⁠3/7"
       ],
       "marks": 1
@@ -106,8 +106,8 @@
     {
       "q": "The tree diagram shows one card picked from Jar A and one from Jar B. List the event 'both letters are the same'.",
       "options": [
-        "{(I, A)}",
         "{(I, I), (I, A)}",
+        "{(I, A)}",
         "{(I, K), (I, A), (I, N)}",
         "{(I, I)}"
       ],
@@ -118,8 +118,8 @@
       "q": "The table shows the sum when two fair dice are thrown. Find the probability that the sum is 5.",
       "options": [
         "⁠4/6",
-        "⁠5/36",
         "⁠1/6",
+        "⁠5/36",
         "⁠1/9"
       ],
       "marks": 1,
@@ -128,8 +128,8 @@
     {
       "q": "Based on the same table, find the probability that the sum is 7.",
       "options": [
-        "⁠7/36",
         "⁠1/7",
+        "⁠7/36",
         "⁠1/12",
         "⁠1/6"
       ],
@@ -141,8 +141,8 @@
       "options": [
         "⁠3/14",
         "⁠1/3",
-        "⁠5/14",
-        "⁠15/55"
+        "⁠15/55",
+        "⁠5/14"
       ],
       "marks": 1
     },
@@ -150,57 +150,57 @@
       "q": "There are 3 boxes of oranges with 30 oranges in each box. 10% of the oranges are rotten. An orange is taken at random. Find the probability that it is NOT rotten.",
       "options": [
         "⁠9/10",
+        "⁠1/10",
         "⁠1/9",
-        "⁠81/100",
-        "⁠1/10"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "In a crossword competition, a contestant sends in 15 entry forms. The probability that he wins is 3/25. How many entry forms were sent in altogether?",
-      "options": [
-        "45",
-        "75",
-        "125",
-        "375"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A bag has red and blue marbles. The probability of picking a red marble is 2/7. There are 10 blue marbles. How many red marbles are there?",
-      "options": [
-        "14",
-        "4",
-        "10",
-        "35"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A supermarket gives out 30 lucky draw coupons a day for 7 days, one coupon for every RM50 spent. Danial spends RM450. Find the probability that Danial wins the draw.",
-      "options": [
-        "⁠3/70",
-        "⁠3/10",
-        "⁠9/30",
-        "⁠1/210"
+        "⁠81/100"
       ],
       "marks": 1
     },
     {
       "q": "Two coins are flipped. Find the probability of getting two heads.",
       "options": [
-        "⁠1/3",
-        "⁠1/2",
         "⁠3/4",
-        "⁠1/4"
+        "⁠1/3",
+        "⁠1/4",
+        "⁠1/2"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "In a crossword competition, a contestant sends in 15 entry forms. The probability that he wins is 3/25. How many entry forms were sent in altogether?",
+      "options": [
+        "375",
+        "125",
+        "45",
+        "75"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A bag has red and blue marbles. The probability of picking a red marble is 2/7. There are 10 blue marbles. How many red marbles are there?",
+      "options": [
+        "4",
+        "35",
+        "10",
+        "14"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A supermarket gives out 30 lucky draw coupons a day for 7 days, one coupon for every RM50 spent. Danial spends RM450. Find the probability that Danial wins the draw.",
+      "options": [
+        "⁠1/210",
+        "⁠9/30",
+        "⁠3/10",
+        "⁠3/70"
       ],
       "marks": 1
     },
     {
       "q": "The Venn diagram shows the first nine multiples of 3. A is the event of picking an even number. Find P(A').",
       "options": [
-        "⁠5/4",
         "⁠1/2",
+        "⁠5/4",
         "⁠5/9",
         "⁠4/9"
       ],

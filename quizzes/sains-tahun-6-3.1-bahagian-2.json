@@ -39,123 +39,123 @@
       "q": "误食受微生物污染的食物会导致什么？",
       "options": [
         "食物中毒",
+        "蛀牙",
         "近视",
-        "便秘",
-        "蛀牙"
+        "便秘"
       ],
       "marks": 1,
       "py": "wù shí shòu wēi shēng wù wū rǎn de shí wù huì dǎo zhì shén me",
       "optionsPy": [
         "shí wù zhòng dú",
+        "zhù yá",
         "jìn shì",
-        "biàn mì",
-        "zhù yá"
+        "biàn mì"
       ],
       "ms": "Apakah yang berlaku jika kita termakan makanan yang dicemari mikroorganisma?",
       "en": "What happens if we eat food contaminated by microorganisms?",
       "optionsMs": [
         "Keracunan makanan",
+        "Karies gigi",
         "Rabun jauh",
-        "Sembelit",
-        "Karies gigi"
+        "Sembelit"
       ],
       "optionsEn": [
         "Food poisoning",
+        "Tooth decay",
         "Short-sightedness",
-        "Constipation",
-        "Tooth decay"
+        "Constipation"
       ]
     },
     {
       "q": "食物中毒的症状包括什么？",
       "options": [
+        "头发变白",
         "视力变好",
-        "长高",
         "腹痛、腹泻、呕吐",
-        "头发变白"
+        "长高"
       ],
       "marks": 1,
       "py": "shí wù zhòng dú de zhèng zhuàng bāo kuò shén me",
       "optionsPy": [
+        "tóu fà biàn bái",
         "shì lì biàn hǎo",
-        "zhǎng gāo",
         "fù tòng fù xiè ǒu tù",
-        "tóu fà biàn bái"
+        "zhǎng gāo"
       ],
       "ms": "Apakah simptom keracunan makanan?",
       "en": "What are the symptoms of food poisoning?",
       "optionsMs": [
+        "Rambut menjadi putih",
         "Penglihatan menjadi lebih baik",
-        "Bertambah tinggi",
         "Sakit perut, cirit-birit dan muntah",
-        "Rambut menjadi putih"
+        "Bertambah tinggi"
       ],
       "optionsEn": [
+        "Hair turning white",
         "Better eyesight",
-        "Growing taller",
         "Stomach ache, diarrhoea and vomiting",
-        "Hair turning white"
+        "Growing taller"
       ]
     },
     {
       "q": "如果没有好好保护牙齿，细菌会在口腔里大量繁殖，造成什么？",
       "options": [
         "长高",
-        "失眠",
+        "便秘",
         "蛀牙",
-        "便秘"
+        "失眠"
       ],
       "marks": 1,
       "py": "rú guǒ méi yǒu hǎo hǎo bǎo hù yá chǐ xì jūn huì zài kǒu qiāng lǐ dà liàng fán zhí zào chéng shén me",
       "optionsPy": [
         "zhǎng gāo",
-        "shī mián",
+        "biàn mì",
         "zhù yá",
-        "biàn mì"
+        "shī mián"
       ],
       "ms": "Jika gigi tidak dijaga dengan baik, bakteria akan membiak dengan banyak di dalam mulut. Apakah akibatnya?",
       "en": "If teeth are not cared for, bacteria multiply in the mouth. What does this cause?",
       "optionsMs": [
         "Bertambah tinggi",
-        "Tidak dapat tidur",
+        "Sembelit",
         "Karies gigi",
-        "Sembelit"
+        "Tidak dapat tidur"
       ],
       "optionsEn": [
         "Growing taller",
-        "Sleeplessness",
+        "Constipation",
         "Tooth decay",
-        "Constipation"
+        "Sleeplessness"
       ]
     },
     {
       "q": "在制作米醋、泡菜、酸奶的过程中须要用到哪一种微生物？",
       "options": [
         "乳酸杆菌",
-        "甲烷菌",
         "酵母菌",
+        "甲烷菌",
         "根瘤菌"
       ],
       "marks": 1,
       "py": "zài zhì zuò mǐ cù pào cài suān nǎi de guò chéng zhōng xū yào yòng dào nǎ yì zhǒng wēi shēng wù",
       "optionsPy": [
         "rǔ suān gǎn jūn",
-        "jiǎ wán jūn",
         "jiào mǔ jūn",
+        "jiǎ wán jūn",
         "gēn liú jūn"
       ],
       "ms": "Mikroorganisma yang manakah digunakan untuk membuat cuka beras, jeruk dan yogurt?",
       "en": "Which microorganism is used to make rice vinegar, pickles and yoghurt?",
       "optionsMs": [
         "Lactobacillus",
-        "Bakteria metana",
         "Yis",
+        "Bakteria metana",
         "Bakteria nodul akar"
       ],
       "optionsEn": [
         "Lactobacillus",
-        "Methane bacteria",
         "Yeast",
+        "Methane bacteria",
         "Root nodule bacteria"
       ]
     },
@@ -164,30 +164,30 @@
       "options": [
         "酸奶和奶酪",
         "馒头和面包",
-        "盐和糖",
-        "米醋和泡菜"
+        "米醋和泡菜",
+        "盐和糖"
       ],
       "marks": 1,
       "py": "jiào mǔ jūn bèi guǎng fàn yìng yòng lái zhì zuò shén me shí pǐn",
       "optionsPy": [
         "suān nǎi hé nǎi lào",
         "mán tou hé miàn bāo",
-        "yán hé táng",
-        "mǐ cù hé pào cài"
+        "mǐ cù hé pào cài",
+        "yán hé táng"
       ],
       "ms": "Yis digunakan secara meluas untuk membuat makanan apa?",
       "en": "Yeast is widely used to make which foods?",
       "optionsMs": [
         "Yogurt dan keju",
         "Pau dan roti",
-        "Garam dan gula",
-        "Cuka beras dan jeruk"
+        "Cuka beras dan jeruk",
+        "Garam dan gula"
       ],
       "optionsEn": [
         "Yoghurt and cheese",
         "Steamed buns and bread",
-        "Salt and sugar",
-        "Rice vinegar and pickles"
+        "Rice vinegar and pickles",
+        "Salt and sugar"
       ]
     },
     {
@@ -224,71 +224,71 @@
     {
       "q": "科学家利用病毒和细菌来制作什么，以预防传染病？",
       "options": [
-        "燃料",
+        "抗生素",
         "疫苗",
         "肥料",
-        "抗生素"
+        "燃料"
       ],
       "marks": 1,
       "py": "kē xué jiā lì yòng bìng dú hé xì jūn lái zhì zuò shén me yǐ yù fáng chuán rǎn bìng",
       "optionsPy": [
-        "rán liào",
+        "kàng shēng sù",
         "yì miáo",
         "féi liào",
-        "kàng shēng sù"
+        "rán liào"
       ],
       "ms": "Saintis menggunakan virus dan bakteria untuk membuat apa bagi mencegah penyakit berjangkit?",
       "en": "Scientists use viruses and bacteria to make what, to prevent infectious diseases?",
       "optionsMs": [
-        "Bahan api",
+        "Antibiotik",
         "Vaksin",
         "Baja",
-        "Antibiotik"
+        "Bahan api"
       ],
       "optionsEn": [
-        "Fuel",
+        "Antibiotics",
         "Vaccines",
         "Fertiliser",
-        "Antibiotics"
+        "Fuel"
       ]
     },
     {
       "q": "根据表，X 是什么？",
       "options": [
+        "使食物霉变",
         "引发疾病",
-        "造成蛀牙",
         "分解有机物质",
-        "使食物霉变"
+        "造成蛀牙"
       ],
       "marks": 1,
       "image": "img/sains-tahun-6-bab-3/S5_Q9.png",
       "py": "gēn jù biǎo shì shén me",
       "optionsPy": [
+        "shǐ shí wù méi biàn",
         "yǐn fā jí bìng",
-        "zào chéng zhù yá",
         "fēn jiě yǒu jī wù zhì",
-        "shǐ shí wù méi biàn"
+        "zào chéng zhù yá"
       ],
       "ms": "Berdasarkan jadual, apakah X?",
       "en": "Based on the table, what is X?",
       "optionsMs": [
+        "Menyebabkan makanan berkulat",
         "Menyebabkan penyakit",
-        "Menyebabkan karies gigi",
         "Mengurai bahan organik",
-        "Menyebabkan makanan berkulat"
+        "Menyebabkan karies gigi"
       ],
       "optionsEn": [
+        "Makes food go mouldy",
         "Causes disease",
-        "Causes tooth decay",
         "Breaks down organic matter",
-        "Makes food go mouldy"
+        "Causes tooth decay"
       ]
     },
     {
       "q": "根据表，Y 是什么？",
       "options": [
-        "制作药物",
         "使物品发霉",
+        "制作药物",
         "引起食物中毒",
         "提供燃料"
       ],
@@ -296,22 +296,22 @@
       "image": "img/sains-tahun-6-bab-3/S5_Q9.png",
       "py": "gēn jù biǎo shì shén me",
       "optionsPy": [
-        "zhì zuò yào wù",
         "shǐ wù pǐn fā méi",
+        "zhì zuò yào wù",
         "yǐn qǐ shí wù zhòng dú",
         "tí gōng rán liào"
       ],
       "ms": "Berdasarkan jadual, apakah Y?",
       "en": "Based on the table, what is Y?",
       "optionsMs": [
-        "Membuat ubat",
         "Menyebabkan barang berkulat",
+        "Membuat ubat",
         "Menyebabkan keracunan makanan",
         "Membekalkan bahan api"
       ],
       "optionsEn": [
-        "Makes medicines",
         "Makes things go mouldy",
+        "Makes medicines",
         "Causes food poisoning",
         "Provides fuel"
       ]
@@ -320,30 +320,30 @@
       "q": "微生物可以通过哪些方式传播疾病？",
       "options": [
         "只通过电视",
-        "只通过阳光",
         "只通过书本",
+        "只通过阳光",
         "肢体接触、空气、食物和水"
       ],
       "marks": 1,
       "py": "wēi shēng wù kě yǐ tōng guò nǎ xiē fāng shì chuán bō jí bìng",
       "optionsPy": [
         "zhǐ tōng guò diàn shì",
-        "zhǐ tōng guò yáng guāng",
         "zhǐ tōng guò shū běn",
+        "zhǐ tōng guò yáng guāng",
         "zhī tǐ jiē chù kōng qì shí wù hé shuǐ"
       ],
       "ms": "Melalui cara apakah mikroorganisma boleh menyebarkan penyakit?",
       "en": "In what ways can microorganisms spread disease?",
       "optionsMs": [
         "Melalui televisyen sahaja",
-        "Melalui cahaya matahari sahaja",
         "Melalui buku sahaja",
+        "Melalui cahaya matahari sahaja",
         "Sentuhan fizikal, udara, makanan dan air"
       ],
       "optionsEn": [
         "Only through television",
-        "Only through sunlight",
         "Only through books",
+        "Only through sunlight",
         "Physical contact, air, food and water"
       ]
     },
@@ -351,61 +351,61 @@
       "q": "把微生物加入池里净化废水，有什么好处？",
       "options": [
         "减少水源污染",
-        "使水变热",
         "增加水源污染",
-        "使水变成咸水"
+        "使水变成咸水",
+        "使水变热"
       ],
       "marks": 1,
       "py": "bǎ wēi shēng wù jiā rù chí lǐ jìng huà fèi shuǐ yǒu shén me hǎo chù",
       "optionsPy": [
         "jiǎn shǎo shuǐ yuán wū rǎn",
-        "shǐ shuǐ biàn rè",
         "zēng jiā shuǐ yuán wū rǎn",
-        "shǐ shuǐ biàn chéng xián shuǐ"
+        "shǐ shuǐ biàn chéng xián shuǐ",
+        "shǐ shuǐ biàn rè"
       ],
       "ms": "Apakah kebaikan memasukkan mikroorganisma ke dalam kolam untuk membersihkan air sisa?",
       "en": "What is the benefit of adding microorganisms to a pond to clean waste water?",
       "optionsMs": [
         "Mengurangkan pencemaran sumber air",
-        "Memanaskan air",
         "Menambah pencemaran sumber air",
-        "Menjadikan air masin"
+        "Menjadikan air masin",
+        "Memanaskan air"
       ],
       "optionsEn": [
         "Reduces water pollution",
-        "Heats the water",
         "Increases water pollution",
-        "Makes the water salty"
+        "Makes the water salty",
+        "Heats the water"
       ]
     },
     {
       "q": "制作酸奶时，为什么要用开水烫一遍玻璃容器？",
       "options": [
         "使容器变重",
+        "去除容器上残留的牛奶气味",
         "使牛奶变甜",
-        "让容器变得更亮",
         "杀死容器上的其他微生物"
       ],
       "marks": 1,
       "py": "zhì zuò suān nǎi shí wèi shén me yào yòng kāi shuǐ tàng yí biàn bō lí róng qì",
       "optionsPy": [
         "shǐ róng qì biàn zhòng",
+        "qù chú róng qì shàng cán liú de niú nǎi qì wèi",
         "shǐ niú nǎi biàn tián",
-        "ràng róng qì biàn de gèng liàng",
         "shā sǐ róng qì shàng de qí tā wēi shēng wù"
       ],
       "ms": "Semasa membuat yogurt, mengapakah bekas kaca perlu dibilas dengan air mendidih?",
       "en": "When making yoghurt, why should the glass container be rinsed with boiling water?",
       "optionsMs": [
         "Supaya bekas lebih berat",
+        "Menghilangkan bau susu yang tinggal pada bekas",
         "Supaya susu lebih manis",
-        "Supaya bekas lebih berkilat",
         "Untuk membunuh mikroorganisma lain pada bekas"
       ],
       "optionsEn": [
         "To make the container heavier",
+        "To remove the smell of milk left on the container",
         "To make the milk sweeter",
-        "To make the container shinier",
         "To kill other microorganisms on the container"
       ]
     },
@@ -413,164 +413,71 @@
       "q": "为了预防 2019 冠状病毒病的传播，我们应该怎样做？",
       "options": [
         "戴上口罩、勤洗手、保持社交距离",
-        "在人多的地方聚集",
         "不洗手就吃东西",
-        "和病人共用餐具"
+        "和病人共用餐具",
+        "只在发烧的时候才戴口罩和洗手"
       ],
       "marks": 1,
       "py": "wèi le yù fáng guān zhuàng bìng dú bìng de chuán bō wǒ men yīng gāi zěn yàng zuò",
       "optionsPy": [
         "dài shàng kǒu zhào qín xǐ shǒu bǎo chí shè jiāo jù lí",
-        "zài rén duō de dì fāng jù jí",
         "bù xǐ shǒu jiù chī dōng xi",
-        "hé bìng rén gòng yòng cān jù"
+        "hé bìng rén gòng yòng cān jù",
+        "zhǐ zài fā shāo de shí hòu cái dài kǒu zhào hé xǐ shǒu"
       ],
       "ms": "Untuk mencegah penularan COVID-19, apakah yang patut kita lakukan?",
       "en": "To prevent the spread of COVID-19, what should we do?",
       "optionsMs": [
         "Pakai pelitup muka, kerap mencuci tangan dan jaga penjarakan sosial",
-        "Berkumpul di tempat yang ramai orang",
         "Makan tanpa mencuci tangan",
-        "Berkongsi alat makan dengan pesakit"
+        "Berkongsi alat makan dengan pesakit",
+        "Memakai pelitup muka dan mencuci tangan semasa demam sahaja"
       ],
       "optionsEn": [
         "Wear a face mask, wash hands often and keep a social distance",
-        "Gather in crowded places",
         "Eat without washing hands",
-        "Share eating utensils with sick people"
-      ]
-    },
-    {
-      "q": "一碗在餐桌上的南瓜汤，在 24 小时后表面起了许多泡沫。最合理的原因是什么？",
-      "options": [
-        "汤里的水全部蒸发了",
-        "有人在汤里加了肥皂",
-        "微生物在汤里生长繁殖并进行呼吸",
-        "汤被煮沸了"
-      ],
-      "marks": 1,
-      "py": "yì wǎn zài cān zhuō shàng de nán guā tāng zài xiǎo shí hòu biǎo miàn qǐ le xǔ duō pào mò zuì hé lǐ de yuán yīn shì shén me",
-      "optionsPy": [
-        "tāng lǐ de shuǐ quán bù zhēng fā le",
-        "yǒu rén zài tāng lǐ jiā le féi zào",
-        "wēi shēng wù zài tāng lǐ shēng zhǎng fán zhí bìng jìn xíng hū xī",
-        "tāng bèi zhǔ fèi le"
-      ],
-      "ms": "Semangkuk sup labu di atas meja makan berbuih banyak di permukaannya selepas 24 jam. Apakah sebab yang paling munasabah?",
-      "en": "A bowl of pumpkin soup on the table has a lot of foam on its surface after 24 hours. What is the most reasonable cause?",
-      "optionsMs": [
-        "Semua air dalam sup telah menyejat",
-        "Seseorang memasukkan sabun ke dalam sup",
-        "Mikroorganisma tumbuh, membiak dan menjalankan respirasi dalam sup",
-        "Sup itu telah mendidih"
-      ],
-      "optionsEn": [
-        "All the water in the soup evaporated",
-        "Someone put soap in the soup",
-        "Microorganisms grew, multiplied and respired in the soup",
-        "The soup boiled"
+        "Share eating utensils with sick people",
+        "Wear a mask and wash hands only when having a fever"
       ]
     },
     {
       "q": "晓琦用加入酵母菌的 M 面团和没有加入酵母菌的 N 面团制作馒头。哪一个面团蒸出来的馒头比较松软？",
       "options": [
-        "两个都不会熟",
-        "两个一样",
         "N 面团",
-        "M 面团"
+        "两个都不会熟",
+        "M 面团",
+        "两个一样"
       ],
       "marks": 1,
       "py": "xiǎo qí yòng jiā rù jiào mǔ jūn de miàn tuán hé méi yǒu jiā rù jiào mǔ jūn de miàn tuán zhì zuò mán tou nǎ yí gè miàn tuán zhēng chū lái de mán tou bǐ jiào sōng ruǎn",
       "optionsPy": [
-        "liǎng gè dōu bú huì shú",
-        "liǎng gè yí yàng",
         "miàn tuán",
-        "miàn tuán"
+        "liǎng gè dōu bú huì shú",
+        "miàn tuán",
+        "liǎng gè yí yàng"
       ],
       "ms": "Xiao Qi membuat pau dengan doh M yang dicampur yis dan doh N tanpa yis. Pau daripada doh yang manakah lebih gebu selepas dikukus?",
       "en": "Xiao Qi makes steamed buns with dough M (with yeast) and dough N (without yeast). Which dough gives softer, fluffier buns after steaming?",
       "optionsMs": [
-        "Kedua-duanya tidak akan masak",
-        "Kedua-duanya sama",
         "Doh N",
-        "Doh M"
+        "Kedua-duanya tidak akan masak",
+        "Doh M",
+        "Kedua-duanya sama"
       ],
       "optionsEn": [
-        "Neither will cook",
-        "Both the same",
         "Dough N",
-        "Dough M"
-      ]
-    },
-    {
-      "q": "制作酸奶时，如果加热牛奶后马上加入酸奶，最可能会怎样？",
-      "options": [
-        "酸奶会变甜",
-        "酸奶会更快完成",
-        "牛奶会变成面包",
-        "乳酸杆菌被高温杀死，无法制成酸奶"
-      ],
-      "marks": 1,
-      "py": "zhì zuò suān nǎi shí rú guǒ jiā rè niú nǎi hòu mǎ shàng jiā rù suān nǎi zuì kě néng huì zěn yàng",
-      "optionsPy": [
-        "suān nǎi huì biàn tián",
-        "suān nǎi huì gèng kuài wán chéng",
-        "niú nǎi huì biàn chéng miàn bāo",
-        "rǔ suān gǎn jūn bèi gāo wēn shā sǐ wú fǎ zhì chéng suān nǎi"
-      ],
-      "ms": "Semasa membuat yogurt, jika yogurt dimasukkan sejurus selepas susu dipanaskan, apakah yang paling mungkin berlaku?",
-      "en": "When making yoghurt, if yoghurt is added right after heating the milk, what is most likely to happen?",
-      "optionsMs": [
-        "Yogurt akan menjadi manis",
-        "Yogurt akan siap lebih cepat",
-        "Susu akan menjadi roti",
-        "Lactobacillus mati akibat suhu tinggi, jadi yogurt tidak terbentuk"
-      ],
-      "optionsEn": [
-        "The yoghurt will turn sweet",
-        "The yoghurt will be ready faster",
-        "The milk will turn into bread",
-        "The heat kills the Lactobacillus, so no yoghurt forms"
-      ]
-    },
-    {
-      "q": "假如地球上没有微生物，最可能会发生什么？",
-      "options": [
-        "所有植物会长得更快",
-        "枯枝落叶和动物尸体无法分解，堆积如山",
-        "空气会更加干净",
-        "人类不会再生病"
-      ],
-      "marks": 1,
-      "py": "jiǎ rú dì qiú shàng méi yǒu wēi shēng wù zuì kě néng huì fā shēng shén me",
-      "optionsPy": [
-        "suǒ yǒu zhí wù huì zhǎng de gèng kuài",
-        "kū zhī luò yè hé dòng wù shī tǐ wú fǎ fēn jiě duī jī rú shān",
-        "kōng qì huì gèng jiā gān jìng",
-        "rén lèi bú huì zài shēng bìng"
-      ],
-      "ms": "Jika tiada mikroorganisma di Bumi, apakah yang paling mungkin berlaku?",
-      "en": "If there were no microorganisms on Earth, what would most likely happen?",
-      "optionsMs": [
-        "Semua tumbuhan akan tumbuh lebih cepat",
-        "Ranting, daun kering dan bangkai haiwan tidak dapat diuraikan lalu bertimbun",
-        "Udara akan menjadi lebih bersih",
-        "Manusia tidak akan sakit lagi"
-      ],
-      "optionsEn": [
-        "All plants would grow faster",
-        "Dead twigs, leaves and animal remains would not break down and would pile up",
-        "The air would be cleaner",
-        "People would never fall ill again"
+        "Neither will cook",
+        "Dough M",
+        "Both the same"
       ]
     },
     {
       "q": "下列哪些是微生物对人类的益处？ I. 制作酸奶 II. 引发肺结核 III. 制作抗生素 IV. 使皮鞋发霉",
       "options": [
+        "I、III 和 IV",
         "II 和 IV",
-        "I 和 III",
         "I、II 和 III",
-        "I、III 和 IV"
+        "I 和 III"
       ],
       "marks": 1,
       "py": "xià liè nǎ xiē shì wēi shēng wù duì rén lèi de yì chù zhì zuò suān nǎi yǐn fā fèi jié hé zhì zuò kàng shēng sù shǐ pí xié fā méi",
@@ -583,47 +490,140 @@
       "ms": "Antara berikut, yang manakah kebaikan mikroorganisma kepada manusia? I. Membuat yogurt II. Menyebabkan tuberkulosis III. Membuat antibiotik IV. Menyebabkan kasut kulit berkulat",
       "en": "Which of these are benefits of microorganisms to humans? I. Making yoghurt II. Causing tuberculosis III. Making antibiotics IV. Making leather shoes mouldy",
       "optionsMs": [
+        "I, III dan IV",
         "II dan IV",
-        "I dan III",
         "I, II dan III",
-        "I, III dan IV"
+        "I dan III"
       ],
       "optionsEn": [
+        "I, III and IV",
         "II and IV",
-        "I and III",
         "I, II and III",
-        "I, III and IV"
+        "I and III"
+      ]
+    },
+    {
+      "q": "一碗在餐桌上的南瓜汤，在 24 小时后表面起了许多泡沫。最合理的原因是什么？",
+      "options": [
+        "汤被煮沸了",
+        "汤里的盐和空气中的水分混合",
+        "有人在汤里加了肥皂",
+        "微生物在汤里生长繁殖并进行呼吸"
+      ],
+      "marks": 1,
+      "py": "yì wǎn zài cān zhuō shàng de nán guā tāng zài xiǎo shí hòu biǎo miàn qǐ le xǔ duō pào mò zuì hé lǐ de yuán yīn shì shén me",
+      "optionsPy": [
+        "tāng bèi zhǔ fèi le",
+        "tāng lǐ de yán hé kōng qì zhōng de shuǐ fèn hùn hé",
+        "yǒu rén zài tāng lǐ jiā le féi zào",
+        "wēi shēng wù zài tāng lǐ shēng zhǎng fán zhí bìng jìn xíng hū xī"
+      ],
+      "ms": "Semangkuk sup labu di atas meja makan berbuih banyak di permukaannya selepas 24 jam. Apakah sebab yang paling munasabah?",
+      "en": "A bowl of pumpkin soup on the table has a lot of foam on its surface after 24 hours. What is the most reasonable cause?",
+      "optionsMs": [
+        "Sup itu telah mendidih",
+        "Garam dalam sup bercampur dengan wap air dalam udara",
+        "Seseorang memasukkan sabun ke dalam sup",
+        "Mikroorganisma tumbuh, membiak dan menjalankan respirasi dalam sup"
+      ],
+      "optionsEn": [
+        "The soup boiled",
+        "The salt in the soup mixes with moisture in the air",
+        "Someone put soap in the soup",
+        "Microorganisms grew, multiplied and respired in the soup"
+      ]
+    },
+    {
+      "q": "制作酸奶时，如果加热牛奶后马上加入酸奶，最可能会怎样？",
+      "options": [
+        "酸奶会变甜",
+        "乳酸杆菌被高温杀死，无法制成酸奶",
+        "牛奶会变成面包",
+        "高温使乳酸杆菌繁殖得更快，酸奶更快完成"
+      ],
+      "marks": 1,
+      "py": "zhì zuò suān nǎi shí rú guǒ jiā rè niú nǎi hòu mǎ shàng jiā rù suān nǎi zuì kě néng huì zěn yàng",
+      "optionsPy": [
+        "suān nǎi huì biàn tián",
+        "rǔ suān gǎn jūn bèi gāo wēn shā sǐ wú fǎ zhì chéng suān nǎi",
+        "niú nǎi huì biàn chéng miàn bāo",
+        "gāo wēn shǐ rǔ suān gǎn jūn fán zhí dé gèng kuài suān nǎi gèng kuài wán chéng"
+      ],
+      "ms": "Semasa membuat yogurt, jika yogurt dimasukkan sejurus selepas susu dipanaskan, apakah yang paling mungkin berlaku?",
+      "en": "When making yoghurt, if yoghurt is added right after heating the milk, what is most likely to happen?",
+      "optionsMs": [
+        "Yogurt akan menjadi manis",
+        "Lactobacillus mati akibat suhu tinggi, jadi yogurt tidak terbentuk",
+        "Susu akan menjadi roti",
+        "Suhu tinggi mempercepat pembiakan Lactobacillus, jadi yogurt lebih cepat siap"
+      ],
+      "optionsEn": [
+        "The yoghurt will turn sweet",
+        "The heat kills the Lactobacillus, so no yoghurt forms",
+        "The milk will turn into bread",
+        "The heat makes the Lactobacillus multiply faster, so the yogurt is ready sooner"
+      ]
+    },
+    {
+      "q": "假如地球上没有微生物，最可能会发生什么？",
+      "options": [
+        "空气会更加干净",
+        "枯枝落叶和动物尸体无法分解，堆积如山",
+        "枯枝落叶会分解得更快，土壤变得更肥沃",
+        "人类不会再生病"
+      ],
+      "marks": 1,
+      "py": "jiǎ rú dì qiú shàng méi yǒu wēi shēng wù zuì kě néng huì fā shēng shén me",
+      "optionsPy": [
+        "kōng qì huì gèng jiā gān jìng",
+        "kū zhī luò yè hé dòng wù shī tǐ wú fǎ fēn jiě duī jī rú shān",
+        "kū zhī luò yè huì fēn jiě dé gèng kuài tǔ rǎng biàn de gèng féi wò",
+        "rén lèi bú huì zài shēng bìng"
+      ],
+      "ms": "Jika tiada mikroorganisma di Bumi, apakah yang paling mungkin berlaku?",
+      "en": "If there were no microorganisms on Earth, what would most likely happen?",
+      "optionsMs": [
+        "Udara akan menjadi lebih bersih",
+        "Ranting, daun kering dan bangkai haiwan tidak dapat diuraikan lalu bertimbun",
+        "Ranting dan daun kering terurai lebih cepat dan tanah menjadi lebih subur",
+        "Manusia tidak akan sakit lagi"
+      ],
+      "optionsEn": [
+        "The air would be cleaner",
+        "Dead twigs, leaves and animal remains would not break down and would pile up",
+        "Dead leaves and twigs break down faster and the soil becomes more fertile",
+        "People would never fall ill again"
       ]
     },
     {
       "q": "一位农夫种植豆科植物后，发现土壤变得更肥沃。最合理的解释是什么？",
       "options": [
         "甲烷菌产生了燃料",
-        "酵母菌使土壤膨胀",
+        "豆科植物的根释放水分，使土壤湿润",
         "根瘤菌为土壤和植物提供含氮养分",
-        "豆科植物吸走了土壤的养分"
+        "酵母菌使土壤膨胀"
       ],
       "marks": 1,
       "py": "yí wèi nóng fū zhòng zhí dòu kē zhí wù hòu fā xiàn tǔ rǎng biàn de gèng féi wò zuì hé lǐ de jiě shì shì shén me",
       "optionsPy": [
         "jiǎ wán jūn chǎn shēng le rán liào",
-        "jiào mǔ jūn shǐ tǔ rǎng péng zhàng",
+        "dòu kē zhí wù de gēn shì fàng shuǐ fèn shǐ tǔ rǎng shī rùn",
         "gēn liú jūn wèi tǔ rǎng hé zhí wù tí gōng hán dàn yǎng fèn",
-        "dòu kē zhí wù xī zǒu le tǔ rǎng de yǎng fèn"
+        "jiào mǔ jūn shǐ tǔ rǎng péng zhàng"
       ],
       "ms": "Seorang petani mendapati tanah menjadi lebih subur selepas dia menanam tumbuhan kekacang. Apakah penjelasan yang paling munasabah?",
       "en": "A farmer finds the soil more fertile after growing legume plants. What is the most reasonable explanation?",
       "optionsMs": [
         "Bakteria metana menghasilkan bahan api",
-        "Yis menyebabkan tanah mengembang",
+        "Akar tumbuhan kekacang mengeluarkan air dan melembapkan tanah",
         "Bakteria nodul akar membekalkan nutrien bernitrogen kepada tanah dan tumbuhan",
-        "Tumbuhan kekacang menyerap nutrien dalam tanah"
+        "Yis menyebabkan tanah mengembang"
       ],
       "optionsEn": [
         "Methane bacteria produced fuel",
-        "Yeast made the soil swell",
+        "The roots of legumes release water and keep the soil moist",
         "Root nodule bacteria supply nitrogen nutrients to the soil and plants",
-        "The legume plants took up the soil's nutrients"
+        "Yeast made the soil swell"
       ]
     }
   ]

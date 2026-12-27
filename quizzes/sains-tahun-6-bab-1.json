@@ -7,31 +7,31 @@
     {
       "q": "科学家根据观察提出问题后，接下来要作出什么？",
       "options": [
-        "结论",
-        "假设",
         "实验报告",
+        "假设",
+        "结论",
         "统计图"
       ],
       "marks": 1,
       "py": "kē xué jiā gēn jù guān chá tí chū wèn tí hòu jiē xià lái yào zuò chū shén me",
       "optionsPy": [
-        "jié lùn",
-        "jiǎ shè",
         "shí yàn bào gào",
+        "jiǎ shè",
+        "jié lùn",
         "tǒng jì tú"
       ],
       "ms": "Selepas saintis mengemukakan soalan berdasarkan pemerhatian, apakah langkah seterusnya?",
       "en": "After scientists ask a question based on observation, what do they do next?",
       "optionsMs": [
-        "Kesimpulan",
-        "Hipotesis",
         "Laporan eksperimen",
+        "Hipotesis",
+        "Kesimpulan",
         "Graf"
       ],
       "optionsEn": [
-        "Conclusion",
-        "Hypothesis",
         "Experiment report",
+        "Hypothesis",
+        "Conclusion",
         "Graph"
       ]
     },
@@ -40,59 +40,59 @@
       "options": [
         "操纵性变数",
         "反应性变数",
-        "固定性变数",
-        "操作性定义"
+        "操作性定义",
+        "固定性变数"
       ],
       "marks": 1,
       "py": "zài shí yàn zhōng yán jiū zhě kè yì gǎi biàn de biàn shù chēng wéi shén me",
       "optionsPy": [
         "cāo zòng xìng biàn shù",
         "fǎn yìng xìng biàn shù",
-        "gù dìng xìng biàn shù",
-        "cāo zuò xìng dìng yì"
+        "cāo zuò xìng dìng yì",
+        "gù dìng xìng biàn shù"
       ],
       "ms": "Dalam eksperimen, pemboleh ubah yang sengaja diubah oleh penyelidik dipanggil apa?",
       "en": "In an experiment, what is the variable that the researcher deliberately changes called?",
       "optionsMs": [
         "Pemboleh ubah dimanipulasikan",
         "Pemboleh ubah bergerak balas",
-        "Pemboleh ubah dimalarkan",
-        "Definisi secara operasi"
+        "Definisi secara operasi",
+        "Pemboleh ubah dimalarkan"
       ],
       "optionsEn": [
         "Manipulated variable",
         "Responding variable",
-        "Constant variable",
-        "Operational definition"
+        "Operational definition",
+        "Constant variable"
       ]
     },
     {
       "q": "在实验中，随着操纵性变数而改变的变数称为什么？",
       "options": [
-        "操纵性变数",
         "假设",
+        "操纵性变数",
         "固定性变数",
         "反应性变数"
       ],
       "marks": 1,
       "py": "zài shí yàn zhōng suí zhe cāo zòng xìng biàn shù ér gǎi biàn de biàn shù chēng wéi shén me",
       "optionsPy": [
-        "cāo zòng xìng biàn shù",
         "jiǎ shè",
+        "cāo zòng xìng biàn shù",
         "gù dìng xìng biàn shù",
         "fǎn yìng xìng biàn shù"
       ],
       "ms": "Dalam eksperimen, pemboleh ubah yang berubah mengikut pemboleh ubah dimanipulasikan dipanggil apa?",
       "en": "In an experiment, what is the variable that changes with the manipulated variable called?",
       "optionsMs": [
-        "Pemboleh ubah dimanipulasikan",
         "Hipotesis",
+        "Pemboleh ubah dimanipulasikan",
         "Pemboleh ubah dimalarkan",
         "Pemboleh ubah bergerak balas"
       ],
       "optionsEn": [
-        "Manipulated variable",
         "Hypothesis",
+        "Manipulated variable",
         "Constant variable",
         "Responding variable"
       ]
@@ -102,60 +102,60 @@
       "options": [
         "操纵性变数",
         "固定性变数",
-        "结论",
-        "反应性变数"
+        "反应性变数",
+        "结论"
       ],
       "marks": 1,
       "py": "zài shí yàn zhōng bǎo chí bú biàn de biàn shù chēng wéi shén me",
       "optionsPy": [
         "cāo zòng xìng biàn shù",
         "gù dìng xìng biàn shù",
-        "jié lùn",
-        "fǎn yìng xìng biàn shù"
+        "fǎn yìng xìng biàn shù",
+        "jié lùn"
       ],
       "ms": "Dalam eksperimen, pemboleh ubah yang dikekalkan sama dipanggil apa?",
       "en": "In an experiment, what is the variable that is kept the same called?",
       "optionsMs": [
         "Pemboleh ubah dimanipulasikan",
         "Pemboleh ubah dimalarkan",
-        "Kesimpulan",
-        "Pemboleh ubah bergerak balas"
+        "Pemboleh ubah bergerak balas",
+        "Kesimpulan"
       ],
       "optionsEn": [
         "Manipulated variable",
         "Constant variable",
-        "Conclusion",
-        "Responding variable"
+        "Responding variable",
+        "Conclusion"
       ]
     },
     {
       "q": "根据实验中所进行的活动和观察到的现象来说明一个概念，称为什么？",
       "options": [
+        "预测",
         "推断",
         "假设",
-        "预测",
         "操作性定义"
       ],
       "marks": 1,
       "py": "gēn jù shí yàn zhōng suǒ jìn xíng de huó dòng hé guān chá dào de xiàn xiàng lái shuō míng yí gè gài niàn chēng wéi shén me",
       "optionsPy": [
+        "yù cè",
         "tuī duàn",
         "jiǎ shè",
-        "yù cè",
         "cāo zuò xìng dìng yì"
       ],
       "ms": "Menerangkan sesuatu konsep berdasarkan aktiviti yang dijalankan dan fenomena yang diperhatikan dalam eksperimen dipanggil apa?",
       "en": "Explaining a concept based on the activities carried out and what is observed in an experiment is called what?",
       "optionsMs": [
+        "Meramal",
         "Membuat inferens",
         "Hipotesis",
-        "Meramal",
         "Definisi secara operasi"
       ],
       "optionsEn": [
+        "Predicting",
         "Making inferences",
         "Hypothesis",
-        "Predicting",
         "Operational definition"
       ]
     },
@@ -194,135 +194,323 @@
       "q": "实验后，研究者须做什么来分享实验的过程和结果？",
       "options": [
         "书写实验报告",
+        "重新作出假设",
         "改变固定性变数",
-        "丢弃实验结果",
-        "重新作出假设"
+        "丢弃实验结果"
       ],
       "marks": 1,
       "py": "shí yàn hòu yán jiū zhě xū zuò shén me lái fēn xiǎng shí yàn de guò chéng hé jié guǒ",
       "optionsPy": [
         "shū xiě shí yàn bào gào",
+        "chóng xīn zuò chū jiǎ shè",
         "gǎi biàn gù dìng xìng biàn shù",
-        "diū qì shí yàn jié guǒ",
-        "chóng xīn zuò chū jiǎ shè"
+        "diū qì shí yàn jié guǒ"
       ],
       "ms": "Selepas eksperimen, apakah yang perlu dilakukan oleh penyelidik untuk berkongsi proses dan keputusan eksperimen?",
       "en": "After an experiment, what must the researcher do to share the process and results?",
       "optionsMs": [
         "Menulis laporan eksperimen",
+        "Membuat hipotesis semula",
         "Mengubah pemboleh ubah dimalarkan",
-        "Membuang keputusan eksperimen",
-        "Membuat hipotesis semula"
+        "Membuang keputusan eksperimen"
       ],
       "optionsEn": [
         "Write an experiment report",
+        "Make the hypothesis again",
         "Change the constant variable",
-        "Throw away the results",
-        "Make the hypothesis again"
+        "Throw away the results"
       ]
     },
     {
       "q": "如果实验结果与假设不符合，研究者应该怎样做？",
       "options": [
-        "不理会实验结果",
-        "重新作出假设并重新进行实验",
         "更改实验结果",
-        "直接写结论说假设被接受"
+        "重新作出假设并重新进行实验",
+        "直接写结论说假设被接受",
+        "不理会实验结果"
       ],
       "marks": 1,
       "py": "rú guǒ shí yàn jié guǒ yǔ jiǎ shè bù fú hé yán jiū zhě yīng gāi zěn yàng zuò",
       "optionsPy": [
-        "bù lǐ huì shí yàn jié guǒ",
-        "chóng xīn zuò chū jiǎ shè bìng chóng xīn jìn xíng shí yàn",
         "gēng gǎi shí yàn jié guǒ",
-        "zhí jiē xiě jié lùn shuō jiǎ shè bèi jiē shòu"
+        "chóng xīn zuò chū jiǎ shè bìng chóng xīn jìn xíng shí yàn",
+        "zhí jiē xiě jié lùn shuō jiǎ shè bèi jiē shòu",
+        "bù lǐ huì shí yàn jié guǒ"
       ],
       "ms": "Jika keputusan eksperimen tidak sepadan dengan hipotesis, apakah yang patut dilakukan oleh penyelidik?",
       "en": "If the experiment results do not match the hypothesis, what should the researcher do?",
       "optionsMs": [
-        "Mengabaikan keputusan eksperimen",
-        "Membuat hipotesis baharu dan menjalankan eksperimen semula",
         "Mengubah keputusan eksperimen",
-        "Terus menulis kesimpulan bahawa hipotesis diterima"
+        "Membuat hipotesis baharu dan menjalankan eksperimen semula",
+        "Terus menulis kesimpulan bahawa hipotesis diterima",
+        "Mengabaikan keputusan eksperimen"
       ],
       "optionsEn": [
-        "Ignore the results",
-        "Make a new hypothesis and repeat the experiment",
         "Change the results",
-        "Write a conclusion that the hypothesis is accepted"
+        "Make a new hypothesis and repeat the experiment",
+        "Write a conclusion that the hypothesis is accepted",
+        "Ignore the results"
+      ]
+    },
+    {
+      "q": "下列哪一项是科学调查的正确顺序？",
+      "options": [
+        "观察 → 提出问题 → 作出假设 → 控制变数",
+        "控制变数 → 观察 → 提出问题 → 作出假设",
+        "提出问题 → 控制变数 → 观察 → 作出假设",
+        "作出假设 → 观察 → 控制变数 → 提出问题"
+      ],
+      "marks": 1,
+      "py": "xià liè nǎ yí xiàng shì kē xué diào chá de zhèng què shùn xù",
+      "optionsPy": [
+        "guān chá tí chū wèn tí zuò chū jiǎ shè kòng zhì biàn shù",
+        "kòng zhì biàn shù guān chá tí chū wèn tí zuò chū jiǎ shè",
+        "tí chū wèn tí kòng zhì biàn shù guān chá zuò chū jiǎ shè",
+        "zuò chū jiǎ shè guān chá kòng zhì biàn shù tí chū wèn tí"
+      ],
+      "ms": "Antara berikut, yang manakah urutan penyiasatan saintifik yang betul?",
+      "en": "Which of the following is the correct order of a scientific investigation?",
+      "optionsMs": [
+        "Memerhati → Mengemukakan soalan → Membuat hipotesis → Mengawal pemboleh ubah",
+        "Mengawal pemboleh ubah → Memerhati → Mengemukakan soalan → Membuat hipotesis",
+        "Mengemukakan soalan → Mengawal pemboleh ubah → Memerhati → Membuat hipotesis",
+        "Membuat hipotesis → Memerhati → Mengawal pemboleh ubah → Mengemukakan soalan"
+      ],
+      "optionsEn": [
+        "Observe → Ask a question → Hypothesis → Control variables",
+        "Control variables → Observe → Ask a question → Hypothesis",
+        "Ask a question → Control variables → Observe → Hypothesis",
+        "Hypothesis → Observe → Control variables → Ask a question"
+      ]
+    },
+    {
+      "q": "根据图，哪一个斜面所需的力最小？",
+      "options": [
+        "Z 斜面",
+        "Y 斜面",
+        "X 斜面",
+        "三个斜面一样"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-6-bab-1/S1_Q17.png",
+      "py": "gēn jù tú nǎ yí gè xié miàn suǒ xū de lì zuì xiǎo",
+      "optionsPy": [
+        "xié miàn",
+        "xié miàn",
+        "xié miàn",
+        "sān gè xié miàn yí yàng"
+      ],
+      "ms": "Berdasarkan rajah, satah condong manakah memerlukan daya yang paling kecil?",
+      "en": "Based on the diagram, which slope needs the least force?",
+      "optionsMs": [
+        "Satah condong Z",
+        "Satah condong Y",
+        "Satah condong X",
+        "Ketiga-tiga satah condong sama"
+      ],
+      "optionsEn": [
+        "Slope Z",
+        "Slope Y",
+        "Slope X",
+        "All three slopes are the same"
       ]
     },
     {
       "q": "根据表，这项实验的操纵性变数是什么？",
       "options": [
-        "扭转螺旋桨的圈数",
+        "船只在 3 秒内移动的距离",
         "水的深度",
         "塑料瓶的大小",
-        "船只在 3 秒内移动的距离"
+        "扭转螺旋桨的圈数"
       ],
       "marks": 1,
       "image": "img/sains-tahun-6-bab-1/S1_Q9.png",
       "py": "gēn jù biǎo zhè xiàng shí yàn de cāo zòng xìng biàn shù shì shén me",
       "optionsPy": [
-        "niǔ zhuǎn luó xuán jiǎng de quān shù",
+        "chuán zhī zài miǎo nèi yí dòng de jù lí",
         "shuǐ de shēn dù",
         "sù liào píng de dà xiǎo",
-        "chuán zhī zài miǎo nèi yí dòng de jù lí"
+        "niǔ zhuǎn luó xuán jiǎng de quān shù"
       ],
       "ms": "Berdasarkan jadual, apakah pemboleh ubah dimanipulasikan dalam eksperimen ini?",
       "en": "Based on the table, what is the manipulated variable in this experiment?",
       "optionsMs": [
-        "Bilangan pusingan kipas dipulas",
+        "Jarak yang dilalui bot dalam 3 saat",
         "Kedalaman air",
         "Saiz botol plastik",
-        "Jarak yang dilalui bot dalam 3 saat"
+        "Bilangan pusingan kipas dipulas"
       ],
       "optionsEn": [
-        "Number of turns the propeller is wound",
+        "Distance the boat moves in 3 seconds",
         "Depth of the water",
         "Size of the plastic bottle",
-        "Distance the boat moves in 3 seconds"
+        "Number of turns the propeller is wound"
       ]
     },
     {
       "q": "根据表，这项实验的反应性变数是什么？",
       "options": [
-        "橡皮筋的数量",
-        "扭转螺旋桨的圈数",
         "船只在 3 秒内移动的距离",
-        "螺旋桨的大小"
+        "螺旋桨的大小",
+        "橡皮筋的数量",
+        "扭转螺旋桨的圈数"
       ],
       "marks": 1,
       "image": "img/sains-tahun-6-bab-1/S1_Q9.png",
       "py": "gēn jù biǎo zhè xiàng shí yàn de fǎn yìng xìng biàn shù shì shén me",
       "optionsPy": [
-        "xiàng pí jīn de shù liàng",
-        "niǔ zhuǎn luó xuán jiǎng de quān shù",
         "chuán zhī zài miǎo nèi yí dòng de jù lí",
-        "luó xuán jiǎng de dà xiǎo"
+        "luó xuán jiǎng de dà xiǎo",
+        "xiàng pí jīn de shù liàng",
+        "niǔ zhuǎn luó xuán jiǎng de quān shù"
       ],
       "ms": "Berdasarkan jadual, apakah pemboleh ubah bergerak balas dalam eksperimen ini?",
       "en": "Based on the table, what is the responding variable in this experiment?",
       "optionsMs": [
-        "Bilangan gelang getah",
-        "Bilangan pusingan kipas dipulas",
         "Jarak yang dilalui bot dalam 3 saat",
-        "Saiz kipas"
+        "Saiz kipas",
+        "Bilangan gelang getah",
+        "Bilangan pusingan kipas dipulas"
       ],
       "optionsEn": [
-        "Number of rubber bands",
-        "Number of turns the propeller is wound",
         "Distance the boat moves in 3 seconds",
-        "Size of the propeller"
+        "Size of the propeller",
+        "Number of rubber bands",
+        "Number of turns the propeller is wound"
+      ]
+    },
+    {
+      "q": "根据表，下列哪一个是这项实验的假设？",
+      "options": [
+        "水越深，船只移动得越快",
+        "橡皮筋越长，船只越重",
+        "扭转螺旋桨的圈数越多，船只在 3 秒内移动的距离越远",
+        "扭转螺旋桨的圈数越多，船只在 3 秒内移动的距离越近"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-6-bab-1/S1_Q9.png",
+      "py": "gēn jù biǎo xià liè nǎ yí gè shì zhè xiàng shí yàn de jiǎ shè",
+      "optionsPy": [
+        "shuǐ yuè shēn chuán zhī yí dòng de yuè kuài",
+        "xiàng pí jīn yuè cháng chuán zhī yuè zhòng",
+        "niǔ zhuǎn luó xuán jiǎng de quān shù yuè duō chuán zhī zài miǎo nèi yí dòng de jù lí yuè yuǎn",
+        "niǔ zhuǎn luó xuán jiǎng de quān shù yuè duō chuán zhī zài miǎo nèi yí dòng de jù lí yuè jìn"
+      ],
+      "ms": "Berdasarkan jadual, antara berikut, yang manakah hipotesis eksperimen ini?",
+      "en": "Based on the table, which of the following is the hypothesis of this experiment?",
+      "optionsMs": [
+        "Semakin dalam air, semakin laju bot bergerak",
+        "Semakin panjang gelang getah, semakin berat bot",
+        "Semakin banyak pusingan kipas dipulas, semakin jauh jarak yang dilalui bot dalam 3 saat",
+        "Semakin banyak pusingan kipas dipulas, semakin dekat jarak yang dilalui bot dalam 3 saat"
+      ],
+      "optionsEn": [
+        "The deeper the water, the faster the boat moves",
+        "The longer the rubber band, the heavier the boat",
+        "The more turns the propeller is wound, the farther the boat moves in 3 seconds",
+        "The more turns the propeller is twisted, the shorter the distance the boat moves in 3 seconds"
+      ]
+    },
+    {
+      "q": "在保温实验中，学生用不同材料包裹玻璃瓶，测量水温。哪一项必须保持不变？",
+      "options": [
+        "实验的结论",
+        "包裹玻璃瓶的材料",
+        "热水的体积",
+        "水温的读数"
+      ],
+      "marks": 1,
+      "py": "zài bǎo wēn shí yàn zhōng xué shēng yòng bù tóng cái liào bāo guǒ bō lí píng cè liáng shuǐ wēn nǎ yí xiàng bì xū bǎo chí bú biàn",
+      "optionsPy": [
+        "shí yàn de jié lùn",
+        "bāo guǒ bō lí píng de cái liào",
+        "rè shuǐ de tǐ jī",
+        "shuǐ wēn de dú shù"
+      ],
+      "ms": "Dalam eksperimen penebat haba, murid membalut balang kaca dengan bahan yang berbeza dan mengukur suhu air. Apakah yang mesti dikekalkan sama?",
+      "en": "In a heat insulation experiment, pupils wrap glass jars with different materials and measure the water temperature. What must be kept the same?",
+      "optionsMs": [
+        "Kesimpulan eksperimen",
+        "Bahan pembalut balang kaca",
+        "Isi padu air panas",
+        "Bacaan suhu air"
+      ],
+      "optionsEn": [
+        "The conclusion of the experiment",
+        "The material wrapping the jar",
+        "The volume of hot water",
+        "The water temperature reading"
+      ]
+    },
+    {
+      "q": "在保温实验中，“隔热效果”的操作性定义是什么？",
+      "options": [
+        "在固定时间后，玻璃瓶内的水温最低",
+        "材料的重量最轻",
+        "材料的颜色最鲜艳",
+        "在固定时间后，玻璃瓶内的水温最高"
+      ],
+      "marks": 1,
+      "py": "zài bǎo wēn shí yàn zhōng gé rè xiào guǒ de cāo zuò xìng dìng yì shì shén me",
+      "optionsPy": [
+        "zài gù dìng shí jiān hòu bō lí píng nèi de shuǐ wēn zuì dī",
+        "cái liào de zhòng liàng zuì qīng",
+        "cái liào de yán sè zuì xiān yàn",
+        "zài gù dìng shí jiān hòu bō lí píng nèi de shuǐ wēn zuì gāo"
+      ],
+      "ms": "Dalam eksperimen penebat haba, apakah definisi secara operasi bagi \"kesan penebat haba\"?",
+      "en": "In the heat insulation experiment, what is the operational definition of \"insulation effect\"?",
+      "optionsMs": [
+        "Selepas masa yang ditetapkan, suhu air dalam balang kaca paling rendah",
+        "Bahan yang paling ringan",
+        "Warna bahan yang paling terang",
+        "Selepas masa yang ditetapkan, suhu air dalam balang kaca paling tinggi"
+      ],
+      "optionsEn": [
+        "After a fixed time, the water in the glass jar has the lowest temperature",
+        "The lightest material",
+        "The brightest colour of material",
+        "After a fixed time, the water in the jar is the warmest"
+      ]
+    },
+    {
+      "q": "在杠杆实验中，研究者想了解动力点和支点的距离与所施的力之间的关系。反应性变数是什么？",
+      "options": [
+        "重物的质量",
+        "杠杆的长度",
+        "所施的力",
+        "动力点和支点的距离"
+      ],
+      "marks": 1,
+      "py": "zài gàng gǎn shí yàn zhōng yán jiū zhě xiǎng liǎo jiě dòng lì diǎn hé zhī diǎn de jù lí yǔ suǒ shī de lì zhī jiān de guān xì fǎn yìng xìng biàn shù shì shén me",
+      "optionsPy": [
+        "zhòng wù de zhì liàng",
+        "gàng gǎn de cháng dù",
+        "suǒ shī de lì",
+        "dòng lì diǎn hé zhī diǎn de jù lí"
+      ],
+      "ms": "Dalam eksperimen tuas, penyelidik ingin mengetahui hubungan antara jarak titik daya dari fulkrum dengan daya yang dikenakan. Apakah pemboleh ubah bergerak balas?",
+      "en": "In a lever experiment, the researcher wants to know the link between the distance of the effort from the fulcrum and the force applied. What is the responding variable?",
+      "optionsMs": [
+        "Jisim beban",
+        "Panjang tuas",
+        "Daya yang dikenakan",
+        "Jarak titik daya dari fulkrum"
+      ],
+      "optionsEn": [
+        "Mass of the load",
+        "Length of the lever",
+        "Force applied",
+        "Distance of the effort from the fulcrum"
       ]
     },
     {
       "q": "根据表，预测扭转螺旋桨 15 圈时，船只在 3 秒内移动的距离。",
       "options": [
-        "75 cm",
-        "100 cm",
+        "90 cm",
         "150 cm",
-        "90 cm"
+        "100 cm",
+        "75 cm"
       ],
       "marks": 1,
       "image": "img/sains-tahun-6-bab-1/S1_Q9.png",
@@ -336,236 +524,48 @@
       "ms": "Berdasarkan jadual, ramalkan jarak yang dilalui bot dalam 3 saat apabila kipas dipulas 15 pusingan.",
       "en": "Based on the table, predict the distance the boat moves in 3 seconds when the propeller is wound 15 turns.",
       "optionsMs": [
-        "75 cm",
-        "100 cm",
+        "90 cm",
         "150 cm",
-        "90 cm"
-      ],
-      "optionsEn": [
-        "75 cm",
         "100 cm",
+        "75 cm"
+      ],
+      "optionsEn": [
+        "90 cm",
         "150 cm",
-        "90 cm"
-      ]
-    },
-    {
-      "q": "根据表，下列哪一个是这项实验的假设？",
-      "options": [
-        "扭转螺旋桨的圈数越多，船只在 3 秒内移动的距离越远",
-        "橡皮筋越长，船只越重",
-        "船只移动的距离越远，螺旋桨越大",
-        "水越深，船只移动得越快"
-      ],
-      "marks": 1,
-      "image": "img/sains-tahun-6-bab-1/S1_Q9.png",
-      "py": "gēn jù biǎo xià liè nǎ yí gè shì zhè xiàng shí yàn de jiǎ shè",
-      "optionsPy": [
-        "niǔ zhuǎn luó xuán jiǎng de quān shù yuè duō chuán zhī zài miǎo nèi yí dòng de jù lí yuè yuǎn",
-        "xiàng pí jīn yuè cháng chuán zhī yuè zhòng",
-        "chuán zhī yí dòng de jù lí yuè yuǎn luó xuán jiǎng yuè dà",
-        "shuǐ yuè shēn chuán zhī yí dòng de yuè kuài"
-      ],
-      "ms": "Berdasarkan jadual, antara berikut, yang manakah hipotesis eksperimen ini?",
-      "en": "Based on the table, which of the following is the hypothesis of this experiment?",
-      "optionsMs": [
-        "Semakin banyak pusingan kipas dipulas, semakin jauh jarak yang dilalui bot dalam 3 saat",
-        "Semakin panjang gelang getah, semakin berat bot",
-        "Semakin jauh bot bergerak, semakin besar kipasnya",
-        "Semakin dalam air, semakin laju bot bergerak"
-      ],
-      "optionsEn": [
-        "The more turns the propeller is wound, the farther the boat moves in 3 seconds",
-        "The longer the rubber band, the heavier the boat",
-        "The farther the boat moves, the bigger the propeller",
-        "The deeper the water, the faster the boat moves"
-      ]
-    },
-    {
-      "q": "在保温实验中，学生用不同材料包裹玻璃瓶，测量水温。哪一项必须保持不变？",
-      "options": [
-        "包裹玻璃瓶的材料",
-        "实验的结论",
-        "热水的体积",
-        "水温的读数"
-      ],
-      "marks": 1,
-      "py": "zài bǎo wēn shí yàn zhōng xué shēng yòng bù tóng cái liào bāo guǒ bō lí píng cè liáng shuǐ wēn nǎ yí xiàng bì xū bǎo chí bú biàn",
-      "optionsPy": [
-        "bāo guǒ bō lí píng de cái liào",
-        "shí yàn de jié lùn",
-        "rè shuǐ de tǐ jī",
-        "shuǐ wēn de dú shù"
-      ],
-      "ms": "Dalam eksperimen penebat haba, murid membalut balang kaca dengan bahan yang berbeza dan mengukur suhu air. Apakah yang mesti dikekalkan sama?",
-      "en": "In a heat insulation experiment, pupils wrap glass jars with different materials and measure the water temperature. What must be kept the same?",
-      "optionsMs": [
-        "Bahan pembalut balang kaca",
-        "Kesimpulan eksperimen",
-        "Isi padu air panas",
-        "Bacaan suhu air"
-      ],
-      "optionsEn": [
-        "The material wrapping the jar",
-        "The conclusion of the experiment",
-        "The volume of hot water",
-        "The water temperature reading"
-      ]
-    },
-    {
-      "q": "在保温实验中，“隔热效果”的操作性定义是什么？",
-      "options": [
-        "包裹玻璃瓶所用的时间最短",
-        "材料的重量最轻",
-        "在固定时间后，玻璃瓶内的水温最高",
-        "材料的颜色最鲜艳"
-      ],
-      "marks": 1,
-      "py": "zài bǎo wēn shí yàn zhōng gé rè xiào guǒ de cāo zuò xìng dìng yì shì shén me",
-      "optionsPy": [
-        "bāo guǒ bō lí píng suǒ yòng de shí jiān zuì duǎn",
-        "cái liào de zhòng liàng zuì qīng",
-        "zài gù dìng shí jiān hòu bō lí píng nèi de shuǐ wēn zuì gāo",
-        "cái liào de yán sè zuì xiān yàn"
-      ],
-      "ms": "Dalam eksperimen penebat haba, apakah definisi secara operasi bagi \"kesan penebat haba\"?",
-      "en": "In the heat insulation experiment, what is the operational definition of \"insulation effect\"?",
-      "optionsMs": [
-        "Masa yang paling singkat untuk membalut balang kaca",
-        "Bahan yang paling ringan",
-        "Selepas masa yang ditetapkan, suhu air dalam balang kaca paling tinggi",
-        "Warna bahan yang paling terang"
-      ],
-      "optionsEn": [
-        "The shortest time taken to wrap the jar",
-        "The lightest material",
-        "After a fixed time, the water in the jar is the warmest",
-        "The brightest colour of material"
-      ]
-    },
-    {
-      "q": "下列哪一项是科学调查的正确顺序？",
-      "options": [
-        "作出假设 → 观察 → 控制变数 → 提出问题",
-        "控制变数 → 观察 → 提出问题 → 作出假设",
-        "提出问题 → 控制变数 → 观察 → 作出假设",
-        "观察 → 提出问题 → 作出假设 → 控制变数"
-      ],
-      "marks": 1,
-      "py": "xià liè nǎ yí xiàng shì kē xué diào chá de zhèng què shùn xù",
-      "optionsPy": [
-        "zuò chū jiǎ shè guān chá kòng zhì biàn shù tí chū wèn tí",
-        "kòng zhì biàn shù guān chá tí chū wèn tí zuò chū jiǎ shè",
-        "tí chū wèn tí kòng zhì biàn shù guān chá zuò chū jiǎ shè",
-        "guān chá tí chū wèn tí zuò chū jiǎ shè kòng zhì biàn shù"
-      ],
-      "ms": "Antara berikut, yang manakah urutan penyiasatan saintifik yang betul?",
-      "en": "Which of the following is the correct order of a scientific investigation?",
-      "optionsMs": [
-        "Membuat hipotesis → Memerhati → Mengawal pemboleh ubah → Mengemukakan soalan",
-        "Mengawal pemboleh ubah → Memerhati → Mengemukakan soalan → Membuat hipotesis",
-        "Mengemukakan soalan → Mengawal pemboleh ubah → Memerhati → Membuat hipotesis",
-        "Memerhati → Mengemukakan soalan → Membuat hipotesis → Mengawal pemboleh ubah"
-      ],
-      "optionsEn": [
-        "Hypothesis → Observe → Control variables → Ask a question",
-        "Control variables → Observe → Ask a question → Hypothesis",
-        "Ask a question → Control variables → Observe → Hypothesis",
-        "Observe → Ask a question → Hypothesis → Control variables"
-      ]
-    },
-    {
-      "q": "在杠杆实验中，研究者想了解动力点和支点的距离与所施的力之间的关系。反应性变数是什么？",
-      "options": [
-        "动力点和支点的距离",
-        "杠杆的长度",
-        "所施的力",
-        "重物的质量"
-      ],
-      "marks": 1,
-      "py": "zài gàng gǎn shí yàn zhōng yán jiū zhě xiǎng liǎo jiě dòng lì diǎn hé zhī diǎn de jù lí yǔ suǒ shī de lì zhī jiān de guān xì fǎn yìng xìng biàn shù shì shén me",
-      "optionsPy": [
-        "dòng lì diǎn hé zhī diǎn de jù lí",
-        "gàng gǎn de cháng dù",
-        "suǒ shī de lì",
-        "zhòng wù de zhì liàng"
-      ],
-      "ms": "Dalam eksperimen tuas, penyelidik ingin mengetahui hubungan antara jarak titik daya dari fulkrum dengan daya yang dikenakan. Apakah pemboleh ubah bergerak balas?",
-      "en": "In a lever experiment, the researcher wants to know the link between the distance of the effort from the fulcrum and the force applied. What is the responding variable?",
-      "optionsMs": [
-        "Jarak titik daya dari fulkrum",
-        "Panjang tuas",
-        "Daya yang dikenakan",
-        "Jisim beban"
-      ],
-      "optionsEn": [
-        "Distance of the effort from the fulcrum",
-        "Length of the lever",
-        "Force applied",
-        "Mass of the load"
-      ]
-    },
-    {
-      "q": "根据图，哪一个斜面所需的力最小？",
-      "options": [
-        "X 斜面",
-        "三个斜面一样",
-        "Y 斜面",
-        "Z 斜面"
-      ],
-      "marks": 1,
-      "image": "img/sains-tahun-6-bab-1/S1_Q17.png",
-      "py": "gēn jù tú nǎ yí gè xié miàn suǒ xū de lì zuì xiǎo",
-      "optionsPy": [
-        "xié miàn",
-        "sān gè xié miàn yí yàng",
-        "xié miàn",
-        "xié miàn"
-      ],
-      "ms": "Berdasarkan rajah, satah condong manakah memerlukan daya yang paling kecil?",
-      "en": "Based on the diagram, which slope needs the least force?",
-      "optionsMs": [
-        "Satah condong X",
-        "Ketiga-tiga satah condong sama",
-        "Satah condong Y",
-        "Satah condong Z"
-      ],
-      "optionsEn": [
-        "Slope X",
-        "All three slopes are the same",
-        "Slope Y",
-        "Slope Z"
+        "100 cm",
+        "75 cm"
       ]
     },
     {
       "q": "根据图，可以作出什么结论？",
       "options": [
-        "斜面的高度不影响所需的力",
+        "斜面越高，所需的力越小",
         "斜面越高，拉动木块所需的力越大",
-        "木块越重，斜面越高",
-        "斜面越高，所需的力越小"
+        "斜面的高度不影响所需的力",
+        "木块越重，斜面越高"
       ],
       "marks": 1,
       "image": "img/sains-tahun-6-bab-1/S1_Q17.png",
       "py": "gēn jù tú kě yǐ zuò chū shén me jié lùn",
       "optionsPy": [
-        "xié miàn de gāo dù bù yǐng xiǎng suǒ xū de lì",
+        "xié miàn yuè gāo suǒ xū de lì yuè xiǎo",
         "xié miàn yuè gāo lā dòng mù kuài suǒ xū de lì yuè dà",
-        "mù kuài yuè zhòng xié miàn yuè gāo",
-        "xié miàn yuè gāo suǒ xū de lì yuè xiǎo"
+        "xié miàn de gāo dù bù yǐng xiǎng suǒ xū de lì",
+        "mù kuài yuè zhòng xié miàn yuè gāo"
       ],
       "ms": "Berdasarkan rajah, apakah kesimpulan yang boleh dibuat?",
       "en": "Based on the diagram, what conclusion can be made?",
       "optionsMs": [
-        "Ketinggian satah condong tidak mempengaruhi daya yang diperlukan",
+        "Semakin tinggi satah condong, semakin kecil daya yang diperlukan",
         "Semakin tinggi satah condong, semakin besar daya yang diperlukan untuk menarik bongkah kayu",
-        "Semakin berat bongkah kayu, semakin tinggi satah condong",
-        "Semakin tinggi satah condong, semakin kecil daya yang diperlukan"
+        "Ketinggian satah condong tidak mempengaruhi daya yang diperlukan",
+        "Semakin berat bongkah kayu, semakin tinggi satah condong"
       ],
       "optionsEn": [
-        "The height of the slope does not affect the force needed",
+        "The higher the slope, the less force is needed",
         "The higher the slope, the more force is needed to pull the block",
-        "The heavier the block, the higher the slope",
-        "The higher the slope, the less force is needed"
+        "The height of the slope does not affect the force needed",
+        "The heavier the block, the higher the slope"
       ]
     },
     {
@@ -603,31 +603,31 @@
       "q": "敏敏说：“池里的水越多，水喷射的距离越远。”为了检验这个假设，她应该怎样设计实验？",
       "options": [
         "只测量一次水喷射的距离",
-        "使用不同的液体，并改变孔的大小",
+        "改变孔的大小，并改变水的高度",
         "改变容器内水的高度，测量水喷射的距离，并使用相同大小的孔",
-        "改变孔的大小，并改变水的高度"
+        "改变孔的大小，测量水喷射的距离，并保持相同的水高度"
       ],
       "marks": 1,
       "py": "mǐn mǐn shuō chí lǐ de shuǐ yuè duō shuǐ pēn shè de jù lí yuè yuǎn wèi le jiǎn yàn zhè ge jiǎ shè tā yīng gāi zěn yàng shè jì shí yàn",
       "optionsPy": [
         "zhǐ cè liáng yí cì shuǐ pēn shè de jù lí",
-        "shǐ yòng bù tóng de yè tǐ bìng gǎi biàn kǒng de dà xiǎo",
+        "gǎi biàn kǒng de dà xiǎo bìng gǎi biàn shuǐ de gāo dù",
         "gǎi biàn róng qì nèi shuǐ de gāo dù cè liáng shuǐ pēn shè de jù lí bìng shǐ yòng xiāng tóng dà xiǎo de kǒng",
-        "gǎi biàn kǒng de dà xiǎo bìng gǎi biàn shuǐ de gāo dù"
+        "gǎi biàn kǒng de dà xiǎo cè liáng shuǐ pēn shè de jù lí bìng bǎo chí xiāng tóng de shuǐ gāo dù"
       ],
       "ms": "Min Min berkata: \"Semakin banyak air dalam kolam, semakin jauh pancutan air.\" Untuk menguji hipotesis ini, bagaimanakah dia patut merancang eksperimen?",
       "en": "Min Min says: \"The more water in the tank, the farther the water spurts.\" To test this hypothesis, how should she plan the experiment?",
       "optionsMs": [
         "Mengukur jarak pancutan air sekali sahaja",
-        "Menggunakan cecair yang berbeza dan mengubah saiz lubang",
+        "Mengubah saiz lubang dan mengubah ketinggian air",
         "Mengubah ketinggian air dalam bekas, mengukur jarak pancutan air, dan menggunakan lubang yang sama saiz",
-        "Mengubah saiz lubang dan mengubah ketinggian air"
+        "Mengubah saiz lubang, mengukur jarak pancutan air dan mengekalkan ketinggian air yang sama"
       ],
       "optionsEn": [
         "Measure the spurt distance only once",
-        "Use different liquids and change the hole size",
+        "Change the hole size and change the water height",
         "Change the water height in the container, measure the spurt distance, and use holes of the same size",
-        "Change the hole size and change the water height"
+        "Change the size of the hole, measure the spray distance and keep the water height the same"
       ]
     }
   ]

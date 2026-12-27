@@ -37,63 +37,63 @@
     {
       "q": "用过的电池属于哪一种废物？",
       "options": [
-        "排遗物",
-        "有毒废料",
         "纸",
-        "厨余"
+        "有毒废料",
+        "厨余",
+        "排遗物"
       ],
       "marks": 1,
       "py": "yòng guò de diàn chí shǔ yú nǎ yì zhǒng fèi wù",
       "optionsPy": [
-        "pái yí wù",
-        "yǒu dú fèi liào",
         "zhǐ",
-        "chú yú"
+        "yǒu dú fèi liào",
+        "chú yú",
+        "pái yí wù"
       ],
       "ms": "Bateri terpakai tergolong dalam jenis bahan buangan apa?",
       "en": "What type of waste is a used battery?",
       "optionsMs": [
-        "Najis",
-        "Bahan buangan toksik",
         "Kertas",
-        "Sisa dapur"
+        "Bahan buangan toksik",
+        "Sisa dapur",
+        "Najis"
       ],
       "optionsEn": [
-        "Excreta",
-        "Toxic waste",
         "Paper",
-        "Food waste"
+        "Toxic waste",
+        "Food waste",
+        "Excreta"
       ]
     },
     {
       "q": "瓜果皮、剩饭和鸡蛋壳属于哪一种废物？",
       "options": [
-        "玻璃",
+        "有毒废料",
         "厨余",
-        "金属",
-        "有毒废料"
+        "玻璃",
+        "金属"
       ],
       "marks": 1,
       "py": "guā guǒ pí shèng fàn hé jī dàn ké shǔ yú nǎ yì zhǒng fèi wù",
       "optionsPy": [
-        "bō lí",
+        "yǒu dú fèi liào",
         "chú yú",
-        "jīn shǔ",
-        "yǒu dú fèi liào"
+        "bō lí",
+        "jīn shǔ"
       ],
       "ms": "Kulit buah, nasi lebihan dan kulit telur tergolong dalam jenis bahan buangan apa?",
       "en": "What type of waste are fruit peels, leftover rice and eggshells?",
       "optionsMs": [
-        "Kaca",
+        "Bahan buangan toksik",
         "Sisa dapur",
-        "Logam",
-        "Bahan buangan toksik"
+        "Kaca",
+        "Logam"
       ],
       "optionsEn": [
-        "Glass",
+        "Toxic waste",
         "Food waste",
-        "Metal",
-        "Toxic waste"
+        "Glass",
+        "Metal"
       ]
     },
     {
@@ -131,62 +131,62 @@
       "q": "下列哪一种是不可生物降解的废物？",
       "options": [
         "落叶",
-        "旧报纸",
+        "树枝",
         "塑料袋",
-        "树枝"
+        "旧报纸"
       ],
       "marks": 1,
       "py": "xià liè nǎ yì zhǒng shì bù kě shēng wù jiàng jiě de fèi wù",
       "optionsPy": [
         "luò yè",
-        "jiù bào zhǐ",
+        "shù zhī",
         "sù liào dài",
-        "shù zhī"
+        "jiù bào zhǐ"
       ],
       "ms": "Antara berikut, yang manakah bahan buangan tidak terbiodegradasi?",
       "en": "Which of the following is non-biodegradable waste?",
       "optionsMs": [
         "Daun kering",
-        "Surat khabar lama",
+        "Ranting kayu",
         "Beg plastik",
-        "Ranting kayu"
+        "Surat khabar lama"
       ],
       "optionsEn": [
         "Fallen leaves",
-        "Old newspaper",
+        "Twig",
         "Plastic bag",
-        "Twig"
+        "Old newspaper"
       ]
     },
     {
       "q": "可生物降解的废物会被什么分解？",
       "options": [
         "微生物",
-        "雨水",
+        "阳光",
         "风",
-        "阳光"
+        "雨水"
       ],
       "marks": 1,
       "py": "kě shēng wù jiàng jiě de fèi wù huì bèi shén me fēn jiě",
       "optionsPy": [
         "wēi shēng wù",
-        "yǔ shuǐ",
+        "yáng guāng",
         "fēng",
-        "yáng guāng"
+        "yǔ shuǐ"
       ],
       "ms": "Bahan buangan terbiodegradasi diuraikan oleh apa?",
       "en": "What breaks down biodegradable waste?",
       "optionsMs": [
         "Mikroorganisma",
-        "Air hujan",
+        "Cahaya matahari",
         "Angin",
-        "Cahaya matahari"
+        "Air hujan"
       ],
       "optionsEn": [
         "Microorganisms",
-        "Rain",
+        "Sunlight",
         "Wind",
-        "Sunlight"
+        "Rain"
       ]
     },
     {
@@ -223,32 +223,32 @@
     {
       "q": "用过的铝罐属于哪一种废物？",
       "options": [
-        "纸",
         "塑料",
+        "厨余",
         "金属",
-        "厨余"
+        "纸"
       ],
       "marks": 1,
       "py": "yòng guò de lǚ guàn shǔ yú nǎ yì zhǒng fèi wù",
       "optionsPy": [
-        "zhǐ",
         "sù liào",
+        "chú yú",
         "jīn shǔ",
-        "chú yú"
+        "zhǐ"
       ],
       "ms": "Tin aluminium terpakai tergolong dalam jenis bahan buangan apa?",
       "en": "What type of waste is a used aluminium can?",
       "optionsMs": [
-        "Kertas",
         "Plastik",
+        "Sisa dapur",
         "Logam",
-        "Sisa dapur"
+        "Kertas"
       ],
       "optionsEn": [
-        "Paper",
         "Plastic",
+        "Food waste",
         "Metal",
-        "Food waste"
+        "Paper"
       ]
     },
     {
@@ -286,33 +286,33 @@
     {
       "q": "根据表，为什么铝箔纸和塑料袋没有变化？",
       "options": [
+        "土壤里的水分太多",
         "微生物把它们分解得太快",
-        "它们被阳光晒得太干",
         "它们不能被微生物分解",
-        "土壤里的水分太多"
+        "它们被阳光晒得太干"
       ],
       "marks": 1,
       "image": "img/sains-tahun-6-bab-9/S14_Q9.png",
       "py": "gēn jù biǎo wèi shén me lǚ bó zhǐ hé sù liào dài méi yǒu biàn huà",
       "optionsPy": [
+        "tǔ rǎng lǐ de shuǐ fēn tài duō",
         "wēi shēng wù bǎ tā men fēn jiě de tài kuài",
-        "tā men bèi yáng guāng shài de tài gān",
         "tā men bù néng bèi wēi shēng wù fēn jiě",
-        "tǔ rǎng lǐ de shuǐ fēn tài duō"
+        "tā men bèi yáng guāng shài de tài gān"
       ],
       "ms": "Berdasarkan jadual, mengapakah kerajang aluminium dan beg plastik tidak berubah?",
       "en": "Based on the table, why did the foil and plastic bag not change?",
       "optionsMs": [
+        "Tanah terlalu basah",
         "Mikroorganisma menguraikannya terlalu cepat",
-        "Ia terlalu kering kerana matahari",
         "Ia tidak dapat diuraikan oleh mikroorganisma",
-        "Tanah terlalu basah"
+        "Ia terlalu kering kerana matahari"
       ],
       "optionsEn": [
+        "The soil was too wet",
         "Microbes broke them down too fast",
-        "The sun dried them out",
         "Microorganisms cannot break them down",
-        "The soil was too wet"
+        "The sun dried them out"
       ]
     },
     {
@@ -350,61 +350,61 @@
       "q": "制作有机肥料时，为什么要搅拌堆肥材料？",
       "options": [
         "减少材料里的微生物",
-        "使堆肥材料变得更冷",
         "使堆肥材料变得更香",
+        "使堆肥材料变得更冷",
         "增加氧气，使材料更快腐烂"
       ],
       "marks": 1,
       "py": "zhì zuò yǒu jī féi liào shí wèi shén me yào jiǎo bàn duī féi cái liào",
       "optionsPy": [
         "jiǎn shǎo cái liào lǐ de wēi shēng wù",
-        "shǐ duī féi cái liào biàn de gèng lěng",
         "shǐ duī féi cái liào biàn de gèng xiāng",
+        "shǐ duī féi cái liào biàn de gèng lěng",
         "zēng jiā yǎng qì shǐ cái liào gèng kuài fǔ làn"
       ],
       "ms": "Semasa membuat baja organik, mengapakah bahan kompos perlu dikacau?",
       "en": "When making organic fertiliser, why is the compost stirred?",
       "optionsMs": [
         "Mengurangkan mikroorganisma",
-        "Supaya bahan kompos lebih sejuk",
         "Supaya bahan kompos lebih wangi",
+        "Supaya bahan kompos lebih sejuk",
         "Menambah oksigen supaya bahan cepat reput"
       ],
       "optionsEn": [
         "To reduce the microorganisms",
-        "To make it colder",
         "To make it smell nicer",
+        "To make it colder",
         "To add oxygen so it rots faster"
       ]
     },
     {
       "q": "把可循环的废物分类，再送往资源回收中心，是 5R 原则中的哪一项？",
       "options": [
-        "拒绝",
-        "减量化",
         "维修",
+        "减量化",
+        "拒绝",
         "再循环"
       ],
       "marks": 1,
       "py": "bǎ kě xún huán de fèi wù fēn lèi zài sòng wǎng zī yuán huí shōu zhōng xīn shì yuán zé zhōng de nǎ yí xiàng",
       "optionsPy": [
-        "jù jué",
-        "jiǎn liàng huà",
         "wéi xiū",
+        "jiǎn liàng huà",
+        "jù jué",
         "zài xún huán"
       ],
       "ms": "Mengasingkan bahan buangan yang boleh dikitar semula dan menghantarnya ke pusat kitar semula ialah prinsip 5R yang mana?",
       "en": "Sorting recyclable waste and sending it to a recycling centre is which part of 5R?",
       "optionsMs": [
-        "Tolak",
-        "Kurangkan",
         "Baiki",
+        "Kurangkan",
+        "Tolak",
         "Kitar semula"
       ],
       "optionsEn": [
-        "Refuse",
-        "Reduce",
         "Repair",
+        "Reduce",
+        "Refuse",
         "Recycle"
       ]
     },
@@ -413,59 +413,59 @@
       "options": [
         "缩减废物的体积，热能可用来发电",
         "完全不会产生任何气体",
-        "能把所有的废物都变成肥料",
-        "可以随便在家里进行"
+        "可以随便在家里进行",
+        "能把所有的废物都变成肥料"
       ],
       "marks": 1,
       "py": "lā jī fén shāo yǒu shén me hǎo chù",
       "optionsPy": [
         "suō jiǎn fèi wù de tǐ jī rè néng kě yòng lái fā diàn",
         "wán quán bú huì chǎn shēng rèn hé qì tǐ",
-        "néng bǎ suǒ yǒu de fèi wù dōu biàn chéng féi liào",
-        "kě yǐ suí biàn zài jiā lǐ jìn xíng"
+        "kě yǐ suí biàn zài jiā lǐ jìn xíng",
+        "néng bǎ suǒ yǒu de fèi wù dōu biàn chéng féi liào"
       ],
       "ms": "Apakah kebaikan pembakaran sampah?",
       "en": "What is a benefit of burning waste in an incinerator?",
       "optionsMs": [
         "Mengecilkan isi padu sampah dan habanya boleh menjana elektrik",
         "Tidak menghasilkan sebarang gas",
-        "Menukar semua sampah menjadi baja",
-        "Boleh dilakukan sesuka hati di rumah"
+        "Boleh dilakukan sesuka hati di rumah",
+        "Menukar semua sampah menjadi baja"
       ],
       "optionsEn": [
         "It shrinks the waste and the heat can make electricity",
         "It gives off no gas at all",
-        "It turns all waste into fertiliser",
-        "It can be done anywhere at home"
+        "It can be done anywhere at home",
+        "It turns all waste into fertiliser"
       ]
     },
     {
       "q": "以填埋方式处理废物可能会带来什么问题？",
       "options": [
-        "能为附近的居民发电",
         "能把废物变成新的物品",
+        "能为附近的居民发电",
         "使附近的土壤变得肥沃",
         "渗滤液可能污染地下水"
       ],
       "marks": 1,
       "py": "yǐ tián mái fāng shì chǔ lǐ fèi wù kě néng huì dài lái shén me wèn tí",
       "optionsPy": [
-        "néng wèi fù jìn de jū mín fā diàn",
         "néng bǎ fèi wù biàn chéng xīn de wù pǐn",
+        "néng wèi fù jìn de jū mín fā diàn",
         "shǐ fù jìn de tǔ rǎng biàn de féi wò",
         "shèn lǜ yè kě néng wū rǎn dì xià shuǐ"
       ],
       "ms": "Apakah masalah yang mungkin timbul daripada tapak pelupusan sampah?",
       "en": "What problem can landfills cause?",
       "optionsMs": [
-        "Menjana elektrik untuk penduduk",
         "Menukar sampah menjadi barang baharu",
+        "Menjana elektrik untuk penduduk",
         "Menyuburkan tanah berdekatan",
         "Larut resapan boleh mencemarkan air bawah tanah"
       ],
       "optionsEn": [
-        "It makes electricity for residents",
         "It turns waste into new things",
+        "It makes electricity for residents",
         "It makes nearby soil fertile",
         "Leachate can pollute groundwater"
       ]
@@ -473,31 +473,31 @@
     {
       "q": "丢弃在沟渠中的废物会带来什么后果？",
       "options": [
-        "使沟渠的水更干净",
-        "阻塞水流，导致水灾",
         "使水生动物的数量增加",
+        "阻塞水流，导致水灾",
+        "使沟渠的水更干净",
         "使附近的空气更清新"
       ],
       "marks": 1,
       "py": "diū qì zài gōu qú zhōng de fèi wù huì dài lái shén me hòu guǒ",
       "optionsPy": [
-        "shǐ gōu qú de shuǐ gèng gān jìng",
-        "zǔ sè shuǐ liú dǎo zhì shuǐ zāi",
         "shǐ shuǐ shēng dòng wù de shù liàng zēng jiā",
+        "zǔ sè shuǐ liú dǎo zhì shuǐ zāi",
+        "shǐ gōu qú de shuǐ gèng gān jìng",
         "shǐ fù jìn de kōng qì gèng qīng xīn"
       ],
       "ms": "Apakah akibat membuang sampah ke dalam longkang?",
       "en": "What happens if waste is thrown into drains?",
       "optionsMs": [
-        "Air longkang menjadi lebih bersih",
-        "Menyekat aliran air dan menyebabkan banjir",
         "Haiwan akuatik bertambah",
+        "Menyekat aliran air dan menyebabkan banjir",
+        "Air longkang menjadi lebih bersih",
         "Udara berdekatan lebih segar"
       ],
       "optionsEn": [
-        "The drain water gets cleaner",
-        "It blocks the water and causes floods",
         "Water animals increase",
+        "It blocks the water and causes floods",
+        "The drain water gets cleaner",
         "The air nearby gets fresher"
       ]
     },
@@ -505,92 +505,92 @@
       "q": "海龟常常误食漂浮在海中的塑料袋而死亡。为什么海龟会误食塑料袋？",
       "options": [
         "塑料袋看起来很像水母",
-        "塑料袋是海龟的食物",
         "塑料袋在水里会发光",
-        "塑料袋有甜甜的味道"
+        "塑料袋有甜甜的味道",
+        "塑料袋是海龟的食物"
       ],
       "marks": 1,
       "py": "hǎi guī cháng cháng wù shí piāo fú zài hǎi zhōng de sù liào dài ér sǐ wáng wèi shén me hǎi guī huì wù shí sù liào dài",
       "optionsPy": [
         "sù liào dài kàn qǐ lái hěn xiàng shuǐ mǔ",
-        "sù liào dài shì hǎi guī de shí wù",
         "sù liào dài zài shuǐ lǐ huì fā guāng",
-        "sù liào dài yǒu tián tián de wèi dào"
+        "sù liào dài yǒu tián tián de wèi dào",
+        "sù liào dài shì hǎi guī de shí wù"
       ],
       "ms": "Penyu sering termakan beg plastik yang terapung di laut lalu mati. Mengapakah penyu termakan beg plastik?",
       "en": "Turtles often eat floating plastic bags and die. Why do they eat them?",
       "optionsMs": [
         "Beg plastik kelihatan seperti obor-obor",
-        "Beg plastik ialah makanan penyu",
         "Beg plastik bercahaya dalam air",
-        "Beg plastik rasanya manis"
+        "Beg plastik rasanya manis",
+        "Beg plastik ialah makanan penyu"
       ],
       "optionsEn": [
         "Plastic bags look like jellyfish",
-        "Plastic bags are turtle food",
         "Plastic bags glow in water",
-        "Plastic bags taste sweet"
+        "Plastic bags taste sweet",
+        "Plastic bags are turtle food"
       ]
     },
     {
       "q": "露天焚烧废物会带来什么后果？",
       "options": [
         "释放废气，污染空气并形成酸雨",
+        "把废物变成有机肥料",
         "使河流的水变得更干净",
-        "使森林的面积增加",
-        "把废物变成有机肥料"
+        "使森林的面积增加"
       ],
       "marks": 1,
       "py": "lù tiān fén shāo fèi wù huì dài lái shén me hòu guǒ",
       "optionsPy": [
         "shì fàng fèi qì wū rǎn kōng qì bìng xíng chéng suān yǔ",
+        "bǎ fèi wù biàn chéng yǒu jī féi liào",
         "shǐ hé liú de shuǐ biàn de gèng gān jìng",
-        "shǐ sēn lín de miàn jī zēng jiā",
-        "bǎ fèi wù biàn chéng yǒu jī féi liào"
+        "shǐ sēn lín de miàn jī zēng jiā"
       ],
       "ms": "Apakah akibat membakar sampah secara terbuka?",
       "en": "What happens when waste is burned in the open?",
       "optionsMs": [
         "Gas buangan dilepaskan, mencemarkan udara dan membentuk hujan asid",
+        "Menukar sampah menjadi baja organik",
         "Air sungai menjadi lebih bersih",
-        "Keluasan hutan bertambah",
-        "Menukar sampah menjadi baja organik"
+        "Keluasan hutan bertambah"
       ],
       "optionsEn": [
         "Fumes pollute the air and cause acid rain",
+        "It turns waste into organic fertiliser",
         "River water gets cleaner",
-        "Forest area increases",
-        "It turns waste into organic fertiliser"
+        "Forest area increases"
       ]
     },
     {
       "q": "家里有一张椅子的脚坏了。根据 5R 原则，最好的做法是什么？",
       "options": [
-        "把椅子拿去露天焚烧",
         "马上去买一张新的椅子",
         "把椅子丢进附近的河里",
+        "把椅子拿去露天焚烧",
         "尝试维修椅子，继续使用"
       ],
       "marks": 1,
       "py": "jiā lǐ yǒu yì zhāng yǐ zi de jiǎo huài le gēn jù yuán zé zuì hǎo de zuò fǎ shì shén me",
       "optionsPy": [
-        "bǎ yǐ zi ná qù lù tiān fén shāo",
         "mǎ shàng qù mǎi yì zhāng xīn de yǐ zi",
         "bǎ yǐ zi diū jìn fù jìn de hé lǐ",
+        "bǎ yǐ zi ná qù lù tiān fén shāo",
         "cháng shì wéi xiū yǐ zi jì xù shǐ yòng"
       ],
       "ms": "Kaki sebuah kerusi di rumah rosak. Berdasarkan prinsip 5R, apakah tindakan terbaik?",
       "en": "A chair leg at home is broken. Based on 5R, what is the best thing to do?",
       "optionsMs": [
-        "Bakar kerusi secara terbuka",
         "Terus membeli kerusi baharu",
         "Buang kerusi ke dalam sungai",
+        "Bakar kerusi secara terbuka",
         "Cuba baiki kerusi dan terus menggunakannya"
       ],
       "optionsEn": [
-        "Burn it in the open",
         "Buy a new chair at once",
         "Throw it into the river",
+        "Burn it in the open",
         "Try to repair it and keep using it"
       ]
     },

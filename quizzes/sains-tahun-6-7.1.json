@@ -6,30 +6,30 @@
     {
       "q": "速度是指什么？",
       "options": [
-        "物体移动的距离",
         "物体的轻重",
+        "物体移动的距离",
         "物体移动的快慢程度",
         "物体移动所需的时间"
       ],
       "marks": 1,
       "py": "sù dù shì zhǐ shén me",
       "optionsPy": [
-        "wù tǐ yí dòng de jù lí",
         "wù tǐ de qīng zhòng",
+        "wù tǐ yí dòng de jù lí",
         "wù tǐ yí dòng de kuài màn chéng dù",
         "wù tǐ yí dòng suǒ xū de shí jiān"
       ],
       "ms": "Apakah laju?",
       "en": "What is speed?",
       "optionsMs": [
-        "Jarak yang dilalui objek",
         "Berat objek",
+        "Jarak yang dilalui objek",
         "Seberapa cepat objek bergerak",
         "Masa yang diambil objek"
       ],
       "optionsEn": [
-        "The distance an object moves",
         "How heavy an object is",
+        "The distance an object moves",
         "How fast an object moves",
         "The time an object takes"
       ]
@@ -39,30 +39,30 @@
       "options": [
         "平方米 (m²)",
         "公里／小时 (km/j)",
-        "公里 (km)",
-        "小时 (j)"
+        "小时 (j)",
+        "公里 (km)"
       ],
       "marks": 1,
       "py": "xià liè nǎ yí gè shì sù dù de dān wèi",
       "optionsPy": [
         "píng fāng mǐ",
         "gōng lǐ xiǎo shí",
-        "gōng lǐ",
-        "xiǎo shí"
+        "xiǎo shí",
+        "gōng lǐ"
       ],
       "ms": "Antara berikut, yang manakah unit laju?",
       "en": "Which of the following is a unit of speed?",
       "optionsMs": [
         "Meter persegi (m²)",
         "Kilometer sejam (km/j)",
-        "Kilometer (km)",
-        "Jam (j)"
+        "Jam (j)",
+        "Kilometer (km)"
       ],
       "optionsEn": [
         "Square metre (m²)",
         "Kilometres per hour (km/h)",
-        "Kilometre (km)",
-        "Hour (h)"
+        "Hour (h)",
+        "Kilometre (km)"
       ]
     },
     {
@@ -100,30 +100,30 @@
       "q": "飞机飞行的速度最适合用哪一个单位？",
       "options": [
         "公里／小时 (km/j)",
-        "厘米／秒 (cm/s)",
         "米 (m)",
+        "厘米／秒 (cm/s)",
         "小时 (j)"
       ],
       "marks": 1,
       "py": "fēi jī fēi xíng de sù dù zuì shì hé yòng nǎ yí gè dān wèi",
       "optionsPy": [
         "gōng lǐ xiǎo shí",
-        "lí mǐ miǎo",
         "mǐ",
+        "lí mǐ miǎo",
         "xiǎo shí"
       ],
       "ms": "Unit manakah paling sesuai untuk laju kapal terbang?",
       "en": "Which unit is best for the speed of an aeroplane?",
       "optionsMs": [
         "Kilometer sejam (km/j)",
-        "Sentimeter sesaat (cm/s)",
         "Meter (m)",
+        "Sentimeter sesaat (cm/s)",
         "Jam (j)"
       ],
       "optionsEn": [
         "Kilometres per hour (km/h)",
-        "Centimetres per second (cm/s)",
         "Metre (m)",
+        "Centimetres per second (cm/s)",
         "Hour (h)"
       ]
     },
@@ -131,93 +131,93 @@
       "q": "速度的公式是什么？",
       "options": [
         "速度 = 距离 ÷ 时间",
+        "速度 = 距离 × 时间",
         "速度 = 时间 ÷ 距离",
-        "速度 = 距离 ＋ 时间",
-        "速度 = 距离 × 时间"
+        "速度 = 距离 ＋ 时间"
       ],
       "marks": 1,
       "py": "sù dù de gōng shì shì shén me",
       "optionsPy": [
         "sù dù jù lí shí jiān",
-        "sù dù shí jiān jù lí",
         "sù dù jù lí shí jiān",
+        "sù dù shí jiān jù lí",
         "sù dù jù lí shí jiān"
       ],
       "ms": "Apakah rumus laju?",
       "en": "What is the formula for speed?",
       "optionsMs": [
         "Laju = jarak ÷ masa",
+        "Laju = jarak × masa",
         "Laju = masa ÷ jarak",
-        "Laju = jarak + masa",
-        "Laju = jarak × masa"
+        "Laju = jarak + masa"
       ],
       "optionsEn": [
         "Speed = distance ÷ time",
+        "Speed = distance × time",
         "Speed = time ÷ distance",
-        "Speed = distance + time",
-        "Speed = distance × time"
+        "Speed = distance + time"
       ]
     },
     {
       "q": "在相同的时间内，速度较快的物体移动的距离会怎样？",
       "options": [
-        "无法比较",
         "一样远",
+        "较近",
         "较远",
-        "较近"
+        "无法比较"
       ],
       "marks": 1,
       "py": "zài xiāng tóng de shí jiān nèi sù dù jiào kuài de wù tǐ yí dòng de jù lí huì zěn yàng",
       "optionsPy": [
-        "wú fǎ bǐ jiào",
         "yí yàng yuǎn",
+        "jiào jìn",
         "jiào yuǎn",
-        "jiào jìn"
+        "wú fǎ bǐ jiào"
       ],
       "ms": "Dalam masa yang sama, bagaimanakah jarak yang dilalui objek yang lebih laju?",
       "en": "In the same time, how far does a faster object move?",
       "optionsMs": [
-        "Tidak dapat dibandingkan",
         "Sama jauh",
+        "Lebih dekat",
         "Lebih jauh",
-        "Lebih dekat"
+        "Tidak dapat dibandingkan"
       ],
       "optionsEn": [
-        "Cannot be compared",
         "The same distance",
+        "Shorter distance",
         "Farther",
-        "Shorter distance"
+        "Cannot be compared"
       ]
     },
     {
       "q": "在相同的距离内，速度较快的物体抵达终点所需的时间会怎样？",
       "options": [
-        "一样长",
         "无法知道",
+        "较长",
         "较短",
-        "较长"
+        "一样长"
       ],
       "marks": 1,
       "py": "zài xiāng tóng de jù lí nèi sù dù jiào kuài de wù tǐ dǐ dá zhōng diǎn suǒ xū de shí jiān huì zěn yàng",
       "optionsPy": [
-        "yí yàng cháng",
         "wú fǎ zhī dào",
+        "jiào cháng",
         "jiào duǎn",
-        "jiào cháng"
+        "yí yàng cháng"
       ],
       "ms": "Bagi jarak yang sama, bagaimanakah masa yang diambil oleh objek yang lebih laju untuk sampai?",
       "en": "Over the same distance, how long does a faster object take to arrive?",
       "optionsMs": [
-        "Sama",
         "Tidak dapat diketahui",
+        "Lebih lama",
         "Lebih singkat",
-        "Lebih lama"
+        "Sama"
       ],
       "optionsEn": [
-        "The same time",
         "Cannot be known",
+        "More time",
         "Less time",
-        "More time"
+        "The same time"
       ]
     },
     {
@@ -255,8 +255,8 @@
       "q": "马 3 小时能奔跑 240 公里。马的速度是多少？",
       "options": [
         "80 km/j",
-        "60 km/j",
         "120 km/j",
+        "60 km/j",
         "720 km/j"
       ],
       "marks": 1,
@@ -271,24 +271,56 @@
       "en": "A horse can run 240 km in 3 hours. What is its speed?",
       "optionsMs": [
         "80 km/j",
-        "60 km/j",
         "120 km/j",
+        "60 km/j",
         "720 km/j"
       ],
       "optionsEn": [
         "80 km/h",
-        "60 km/h",
         "120 km/h",
+        "60 km/h",
         "720 km/h"
+      ]
+    },
+    {
+      "q": "根据图，这辆车在 Q 城市停留了多久？",
+      "options": [
+        "2 小时",
+        "1 小时",
+        "3 小时",
+        "4 小时"
+      ],
+      "marks": 1,
+      "image": "img/sains-tahun-6-bab-7/S11_Q15.png",
+      "py": "gēn jù tú zhè liàng chē zài chéng shì tíng liú le duō jiǔ",
+      "optionsPy": [
+        "xiǎo shí",
+        "xiǎo shí",
+        "xiǎo shí",
+        "xiǎo shí"
+      ],
+      "ms": "Berdasarkan graf, berapa lamakah kereta itu berhenti di bandar Q?",
+      "en": "Based on the graph, how long did the car stop in city Q?",
+      "optionsMs": [
+        "2 jam",
+        "1 jam",
+        "3 jam",
+        "4 jam"
+      ],
+      "optionsEn": [
+        "2 hours",
+        "1 hour",
+        "3 hours",
+        "4 hours"
       ]
     },
     {
       "q": "一只乌龟每秒移动 8 厘米。它在 2 分钟内能移动多远？",
       "options": [
         "480 厘米",
-        "960 厘米",
+        "16 厘米",
         "96 厘米",
-        "16 厘米"
+        "960 厘米"
       ],
       "marks": 1,
       "py": "yì zhī wū guī měi miǎo yí dòng lí mǐ tā zài fēn zhōng nèi néng yí dòng duō yuǎn",
@@ -302,24 +334,24 @@
       "en": "A tortoise moves 8 cm per second. How far does it move in 2 minutes?",
       "optionsMs": [
         "480 cm",
-        "960 cm",
+        "16 cm",
         "96 cm",
-        "16 cm"
+        "960 cm"
       ],
       "optionsEn": [
         "480 cm",
-        "960 cm",
+        "16 cm",
         "96 cm",
-        "16 cm"
+        "960 cm"
       ]
     },
     {
       "q": "纹嘉以 30 km/j 的平均速度骑自行车 15 公里。她骑了多长时间？",
       "options": [
         "1.5 小时",
-        "45 小时",
+        "0.5 小时",
         "2 小时",
-        "0.5 小时"
+        "45 小时"
       ],
       "marks": 1,
       "py": "wén jiā yǐ de píng jūn sù dù qí zì xíng chē gōng lǐ tā qí le duō cháng shí jiān",
@@ -333,54 +365,23 @@
       "en": "Wenjia cycles 15 km at an average speed of 30 km/h. How long does she cycle?",
       "optionsMs": [
         "1.5 jam",
-        "45 jam",
+        "0.5 jam",
         "2 jam",
-        "0.5 jam"
+        "45 jam"
       ],
       "optionsEn": [
         "1.5 hours",
-        "45 hours",
+        "0.5 hour",
         "2 hours",
-        "0.5 hour"
-      ]
-    },
-    {
-      "q": "一艘轮船上午 7:00 从 A 小岛出发，以 60 km/j 的速度航行 240 公里到 B 小岛。它会在什么时刻到达？",
-      "options": [
-        "上午 10:00",
-        "上午 11:00",
-        "下午 1:00",
-        "上午 9:00"
-      ],
-      "marks": 1,
-      "py": "yì sōu lún chuán shàng wǔ cóng xiǎo dǎo chū fā yǐ de sù dù háng xíng gōng lǐ dào xiǎo dǎo tā huì zài shén me shí kè dào dá",
-      "optionsPy": [
-        "shàng wǔ",
-        "shàng wǔ",
-        "xià wǔ",
-        "shàng wǔ"
-      ],
-      "ms": "Sebuah kapal bertolak dari Pulau A pada 7:00 pagi dan belayar 240 km ke Pulau B pada laju 60 km/j. Pukul berapakah ia tiba?",
-      "en": "A ship leaves Island A at 7:00 a.m. and sails 240 km to Island B at 60 km/h. When does it arrive?",
-      "optionsMs": [
-        "10:00 pagi",
-        "11:00 pagi",
-        "1:00 petang",
-        "9:00 pagi"
-      ],
-      "optionsEn": [
-        "10:00 a.m.",
-        "11:00 a.m.",
-        "1:00 p.m.",
-        "9:00 a.m."
+        "45 hours"
       ]
     },
     {
       "q": "P 玩具车在 1 分钟内移动了 90 米。P 玩具车的速度是多少？",
       "options": [
         "90 m/s",
-        "0.5 m/s",
         "9 m/s",
+        "0.5 m/s",
         "1.5 m/s"
       ],
       "marks": 1,
@@ -395,23 +396,23 @@
       "en": "Toy car P moves 90 m in 1 minute. What is its speed?",
       "optionsMs": [
         "90 m/s",
-        "0.5 m/s",
         "9 m/s",
+        "0.5 m/s",
         "1.5 m/s"
       ],
       "optionsEn": [
         "90 m/s",
-        "0.5 m/s",
         "9 m/s",
+        "0.5 m/s",
         "1.5 m/s"
       ]
     },
     {
       "q": "一只壁虎爬墙的速度是 25 cm/s。在 5 秒内，壁虎能爬多远？",
       "options": [
-        "30 cm",
-        "125 cm",
         "20 cm",
+        "125 cm",
+        "30 cm",
         "5 cm"
       ],
       "marks": 1,
@@ -425,15 +426,15 @@
       "ms": "Seekor cicak memanjat dinding pada laju 25 cm/s. Berapa jauhkah ia memanjat dalam 5 saat?",
       "en": "A gecko climbs a wall at 25 cm/s. How far does it climb in 5 seconds?",
       "optionsMs": [
-        "30 cm",
-        "125 cm",
         "20 cm",
+        "125 cm",
+        "30 cm",
         "5 cm"
       ],
       "optionsEn": [
-        "30 cm",
-        "125 cm",
         "20 cm",
+        "125 cm",
+        "30 cm",
         "5 cm"
       ]
     },
@@ -470,44 +471,12 @@
       ]
     },
     {
-      "q": "根据图，这辆车在 Q 城市停留了多久？",
-      "options": [
-        "4 小时",
-        "3 小时",
-        "2 小时",
-        "1 小时"
-      ],
-      "marks": 1,
-      "image": "img/sains-tahun-6-bab-7/S11_Q15.png",
-      "py": "gēn jù tú zhè liàng chē zài chéng shì tíng liú le duō jiǔ",
-      "optionsPy": [
-        "xiǎo shí",
-        "xiǎo shí",
-        "xiǎo shí",
-        "xiǎo shí"
-      ],
-      "ms": "Berdasarkan graf, berapa lamakah kereta itu berhenti di bandar Q?",
-      "en": "Based on the graph, how long did the car stop in city Q?",
-      "optionsMs": [
-        "4 jam",
-        "3 jam",
-        "2 jam",
-        "1 jam"
-      ],
-      "optionsEn": [
-        "4 hours",
-        "3 hours",
-        "2 hours",
-        "1 hour"
-      ]
-    },
-    {
       "q": "根据图，比较这辆车在 I 和 II 的速度。",
       "options": [
-        "II 比 I 快",
+        "I 比 II 快",
         "无法比较",
         "I 和 II 一样快",
-        "I 比 II 快"
+        "II 比 I 快"
       ],
       "marks": 1,
       "image": "img/sains-tahun-6-bab-7/S11_Q15.png",
@@ -521,25 +490,56 @@
       "ms": "Berdasarkan graf, bandingkan laju kereta pada bahagian I dan II.",
       "en": "Based on the graph, compare the car's speed in parts I and II.",
       "optionsMs": [
-        "II lebih laju daripada I",
+        "I lebih laju daripada II",
         "Tidak dapat dibandingkan",
         "I dan II sama laju",
-        "I lebih laju daripada II"
+        "II lebih laju daripada I"
       ],
       "optionsEn": [
-        "II is faster than I",
+        "I is faster than II",
         "They cannot be compared",
         "I and II are equally fast",
-        "I is faster than II"
+        "II is faster than I"
+      ]
+    },
+    {
+      "q": "一艘轮船上午 7:00 从 A 小岛出发，以 60 km/j 的速度航行 240 公里到 B 小岛。它会在什么时刻到达？",
+      "options": [
+        "上午 11:00",
+        "上午 9:00",
+        "上午 10:00",
+        "下午 1:00"
+      ],
+      "marks": 1,
+      "py": "yì sōu lún chuán shàng wǔ cóng xiǎo dǎo chū fā yǐ de sù dù háng xíng gōng lǐ dào xiǎo dǎo tā huì zài shén me shí kè dào dá",
+      "optionsPy": [
+        "shàng wǔ",
+        "shàng wǔ",
+        "shàng wǔ",
+        "xià wǔ"
+      ],
+      "ms": "Sebuah kapal bertolak dari Pulau A pada 7:00 pagi dan belayar 240 km ke Pulau B pada laju 60 km/j. Pukul berapakah ia tiba?",
+      "en": "A ship leaves Island A at 7:00 a.m. and sails 240 km to Island B at 60 km/h. When does it arrive?",
+      "optionsMs": [
+        "11:00 pagi",
+        "9:00 pagi",
+        "10:00 pagi",
+        "1:00 petang"
+      ],
+      "optionsEn": [
+        "11:00 a.m.",
+        "9:00 a.m.",
+        "10:00 a.m.",
+        "1:00 p.m."
       ]
     },
     {
       "q": "表显示三名小孩在相同的时间内骑自行车移动的距离。根据速度，由快至慢的顺序是什么？",
       "options": [
+        "Q、R、P",
         "P、Q、R",
-        "R、P、Q",
         "Q、P、R",
-        "Q、R、P"
+        "R、P、Q"
       ],
       "marks": 1,
       "image": "img/sains-tahun-6-bab-7/S11_Q18.png",
@@ -553,16 +553,16 @@
       "ms": "Jadual menunjukkan jarak tiga orang kanak-kanak berbasikal dalam masa yang sama. Apakah susunan dari paling laju hingga paling perlahan?",
       "en": "The table shows how far three children cycle in the same time. What is their order from fastest to slowest?",
       "optionsMs": [
+        "Q, R, P",
         "P, Q, R",
-        "R, P, Q",
         "Q, P, R",
-        "Q, R, P"
+        "R, P, Q"
       ],
       "optionsEn": [
+        "Q, R, P",
         "P, Q, R",
-        "R, P, Q",
         "Q, P, R",
-        "Q, R, P"
+        "R, P, Q"
       ]
     },
     {
@@ -600,31 +600,31 @@
       "q": "犀牛 2 小时跑 100 公里，马 3 小时跑 240 公里。树懒要赶时间，应该请谁帮忙？",
       "options": [
         "马，因为马的速度较快",
+        "犀牛，因为它所用的时间较短",
         "马，因为它所用的时间较长",
-        "犀牛，因为它跑的距离较短",
-        "犀牛，因为它所用的时间较短"
+        "犀牛，因为它跑的距离较短"
       ],
       "marks": 1,
       "py": "xī niú xiǎo shí pǎo gōng lǐ mǎ xiǎo shí pǎo gōng lǐ shù lǎn yào gǎn shí jiān yīng gāi qǐng shuí bāng máng",
       "optionsPy": [
         "mǎ yīn wèi mǎ de sù dù jiào kuài",
+        "xī niú yīn wèi tā suǒ yòng de shí jiān jiào duǎn",
         "mǎ yīn wèi tā suǒ yòng de shí jiān jiào cháng",
-        "xī niú yīn wèi tā pǎo de jù lí jiào duǎn",
-        "xī niú yīn wèi tā suǒ yòng de shí jiān jiào duǎn"
+        "xī niú yīn wèi tā pǎo de jù lí jiào duǎn"
       ],
       "ms": "Badak sumbu berlari 100 km dalam 2 jam, kuda berlari 240 km dalam 3 jam. Sloth sedang tergesa-gesa. Siapakah yang patut diminta bantuan?",
       "en": "A rhino runs 100 km in 2 hours and a horse runs 240 km in 3 hours. The sloth is in a hurry. Whom should it ask for help?",
       "optionsMs": [
         "Kuda, kerana lajunya lebih tinggi",
+        "Badak sumbu, kerana masanya lebih singkat",
         "Kuda, kerana masanya lebih lama",
-        "Badak sumbu, kerana jaraknya lebih pendek",
-        "Badak sumbu, kerana masanya lebih singkat"
+        "Badak sumbu, kerana jaraknya lebih pendek"
       ],
       "optionsEn": [
         "The horse, because it is faster",
+        "The rhino, because it takes less time",
         "The horse, because it takes more time",
-        "The rhino, because it runs a shorter distance",
-        "The rhino, because it takes less time"
+        "The rhino, because it runs a shorter distance"
       ]
     }
   ],

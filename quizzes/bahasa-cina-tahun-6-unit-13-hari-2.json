@@ -8,9 +8,9 @@
       "q": "“神驹”在马来文里是什么意思？",
       "options": [
         "kuda ajaib",
-        "istana naga",
+        "skrip drama",
         "mengeram telur",
-        "skrip drama"
+        "istana naga"
       ],
       "marks": 1,
       "py": "shén jū zài mǎ lái wén lǐ shì shén me yì si",
@@ -69,9 +69,9 @@
     {
       "q": "“缴税”的正确拼音是哪一个？",
       "options": [
+        "jiào shuì",
         "jiāo shuì",
         "jiǎo suì",
-        "jiào shuì",
         "jiǎo shuì"
       ],
       "marks": 1,
@@ -100,9 +100,9 @@
     {
       "q": "“一____之力”，空格应该填哪个字？",
       "options": [
-        "避",
-        "臂",
         "壁",
+        "臂",
+        "避",
         "背"
       ],
       "marks": 1,
@@ -162,9 +162,9 @@
     {
       "q": "“wéi kàng”是哪个词语？",
       "options": [
+        "孵蛋",
         "肥羊",
         "剧本",
-        "孵蛋",
         "违抗"
       ],
       "marks": 1,
@@ -194,8 +194,8 @@
       "q": "“狼狈”的正确拼音是哪一个？",
       "options": [
         "láng bèi",
-        "liáng bèi",
         "lāng bèi",
+        "liáng bèi",
         "láng bài"
       ],
       "marks": 1,
@@ -224,125 +224,125 @@
     {
       "q": "阿朗说：“能娶你为妻，是我三生有幸！”这句话表达了阿朗怎样的心情？",
       "options": [
-        "感到很不耐烦",
-        "感到非常荣幸",
         "感到十分害怕",
+        "感到非常荣幸",
+        "感到很不耐烦",
         "感到非常失望"
       ],
       "marks": 1,
       "py": "ā lǎng shuō néng qǔ nǐ wèi qī shì wǒ sān shēng yǒu xìng zhè jù huà biǎo dá le ā lǎng zěn yàng de xīn qíng",
       "optionsPy": [
-        "gǎn dào hěn bú nài fán",
-        "gǎn dào fēi cháng róng xìng",
         "gǎn dào shí fēn hài pà",
+        "gǎn dào fēi cháng róng xìng",
+        "gǎn dào hěn bú nài fán",
         "gǎn dào fēi cháng shī wàng"
       ],
       "ms": "A Lang berkata: \"Dapat memperisterikan kamu ialah tuah tiga keturunan bagiku!\" Ayat ini menunjukkan perasaan A Lang yang bagaimana?",
       "en": "A Lang said: \"To marry you is the greatest fortune of my three lifetimes!\" What feeling does this show?",
       "optionsMs": [
-        "Berasa tidak sabar",
-        "Berasa sangat bertuah dan berbesar hati",
         "Berasa sangat takut",
+        "Berasa sangat bertuah dan berbesar hati",
+        "Berasa tidak sabar",
         "Berasa sangat kecewa"
       ],
       "optionsEn": [
-        "Feeling impatient",
-        "Feeling very honoured and lucky",
         "Feeling very afraid",
+        "Feeling very honoured and lucky",
+        "Feeling impatient",
         "Feeling very disappointed"
       ]
     },
     {
       "q": "选词填空：两支球队实力相当，比赛打得____。",
       "options": [
-        "何德何能",
         "六畜兴旺",
+        "弃暗投明",
         "难分难解",
-        "弃暗投明"
+        "何德何能"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng liǎng zhī qiú duì shí lì xiāng dāng bǐ sài dǎ de",
       "optionsPy": [
-        "hé dé hé néng",
         "liù chù xīng wàng",
+        "qì àn tóu míng",
         "nán fēn nán jiě",
-        "qì àn tóu míng"
+        "hé dé hé néng"
       ],
       "ms": "Isi tempat kosong: Kedua-dua pasukan sama hebat, perlawanan berlangsung dengan ____.",
       "en": "Fill in the blank: The two teams were equally strong; the match was ____.",
       "optionsMs": [
-        "apalah kelebihan saya (merendah diri)",
         "haiwan ternakan membiak",
+        "meninggalkan kejahatan, memilih kebaikan",
         "sengit, sukar dileraikan",
-        "meninggalkan kejahatan, memilih kebaikan"
+        "apalah kelebihan saya (merendah diri)"
       ],
       "optionsEn": [
-        "how could I deserve this",
         "livestock thrive",
+        "leave evil for good",
         "locked in a fierce struggle",
-        "leave evil for good"
+        "how could I deserve this"
       ]
     },
     {
       "q": "县官听说阿朗送来一百头肥羊后，说：“岂有此理！”这表示县官感到怎样？",
       "options": [
-        "非常害怕",
         "非常感动",
+        "非常高兴",
         "非常生气",
-        "非常高兴"
+        "非常害怕"
       ],
       "marks": 1,
       "py": "xiàn guān tīng shuō ā lǎng sòng lái yì bǎi tóu féi yáng hòu shuō qǐ yǒu cǐ lǐ zhè biǎo shì xiàn guān gǎn dào zěn yàng",
       "optionsPy": [
-        "fēi cháng hài pà",
         "fēi cháng gǎn dòng",
+        "fēi cháng gāo xìng",
         "fēi cháng shēng qì",
-        "fēi cháng gāo xìng"
+        "fēi cháng hài pà"
       ],
       "ms": "Selepas mendengar A Lang menghantar seratus ekor kambing gemuk, majistret berkata: \"岂有此理！\" Ini menunjukkan majistret berasa bagaimana?",
       "en": "After hearing that A Lang had sent a hundred fat sheep, the magistrate said \"岂有此理！\" (How outrageous!). How did the magistrate feel?",
       "optionsMs": [
-        "Sangat takut",
         "Sangat terharu",
+        "Sangat gembira",
         "Sangat marah",
-        "Sangat gembira"
+        "Sangat takut"
       ],
       "optionsEn": [
-        "Very afraid",
         "Very touched",
+        "Very happy",
         "Very angry",
-        "Very happy"
+        "Very afraid"
       ]
     },
     {
       "q": "“违抗”的反义词是什么？",
       "options": [
-        "孵蛋",
-        "服从",
         "寻找",
-        "保护"
+        "服从",
+        "保护",
+        "孵蛋"
       ],
       "marks": 1,
       "py": "wéi kàng de fǎn yì cí shì shén me",
       "optionsPy": [
-        "fū dàn",
-        "fú cóng",
         "xún zhǎo",
-        "bǎo hù"
+        "fú cóng",
+        "bǎo hù",
+        "fū dàn"
       ],
       "ms": "Apakah lawan kata bagi “违抗”?",
       "en": "What is the opposite of “违抗”?",
       "optionsMs": [
-        "mengeram telur",
-        "mematuhi",
         "mencari",
-        "melindungi"
+        "mematuhi",
+        "melindungi",
+        "mengeram telur"
       ],
       "optionsEn": [
-        "hatch eggs",
-        "obey",
         "look for",
-        "protect"
+        "obey",
+        "protect",
+        "hatch eggs"
       ]
     },
     {
@@ -380,31 +380,31 @@
       "q": "小偷被狗追，鞋子掉了，裤子也破了，跑得很____。空格里应填入哪个词语？",
       "options": [
         "富裕",
-        "从容",
+        "威风",
         "狼狈",
-        "威风"
+        "从容"
       ],
       "marks": 1,
       "py": "xiǎo tōu bèi gǒu zhuī xié zi diào le kù zi yě pò le pǎo de hěn kòng gé lǐ yīng tián rù nǎ ge cí yǔ",
       "optionsPy": [
         "fù yù",
-        "cóng róng",
+        "wēi fēng",
         "láng bèi",
-        "wēi fēng"
+        "cóng róng"
       ],
       "ms": "Pencuri dikejar anjing, kasutnya tercabut dan seluarnya koyak. Dia lari dengan sangat ____.",
       "en": "Chased by a dog, the thief lost his shoes and tore his trousers. He ran off looking very ____.",
       "optionsMs": [
         "kaya",
-        "tenang",
+        "gagah",
         "teruk dan memalukan",
-        "gagah"
+        "tenang"
       ],
       "optionsEn": [
         "well-off",
-        "calm",
+        "impressive",
         "in a sorry state",
-        "impressive"
+        "calm"
       ]
     },
     {
@@ -441,32 +441,32 @@
     {
       "q": "有人插队，还骂排队的人。阿姨生气地说了一句话。哪一句最合适？",
       "options": [
-        "六畜兴旺",
+        "何德何能",
         "岂有此理",
-        "三生有幸",
-        "何德何能"
+        "六畜兴旺",
+        "三生有幸"
       ],
       "marks": 1,
       "py": "yǒu rén chā duì hái mà pái duì de rén ā yí shēng qì de shuō le yí jù huà nǎ yí jù zuì hé shì",
       "optionsPy": [
-        "liù chù xīng wàng",
+        "hé dé hé néng",
         "qǐ yǒu cǐ lǐ",
-        "sān shēng yǒu xìng",
-        "hé dé hé néng"
+        "liù chù xīng wàng",
+        "sān shēng yǒu xìng"
       ],
       "ms": "Ada orang memotong barisan dan memarahi orang lain. Makcik berkata dengan marah. Ungkapan manakah sesuai?",
       "en": "Someone jumped the queue and scolded those in line. What would an angry auntie say?",
       "optionsMs": [
-        "haiwan ternakan membiak",
+        "apalah kelebihan saya (merendah diri)",
         "melampau! mana boleh!",
-        "sangat bertuah",
-        "apalah kelebihan saya (merendah diri)"
+        "haiwan ternakan membiak",
+        "sangat bertuah"
       ],
       "optionsEn": [
-        "livestock thrive",
+        "how could I deserve this",
         "how outrageous!",
-        "extremely fortunate",
-        "how could I deserve this"
+        "livestock thrive",
+        "extremely fortunate"
       ]
     }
   ]

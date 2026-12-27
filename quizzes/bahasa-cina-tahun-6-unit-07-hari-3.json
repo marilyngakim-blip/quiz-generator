@@ -8,78 +8,78 @@
       "q": "《示儿》的作者陆游是哪个朝代的诗人？",
       "options": [
         "宋朝",
-        "汉朝",
         "唐朝",
-        "清朝"
+        "清朝",
+        "汉朝"
       ],
       "marks": 1,
       "py": "shì ér de zuò zhě lù yóu shì nǎ ge cháo dài de shī rén",
       "optionsPy": [
         "sòng cháo",
-        "hàn cháo",
         "táng cháo",
-        "qīng cháo"
+        "qīng cháo",
+        "hàn cháo"
       ],
       "ms": "Lu You, penulis 《示儿》, ialah penyair dinasti mana?",
       "en": "In which dynasty did Lu You, who wrote 《示儿》, live?",
       "optionsMs": [
         "Dinasti Song",
-        "Dinasti Han",
         "Dinasti Tang",
-        "Dinasti Qing"
+        "Dinasti Qing",
+        "Dinasti Han"
       ],
       "optionsEn": [
         "Song dynasty",
-        "Han dynasty",
         "Tang dynasty",
-        "Qing dynasty"
+        "Qing dynasty",
+        "Han dynasty"
       ]
     },
     {
       "q": "在《母亲的叮咛》这一课的“背诵古诗”中，《示儿》的作者是谁？",
       "options": [
+        "诸葛亮",
         "杜甫",
         "李白",
-        "诸葛亮",
         "陆游"
       ],
       "marks": 1,
       "py": "zài mǔ qīn de dīng níng zhè yí kè de bèi sòng gǔ shī zhōng shì ér de zuò zhě shì shuí",
       "optionsPy": [
+        "zhū gě liàng",
         "dù fǔ",
         "lǐ bái",
-        "zhū gě liàng",
         "lù yóu"
       ],
       "ms": "Dalam bahagian menghafal puisi klasik pelajaran 《母亲的叮咛》, siapakah penyair 《示儿》?",
       "en": "In the classical poem section of this lesson, who wrote 《示儿》 (To My Son)?",
       "optionsMs": [
+        "Zhuge Liang",
         "Du Fu",
         "Li Bai",
-        "Zhuge Liang",
         "Lu You"
       ],
       "optionsEn": [
+        "Zhuge Liang",
         "Du Fu",
         "Li Bai",
-        "Zhuge Liang",
         "Lu You"
       ]
     },
     {
       "q": "哪个词语的意思是“membesar”？",
       "options": [
-        "静心",
-        "成瘾",
         "自豪",
+        "成瘾",
+        "静心",
         "成长"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "jìng xīn",
-        "chéng yǐn",
         "zì háo",
+        "chéng yǐn",
+        "jìng xīn",
         "chéng zhǎng"
       ],
       "ms": "Perkataan manakah bermaksud “membesar”?",
@@ -101,133 +101,102 @@
       "q": "“祝您身体健康”属于书信的哪一部分？",
       "options": [
         "祝词",
-        "正文",
+        "称呼",
         "署名",
-        "称呼"
+        "正文"
       ],
       "marks": 1,
       "py": "zhù nín shēn tǐ jiàn kāng shǔ yú shū xìn de nǎ yí bù fen",
       "optionsPy": [
         "zhù cí",
-        "zhèng wén",
+        "chēng hu",
         "shǔ míng",
-        "chēng hu"
+        "zhèng wén"
       ],
       "ms": "“祝您身体健康” ialah bahagian mana dalam surat?",
       "en": "Which part of a letter is “祝您身体健康”?",
       "optionsMs": [
         "ucapan harapan",
-        "isi surat",
+        "sapaan",
         "nama penulis",
-        "sapaan"
+        "isi surat"
       ],
       "optionsEn": [
         "the good wishes",
-        "the body",
+        "the greeting",
         "the signature",
-        "the greeting"
-      ]
-    },
-    {
-      "q": "“示儿”是什么意思？",
-      "options": [
-        "写给儿子看",
-        "写给老师看",
-        "写给皇帝看",
-        "写给朋友看"
-      ],
-      "marks": 1,
-      "py": "shì ér shì shén me yì si",
-      "optionsPy": [
-        "xiě gěi ér zi kàn",
-        "xiě gěi lǎo shī kàn",
-        "xiě gěi huáng dì kàn",
-        "xiě gěi péng you kàn"
-      ],
-      "ms": "Apakah maksud “示儿”?",
-      "en": "What does the title “示儿” mean?",
-      "optionsMs": [
-        "ditulis untuk anak lelaki",
-        "ditulis untuk guru",
-        "ditulis untuk maharaja",
-        "ditulis untuk kawan"
-      ],
-      "optionsEn": [
-        "written for his son",
-        "written for his teacher",
-        "written for the emperor",
-        "written for a friend"
+        "the body"
       ]
     },
     {
       "q": "“死去元知万事空”的下一句是什么？",
       "options": [
-        "立根原在破岩中",
         "但悲不见九州同",
         "家祭无忘告乃翁",
-        "王师北定中原日"
+        "王师北定中原日",
+        "立根原在破岩中"
       ],
       "marks": 1,
       "py": "sǐ qù yuán zhī wàn shì kōng de xià yí jù shì shén me",
       "optionsPy": [
-        "lì gēn yuán zài pò yán zhōng",
         "dàn bēi bú jiàn jiǔ zhōu tóng",
         "jiā jì wú wàng gào nǎi wēng",
-        "wáng shī běi dìng zhōng yuán rì"
+        "wáng shī běi dìng zhōng yuán rì",
+        "lì gēn yuán zài pò yán zhōng"
       ],
       "ms": "Apakah baris selepas “死去元知万事空”?",
       "en": "Which line follows “死去元知万事空”?",
       "optionsMs": [
-        "akarnya di celah batu yang pecah",
         "cuma sedih tidak melihat negara bersatu",
         "semasa upacara keluarga, beritahu ayahmu",
-        "pada hari tentera merebut kembali Tanah Tengah"
+        "pada hari tentera merebut kembali Tanah Tengah",
+        "akarnya di celah batu yang pecah"
       ],
       "optionsEn": [
-        "its roots are in broken rock",
         "I only grieve not to see the nation united",
         "at the family rites, tell your father",
-        "on the day our army retakes the Central Plains"
+        "on the day our army retakes the Central Plains",
+        "its roots are in broken rock"
       ]
     },
     {
       "q": "写信时，最先写的是哪一部分？",
       "options": [
-        "日期",
-        "署名",
+        "祝词",
         "称呼",
-        "祝词"
+        "署名",
+        "日期"
       ],
       "marks": 1,
       "py": "xiě xìn shí zuì xiān xiě de shì nǎ yí bù fen",
       "optionsPy": [
-        "rì qī",
-        "shǔ míng",
+        "zhù cí",
         "chēng hu",
-        "zhù cí"
+        "shǔ míng",
+        "rì qī"
       ],
       "ms": "Semasa menulis surat, bahagian manakah ditulis dahulu?",
       "en": "Which part of a letter comes first?",
       "optionsMs": [
-        "tarikh",
-        "nama penulis",
+        "ucapan harapan",
         "panggilan (sapaan)",
-        "ucapan harapan"
+        "nama penulis",
+        "tarikh"
       ],
       "optionsEn": [
-        "the date",
-        "the signature",
+        "the good wishes",
         "the greeting",
-        "the good wishes"
+        "the signature",
+        "the date"
       ]
     },
     {
       "q": "“静心”在马来文里是什么意思？",
       "options": [
-        "berbangga",
-        "menenangkan hati",
+        "membesar",
         "niat asal",
-        "membesar"
+        "menenangkan hati",
+        "berbangga"
       ],
       "marks": 1,
       "py": "jìng xīn zài mǎ lái wén lǐ shì shén me yì si",
@@ -255,9 +224,9 @@
     {
       "q": "“但悲不见九州____”，空格应该填哪个字？",
       "options": [
+        "桐",
         "同",
         "童",
-        "桐",
         "铜"
       ],
       "marks": 1,
@@ -284,156 +253,187 @@
       ]
     },
     {
-      "q": "诗人临终前，最放心不下的是什么事？",
+      "q": "“示儿”是什么意思？",
       "options": [
-        "国家还没有统一",
-        "家里的钱不够用",
-        "儿子还没有吃饭",
-        "诗还没有写完"
+        "写给儿子看",
+        "写给朋友看",
+        "写给皇帝看",
+        "写给老师看"
       ],
       "marks": 1,
-      "py": "shī rén lín zhōng qián zuì fàng xīn bú xià de shì shén me shì",
+      "py": "shì ér shì shén me yì si",
       "optionsPy": [
-        "guó jiā hái méi yǒu tǒng yī",
-        "jiā lǐ de qián bú gòu yòng",
-        "ér zi hái méi yǒu chī fàn",
-        "shī hái méi yǒu xiě wán"
+        "xiě gěi ér zi kàn",
+        "xiě gěi péng you kàn",
+        "xiě gěi huáng dì kàn",
+        "xiě gěi lǎo shī kàn"
       ],
-      "ms": "Sebelum meninggal dunia, apakah yang paling dirisaukan oleh penyair?",
-      "en": "What worried the poet most at the end of his life?",
+      "ms": "Apakah maksud “示儿”?",
+      "en": "What does the title “示儿” mean?",
       "optionsMs": [
-        "negara belum bersatu",
-        "wang keluarga tidak cukup",
-        "anaknya belum makan",
-        "puisinya belum siap"
+        "ditulis untuk anak lelaki",
+        "ditulis untuk kawan",
+        "ditulis untuk maharaja",
+        "ditulis untuk guru"
       ],
       "optionsEn": [
-        "The country was not yet united",
-        "The family had too little money",
-        "His son hadn’t eaten",
-        "The poem was unfinished"
+        "written for his son",
+        "written for a friend",
+        "written for the emperor",
+        "written for his teacher"
       ]
     },
     {
       "q": "“王师北定中原日”中的“王师”是指什么？",
       "options": [
-        "北方的商人",
         "国家的军队",
+        "姓王的老师",
         "国王的孩子",
-        "姓王的老师"
+        "北方的商人"
       ],
       "marks": 1,
       "py": "wáng shī běi dìng zhōng yuán rì zhōng de wáng shī shì zhǐ shén me",
       "optionsPy": [
-        "běi fāng de shāng rén",
         "guó jiā de jūn duì",
+        "xìng wáng de lǎo shī",
         "guó wáng de hái zi",
-        "xìng wáng de lǎo shī"
+        "běi fāng de shāng rén"
       ],
       "ms": "Apakah maksud “王师” dalam “王师北定中原日”?",
       "en": "What does “王师” mean in “王师北定中原日”?",
       "optionsMs": [
-        "pedagang dari utara",
         "tentera negara",
+        "guru bermarga Wang",
         "anak raja",
-        "guru bermarga Wang"
+        "pedagang dari utara"
       ],
       "optionsEn": [
-        "merchants from the north",
         "the nation’s army",
+        "a teacher surnamed Wang",
         "the king’s child",
-        "a teacher surnamed Wang"
+        "merchants from the north"
       ]
     },
     {
       "q": "“家祭无忘告乃翁”中的“乃翁”是指谁？",
       "options": [
-        "你的老师",
-        "你的弟弟",
         "你的邻居",
-        "你的父亲"
+        "你的父亲",
+        "你的弟弟",
+        "你的老师"
       ],
       "marks": 1,
       "py": "jiā jì wú wàng gào nǎi wēng zhōng de nǎi wēng shì zhǐ shuí",
       "optionsPy": [
-        "nǐ de lǎo shī",
-        "nǐ de dì di",
         "nǐ de lín jū",
-        "nǐ de fù qīn"
+        "nǐ de fù qīn",
+        "nǐ de dì di",
+        "nǐ de lǎo shī"
       ],
       "ms": "Siapakah “乃翁” dalam “家祭无忘告乃翁”?",
       "en": "Who is “乃翁” in “家祭无忘告乃翁”?",
       "optionsMs": [
-        "gurumu",
-        "adikmu",
         "jiranmu",
-        "ayahmu"
+        "ayahmu",
+        "adikmu",
+        "gurumu"
       ],
       "optionsEn": [
-        "your teacher",
-        "your younger brother",
         "your neighbour",
-        "your father"
+        "your father",
+        "your younger brother",
+        "your teacher"
       ]
     },
     {
       "q": "私函的署名和日期通常写在哪里？",
       "options": [
-        "信封的背面",
         "信的正中间",
-        "信的末尾",
-        "信的第一行"
+        "信封的背面",
+        "信的第一行",
+        "信的末尾"
       ],
       "marks": 1,
       "py": "sī hán de shǔ míng hé rì qī tōng cháng xiě zài nǎ lǐ",
       "optionsPy": [
-        "xìn fēng de bèi miàn",
         "xìn de zhèng zhōng jiān",
-        "xìn de mò wěi",
-        "xìn de dì yī háng"
+        "xìn fēng de bèi miàn",
+        "xìn de dì yī háng",
+        "xìn de mò wěi"
       ],
       "ms": "Di manakah nama penulis dan tarikh ditulis dalam surat persendirian?",
       "en": "Where do the signature and date go in a personal letter?",
       "optionsMs": [
-        "di belakang sampul",
         "di tengah-tengah surat",
-        "di hujung surat",
-        "di baris pertama"
+        "di belakang sampul",
+        "di baris pertama",
+        "di hujung surat"
       ],
       "optionsEn": [
-        "on the back of the envelope",
         "in the middle",
-        "at the end of the letter",
-        "on the first line"
+        "on the back of the envelope",
+        "on the first line",
+        "at the end of the letter"
+      ]
+    },
+    {
+      "q": "诗人临终前，最放心不下的是什么事？",
+      "options": [
+        "家里的钱不够用",
+        "诗还没有写完",
+        "国家还没有统一",
+        "儿子还没有吃饭"
+      ],
+      "marks": 1,
+      "py": "shī rén lín zhōng qián zuì fàng xīn bú xià de shì shén me shì",
+      "optionsPy": [
+        "jiā lǐ de qián bú gòu yòng",
+        "shī hái méi yǒu xiě wán",
+        "guó jiā hái méi yǒu tǒng yī",
+        "ér zi hái méi yǒu chī fàn"
+      ],
+      "ms": "Sebelum meninggal dunia, apakah yang paling dirisaukan oleh penyair?",
+      "en": "What worried the poet most at the end of his life?",
+      "optionsMs": [
+        "wang keluarga tidak cukup",
+        "puisinya belum siap",
+        "negara belum bersatu",
+        "anaknya belum makan"
+      ],
+      "optionsEn": [
+        "The family had too little money",
+        "The poem was unfinished",
+        "The country was not yet united",
+        "His son hadn’t eaten"
       ]
     },
     {
       "q": "家豪给妈妈回信时，哪一句话最合适？",
       "options": [
-        "妈妈，我的手机坏了，快买新的给我。",
         "妈妈，您写的信太长了，我看不完。",
+        "妈妈，我的手机坏了，快买新的给我。",
         "妈妈，请您以后不要再写信给我了。",
         "妈妈，我会放下手机，认真完成功课。"
       ],
       "marks": 1,
       "py": "jiā háo gěi mā ma huí xìn shí nǎ yí jù huà zuì hé shì",
       "optionsPy": [
-        "mā ma wǒ de shǒu jī huài le kuài mǎi xīn de gěi wǒ",
         "mā ma nín xiě de xìn tài zhǎng le wǒ kàn bu wán",
+        "mā ma wǒ de shǒu jī huài le kuài mǎi xīn de gěi wǒ",
         "mā ma qǐng nín yǐ hòu bú yào zài xiě xìn gěi wǒ le",
         "mā ma wǒ huì fàng xià shǒu jī rèn zhēn wán chéng gōng kè"
       ],
       "ms": "Semasa Jia Hao membalas surat ibu, ayat manakah paling sesuai?",
       "en": "Which sentence is best in Jiahao’s reply to his mother?",
       "optionsMs": [
-        "Ibu, telefon saya rosak, cepat belikan yang baharu.",
         "Ibu, surat ini terlalu panjang, saya tidak habis baca.",
+        "Ibu, telefon saya rosak, cepat belikan yang baharu.",
         "Ibu, tolong jangan tulis surat kepada saya lagi.",
         "Ibu, saya akan letak telefon dan siapkan kerja rumah."
       ],
       "optionsEn": [
-        "Mum, my phone is broken; buy me a new one.",
         "Mum, your letter is too long to finish.",
+        "Mum, my phone is broken; buy me a new one.",
         "Mum, please don’t write to me again.",
         "Mum, I’ll put down my phone and do my homework properly."
       ]

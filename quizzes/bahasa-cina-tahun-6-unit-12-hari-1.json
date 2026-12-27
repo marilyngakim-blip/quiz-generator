@@ -8,40 +8,40 @@
       "q": "龙卡利马戏团的创始人是谁？",
       "options": [
         "一名小丑",
-        "吕贝克先生",
+        "艾玛的爸爸",
         "伯纳德·保罗",
-        "艾玛的爸爸"
+        "吕贝克先生"
       ],
       "marks": 1,
       "py": "lóng kǎ lì mǎ xì tuán de chuàng shǐ rén shì shuí",
       "optionsPy": [
         "yì míng xiǎo chǒu",
-        "lǚ bèi kè xiān shēng",
+        "ài mǎ de bà ba",
         "bó nà dé bǎo luó",
-        "ài mǎ de bà ba"
+        "lǚ bèi kè xiān shēng"
       ],
       "ms": "Siapakah pengasas Sarkas Roncalli?",
       "en": "Who founded Circus Roncalli?",
       "optionsMs": [
         "Seorang badut",
-        "Encik Lübeck",
+        "Bapa Emma",
         "Bernhard Paul",
-        "Bapa Emma"
+        "Encik Lübeck"
       ],
       "optionsEn": [
         "A clown",
-        "Mr Lübeck",
+        "Emma's father",
         "Bernhard Paul",
-        "Emma's father"
+        "Mr Lübeck"
       ]
     },
     {
       "q": "龙卡利马戏团自哪一年起在表演中使用全息投影技术？",
       "options": [
         "2018年",
+        "1976年",
         "2020年",
-        "2008年",
-        "1976年"
+        "2008年"
       ],
       "marks": 1,
       "py": "lóng kǎ lì mǎ xì tuán zì nǎ yì nián qǐ zài biǎo yǎn zhōng shǐ yòng quán xī tóu yǐng jì shù",
@@ -55,44 +55,44 @@
       "en": "Since which year has Circus Roncalli used hologram technology in its shows?",
       "optionsMs": [
         "Tahun 2018",
+        "Tahun 1976",
         "Tahun 2020",
-        "Tahun 2008",
-        "Tahun 1976"
+        "Tahun 2008"
       ],
       "optionsEn": [
         "2018",
+        "1976",
         "2020",
-        "2008",
-        "1976"
+        "2008"
       ]
     },
     {
       "q": "马戏团的帐篷是什么颜色的条纹？",
       "options": [
-        "黑白相间",
         "红白相间",
+        "黑白相间",
         "绿紫相间",
         "蓝黄相间"
       ],
       "marks": 1,
       "py": "mǎ xì tuán de zhàng péng shì shén me yán sè de tiáo wén",
       "optionsPy": [
-        "hēi bái xiāng jiàn",
         "hóng bái xiàng jiān",
+        "hēi bái xiāng jiàn",
         "lǜ zǐ xiāng jiàn",
         "lán huáng xiāng jiàn"
       ],
       "ms": "Khemah sarkas itu berjalur warna apa?",
       "en": "What colour stripes did the circus tents have?",
       "optionsMs": [
-        "hitam dan putih",
         "merah dan putih",
+        "hitam dan putih",
         "hijau dan ungu",
         "biru dan kuning"
       ],
       "optionsEn": [
-        "black and white",
         "red and white",
+        "black and white",
         "green and purple",
         "blue and yellow"
       ]
@@ -100,30 +100,30 @@
     {
       "q": "小丑说“舞台已经清空”以后，接下来的是什么表演？",
       "options": [
-        "唱歌比赛",
         "投影的大象",
+        "唱歌比赛",
         "真人的杂技",
         "动画电影"
       ],
       "marks": 1,
       "py": "xiǎo chǒu shuō wǔ tái yǐ jīng qīng kōng yǐ hòu jiē xià lái de shì shén me biǎo yǎn",
       "optionsPy": [
-        "chàng gē bǐ sài",
         "tóu yǐng de dà xiàng",
+        "chàng gē bǐ sài",
         "zhēn rén de zá jì",
         "dòng huà diàn yǐng"
       ],
       "ms": "Selepas badut berkata pentas sudah dikosongkan, apakah persembahan seterusnya?",
       "en": "After the clown said the stage was cleared, what came next?",
       "optionsMs": [
-        "pertandingan menyanyi",
         "gajah projeksi",
+        "pertandingan menyanyi",
         "akrobatik oleh manusia sebenar",
         "filem animasi"
       ],
       "optionsEn": [
-        "a singing contest",
         "a projected elephant",
+        "a singing contest",
         "acrobatics by real people",
         "an animated film"
       ]
@@ -132,61 +132,61 @@
       "q": "马戏团的舞台被一面用什么材料制成的透明屏幕包围着？",
       "options": [
         "塑料",
-        "玻璃",
         "帆布",
+        "玻璃",
         "尼龙"
       ],
       "marks": 1,
       "py": "mǎ xì tuán de wǔ tái bèi yí miàn yòng shén me cái liào zhì chéng de tòu míng píng mù bāo wéi zhe",
       "optionsPy": [
         "sù liào",
-        "bō lí",
         "fān bù",
+        "bō lí",
         "ní lóng"
       ],
       "ms": "Pentas sarkas dikelilingi skrin lutsinar yang diperbuat daripada bahan apa?",
       "en": "The circus stage is surrounded by a transparent screen made of what material?",
       "optionsMs": [
         "Plastik",
-        "Kaca",
         "Kanvas",
+        "Kaca",
         "Nilon"
       ],
       "optionsEn": [
         "Plastic",
-        "Glass",
         "Canvas",
+        "Glass",
         "Nylon"
       ]
     },
     {
       "q": "在《没有动物的马戏团》中，吕贝克是哪一个国家的城市？",
       "options": [
-        "意大利",
-        "法国",
         "英国",
+        "法国",
+        "意大利",
         "德国"
       ],
       "marks": 1,
       "py": "zài méi yǒu dòng wù de mǎ xì tuán zhōng lǚ bèi kè shì nǎ yí gè guó jiā de chéng shì",
       "optionsPy": [
-        "yì dà lì",
-        "fǎ guó",
         "yīng guó",
+        "fǎ guó",
+        "yì dà lì",
         "dé guó"
       ],
       "ms": "Dalam teks, Lübeck ialah bandar di negara mana?",
       "en": "In the text, Lübeck is a city in which country?",
       "optionsMs": [
-        "Itali",
-        "Perancis",
         "England",
+        "Perancis",
+        "Itali",
         "Jerman"
       ],
       "optionsEn": [
-        "Italy",
-        "France",
         "England",
+        "France",
+        "Italy",
         "Germany"
       ]
     },
@@ -194,30 +194,30 @@
       "q": "表演开始时，最先出现在屏幕上的动物是什么？",
       "options": [
         "骏马",
-        "大象",
         "金鱼",
+        "大象",
         "老虎"
       ],
       "marks": 1,
       "py": "biǎo yǎn kāi shǐ shí zuì xiān chū xiàn zài píng mù shàng de dòng wù shì shén me",
       "optionsPy": [
         "jùn mǎ",
-        "dà xiàng",
         "jīn yú",
+        "dà xiàng",
         "lǎo hǔ"
       ],
       "ms": "Apabila persembahan bermula, haiwan apakah yang mula-mula muncul pada skrin?",
       "en": "When the show begins, which animal appears first on the screen?",
       "optionsMs": [
         "Kuda",
-        "Gajah",
         "Ikan emas",
+        "Gajah",
         "Harimau"
       ],
       "optionsEn": [
         "Horses",
-        "Elephant",
         "Goldfish",
+        "Elephant",
         "Tiger"
       ]
     },
@@ -255,31 +255,31 @@
     {
       "q": "灯光照向走道时，观众为什么又惊又喜？",
       "options": [
-        "表演已经结束了",
-        "真正的小丑出现了",
         "门票可以退钱了",
+        "真正的小丑出现了",
+        "表演已经结束了",
         "舞台突然着火了"
       ],
       "marks": 1,
       "py": "dēng guāng zhào xiàng zǒu dào shí guān zhòng wèi shén me yòu jīng yòu xǐ",
       "optionsPy": [
-        "biǎo yǎn yǐ jīng jié shù le",
-        "zhēn zhèng de xiǎo chǒu chū xiàn le",
         "mén piào kě yǐ tuì qián le",
+        "zhēn zhèng de xiǎo chǒu chū xiàn le",
+        "biǎo yǎn yǐ jīng jié shù le",
         "wǔ tái tū rán zháo huǒ le"
       ],
       "ms": "Mengapakah penonton terkejut dan gembira apabila lampu menyuluh lorong?",
       "en": "Why were the audience surprised and happy when the light shone on the aisle?",
       "optionsMs": [
-        "persembahan sudah tamat",
-        "badut sebenar muncul",
         "wang tiket dipulangkan",
+        "badut sebenar muncul",
+        "persembahan sudah tamat",
         "pentas terbakar"
       ],
       "optionsEn": [
-        "The show was over",
-        "A real clown appeared",
         "Tickets were refunded",
+        "A real clown appeared",
+        "The show was over",
         "The stage caught fire"
       ]
     },
@@ -287,31 +287,31 @@
       "q": "排队入场时，艾玛“伸长脖子直往入口处瞧”，这表现了她什么心情？",
       "options": [
         "期待",
-        "害怕",
+        "失望",
         "生气",
-        "失望"
+        "害怕"
       ],
       "marks": 1,
       "py": "pái duì rù chǎng shí ài mǎ shēn cháng bó zi zhí wǎng rù kǒu chù qiáo zhè biǎo xiàn le tā shén me xīn qíng",
       "optionsPy": [
         "qī dài",
-        "hài pà",
+        "shī wàng",
         "shēng qì",
-        "shī wàng"
+        "hài pà"
       ],
       "ms": "Semasa beratur, Emma \"memanjangkan leher meninjau ke pintu masuk\". Apakah perasaannya?",
       "en": "While queuing, Emma \"stretched her neck to peer at the entrance\". How did she feel?",
       "optionsMs": [
         "Tidak sabar menanti",
-        "Takut",
+        "Kecewa",
         "Marah",
-        "Kecewa"
+        "Takut"
       ],
       "optionsEn": [
         "Eager anticipation",
-        "Scared",
+        "Disappointed",
         "Angry",
-        "Disappointed"
+        "Scared"
       ]
     },
     {
@@ -379,94 +379,94 @@
     {
       "q": "如果伯纳德·保罗没有做出任何革新，最可能发生什么情况？",
       "options": [
+        "动物更加快乐",
         "门票更难买到",
         "观众越来越多",
-        "动物更加快乐",
         "马戏团被淘汰"
       ],
       "marks": 1,
       "py": "rú guǒ bó nà dé bǎo luó méi yǒu zuò chū rèn hé gé xīn zuì kě néng fā shēng shén me qíng kuàng",
       "optionsPy": [
+        "dòng wù gèng jiā kuài lè",
         "mén piào gèng nán mǎi dào",
         "guān zhòng yuè lái yuè duō",
-        "dòng wù gèng jiā kuài lè",
         "mǎ xì tuán bèi táo tài"
       ],
       "ms": "Jika Bernhard Paul tidak membuat sebarang pembaharuan, apakah yang paling mungkin berlaku?",
       "en": "If Bernhard Paul had made no changes, what would most likely happen?",
       "optionsMs": [
+        "Haiwan lebih gembira",
         "Tiket lebih sukar dibeli",
         "Penonton semakin ramai",
-        "Haiwan lebih gembira",
         "Sarkas akan tersingkir"
       ],
       "optionsEn": [
+        "Animals happier",
         "Tickets harder to buy",
         "More and more audiences",
-        "Animals happier",
         "The circus would be eliminated"
       ]
     },
     {
       "q": "看了这场表演，艾玛领悟到什么道理？",
       "options": [
-        "马戏团都应该关闭",
+        "动物表演才是最好看",
         "投影都是假的不好",
         "要与时俱进，勇于创新",
-        "动物表演才是最好看"
+        "马戏团都应该关闭"
       ],
       "marks": 1,
       "py": "kàn le zhè chǎng biǎo yǎn ài mǎ lǐng wù dào shén me dào lǐ",
       "optionsPy": [
-        "mǎ xì tuán dōu yīng gāi guān bì",
+        "dòng wù biǎo yǎn cái shì zuì hǎo kàn",
         "tóu yǐng dōu shì jiǎ de bù hǎo",
         "yào yǔ shí jù jìn yǒng yú chuàng xīn",
-        "dòng wù biǎo yǎn cái shì zuì hǎo kàn"
+        "mǎ xì tuán dōu yīng gāi guān bì"
       ],
       "ms": "Selepas menonton persembahan itu, apakah yang disedari oleh Emma?",
       "en": "After the show, what does Emma realise?",
       "optionsMs": [
-        "Sarkas patut ditutup",
+        "Persembahan haiwan paling menarik",
         "Hologram palsu dan tidak bagus",
         "Perlu mengikut perubahan zaman dan berani berinovasi",
-        "Persembahan haiwan paling menarik"
+        "Sarkas patut ditutup"
       ],
       "optionsEn": [
-        "Circuses should close",
+        "Animal shows are the best",
         "Projections are fake and bad",
         "Keep up with the times and dare to innovate",
-        "Animal shows are the best"
+        "Circuses should close"
       ]
     },
     {
       "q": "哪一种表演也体现了“结合科技的创新”？",
       "options": [
-        "在操场上玩捉迷藏",
-        "用无人机在夜空排出图案",
         "用纸和笔画一幅小画",
-        "在课室里朗读一篇课文"
+        "用无人机在夜空排出图案",
+        "在课室里朗读一篇课文",
+        "在操场上玩捉迷藏"
       ],
       "marks": 1,
       "py": "nǎ yì zhǒng biǎo yǎn yě tǐ xiàn le jié hé kē jì de chuàng xīn",
       "optionsPy": [
-        "zài cāo chǎng shàng wán zhuō mí cáng",
-        "yòng wú rén jī zài yè kōng pái chū tú àn",
         "yòng zhǐ hé bǐ huà yì fú xiǎo huà",
-        "zài kè shì lǐ lǎng dú yì piān kè wén"
+        "yòng wú rén jī zài yè kōng pái chū tú àn",
+        "zài kè shì lǐ lǎng dú yì piān kè wén",
+        "zài cāo chǎng shàng wán zhuō mí cáng"
       ],
       "ms": "Persembahan manakah juga menggabungkan teknologi dengan inovasi?",
       "en": "Which show also combines technology with innovation?",
       "optionsMs": [
-        "bermain sorok-sorok di padang",
-        "dron membentuk gambar di langit malam",
         "melukis gambar kecil dengan pen",
-        "membaca teks di kelas"
+        "dron membentuk gambar di langit malam",
+        "membaca teks di kelas",
+        "bermain sorok-sorok di padang"
       ],
       "optionsEn": [
-        "playing hide-and-seek on the field",
-        "drones forming pictures in the night sky",
         "drawing a small picture with a pen",
-        "reading a text aloud in class"
+        "drones forming pictures in the night sky",
+        "reading a text aloud in class",
+        "playing hide-and-seek on the field"
       ]
     }
   ]

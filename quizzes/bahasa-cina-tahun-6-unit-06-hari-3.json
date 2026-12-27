@@ -7,41 +7,41 @@
     {
       "q": "用彩纸折康乃馨时，第一步是把正方形纸对折成什么形状？",
       "options": [
-        "圆形",
-        "三角形",
         "椭圆形",
-        "五角星"
+        "三角形",
+        "五角星",
+        "圆形"
       ],
       "marks": 1,
       "py": "yòng cǎi zhǐ zhé kāng nǎi xīn shí dì yī bù shì bǎ zhèng fāng xíng zhǐ duì zhé chéng shén me xíng zhuàng",
       "optionsPy": [
-        "yuán xíng",
-        "sān jiǎo xíng",
         "tuǒ yuán xíng",
-        "wǔ jiǎo xīng"
+        "sān jiǎo xíng",
+        "wǔ jiǎo xīng",
+        "yuán xíng"
       ],
       "ms": "Semasa melipat bunga carnation, kertas segi empat dilipat dua menjadi bentuk apa dahulu?",
       "en": "When folding a paper carnation, what shape do you first fold the square into?",
       "optionsMs": [
-        "bulatan",
-        "segi tiga",
         "bujur",
-        "bintang"
+        "segi tiga",
+        "bintang",
+        "bulatan"
       ],
       "optionsEn": [
-        "a circle",
-        "a triangle",
         "an oval",
-        "a star"
+        "a triangle",
+        "a star",
+        "a circle"
       ]
     },
     {
       "q": "“皇”字的部首是什么？",
       "options": [
         "白",
+        "王",
         "目",
-        "日",
-        "王"
+        "日"
       ],
       "marks": 1,
       "py": "huáng zì de bù shǒu shì shén me",
@@ -69,94 +69,94 @@
     {
       "q": "“某人”是指怎样的人？",
       "options": [
-        "年纪最大的人",
+        "非常有名的人",
         "不说出名字的人",
-        "正在睡觉的人",
-        "非常有名的人"
+        "年纪最大的人",
+        "正在睡觉的人"
       ],
       "marks": 1,
       "py": "mǒu rén shì zhǐ zěn yàng de rén",
       "optionsPy": [
-        "nián jì zuì dà de rén",
+        "fēi cháng yǒu míng de rén",
         "bù shuō chū míng zi de rén",
-        "zhèng zài shuì jiào de rén",
-        "fēi cháng yǒu míng de rén"
+        "nián jì zuì dà de rén",
+        "zhèng zài shuì jiào de rén"
       ],
       "ms": "“某人” merujuk kepada orang yang bagaimana?",
       "en": "What kind of person does “某人” refer to?",
       "optionsMs": [
-        "orang yang paling tua",
+        "orang yang sangat terkenal",
         "orang yang tidak disebut namanya",
-        "orang yang sedang tidur",
-        "orang yang sangat terkenal"
+        "orang yang paling tua",
+        "orang yang sedang tidur"
       ],
       "optionsEn": [
-        "the oldest person",
+        "a very famous person",
         "someone whose name isn’t given",
-        "someone who is asleep",
-        "a very famous person"
+        "the oldest person",
+        "someone who is asleep"
       ]
     },
     {
       "q": "现在，“皇”字常用来指什么？",
       "options": [
         "帝王",
-        "医生",
+        "农人",
         "老师",
-        "农人"
+        "医生"
       ],
       "marks": 1,
       "py": "xiàn zài huáng zì cháng yòng lái zhǐ shén me",
       "optionsPy": [
         "dì wáng",
-        "yī shēng",
+        "nóng rén",
         "lǎo shī",
-        "nóng rén"
+        "yī shēng"
       ],
       "ms": "Kini, huruf “皇” biasanya merujuk kepada apa?",
       "en": "What does the character “皇” usually refer to now?",
       "optionsMs": [
         "maharaja",
-        "doktor",
+        "petani",
         "guru",
-        "petani"
+        "doktor"
       ],
       "optionsEn": [
         "an emperor",
-        "a doctor",
+        "a farmer",
         "a teacher",
-        "a farmer"
+        "a doctor"
       ]
     },
     {
       "q": "“另一厢的我，则像刘姥姥逛大观园般，对店里的一切充满好奇。”这个句子用了什么修辞手法？",
       "options": [
-        "拟人",
+        "反问",
         "比喻",
-        "夸张",
-        "反问"
+        "拟人",
+        "夸张"
       ],
       "marks": 1,
       "py": "lìng yì xiāng de wǒ zé xiàng liú lǎo lao guàng dà guān yuán bān duì diàn lǐ de yí qiè chōng mǎn hào qí zhè ge jù zi yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
-        "nǐ rén",
+        "fǎn wèn",
         "bǐ yù",
-        "kuā zhāng",
-        "fǎn wèn"
+        "nǐ rén",
+        "kuā zhāng"
       ],
       "ms": "“Di sebelah sana, saya pula seperti Nenek Liu melawat Taman Grand View, ingin tahu tentang segala-galanya di kedai.” Gaya bahasa apakah digunakan?",
       "en": "“Over on the other side, I was like Granny Liu in the Grand View Garden, curious about everything in the shop.” Which rhetorical device is used?",
       "optionsMs": [
-        "Personifikasi",
+        "Soalan retorik",
         "Perumpamaan (simile)",
-        "Hiperbola",
-        "Soalan retorik"
+        "Personifikasi",
+        "Hiperbola"
       ],
       "optionsEn": [
-        "Personification",
+        "Rhetorical question",
         "Simile",
-        "Hyperbole",
-        "Rhetorical question"
+        "Personification",
+        "Hyperbole"
       ]
     },
     {
@@ -224,61 +224,61 @@
     {
       "q": "写暖心的事，在文章的最后应该表达什么？",
       "options": [
+        "买东西的价钱",
         "朋友的缺点",
         "明天的功课",
-        "买东西的价钱",
         "自己的感受"
       ],
       "marks": 1,
       "py": "xiě nuǎn xīn de shì zài wén zhāng de zuì hòu yīng gāi biǎo dá shén me",
       "optionsPy": [
+        "mǎi dōng xi de jià qián",
         "péng you de quē diǎn",
         "míng tiān de gōng kè",
-        "mǎi dōng xi de jià qián",
         "zì jǐ de gǎn shòu"
       ],
       "ms": "Apakah yang patut dinyatakan di akhir karangan tentang perkara yang menghangatkan hati?",
       "en": "What should you express at the end of a piece about a heart-warming event?",
       "optionsMs": [
+        "harga barang",
         "kelemahan kawan",
         "kerja rumah esok",
-        "harga barang",
         "perasaan sendiri"
       ],
       "optionsEn": [
+        "the price of things",
         "a friend’s faults",
         "tomorrow’s homework",
-        "the price of things",
         "my own feelings"
       ]
     },
     {
       "q": "“妈妈做的红烧鱼____鲜美。”空格里应填入哪个词语？",
       "options": [
-        "颜料",
         "声音",
+        "颜料",
         "故事",
         "味道"
       ],
       "marks": 1,
       "py": "mā ma zuò de hóng shāo yú xiān měi kòng gé lǐ yīng tián rù nǎ ge cí yǔ",
       "optionsPy": [
-        "yán liào",
         "shēng yīn",
+        "yán liào",
         "gù shi",
         "wèi dào"
       ],
       "ms": "“Ikan masak kicap ibu ____ lazat.” Perkataan manakah sesuai?",
       "en": "“Mum’s braised fish has a delicious ____.” Which word fits?",
       "optionsMs": [
-        "warna lukisan",
         "bunyinya",
+        "warna lukisan",
         "ceritanya",
         "rasanya"
       ],
       "optionsEn": [
-        "paint",
         "sound",
+        "paint",
         "story",
         "taste"
       ]
@@ -286,124 +286,124 @@
     {
       "q": "写“暖心的时刻”时，开头可以先写什么？",
       "options": [
-        "我最讨厌的一个人",
+        "朋友家的电话号码",
         "我对“暖心”的看法",
         "文章一共有几个字",
-        "朋友家的电话号码"
+        "我最讨厌的一个人"
       ],
       "marks": 1,
       "py": "xiě nuǎn xīn de shí kè shí kāi tóu kě yǐ xiān xiě shén me",
       "optionsPy": [
-        "wǒ zuì tǎo yàn de yí gè rén",
+        "péng you jiā de diàn huà hào mǎ",
         "wǒ duì nuǎn xīn de kàn fǎ",
         "wén zhāng yí gòng yǒu jǐ gè zì",
-        "péng you jiā de diàn huà hào mǎ"
+        "wǒ zuì tǎo yàn de yí gè rén"
       ],
       "ms": "Semasa menulis “Saat yang menghangatkan hati”, apakah yang boleh ditulis di permulaan?",
       "en": "What could you write first in “A Heart-warming Moment”?",
       "optionsMs": [
-        "orang yang paling saya benci",
+        "nombor telefon kawan",
         "pandangan saya tentang “暖心”",
         "bilangan huruf karangan",
-        "nombor telefon kawan"
+        "orang yang paling saya benci"
       ],
       "optionsEn": [
-        "the person I dislike most",
+        "a friend’s phone number",
         "what “heart-warming” means to me",
         "how many words there are",
-        "a friend’s phone number"
+        "the person I dislike most"
       ]
     },
     {
       "q": "根据《暖心小铺》的“认识汉字的演变”，“皇”的本义是什么？",
       "options": [
         "很大的房子",
-        "帝王的宫殿",
         "金色的皇冠",
+        "帝王的宫殿",
         "灯火辉煌"
       ],
       "marks": 1,
       "py": "gēn jù nuǎn xīn xiǎo pù de rèn shí hàn zì de yǎn biàn huáng de běn yì shì shén me",
       "optionsPy": [
         "hěn dà de fáng zi",
-        "dì wáng de gōng diàn",
         "jīn sè de huáng guān",
+        "dì wáng de gōng diàn",
         "dēng huǒ huī huáng"
       ],
       "ms": "Menurut bahagian evolusi aksara Cina dalam 《暖心小铺》, apakah maksud asal aksara “皇”?",
       "en": "According to the section on the evolution of Chinese characters, what is the original meaning of “皇”?",
       "optionsMs": [
         "Rumah yang sangat besar",
-        "Istana maharaja",
         "Mahkota emas",
+        "Istana maharaja",
         "Cahaya lampu yang terang benderang"
       ],
       "optionsEn": [
         "A very big house",
-        "An emperor's palace",
         "A golden crown",
+        "An emperor's palace",
         "Brilliant lamplight"
       ]
     },
     {
       "q": "哪一句话运用了比喻？",
       "options": [
-        "她每天早上都对我微笑。",
+        "她是我最好的朋友。",
         "她微笑着把雨伞递给我。",
         "她的微笑像冬天里的阳光。",
-        "她是我最好的朋友。"
+        "她每天早上都对我微笑。"
       ],
       "marks": 1,
       "py": "nǎ yí jù huà yùn yòng le bǐ yù",
       "optionsPy": [
-        "tā měi tiān zǎo shàng dōu duì wǒ wēi xiào",
+        "tā shì wǒ zuì hǎo de péng you",
         "tā wēi xiào zhe bǎ yǔ sǎn dì gěi wǒ",
         "tā de wēi xiào xiàng dōng tiān lǐ de yáng guāng",
-        "tā shì wǒ zuì hǎo de péng you"
+        "tā měi tiān zǎo shàng dōu duì wǒ wēi xiào"
       ],
       "ms": "Ayat manakah menggunakan perumpamaan?",
       "en": "Which sentence uses a simile?",
       "optionsMs": [
-        "Setiap pagi dia senyum kepada saya.",
+        "Dia kawan baik saya.",
         "Dia menghulurkan payung sambil tersenyum.",
         "Senyumannya seperti cahaya matahari pada musim sejuk.",
-        "Dia kawan baik saya."
+        "Setiap pagi dia senyum kepada saya."
       ],
       "optionsEn": [
-        "She smiles at me every morning.",
+        "She is my best friend.",
         "Smiling, she handed me an umbrella.",
         "Her smile is like sunshine in winter.",
-        "She is my best friend."
+        "She smiles at me every morning."
       ]
     },
     {
       "q": "“某”由“木”和“甘”的意思合成，它属于哪一种汉字？",
       "options": [
-        "象形字",
-        "外来字",
         "形声字",
+        "外来字",
+        "象形字",
         "会意字"
       ],
       "marks": 1,
       "py": "mǒu yóu mù hé gān de yì si hé chéng tā shǔ yú nǎ yì zhǒng hàn zì",
       "optionsPy": [
-        "xiàng xíng zì",
-        "wài lái zì",
         "xíng shēng zì",
+        "wài lái zì",
+        "xiàng xíng zì",
         "huì yì zì"
       ],
       "ms": "Huruf “某” dibentuk daripada maksud “木” dan “甘”. Apakah jenis huruf ini?",
       "en": "“某” combines the meanings of “木” and “甘”. What kind of character is it?",
       "optionsMs": [
-        "huruf gambar",
-        "huruf asing",
         "huruf makna dan bunyi",
+        "huruf asing",
+        "huruf gambar",
         "huruf gabungan makna"
       ],
       "optionsEn": [
-        "picture character",
-        "foreign character",
         "meaning-and-sound character",
+        "foreign character",
+        "picture character",
         "combined-meaning character"
       ]
     },
@@ -442,31 +442,31 @@
       "q": "小丽生病时，同学轮流替她抄笔记。她最想对同学说什么？",
       "options": [
         "你们的帮助让我很感动。",
-        "我以后都不用上课了。",
+        "你们的字写得真难看。",
         "笔记应该由老师来抄。",
-        "你们的字写得真难看。"
+        "我以后都不用上课了。"
       ],
       "marks": 1,
       "py": "xiǎo lì shēng bìng shí tóng xué lún liú tì tā chāo bǐ jì tā zuì xiǎng duì tóng xué shuō shén me",
       "optionsPy": [
         "nǐ men de bāng zhù ràng wǒ hěn gǎn dòng",
-        "wǒ yǐ hòu dōu bú yòng shàng kè le",
+        "nǐ men de zì xiě de zhēn nán kàn",
         "bǐ jì yīng gāi yóu lǎo shī lái chāo",
-        "nǐ men de zì xiě de zhēn nán kàn"
+        "wǒ yǐ hòu dōu bú yòng shàng kè le"
       ],
       "ms": "Semasa Xiao Li sakit, rakan bergilir-gilir menyalin nota untuknya. Apakah yang dia paling mahu katakan?",
       "en": "When Xiaoli was ill, classmates took turns to copy notes for her. What would she most want to say?",
       "optionsMs": [
         "Bantuan kamu sangat menyentuh hati saya.",
-        "Selepas ini saya tidak perlu ke kelas.",
+        "Tulisan kamu sangat hodoh.",
         "Nota patut disalin oleh guru.",
-        "Tulisan kamu sangat hodoh."
+        "Selepas ini saya tidak perlu ke kelas."
       ],
       "optionsEn": [
         "Your help really touched me.",
-        "I needn’t go to class any more.",
+        "Your handwriting is ugly.",
         "The teacher should copy the notes.",
-        "Your handwriting is ugly."
+        "I needn’t go to class any more."
       ]
     }
   ]

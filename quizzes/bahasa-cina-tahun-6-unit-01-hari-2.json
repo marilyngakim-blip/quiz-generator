@@ -8,17 +8,17 @@
       "q": "哪个词语的意思是“teragak-agak dan tidak berani maju”？",
       "options": [
         "不欢而散",
-        "蠢蠢欲动",
+        "铆足全力",
         "踌躇不前",
-        "铆足全力"
+        "蠢蠢欲动"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "bù huān ér sàn",
-        "chǔn chǔn yù dòng",
+        "mǎo zú quán lì",
         "chóu chú bù qián",
-        "mǎo zú quán lì"
+        "chǔn chǔn yù dòng"
       ],
       "ms": "Perkataan manakah bermaksud “teragak-agak dan tidak berani maju”?",
       "en": "Which word means “hesitate to move forward”?",
@@ -38,10 +38,10 @@
     {
       "q": "“湍急”在马来文里是什么意思？",
       "options": [
-        "lama dan panjang",
+        "menakutkan",
         "arus deras",
-        "bersembunyi",
-        "menakutkan"
+        "lama dan panjang",
+        "bersembunyi"
       ],
       "marks": 1,
       "py": "tuān jí zài mǎ lái wén lǐ shì shén me yì si",
@@ -69,30 +69,30 @@
     {
       "q": "在《动物大迁徙有感》中，“湍急”是什么意思？",
       "options": [
-        "水很清",
         "水很深",
+        "水很清",
         "水很冷",
         "水势急"
       ],
       "marks": 1,
       "py": "zài dòng wù dà qiān xǐ yǒu gǎn zhōng tuān jí shì shén me yì si",
       "optionsPy": [
-        "shuǐ hěn qīng",
         "shuǐ hěn shēn",
+        "shuǐ hěn qīng",
         "shuǐ hěn lěng",
         "shuǐ shì jí"
       ],
       "ms": "Dalam 《动物大迁徙有感》, apakah maksud \"湍急\"?",
       "en": "In 'Reflections on the Great Animal Migration', what does '湍急' mean?",
       "optionsMs": [
-        "Air sangat jernih",
         "Air sangat dalam",
+        "Air sangat jernih",
         "Air sangat sejuk",
         "Arus air deras"
       ],
       "optionsEn": [
-        "The water is very clear",
         "The water is very deep",
+        "The water is very clear",
         "The water is very cold",
         "The water flows rapidly"
       ]
@@ -100,17 +100,17 @@
     {
       "q": "哪个词语的意思是“sangat dekat, hanya sejengkal”？",
       "options": [
+        "各执己见",
         "不欢而散",
         "踌躇不前",
-        "各执己见",
         "咫尺之隔"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
+        "gè zhí jǐ jiàn",
         "bù huān ér sàn",
         "chóu chú bù qián",
-        "gè zhí jǐ jiàn",
         "zhǐ chǐ zhī gé"
       ],
       "ms": "Perkataan manakah bermaksud “sangat dekat, hanya sejengkal”?",
@@ -132,9 +132,9 @@
       "q": "“迁徙”在马来文里是什么意思？",
       "options": [
         "berhijrah",
-        "langkah",
+        "meronta",
         "berkumpulan",
-        "meronta"
+        "langkah"
       ],
       "marks": 1,
       "py": "qiān xǐ zài mǎ lái wén lǐ shì shén me yì si",
@@ -195,132 +195,39 @@
       "options": [
         "各人互相交换意见",
         "各人坚持自己的看法",
-        "各人拿着自己的东西",
-        "各人认真完成工作"
+        "各人认真完成工作",
+        "各人拿着自己的东西"
       ],
       "marks": 1,
       "py": "zài dòng wù dà qiān xǐ yǒu gǎn zhōng chéng yǔ gè zhí jǐ jiàn shì shén me yì si",
       "optionsPy": [
         "gè rén hù xiāng jiāo huàn yì jiàn",
         "gè rén jiān chí zì jǐ de kàn fǎ",
-        "gè rén ná zhe zì jǐ de dōng xī",
-        "gè rén rèn zhēn wán chéng gōng zuò"
+        "gè rén rèn zhēn wán chéng gōng zuò",
+        "gè rén ná zhe zì jǐ de dōng xī"
       ],
       "ms": "Dalam 《动物大迁徙有感》, apakah maksud peribahasa \"各执己见\"?",
       "en": "In 'Reflections on the Great Animal Migration', what does the idiom '各执己见' mean?",
       "optionsMs": [
         "Setiap orang saling bertukar pendapat",
         "Setiap orang berpegang pada pendapat sendiri",
-        "Setiap orang memegang barang sendiri",
-        "Setiap orang menyiapkan kerja dengan tekun"
+        "Setiap orang menyiapkan kerja dengan tekun",
+        "Setiap orang memegang barang sendiri"
       ],
       "optionsEn": [
         "Everyone exchanges opinions",
         "Everyone sticks to their own opinion",
-        "Everyone holds their own things",
-        "Everyone finishes their work carefully"
-      ]
-    },
-    {
-      "q": "“它们为了逃出杀机重重的河岸，必定铆足全力不断寻找出口。”句中“铆足全力”是什么意思？",
-      "options": [
-        "等待别人帮助",
-        "用尽全部力气",
-        "保存一点体力",
-        "放弃所有努力"
-      ],
-      "marks": 1,
-      "py": "tā men wèi le táo chū shā jī chóng chóng de hé àn bì dìng mǎo zú quán lì bú duàn xún zhǎo chū kǒu jù zhōng mǎo zú quán lì shì shén me yì si",
-      "optionsPy": [
-        "děng dài bié rén bāng zhù",
-        "yòng jìn quán bù lì qì",
-        "bǎo cún yì diǎn tǐ lì",
-        "fàng qì suǒ yǒu nǔ lì"
-      ],
-      "ms": "\"它们为了逃出杀机重重的河岸，必定铆足全力不断寻找出口。\" Apakah maksud \"铆足全力\"?",
-      "en": "'To escape the deadly riverbank, they must 铆足全力 to keep looking for a way out.' What does '铆足全力' mean?",
-      "optionsMs": [
-        "Menunggu bantuan orang lain",
-        "Menggunakan sepenuh tenaga",
-        "Menyimpan sedikit tenaga",
-        "Berhenti berusaha sama sekali"
-      ],
-      "optionsEn": [
-        "Waiting for others to help",
-        "Using all one's strength",
-        "Saving a little energy",
-        "Giving up all effort"
-      ]
-    },
-    {
-      "q": "“它们除了要跨越湍急的河流，还要与河里的鳄鱼较劲儿。”句中的关联词是哪一组？",
-      "options": [
-        "除了……还要",
-        "只要……就",
-        "虽然……但是",
-        "因为……所以"
-      ],
-      "marks": 1,
-      "py": "tā men chú le yào kuà yuè tuān jí de hé liú hái yào yǔ hé lǐ de è yú jiào jìn ér jù zhōng de guān lián cí shì nǎ yì zǔ",
-      "optionsPy": [
-        "chú le hái yào",
-        "zhǐ yào jiù",
-        "suī rán dàn shì",
-        "yīn wèi suǒ yǐ"
-      ],
-      "ms": "\"它们除了要跨越湍急的河流，还要与河里的鳄鱼较劲儿。\" Manakah kata hubung berpasangan dalam ayat ini?",
-      "en": "'Besides crossing the rapid river, they must also struggle with the crocodiles.' Which pair of conjunctions is used in this sentence?",
-      "optionsMs": [
-        "除了……还要 (selain…juga)",
-        "只要……就 (asalkan…maka)",
-        "虽然……但是 (walaupun…tetapi)",
-        "因为……所以 (kerana…maka)"
-      ],
-      "optionsEn": [
-        "除了……还要 (besides… also)",
-        "只要……就 (as long as… then)",
-        "虽然……但是 (although… but)",
-        "因为……所以 (because… so)"
-      ]
-    },
-    {
-      "q": "“当我们陷入困境，就像落单的角马……”这句话运用了什么修辞手法？",
-      "options": [
-        "拟人",
-        "反问",
-        "比喻",
-        "夸张"
-      ],
-      "marks": 1,
-      "py": "dāng wǒ men xiàn rù kùn jìng jiù xiàng luò dān de jiǎo mǎ zhè jù huà yùn yòng le shén me xiū cí shǒu fǎ",
-      "optionsPy": [
-        "nǐ rén",
-        "fǎn wèn",
-        "bǐ yù",
-        "kuā zhāng"
-      ],
-      "ms": "\"当我们陷入困境，就像落单的角马……\" Ayat ini menggunakan gaya bahasa apa?",
-      "en": "'When we are in difficulty, we are just like a wildebeest left alone…' Which figure of speech is used?",
-      "optionsMs": [
-        "Personifikasi",
-        "Soalan retorik",
-        "Perumpamaan (simile)",
-        "Hiperbola"
-      ],
-      "optionsEn": [
-        "Personification",
-        "Rhetorical question",
-        "Simile",
-        "Hyperbole"
+        "Everyone finishes their work carefully",
+        "Everyone holds their own things"
       ]
     },
     {
       "q": "“住了一宿”的“宿”应该读作什么？",
       "options": [
-        "xiǔ",
         "sù",
-        "shǔ",
-        "xiù"
+        "xiǔ",
+        "xiù",
+        "shǔ"
       ],
       "marks": 1,
       "py": "zhù le yì ？ de ？ yīng gāi dú zuò shén me",
@@ -346,127 +253,220 @@
       ]
     },
     {
+      "q": "“它们除了要跨越湍急的河流，还要与河里的鳄鱼较劲儿。”句中的关联词是哪一组？",
+      "options": [
+        "除了……还要",
+        "因为……所以",
+        "只要……就",
+        "虽然……但是"
+      ],
+      "marks": 1,
+      "py": "tā men chú le yào kuà yuè tuān jí de hé liú hái yào yǔ hé lǐ de è yú jiào jìn ér jù zhōng de guān lián cí shì nǎ yì zǔ",
+      "optionsPy": [
+        "chú le hái yào",
+        "yīn wèi suǒ yǐ",
+        "zhǐ yào jiù",
+        "suī rán dàn shì"
+      ],
+      "ms": "\"它们除了要跨越湍急的河流，还要与河里的鳄鱼较劲儿。\" Manakah kata hubung berpasangan dalam ayat ini?",
+      "en": "'Besides crossing the rapid river, they must also struggle with the crocodiles.' Which pair of conjunctions is used in this sentence?",
+      "optionsMs": [
+        "除了……还要 (selain…juga)",
+        "因为……所以 (kerana…maka)",
+        "只要……就 (asalkan…maka)",
+        "虽然……但是 (walaupun…tetapi)"
+      ],
+      "optionsEn": [
+        "除了……还要 (besides… also)",
+        "因为……所以 (because… so)",
+        "只要……就 (as long as… then)",
+        "虽然……但是 (although… but)"
+      ]
+    },
+    {
+      "q": "“当我们陷入困境，就像落单的角马……”这句话运用了什么修辞手法？",
+      "options": [
+        "夸张",
+        "拟人",
+        "比喻",
+        "反问"
+      ],
+      "marks": 1,
+      "py": "dāng wǒ men xiàn rù kùn jìng jiù xiàng luò dān de jiǎo mǎ zhè jù huà yùn yòng le shén me xiū cí shǒu fǎ",
+      "optionsPy": [
+        "kuā zhāng",
+        "nǐ rén",
+        "bǐ yù",
+        "fǎn wèn"
+      ],
+      "ms": "\"当我们陷入困境，就像落单的角马……\" Ayat ini menggunakan gaya bahasa apa?",
+      "en": "'When we are in difficulty, we are just like a wildebeest left alone…' Which figure of speech is used?",
+      "optionsMs": [
+        "Hiperbola",
+        "Personifikasi",
+        "Perumpamaan (simile)",
+        "Soalan retorik"
+      ],
+      "optionsEn": [
+        "Hyperbole",
+        "Personification",
+        "Simile",
+        "Rhetorical question"
+      ]
+    },
+    {
       "q": "选择正确的关联词：____大家一起合作，____能完成这个计划。",
       "options": [
-        "不但……还",
-        "虽然……但是",
         "只要……就",
-        "不是……就是"
+        "不是……就是",
+        "虽然……但是",
+        "不但……还"
       ],
       "marks": 1,
       "py": "xuǎn zé zhèng què de guān lián cí dà jiā yì qǐ hé zuò néng wán chéng zhè ge jì huà",
       "optionsPy": [
-        "bú dàn hái",
-        "suī rán dàn shì",
         "zhǐ yào jiù",
-        "bú shì jiù shì"
+        "bú shì jiù shì",
+        "suī rán dàn shì",
+        "bú dàn hái"
       ],
       "ms": "Pilih kata hubung yang betul: ____ semua orang bekerjasama, rancangan ini ____ dapat disiapkan.",
       "en": "Choose the correct conjunction: ____ everyone works together, the plan ____ be completed.",
       "optionsMs": [
-        "bukan sahaja … malah",
-        "walaupun … tetapi",
         "asalkan … pasti",
-        "jika bukan … tentu"
+        "jika bukan … tentu",
+        "walaupun … tetapi",
+        "bukan sahaja … malah"
       ],
       "optionsEn": [
-        "not only … but also",
-        "although … but",
         "as long as … will",
-        "either … or"
+        "either … or",
+        "although … but",
+        "not only … but also"
       ]
     },
     {
       "q": "“动物为了寻找食物和水源，会迁徙到大草原的另一端。”句中“为了”表示什么关系？",
       "options": [
-        "并列",
-        "目的",
+        "转折",
         "假设",
-        "转折"
+        "目的",
+        "并列"
       ],
       "marks": 1,
       "py": "dòng wù wèi le xún zhǎo shí wù hé shuǐ yuán huì qiān xǐ dào dà cǎo yuán de lìng yì duān jù zhōng wèi le biǎo shì shén me guān xì",
       "optionsPy": [
-        "bìng liè",
-        "mù dì",
+        "zhuǎn zhé",
         "jiǎ shè",
-        "zhuǎn zhé"
+        "mù dì",
+        "bìng liè"
       ],
       "ms": "\"动物为了寻找食物和水源，会迁徙到大草原的另一端。\" Perkataan \"为了\" menunjukkan hubungan apa?",
       "en": "'In order to find food and water, the animals migrate to the other end of the grassland.' What relationship does '为了' show?",
       "optionsMs": [
-        "Setara",
-        "Tujuan",
+        "Pertentangan",
         "Andaian",
-        "Pertentangan"
+        "Tujuan",
+        "Setara"
       ],
       "optionsEn": [
-        "Parallel",
-        "Purpose",
+        "Contrast",
         "Supposition",
-        "Contrast"
+        "Purpose",
+        "Parallel"
       ]
     },
     {
-      "q": "“挣钱”的“挣”应该读作什么？",
+      "q": "“它们为了逃出杀机重重的河岸，必定铆足全力不断寻找出口。”句中“铆足全力”是什么意思？",
       "options": [
-        "zēng",
-        "zhēng",
-        "jìng",
-        "zhèng"
+        "保存一点体力",
+        "用尽全部力气",
+        "放弃所有努力",
+        "等待别人帮助"
       ],
       "marks": 1,
-      "py": "？ qián de ？ yīng gāi dú zuò shén me",
+      "py": "tā men wèi le táo chū shā jī chóng chóng de hé àn bì dìng mǎo zú quán lì bú duàn xún zhǎo chū kǒu jù zhōng mǎo zú quán lì shì shén me yì si",
       "optionsPy": [
-        "",
-        "",
-        "",
-        ""
+        "bǎo cún yì diǎn tǐ lì",
+        "yòng jìn quán bù lì qì",
+        "fàng qì suǒ yǒu nǔ lì",
+        "děng dài bié rén bāng zhù"
       ],
-      "ms": "Bagaimanakah sebutan “挣” dalam “挣钱”?",
-      "en": "How is “挣” read in “挣钱”?",
+      "ms": "\"它们为了逃出杀机重重的河岸，必定铆足全力不断寻找出口。\" Apakah maksud \"铆足全力\"?",
+      "en": "'To escape the deadly riverbank, they must 铆足全力 to keep looking for a way out.' What does '铆足全力' mean?",
       "optionsMs": [
-        "",
-        "",
-        "",
-        ""
+        "Menyimpan sedikit tenaga",
+        "Menggunakan sepenuh tenaga",
+        "Berhenti berusaha sama sekali",
+        "Menunggu bantuan orang lain"
       ],
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "Saving a little energy",
+        "Using all one's strength",
+        "Giving up all effort",
+        "Waiting for others to help"
       ]
     },
     {
-      "q": "“住宿”的“宿”应该读作什么？",
+      "q": "天色暗了，登山队员在岔路口走走停停，不敢前进。哪个词语最适合形容他们？",
       "options": [
-        "xiǔ",
-        "xiù",
-        "sù",
-        "shù"
+        "咫尺之隔",
+        "铆足全力",
+        "各执己见",
+        "踌躇不前"
       ],
       "marks": 1,
-      "py": "zhù ？ de ？ yīng gāi dú zuò shén me",
+      "py": "tiān sè àn le dēng shān duì yuán zài chà lù kǒu zǒu zǒu tíng tíng bù gǎn qián jìn nǎ ge cí yǔ zuì shì hé xíng róng tā men",
       "optionsPy": [
-        "",
-        "",
-        "",
-        ""
+        "zhǐ chǐ zhī gé",
+        "mǎo zú quán lì",
+        "gè zhí jǐ jiàn",
+        "chóu chú bù qián"
       ],
-      "ms": "Bagaimanakah sebutan “宿” dalam “住宿”?",
-      "en": "How is “宿” read in “住宿”?",
+      "ms": "Hari semakin gelap. Ahli pendaki teragak-agak di persimpangan dan tidak berani maju. Perkataan manakah paling sesuai?",
+      "en": "It is getting dark. The climbers keep stopping at the fork and dare not go on. Which phrase describes them best?",
       "optionsMs": [
-        "",
-        "",
-        "",
-        ""
+        "sangat dekat",
+        "mengerahkan seluruh tenaga",
+        "masing-masing berkeras dengan pendapat sendiri",
+        "teragak-agak untuk maju"
       ],
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "very close together",
+        "using all their strength",
+        "each insisting on his own view",
+        "hesitating to move forward"
+      ]
+    },
+    {
+      "q": "讨论时，小美要画海报，小强要拍短片，谁也不肯听对方的意见。哪个词语最适合形容他们？",
+      "options": [
+        "踌躇不前",
+        "提高警惕",
+        "各执己见",
+        "铆足全力"
+      ],
+      "marks": 1,
+      "py": "tǎo lùn shí xiǎo měi yào huà hǎi bào xiǎo qiáng yào pāi duǎn piàn shuí yě bù kěn tīng duì fāng de yì jiàn nǎ ge cí yǔ zuì shì hé xíng róng tā men",
+      "optionsPy": [
+        "chóu chú bù qián",
+        "tí gāo jǐng tì",
+        "gè zhí jǐ jiàn",
+        "mǎo zú quán lì"
+      ],
+      "ms": "Semasa berbincang, Xiao Mei mahu melukis poster dan Xiao Qiang mahu merakam video. Kedua-duanya tidak mahu menerima pendapat yang lain. Perkataan manakah paling sesuai?",
+      "en": "In a discussion, Xiao Mei wants a poster and Xiao Qiang wants a video. Neither will listen to the other. Which phrase describes them best?",
+      "optionsMs": [
+        "teragak-agak untuk maju",
+        "lebih berwaspada",
+        "masing-masing berkeras dengan pendapat sendiri",
+        "mengerahkan seluruh tenaga"
+      ],
+      "optionsEn": [
+        "hesitating to move forward",
+        "being more alert",
+        "each insisting on his own view",
+        "using all their strength"
       ]
     }
   ]

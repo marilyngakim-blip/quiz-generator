@@ -7,17 +7,17 @@
     {
       "q": "哪个词语的意思是“akal dan rancangan yang sangat hebat”？",
       "options": [
-        "寡不敌众",
-        "信誓旦旦",
         "只字不提",
+        "信誓旦旦",
+        "寡不敌众",
         "神机妙算"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "guǎ bù dí zhòng",
-        "xìn shì dàn dàn",
         "zhī zì bù tí",
+        "xìn shì dàn dàn",
+        "guǎ bù dí zhòng",
         "shén jī miào suàn"
       ],
       "ms": "Perkataan manakah bermaksud “akal dan rancangan yang sangat hebat”?",
@@ -69,18 +69,18 @@
     {
       "q": "哪个词语的意思是“sangat mudah, tanpa susah payah”？",
       "options": [
+        "泡汤",
         "寡不敌众",
-        "神机妙算",
         "不费吹灰之力",
-        "泡汤"
+        "神机妙算"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
+        "pào tāng",
         "guǎ bù dí zhòng",
-        "shén jī miào suàn",
         "bú fèi chuī huī zhī lì",
-        "pào tāng"
+        "shén jī miào suàn"
       ],
       "ms": "Perkataan manakah bermaksud “sangat mudah, tanpa susah payah”?",
       "en": "Which word means “without any effort”?",
@@ -100,39 +100,39 @@
     {
       "q": "“一万多名弓箭手奉命朝江中放箭，刹那间箭如雨下。”句中“刹那间”是什么意思？",
       "options": [
-        "很长的时间",
+        "下雨的时候",
         "极短的时间",
-        "天亮的时候",
-        "下雨的时候"
+        "很长的时间",
+        "天亮的时候"
       ],
       "marks": 1,
       "py": "yī wàn duō míng gōng jiàn shǒu fèng mìng cháo jiāng zhōng fàng jiàn chà nà jiān jiàn rú yǔ xià jù zhōng chà nà jiān shì shén me yì si",
       "optionsPy": [
-        "hěn cháng de shí jiān",
+        "xià yǔ de shí hou",
         "jí duǎn de shí jiān",
-        "tiān liàng de shí hou",
-        "xià yǔ de shí hou"
+        "hěn cháng de shí jiān",
+        "tiān liàng de shí hou"
       ],
       "ms": "\"一万多名弓箭手奉命朝江中放箭，刹那间箭如雨下。\" Apakah maksud \"刹那间\"?",
       "en": "'More than ten thousand archers shot into the river, and 刹那间 arrows fell like rain.' What does '刹那间' mean?",
       "optionsMs": [
-        "Dalam masa yang lama",
+        "Ketika hujan turun",
         "Dalam sekelip mata",
-        "Ketika hari siang",
-        "Ketika hujan turun"
+        "Dalam masa yang lama",
+        "Ketika hari siang"
       ],
       "optionsEn": [
-        "For a long time",
+        "When it rains",
         "In an instant",
-        "At daybreak",
-        "When it rains"
+        "For a long time",
+        "At daybreak"
       ]
     },
     {
       "q": "“只____不提”，空格应该填哪个字？",
       "options": [
-        "自",
         "子",
+        "自",
         "字",
         "紫"
       ],
@@ -162,9 +162,9 @@
     {
       "q": "“妒忌”的正确拼音是哪一个？",
       "options": [
-        "hù jì",
-        "dù jì",
         "dǔ jì",
+        "dù jì",
+        "hù jì",
         "dù jǐ"
       ],
       "marks": 1,
@@ -193,9 +193,9 @@
     {
       "q": "“筹备”在马来文里是什么意思？",
       "options": [
-        "melulu, tanpa berfikir",
         "kekurangan",
         "mengagumi",
+        "melulu, tanpa berfikir",
         "membuat persiapan"
       ],
       "marks": 1,
@@ -226,39 +226,39 @@
       "options": [
         "人少敌不过人多",
         "一个人打败众人",
-        "大家一起对付敌人",
-        "人多打不过人少"
+        "人多打不过人少",
+        "大家一起对付敌人"
       ],
       "marks": 1,
       "py": "lǔ sù wèn rú guǒ cáo bīng chū lái wǒ men guǎ bù dí zhòng nà gāi zěn me bàn jù zhōng guǎ bù dí zhòng shì shén me yì si",
       "optionsPy": [
         "rén shǎo dí bú guò rén duō",
         "yí gè rén dǎ bài zhòng rén",
-        "dà jiā yì qǐ duì fù dí rén",
-        "rén duō dǎ bú guò rén shǎo"
+        "rén duō dǎ bú guò rén shǎo",
+        "dà jiā yì qǐ duì fù dí rén"
       ],
       "ms": "Lu Su bertanya, \"Jika askar Cao keluar, kita 寡不敌众, apa harus kita buat?\" Apakah maksud \"寡不敌众\"?",
       "en": "Lu Su asked, 'If Cao's soldiers come out, we are 寡不敌众, what shall we do?' What does '寡不敌众' mean?",
       "optionsMs": [
         "Yang sedikit tidak dapat melawan yang ramai",
         "Seorang mengalahkan ramai orang",
-        "Semua bersatu melawan musuh",
-        "Yang ramai kalah kepada yang sedikit"
+        "Yang ramai kalah kepada yang sedikit",
+        "Semua bersatu melawan musuh"
       ],
       "optionsEn": [
         "The few cannot defeat the many",
         "One person defeats a crowd",
-        "Everyone fights the enemy together",
-        "The many lose to the few"
+        "The many lose to the few",
+        "Everyone fights the enemy together"
       ]
     },
     {
       "q": "“佩服”的正确拼音是哪一个？",
       "options": [
         "pèi fú",
-        "pèi hú",
         "bèi fú",
-        "péi fù"
+        "péi fù",
+        "pèi hú"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -286,10 +286,10 @@
     {
       "q": "“划船”的“划”应该读作什么？",
       "options": [
-        "huō",
+        "guà",
         "huá",
         "huà",
-        "guà"
+        "huō"
       ],
       "marks": 1,
       "py": "？ chuán de ？ yīng gāi dú zuò shén me",
@@ -317,10 +317,10 @@
     {
       "q": "朗读“希望先生不要推却啊”时，“啊”应该变读成什么？",
       "options": [
+        "na",
         "nga",
-        "wa",
         "ya",
-        "na"
+        "wa"
       ],
       "marks": 1,
       "py": "lǎng dú xī wàng xiān sheng bú yào tuī què a shí a yīng gāi biàn dú chéng shén me",
@@ -348,10 +348,10 @@
     {
       "q": "“刹那”的“刹”应该读作什么？",
       "options": [
-        "shā",
+        "chā",
         "chà",
         "sà",
-        "chā"
+        "shā"
       ],
       "marks": 1,
       "py": "？ nà de ？ yīng gāi dú zuò shén me",
@@ -379,32 +379,32 @@
     {
       "q": "“又命船上的士兵一边击鼓，一边大声呐喊。”句中“一边……一边……”表示什么？",
       "options": [
-        "前因与后果",
+        "假设的情况",
         "先后发生的动作",
         "两个动作同时进行",
-        "假设的情况"
+        "前因与后果"
       ],
       "marks": 1,
       "py": "yòu mìng chuán shàng de shì bīng yì biān jī gǔ yì biān dà shēng nà hǎn jù zhōng yì biān yì biān biǎo shì shén me",
       "optionsPy": [
-        "qián yīn yǔ hòu guǒ",
+        "jiǎ shè de qíng kuàng",
         "xiān hòu fā shēng de dòng zuò",
         "liǎng gè dòng zuò tóng shí jìn xíng",
-        "jiǎ shè de qíng kuàng"
+        "qián yīn yǔ hòu guǒ"
       ],
       "ms": "\"又命船上的士兵一边击鼓，一边大声呐喊。\" Apakah fungsi \"一边……一边……\" dalam ayat ini?",
       "en": "'He ordered the soldiers to beat drums 一边…一边… shout loudly.' What does '一边……一边……' show?",
       "optionsMs": [
-        "Sebab dan akibat",
+        "Keadaan andaian",
         "Perbuatan yang berlaku berturutan",
         "Dua perbuatan berlaku serentak",
-        "Keadaan andaian"
+        "Sebab dan akibat"
       ],
       "optionsEn": [
-        "Cause and effect",
+        "A supposition",
         "Actions happening one after another",
         "Two actions happening at the same time",
-        "A supposition"
+        "Cause and effect"
       ]
     },
     {
@@ -412,61 +412,61 @@
       "options": [
         "比喻",
         "排比",
-        "反问",
-        "拟人"
+        "拟人",
+        "反问"
       ],
       "marks": 1,
       "py": "yī wàn duō míng gōng jiàn shǒu fèng mìng cháo jiāng zhōng fàng jiàn chà nà jiān jiàn rú yǔ xià jiàn rú yǔ xià yùn yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
         "bǐ yù",
         "pái bǐ",
-        "fǎn wèn",
-        "nǐ rén"
+        "nǐ rén",
+        "fǎn wèn"
       ],
       "ms": "\"……刹那间箭如雨下。\" Frasa \"箭如雨下\" menggunakan gaya bahasa apa?",
       "en": "'…in an instant arrows fell like rain.' Which figure of speech does '箭如雨下' use?",
       "optionsMs": [
         "Perumpamaan (simile)",
         "Pengulangan selari",
-        "Soalan retorik",
-        "Personifikasi"
+        "Personifikasi",
+        "Soalan retorik"
       ],
       "optionsEn": [
         "Simile",
         "Parallelism",
-        "Rhetorical question",
-        "Personification"
+        "Personification",
+        "Rhetorical question"
       ]
     },
     {
       "q": "诸葛亮“信誓旦旦”地说三天就能把箭造好。“信誓旦旦”是什么意思？",
       "options": [
         "誓言诚恳可信",
-        "心里非常害怕",
         "随便开个玩笑",
-        "说话吞吞吐吐"
+        "说话吞吞吐吐",
+        "心里非常害怕"
       ],
       "marks": 1,
       "py": "zhū gě liàng xìn shì dàn dàn de shuō sān tiān jiù néng bǎ jiàn zào hǎo xìn shì dàn dàn shì shén me yì si",
       "optionsPy": [
         "shì yán chéng kěn kě xìn",
-        "xīn lǐ fēi cháng hài pà",
         "suí biàn kāi gè wán xiào",
-        "shuō huà tūn tūn tǔ tǔ"
+        "shuō huà tūn tūn tǔ tǔ",
+        "xīn lǐ fēi cháng hài pà"
       ],
       "ms": "Zhuge Liang berkata dengan \"信誓旦旦\" bahawa anak panah boleh siap dalam tiga hari. Apakah maksud \"信誓旦旦\"?",
       "en": "Zhuge Liang said '信誓旦旦' that the arrows would be ready in three days. What does '信誓旦旦' mean?",
       "optionsMs": [
         "Bersumpah dengan ikhlas dan meyakinkan",
-        "Berasa sangat takut",
         "Sekadar bergurau",
-        "Bercakap tergagap-gagap"
+        "Bercakap tergagap-gagap",
+        "Berasa sangat takut"
       ],
       "optionsEn": [
         "Swearing sincerely and convincingly",
-        "Feeling very afraid",
         "Just joking",
-        "Speaking hesitantly"
+        "Speaking hesitantly",
+        "Feeling very afraid"
       ]
     }
   ]

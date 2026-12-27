@@ -7,18 +7,18 @@
     {
       "q": "哪个词语的意思是“mengikut perkembangan zaman”？",
       "options": [
-        "足智多谋",
+        "日新月异",
         "与时并进",
-        "后悔莫及",
-        "日新月异"
+        "足智多谋",
+        "后悔莫及"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "zú zhì duō móu",
+        "rì xīn yuè yì",
         "yǔ shí bìng jìn",
-        "hòu huǐ mò jí",
-        "rì xīn yuè yì"
+        "zú zhì duō móu",
+        "hòu huǐ mò jí"
       ],
       "ms": "Perkataan manakah bermaksud “mengikut perkembangan zaman”?",
       "en": "Which word means “keep up with the times”?",
@@ -69,10 +69,10 @@
     {
       "q": "“xìn hán”是哪个词语？",
       "options": [
-        "稚气",
+        "告诫",
         "茁壮",
         "信函",
-        "告诫"
+        "稚气"
       ],
       "marks": 1,
       "py": "shì nǎ ge cí yǔ",
@@ -132,8 +132,8 @@
       "q": "“敷衍”的正确拼音是哪一个？",
       "options": [
         "pū yǎn",
-        "fù yǎn",
         "fú yán",
+        "fù yǎn",
         "fū yǎn"
       ],
       "marks": 1,
@@ -162,8 +162,8 @@
     {
       "q": "“歧途”的正确拼音是哪一个？",
       "options": [
-        "jí tú",
         "qí dù",
+        "jí tú",
         "qí tú",
         "qī tú"
       ],
@@ -195,90 +195,90 @@
       "options": [
         "做事马虎不认真",
         "做事又快又好",
-        "做事认真又细心",
-        "做事半途而废"
+        "做事半途而废",
+        "做事认真又细心"
       ],
       "marks": 1,
       "py": "zài mǔ qīn de dīng níng zhōng zuò gōng kè shí zǒng shì fū yǎn liǎo shì fū yǎn liǎo shì shì shén me yì si",
       "optionsPy": [
         "zuò shì mǎ hǔ bú rèn zhēn",
         "zuò shì yòu kuài yòu hǎo",
-        "zuò shì rèn zhēn yòu xì xīn",
-        "zuò shì bàn tú ér fèi"
+        "zuò shì bàn tú ér fèi",
+        "zuò shì rèn zhēn yòu xì xīn"
       ],
       "ms": "Dalam 《母亲的叮咛》, “membuat kerja rumah sentiasa 敷衍了事”. Apakah maksud “敷衍了事”?",
       "en": "In the text, “always 敷衍了事 when doing homework”. What does “敷衍了事” mean?",
       "optionsMs": [
         "Membuat kerja sambil lewa",
         "Membuat kerja dengan cepat dan baik",
-        "Membuat kerja dengan teliti",
-        "Berhenti separuh jalan"
+        "Berhenti separuh jalan",
+        "Membuat kerja dengan teliti"
       ],
       "optionsEn": [
         "Doing things carelessly",
         "Doing things quickly and well",
-        "Doing things carefully",
-        "Giving up halfway"
+        "Giving up halfway",
+        "Doing things carefully"
       ]
     },
     {
       "q": "在《母亲的叮咛》中，“你都不耻下问”，“不耻下问”是什么意思？",
       "options": [
         "只向老师提出问题",
-        "不喜欢问别人问题",
+        "常常嘲笑别人提问",
         "乐于向别人虚心请教",
-        "常常嘲笑别人提问"
+        "不喜欢问别人问题"
       ],
       "marks": 1,
       "py": "zài mǔ qīn de dīng níng zhōng nǐ dōu bù chǐ xià wèn bù chǐ xià wèn shì shén me yì si",
       "optionsPy": [
         "zhǐ xiàng lǎo shī tí chū wèn tí",
-        "bù xǐ huan wèn bié rén wèn tí",
+        "cháng cháng cháo xiào bié rén tí wèn",
         "lè yú xiàng bié rén xū xīn qǐng jiào",
-        "cháng cháng cháo xiào bié rén tí wèn"
+        "bù xǐ huan wèn bié rén wèn tí"
       ],
       "ms": "Dalam 《母亲的叮咛》, “kamu 不耻下问”. Apakah maksud “不耻下问”?",
       "en": "In the text, “you 不耻下问”. What does “不耻下问” mean?",
       "optionsMs": [
         "Hanya bertanya kepada guru",
-        "Tidak suka bertanya",
+        "Selalu mengejek orang yang bertanya",
         "Tidak malu bertanya kepada orang lain",
-        "Selalu mengejek orang yang bertanya"
+        "Tidak suka bertanya"
       ],
       "optionsEn": [
         "Only asks the teacher",
-        "Does not like asking questions",
+        "Often mocks people who ask",
         "Happy to ask others humbly",
-        "Often mocks people who ask"
+        "Does not like asking questions"
       ]
     },
     {
       "q": "“却爱探索新事物——无论在课堂上或是课余时间，你都不耻下问。”句中破折号的作用是什么？",
       "options": [
-        "表示说话中断",
         "表示声音的延长",
+        "表示说话中断",
         "对上文加以说明",
         "表示意思的转折"
       ],
       "marks": 1,
       "py": "què ài tàn suǒ xīn shì wù wú lùn zài kè táng shàng huò shì kè yú shí jiān nǐ dōu bù chǐ xià wèn jù zhōng pò zhé hào de zuò yòng shì shén me",
       "optionsPy": [
-        "biǎo shì shuō huà zhōng duàn",
         "biǎo shì shēng yīn de yán cháng",
+        "biǎo shì shuō huà zhōng duàn",
         "duì shàng wén jiā yǐ shuō míng",
         "biǎo shì yì si de zhuǎn zhé"
       ],
       "ms": "“...tetapi suka meneroka perkara baharu——sama ada di kelas atau di luar waktu kelas, kamu tidak malu bertanya.” Apakah fungsi tanda sengkang dalam ayat ini?",
       "en": "“...but loved exploring new things——whether in class or after class, you asked others humbly.” What is the dash used for here?",
       "optionsMs": [
-        "Menunjukkan percakapan terputus",
         "Menunjukkan bunyi dipanjangkan",
+        "Menunjukkan percakapan terputus",
         "Memberi penerangan lanjut",
         "Menunjukkan perubahan maksud"
       ],
       "optionsEn": [
-        "To show interrupted speech",
         "To show a drawn-out sound",
+        "To show interrupted speech",
         "To explain what came before",
         "To show a change of meaning"
       ]
@@ -288,60 +288,60 @@
       "options": [
         "自大",
         "自豪",
-        "自私",
-        "自满"
+        "自满",
+        "自私"
       ],
       "marks": 1,
       "py": "jiā háo kǎo huò hǎo chéng jì bà mā dōu wèi tā gǎn dào kòng gé lǐ yīng tián rù nǎ ge cí yǔ",
       "optionsPy": [
         "zì dà",
         "zì háo",
-        "zì sī",
-        "zì mǎn"
+        "zì mǎn",
+        "zì sī"
       ],
       "ms": "“Ka Hou mendapat keputusan baik, ibu bapanya berasa ___ akan dia.” Perkataan manakah yang patut diisi?",
       "en": "“Ka Hou got good results and his parents felt ___ of him.” Which word fills the blank?",
       "optionsMs": [
         "Sombong",
         "Bangga",
-        "Mementingkan diri",
-        "Cepat berpuas hati"
+        "Cepat berpuas hati",
+        "Mementingkan diri"
       ],
       "optionsEn": [
         "Arrogant",
         "Proud",
-        "Selfish",
-        "Complacent"
+        "Complacent",
+        "Selfish"
       ]
     },
     {
       "q": "“‘呜——’火车开走了。”句中的破折号表示什么？",
       "options": [
+        "意思转折",
         "列举例子",
         "引用别人的话",
-        "意思转折",
         "声音拉长"
       ],
       "marks": 1,
       "py": "wū huǒ chē kāi zǒu le jù zhōng de pò zhé hào biǎo shì shén me",
       "optionsPy": [
+        "yì si zhuǎn zhé",
         "liè jǔ lì zi",
         "yǐn yòng bié rén de huà",
-        "yì si zhuǎn zhé",
         "shēng yīn lā cháng"
       ],
       "ms": "Apakah fungsi tanda sempang panjang dalam “‘呜——’火车开走了。”?",
       "en": "What does the dash show in “‘呜——’火车开走了。”?",
       "optionsMs": [
+        "perubahan maksud",
         "senarai contoh",
         "memetik kata orang",
-        "perubahan maksud",
         "bunyi dipanjangkan"
       ],
       "optionsEn": [
+        "a change of idea",
         "a list of examples",
         "quoting someone",
-        "a change of idea",
         "a drawn-out sound"
       ]
     },
@@ -411,31 +411,31 @@
       "q": "手机、电脑“日新月异”。为什么老师也要学习“与时并进”？",
       "options": [
         "要用新方法帮助学生学习",
-        "要每天买一部新的手机",
         "要把旧的课本都丢掉",
-        "要让学生整天玩游戏"
+        "要让学生整天玩游戏",
+        "要每天买一部新的手机"
       ],
       "marks": 1,
       "py": "shǒu jī diàn nǎo rì xīn yuè yì wèi shén me lǎo shī yě yào xué xí yǔ shí bìng jìn",
       "optionsPy": [
         "yào yòng xīn fāng fǎ bāng zhù xué sheng xué xí",
-        "yào měi tiān mǎi yí bù xīn de shǒu jī",
         "yào bǎ jiù de kè běn dōu diū diào",
-        "yào ràng xué sheng zhěng tiān wán yóu xì"
+        "yào ràng xué sheng zhěng tiān wán yóu xì",
+        "yào měi tiān mǎi yí bù xīn de shǒu jī"
       ],
       "ms": "Telefon dan komputer berubah setiap hari. Mengapakah guru juga perlu “与时并进”?",
       "en": "Phones and computers change fast. Why must teachers also keep up with the times?",
       "optionsMs": [
         "supaya dapat membantu murid belajar dengan cara baharu",
-        "supaya membeli telefon baharu setiap hari",
         "supaya membuang semua buku teks lama",
-        "supaya murid bermain sepanjang hari"
+        "supaya murid bermain sepanjang hari",
+        "supaya membeli telefon baharu setiap hari"
       ],
       "optionsEn": [
         "to help pupils learn in new ways",
-        "to buy a new phone every day",
         "to throw away all old textbooks",
-        "to let pupils play games all day"
+        "to let pupils play games all day",
+        "to buy a new phone every day"
       ]
     },
     {

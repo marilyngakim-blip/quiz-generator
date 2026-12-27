@@ -7,61 +7,61 @@
     {
       "q": "有的左脚鞋和右脚鞋用什么互相拴好？",
       "options": [
-        "头发",
+        "铁链",
         "绳子",
         "鞋带",
-        "铁链"
+        "头发"
       ],
       "marks": 1,
       "py": "yǒu de zuǒ jiǎo xié hé yòu jiǎo xié yòng shén me hù xiāng shuān hǎo",
       "optionsPy": [
-        "tóu fa",
+        "tiě liàn",
         "shéng zi",
         "xié dài",
-        "tiě liàn"
+        "tóu fa"
       ],
       "ms": "Ada kasut kiri dan kanan yang diikat bersama dengan apa?",
       "en": "What did some left and right shoes tie themselves together with?",
       "optionsMs": [
-        "rambut",
+        "rantai besi",
         "tali",
         "tali kasut",
-        "rantai besi"
+        "rambut"
       ],
       "optionsEn": [
-        "hair",
+        "an iron chain",
         "rope",
         "shoelaces",
-        "an iron chain"
+        "hair"
       ]
     },
     {
       "q": "爸爸淘气的左脚鞋后来怎样回到地面？",
       "options": [
-        "自己跳下来",
         "被小鸟叼下来",
+        "自己跳下来",
         "被风刮下来",
         "被爸爸敲下来"
       ],
       "marks": 1,
       "py": "bà ba táo qì de zuǒ jiǎo xié hòu lái zěn yàng huí dào dì miàn",
       "optionsPy": [
-        "zì jǐ tiào xià lái",
         "bèi xiǎo niǎo diāo xià lái",
+        "zì jǐ tiào xià lái",
         "bèi fēng guā xià lái",
         "bèi bà ba qiāo xià lái"
       ],
       "ms": "Bagaimanakah kasut kiri ayah yang nakal turun ke tanah?",
       "en": "How did Dad’s naughty left shoe get back to the ground?",
       "optionsMs": [
-        "melompat sendiri",
         "dibawa burung",
+        "melompat sendiri",
         "ditiup angin",
         "dipukul oleh ayah"
       ],
       "optionsEn": [
-        "It jumped down",
         "A bird carried it",
+        "It jumped down",
         "The wind blew it down",
         "Dad knocked it down"
       ]
@@ -70,48 +70,48 @@
       "q": "社区里所有的鞋聚拢在街上，仿佛组成了一支声势浩大的什么？",
       "options": [
         "巡逻队",
+        "足球队",
         "军乐队",
-        "消防队",
-        "足球队"
+        "消防队"
       ],
       "marks": 1,
       "py": "shè qū lǐ suǒ yǒu de xié jù lǒng zài jiē shàng fǎng fú zǔ chéng le yì zhī shēng shì hào dà de shén me",
       "optionsPy": [
         "xún luó duì",
+        "zú qiú duì",
         "jūn yuè duì",
-        "xiāo fáng duì",
-        "zú qiú duì"
+        "xiāo fáng duì"
       ],
       "ms": "Semua kasut berkumpul di jalan seolah-olah membentuk satu apa yang besar dan gah?",
       "en": "All the shoes gather in the street as if forming a huge what?",
       "optionsMs": [
         "Pasukan peronda",
+        "Pasukan bola sepak",
         "Pancaragam tentera",
-        "Pasukan bomba",
-        "Pasukan bola sepak"
+        "Pasukan bomba"
       ],
       "optionsEn": [
         "Patrol team",
+        "Football team",
         "Military band",
-        "Fire brigade",
-        "Football team"
+        "Fire brigade"
       ]
     },
     {
       "q": "哪个词语的意思是“penuh tenaga”？",
       "options": [
-        "惊恐万状",
-        "精力充沛",
         "有样学样",
-        "马不停蹄"
+        "精力充沛",
+        "马不停蹄",
+        "惊恐万状"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "jīng kǒng wàn zhuàng",
-        "jīng lì chōng pèi",
         "yǒu yàng xué yàng",
-        "mǎ bù tíng tí"
+        "jīng lì chōng pèi",
+        "mǎ bù tíng tí",
+        "jīng kǒng wàn zhuàng"
       ],
       "ms": "Perkataan manakah bermaksud “penuh tenaga”?",
       "en": "Which word means “full of energy”?",
@@ -163,92 +163,92 @@
       "q": "在《淘气的鞋》中，谁最先说“这回我要走自己的路”？",
       "options": [
         "爸爸左脚的鞋",
+        "爸爸右脚的鞋",
         "大婶的皮鞋",
-        "男孩儿的球鞋",
-        "爸爸右脚的鞋"
+        "男孩儿的球鞋"
       ],
       "marks": 1,
       "py": "zài táo qì de xié zhōng shuí zuì xiān shuō zhè huí wǒ yào zǒu zì jǐ de lù",
       "optionsPy": [
         "bà ba zuǒ jiǎo de xié",
+        "bà ba yòu jiǎo de xié",
         "dà shěn de pí xié",
-        "nán hái er de qiú xié",
-        "bà ba yòu jiǎo de xié"
+        "nán hái er de qiú xié"
       ],
       "ms": "Dalam 《淘气的鞋》, siapakah yang mula-mula berkata \"kali ini saya mahu ikut jalan sendiri\"?",
       "en": "In 'The Naughty Shoes', who first says \"this time I'll go my own way\"?",
       "optionsMs": [
         "Kasut kiri ayah",
+        "Kasut kanan ayah",
         "Kasut kulit makcik",
-        "Kasut sukan budak lelaki",
-        "Kasut kanan ayah"
+        "Kasut sukan budak lelaki"
       ],
       "optionsEn": [
         "Dad's left shoe",
+        "Dad's right shoe",
         "The auntie's leather shoe",
-        "The boy's sports shoe",
-        "Dad's right shoe"
+        "The boy's sports shoe"
       ]
     },
     {
       "q": "鞋子们是在什么时候聚拢到街上的？",
       "options": [
-        "下午",
-        "早晨",
         "中午",
+        "早晨",
+        "下午",
         "晚上"
       ],
       "marks": 1,
       "py": "xié zi men shì zài shén me shí hou jù lǒng dào jiē shàng de",
       "optionsPy": [
-        "xià wǔ",
-        "zǎo chén",
         "zhōng wǔ",
+        "zǎo chén",
+        "xià wǔ",
         "wǎn shàng"
       ],
       "ms": "Bilakah kasut-kasut itu berkumpul di jalan?",
       "en": "When did the shoes gather in the street?",
       "optionsMs": [
-        "petang",
-        "pagi",
         "tengah hari",
+        "pagi",
+        "petang",
         "malam"
       ],
       "optionsEn": [
-        "in the afternoon",
-        "in the morning",
         "at noon",
+        "in the morning",
+        "in the afternoon",
         "at night"
       ]
     },
     {
       "q": "在街上又蹦又跳的是谁的鞋？",
       "options": [
-        "医生的鞋",
         "爸爸的鞋",
         "孩子的鞋",
+        "医生的鞋",
         "老人的鞋"
       ],
       "marks": 1,
       "py": "zài jiē shàng yòu bèng yòu tiào de shì shéi de xié",
       "optionsPy": [
-        "yī shēng de xié",
         "bà ba de xié",
         "hái zi de xié",
+        "yī shēng de xié",
         "lǎo rén de xié"
       ],
       "ms": "Kasut siapakah yang melompat-lompat di jalan?",
       "en": "Whose shoes were jumping and hopping in the street?",
       "optionsMs": [
-        "kasut doktor",
         "kasut ayah",
         "kasut kanak-kanak",
+        "kasut doktor",
         "kasut orang tua"
       ],
       "optionsEn": [
-        "the doctor’s shoes",
         "Dad’s shoes",
         "the children’s shoes",
+        "the doctor’s shoes",
         "the old people’s shoes"
       ]
     },
@@ -317,31 +317,31 @@
     {
       "q": "又破又脏的旧鞋遇到泥地时，怎样做？",
       "options": [
-        "停下来哇哇大哭",
         "躺在泥地上睡觉",
         "争先恐后地踏过去",
+        "停下来哇哇大哭",
         "踮起鞋尖儿绕过去"
       ],
       "marks": 1,
       "py": "yòu pò yòu zàng de jiù xié yù dào ní de shí zěn yàng zuò",
       "optionsPy": [
-        "tíng xià lái wā wā dà kū",
         "tǎng zài ní dì shàng shuì jiào",
         "zhēng xiān kǒng hòu de tà guò qù",
+        "tíng xià lái wā wā dà kū",
         "diǎn qǐ xié jiān ér rào guò qù"
       ],
       "ms": "Apakah yang dibuat oleh kasut lama yang buruk dan kotor apabila ada lumpur?",
       "en": "What did the old, dirty shoes do when they came to mud?",
       "optionsMs": [
-        "berhenti dan menangis",
         "tidur di atas lumpur",
         "berebut memijaknya",
+        "berhenti dan menangis",
         "menjengket dan mengelilinginya"
       ],
       "optionsEn": [
-        "stopped and cried",
         "lay down and slept in it",
         "raced to stamp through it",
+        "stopped and cried",
         "tiptoed around it"
       ]
     },
@@ -349,61 +349,61 @@
       "q": "太阳升高时，鞋子们为什么在街上跌跌撞撞？",
       "options": [
         "它们跳舞跳得太累了",
-        "它们喝了太多的水",
+        "它们在比赛谁跑得快",
         "它们乱了方寸，迷了路",
-        "它们在比赛谁跑得快"
+        "它们喝了太多的水"
       ],
       "marks": 1,
       "py": "tài yáng shēng gāo shí xié zi men wèi shén me zài jiē shàng diē diē zhuàng zhuàng",
       "optionsPy": [
         "tā men tiào wǔ tiào de tài lèi le",
-        "tā men hē le tài duō de shuǐ",
+        "tā men zài bǐ sài shuí pǎo de kuài",
         "tā men luàn le fāng cùn mí le lù",
-        "tā men zài bǐ sài shuí pǎo de kuài"
+        "tā men hē le tài duō de shuǐ"
       ],
       "ms": "Mengapakah kasut-kasut terhuyung-hayang apabila matahari meninggi?",
       "en": "Why were the shoes stumbling about as the sun rose?",
       "optionsMs": [
         "mereka letih menari",
-        "mereka minum terlalu banyak air",
+        "mereka berlumba lari",
         "mereka panik dan sesat",
-        "mereka berlumba lari"
+        "mereka minum terlalu banyak air"
       ],
       "optionsEn": [
         "They were tired from dancing",
-        "They drank too much water",
+        "They were racing",
         "They panicked and lost their way",
-        "They were racing"
+        "They drank too much water"
       ]
     },
     {
       "q": "如果班上的值日生都像淘气的鞋一样不做自己的工作，会怎么样？",
       "options": [
-        "大家都会很开心",
         "课室会更干净",
         "老师会奖励他们",
+        "大家都会很开心",
         "课室会又脏又乱"
       ],
       "marks": 1,
       "py": "rú guǒ bān shàng de zhí rì shēng dōu xiàng táo qì de xié yí yàng bú zuò zì jǐ de gōng zuò huì zěn me yàng",
       "optionsPy": [
-        "dà jiā dū huì hěn kāi xīn",
         "kè shì huì gèng gān jìng",
         "lǎo shī huì jiǎng lì tā men",
+        "dà jiā dū huì hěn kāi xīn",
         "kè shì huì yòu zàng yòu luàn"
       ],
       "ms": "Jika semua murid bertugas dalam kelas seperti kasut nakal itu dan tidak buat kerja mereka, apa akan berlaku?",
       "en": "If the class duty pupils, like the naughty shoes, all skipped their jobs, what would happen?",
       "optionsMs": [
-        "Semua orang gembira",
         "Bilik darjah lebih bersih",
         "Guru akan memberi hadiah",
+        "Semua orang gembira",
         "Bilik darjah kotor dan bersepah"
       ],
       "optionsEn": [
-        "Everyone will be happy",
         "The classroom gets cleaner",
         "The teacher will reward them",
+        "Everyone will be happy",
         "The classroom gets dirty and messy"
       ]
     },

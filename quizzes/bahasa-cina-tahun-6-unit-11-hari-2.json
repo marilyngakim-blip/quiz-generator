@@ -8,9 +8,9 @@
       "q": "“哄孩子”的“哄”应该读作什么？",
       "options": [
         "hǒng",
-        "gòng",
         "hōng",
-        "hòng"
+        "hòng",
+        "gòng"
       ],
       "marks": 1,
       "py": "？ hái zi de ？ yīng gāi dú zuò shén me",
@@ -38,10 +38,10 @@
     {
       "q": "“精力充____”，空格应该填哪个字？",
       "options": [
-        "配",
-        "沛",
         "肺",
-        "佩"
+        "沛",
+        "佩",
+        "配"
       ],
       "marks": 1,
       "py": "jīng lì chōng kòng gé yīng gāi tián nǎ ge zì",
@@ -69,31 +69,31 @@
     {
       "q": "课文中，哪个词可以替代“聚拢”？",
       "options": [
+        "分散",
         "离开",
         "拆开",
-        "分散",
         "聚集"
       ],
       "marks": 1,
       "py": "kè wén zhōng nǎ ge cí kě yǐ tì dài jù lǒng",
       "optionsPy": [
+        "fēn sàn",
         "lí kāi",
         "chāi kāi",
-        "fēn sàn",
         "jù jí"
       ],
       "ms": "Dalam teks, perkataan manakah boleh menggantikan \"聚拢\" (berkumpul)?",
       "en": "In the text, which word can replace \"聚拢\" (gather together)?",
       "optionsMs": [
+        "Berselerak",
         "Pergi",
         "Dibuka/dileraikan",
-        "Berselerak",
         "Berhimpun"
       ],
       "optionsEn": [
+        "Scatter",
         "Leave",
         "Take apart",
-        "Scatter",
         "Gather"
       ]
     },
@@ -101,8 +101,8 @@
       "q": "“纠缠”的正确拼音是哪一个？",
       "options": [
         "jiū chán",
-        "jiū cán",
         "qiū chán",
+        "jiū cán",
         "jiù cán"
       ],
       "marks": 1,
@@ -131,8 +131,8 @@
     {
       "q": "“bàn dǎo”是哪个词语？",
       "options": [
-        "柜子",
         "聚拢",
+        "柜子",
         "绊倒",
         "巡逻"
       ],
@@ -163,8 +163,8 @@
       "q": "“惊恐万____”，空格应该填哪个字？",
       "options": [
         "状",
-        "装",
         "壮",
+        "装",
         "撞"
       ],
       "marks": 1,
@@ -191,113 +191,51 @@
       ]
     },
     {
-      "q": "“许多鞋爬进自己所能看到的第一（　）窗户。”括号里应填哪个量词？",
-      "options": [
-        "扇",
-        "张",
-        "支",
-        "片"
-      ],
-      "marks": 1,
-      "py": "xǔ duō xié pá jìn zì jǐ suǒ néng kàn dào de dì yī chuāng hù kuò hào lǐ yīng tián nǎ ge liàng cí",
-      "optionsPy": [
-        "shàn",
-        "zhāng",
-        "zhī",
-        "piàn"
-      ],
-      "ms": "\"Banyak kasut memanjat masuk ke (  ) tingkap pertama yang dilihat.\" Penjodoh bilangan manakah yang sesuai?",
-      "en": "\"Many shoes climbed into the first (  ) window they saw.\" Which measure word fits?",
-      "optionsMs": [
-        "扇 (untuk pintu dan tingkap)",
-        "张 (untuk helaian, meja)",
-        "支 (untuk pasukan, lagu)",
-        "片 (untuk kepingan, pemandangan)"
-      ],
-      "optionsEn": [
-        "扇 (for doors and windows)",
-        "张 (for sheets, tables)",
-        "支 (for teams, songs)",
-        "片 (for flat pieces, scenery)"
-      ]
-    },
-    {
-      "q": "选词填空：雨停了，孩子们____地跑出去玩水。",
-      "options": [
-        "纠缠不清",
-        "争先恐后",
-        "声势浩大",
-        "惊恐万状"
-      ],
-      "marks": 1,
-      "py": "xuǎn cí tián kòng yǔ tíng le hái zi men dì pǎo chū qù wán shuǐ",
-      "optionsPy": [
-        "jiū chán bù qīng",
-        "zhēng xiān kǒng hòu",
-        "shēng shì hào dà",
-        "jīng kǒng wàn zhuàng"
-      ],
-      "ms": "Isi tempat kosong: Hujan berhenti, kanak-kanak ____ berlari keluar untuk bermain air.",
-      "en": "Fill in the blank: The rain stopped and the children ran out to play, each ____.",
-      "optionsMs": [
-        "kusut",
-        "berebut-rebut mahu ke depan",
-        "sangat ramai dan hebat",
-        "sangat ketakutan"
-      ],
-      "optionsEn": [
-        "entangled",
-        "rush to be first",
-        "large and impressive",
-        "terrified"
-      ]
-    },
-    {
       "q": "根据课本，量词“支”可以用于下面哪一项？",
       "options": [
-        "水面",
         "歌曲",
         "心情",
+        "水面",
         "门窗"
       ],
       "marks": 1,
       "py": "gēn jù kè běn liàng cí zhī kě yǐ yòng yú xià miàn nǎ yí xiàng",
       "optionsPy": [
-        "shuǐ miàn",
         "gē qǔ",
         "xīn qíng",
+        "shuǐ miàn",
         "mén chuāng"
       ],
       "ms": "Menurut buku teks, penjodoh bilangan \"支\" boleh digunakan untuk yang mana?",
       "en": "According to the textbook, the measure word \"支\" can be used for which?",
       "optionsMs": [
-        "Permukaan air",
         "Lagu",
         "Perasaan",
+        "Permukaan air",
         "Pintu dan tingkap"
       ],
       "optionsEn": [
-        "Water surfaces",
         "Songs",
         "Moods",
+        "Water surfaces",
         "Doors and windows"
       ]
     },
     {
       "q": "“一____草地”，应该填哪个量词？",
       "options": [
-        "支",
         "条",
-        "扇",
-        "片"
+        "片",
+        "支",
+        "扇"
       ],
       "marks": 1,
       "py": "yī cǎo dì yīng gāi tián nǎ ge liàng cí",
       "optionsPy": [
-        "zhī",
         "tiáo",
-        "shàn",
-        "piàn"
+        "piàn",
+        "zhī",
+        "shàn"
       ],
       "ms": "Penjodoh bilangan manakah sesuai untuk “草地” (padang rumput)?",
       "en": "Which measure word goes with “草地” (grassland)?",
@@ -315,34 +253,96 @@
       ]
     },
     {
+      "q": "“许多鞋爬进自己所能看到的第一（　）窗户。”括号里应填哪个量词？",
+      "options": [
+        "片",
+        "扇",
+        "张",
+        "支"
+      ],
+      "marks": 1,
+      "py": "xǔ duō xié pá jìn zì jǐ suǒ néng kàn dào de dì yī chuāng hù kuò hào lǐ yīng tián nǎ ge liàng cí",
+      "optionsPy": [
+        "piàn",
+        "shàn",
+        "zhāng",
+        "zhī"
+      ],
+      "ms": "\"Banyak kasut memanjat masuk ke (  ) tingkap pertama yang dilihat.\" Penjodoh bilangan manakah yang sesuai?",
+      "en": "\"Many shoes climbed into the first (  ) window they saw.\" Which measure word fits?",
+      "optionsMs": [
+        "片 (untuk kepingan, pemandangan)",
+        "扇 (untuk pintu dan tingkap)",
+        "张 (untuk helaian, meja)",
+        "支 (untuk pasukan, lagu)"
+      ],
+      "optionsEn": [
+        "片 (for flat pieces, scenery)",
+        "扇 (for doors and windows)",
+        "张 (for sheets, tables)",
+        "支 (for teams, songs)"
+      ]
+    },
+    {
+      "q": "选词填空：雨停了，孩子们____地跑出去玩水。",
+      "options": [
+        "声势浩大",
+        "惊恐万状",
+        "纠缠不清",
+        "争先恐后"
+      ],
+      "marks": 1,
+      "py": "xuǎn cí tián kòng yǔ tíng le hái zi men dì pǎo chū qù wán shuǐ",
+      "optionsPy": [
+        "shēng shì hào dà",
+        "jīng kǒng wàn zhuàng",
+        "jiū chán bù qīng",
+        "zhēng xiān kǒng hòu"
+      ],
+      "ms": "Isi tempat kosong: Hujan berhenti, kanak-kanak ____ berlari keluar untuk bermain air.",
+      "en": "Fill in the blank: The rain stopped and the children ran out to play, each ____.",
+      "optionsMs": [
+        "sangat ramai dan hebat",
+        "sangat ketakutan",
+        "kusut",
+        "berebut-rebut mahu ke depan"
+      ],
+      "optionsEn": [
+        "large and impressive",
+        "terrified",
+        "entangled",
+        "rush to be first"
+      ]
+    },
+    {
       "q": "“纵情狂欢了一宿”中，“一宿”指的是什么？",
       "options": [
         "一会儿",
-        "一个宿舍",
+        "一整天",
         "一整夜",
-        "一整天"
+        "一个宿舍"
       ],
       "marks": 1,
       "py": "zòng qíng kuáng huān le yì xiǔ zhōng yì xiǔ zhǐ de shì shén me",
       "optionsPy": [
         "yí huì r",
-        "yí gè sù shè",
+        "yì zhěng tiān",
         "yì zhěng yè",
-        "yì zhěng tiān"
+        "yí gè sù shè"
       ],
       "ms": "Dalam \"berpesta sepuas-puasnya 一宿\", apakah maksud \"一宿\"?",
       "en": "In \"they partied wildly for 一宿\", what does \"一宿\" mean?",
       "optionsMs": [
         "Sekejap sahaja",
-        "Sebuah asrama",
+        "Sepanjang hari",
         "Sepanjang malam",
-        "Sepanjang hari"
+        "Sebuah asrama"
       ],
       "optionsEn": [
         "A short while",
-        "A dormitory",
+        "One whole day",
         "One whole night",
-        "One whole day"
+        "A dormitory"
       ]
     },
     {
@@ -377,96 +377,96 @@
       ]
     },
     {
-      "q": "“哄堂大笑”的“哄”应该读作什么？",
+      "q": "半夜突然着火了，人们吓得大声尖叫，四处乱跑。哪个词语最适合形容他们？",
       "options": [
-        "gǒng",
-        "hǒng",
-        "hòng",
-        "hōng"
+        "声势浩大",
+        "马不停蹄",
+        "精力充沛",
+        "惊恐万状"
       ],
       "marks": 1,
-      "py": "？ táng dà xiào de ？ yīng gāi dú zuò shén me",
+      "py": "bàn yè tū rán zháo huǒ le rén men xià dé dà shēng jiān jiào sì chù luàn pǎo nǎ ge cí yǔ zuì shì hé xíng róng tā men",
       "optionsPy": [
-        "",
-        "",
-        "",
-        ""
+        "shēng shì hào dà",
+        "mǎ bù tíng tí",
+        "jīng lì chōng pèi",
+        "jīng kǒng wàn zhuàng"
       ],
-      "ms": "Bagaimanakah sebutan “哄” dalam “哄堂大笑”?",
-      "en": "How is “哄” read in “哄堂大笑”?",
+      "ms": "Kebakaran berlaku pada tengah malam. Orang ramai menjerit ketakutan dan lari ke sana sini. Perkataan manakah paling sesuai?",
+      "en": "A fire breaks out at midnight. People scream in fear and run everywhere. Which phrase describes them best?",
       "optionsMs": [
-        "",
-        "",
-        "",
-        ""
+        "hebat dan ramai",
+        "tanpa berhenti rehat",
+        "penuh tenaga",
+        "sangat ketakutan"
       ],
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "large and impressive",
+        "without stopping to rest",
+        "full of energy",
+        "terrified"
       ]
     },
     {
-      "q": "“一____山歌”，应该填哪个量词？",
+      "q": "哪一句中的“哄”和“哄堂大笑”的“哄”读音相同？",
       "options": [
-        "棵",
-        "片",
-        "支",
-        "扇"
+        "姐姐唱歌哄妹妹开心。",
+        "妈妈轻声哄弟弟睡觉。",
+        "街角突然传来哄闹声。",
+        "你别拿假话来哄我了。"
       ],
       "marks": 1,
-      "py": "yī shān gē yīng gāi tián nǎ ge liàng cí",
+      "py": "nǎ yí jù zhōng de hǒng hé hōng táng dà xiào de hǒng dú yīn xiāng tóng",
       "optionsPy": [
-        "kē",
-        "piàn",
-        "zhī",
-        "shàn"
+        "jiě jiě chàng gē hǒng mèi mèi kāi xīn",
+        "mā mā qīng shēng hǒng dì di shuì jiào",
+        "jiē jiǎo tū rán chuán lái hōng nào shēng",
+        "nǐ bié ná jiǎ huà lái hǒng wǒ le"
       ],
-      "ms": "Penjodoh bilangan manakah sesuai untuk “山歌” (lagu rakyat)?",
-      "en": "Which measure word goes with “山歌” (folk song)?",
+      "ms": "Dalam ayat manakah sebutan “哄” sama dengan “哄” dalam “哄堂大笑”?",
+      "en": "In which sentence is “哄” read the same way as in “哄堂大笑”?",
       "optionsMs": [
-        "",
-        "",
-        "",
-        ""
+        "Kakak menyanyi untuk memujuk adik perempuan.",
+        "Ibu memujuk adik lelaki supaya tidur.",
+        "Bunyi riuh tiba-tiba terdengar dari sudut jalan.",
+        "Jangan tipu saya dengan kata-kata palsu."
       ],
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "My sister sang to cheer up our little sister.",
+        "Mother gently coaxed my brother to sleep.",
+        "A noisy uproar suddenly came from the street corner.",
+        "Do not fool me with lies."
       ]
     },
     {
       "q": "“救援队马不停蹄地赶到灾区。”这句话说明救援队怎样？",
       "options": [
         "在路上停下来玩",
-        "骑着马去救人",
+        "走得慢吞吞的",
         "一刻也没有休息",
-        "走得慢吞吞的"
+        "骑着马去救人"
       ],
       "marks": 1,
       "py": "jiù yuán duì mǎ bù tíng tí de gǎn dào zāi qū zhè jù huà shuō míng jiù yuán duì zěn yàng",
       "optionsPy": [
         "zài lù shàng tíng xià lái wán",
-        "qí zhe mǎ qù jiù rén",
+        "zǒu de màn tūn tūn de",
         "yí kè yě méi yǒu xiū xī",
-        "zǒu de màn tūn tūn de"
+        "qí zhe mǎ qù jiù rén"
       ],
       "ms": "“Pasukan penyelamat bergegas ke kawasan bencana 马不停蹄.” Apakah maksudnya?",
       "en": "“The rescue team rushed to the disaster area 马不停蹄.” What does it tell us?",
       "optionsMs": [
         "berhenti bermain di jalan",
-        "menunggang kuda",
+        "berjalan lambat",
         "tidak berehat walau sekejap",
-        "berjalan lambat"
+        "menunggang kuda"
       ],
       "optionsEn": [
         "They stopped to play on the way",
-        "They rode horses",
+        "They moved slowly",
         "They didn’t rest for a moment",
-        "They moved slowly"
+        "They rode horses"
       ]
     }
   ]

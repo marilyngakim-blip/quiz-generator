@@ -7,10 +7,10 @@
     {
       "q": "阅读下面的范文，然后回答问题。老师给同学们休息多久？",
       "options": [
-        "十五分钟",
+        "一分钟",
         "五分钟",
         "十分钟",
-        "一分钟"
+        "十五分钟"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
@@ -18,30 +18,30 @@
       "ms": "Baca karangan contoh di bawah, kemudian jawab soalan. Berapa lamakah guru membenarkan murid berehat?",
       "en": "Read the sample essay below, then answer the questions. How long did the teacher let the pupils rest?",
       "optionsPy": [
-        "shí wǔ fēn zhōng",
+        "yì fēn zhōng",
         "wǔ fēn zhōng",
         "shí fēn zhōng",
-        "yì fēn zhōng"
+        "shí wǔ fēn zhōng"
       ],
       "optionsMs": [
-        "lima belas minit",
+        "satu minit",
         "lima minit",
         "sepuluh minit",
-        "satu minit"
+        "lima belas minit"
       ],
       "optionsEn": [
-        "fifteen minutes",
+        "one minute",
         "five minutes",
         "ten minutes",
-        "one minute"
+        "fifteen minutes"
       ]
     },
     {
       "q": "这个故事主要发生在学校的什么地方？",
       "options": [
         "实验室",
-        "食堂",
         "礼堂",
+        "食堂",
         "图书馆"
       ],
       "marks": 1,
@@ -51,20 +51,20 @@
       "en": "Where in the school does this story mainly take place?",
       "optionsPy": [
         "shí yàn shì",
-        "shí táng",
         "lǐ táng",
+        "shí táng",
         "tú shū guǎn"
       ],
       "optionsMs": [
         "makmal",
-        "kantin",
         "dewan",
+        "kantin",
         "perpustakaan"
       ],
       "optionsEn": [
         "laboratory",
-        "canteen",
         "hall",
+        "canteen",
         "library"
       ]
     },
@@ -103,8 +103,8 @@
     {
       "q": "作者洗了脸后感觉怎样？",
       "options": [
-        "十分疲惫",
         "闷闷不乐",
+        "十分疲惫",
         "神清气爽",
         "头昏脑胀"
       ],
@@ -114,20 +114,20 @@
       "ms": "Bagaimanakah perasaan penulis selepas mencuci muka?",
       "en": "How did the writer feel after washing his face?",
       "optionsPy": [
-        "shí fēn pí bèi",
         "mèn mèn bú lè",
+        "shí fēn pí bèi",
         "shén qīng qì shuǎng",
         "tóu hūn nǎo zhàng"
       ],
       "optionsMs": [
-        "sangat letih",
         "murung",
+        "sangat letih",
         "segar dan cergas",
         "pening kepala"
       ],
       "optionsEn": [
-        "very tired",
         "gloomy",
+        "very tired",
         "fresh and alert",
         "dizzy"
       ]
@@ -135,8 +135,8 @@
     {
       "q": "贩卖机在哪里？",
       "options": [
-        "食堂旁边",
         "实验室里面",
+        "食堂旁边",
         "学校门口",
         "厕所不远处"
       ],
@@ -146,20 +146,20 @@
       "ms": "Di manakah mesin layan diri itu?",
       "en": "Where is the vending machine?",
       "optionsPy": [
-        "shí táng páng biān",
         "shí yàn shì lǐ miàn",
+        "shí táng páng biān",
         "xué xiào mén kǒu",
         "cè suǒ bù yuǎn chù"
       ],
       "optionsMs": [
-        "di sebelah kantin",
         "di dalam makmal",
+        "di sebelah kantin",
         "di pintu sekolah",
         "tidak jauh dari tandas"
       ],
       "optionsEn": [
-        "beside the canteen",
         "inside the laboratory",
+        "beside the canteen",
         "at the school gate",
         "not far from the toilet"
       ]
@@ -167,10 +167,10 @@
     {
       "q": "作者最后买了什么饮料？",
       "options": [
-        "新鲜果汁",
-        "咖啡",
         "矿泉水",
-        "绿茶"
+        "咖啡",
+        "绿茶",
+        "新鲜果汁"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
@@ -178,30 +178,30 @@
       "ms": "Minuman apakah yang akhirnya dibeli oleh penulis?",
       "en": "Which drink did the writer buy in the end?",
       "optionsPy": [
-        "xīn xiān guǒ zhī",
-        "kā fēi",
         "kuàng quán shuǐ",
-        "lǜ chá"
+        "kā fēi",
+        "lǜ chá",
+        "xīn xiān guǒ zhī"
       ],
       "optionsMs": [
-        "jus buah segar",
-        "kopi",
         "air mineral",
-        "teh hijau"
+        "kopi",
+        "teh hijau",
+        "jus buah segar"
       ],
       "optionsEn": [
-        "fresh fruit juice",
-        "coffee",
         "mineral water",
-        "green tea"
+        "coffee",
+        "green tea",
+        "fresh fruit juice"
       ]
     },
     {
       "q": "“我只有一分钟做抉择”中，“抉择”的意思是什么？",
       "options": [
         "等待、休息",
-        "放弃、不要",
         "后悔、难过",
+        "放弃、不要",
         "挑选、做决定"
       ],
       "marks": 1,
@@ -211,20 +211,20 @@
       "en": "In “我只有一分钟做抉择”, what does “抉择” mean?",
       "optionsPy": [
         "děng dài xiū xī",
-        "fàng qì bú yào",
         "hòu huǐ nán guò",
+        "fàng qì bú yào",
         "tiāo xuǎn zuò jué dìng"
       ],
       "optionsMs": [
         "menunggu, berehat",
-        "melepaskan, tidak mahu",
         "menyesal, sedih",
+        "melepaskan, tidak mahu",
         "memilih, membuat keputusan"
       ],
       "optionsEn": [
         "to wait, to rest",
-        "to give up, not want",
         "to regret, feel sad",
+        "to give up, not want",
         "to choose, make a decision"
       ]
     },
@@ -232,8 +232,8 @@
       "q": "“神清气爽”的意思是什么？",
       "options": [
         "精神清醒，心情舒畅",
-        "天气晴朗，空气清新",
         "心情紧张，十分害怕",
+        "天气晴朗，空气清新",
         "身体疲倦，很想睡觉"
       ],
       "marks": 1,
@@ -243,29 +243,29 @@
       "en": "What does “神清气爽” mean?",
       "optionsPy": [
         "jīng shén qīng xǐng xīn qíng shū chàng",
-        "tiān qì qíng lǎng kōng qì qīng xīn",
         "xīn qíng jǐn zhāng shí fēn hài pà",
+        "tiān qì qíng lǎng kōng qì qīng xīn",
         "shēn tǐ pí juàn hěn xiǎng shuì jiào"
       ],
       "optionsMs": [
         "fikiran segar dan hati lapang",
-        "cuaca cerah dan udara segar",
         "berasa gementar dan sangat takut",
+        "cuaca cerah dan udara segar",
         "badan letih dan sangat mengantuk"
       ],
       "optionsEn": [
         "clear-minded and cheerful",
-        "fine weather and fresh air",
         "nervous and very afraid",
+        "fine weather and fresh air",
         "tired and very sleepy"
       ]
     },
     {
       "q": "“我犹疑不决”中，“犹疑不决”的意思是什么？",
       "options": [
-        "十分高兴",
         "非常生气",
         "很快做决定",
+        "十分高兴",
         "拿不定主意"
       ],
       "marks": 1,
@@ -274,21 +274,21 @@
       "ms": "Dalam “我犹疑不决”, apakah maksud “犹疑不决”?",
       "en": "In “我犹疑不决”, what does “犹疑不决” mean?",
       "optionsPy": [
-        "shí fēn gāo xìng",
         "fēi cháng shēng qì",
         "hěn kuài zuò jué dìng",
+        "shí fēn gāo xìng",
         "ná bú dìng zhǔ yì"
       ],
       "optionsMs": [
-        "sangat gembira",
         "sangat marah",
         "cepat membuat keputusan",
+        "sangat gembira",
         "tidak dapat membuat keputusan"
       ],
       "optionsEn": [
-        "very happy",
         "very angry",
         "decide quickly",
+        "very happy",
         "unable to decide"
       ]
     },
@@ -296,8 +296,8 @@
       "q": "“我感觉十分疲惫”中，“疲惫”的近义词是什么？",
       "options": [
         "疲倦",
-        "兴奋",
         "精神",
+        "兴奋",
         "轻松"
       ],
       "marks": 1,
@@ -307,20 +307,20 @@
       "en": "In “我感觉十分疲惫”, which word is similar in meaning to “疲惫”?",
       "optionsPy": [
         "pí juàn",
-        "xīng fèn",
         "jīng shén",
+        "xīng fèn",
         "qīng sōng"
       ],
       "optionsMs": [
         "letih",
-        "teruja",
         "bertenaga",
+        "teruja",
         "santai"
       ],
       "optionsEn": [
         "tired",
-        "excited",
         "energetic",
+        "excited",
         "relaxed"
       ]
     },
@@ -359,10 +359,10 @@
     {
       "q": "作者为什么考虑选咖啡？",
       "options": [
-        "他平时最爱喝咖啡",
+        "咖啡比果汁便宜",
         "同学叫他买咖啡",
         "要打起精神继续做实验",
-        "咖啡比果汁便宜"
+        "他平时最爱喝咖啡"
       ],
       "marks": 1,
       "image": "img/bahasa-cina-tahun-6-pemahaman-tinggal-satu-minit/S1_Q1.png",
@@ -370,30 +370,30 @@
       "ms": "Mengapakah penulis mempertimbangkan kopi?",
       "en": "Why did the writer consider coffee?",
       "optionsPy": [
-        "tā píng shí zuì ài hē kā fēi",
+        "kā fēi bǐ guǒ zhī pián yi",
         "tóng xué jiào tā mǎi kā fēi",
         "yào dǎ qǐ jīng shén jì xù zuò shí yàn",
-        "kā fēi bǐ guǒ zhī pián yi"
+        "tā píng shí zuì ài hē kā fēi"
       ],
       "optionsMs": [
-        "biasanya dia paling suka minum kopi",
+        "kopi lebih murah daripada jus",
         "rakan menyuruhnya membeli kopi",
         "dia perlu bertenaga untuk menyambung eksperimen",
-        "kopi lebih murah daripada jus"
+        "biasanya dia paling suka minum kopi"
       ],
       "optionsEn": [
-        "coffee is his favourite drink",
+        "coffee is cheaper than juice",
         "a classmate told him to buy coffee",
         "he needed energy to go on with the experiment",
-        "coffee is cheaper than juice"
+        "coffee is his favourite drink"
       ]
     },
     {
       "q": "根据范文，下列哪些叙述是正确的？ I. 老师让同学们休息五分钟。 II. 作者买了一罐绿茶。 III. 作者在贩卖机前只有一分钟做选择。 IV. 作者最后没有买饮料。",
       "options": [
-        "II 和 IV",
-        "I 和 III",
         "I 和 II",
+        "I 和 III",
+        "II 和 IV",
         "I、III 和 IV"
       ],
       "marks": 1,
@@ -408,15 +408,15 @@
         "hé"
       ],
       "optionsMs": [
-        "II dan IV",
-        "I dan III",
         "I dan II",
+        "I dan III",
+        "II dan IV",
         "I, III dan IV"
       ],
       "optionsEn": [
-        "II and IV",
-        "I and III",
         "I and II",
+        "I and III",
+        "II and IV",
         "I, III and IV"
       ]
     },
@@ -455,8 +455,8 @@
     {
       "q": "如果你也只有一分钟做选择，下列哪一个做法最恰当？",
       "options": [
-        "干脆放弃选择，什么也不买就走",
         "慌慌张张地随便乱按一个按键",
+        "干脆放弃选择，什么也不买就走",
         "冷静想想自己最需要什么，再做决定",
         "一直犹豫不决，等到时间都过去"
       ],
@@ -466,20 +466,20 @@
       "ms": "Jika kamu juga hanya ada satu minit untuk memilih, tindakan manakah yang paling sesuai?",
       "en": "If you also had only one minute to choose, what would be the best thing to do?",
       "optionsPy": [
-        "gān cuì fàng qì xuǎn zé shén me yě bù mǎi jiù zǒu",
         "huāng huāng zhāng zhāng de suí biàn luàn àn yí gè àn jiàn",
+        "gān cuì fàng qì xuǎn zé shén me yě bù mǎi jiù zǒu",
         "lěng jìng xiǎng xiǎng zì jǐ zuì xū yào shén me zài zuò jué dìng",
         "yì zhí yóu yù bù jué děng dào shí jiān dōu guò qù"
       ],
       "optionsMs": [
-        "terus tidak memilih dan pergi tanpa membeli apa-apa",
         "kelam-kabut menekan mana-mana butang",
+        "terus tidak memilih dan pergi tanpa membeli apa-apa",
         "bertenang, fikirkan apa yang paling diperlukan, kemudian buat keputusan",
         "terus teragak-agak sehingga masa tamat"
       ],
       "optionsEn": [
-        "give up and leave without buying anything",
         "press any button in a panic",
+        "give up and leave without buying anything",
         "calmly think about what you need most, then decide",
         "keep hesitating until time runs out"
       ]

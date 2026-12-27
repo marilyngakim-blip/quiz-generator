@@ -38,124 +38,124 @@
     {
       "q": "在《巧儿绣龙》中，天兵天将把谁抓回了天宫？",
       "options": [
-        "绣龙的巧儿",
+        "寺庙老僧侣",
         "巧儿绣的龙",
-        "真的老白龙",
-        "寺庙老僧侣"
+        "绣龙的巧儿",
+        "真的老白龙"
       ],
       "marks": 1,
       "py": "zài qiǎo ér xiù lóng zhōng tiān bīng tiān jiàng bǎ shuí zhuā huí le tiān gōng",
       "optionsPy": [
-        "xiù lóng de qiǎo ér",
+        "sì miào lǎo sēng lǚ",
         "qiǎo ér xiù de lóng",
-        "zhēn de lǎo bái lóng",
-        "sì miào lǎo sēng lǚ"
+        "xiù lóng de qiǎo ér",
+        "zhēn de lǎo bái lóng"
       ],
       "ms": "Dalam \"巧儿绣龙\", siapakah yang ditangkap oleh tentera kayangan dan dibawa ke istana kayangan?",
       "en": "In \"Qiao Er Embroiders a Dragon\", whom did the heavenly soldiers capture and take back to the Heavenly Palace?",
       "optionsMs": [
-        "Qiao Er yang menyulam naga",
+        "Sami tua di kuil",
         "Naga yang disulam oleh Qiao Er",
-        "Naga putih tua yang sebenar",
-        "Sami tua di kuil"
+        "Qiao Er yang menyulam naga",
+        "Naga putih tua yang sebenar"
       ],
       "optionsEn": [
-        "Qiao Er, who embroidered the dragon",
+        "The old monk of the temple",
         "The dragon Qiao Er embroidered",
-        "The real old white dragon",
-        "The old monk of the temple"
+        "Qiao Er, who embroidered the dragon",
+        "The real old white dragon"
       ]
     },
     {
       "q": "在《巧儿绣龙》中，母亲叫巧儿去找谁打听龙的下落？",
       "options": [
         "寺庙里的老僧侣",
-        "天宫里的天帝",
         "岛上的老渔夫",
+        "天宫里的天帝",
         "织布的老婆婆"
       ],
       "marks": 1,
       "py": "zài qiǎo ér xiù lóng zhōng mǔ qīn jiào qiǎo ér qù zhǎo shuí dǎ tīng lóng de xià luò",
       "optionsPy": [
         "sì miào lǐ de lǎo sēng lǚ",
-        "tiān gōng lǐ de tiān dì",
         "dǎo shàng de lǎo yú fū",
+        "tiān gōng lǐ de tiān dì",
         "zhī bù de lǎo pó po"
       ],
       "ms": "Dalam \"巧儿绣龙\", ibu menyuruh Qiao Er mencari siapa untuk bertanya tentang naga?",
       "en": "In \"Qiao Er Embroiders a Dragon\", whom did Mother tell Qiao Er to look for to find the dragon?",
       "optionsMs": [
         "Sami tua di kuil",
-        "Maharaja Langit di istana kayangan",
         "Nelayan tua di pulau",
+        "Maharaja Langit di istana kayangan",
         "Nenek tua yang menenun"
       ],
       "optionsEn": [
         "The old monk at the temple",
-        "The Heavenly Emperor in the Heavenly Palace",
         "The old fisherman on the island",
+        "The Heavenly Emperor in the Heavenly Palace",
         "The old woman who weaves"
       ]
     },
     {
       "q": "巧儿用什么照亮山洞？",
       "options": [
-        "油灯",
         "手电筒",
         "月光",
+        "油灯",
         "火炬"
       ],
       "marks": 1,
       "py": "qiǎo ér yòng shén me zhào liàng shān dòng",
       "optionsPy": [
-        "yóu dēng",
         "shǒu diàn tǒng",
         "yuè guāng",
+        "yóu dēng",
         "huǒ jù"
       ],
       "ms": "Qiao’er menerangi gua dengan apa?",
       "en": "What did Qiao’er use to light the cave?",
       "optionsMs": [
-        "pelita",
         "lampu suluh",
         "cahaya bulan",
+        "pelita",
         "obor"
       ],
       "optionsEn": [
-        "an oil lamp",
         "a flashlight",
         "moonlight",
+        "an oil lamp",
         "a torch of fire"
       ]
     },
     {
       "q": "在《巧儿绣龙》中，巧儿的手艺是跟谁学的？",
       "options": [
-        "老僧侣",
-        "母亲",
         "岛民",
+        "母亲",
+        "老僧侣",
         "老白龙"
       ],
       "marks": 1,
       "py": "zài qiǎo ér xiù lóng zhōng qiǎo ér de shǒu yì shì gēn shuí xué de",
       "optionsPy": [
-        "lǎo sēng lǚ",
-        "mǔ qīn",
         "dǎo mín",
+        "mǔ qīn",
+        "lǎo sēng lǚ",
         "lǎo bái lóng"
       ],
       "ms": "Dalam \"巧儿绣龙\", daripada siapakah Qiao Er mempelajari kemahirannya?",
       "en": "In \"Qiao Er Embroiders a Dragon\", from whom did Qiao Er learn her crafts?",
       "optionsMs": [
-        "Sami tua",
-        "Ibunya",
         "Penduduk pulau",
+        "Ibunya",
+        "Sami tua",
         "Naga putih tua"
       ],
       "optionsEn": [
-        "The old monk",
-        "Her mother",
         "The islanders",
+        "Her mother",
+        "The old monk",
         "The old white dragon"
       ]
     },
@@ -163,61 +163,61 @@
       "q": "巧儿的拿手本领是什么？",
       "options": [
         "织布绣花",
+        "唱歌跳舞",
         "画画写字",
-        "种菜养鱼",
-        "唱歌跳舞"
+        "种菜养鱼"
       ],
       "marks": 1,
       "py": "qiǎo ér de ná shǒu běn lǐng shì shén me",
       "optionsPy": [
         "zhī bù xiù huā",
+        "chàng gē tiào wǔ",
         "huà huà xiě zì",
-        "zhòng cài yǎng yú",
-        "chàng gē tiào wǔ"
+        "zhòng cài yǎng yú"
       ],
       "ms": "Apakah kemahiran Qiao’er?",
       "en": "What is Qiao’er good at?",
       "optionsMs": [
         "menenun dan menyulam",
+        "menyanyi dan menari",
         "melukis dan menulis",
-        "menanam sayur dan menternak ikan",
-        "menyanyi dan menari"
+        "menanam sayur dan menternak ikan"
       ],
       "optionsEn": [
         "weaving and embroidery",
+        "singing and dancing",
         "drawing and writing",
-        "growing vegetables and rearing fish",
-        "singing and dancing"
+        "growing vegetables and rearing fish"
       ]
     },
     {
       "q": "在《巧儿绣龙》中，老白龙住在哪里？",
       "options": [
         "寺庙",
-        "龙宫",
         "天宫",
+        "龙宫",
         "白龙溪"
       ],
       "marks": 1,
       "py": "zài qiǎo ér xiù lóng zhōng lǎo bái lóng zhù zài nǎ lǐ",
       "optionsPy": [
         "sì miào",
-        "lóng gōng",
         "tiān gōng",
+        "lóng gōng",
         "bái lóng xī"
       ],
       "ms": "Dalam \"巧儿绣龙\", di manakah naga putih tua tinggal?",
       "en": "In \"Qiao Er Embroiders a Dragon\", where did the old white dragon live?",
       "optionsMs": [
         "Kuil",
-        "Istana Naga",
         "Istana kayangan",
+        "Istana Naga",
         "Sungai Naga Putih"
       ],
       "optionsEn": [
         "The temple",
-        "The Dragon Palace",
         "The Heavenly Palace",
+        "The Dragon Palace",
         "The White Dragon Stream"
       ]
     },
@@ -226,59 +226,59 @@
       "options": [
         "都枯了",
         "被水淹了",
-        "长得更高",
-        "开满了花"
+        "开满了花",
+        "长得更高"
       ],
       "marks": 1,
       "py": "dà hàn shí hǎi dǎo shàng de zhuāng jià zěn yàng le",
       "optionsPy": [
         "dōu kū le",
         "bèi shuǐ yān le",
-        "zhǎng de gèng gāo",
-        "kāi mǎn le huā"
+        "kāi mǎn le huā",
+        "zhǎng de gèng gāo"
       ],
       "ms": "Apakah yang terjadi kepada tanaman semasa kemarau?",
       "en": "What happened to the crops during the drought?",
       "optionsMs": [
         "semuanya layu",
         "ditenggelami air",
-        "semakin tinggi",
-        "penuh dengan bunga"
+        "penuh dengan bunga",
+        "semakin tinggi"
       ],
       "optionsEn": [
         "they withered",
         "they were flooded",
-        "they grew taller",
-        "they were full of flowers"
+        "they were full of flowers",
+        "they grew taller"
       ]
     },
     {
       "q": "巧儿快要跌下去时，谁拉住了她？",
       "options": [
-        "寺庙里的僧侣",
         "织布的母亲",
+        "寺庙里的僧侣",
         "拄着拐杖的老者",
         "天兵天将"
       ],
       "marks": 1,
       "py": "qiǎo ér kuài yào diē xià qù shí shuí lā zhù le tā",
       "optionsPy": [
-        "sì miào lǐ de sēng lǚ",
         "zhī bù de mǔ qīn",
+        "sì miào lǐ de sēng lǚ",
         "zhǔ zhe guǎi zhàng de lǎo zhě",
         "tiān bīng tiān jiàng"
       ],
       "ms": "Siapakah yang menarik Qiao’er semasa dia hampir jatuh?",
       "en": "Who caught Qiao’er when she nearly fell?",
       "optionsMs": [
-        "sami di kuil",
         "ibu yang menenun",
+        "sami di kuil",
         "orang tua yang bertongkat",
         "askar kayangan"
       ],
       "optionsEn": [
-        "the monk of the temple",
         "her mother",
+        "the monk of the temple",
         "an old man with a stick",
         "the heavenly soldiers"
       ]
@@ -286,32 +286,32 @@
     {
       "q": "巧儿为什么“茶饭不思”？",
       "options": [
-        "她不喜欢绣花",
         "她吃得太饱了",
+        "她和母亲吵架",
         "她为旱灾担心",
-        "她和母亲吵架"
+        "她不喜欢绣花"
       ],
       "marks": 1,
       "py": "qiǎo ér wèi shén me chá fàn bù sī",
       "optionsPy": [
-        "tā bù xǐ huan xiù huā",
         "tā chī de tài bǎo le",
+        "tā hé mǔ qīn chǎo jià",
         "tā wèi hàn zāi dān xīn",
-        "tā hé mǔ qīn chǎo jià"
+        "tā bù xǐ huan xiù huā"
       ],
       "ms": "Mengapakah Qiao’er tidak lalu makan?",
       "en": "Why did Qiao’er have no appetite?",
       "optionsMs": [
-        "dia tidak suka menyulam",
         "dia terlalu kenyang",
+        "dia bergaduh dengan ibu",
         "dia risau tentang kemarau",
-        "dia bergaduh dengan ibu"
+        "dia tidak suka menyulam"
       ],
       "optionsEn": [
-        "She disliked embroidery",
         "She was too full",
+        "She quarrelled with her mother",
         "She worried about the drought",
-        "She quarrelled with her mother"
+        "She disliked embroidery"
       ]
     },
     {
@@ -410,31 +410,31 @@
     {
       "q": "《巧儿绣龙》给我们什么启示？",
       "options": [
-        "等老天爷自己下雨",
-        "遇到困难马上放弃",
         "会绣花就一定成功",
+        "遇到困难马上放弃",
+        "等老天爷自己下雨",
         "不怕困难，坚持到底"
       ],
       "marks": 1,
       "py": "qiǎo ér xiù lóng gěi wǒ men shén me qǐ shì",
       "optionsPy": [
-        "děng lǎo tiān yé zì jǐ xià yǔ",
-        "yù dào kùn nán mǎ shàng fàng qì",
         "huì xiù huā jiù yí dìng chéng gōng",
+        "yù dào kùn nán mǎ shàng fàng qì",
+        "děng lǎo tiān yé zì jǐ xià yǔ",
         "bú pà kùn nán jiān chí dào dǐ"
       ],
       "ms": "Apakah pengajaran yang kita peroleh daripada \"巧儿绣龙\"?",
       "en": "What lesson does \"Qiao Er Embroiders a Dragon\" teach us?",
       "optionsMs": [
-        "Tunggu sahaja langit menurunkan hujan",
-        "Terus berputus asa apabila menghadapi kesusahan",
         "Pandai menyulam pasti berjaya",
+        "Terus berputus asa apabila menghadapi kesusahan",
+        "Tunggu sahaja langit menurunkan hujan",
         "Tidak takut kesusahan dan berusaha hingga berjaya"
       ],
       "optionsEn": [
-        "Just wait for Heaven to send rain",
-        "Give up as soon as there is difficulty",
         "Being good at embroidery guarantees success",
+        "Give up as soon as there is difficulty",
+        "Just wait for Heaven to send rain",
         "Do not fear difficulties and persevere to the end"
       ]
     },

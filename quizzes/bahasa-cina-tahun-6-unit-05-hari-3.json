@@ -7,8 +7,8 @@
     {
       "q": "“fú hào”的正确写法是哪一个？",
       "options": [
-        "符好",
         "付号",
+        "符好",
         "府号",
         "符号"
       ],
@@ -39,16 +39,16 @@
       "q": "哪个词语的意思是“menjaga alam sekitar”？",
       "options": [
         "环保",
-        "昆虫",
         "繁衍",
+        "昆虫",
         "廉价"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "huán bǎo",
-        "kūn chóng",
         "fán yǎn",
+        "kūn chóng",
         "lián jià"
       ],
       "ms": "Perkataan manakah bermaksud “menjaga alam sekitar”?",
@@ -69,16 +69,16 @@
     {
       "q": "哪一个是用“焚”字组成的正确词语？",
       "options": [
-        "焚跑",
         "焚水",
+        "焚跑",
         "焚烧",
         "焚听"
       ],
       "marks": 1,
       "py": "nǎ yí gè shì yòng fén zì zǔ chéng de zhèng què cí yǔ",
       "optionsPy": [
-        "fén pǎo",
         "fén shuǐ",
+        "fén pǎo",
         "fén shāo",
         "fén tīng"
       ],
@@ -100,10 +100,10 @@
     {
       "q": "“宿舍”的“宿”应该读作什么？",
       "options": [
-        "xiǔ",
         "xiù",
+        "suò",
         "sù",
-        "suò"
+        "xiǔ"
       ],
       "marks": 1,
       "py": "？ shè de ？ yīng gāi dú zuò shén me",
@@ -160,158 +160,65 @@
       ]
     },
     {
-      "q": "根据《“虫”不可貌相》的词语辨析，“相符”侧重于什么？",
-      "options": [
-        "数量比以前增加许多",
-        "两者无差距、无分歧",
-        "切合一定的要求、标准",
-        "形状非常美观好看"
-      ],
-      "marks": 1,
-      "py": "gēn jù chóng bù kě mào xiàng de cí yǔ biàn xī xiāng fú cè zhòng yú shén me",
-      "optionsPy": [
-        "shù liàng bǐ yǐ qián zēng jiā xǔ duō",
-        "liǎng zhě wú chā jù wú fēn qí",
-        "qiè hé yí dìng de yāo qiú biāo zhǔn",
-        "xíng zhuàng fēi cháng měi guān hǎo kàn"
-      ],
-      "ms": "Menurut bahagian membezakan perkataan dalam 《“虫”不可貌相》, “相符” lebih menekankan apa?",
-      "en": "According to the word-comparison section, what does “相符” emphasise?",
-      "optionsMs": [
-        "Jumlahnya bertambah banyak berbanding dahulu",
-        "Tiada jurang atau perbezaan antara keduanya",
-        "Memenuhi keperluan atau standard tertentu",
-        "Bentuknya sangat cantik"
-      ],
-      "optionsEn": [
-        "The amount has increased a lot",
-        "No gap or difference between the two",
-        "Meeting certain requirements or standards",
-        "The shape is very beautiful"
-      ]
-    },
-    {
-      "q": "“他的话和事实____，没有骗人。”空格里应填入哪个词语？",
-      "options": [
-        "开辟",
-        "符号",
-        "相符",
-        "消耗"
-      ],
-      "marks": 1,
-      "py": "tā de huà hé shì shí méi yǒu piàn rén kòng gé lǐ yīng tián rù nǎ ge cí yǔ",
-      "optionsPy": [
-        "kāi pì",
-        "fú hào",
-        "xiāng fú",
-        "xiāo hào"
-      ],
-      "ms": "“Kata-katanya ____ dengan kenyataan, tiada tipu.” Perkataan manakah sesuai?",
-      "en": "“What he said ____ the facts; he wasn’t lying.” Which word fits?",
-      "optionsMs": [
-        "membuka jalan",
-        "simbol",
-        "sepadan",
-        "menggunakan"
-      ],
-      "optionsEn": [
-        "open up",
-        "symbol",
-        "match",
-        "consume"
-      ]
-    },
-    {
       "q": "“哥哥喜欢看书____弟弟喜欢画画。”两个并列分句之间可以用哪个标点？",
       "options": [
-        "顿号（、）",
+        "问号（？）",
         "分号（；）",
-        "感叹号（！）",
-        "问号（？）"
+        "顿号（、）",
+        "感叹号（！）"
       ],
       "marks": 1,
       "py": "gē ge xǐ huan kàn shū dì di xǐ huan huà huà liǎng gè bìng liè fēn jù zhī jiān kě yǐ yòng nǎ ge biāo diǎn",
       "optionsPy": [
-        "dùn hào",
+        "wèn hào",
         "fēn hào",
-        "gǎn tàn hào",
-        "wèn hào"
+        "dùn hào",
+        "gǎn tàn hào"
       ],
       "ms": "“哥哥喜欢看书____弟弟喜欢画画。” Tanda baca manakah boleh digunakan antara dua klausa yang setara?",
       "en": "Which mark can go between the two parallel clauses in “哥哥喜欢看书____弟弟喜欢画画。”?",
       "optionsMs": [
-        "koma senarai",
+        "tanda soal",
         "koma bertitik",
-        "tanda seru",
-        "tanda soal"
+        "koma senarai",
+        "tanda seru"
       ],
       "optionsEn": [
-        "enumeration comma",
+        "question mark",
         "semicolon",
-        "exclamation mark",
-        "question mark"
-      ]
-    },
-    {
-      "q": "“___黑水虻被视为“完美的昆虫”，___鲜少有人知道它的用途。”应填入哪一组关联词？",
-      "options": [
-        "虽然……可是",
-        "如果……就",
-        "不但……而且",
-        "因为……所以"
-      ],
-      "marks": 1,
-      "py": "hēi shuǐ méng bèi shì wéi wán měi de kūn chóng xiān shǎo yǒu rén zhī dào tā de yòng tú yīng tián rù nǎ yì zǔ guān lián cí",
-      "optionsPy": [
-        "suī rán kě shì",
-        "rú guǒ jiù",
-        "bú dàn ér qiě",
-        "yīn wèi suǒ yǐ"
-      ],
-      "ms": "“___ lalat askar hitam dianggap “serangga yang sempurna”, ___ jarang orang tahu kegunaannya.” Pasangan kata penghubung manakah yang sesuai?",
-      "en": "“___ the black soldier fly is seen as “the perfect insect”, ___ few people know its uses.” Which pair of conjunctions fits?",
-      "optionsMs": [
-        "Walaupun …… tetapi",
-        "Jika …… maka",
-        "Bukan sahaja …… malah",
-        "Kerana …… maka"
-      ],
-      "optionsEn": [
-        "Although …… (yet)",
-        "If …… then",
-        "Not only …… but also",
-        "Because …… so"
+        "enumeration comma",
+        "exclamation mark"
       ]
     },
     {
       "q": "空的玻璃瓶洗干净以后，应该放进哪一个回收桶？",
       "options": [
-        "棕色回收桶",
+        "蓝色回收桶",
         "厨余桶",
-        "橙色回收桶",
-        "蓝色回收桶"
+        "棕色回收桶",
+        "橙色回收桶"
       ],
       "marks": 1,
       "py": "kōng de bō li píng xǐ gān jìng yǐ hòu yīng gāi fàng jìn nǎ yí gè huí shōu tǒng",
       "optionsPy": [
-        "zōng sè huí shōu tǒng",
+        "lán sè huí shōu tǒng",
         "chú yú tǒng",
-        "chéng sè huí shōu tǒng",
-        "lán sè huí shōu tǒng"
+        "zōng sè huí shōu tǒng",
+        "chéng sè huí shōu tǒng"
       ],
       "ms": "Botol kaca kosong yang sudah dicuci dimasukkan ke dalam tong yang mana?",
       "en": "Where does a clean empty glass bottle go?",
       "optionsMs": [
-        "tong coklat",
+        "tong biru",
         "tong sisa dapur",
-        "tong jingga",
-        "tong biru"
+        "tong coklat",
+        "tong jingga"
       ],
       "optionsEn": [
-        "the brown bin",
+        "the blue bin",
         "the food-waste bin",
-        "the orange bin",
-        "the blue bin"
+        "the brown bin",
+        "the orange bin"
       ]
     },
     {
@@ -319,154 +226,247 @@
       "options": [
         "棕色",
         "蓝色",
-        "红色",
-        "橙色"
+        "橙色",
+        "红色"
       ],
       "marks": 1,
       "py": "zài mǎ lái xī yà jiù bào zhǐ hé zhǐ xiāng yīng gāi fàng jìn shén me yán sè de huí shōu tǒng",
       "optionsPy": [
         "zōng sè",
         "lán sè",
-        "hóng sè",
-        "chéng sè"
+        "chéng sè",
+        "hóng sè"
       ],
       "ms": "Di Malaysia, surat khabar lama dan kotak kertas dimasukkan ke dalam tong kitar semula warna apa?",
       "en": "In Malaysia, which recycling bin is for old newspapers and cardboard boxes?",
       "optionsMs": [
         "coklat",
         "biru",
-        "merah",
-        "jingga"
+        "jingga",
+        "merah"
       ],
       "optionsEn": [
         "brown",
         "blue",
-        "red",
-        "orange"
+        "orange",
+        "red"
+      ]
+    },
+    {
+      "q": "根据《“虫”不可貌相》的词语辨析，“相符”侧重于什么？",
+      "options": [
+        "两者无差距、无分歧",
+        "数量比以前增加许多",
+        "形状非常美观好看",
+        "切合一定的要求、标准"
+      ],
+      "marks": 1,
+      "py": "gēn jù chóng bù kě mào xiàng de cí yǔ biàn xī xiāng fú cè zhòng yú shén me",
+      "optionsPy": [
+        "liǎng zhě wú chā jù wú fēn qí",
+        "shù liàng bǐ yǐ qián zēng jiā xǔ duō",
+        "xíng zhuàng fēi cháng měi guān hǎo kàn",
+        "qiè hé yí dìng de yāo qiú biāo zhǔn"
+      ],
+      "ms": "Menurut bahagian membezakan perkataan dalam 《“虫”不可貌相》, “相符” lebih menekankan apa?",
+      "en": "According to the word-comparison section, what does “相符” emphasise?",
+      "optionsMs": [
+        "Tiada jurang atau perbezaan antara keduanya",
+        "Jumlahnya bertambah banyak berbanding dahulu",
+        "Bentuknya sangat cantik",
+        "Memenuhi keperluan atau standard tertentu"
+      ],
+      "optionsEn": [
+        "No gap or difference between the two",
+        "The amount has increased a lot",
+        "The shape is very beautiful",
+        "Meeting certain requirements or standards"
+      ]
+    },
+    {
+      "q": "“他的话和事实____，没有骗人。”空格里应填入哪个词语？",
+      "options": [
+        "相符",
+        "符号",
+        "消耗",
+        "开辟"
+      ],
+      "marks": 1,
+      "py": "tā de huà hé shì shí méi yǒu piàn rén kòng gé lǐ yīng tián rù nǎ ge cí yǔ",
+      "optionsPy": [
+        "xiāng fú",
+        "fú hào",
+        "xiāo hào",
+        "kāi pì"
+      ],
+      "ms": "“Kata-katanya ____ dengan kenyataan, tiada tipu.” Perkataan manakah sesuai?",
+      "en": "“What he said ____ the facts; he wasn’t lying.” Which word fits?",
+      "optionsMs": [
+        "sepadan",
+        "simbol",
+        "menggunakan",
+        "membuka jalan"
+      ],
+      "optionsEn": [
+        "match",
+        "symbol",
+        "consume",
+        "open up"
       ]
     },
     {
       "q": "“食物渣滓、动物粪便及下脚料是黑水虻幼虫的食物___幼虫则是鸡、鸭和猪的食物。”空格应填入哪个标点符号？",
       "options": [
-        "感叹号（！）",
-        "问号（？）",
         "顿号（、）",
-        "分号（；）"
+        "分号（；）",
+        "问号（？）",
+        "感叹号（！）"
       ],
       "marks": 1,
       "py": "shí wù zhā zǐ dòng wù fèn biàn jí xià jiǎo liào shì hēi shuǐ méng yòu chóng de shí wù yòu chóng zé shì jī yā hé zhū de shí wù kòng gé yīng tián rù nǎ ge biāo diǎn fú hào",
       "optionsPy": [
-        "gǎn tàn hào",
-        "wèn hào",
         "dùn hào",
-        "fēn hào"
+        "fēn hào",
+        "wèn hào",
+        "gǎn tàn hào"
       ],
       "ms": "“Sisa makanan, najis haiwan dan sisa cebisan ialah makanan larva lalat askar hitam ___ larva pula makanan ayam, itik dan babi.” Tanda baca apakah yang patut diisi?",
       "en": "“Food scraps, animal dung and offcuts are food for the larvae ___ the larvae in turn are food for chickens, ducks and pigs.” Which punctuation mark fills the blank?",
       "optionsMs": [
-        "Tanda seru (！)",
-        "Tanda soal (？)",
         "Tanda koma senarai (、)",
-        "Koma bertitik (；)"
+        "Koma bertitik (；)",
+        "Tanda soal (？)",
+        "Tanda seru (！)"
       ],
       "optionsEn": [
-        "Exclamation mark (！)",
-        "Question mark (？)",
         "Enumeration comma (、)",
-        "Semicolon (；)"
+        "Semicolon (；)",
+        "Question mark (？)",
+        "Exclamation mark (！)"
       ]
     },
     {
       "q": "“姐姐的条件____公司的要求，所以被录取了。”空格里应填入哪个词语？",
       "options": [
-        "繁衍",
         "焚烧",
+        "繁衍",
         "收集",
         "符合"
       ],
       "marks": 1,
       "py": "jiě jie de tiáo jiàn gōng sī de yāo qiú suǒ yǐ bèi lù qǔ le kòng gé lǐ yīng tián rù nǎ ge cí yǔ",
       "optionsPy": [
-        "fán yǎn",
         "fén shāo",
+        "fán yǎn",
         "shōu jí",
         "fú hé"
       ],
       "ms": "“Kelayakan kakak ____ kehendak syarikat, jadi dia diterima.” Perkataan manakah sesuai?",
       "en": "“My sister’s qualifications ____ the company’s requirements, so she was hired.” Which word fits?",
       "optionsMs": [
-        "membiak",
         "membakar",
+        "membiak",
         "mengumpul",
         "memenuhi"
       ],
       "optionsEn": [
-        "multiply",
         "burn",
+        "multiply",
         "collect",
         "meet"
       ]
     },
     {
+      "q": "“___黑水虻被视为“完美的昆虫”，___鲜少有人知道它的用途。”应填入哪一组关联词？",
+      "options": [
+        "因为……所以",
+        "如果……就",
+        "不但……而且",
+        "虽然……可是"
+      ],
+      "marks": 1,
+      "py": "hēi shuǐ méng bèi shì wéi wán měi de kūn chóng xiān shǎo yǒu rén zhī dào tā de yòng tú yīng tián rù nǎ yì zǔ guān lián cí",
+      "optionsPy": [
+        "yīn wèi suǒ yǐ",
+        "rú guǒ jiù",
+        "bú dàn ér qiě",
+        "suī rán kě shì"
+      ],
+      "ms": "“___ lalat askar hitam dianggap “serangga yang sempurna”, ___ jarang orang tahu kegunaannya.” Pasangan kata penghubung manakah yang sesuai?",
+      "en": "“___ the black soldier fly is seen as “the perfect insect”, ___ few people know its uses.” Which pair of conjunctions fits?",
+      "optionsMs": [
+        "Kerana …… maka",
+        "Jika …… maka",
+        "Bukan sahaja …… malah",
+        "Walaupun …… tetapi"
+      ],
+      "optionsEn": [
+        "Because …… so",
+        "If …… then",
+        "Not only …… but also",
+        "Although …… (yet)"
+      ]
+    },
+    {
       "q": "哪一句最适合做“垃圾分类”段落的结尾？",
       "options": [
-        "蓝色的桶是用来放旧报纸的。",
+        "垃圾分类就是把垃圾分开来放。",
         "首先，准备三个不同颜色的桶。",
         "只要人人动手，环境就会更干净。",
-        "垃圾分类就是把垃圾分开来放。"
+        "蓝色的桶是用来放旧报纸的。"
       ],
       "marks": 1,
       "py": "nǎ yí jù zuì shì hé zuò lā jī fēn lèi duàn luò de jié wěi",
       "optionsPy": [
-        "lán sè de tǒng shì yòng lái fàng jiù bào zhǐ de",
+        "lā jī fēn lèi jiù shì bǎ lā jī fēn kāi lái fàng",
         "shǒu xiān zhǔn bèi sān gè bù tóng yán sè de tǒng",
         "zhǐ yào rén rén dòng shǒu huán jìng jiù huì gèng gān jìng",
-        "lā jī fēn lèi jiù shì bǎ lā jī fēn kāi lái fàng"
+        "lán sè de tǒng shì yòng lái fàng jiù bào zhǐ de"
       ],
       "ms": "Ayat manakah paling sesuai menjadi penutup perenggan tentang pengasingan sampah?",
       "en": "Which sentence best ends a paragraph on sorting rubbish?",
       "optionsMs": [
-        "Tong biru untuk surat khabar lama.",
+        "Pengasingan sampah ialah meletakkan sampah berasingan.",
         "Mula-mula, sediakan tiga tong berlainan warna.",
         "Asalkan semua orang bertindak, alam sekitar akan lebih bersih.",
-        "Pengasingan sampah ialah meletakkan sampah berasingan."
+        "Tong biru untuk surat khabar lama."
       ],
       "optionsEn": [
-        "The blue bin is for old newspapers.",
+        "Sorting means putting rubbish in separate groups.",
         "First, prepare three bins of different colours.",
         "If everyone does their part, our surroundings will be cleaner.",
-        "Sorting means putting rubbish in separate groups."
+        "The blue bin is for old newspapers."
       ]
     },
     {
       "q": "写“如何进行垃圾分类”时，哪一个顺序最清楚？",
       "options": [
-        "今天的天气→为什么要做→我的早餐",
+        "怎样做→我的早餐→什么是分类",
         "什么是分类→为什么要做→怎样做",
-        "我的早餐→怎样做→今天的天气",
-        "怎样做→我的早餐→什么是分类"
+        "今天的天气→为什么要做→我的早餐",
+        "我的早餐→怎样做→今天的天气"
       ],
       "marks": 1,
       "py": "xiě rú hé jìn xíng lā jī fēn lèi shí nǎ yí gè shùn xù zuì qīng chu",
       "optionsPy": [
-        "jīn tiān de tiān qì wèi shén me yào zuò wǒ de zǎo cān",
+        "zěn yàng zuò wǒ de zǎo cān shén me shì fēn lèi",
         "shén me shì fēn lèi wèi shén me yào zuò zěn yàng zuò",
-        "wǒ de zǎo cān zěn yàng zuò jīn tiān de tiān qì",
-        "zěn yàng zuò wǒ de zǎo cān shén me shì fēn lèi"
+        "jīn tiān de tiān qì wèi shén me yào zuò wǒ de zǎo cān",
+        "wǒ de zǎo cān zěn yàng zuò jīn tiān de tiān qì"
       ],
       "ms": "Semasa menulis “Cara mengasingkan sampah”, susunan manakah paling jelas?",
       "en": "When writing “How to sort rubbish”, which order is clearest?",
       "optionsMs": [
-        "cuaca hari ini → mengapa → sarapan saya",
+        "bagaimana → sarapan saya → apa itu pengasingan",
         "apa itu pengasingan → mengapa → bagaimana",
-        "sarapan saya → bagaimana → cuaca hari ini",
-        "bagaimana → sarapan saya → apa itu pengasingan"
+        "cuaca hari ini → mengapa → sarapan saya",
+        "sarapan saya → bagaimana → cuaca hari ini"
       ],
       "optionsEn": [
-        "today’s weather → why do it → my breakfast",
+        "how to do it → my breakfast → what sorting is",
         "what sorting is → why do it → how to do it",
-        "my breakfast → how to do it → today’s weather",
-        "how to do it → my breakfast → what sorting is"
+        "today’s weather → why do it → my breakfast",
+        "my breakfast → how to do it → today’s weather"
       ]
     }
   ]

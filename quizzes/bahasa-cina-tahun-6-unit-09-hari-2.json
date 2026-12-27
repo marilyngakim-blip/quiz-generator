@@ -7,9 +7,9 @@
     {
       "q": "“彻夜难眠”的正确拼音是哪一个？",
       "options": [
-        "chè yè nán mín",
         "cè yè nán mián",
         "qiè yè nán mián",
+        "chè yè nán mín",
         "chè yè nán mián"
       ],
       "marks": 1,
@@ -70,8 +70,8 @@
       "q": "“讽刺”在马来文里是什么意思？",
       "options": [
         "menyindir",
-        "mematuhi",
         "menghina",
+        "mematuhi",
         "melewatkan"
       ],
       "marks": 1,
@@ -132,9 +132,9 @@
       "q": "“bīn bīn yǒu lǐ”的正确写法是哪一个？",
       "options": [
         "彬彬有礼",
-        "杉杉有礼",
         "斌斌有利",
-        "彬彬有里"
+        "彬彬有里",
+        "杉杉有礼"
       ],
       "marks": 1,
       "py": "de zhèng què xiě fǎ shì nǎ yí gè",
@@ -162,18 +162,18 @@
     {
       "q": "哪个词语的意思是“membaca sangat pantas”？",
       "options": [
-        "彻夜难眠",
+        "彬彬有礼",
         "一目十行",
         "洗耳恭听",
-        "彬彬有礼"
+        "彻夜难眠"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "chè yè nán mián",
+        "bīn bīn yǒu lǐ",
         "yí mù shí háng",
         "xǐ ěr gōng tīng",
-        "bīn bīn yǒu lǐ"
+        "chè yè nán mián"
       ],
       "ms": "Perkataan manakah bermaksud “membaca sangat pantas”?",
       "en": "Which word means “read very fast”?",
@@ -191,43 +191,12 @@
       ]
     },
     {
-      "q": "课文中“胳膊肘儿朝外拐”是什么意思？",
-      "options": [
-        "非常关心自己的家人",
-        "手臂受了伤不能伸直",
-        "做事总是粗心大意",
-        "不帮自己人，帮外人"
-      ],
-      "marks": 1,
-      "py": "kè wén zhōng gē bó zhǒu er cháo wài guǎi shì shén me yì si",
-      "optionsPy": [
-        "fēi cháng guān xīn zì jǐ de jiā rén",
-        "shǒu bì shòu le shāng bù néng shēn zhí",
-        "zuò shì zǒng shì cū xīn dà yì",
-        "bù bāng zì jǐ rén bāng wài rén"
-      ],
-      "ms": "Dalam teks, apakah maksud \"胳膊肘儿朝外拐\" (siku membengkok ke luar)?",
-      "en": "In the text, what does \"the elbow bends outward\" mean?",
-      "optionsMs": [
-        "Sangat mengambil berat tentang keluarga",
-        "Lengan cedera dan tidak boleh diluruskan",
-        "Selalu cuai ketika membuat kerja",
-        "Tidak menyebelahi orang sendiri tetapi orang luar"
-      ],
-      "optionsEn": [
-        "Cares a lot about one's family",
-        "The arm is injured and cannot straighten",
-        "Always careless when doing things",
-        "Siding with outsiders instead of one's own people"
-      ]
-    },
-    {
       "q": "“我们不可以____辱别人。”空格里应填入哪个字？",
       "options": [
         "梅",
-        "侮",
+        "海",
         "悔",
-        "海"
+        "侮"
       ],
       "marks": 1,
       "py": "wǒ men bù kě yǐ rǔ bié rén kòng gé lǐ yīng tián rù nǎ ge zì",
@@ -253,158 +222,189 @@
       ]
     },
     {
-      "q": "乙说“我有孙悟空的‘火眼金睛’”，意思是乙怎样？",
-      "options": [
-        "眼睛生病发红",
-        "眼光非常锐利",
-        "长得很像猴子",
-        "很喜欢孙悟空"
-      ],
-      "marks": 1,
-      "py": "yǐ shuō wǒ yǒu sūn wù kōng de huǒ yǎn jīn jīng yì si shì yǐ zěn yàng",
-      "optionsPy": [
-        "yǎn jīng shēng bìng fā hóng",
-        "yǎn guāng fēi cháng ruì lì",
-        "zhǎng de hěn xiàng hóu zi",
-        "hěn xǐ huan sūn wù kōng"
-      ],
-      "ms": "Yi berkata \"saya ada 'mata api mata emas' Sun Wukong\". Apakah maksudnya?",
-      "en": "Yi says she has Sun Wukong's \"fiery golden eyes\". What does this mean?",
-      "optionsMs": [
-        "Matanya sakit dan merah",
-        "Pandangannya tajam, semua dapat dilihat",
-        "Rupanya seperti monyet",
-        "Sangat suka Sun Wukong"
-      ],
-      "optionsEn": [
-        "Her eyes are sick and red",
-        "Sharp-eyed, sees through everything",
-        "She looks like a monkey",
-        "She really likes Sun Wukong"
-      ]
-    },
-    {
       "q": "“怎么”“什么”的“么”应该怎样读？",
       "options": [
-        "读轻声",
         "读第一声",
+        "读轻声",
         "读第四声",
         "读第二声"
       ],
       "marks": 1,
       "py": "zěn me shén me de me yīng gāi zěn yàng dú",
       "optionsPy": [
-        "dú qīng shēng",
         "dú dì yī shēng",
+        "dú qīng shēng",
         "dú dì sì shēng",
         "dú dì èr shēng"
       ],
       "ms": "Bagaimanakah “么” dibaca dalam “怎么” dan “什么”?",
       "en": "How is “么” read in “怎么” and “什么”?",
       "optionsMs": [
-        "nada ringan",
         "nada pertama",
+        "nada ringan",
         "nada keempat",
         "nada kedua"
       ],
       "optionsEn": [
-        "in the neutral tone",
         "in the first tone",
+        "in the neutral tone",
         "in the fourth tone",
         "in the second tone"
       ]
     },
     {
+      "q": "课文中“胳膊肘儿朝外拐”是什么意思？",
+      "options": [
+        "做事总是粗心大意",
+        "不帮自己人，帮外人",
+        "非常关心自己的家人",
+        "手臂受了伤不能伸直"
+      ],
+      "marks": 1,
+      "py": "kè wén zhōng gē bó zhǒu er cháo wài guǎi shì shén me yì si",
+      "optionsPy": [
+        "zuò shì zǒng shì cū xīn dà yì",
+        "bù bāng zì jǐ rén bāng wài rén",
+        "fēi cháng guān xīn zì jǐ de jiā rén",
+        "shǒu bì shòu le shāng bù néng shēn zhí"
+      ],
+      "ms": "Dalam teks, apakah maksud \"胳膊肘儿朝外拐\" (siku membengkok ke luar)?",
+      "en": "In the text, what does \"the elbow bends outward\" mean?",
+      "optionsMs": [
+        "Selalu cuai ketika membuat kerja",
+        "Tidak menyebelahi orang sendiri tetapi orang luar",
+        "Sangat mengambil berat tentang keluarga",
+        "Lengan cedera dan tidak boleh diluruskan"
+      ],
+      "optionsEn": [
+        "Always careless when doing things",
+        "Siding with outsiders instead of one's own people",
+        "Cares a lot about one's family",
+        "The arm is injured and cannot straighten"
+      ]
+    },
+    {
       "q": "下面哪一个熟语可以替代乙说的“孺子不可教也”？",
       "options": [
-        "八仙过海，各显神通",
-        "一目十行",
         "朽木不可雕",
-        "民以食为天"
+        "民以食为天",
+        "一目十行",
+        "八仙过海，各显神通"
       ],
       "marks": 1,
       "py": "xià miàn nǎ yí gè shú yǔ kě yǐ tì dài yǐ shuō de rú zi bù kě jiào yě",
       "optionsPy": [
-        "bā xiān guò hǎi gè xiǎn shén tōng",
-        "yí mù shí háng",
         "xiǔ mù bù kě diāo",
-        "mín yǐ shí wéi tiān"
+        "mín yǐ shí wéi tiān",
+        "yí mù shí háng",
+        "bā xiān guò hǎi gè xiǎn shén tōng"
       ],
       "ms": "Peribahasa manakah boleh menggantikan \"孺子不可教也\" (budak ini tidak boleh diajar) yang diucapkan Yi?",
       "en": "Which saying can replace Yi's \"this child cannot be taught\"?",
       "optionsMs": [
-        "Lapan dewa menyeberang laut, masing-masing tunjuk kebolehan",
-        "Membaca sepuluh baris sekali pandang",
         "Kayu reput tidak boleh diukir",
-        "Makanan paling penting bagi rakyat"
+        "Makanan paling penting bagi rakyat",
+        "Membaca sepuluh baris sekali pandang",
+        "Lapan dewa menyeberang laut, masing-masing tunjuk kebolehan"
       ],
       "optionsEn": [
-        "Eight Immortals cross the sea, each shows his power",
-        "Read ten lines at a glance",
         "Rotten wood cannot be carved",
-        "Food is the first need of the people"
+        "Food is the first need of the people",
+        "Read ten lines at a glance",
+        "Eight Immortals cross the sea, each shows his power"
       ]
     },
     {
       "q": "“迟钝”的反义词是什么？",
       "options": [
-        "整齐",
-        "灵敏",
+        "粗鲁",
         "准时",
-        "粗鲁"
+        "灵敏",
+        "整齐"
       ],
       "marks": 1,
       "py": "chí dùn de fǎn yì cí shì shén me",
       "optionsPy": [
-        "zhěng qí",
-        "líng mǐn",
+        "cū lǔ",
         "zhǔn shí",
-        "cū lǔ"
+        "líng mǐn",
+        "zhěng qí"
       ],
       "ms": "Apakah lawan kata bagi “迟钝”?",
       "en": "What is the opposite of “迟钝”?",
       "optionsMs": [
-        "kemas",
-        "tangkas dan cepat",
+        "kasar",
         "tepat masa",
-        "kasar"
+        "tangkas dan cepat",
+        "kemas"
       ],
       "optionsEn": [
-        "tidy",
-        "quick and alert",
+        "rude",
         "on time",
-        "rude"
+        "quick and alert",
+        "tidy"
       ]
     },
     {
       "q": "选词填空：这位服务员对每个客人都____，大家都称赞她。",
       "options": [
-        "日上三竿",
-        "彻夜难眠",
         "食不下咽",
-        "彬彬有礼"
+        "彬彬有礼",
+        "彻夜难眠",
+        "日上三竿"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng zhè wèi fú wù yuán duì měi gè kè rén dōu dà jiā dōu chēng zàn tā",
       "optionsPy": [
-        "rì shàng sān gān",
-        "chè yè nán mián",
         "shí bú xià yàn",
-        "bīn bīn yǒu lǐ"
+        "bīn bīn yǒu lǐ",
+        "chè yè nán mián",
+        "rì shàng sān gān"
       ],
       "ms": "Isi tempat kosong: Pelayan ini ____ kepada setiap pelanggan, semua orang memujinya.",
       "en": "Fill in the blank: This waitress is ____ to every customer, and everyone praises her.",
       "optionsMs": [
-        "matahari sudah tinggi (bangun lewat)",
-        "tidak dapat tidur sepanjang malam",
         "tidak lalu makan",
-        "sangat sopan"
+        "sangat sopan",
+        "tidak dapat tidur sepanjang malam",
+        "matahari sudah tinggi (bangun lewat)"
       ],
       "optionsEn": [
-        "late in the morning",
-        "unable to sleep all night",
         "unable to eat",
-        "very polite"
+        "very polite",
+        "unable to sleep all night",
+        "late in the morning"
+      ]
+    },
+    {
+      "q": "乙说“我有孙悟空的‘火眼金睛’”，意思是乙怎样？",
+      "options": [
+        "很喜欢孙悟空",
+        "眼睛生病发红",
+        "长得很像猴子",
+        "眼光非常锐利"
+      ],
+      "marks": 1,
+      "py": "yǐ shuō wǒ yǒu sūn wù kōng de huǒ yǎn jīn jīng yì si shì yǐ zěn yàng",
+      "optionsPy": [
+        "hěn xǐ huan sūn wù kōng",
+        "yǎn jīng shēng bìng fā hóng",
+        "zhǎng de hěn xiàng hóu zi",
+        "yǎn guāng fēi cháng ruì lì"
+      ],
+      "ms": "Yi berkata \"saya ada 'mata api mata emas' Sun Wukong\". Apakah maksudnya?",
+      "en": "Yi says she has Sun Wukong's \"fiery golden eyes\". What does this mean?",
+      "optionsMs": [
+        "Sangat suka Sun Wukong",
+        "Matanya sakit dan merah",
+        "Rupanya seperti monyet",
+        "Pandangannya tajam, semua dapat dilihat"
+      ],
+      "optionsEn": [
+        "She really likes Sun Wukong",
+        "Her eyes are sick and red",
+        "She looks like a monkey",
+        "Sharp-eyed, sees through everything"
       ]
     },
     {
@@ -441,30 +441,30 @@
     {
       "q": "小强有爱他的家人和舒服的家，却天天抱怨。可以用哪一句话形容他？",
       "options": [
-        "民以食为天",
         "胳膊肘儿朝外拐",
+        "民以食为天",
         "八仙过海，各显神通",
         "身在福中不知福"
       ],
       "marks": 1,
       "py": "xiǎo qiáng yǒu ài tā de jiā rén hé shū fu de jiā què tiān tiān bào yuàn kě yǐ yòng nǎ yí jù huà xíng róng tā",
       "optionsPy": [
-        "mín yǐ shí wéi tiān",
         "gē bó zhǒu er cháo wài guǎi",
+        "mín yǐ shí wéi tiān",
         "bā xiān guò hǎi gè xiǎn shén tōng",
         "shēn zài fú zhōng bù zhī fú"
       ],
       "ms": "Xiao Qiang ada keluarga yang menyayanginya dan rumah yang selesa, tetapi selalu merungut. Ungkapan manakah sesuai?",
       "en": "Xiaoqiang has a loving family and a comfy home, yet he complains daily. Which saying describes him?",
       "optionsMs": [
-        "makanan ialah keperluan utama rakyat",
         "menyebelahi orang luar, bukan keluarga sendiri",
+        "makanan ialah keperluan utama rakyat",
         "setiap orang menunjukkan kehebatan sendiri",
         "tidak sedar diri bertuah"
       ],
       "optionsEn": [
-        "food is the people’s first need",
         "side with outsiders",
+        "food is the people’s first need",
         "everyone shows their own special skill",
         "not know how lucky one is"
       ]

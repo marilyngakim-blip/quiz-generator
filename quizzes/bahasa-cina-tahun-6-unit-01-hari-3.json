@@ -7,155 +7,155 @@
     {
       "q": "“春风吹又生”中的“生”是什么意思？",
       "options": [
-        "学生",
-        "生长",
         "生病",
+        "生长",
+        "学生",
         "生气"
       ],
       "marks": 1,
       "py": "chūn fēng chuī yòu shēng zhōng de shēng shì shén me yì si",
       "optionsPy": [
-        "xué sheng",
-        "shēng zhǎng",
         "shēng bìng",
+        "shēng zhǎng",
+        "xué sheng",
         "shēng qì"
       ],
       "ms": "Apakah maksud “生” dalam “春风吹又生”?",
       "en": "What does “生” mean in “春风吹又生”?",
       "optionsMs": [
-        "murid",
-        "tumbuh",
         "sakit",
+        "tumbuh",
+        "murid",
         "marah"
       ],
       "optionsEn": [
-        "student",
-        "grow",
         "be ill",
+        "grow",
+        "student",
         "be angry"
       ]
     },
     {
       "q": "看完一部电影后，把自己的感想写下来，这篇文章叫做什么？",
       "options": [
-        "请假信",
-        "观后感",
         "说明书",
-        "日记"
+        "观后感",
+        "日记",
+        "请假信"
       ],
       "marks": 1,
       "py": "kàn wán yí bù diàn yǐng hòu bǎ zì jǐ de gǎn xiǎng xiě xià lái zhè piān wén zhāng jiào zuò shén me",
       "optionsPy": [
-        "qǐng jià xìn",
-        "guān hòu gǎn",
         "shuō míng shū",
-        "rì jì"
+        "guān hòu gǎn",
+        "rì jì",
+        "qǐng jià xìn"
       ],
       "ms": "Karangan tentang perasaan selepas menonton filem dipanggil apa?",
       "en": "What do we call a piece of writing about our feelings after watching a film?",
       "optionsMs": [
-        "surat tidak hadir",
-        "ulasan filem",
         "buku panduan",
-        "diari"
+        "ulasan filem",
+        "diari",
+        "surat tidak hadir"
       ],
       "optionsEn": [
-        "a leave letter",
-        "a film response",
         "a manual",
-        "a diary"
+        "a film response",
+        "a diary",
+        "a leave letter"
       ]
     },
     {
       "q": "“一岁一枯荣”中的“一岁”是指多久？",
       "options": [
         "一年",
-        "一个星期",
         "一天",
-        "一个月"
+        "一个月",
+        "一个星期"
       ],
       "marks": 1,
       "py": "yí suì yì kū róng zhōng de yí suì shì zhǐ duō jiǔ",
       "optionsPy": [
         "yì nián",
-        "yí gè xīng qī",
         "yì tiān",
-        "yí gè yuè"
+        "yí gè yuè",
+        "yí gè xīng qī"
       ],
       "ms": "Berapa lamakah “一岁” dalam “一岁一枯荣”?",
       "en": "How long is “一岁” in “一岁一枯荣”?",
       "optionsMs": [
         "satu tahun",
-        "satu minggu",
         "satu hari",
-        "satu bulan"
+        "satu bulan",
+        "satu minggu"
       ],
       "optionsEn": [
         "one year",
-        "one week",
         "one day",
-        "one month"
+        "one month",
+        "one week"
       ]
     },
     {
       "q": "《赋得古原草送别》中，“离离原上草”的下一句是什么？",
       "options": [
         "春风吹又生",
-        "萋萋满别情",
+        "晴翠接荒城",
         "一岁一枯荣",
-        "晴翠接荒城"
+        "萋萋满别情"
       ],
       "marks": 1,
       "py": "fù dé gǔ yuán cǎo sòng bié zhōng lí lí yuán shàng cǎo de xià yí jù shì shén me",
       "optionsPy": [
         "chūn fēng chuī yòu shēng",
-        "qī qī mǎn bié qíng",
+        "qíng cuì jiē huāng chéng",
         "yí suì yì kū róng",
-        "qíng cuì jiē huāng chéng"
+        "qī qī mǎn bié qíng"
       ],
       "ms": "Apakah baris selepas “离离原上草” dalam puisi ini?",
       "en": "Which line comes after “离离原上草” in the poem?",
       "optionsMs": [
         "angin bertiup, ia tumbuh lagi",
-        "rumput lebat penuh rasa berpisah",
+        "hijaunya bersambung ke kota tinggal",
         "setahun sekali layu dan segar semula",
-        "hijaunya bersambung ke kota tinggal"
+        "rumput lebat penuh rasa berpisah"
       ],
       "optionsEn": [
         "the spring wind blows and it grows again",
-        "the lush grass is full of parting feelings",
+        "its green reaches the ruined town",
         "once a year it withers and thrives",
-        "its green reaches the ruined town"
+        "the lush grass is full of parting feelings"
       ]
     },
     {
       "q": "古诗《赋得古原草送别》的作者是谁？",
       "options": [
+        "孟浩然",
         "李白",
         "杜甫",
-        "孟浩然",
         "白居易"
       ],
       "marks": 1,
       "py": "gǔ shī fù de gǔ yuán cǎo sòng bié de zuò zhě shì shuí",
       "optionsPy": [
+        "mèng hào rán",
         "lǐ bái",
         "dù fǔ",
-        "mèng hào rán",
         "bái jū yì"
       ],
       "ms": "Siapakah penulis puisi klasik 《赋得古原草送别》?",
       "en": "Who wrote the classical poem 'Grass on the Ancient Plain: A Farewell'?",
       "optionsMs": [
+        "Meng Haoran",
         "Li Bai",
         "Du Fu",
-        "Meng Haoran",
         "Bai Juyi"
       ],
       "optionsEn": [
+        "Meng Haoran",
         "Li Bai",
         "Du Fu",
-        "Meng Haoran",
         "Bai Juyi"
       ]
     },
@@ -163,133 +163,133 @@
       "q": "“离离原上草”中的“离离”写出了草的什么样子？",
       "options": [
         "长得很茂盛",
+        "又少又稀疏",
         "全部枯黄了",
-        "离开了草原",
-        "又少又稀疏"
+        "离开了草原"
       ],
       "marks": 1,
       "py": "lí lí yuán shàng cǎo zhōng de lí lí xiě chū le cǎo de shén me yàng zi",
       "optionsPy": [
         "zhǎng de hěn mào shèng",
+        "yòu shǎo yòu xī shū",
         "quán bù kū huáng le",
-        "lí kāi le cǎo yuán",
-        "yòu shǎo yòu xī shū"
+        "lí kāi le cǎo yuán"
       ],
       "ms": "“离离” dalam “离离原上草” menggambarkan rumput yang bagaimana?",
       "en": "What does “离离” tell us about the grass?",
       "optionsMs": [
         "tumbuh dengan subur",
+        "sedikit dan jarang",
         "semuanya kering",
-        "meninggalkan padang",
-        "sedikit dan jarang"
+        "meninggalkan padang"
       ],
       "optionsEn": [
         "growing thickly",
+        "few and thin",
         "all dried up",
-        "leaving the plain",
-        "few and thin"
+        "leaving the plain"
       ]
     },
     {
       "q": "写读后感时，应该先写什么？",
       "options": [
         "书的内容简介",
+        "书的价钱",
         "自己的感想",
-        "学到的道理",
-        "书的价钱"
+        "学到的道理"
       ],
       "marks": 1,
       "py": "xiě dú hòu gǎn shí yīng gāi xiān xiě shén me",
       "optionsPy": [
         "shū de nèi róng jiǎn jiè",
+        "shū de jià qián",
         "zì jǐ de gǎn xiǎng",
-        "xué dào de dào lǐ",
-        "shū de jià qián"
+        "xué dào de dào lǐ"
       ],
       "ms": "Semasa menulis ulasan buku, apakah yang patut ditulis dahulu?",
       "en": "What should you write first in a book response?",
       "optionsMs": [
         "ringkasan isi buku",
+        "harga buku",
         "perasaan sendiri",
-        "pengajaran",
-        "harga buku"
+        "pengajaran"
       ],
       "optionsEn": [
         "a summary of the book",
+        "the price of the book",
         "your own feelings",
-        "the lesson learnt",
-        "the price of the book"
+        "the lesson learnt"
       ]
     },
     {
       "q": "这首诗的题目里有“送别”，诗人写诗送给谁？",
       "options": [
+        "刚回家的父母",
         "生病的邻居",
-        "新来的老师",
         "要离开的朋友",
-        "刚回家的父母"
+        "新来的老师"
       ],
       "marks": 1,
       "py": "zhè shǒu shī de tí mù lǐ yǒu sòng bié shī rén xiě shī sòng gěi shuí",
       "optionsPy": [
+        "gāng huí jiā de fù mǔ",
         "shēng bìng de lín jū",
-        "xīn lái de lǎo shī",
         "yào lí kāi de péng you",
-        "gāng huí jiā de fù mǔ"
+        "xīn lái de lǎo shī"
       ],
       "ms": "Tajuk puisi ini ada “送别”. Untuk siapakah puisi ini ditulis?",
       "en": "The title has “送别”. Who is the poem for?",
       "optionsMs": [
+        "ibu bapa yang baru pulang",
         "jiran yang sakit",
-        "guru baharu",
         "kawan yang akan pergi",
-        "ibu bapa yang baru pulang"
+        "guru baharu"
       ],
       "optionsEn": [
+        "parents who have just come home",
         "a sick neighbour",
-        "a new teacher",
         "a friend who is leaving",
-        "parents who have just come home"
+        "a new teacher"
       ]
     },
     {
       "q": "“同学们，我们要合作____”句末应该用哪个标点符号，表示强烈的语气？",
       "options": [
-        "冒号（：）",
+        "逗号（，）",
         "叹号（！）",
-        "问号（？）",
-        "逗号（，）"
+        "冒号（：）",
+        "问号（？）"
       ],
       "marks": 1,
       "py": "tóng xué men wǒ men yào hé zuò jù mò yīng gāi yòng nǎ ge biāo diǎn fú hào biǎo shì qiáng liè de yǔ qì",
       "optionsPy": [
-        "mào hào",
+        "dòu hào",
         "tàn hào",
-        "wèn hào",
-        "dòu hào"
+        "mào hào",
+        "wèn hào"
       ],
       "ms": "Tanda baca manakah sesuai di hujung ayat ini untuk nada yang kuat?",
       "en": "Which punctuation mark shows strong feeling at the end of this sentence?",
       "optionsMs": [
-        "titik bertindih",
+        "koma",
         "tanda seru",
-        "tanda soal",
-        "koma"
+        "titik bertindih",
+        "tanda soal"
       ],
       "optionsEn": [
-        "colon",
+        "comma",
         "exclamation mark",
-        "question mark",
-        "comma"
+        "colon",
+        "question mark"
       ]
     },
     {
       "q": "哪一个句子没有错别字？",
       "options": [
+        "角马提高警惕，四伞走动。",
         "角马提高惊惕，四散走动。",
-        "角马题高警惕，四散走动。",
         "角马提高警惕，四散走动。",
-        "角马提高警惕，四伞走动。"
+        "角马题高警惕，四散走动。"
       ],
       "marks": 1,
       "py": "nǎ yí gè jù zi méi yǒu cuò bié zì",
@@ -348,40 +348,40 @@
     {
       "q": "讨论时，同学的意见和你的不一样，你应该先怎样做？",
       "options": [
+        "马上离开小组",
         "大声叫他闭嘴",
-        "假装没有听见",
         "耐心听他说完",
-        "马上离开小组"
+        "假装没有听见"
       ],
       "marks": 1,
       "py": "tǎo lùn shí tóng xué de yì jiàn hé nǐ de bù yí yàng nǐ yīng gāi xiān zěn yàng zuò",
       "optionsPy": [
+        "mǎ shàng lí kāi xiǎo zǔ",
         "dà shēng jiào tā bì zuǐ",
-        "jiǎ zhuāng méi yǒu tīng jiàn",
         "nài xīn tīng tā shuō wán",
-        "mǎ shàng lí kāi xiǎo zǔ"
+        "jiǎ zhuāng méi yǒu tīng jiàn"
       ],
       "ms": "Semasa berbincang, pendapat rakan berbeza daripada pendapat kamu. Apakah yang patut kamu buat dahulu?",
       "en": "Your friend has a different opinion in a discussion. What should you do first?",
       "optionsMs": [
+        "terus tinggalkan kumpulan",
         "jerit suruh dia diam",
-        "pura-pura tidak dengar",
         "dengar dengan sabar sehingga habis",
-        "terus tinggalkan kumpulan"
+        "pura-pura tidak dengar"
       ],
       "optionsEn": [
+        "leave the group at once",
         "shout at him to be quiet",
-        "pretend not to hear",
         "listen patiently until he finishes",
-        "leave the group at once"
+        "pretend not to hear"
       ]
     },
     {
       "q": "把句子排成通顺的一段话：①最后，大家选出最好的办法。②首先，组长说明要讨论的题目。③接着，每个人轮流说出意见。",
       "options": [
-        "①②③",
-        "③①②",
         "②①③",
+        "③①②",
+        "①②③",
         "②③①"
       ],
       "marks": 1,
@@ -410,31 +410,31 @@
     {
       "q": "小草和角马有什么共同点？",
       "options": [
-        "都生活在河水里",
-        "都害怕春天的风",
         "都喜欢单独生活",
+        "都害怕春天的风",
+        "都生活在河水里",
         "遇到困难也不放弃"
       ],
       "marks": 1,
       "py": "xiǎo cǎo hé jiǎo mǎ yǒu shén me gòng tóng diǎn",
       "optionsPy": [
-        "dōu shēng huó zài hé shuǐ lǐ",
-        "dōu hài pà chūn tiān de fēng",
         "dōu xǐ huan dān dú shēng huó",
+        "dōu hài pà chūn tiān de fēng",
+        "dōu shēng huó zài hé shuǐ lǐ",
         "yù dào kùn nan yě bú fàng qì"
       ],
       "ms": "Apakah persamaan antara rumput dalam puisi dengan wildebeest?",
       "en": "What do the grass in the poem and the wildebeest have in common?",
       "optionsMs": [
-        "hidup dalam sungai",
-        "takut angin musim bunga",
         "suka hidup bersendirian",
+        "takut angin musim bunga",
+        "hidup dalam sungai",
         "tidak berputus asa walaupun susah"
       ],
       "optionsEn": [
-        "They live in the river",
-        "They are afraid of the spring wind",
         "They like living alone",
+        "They are afraid of the spring wind",
+        "They live in the river",
         "They don’t give up when things are hard"
       ]
     },
@@ -442,31 +442,31 @@
       "q": "分组做作业时，组员意见不合。根据课文的启示，最好怎样做？",
       "options": [
         "耐心聆听后达成共识",
+        "坚持己见，不理别人",
         "退出小组自己完成",
-        "让老师替我们决定",
-        "坚持己见，不理别人"
+        "让老师替我们决定"
       ],
       "marks": 1,
       "py": "fēn zǔ zuò zuò yè shí zǔ yuán yì jiàn bù hé gēn jù kè wén de qǐ shì zuì hǎo zěn yàng zuò",
       "optionsPy": [
         "nài xīn líng tīng hòu dá chéng gòng shí",
+        "jiān chí jǐ jiàn bù lǐ bié rén",
         "tuì chū xiǎo zǔ zì jǐ wán chéng",
-        "ràng lǎo shī tì wǒ men jué dìng",
-        "jiān chí jǐ jiàn bù lǐ bié rén"
+        "ràng lǎo shī tì wǒ men jué dìng"
       ],
       "ms": "Semasa membuat tugasan berkumpulan, ahli kumpulan tidak sependapat. Berdasarkan pengajaran teks, apakah tindakan terbaik?",
       "en": "During a group assignment, members disagree. Based on the lesson of the text, what is the best thing to do?",
       "optionsMs": [
         "Mendengar dengan sabar dan mencapai kata sepakat",
+        "Berkeras dengan pendapat sendiri",
         "Keluar dari kumpulan dan buat sendiri",
-        "Biar guru buat keputusan",
-        "Berkeras dengan pendapat sendiri"
+        "Biar guru buat keputusan"
       ],
       "optionsEn": [
         "Listen patiently and reach agreement",
+        "Insist on your own view and ignore others",
         "Leave the group and do it alone",
-        "Let the teacher decide for us",
-        "Insist on your own view and ignore others"
+        "Let the teacher decide for us"
       ]
     }
   ]

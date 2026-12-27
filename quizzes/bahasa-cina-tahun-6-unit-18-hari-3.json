@@ -7,40 +7,40 @@
     {
       "q": "写日记时，第一行要写什么？",
       "options": [
-        "朋友的地址和电话",
         "文章一共有几个字",
         "信的称呼和祝词",
+        "朋友的地址和电话",
         "日期、星期和天气"
       ],
       "marks": 1,
       "py": "xiě rì jì shí dì yī háng yào xiě shén me",
       "optionsPy": [
-        "péng you de dì zhǐ hé diàn huà",
         "wén zhāng yí gòng yǒu jǐ gè zì",
         "xìn de chēng hu hé zhù cí",
+        "péng you de dì zhǐ hé diàn huà",
         "rì qī xīng qī hé tiān qì"
       ],
       "ms": "Apakah yang ditulis pada baris pertama diari?",
       "en": "What goes on the first line of a diary entry?",
       "optionsMs": [
-        "alamat dan telefon kawan",
         "bilangan perkataan",
         "sapaan dan ucapan surat",
+        "alamat dan telefon kawan",
         "tarikh, hari dan cuaca"
       ],
       "optionsEn": [
-        "a friend’s address and phone",
         "the number of words",
         "the greeting and good wishes",
+        "a friend’s address and phone",
         "the date, day and weather"
       ]
     },
     {
       "q": "“花重____官城”，空格应该填哪个字？",
       "options": [
-        "绵",
-        "锦",
         "锅",
+        "锦",
+        "绵",
         "棉"
       ],
       "marks": 1,
@@ -69,49 +69,49 @@
     {
       "q": "《薪火相传》是用什么形式写成的？",
       "options": [
-        "诗歌",
         "书信",
+        "剧本",
         "日记",
-        "剧本"
+        "诗歌"
       ],
       "marks": 1,
       "py": "xīn huǒ xiāng chuán shì yòng shén me xíng shì xiě chéng de",
       "optionsPy": [
-        "shī gē",
         "shū xìn",
+        "jù běn",
         "rì jì",
-        "jù běn"
+        "shī gē"
       ],
       "ms": "Teks 《薪火相传》 ditulis dalam bentuk apa?",
       "en": "In what form is the text written?",
       "optionsMs": [
-        "Puisi",
         "Surat",
+        "Skrip drama",
         "Diari",
-        "Skrip drama"
+        "Puisi"
       ],
       "optionsEn": [
-        "A poem",
         "A letter",
+        "A play script",
         "A diary",
-        "A play script"
+        "A poem"
       ]
     },
     {
       "q": "哪个词语的意思是“sopan dan lemah lembut”？",
       "options": [
         "斯斯文文",
-        "生生不息",
         "至关重要",
-        "大功告成"
+        "大功告成",
+        "生生不息"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "sī sī wén wén",
-        "shēng shēng bù xī",
         "zhì guān zhòng yào",
-        "dà gōng gào chéng"
+        "dà gōng gào chéng",
+        "shēng shēng bù xī"
       ],
       "ms": "Perkataan manakah bermaksud “sopan dan lemah lembut”?",
       "en": "Which word means “gentle and refined”?",
@@ -132,8 +132,8 @@
       "q": "“随风____入夜”，空格应该填哪个字？",
       "options": [
         "潜",
-        "浅",
         "钱",
+        "浅",
         "前"
       ],
       "marks": 1,
@@ -162,8 +162,8 @@
     {
       "q": "“大功告成”在马来文里是什么意思？",
       "options": [
-        "sindiran tajam",
         "sopan dan lemah lembut",
+        "sindiran tajam",
         "usaha dahulu menjadi sia-sia",
         "kerja besar selesai"
       ],
@@ -193,30 +193,30 @@
     {
       "q": "“好雨知时节”的下一句是什么？",
       "options": [
-        "润物细无声",
         "花重锦官城",
+        "润物细无声",
         "当春乃发生",
         "江船火独明"
       ],
       "marks": 1,
       "py": "hǎo yǔ zhī shí jié de xià yí jù shì shén me",
       "optionsPy": [
-        "rùn wù xì wú shēng",
         "huā zhòng jǐn guān chéng",
+        "rùn wù xì wú shēng",
         "dāng chūn nǎi fā shēng",
         "jiāng chuán huǒ dú míng"
       ],
       "ms": "Apakah baris selepas “好雨知时节”?",
       "en": "Which line follows “好雨知时节”?",
       "optionsMs": [
-        "membasahi alam tanpa bunyi",
         "bunga berat memenuhi kota Jinguan",
+        "membasahi alam tanpa bunyi",
         "turun tepat pada musim bunga",
         "hanya lampu perahu di sungai bercahaya"
       ],
       "optionsEn": [
-        "moistening all things without a sound",
         "flowers heavy with rain fill the city",
+        "moistening all things without a sound",
         "it comes just when spring arrives",
         "only the boat’s light shines on the river"
       ]
@@ -225,17 +225,17 @@
       "q": "哪个词语的意思是“debu arang”？",
       "options": [
         "炭粉",
-        "繁琐",
         "炭窑",
-        "辍学"
+        "辍学",
+        "繁琐"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "tàn fěn",
-        "fán suǒ",
         "tàn yáo",
-        "chuò xué"
+        "chuò xué",
+        "fán suǒ"
       ],
       "ms": "Perkataan manakah bermaksud “debu arang”?",
       "en": "Which word means “charcoal dust”?",
@@ -256,8 +256,8 @@
       "q": "“润物细____声”，空格应该填哪个字？",
       "options": [
         "舞",
-        "吴",
         "五",
+        "吴",
         "无"
       ],
       "marks": 1,
@@ -286,31 +286,31 @@
     {
       "q": "哪一则最像“流水账”？",
       "options": [
-        "我第一次学会骑脚车，开心得跳起来。",
-        "我起床、吃饭、上学、回家、睡觉。",
         "帮老伯伯推车后，我明白了助人的快乐。",
+        "我起床、吃饭、上学、回家、睡觉。",
+        "我第一次学会骑脚车，开心得跳起来。",
         "看见奶奶的白发，我心里很难过。"
       ],
       "marks": 1,
       "py": "nǎ yì zé zuì xiàng liú shuǐ zhàng",
       "optionsPy": [
-        "wǒ dì yī cì xué huì qí jiǎo chē kāi xīn dé tiào qǐ lái",
-        "wǒ qǐ chuáng chī fàn shàng xué huí jiā shuì jiào",
         "bāng lǎo bó bo tuī chē hòu wǒ míng bai le zhù rén de kuài lè",
+        "wǒ qǐ chuáng chī fàn shàng xué huí jiā shuì jiào",
+        "wǒ dì yī cì xué huì qí jiǎo chē kāi xīn dé tiào qǐ lái",
         "kàn jiàn nǎi nai de bái fà wǒ xīn lǐ hěn nán guò"
       ],
       "ms": "Catatan manakah paling mirip senarai aktiviti yang membosankan?",
       "en": "Which entry is most like a dull list of events?",
       "optionsMs": [
-        "Kali pertama saya pandai menunggang basikal, saya melompat gembira.",
-        "Saya bangun, makan, ke sekolah, pulang, tidur.",
         "Selepas menolak kereta pakcik tua, saya faham kegembiraan membantu.",
+        "Saya bangun, makan, ke sekolah, pulang, tidur.",
+        "Kali pertama saya pandai menunggang basikal, saya melompat gembira.",
         "Melihat uban nenek, hati saya sedih."
       ],
       "optionsEn": [
-        "I learnt to ride a bicycle and jumped for joy.",
-        "I got up, ate, went to school, came home, slept.",
         "After helping an old man push his car, I understood the joy of helping.",
+        "I got up, ate, went to school, came home, slept.",
+        "I learnt to ride a bicycle and jumped for joy.",
         "Seeing Grandma’s white hair made me sad."
       ]
     },
@@ -318,40 +318,40 @@
       "q": "“好雨知时节”把雨当作人来写，这是什么修辞手法？",
       "options": [
         "拟人",
-        "反复",
         "夸张",
-        "引用"
+        "引用",
+        "反复"
       ],
       "marks": 1,
       "py": "hǎo yǔ zhī shí jié bǎ yǔ dàng zuò rén lái xiě zhè shì shén me xiū cí shǒu fǎ",
       "optionsPy": [
         "nǐ rén",
-        "fǎn fù",
         "kuā zhāng",
-        "yǐn yòng"
+        "yǐn yòng",
+        "fǎn fù"
       ],
       "ms": "“好雨知时节” menulis hujan seperti manusia yang tahu masanya. Apakah gaya bahasanya?",
       "en": "“好雨知时节” treats the rain like a person. What technique is this?",
       "optionsMs": [
         "personifikasi",
-        "pengulangan",
         "hiperbola",
-        "petikan"
+        "petikan",
+        "pengulangan"
       ],
       "optionsEn": [
         "personification",
-        "repetition",
         "exaggeration",
-        "quotation"
+        "quotation",
+        "repetition"
       ]
     },
     {
       "q": "“新”是哪一个字的本字？",
       "options": [
         "薪",
-        "星",
+        "心",
         "亲",
-        "心"
+        "星"
       ],
       "marks": 1,
       "py": "xīn shì nǎ yí gè zì de běn zì",
@@ -365,45 +365,45 @@
       "en": "“新” is the original form of which character?",
       "optionsMs": [
         "(xīn) kayu api",
-        "(xīng) bintang",
+        "(xīn) hati",
         "(qīn) saudara",
-        "(xīn) hati"
+        "(xīng) bintang"
       ],
       "optionsEn": [
         "(xīn) firewood",
-        "(xīng) star",
+        "(xīn) heart",
         "(qīn) relative",
-        "(xīn) heart"
+        "(xīng) star"
       ]
     },
     {
       "q": "“江船火独明”说明夜晚怎样？",
       "options": [
-        "街上灯火通明，很热闹",
-        "天已经亮了，太阳出来了",
         "江边着火了，十分危险",
+        "天已经亮了，太阳出来了",
+        "街上灯火通明，很热闹",
         "四周很黑，只有船上有灯"
       ],
       "marks": 1,
       "py": "jiāng chuán huǒ dú míng shuō míng yè wǎn zěn yàng",
       "optionsPy": [
-        "jiē shàng dēng huǒ tōng míng hěn rè nao",
-        "tiān yǐ jīng liàng le tài yáng chū lái le",
         "jiāng biān zháo huǒ le shí fēn wēi xiǎn",
+        "tiān yǐ jīng liàng le tài yáng chū lái le",
+        "jiē shàng dēng huǒ tōng míng hěn rè nao",
         "sì zhōu hěn hēi zhǐ yǒu chuán shàng yǒu dēng"
       ],
       "ms": "“江船火独明” menunjukkan malam itu bagaimana?",
       "en": "What does “江船火独明” tell us about the night?",
       "optionsMs": [
-        "jalan terang-benderang dan meriah",
-        "hari sudah cerah",
         "tepi sungai terbakar dan berbahaya",
+        "hari sudah cerah",
+        "jalan terang-benderang dan meriah",
         "sekeliling gelap, hanya perahu berlampu"
       ],
       "optionsEn": [
-        "The streets are brightly lit",
-        "It is already daybreak",
         "The riverside is on fire",
+        "It is already daybreak",
+        "The streets are brightly lit",
         "It is dark all round; only the boat has a light"
       ]
     },
@@ -412,30 +412,30 @@
       "options": [
         "遗民泪尽胡尘里，南望王师又一年",
         "随风潜入夜，润物细无声",
-        "千锤万击出深山，烈火焚烧若等闲",
-        "山外青山楼外楼，西湖歌舞几时休"
+        "山外青山楼外楼，西湖歌舞几时休",
+        "千锤万击出深山，烈火焚烧若等闲"
       ],
       "marks": 1,
       "py": "bà ba mā ma měi tiān mò mò de zhào gù wǒ men kě yǐ yòng nǎ yí jù shī lái xíng róng tā men de ài",
       "optionsPy": [
         "yí mín lèi jìn hú chén lǐ nán wàng wáng shī yòu yì nián",
         "suí fēng qián rù yè rùn wù xì wú shēng",
-        "qiān chuí wàn jī chū shēn shān liè huǒ fén shāo ruò děng xián",
-        "shān wài qīng shān lóu wài lóu xī hú gē wǔ jǐ shí xiū"
+        "shān wài qīng shān lóu wài lóu xī hú gē wǔ jǐ shí xiū",
+        "qiān chuí wàn jī chū shēn shān liè huǒ fén shāo ruò děng xián"
       ],
       "ms": "Ibu bapa menjaga kita setiap hari tanpa berkata apa-apa. Baris puisi manakah menggambarkan kasih mereka?",
       "en": "Our parents quietly look after us every day. Which line describes their love?",
       "optionsMs": [
         "rakyat kering air mata, memandang ke selatan menunggu tentera setahun lagi",
         "datang senyap bersama angin malam, membasahi alam tanpa bunyi",
-        "dipukul beribu kali keluar dari gunung, dibakar api pun dianggap biasa",
-        "gunung di sebalik gunung; bilakah tarian di Tasik Barat berhenti"
+        "gunung di sebalik gunung; bilakah tarian di Tasik Barat berhenti",
+        "dipukul beribu kali keluar dari gunung, dibakar api pun dianggap biasa"
       ],
       "optionsEn": [
         "the people have wept dry, looking south for the army another year",
         "slipping in with the night wind, moistening all without a sound",
-        "hammered out of the deep hills, raging fire seems nothing",
-        "hills beyond hills; when will the songs on West Lake end"
+        "hills beyond hills; when will the songs on West Lake end",
+        "hammered out of the deep hills, raging fire seems nothing"
       ]
     },
     {

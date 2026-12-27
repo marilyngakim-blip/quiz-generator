@@ -7,155 +7,155 @@
     {
       "q": "在《薪火相传》中，炭窑是用什么砌成的？",
       "options": [
-        "竹子和稻草",
+        "木板和铁钉",
         "石头和水泥",
         "红砖和黄泥",
-        "木板和铁钉"
+        "竹子和稻草"
       ],
       "marks": 1,
       "py": "zài xīn huǒ xiāng chuán zhōng tàn yáo shì yòng shén me qì chéng de",
       "optionsPy": [
-        "zhú zi hé dào cǎo",
+        "mù bǎn hé tiě dīng",
         "shí tou hé shuǐ ní",
         "hóng zhuān hé huáng ní",
-        "mù bǎn hé tiě dīng"
+        "zhú zi hé dào cǎo"
       ],
       "ms": "Dalam teks 《薪火相传》, relau arang dibina daripada apa?",
       "en": "In the text, what is the charcoal kiln built from?",
       "optionsMs": [
-        "Buluh dan jerami",
+        "Papan dan paku besi",
         "Batu dan simen",
         "Bata merah dan tanah liat kuning",
-        "Papan dan paku besi"
+        "Buluh dan jerami"
       ],
       "optionsEn": [
-        "Bamboo and straw",
+        "Wooden planks and iron nails",
         "Stone and cement",
         "Red bricks and yellow clay",
-        "Wooden planks and iron nails"
+        "Bamboo and straw"
       ]
     },
     {
       "q": "在《薪火相传》中，爸爸从哪里载出一船的红树桐？",
       "options": [
-        "高山上",
         "油棕园",
         "橡胶园",
+        "高山上",
         "沼泽林"
       ],
       "marks": 1,
       "py": "zài xīn huǒ xiāng chuán zhōng bà ba cóng nǎ lǐ zài chū yì chuán de hóng shù tóng",
       "optionsPy": [
-        "gāo shān shàng",
         "yóu zōng yuán",
         "xiàng jiāo yuán",
+        "gāo shān shàng",
         "zhǎo zé lín"
       ],
       "ms": "Dalam teks 《薪火相传》, dari manakah ayah membawa keluar sebuah bot penuh batang kayu bakau?",
       "en": "In the text, where did Father bring a boatload of mangrove logs from?",
       "optionsMs": [
-        "Atas gunung",
         "Ladang kelapa sawit",
         "Ladang getah",
+        "Atas gunung",
         "Hutan paya"
       ],
       "optionsEn": [
-        "The mountains",
         "An oil palm estate",
         "A rubber estate",
+        "The mountains",
         "The swamp forest"
       ]
     },
     {
       "q": "在《薪火相传》中，炭窑的温度过高会有什么结果？",
       "options": [
-        "木炭品质更好",
+        "木炭变得更重",
         "炭窑马上冷却",
         "树桐炭化成白灰",
-        "木炭变得更重"
+        "木炭品质更好"
       ],
       "marks": 1,
       "py": "zài xīn huǒ xiāng chuán zhōng tàn yáo de wēn dù guò gāo huì yǒu shén me jié guǒ",
       "optionsPy": [
-        "mù tàn pǐn zhì gèng hǎo",
+        "mù tàn biàn de gèng zhòng",
         "tàn yáo mǎ shàng lěng què",
         "shù tóng tàn huà chéng bái huī",
-        "mù tàn biàn de gèng zhòng"
+        "mù tàn pǐn zhì gèng hǎo"
       ],
       "ms": "Dalam teks 《薪火相传》, apakah akibatnya jika suhu dalam relau arang terlalu tinggi?",
       "en": "In the text, what happens if the charcoal kiln gets too hot?",
       "optionsMs": [
-        "Mutu arang lebih baik",
+        "Arang menjadi lebih berat",
         "Relau terus menjadi sejuk",
         "Kayu menjadi abu putih",
-        "Arang menjadi lebih berat"
+        "Mutu arang lebih baik"
       ],
       "optionsEn": [
-        "The charcoal is of better quality",
+        "The charcoal becomes heavier",
         "The kiln cools down at once",
         "The logs turn into white ash",
-        "The charcoal becomes heavier"
+        "The charcoal is of better quality"
       ]
     },
     {
       "q": "根据第十八课的汉字演变，“薪”的本义是什么？",
       "options": [
-        "薪水",
+        "树叶",
         "柴火",
-        "新的",
-        "树叶"
+        "薪水",
+        "新的"
       ],
       "marks": 1,
       "py": "gēn jù dì shí bā kè de hàn zì yǎn biàn xīn de běn yì shì shén me",
       "optionsPy": [
-        "xīn shuǐ",
+        "shù yè",
         "chái huǒ",
-        "xīn de",
-        "shù yè"
+        "xīn shuǐ",
+        "xīn de"
       ],
       "ms": "Berdasarkan bahagian evolusi aksara Cina dalam unit 18, apakah maksud asal aksara 薪?",
       "en": "According to the character-evolution section of Unit 18, what is the original meaning of 薪?",
       "optionsMs": [
-        "Gaji",
+        "Daun pokok",
         "Kayu api",
-        "Baharu",
-        "Daun pokok"
+        "Gaji",
+        "Baharu"
       ],
       "optionsEn": [
-        "Salary",
+        "Leaves",
         "Firewood",
-        "New",
-        "Leaves"
+        "Salary",
+        "New"
       ]
     },
     {
       "q": "炭窑点火以后，每隔多久就要添一次柴？",
       "options": [
         "一至两个小时",
-        "一至两天",
         "一个星期",
+        "一至两天",
         "五至十分钟"
       ],
       "marks": 1,
       "py": "tàn yáo diǎn huǒ yǐ hòu měi gé duō jiǔ jiù yào tiān yí cì chái",
       "optionsPy": [
         "yí zhì liǎng gè xiǎo shí",
-        "yí zhì liǎng tiān",
         "yí gè xīng qī",
+        "yí zhì liǎng tiān",
         "wǔ zhì shí fēn zhōng"
       ],
       "ms": "Selepas relau dinyalakan, berapa kerap kayu api perlu ditambah?",
       "en": "Once the kiln is lit, how often must firewood be added?",
       "optionsMs": [
         "satu hingga dua jam",
-        "satu hingga dua hari",
         "seminggu",
+        "satu hingga dua hari",
         "lima hingga sepuluh minit"
       ],
       "optionsEn": [
         "every one to two hours",
-        "every one to two days",
         "once a week",
+        "every one to two days",
         "every five to ten minutes"
       ]
     },
@@ -163,30 +163,30 @@
       "q": "作者把称好的木炭装进什么里面？",
       "options": [
         "纸船",
-        "玻璃瓶",
         "铁桶",
+        "玻璃瓶",
         "包装袋"
       ],
       "marks": 1,
       "py": "zuò zhě bǎ chēng hǎo de mù tàn zhuāng jìn shén me lǐ miàn",
       "optionsPy": [
         "zhǐ chuán",
-        "bō li píng",
         "tiě tǒng",
+        "bō li píng",
         "bāo zhuāng dài"
       ],
       "ms": "Penulis memasukkan arang yang sudah ditimbang ke dalam apa?",
       "en": "What did the writer put the weighed charcoal into?",
       "optionsMs": [
         "perahu kertas",
-        "botol kaca",
         "tong besi",
+        "botol kaca",
         "beg pembungkus"
       ],
       "optionsEn": [
         "paper boats",
-        "glass bottles",
         "iron drums",
+        "glass bottles",
         "packing bags"
       ]
     },
@@ -194,30 +194,30 @@
       "q": "在《薪火相传》中，作者看到女员工在做什么工作？",
       "options": [
         "削掉树桐的外皮",
-        "开卡车运木炭",
         "驾船载运树桐",
+        "开卡车运木炭",
         "给炭窑点火"
       ],
       "marks": 1,
       "py": "zài xīn huǒ xiāng chuán zhōng zuò zhě kàn dào nǚ yuán gōng zài zuò shén me gōng zuò",
       "optionsPy": [
         "xiāo diào shù tóng de wài pí",
-        "kāi kǎ chē yùn mù tàn",
         "jià chuán zài yùn shù tóng",
+        "kāi kǎ chē yùn mù tàn",
         "gěi tàn yáo diǎn huǒ"
       ],
       "ms": "Dalam teks 《薪火相传》, apakah kerja yang dilakukan oleh pekerja wanita yang dilihat oleh penulis?",
       "en": "In the text, what work did the author see the female workers doing?",
       "optionsMs": [
         "Mengupas kulit batang kayu",
-        "Memandu lori mengangkut arang",
         "Memandu bot mengangkut kayu",
+        "Memandu lori mengangkut arang",
         "Menyalakan api relau"
       ],
       "optionsEn": [
         "Peeling the bark off the logs",
-        "Driving a lorry to carry charcoal",
         "Driving the boat to carry logs",
+        "Driving a lorry to carry charcoal",
         "Lighting the kiln fire"
       ]
     },
@@ -255,31 +255,31 @@
     {
       "q": "爸爸当年为什么中学就辍学？",
       "options": [
-        "因为他不喜欢老师",
         "为了到外国去旅行",
         "因为学校离家太远",
+        "因为他不喜欢老师",
         "为了接手炭厂生意"
       ],
       "marks": 1,
       "py": "bà ba dāng nián wèi shén me zhōng xué jiù chuò xué",
       "optionsPy": [
-        "yīn wèi tā bù xǐ huan lǎo shī",
         "wèi le dào wài guó qù lǚ xíng",
         "yīn wèi xué xiào lí jiā tài yuǎn",
+        "yīn wèi tā bù xǐ huan lǎo shī",
         "wèi le jiē shǒu tàn chǎng shēng yì"
       ],
       "ms": "Mengapakah ayah berhenti sekolah menengah dahulu?",
       "en": "Why did Dad leave secondary school?",
       "optionsMs": [
-        "kerana dia tidak suka guru",
         "untuk melancong ke luar negara",
         "kerana sekolah terlalu jauh",
+        "kerana dia tidak suka guru",
         "untuk mengambil alih perniagaan arang"
       ],
       "optionsEn": [
-        "because he disliked his teachers",
         "to travel abroad",
         "because school was too far",
+        "because he disliked his teachers",
         "to take over the charcoal business"
       ]
     },
@@ -381,30 +381,30 @@
       "options": [
         "要尊重付出劳力的工人",
         "体力活儿只适合男人做",
-        "做事要快，不必细心",
-        "读书不重要，早点工作"
+        "读书不重要，早点工作",
+        "做事要快，不必细心"
       ],
       "marks": 1,
       "py": "cóng xīn huǒ xiāng chuán zhōng wǒ men kě yǐ dé dào shén me qǐ shì",
       "optionsPy": [
         "yào zūn zhòng fù chū láo lì de gōng rén",
         "tǐ lì huó er zhǐ shì hé nán rén zuò",
-        "zuò shì yào kuài bú bì xì xīn",
-        "dú shū bú zhòng yào zǎo diǎn gōng zuò"
+        "dú shū bú zhòng yào zǎo diǎn gōng zuò",
+        "zuò shì yào kuài bú bì xì xīn"
       ],
       "ms": "Apakah pengajaran yang dapat diperoleh daripada teks 《薪火相传》?",
       "en": "What lesson can we learn from the text?",
       "optionsMs": [
         "Kita perlu menghormati pekerja yang bertungkus-lumus",
         "Kerja berat hanya sesuai untuk lelaki",
-        "Buat kerja cepat, tidak perlu teliti",
-        "Belajar tidak penting, bekerjalah awal"
+        "Belajar tidak penting, bekerjalah awal",
+        "Buat kerja cepat, tidak perlu teliti"
       ],
       "optionsEn": [
         "We should respect workers who do hard labour",
         "Hard labour is only for men",
-        "Work fast, no need to be careful",
-        "Studying is unimportant, start work early"
+        "Studying is unimportant, start work early",
+        "Work fast, no need to be careful"
       ]
     },
     {
@@ -412,61 +412,61 @@
       "options": [
         "爸爸的衣服总是五颜六色",
         "在辛苦的制炭业中活出精彩",
-        "爸爸喜欢把炭窑涂上颜色",
-        "爸爸晚上在黑暗中工作"
+        "爸爸晚上在黑暗中工作",
+        "爸爸喜欢把炭窑涂上颜色"
       ],
       "marks": 1,
       "py": "zuò zhě shuō bà ba zài hēi sè shì jiè zhōng huó chū mǎn shì sè cǎi de rén shēng zhè shì zhǐ shén me",
       "optionsPy": [
         "bà ba de yī fú zǒng shì wǔ yán liù sè",
         "zài xīn kǔ de zhì tàn yè zhōng huó chū jīng cǎi",
-        "bà ba xǐ huan bǎ tàn yáo tú shàng yán sè",
-        "bà ba wǎn shàng zài hēi àn zhōng gōng zuò"
+        "bà ba wǎn shàng zài hēi àn zhōng gōng zuò",
+        "bà ba xǐ huan bǎ tàn yáo tú shàng yán sè"
       ],
       "ms": "Penulis berkata ayah menjalani 'kehidupan penuh warna' dalam 'dunia hitam'. Apakah maksudnya?",
       "en": "The author says Father lives 'a colourful life' in a 'black world'. What does this mean?",
       "optionsMs": [
         "Pakaian ayah sentiasa berwarna-warni",
         "Ayah menjalani hidup bermakna dalam kerja membuat arang yang sukar",
-        "Ayah suka mengecat relau arang",
-        "Ayah bekerja dalam gelap pada waktu malam"
+        "Ayah bekerja dalam gelap pada waktu malam",
+        "Ayah suka mengecat relau arang"
       ],
       "optionsEn": [
         "Father's clothes are always colourful",
         "Father lives a rich, meaningful life in the hard charcoal trade",
-        "Father likes to paint the kilns",
-        "Father works in the dark at night"
+        "Father works in the dark at night",
+        "Father likes to paint the kilns"
       ]
     },
     {
       "q": "课文结尾“我期许这行业薪火相传、生生不息”表达了作者怎样的心愿？",
       "options": [
         "希望窑火永远不要点燃",
-        "希望自己将来当上老师",
+        "希望炭厂尽快关门停业",
         "希望制炭业一代代传下去",
-        "希望炭厂尽快关门停业"
+        "希望自己将来当上老师"
       ],
       "marks": 1,
       "py": "kè wén jié wěi wǒ qī xǔ zhè háng yè xīn huǒ xiāng chuán shēng shēng bù xī biǎo dá le zuò zhě zěn yàng de xīn yuàn",
       "optionsPy": [
         "xī wàng yáo huǒ yǒng yuǎn bú yào diǎn rán",
-        "xī wàng zì jǐ jiāng lái dāng shàng lǎo shī",
+        "xī wàng tàn chǎng jǐn kuài guān mén tíng yè",
         "xī wàng zhì tàn yè yí dài dài chuán xià qù",
-        "xī wàng tàn chǎng jǐn kuài guān mén tíng yè"
+        "xī wàng zì jǐ jiāng lái dāng shàng lǎo shī"
       ],
       "ms": "Ayat penutup 'saya berharap industri ini 薪火相传、生生不息' menyatakan harapan penulis yang bagaimana?",
       "en": "The ending 'I hope this trade 薪火相传、生生不息' expresses what wish of the author?",
       "optionsMs": [
         "Berharap api relau tidak pernah dinyalakan",
-        "Berharap menjadi guru pada masa depan",
+        "Berharap kilang arang ditutup segera",
         "Berharap industri arang diwarisi dari generasi ke generasi",
-        "Berharap kilang arang ditutup segera"
+        "Berharap menjadi guru pada masa depan"
       ],
       "optionsEn": [
         "Hopes the kiln fire is never lit",
-        "Hopes to become a teacher in future",
+        "Hopes the factory closes soon",
         "Hopes the charcoal trade is passed down generation after generation",
-        "Hopes the factory closes soon"
+        "Hopes to become a teacher in future"
       ]
     }
   ]

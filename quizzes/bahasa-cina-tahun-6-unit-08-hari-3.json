@@ -8,17 +8,17 @@
       "q": "“一____马路”，应该填哪个量词？",
       "options": [
         "只",
-        "根",
+        "本",
         "条",
-        "本"
+        "根"
       ],
       "marks": 1,
       "py": "yī mǎ lù yīng gāi tián nǎ ge liàng cí",
       "optionsPy": [
         "zhǐ",
-        "gēn",
+        "běn",
         "tiáo",
-        "běn"
+        "gēn"
       ],
       "ms": "Penjodoh bilangan manakah sesuai untuk “马路” (jalan raya)?",
       "en": "Which measure word goes with “马路” (road)?",
@@ -39,17 +39,17 @@
       "q": "“一____头发”，应该填哪个量词？",
       "options": [
         "张",
-        "条",
+        "座",
         "根",
-        "座"
+        "条"
       ],
       "marks": 1,
       "py": "yī tóu fa yīng gāi tián nǎ ge liàng cí",
       "optionsPy": [
         "zhāng",
-        "tiáo",
+        "zuò",
         "gēn",
-        "zuò"
+        "tiáo"
       ],
       "ms": "Penjodoh bilangan manakah sesuai untuk “头发” (rambut)?",
       "en": "Which measure word goes with “头发” (hair)?",
@@ -69,17 +69,17 @@
     {
       "q": "“一____裤子”，应该填哪个量词？",
       "options": [
-        "根",
-        "条",
         "辆",
+        "条",
+        "根",
         "朵"
       ],
       "marks": 1,
       "py": "yī kù zi yīng gāi tián nǎ ge liàng cí",
       "optionsPy": [
-        "gēn",
-        "tiáo",
         "liàng",
+        "tiáo",
+        "gēn",
         "duǒ"
       ],
       "ms": "Penjodoh bilangan manakah sesuai untuk “裤子” (seluar)?",
@@ -100,18 +100,18 @@
     {
       "q": "哪个词语的意思是“bersyukur”？",
       "options": [
-        "诚恳",
         "羞涩",
+        "温暖",
         "感恩",
-        "温暖"
+        "诚恳"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "chéng kěn",
         "xiū sè",
+        "wēn nuǎn",
         "gǎn ēn",
-        "wēn nuǎn"
+        "chéng kěn"
       ],
       "ms": "Perkataan manakah bermaksud “bersyukur”?",
       "en": "Which word means “be grateful”?",
@@ -131,17 +131,17 @@
     {
       "q": "“一____针”，应该填哪个量词？",
       "options": [
-        "条",
         "棵",
         "间",
+        "条",
         "根"
       ],
       "marks": 1,
       "py": "yī zhēn yīng gāi tián nǎ ge liàng cí",
       "optionsPy": [
-        "tiáo",
         "kē",
         "jiān",
+        "tiáo",
         "gēn"
       ],
       "ms": "Penjodoh bilangan manakah sesuai untuk “针” (jarum)?",
@@ -163,153 +163,153 @@
       "q": "“妈妈的爱像一根蜡烛的光，照亮我们，温暖了我们的心。”这个句子用了什么修辞手法？",
       "options": [
         "比喻",
-        "反问",
+        "拟人",
         "排比",
-        "拟人"
+        "反问"
       ],
       "marks": 1,
       "py": "mā ma de ài xiàng yì gēn là zhú de guāng zhào liàng wǒ men wēn nuǎn le wǒ men de xīn zhè ge jù zi yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
         "bǐ yù",
-        "fǎn wèn",
+        "nǐ rén",
         "pái bǐ",
-        "nǐ rén"
+        "fǎn wèn"
       ],
       "ms": "“Kasih ibu seperti cahaya sebatang lilin, menerangi kami dan menghangatkan hati kami.” Gaya bahasa apakah yang digunakan?",
       "en": "“Mother's love is like the light of a candle, lighting us up and warming our hearts.” Which rhetorical device is used?",
       "optionsMs": [
         "Perumpamaan (simile)",
-        "Soalan retorik",
+        "Personifikasi",
         "Ayat selari",
-        "Personifikasi"
+        "Soalan retorik"
       ],
       "optionsEn": [
         "Simile",
-        "Rhetorical question",
+        "Personification",
         "Parallelism",
-        "Personification"
-      ]
-    },
-    {
-      "q": "“答应了别人，就应该信守____。”空格里应填入哪个词语？",
-      "options": [
-        "语言",
-        "谣言",
-        "留言",
-        "诺言"
-      ],
-      "marks": 1,
-      "py": "dā ying le bié rén jiù yīng gāi xìn shǒu kòng gé lǐ yīng tián rù nǎ ge cí yǔ",
-      "optionsPy": [
-        "yǔ yán",
-        "yáo yán",
-        "liú yán",
-        "nuò yán"
-      ],
-      "ms": "“Apabila sudah berjanji, kita mesti menepati ____.” Perkataan manakah sesuai?",
-      "en": "“Once you agree to something, you should keep your ____.” Which word fits?",
-      "optionsMs": [
-        "bahasa",
-        "khabar angin",
-        "pesanan",
-        "janji"
-      ],
-      "optionsEn": [
-        "language",
-        "rumour",
-        "message",
-        "promise"
+        "Rhetorical question"
       ]
     },
     {
       "q": "“妈妈的爱像一___蜡烛的光，照亮我们，温暖了我们的心。”空格里应填入哪个量词？",
       "options": [
-        "根",
         "张",
         "块",
-        "条"
+        "条",
+        "根"
       ],
       "marks": 1,
       "py": "mā ma de ài xiàng yī là zhú de guāng zhào liàng wǒ men wēn nuǎn le wǒ men de xīn kòng gé lǐ yīng tián rù nǎ ge liàng cí",
       "optionsPy": [
-        "gēn",
         "zhāng",
         "kuài",
-        "tiáo"
+        "tiáo",
+        "gēn"
       ],
       "ms": "“Kasih ibu seperti cahaya se___ lilin, menerangi kami dan menghangatkan hati kami.” Penjodoh bilangan manakah yang sesuai?",
       "en": "“Mother's love is like the light of a ___ candle, lighting us up and warming our hearts.” Which measure word fills the blank?",
       "optionsMs": [
-        "根 (batang)",
         "张 (helai/keping leper)",
         "块 (ketul)",
-        "条 (helai)"
+        "条 (helai)",
+        "根 (batang)"
       ],
       "optionsEn": [
-        "根 (for sticks)",
         "张 (for flat sheets)",
         "块 (for lumps)",
-        "条 (for long strips)"
+        "条 (for long strips)",
+        "根 (for sticks)"
       ]
     },
     {
-      "q": "根据《传递温情的蓝丝带》的词语辨析，“诺言”是什么意思？",
+      "q": "“寒风吹来，她拿出一___围巾围在颈项上。”空格里应填入哪个量词？",
       "options": [
-        "对人许诺的话",
-        "感谢别人的话",
-        "说谎骗人的话",
-        "赞美别人的话"
+        "条",
+        "片",
+        "根",
+        "张"
       ],
       "marks": 1,
-      "py": "gēn jù chuán dì wēn qíng de lán sī dài de cí yǔ biàn xī nuò yán shì shén me yì si",
+      "py": "hán fēng chuī lái tā ná chū yī wéi jīn wéi zài jǐng xiàng shàng kòng gé lǐ yīng tián rù nǎ ge liàng cí",
       "optionsPy": [
-        "duì rén xǔ nuò de huà",
-        "gǎn xiè bié rén de huà",
-        "shuō huǎng piàn rén de huà",
-        "zàn měi bié rén de huà"
+        "tiáo",
+        "piàn",
+        "gēn",
+        "zhāng"
       ],
-      "ms": "Menurut bahagian membezakan perkataan dalam 《传递温情的蓝丝带》, apakah maksud “诺言”?",
-      "en": "According to the word-comparison section, what does “诺言” mean?",
+      "ms": "“Angin sejuk bertiup, dia mengeluarkan se___ skarf dan melilitkannya di leher.” Penjodoh bilangan manakah yang sesuai?",
+      "en": "“A cold wind blew, so she took out a ___ scarf and wrapped it around her neck.” Which measure word fills the blank?",
       "optionsMs": [
-        "Kata-kata janji kepada orang",
-        "Ucapan terima kasih",
-        "Kata-kata bohong untuk menipu",
-        "Kata-kata pujian"
+        "条 (helai, untuk benda panjang)",
+        "片 (keping)",
+        "根 (batang, benda halus)",
+        "张 (helai, benda leper)"
       ],
       "optionsEn": [
-        "Words promised to someone",
-        "Words of thanks",
-        "Lies told to deceive",
-        "Words of praise"
+        "条 (for long strips)",
+        "片 (for slices/pieces)",
+        "根 (for thin sticks)",
+        "张 (for flat sheets)"
+      ]
+    },
+    {
+      "q": "“答应了别人，就应该信守____。”空格里应填入哪个词语？",
+      "options": [
+        "诺言",
+        "留言",
+        "谣言",
+        "语言"
+      ],
+      "marks": 1,
+      "py": "dā ying le bié rén jiù yīng gāi xìn shǒu kòng gé lǐ yīng tián rù nǎ ge cí yǔ",
+      "optionsPy": [
+        "nuò yán",
+        "liú yán",
+        "yáo yán",
+        "yǔ yán"
+      ],
+      "ms": "“Apabila sudah berjanji, kita mesti menepati ____.” Perkataan manakah sesuai?",
+      "en": "“Once you agree to something, you should keep your ____.” Which word fits?",
+      "optionsMs": [
+        "janji",
+        "pesanan",
+        "khabar angin",
+        "bahasa"
+      ],
+      "optionsEn": [
+        "promise",
+        "message",
+        "rumour",
+        "language"
       ]
     },
     {
       "q": "“这件事很重要，你一定要谨___处理。”空格里应填入哪个字？",
       "options": [
-        "填",
         "真",
+        "填",
         "镇",
         "慎"
       ],
       "marks": 1,
       "py": "zhè jiàn shì hěn zhòng yào nǐ yí dìng yào jǐn chǔ lǐ kòng gé lǐ yīng tián rù nǎ ge zì",
       "optionsPy": [
-        "tián",
         "zhēn",
+        "tián",
         "zhèn",
         "shèn"
       ],
       "ms": "“Perkara ini sangat penting, kamu mesti mengendalikannya dengan ber___.” Aksara manakah yang patut diisi?",
       "en": "“This matter is very important; you must handle it ___ly.” Which character fills the blank?",
       "optionsMs": [
-        "填 (isi)",
         "真 (benar)",
+        "填 (isi)",
         "镇 (pekan/tenang)",
         "慎 (berhati-hati)"
       ],
       "optionsEn": [
-        "填 (fill)",
         "真 (true)",
+        "填 (fill)",
         "镇 (town/calm)",
         "慎 (careful)"
       ]
@@ -317,39 +317,39 @@
     {
       "q": "“我们不妨效___海莉思女士的方式，送出有形或无形的蓝丝带。”空格里应填入哪个字？",
       "options": [
-        "访",
-        "仿",
         "妨",
-        "纺"
+        "仿",
+        "纺",
+        "访"
       ],
       "marks": 1,
       "py": "wǒ men bù fáng xiào hǎi lì sī nǚ shì de fāng shì sòng chū yǒu xíng huò wú xíng de lán sī dài kòng gé lǐ yīng tián rù nǎ ge zì",
       "optionsPy": [
-        "fǎng",
-        "fǎng",
         "fáng",
+        "fǎng",
+        "fǎng",
         "fǎng"
       ],
       "ms": "“Kita boleh men___ cara Puan Helice dengan memberi reben biru yang nyata atau tidak nyata.” Aksara manakah yang patut diisi?",
       "en": "“We might as well ___ Mrs Helice's way and give out visible or invisible blue ribbons.” Which character fills the blank?",
       "optionsMs": [
-        "访 (melawat)",
-        "仿 (meniru)",
         "妨 (menghalang)",
-        "纺 (memintal)"
+        "仿 (meniru)",
+        "纺 (memintal)",
+        "访 (melawat)"
       ],
       "optionsEn": [
-        "访 (visit)",
-        "仿 (imitate)",
         "妨 (hinder)",
-        "纺 (spin thread)"
+        "仿 (imitate)",
+        "纺 (spin thread)",
+        "访 (visit)"
       ]
     },
     {
       "q": "“____碍交通”，空格里应填入哪个字？",
       "options": [
-        "芳",
         "仿",
+        "芳",
         "访",
         "妨"
       ],
@@ -377,34 +377,34 @@
       ]
     },
     {
-      "q": "“寒风吹来，她拿出一___围巾围在颈项上。”空格里应填入哪个量词？",
+      "q": "根据《传递温情的蓝丝带》的词语辨析，“诺言”是什么意思？",
       "options": [
-        "条",
-        "根",
-        "片",
-        "张"
+        "对人许诺的话",
+        "赞美别人的话",
+        "说谎骗人的话",
+        "感谢别人的话"
       ],
       "marks": 1,
-      "py": "hán fēng chuī lái tā ná chū yī wéi jīn wéi zài jǐng xiàng shàng kòng gé lǐ yīng tián rù nǎ ge liàng cí",
+      "py": "gēn jù chuán dì wēn qíng de lán sī dài de cí yǔ biàn xī nuò yán shì shén me yì si",
       "optionsPy": [
-        "tiáo",
-        "gēn",
-        "piàn",
-        "zhāng"
+        "duì rén xǔ nuò de huà",
+        "zàn měi bié rén de huà",
+        "shuō huǎng piàn rén de huà",
+        "gǎn xiè bié rén de huà"
       ],
-      "ms": "“Angin sejuk bertiup, dia mengeluarkan se___ skarf dan melilitkannya di leher.” Penjodoh bilangan manakah yang sesuai?",
-      "en": "“A cold wind blew, so she took out a ___ scarf and wrapped it around her neck.” Which measure word fills the blank?",
+      "ms": "Menurut bahagian membezakan perkataan dalam 《传递温情的蓝丝带》, apakah maksud “诺言”?",
+      "en": "According to the word-comparison section, what does “诺言” mean?",
       "optionsMs": [
-        "条 (helai, untuk benda panjang)",
-        "根 (batang, benda halus)",
-        "片 (keping)",
-        "张 (helai, benda leper)"
+        "Kata-kata janji kepada orang",
+        "Kata-kata pujian",
+        "Kata-kata bohong untuk menipu",
+        "Ucapan terima kasih"
       ],
       "optionsEn": [
-        "条 (for long strips)",
-        "根 (for thin sticks)",
-        "片 (for slices/pieces)",
-        "张 (for flat sheets)"
+        "Words promised to someone",
+        "Words of praise",
+        "Lies told to deceive",
+        "Words of thanks"
       ]
     },
     {
@@ -442,30 +442,30 @@
       "q": "学校的清洁叔叔每天很早就来打扫。哪一个感谢方式最有心意？",
       "options": [
         "送他自制的卡，并保持课室整洁",
-        "在网上写他扫得不干净",
         "叫他明天再早一点来打扫",
+        "在网上写他扫得不干净",
         "把垃圾丢在地上给他扫"
       ],
       "marks": 1,
       "py": "xué xiào de qīng jié shū shu měi tiān hěn zǎo jiù lái dǎ sǎo nǎ yí gè gǎn xiè fāng shì zuì yǒu xīn yì",
       "optionsPy": [
         "sòng tā zì zhì de kǎ bìng bǎo chí kè shì zhěng jié",
-        "zài wǎng shàng xiě tā sǎo de bú gān jìng",
         "jiào tā míng tiān zài zǎo yì diǎn lái dǎ sǎo",
+        "zài wǎng shàng xiě tā sǎo de bú gān jìng",
         "bǎ lā jī diū zài dì shàng gěi tā sǎo"
       ],
       "ms": "Pakcik pembersih sekolah datang awal setiap hari. Cara manakah paling ikhlas untuk berterima kasih?",
       "en": "The school cleaner comes early every day. Which is the most thoughtful way to thank him?",
       "optionsMs": [
         "memberi kad buatan sendiri dan menjaga kebersihan kelas",
-        "menulis di Internet bahawa dia tidak bersih",
         "menyuruhnya datang lebih awal esok",
+        "menulis di Internet bahawa dia tidak bersih",
         "membuang sampah di lantai untuk disapu"
       ],
       "optionsEn": [
         "give him a handmade card and keep the classroom clean",
-        "post online that he cleans badly",
         "tell him to come even earlier",
+        "post online that he cleans badly",
         "drop litter for him to sweep"
       ]
     }

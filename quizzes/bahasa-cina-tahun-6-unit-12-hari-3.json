@@ -7,18 +7,18 @@
     {
       "q": "哪个词语的意思是“gajah”？",
       "options": [
-        "投影",
-        "大象",
         "创新",
-        "喝彩"
+        "大象",
+        "喝彩",
+        "投影"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "tóu yǐng",
-        "dà xiàng",
         "chuàng xīn",
-        "hè cǎi"
+        "dà xiàng",
+        "hè cǎi",
+        "tóu yǐng"
       ],
       "ms": "Perkataan manakah bermaksud “gajah”?",
       "en": "Which word means “elephant”?",
@@ -69,39 +69,39 @@
     {
       "q": "选择正确的关联词：____多练习，____能把字写好。",
       "options": [
-        "虽然……但是",
+        "因为……所以",
         "只有……才",
         "不但……而且",
-        "因为……所以"
+        "虽然……但是"
       ],
       "marks": 1,
       "py": "xuǎn zé zhèng què de guān lián cí duō liàn xí néng bǎ zì xiě hǎo",
       "optionsPy": [
-        "suī rán dàn shì",
+        "yīn wèi suǒ yǐ",
         "zhǐ yǒu cái",
         "bú dàn ér qiě",
-        "yīn wèi suǒ yǐ"
+        "suī rán dàn shì"
       ],
       "ms": "Pilih kata hubung yang betul: ____ banyak berlatih, ____ tulisan menjadi cantik.",
       "en": "Choose the correct conjunction: ____ you practise a lot ____ you write well.",
       "optionsMs": [
-        "walaupun … tetapi",
+        "kerana … maka",
         "hanya jika … barulah",
         "bukan sahaja … malah",
-        "kerana … maka"
+        "walaupun … tetapi"
       ],
       "optionsEn": [
-        "although … but",
+        "because … so",
         "only if … then",
         "not only … but also",
-        "because … so"
+        "although … but"
       ]
     },
     {
       "q": "“走道很____窄。”空格里应填入哪个字？",
       "options": [
-        "侠",
         "挟",
+        "侠",
         "峡",
         "狭"
       ],
@@ -131,10 +131,10 @@
     {
       "q": "“屏住呼吸”的“屏”应该读作什么？",
       "options": [
-        "píng",
+        "pìng",
         "bǐng",
         "bīng",
-        "pìng"
+        "píng"
       ],
       "marks": 1,
       "py": "？ zhù hū xī de ？ yīng gāi dú zuò shén me",
@@ -162,17 +162,17 @@
     {
       "q": "哪个词语的意思是“disukai”？",
       "options": [
-        "如梦似幻",
-        "家喻户晓",
         "东张西望",
+        "家喻户晓",
+        "如梦似幻",
         "受到青睐"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "rú mèng sì huàn",
-        "jiā yù hù xiǎo",
         "dōng zhāng xī wàng",
+        "jiā yù hù xiǎo",
+        "rú mèng sì huàn",
         "shòu dào qīng lài"
       ],
       "ms": "Perkataan manakah bermaksud “disukai”?",
@@ -222,251 +222,251 @@
       ]
     },
     {
+      "q": "“小丑圆圆的红鼻子像一颗熟透的番茄。”这句话运用了什么修辞手法？",
+      "options": [
+        "反问",
+        "排比",
+        "拟人",
+        "比喻"
+      ],
+      "marks": 1,
+      "py": "xiǎo chǒu yuán yuán de hóng bí zi xiàng yì kē shú tòu de fān qié zhè jù huà yùn yòng le shén me xiū cí shǒu fǎ",
+      "optionsPy": [
+        "fǎn wèn",
+        "pái bǐ",
+        "nǐ rén",
+        "bǐ yù"
+      ],
+      "ms": "“Hidung merah badut yang bulat seperti tomato masak.” Apakah gaya bahasanya?",
+      "en": "“The clown’s round red nose is like a ripe tomato.” What technique is this?",
+      "optionsMs": [
+        "soalan retorik",
+        "pengulangan selari",
+        "personifikasi",
+        "perumpamaan"
+      ],
+      "optionsEn": [
+        "rhetorical question",
+        "parallelism",
+        "personification",
+        "simile"
+      ]
+    },
+    {
       "q": "课文中“传统马戏团（　）大胆创新……，（　）不会被时间的洪流所淹没”用了哪组关联词？",
       "options": [
-        "不但……而且",
-        "虽然……但是",
         "因为……所以",
-        "只有……才"
+        "不但……而且",
+        "只有……才",
+        "虽然……但是"
       ],
       "marks": 1,
       "py": "kè wén zhōng chuán tǒng mǎ xì tuán dà dǎn chuàng xīn bú huì bèi shí jiān de hóng liú suǒ yān mò yòng le nǎ zǔ guān lián cí",
       "optionsPy": [
-        "bú dàn ér qiě",
-        "suī rán dàn shì",
         "yīn wèi suǒ yǐ",
-        "zhǐ yǒu cái"
+        "bú dàn ér qiě",
+        "zhǐ yǒu cái",
+        "suī rán dàn shì"
       ],
       "ms": "Pasangan kata hubung manakah yang digunakan dalam ayat teks \"sarkas tradisional (  ) berani berinovasi..., (  ) tidak akan ditenggelami arus masa\"?",
       "en": "Which conjunction pair does the text use in \"traditional circuses (  ) innovate boldly..., (  ) will not be swept away by time\"?",
       "optionsMs": [
-        "Bukan sahaja... malah...",
-        "Walaupun... tetapi...",
         "Kerana... maka...",
-        "Hanya jika... barulah..."
+        "Bukan sahaja... malah...",
+        "Hanya jika... barulah...",
+        "Walaupun... tetapi..."
       ],
       "optionsEn": [
-        "Not only... but also...",
-        "Although... but...",
         "Because... so...",
-        "Only if... then..."
+        "Not only... but also...",
+        "Only if... then...",
+        "Although... but..."
       ]
     },
     {
       "q": "“舞台仿佛变成了一个大鱼缸。”这句话运用了什么修辞手法？",
       "options": [
-        "设问",
         "拟人",
         "比喻",
-        "反问"
+        "反问",
+        "设问"
       ],
       "marks": 1,
       "py": "wǔ tái fǎng fú biàn chéng le yí gè dà yú gāng zhè jù huà yùn yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
-        "shè wèn",
         "nǐ rén",
         "bǐ yù",
-        "fǎn wèn"
+        "fǎn wèn",
+        "shè wèn"
       ],
       "ms": "\"Pentas seolah-olah menjadi sebuah akuarium besar.\" Gaya bahasa apakah yang digunakan?",
       "en": "\"The stage seemed to turn into a big fish tank.\" Which figure of speech is used?",
       "optionsMs": [
-        "Soal jawab sendiri",
         "Personifikasi",
         "Simile (perbandingan)",
-        "Soalan retorik"
+        "Soalan retorik",
+        "Soal jawab sendiri"
       ],
       "optionsEn": [
-        "Self-answered question",
         "Personification",
         "Simile",
-        "Rhetorical question"
-      ]
-    },
-    {
-      "q": "“小丑圆圆的红鼻子像一颗熟透的番茄。”这句话运用了什么修辞手法？",
-      "options": [
-        "排比",
-        "比喻",
-        "拟人",
-        "反问"
-      ],
-      "marks": 1,
-      "py": "xiǎo chǒu yuán yuán de hóng bí zi xiàng yì kē shú tòu de fān qié zhè jù huà yùn yòng le shén me xiū cí shǒu fǎ",
-      "optionsPy": [
-        "pái bǐ",
-        "bǐ yù",
-        "nǐ rén",
-        "fǎn wèn"
-      ],
-      "ms": "“Hidung merah badut yang bulat seperti tomato masak.” Apakah gaya bahasanya?",
-      "en": "“The clown’s round red nose is like a ripe tomato.” What technique is this?",
-      "optionsMs": [
-        "pengulangan selari",
-        "perumpamaan",
-        "personifikasi",
-        "soalan retorik"
-      ],
-      "optionsEn": [
-        "parallelism",
-        "simile",
-        "personification",
-        "rhetorical question"
-      ]
-    },
-    {
-      "q": "记叙一场表演，哪一个顺序最合理？",
-      "options": [
-        "我的感受→回家→表演前的期待",
-        "回家→精彩过程→走进会场",
-        "表演前的期待→精彩过程→我的感受",
-        "精彩过程→买门票→走进会场"
-      ],
-      "marks": 1,
-      "py": "jì xù yì chǎng biǎo yǎn nǎ yí gè shùn xù zuì hé lǐ",
-      "optionsPy": [
-        "wǒ de gǎn shòu huí jiā biǎo yǎn qián de qī dài",
-        "huí jiā jīng cǎi guò chéng zǒu jìn huì chǎng",
-        "biǎo yǎn qián de qī dài jīng cǎi guò chéng wǒ de gǎn shòu",
-        "jīng cǎi guò chéng mǎi mén piào zǒu jìn huì chǎng"
-      ],
-      "ms": "Untuk menceritakan satu persembahan, susunan manakah paling sesuai?",
-      "en": "Which order is best for telling about a show?",
-      "optionsMs": [
-        "perasaan saya → pulang → harapan sebelum persembahan",
-        "pulang → bahagian menarik → masuk dewan",
-        "harapan sebelum persembahan → bahagian menarik → perasaan saya",
-        "bahagian menarik → beli tiket → masuk dewan"
-      ],
-      "optionsEn": [
-        "my feelings → going home → looking forward",
-        "going home → exciting moments → going in",
-        "looking forward → exciting moments → my feelings",
-        "exciting moments → buying tickets → going in"
+        "Rhetorical question",
+        "Self-answered question"
       ]
     },
     {
       "q": "哪一句话写的是观众的反应？",
       "options": [
-        "全场响起热烈的掌声。",
         "演员在空中翻了三圈。",
         "舞台上亮起了红色的灯。",
+        "全场响起热烈的掌声。",
         "表演在晚上八点开始。"
       ],
       "marks": 1,
       "py": "nǎ yí jù huà xiě de shì guān zhòng de fǎn yìng",
       "optionsPy": [
-        "quán chǎng xiǎng qǐ rè liè de zhǎng shēng",
         "yǎn yuán zài kōng zhōng fān le sān quān",
         "wǔ tái shàng liàng qǐ le hóng sè de dēng",
+        "quán chǎng xiǎng qǐ rè liè de zhǎng shēng",
         "biǎo yǎn zài wǎn shàng bā diǎn kāi shǐ"
       ],
       "ms": "Ayat manakah menerangkan reaksi penonton?",
       "en": "Which sentence describes the audience’s reaction?",
       "optionsMs": [
-        "Seluruh dewan bertepuk tangan dengan gemuruh.",
         "Pelakon berpusing tiga kali di udara.",
         "Lampu merah menyala di pentas.",
+        "Seluruh dewan bertepuk tangan dengan gemuruh.",
         "Persembahan bermula pada pukul lapan malam."
       ],
       "optionsEn": [
-        "Loud applause filled the hall.",
         "The performer spun three times in the air.",
         "Red lights came on.",
+        "Loud applause filled the hall.",
         "The show started at eight."
-      ]
-    },
-    {
-      "q": "写一场精彩的表演时，哪一部分要写得最具体？",
-      "options": [
-        "最精彩的过程和场面",
-        "回家时坐的车",
-        "出门前穿的鞋子",
-        "买门票的价钱"
-      ],
-      "marks": 1,
-      "py": "xiě yì chǎng jīng cǎi de biǎo yǎn shí nǎ yí bù fen yào xiě de zuì jù tǐ",
-      "optionsPy": [
-        "zuì jīng cǎi de guò chéng hé chǎng miàn",
-        "huí jiā shí zuò de chē",
-        "chū mén qián chuān de xié zi",
-        "mǎi mén piào de jià qián"
-      ],
-      "ms": "Semasa menulis tentang persembahan hebat, bahagian manakah perlu ditulis paling terperinci?",
-      "en": "When writing about a great show, which part needs the most detail?",
-      "optionsMs": [
-        "bahagian yang paling menarik",
-        "kenderaan pulang",
-        "kasut yang dipakai",
-        "harga tiket"
-      ],
-      "optionsEn": [
-        "the most exciting moments",
-        "the car you went home in",
-        "the shoes you wore",
-        "the price of the tickets"
       ]
     },
     {
       "q": "“它甩着长长的鼻子向观众打招呼。”这句话运用了什么修辞手法？",
       "options": [
+        "拟人",
         "反问",
         "比喻",
-        "排比",
-        "拟人"
+        "排比"
       ],
       "marks": 1,
       "py": "tā shuǎi zhe cháng cháng de bí zi xiàng guān zhòng dǎ zhāo hū zhè jù huà yùn yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
+        "nǐ rén",
         "fǎn wèn",
         "bǐ yù",
-        "pái bǐ",
-        "nǐ rén"
+        "pái bǐ"
       ],
       "ms": "\"Ia menghayun belalainya yang panjang untuk menyapa penonton.\" Gaya bahasa apakah yang digunakan?",
       "en": "\"It swung its long trunk to greet the audience.\" Which figure of speech is used?",
       "optionsMs": [
+        "Personifikasi",
         "Soalan retorik",
         "Metafora/simile",
-        "Pengulangan selari",
-        "Personifikasi"
+        "Pengulangan selari"
       ],
       "optionsEn": [
+        "Personification",
         "Rhetorical question",
         "Metaphor/simile",
-        "Parallelism",
-        "Personification"
+        "Parallelism"
+      ]
+    },
+    {
+      "q": "记叙一场表演，哪一个顺序最合理？",
+      "options": [
+        "表演前的期待→精彩过程→我的感受",
+        "回家→精彩过程→走进会场",
+        "我的感受→回家→表演前的期待",
+        "精彩过程→买门票→走进会场"
+      ],
+      "marks": 1,
+      "py": "jì xù yì chǎng biǎo yǎn nǎ yí gè shùn xù zuì hé lǐ",
+      "optionsPy": [
+        "biǎo yǎn qián de qī dài jīng cǎi guò chéng wǒ de gǎn shòu",
+        "huí jiā jīng cǎi guò chéng zǒu jìn huì chǎng",
+        "wǒ de gǎn shòu huí jiā biǎo yǎn qián de qī dài",
+        "jīng cǎi guò chéng mǎi mén piào zǒu jìn huì chǎng"
+      ],
+      "ms": "Untuk menceritakan satu persembahan, susunan manakah paling sesuai?",
+      "en": "Which order is best for telling about a show?",
+      "optionsMs": [
+        "harapan sebelum persembahan → bahagian menarik → perasaan saya",
+        "pulang → bahagian menarik → masuk dewan",
+        "perasaan saya → pulang → harapan sebelum persembahan",
+        "bahagian menarik → beli tiket → masuk dewan"
+      ],
+      "optionsEn": [
+        "looking forward → exciting moments → my feelings",
+        "going home → exciting moments → going in",
+        "my feelings → going home → looking forward",
+        "exciting moments → buying tickets → going in"
+      ]
+    },
+    {
+      "q": "写一场精彩的表演时，哪一部分要写得最具体？",
+      "options": [
+        "出门前穿的鞋子",
+        "回家时坐的车",
+        "买门票的价钱",
+        "最精彩的过程和场面"
+      ],
+      "marks": 1,
+      "py": "xiě yì chǎng jīng cǎi de biǎo yǎn shí nǎ yí bù fen yào xiě de zuì jù tǐ",
+      "optionsPy": [
+        "chū mén qián chuān de xié zi",
+        "huí jiā shí zuò de chē",
+        "mǎi mén piào de jià qián",
+        "zuì jīng cǎi de guò chéng hé chǎng miàn"
+      ],
+      "ms": "Semasa menulis tentang persembahan hebat, bahagian manakah perlu ditulis paling terperinci?",
+      "en": "When writing about a great show, which part needs the most detail?",
+      "optionsMs": [
+        "kasut yang dipakai",
+        "kenderaan pulang",
+        "harga tiket",
+        "bahagian yang paling menarik"
+      ],
+      "optionsEn": [
+        "the shoes you wore",
+        "the car you went home in",
+        "the price of the tickets",
+        "the most exciting moments"
       ]
     },
     {
       "q": "写观看表演后的感受，哪一句最深刻？",
       "options": [
-        "表演结束以后，我就去了一趟洗手间。",
         "那天的表演是在星期六晚上八点开始。",
+        "我觉得表演厅里的椅子坐起来有点硬。",
         "我明白了精彩的背后是不断的苦练。",
-        "我觉得表演厅里的椅子坐起来有点硬。"
+        "表演结束以后，我就去了一趟洗手间。"
       ],
       "marks": 1,
       "py": "xiě guān kàn biǎo yǎn hòu de gǎn shòu nǎ yí jù zuì shēn kè",
       "optionsPy": [
-        "biǎo yǎn jié shù yǐ hòu wǒ jiù qù le yí tàng xǐ shǒu jiān",
         "nà tiān de biǎo yǎn shì zài xīng qī liù wǎn shàng bā diǎn kāi shǐ",
+        "wǒ jué de biǎo yǎn tīng lǐ de yǐ zi zuò qǐ lái yǒu diǎn yìng",
         "wǒ míng bai le jīng cǎi de bèi hòu shì bú duàn de kǔ liàn",
-        "wǒ jué de biǎo yǎn tīng lǐ de yǐ zi zuò qǐ lái yǒu diǎn yìng"
+        "biǎo yǎn jié shù yǐ hòu wǒ jiù qù le yí tàng xǐ shǒu jiān"
       ],
       "ms": "Untuk menulis perasaan selepas menonton, ayat manakah paling mendalam?",
       "en": "Which sentence best expresses deep feelings after a show?",
       "optionsMs": [
-        "Selepas persembahan tamat, saya terus ke tandas.",
         "Persembahan itu bermula pada pukul lapan malam Sabtu.",
+        "Saya rasa kerusi di dewan itu agak keras.",
         "Saya faham di sebalik kehebatan itu ada latihan yang tidak putus-putus.",
-        "Saya rasa kerusi di dewan itu agak keras."
+        "Selepas persembahan tamat, saya terus ke tandas."
       ],
       "optionsEn": [
-        "After the show ended I went to the washroom.",
         "The show started at eight on Saturday night.",
+        "I found the seats in the hall a bit hard.",
         "I understood that behind the wonder lies constant hard practice.",
-        "I found the seats in the hall a bit hard."
+        "After the show ended I went to the washroom."
       ]
     }
   ]

@@ -39,9 +39,9 @@
       "q": "“pò zài méi jié”的正确写法是哪一个？",
       "options": [
         "迫在眉睫",
-        "迫在眉捷",
+        "追在眉睫",
         "迫在媚睫",
-        "追在眉睫"
+        "迫在眉捷"
       ],
       "marks": 1,
       "py": "de zhèng què xiě fǎ shì nǎ yí gè",
@@ -70,9 +70,9 @@
       "q": "“灰尘”在马来文里是什么意思？",
       "options": [
         "debu",
-        "persahabatan",
         "bakteria",
-        "pembasmi kuman"
+        "pembasmi kuman",
+        "persahabatan"
       ],
       "marks": 1,
       "py": "huī chén zài mǎ lái wén lǐ shì shén me yì si",
@@ -102,8 +102,8 @@
       "options": [
         "ān yí",
         "ān yì",
-        "àn yì",
-        "ān yù"
+        "ān yù",
+        "àn yì"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -162,9 +162,9 @@
     {
       "q": "“táo tài”是哪个词语？",
       "options": [
+        "友谊",
         "储存",
         "暂时",
-        "友谊",
         "淘汰"
       ],
       "marks": 1,
@@ -193,154 +193,123 @@
     {
       "q": "选词填空：课室重新粉刷后，看起来____。",
       "options": [
+        "唾手可得",
         "迫在眉睫",
         "来去自如",
-        "唾手可得",
         "焕然一新"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng kè shì chóng xīn fěn shuā hòu kàn qǐ lái",
       "optionsPy": [
+        "tuò shǒu kě de",
         "pò zài méi jié",
         "lái qù zì rú",
-        "tuò shǒu kě de",
         "huàn rán yì xīn"
       ],
       "ms": "Isi tempat kosong: Selepas dicat semula, bilik darjah kelihatan ____.",
       "en": "Fill in the blank: After repainting, the classroom looks ____.",
       "optionsMs": [
+        "sangat mudah diperoleh",
         "sangat mendesak",
         "bebas datang dan pergi",
-        "sangat mudah diperoleh",
         "kelihatan baharu sepenuhnya"
       ],
       "optionsEn": [
+        "very easy to get",
         "extremely urgent",
         "come and go freely",
-        "very easy to get",
         "look brand new"
+      ]
+    },
+    {
+      "q": "选词填空：听说要去动物园，小朋友们都____。",
+      "options": [
+        "截然不同",
+        "雀跃万分",
+        "绿意盎然",
+        "迫在眉睫"
+      ],
+      "marks": 1,
+      "py": "xuǎn cí tián kòng tīng shuō yào qù dòng wù yuán xiǎo péng yǒu men dōu",
+      "optionsPy": [
+        "jié rán bù tóng",
+        "què yuè wàn fēn",
+        "lǜ yì àng rán",
+        "pò zài méi jié"
+      ],
+      "ms": "Isi tempat kosong: Apabila dengar mahu ke zoo, kanak-kanak semuanya ____.",
+      "en": "Fill in the blank: On hearing about the zoo trip, the children all ____.",
+      "optionsMs": [
+        "berbeza sama sekali",
+        "melompat kegembiraan",
+        "hijau dan segar",
+        "sangat mendesak"
+      ],
+      "optionsEn": [
+        "completely different",
+        "jump for joy",
+        "lush and green",
+        "extremely urgent"
       ]
     },
     {
       "q": "“生活方式也截然不同”中的“截然不同”是什么意思？",
       "options": [
         "差不多一样",
+        "完全一个样",
         "完全不一样",
-        "先后不一样",
-        "完全一个样"
+        "先后不一样"
       ],
       "marks": 1,
       "py": "shēng huó fāng shì yě jié rán bù tóng zhōng de jié rán bù tóng shì shén me yì si",
       "optionsPy": [
         "chà bu duō yí yàng",
+        "wán quán yí gè yàng",
         "wán quán bù yí yàng",
-        "xiān hòu bù yí yàng",
-        "wán quán yí gè yàng"
+        "xiān hòu bù yí yàng"
       ],
       "ms": "Apakah maksud \"截然不同\" dalam \"生活方式也截然不同\"?",
       "en": "What does \"截然不同\" mean in \"their ways of life were also 截然不同\"?",
       "optionsMs": [
         "Lebih kurang sama",
+        "Sama sekali serupa",
         "Sama sekali berbeza",
-        "Berbeza dari segi urutan",
-        "Sama sekali serupa"
+        "Berbeza dari segi urutan"
       ],
       "optionsEn": [
         "More or less the same",
+        "Exactly the same",
         "Completely different",
-        "Different in order",
-        "Exactly the same"
-      ]
-    },
-    {
-      "q": "选词填空：听说要去动物园，小朋友们都____。",
-      "options": [
-        "绿意盎然",
-        "迫在眉睫",
-        "雀跃万分",
-        "截然不同"
-      ],
-      "marks": 1,
-      "py": "xuǎn cí tián kòng tīng shuō yào qù dòng wù yuán xiǎo péng yǒu men dōu",
-      "optionsPy": [
-        "lǜ yì àng rán",
-        "pò zài méi jié",
-        "què yuè wàn fēn",
-        "jié rán bù tóng"
-      ],
-      "ms": "Isi tempat kosong: Apabila dengar mahu ke zoo, kanak-kanak semuanya ____.",
-      "en": "Fill in the blank: On hearing about the zoo trip, the children all ____.",
-      "optionsMs": [
-        "hijau dan segar",
-        "sangat mendesak",
-        "melompat kegembiraan",
-        "berbeza sama sekali"
-      ],
-      "optionsEn": [
-        "lush and green",
-        "extremely urgent",
-        "jump for joy",
-        "completely different"
-      ]
-    },
-    {
-      "q": "乙细菌们听甲细菌分享生活点滴时“听得津津有味”，这说明什么？",
-      "options": [
-        "他们听得不耐烦",
-        "他们听得很有兴趣",
-        "他们听得想睡觉",
-        "他们听得很害怕"
-      ],
-      "marks": 1,
-      "py": "yǐ xì jūn men tīng jiǎ xì jūn fēn xiǎng shēng huó diǎn dī shí tīng de jīn jīn yǒu wèi zhè shuō míng shén me",
-      "optionsPy": [
-        "tā men tīng de bú nài fán",
-        "tā men tīng de hěn yǒu xìng qù",
-        "tā men tīng de xiǎng shuì jiào",
-        "tā men tīng de hěn hài pà"
-      ],
-      "ms": "Bakteria 乙 \"听得津津有味\" ketika mendengar bakteria 甲 berkongsi kisah hidup. Apakah yang ditunjukkan?",
-      "en": "Bacteria \"Yi\" \"听得津津有味\" while listening to bacteria \"Jia\" share stories of their life. What does this show?",
-      "optionsMs": [
-        "Mereka bosan mendengarnya",
-        "Mereka mendengar dengan penuh minat",
-        "Mereka mengantuk mendengarnya",
-        "Mereka takut mendengarnya"
-      ],
-      "optionsEn": [
-        "They were impatient listening",
-        "They listened with great interest",
-        "They felt sleepy listening",
-        "They were scared listening"
+        "Different in order"
       ]
     },
     {
       "q": "“那里资源丰富，食水唾手可得。”句中“唾手可得”是什么意思？",
       "options": [
-        "非常容易得到",
         "要用钱才买到",
+        "非常容易得到",
         "非常难以得到",
         "要等很久才得"
       ],
       "marks": 1,
       "py": "nà lǐ zī yuán fēng fù shí shuǐ tuò shǒu kě de jù zhōng tuò shǒu kě de shì shén me yì si",
       "optionsPy": [
-        "fēi cháng róng yì dé dào",
         "yào yòng qián cái mǎi dào",
+        "fēi cháng róng yì dé dào",
         "fēi cháng nán yǐ dé dào",
         "yào děng hěn jiǔ cái dé"
       ],
       "ms": "\"Di sana sumbernya banyak, makanan dan air 唾手可得.\" Apakah maksud \"唾手可得\"?",
       "en": "\"Resources are plentiful there; food and water are 唾手可得.\" What does \"唾手可得\" mean?",
       "optionsMs": [
-        "Sangat mudah diperoleh",
         "Perlu dibeli dengan wang",
+        "Sangat mudah diperoleh",
         "Sangat sukar diperoleh",
         "Perlu menunggu lama baru dapat"
       ],
       "optionsEn": [
-        "Very easy to get",
         "Must be bought with money",
+        "Very easy to get",
         "Very hard to get",
         "Takes a long wait to get"
       ]
@@ -348,125 +317,156 @@
     {
       "q": "“大家都急得如热锅上的蚂蚁，商量着如何是好。”这个句子使用了什么修辞手法？",
       "options": [
+        "比喻",
         "排比",
         "设问",
-        "反问",
-        "比喻"
+        "反问"
       ],
       "marks": 1,
       "py": "dà jiā dōu jí de rú rè guō shàng de mǎ yǐ shāng liáng zhe rú hé shì hǎo zhè ge jù zi shǐ yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
+        "bǐ yù",
         "pái bǐ",
         "shè wèn",
-        "fǎn wèn",
-        "bǐ yù"
+        "fǎn wèn"
       ],
       "ms": "\"Semua orang cemas seperti semut di atas kuali panas, berbincang apa yang patut dibuat.\" Ayat ini menggunakan gaya bahasa apa?",
       "en": "\"Everyone was as anxious as ants on a hot wok, discussing what to do.\" Which rhetorical device does this sentence use?",
       "optionsMs": [
+        "Simile/metafora",
         "Paralelisme",
         "Soal jawab sendiri",
-        "Soalan retorik",
-        "Simile/metafora"
+        "Soalan retorik"
       ],
       "optionsEn": [
+        "Simile/metaphor",
         "Parallelism",
         "Self-answered question",
-        "Rhetorical question",
-        "Simile/metaphor"
+        "Rhetorical question"
+      ]
+    },
+    {
+      "q": "“我们不搬，好吗？”句末的“吗”应该怎样读？",
+      "options": [
+        "读第三声",
+        "读第四声",
+        "读第二声",
+        "读轻声"
+      ],
+      "marks": 1,
+      "py": "wǒ men bù bān hǎo ma jù mò de ma yīng gāi zěn yàng dú",
+      "optionsPy": [
+        "dú dì sān shēng",
+        "dú dì sì shēng",
+        "dú dì èr shēng",
+        "dú qīng shēng"
+      ],
+      "ms": "Bagaimanakah “吗” di hujung ayat “我们不搬，好吗？” dibaca?",
+      "en": "How is “吗” read at the end of “我们不搬，好吗？”?",
+      "optionsMs": [
+        "nada ketiga",
+        "nada keempat",
+        "nada kedua",
+        "nada ringan"
+      ],
+      "optionsEn": [
+        "in the third tone",
+        "in the fourth tone",
+        "in the second tone",
+        "in the neutral tone"
+      ]
+    },
+    {
+      "q": "乙细菌们听甲细菌分享生活点滴时“听得津津有味”，这说明什么？",
+      "options": [
+        "他们听得很害怕",
+        "他们听得想睡觉",
+        "他们听得很有兴趣",
+        "他们听得不耐烦"
+      ],
+      "marks": 1,
+      "py": "yǐ xì jūn men tīng jiǎ xì jūn fēn xiǎng shēng huó diǎn dī shí tīng de jīn jīn yǒu wèi zhè shuō míng shén me",
+      "optionsPy": [
+        "tā men tīng de hěn hài pà",
+        "tā men tīng de xiǎng shuì jiào",
+        "tā men tīng de hěn yǒu xìng qù",
+        "tā men tīng de bú nài fán"
+      ],
+      "ms": "Bakteria 乙 \"听得津津有味\" ketika mendengar bakteria 甲 berkongsi kisah hidup. Apakah yang ditunjukkan?",
+      "en": "Bacteria \"Yi\" \"听得津津有味\" while listening to bacteria \"Jia\" share stories of their life. What does this show?",
+      "optionsMs": [
+        "Mereka takut mendengarnya",
+        "Mereka mengantuk mendengarnya",
+        "Mereka mendengar dengan penuh minat",
+        "Mereka bosan mendengarnya"
+      ],
+      "optionsEn": [
+        "They were scared listening",
+        "They felt sleepy listening",
+        "They listened with great interest",
+        "They were impatient listening"
       ]
     },
     {
       "q": "“我们能借着风力像蒲公英般随风飞扬。”句中把什么比作蒲公英？",
       "options": [
         "人类",
-        "风",
+        "灰尘",
         "细菌",
-        "灰尘"
+        "风"
       ],
       "marks": 1,
       "py": "wǒ men néng jiè zhe fēng lì xiàng pú gōng yīng bān suí fēng fēi yáng jù zhōng bǎ shén me bǐ zuò pú gōng yīng",
       "optionsPy": [
         "rén lèi",
-        "fēng",
+        "huī chén",
         "xì jūn",
-        "huī chén"
+        "fēng"
       ],
       "ms": "\"Kami boleh menumpang kuasa angin dan berterbangan seperti bunga dandelion.\" Apakah yang dibandingkan dengan dandelion dalam ayat ini?",
       "en": "\"We can ride the wind and fly about like dandelions.\" What is compared to dandelions in this sentence?",
       "optionsMs": [
         "Manusia",
-        "Angin",
+        "Habuk",
         "Bakteria",
-        "Habuk"
+        "Angin"
       ],
       "optionsEn": [
         "Humans",
-        "The wind",
+        "The dust",
         "The bacteria",
-        "The dust"
-      ]
-    },
-    {
-      "q": "“我们不搬，好吗？”句末的“吗”应该怎样读？",
-      "options": [
-        "读第二声",
-        "读第三声",
-        "读轻声",
-        "读第四声"
-      ],
-      "marks": 1,
-      "py": "wǒ men bù bān hǎo ma jù mò de ma yīng gāi zěn yàng dú",
-      "optionsPy": [
-        "dú dì èr shēng",
-        "dú dì sān shēng",
-        "dú qīng shēng",
-        "dú dì sì shēng"
-      ],
-      "ms": "Bagaimanakah “吗” di hujung ayat “我们不搬，好吗？” dibaca?",
-      "en": "How is “吗” read at the end of “我们不搬，好吗？”?",
-      "optionsMs": [
-        "nada kedua",
-        "nada ketiga",
-        "nada ringan",
-        "nada keempat"
-      ],
-      "optionsEn": [
-        "in the second tone",
-        "in the third tone",
-        "in the neutral tone",
-        "in the fourth tone"
+        "The wind"
       ]
     },
     {
       "q": "“听了老师的讲解，我茅塞顿开。”接下来哪一件事最可能发生？",
       "options": [
         "我很快就把题目做出来了",
-        "我忘记带课本去学校",
+        "我还是不知道怎么做",
         "我生气地离开了课室",
-        "我还是不知道怎么做"
+        "我忘记带课本去学校"
       ],
       "marks": 1,
       "py": "tīng le lǎo shī de jiǎng jiě wǒ máo sè dùn kāi jiē xià lái nǎ yí jiàn shì zuì kě néng fā shēng",
       "optionsPy": [
         "wǒ hěn kuài jiù bǎ tí mù zuò chū lái le",
-        "wǒ wàng jì dài kè běn qù xué xiào",
+        "wǒ hái shi bù zhī dào zěn me zuò",
         "wǒ shēng qì de lí kāi le kè shì",
-        "wǒ hái shi bù zhī dào zěn me zuò"
+        "wǒ wàng jì dài kè běn qù xué xiào"
       ],
       "ms": "“Selepas mendengar penjelasan cikgu, saya 茅塞顿开.” Apakah yang paling mungkin berlaku kemudian?",
       "en": "“After the teacher’s explanation, I 茅塞顿开.” What most likely happens next?",
       "optionsMs": [
         "saya cepat menyiapkan soalan itu",
-        "saya terlupa membawa buku",
+        "saya masih tidak tahu caranya",
         "saya keluar kelas dengan marah",
-        "saya masih tidak tahu caranya"
+        "saya terlupa membawa buku"
       ],
       "optionsEn": [
         "I solved the question quickly",
-        "I forgot my textbook",
+        "I still didn’t know how",
         "I left the class angrily",
-        "I still didn’t know how"
+        "I forgot my textbook"
       ]
     }
   ]

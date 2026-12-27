@@ -7,8 +7,8 @@
     {
       "q": "“族谱”在马来文里是什么意思？",
       "options": [
-        "saudara-mara",
         "totem",
+        "saudara-mara",
         "buku salasilah",
         "e-mel"
       ],
@@ -36,50 +36,19 @@
       ]
     },
     {
-      "q": "印度男性名字里的“a/l”代表什么？",
-      "options": [
-        "之子",
-        "之女",
-        "先生",
-        "老师"
-      ],
-      "marks": 1,
-      "py": "yìn dù nán xìng míng zi lǐ de dài biǎo shén me",
-      "optionsPy": [
-        "zhī zi",
-        "zhī nǚ",
-        "xiān sheng",
-        "lǎo shī"
-      ],
-      "ms": "Apakah maksud “a/l” dalam nama lelaki India?",
-      "en": "What does “a/l” mean in an Indian man’s name?",
-      "optionsMs": [
-        "anak lelaki kepada",
-        "anak perempuan kepada",
-        "encik",
-        "cikgu"
-      ],
-      "optionsEn": [
-        "son of",
-        "daughter of",
-        "Mr",
-        "teacher"
-      ]
-    },
-    {
       "q": "哪个词语的意思是“mencari dan kembali kepada asal usul”？",
       "options": [
-        "引人注目",
         "认祖归宗",
         "代代相传",
+        "引人注目",
         "一无所知"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "yǐn rén zhù mù",
         "rèn zǔ guī zōng",
         "dài dài xiāng chuán",
+        "yǐn rén zhù mù",
         "yì wú suǒ zhī"
       ],
       "ms": "Perkataan manakah bermaksud “mencari dan kembali kepada asal usul”?",
@@ -100,10 +69,10 @@
     {
       "q": "“引人____目”，空格应该填哪个字？",
       "options": [
-        "柱",
-        "住",
         "驻",
-        "注"
+        "注",
+        "住",
+        "柱"
       ],
       "marks": 1,
       "py": "yǐn rén mù kòng gé yīng gāi tián nǎ ge zì",
@@ -133,8 +102,8 @@
       "options": [
         "buku salasilah",
         "keluarga besar",
-        "anak saudara lelaki",
-        "berbual tentang masa dahulu"
+        "berbual tentang masa dahulu",
+        "anak saudara lelaki"
       ],
       "marks": 1,
       "py": "wài sheng zài mǎ lái wén lǐ shì shén me yì si",
@@ -162,10 +131,10 @@
     {
       "q": "“代代相____”，空格应该填哪个字？",
       "options": [
-        "转",
-        "船",
         "专",
-        "传"
+        "船",
+        "传",
+        "转"
       ],
       "marks": 1,
       "py": "dài dài xiāng kòng gé yīng gāi tián nǎ ge zì",
@@ -194,8 +163,8 @@
       "q": "“喧哗”的正确拼音是哪一个？",
       "options": [
         "xuán huá",
-        "xiān huá",
         "xuān huà",
+        "xiān huá",
         "xuān huá"
       ],
       "marks": 1,
@@ -225,17 +194,17 @@
       "q": "哪个词语的意思是“langsung tidak tahu”？",
       "options": [
         "代代相传",
+        "认祖归宗",
         "引人注目",
-        "一无所知",
-        "认祖归宗"
+        "一无所知"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "dài dài xiāng chuán",
+        "rèn zǔ guī zōng",
         "yǐn rén zhù mù",
-        "yì wú suǒ zhī",
-        "rèn zǔ guī zōng"
+        "yì wú suǒ zhī"
       ],
       "ms": "Perkataan manakah bermaksud “langsung tidak tahu”?",
       "en": "Which word means “know nothing at all”?",
@@ -255,10 +224,10 @@
     {
       "q": "“yǐn rén zhù mù”的正确写法是哪一个？",
       "options": [
-        "印人注目",
         "引人注木",
         "引人住目",
-        "引人注目"
+        "引人注目",
+        "印人注目"
       ],
       "marks": 1,
       "py": "de zhèng què xiě fǎ shì nǎ yí gè",
@@ -284,65 +253,65 @@
       ]
     },
     {
+      "q": "印度男性名字里的“a/l”代表什么？",
+      "options": [
+        "之女",
+        "先生",
+        "老师",
+        "之子"
+      ],
+      "marks": 1,
+      "py": "yìn dù nán xìng míng zi lǐ de dài biǎo shén me",
+      "optionsPy": [
+        "zhī nǚ",
+        "xiān sheng",
+        "lǎo shī",
+        "zhī zi"
+      ],
+      "ms": "Apakah maksud “a/l” dalam nama lelaki India?",
+      "en": "What does “a/l” mean in an Indian man’s name?",
+      "optionsMs": [
+        "anak perempuan kepada",
+        "encik",
+        "cikgu",
+        "anak lelaki kepada"
+      ],
+      "optionsEn": [
+        "daughter of",
+        "Mr",
+        "teacher",
+        "son of"
+      ]
+    },
+    {
       "q": "选词填空：这里是医院，请不要大声____。",
       "options": [
-        "世袭",
+        "繁衍",
         "叙旧",
         "喧哗",
-        "繁衍"
+        "世袭"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng zhè lǐ shì yī yuàn qǐng bú yào dà shēng",
       "optionsPy": [
-        "shì xí",
+        "fán yǎn",
         "xù jiù",
         "xuān huá",
-        "fán yǎn"
+        "shì xí"
       ],
       "ms": "Isi tempat kosong: Ini hospital, tolong jangan ____.",
       "en": "Fill in the blank: This is a hospital; please don’t be ____.",
       "optionsMs": [
-        "warisan (jawatan atau kerja)",
+        "membiak",
         "berbual tentang masa dahulu",
         "bising",
-        "membiak"
+        "warisan (jawatan atau kerja)"
       ],
       "optionsEn": [
-        "hereditary",
+        "multiply",
         "talk about old times",
         "noisy",
-        "multiply"
-      ]
-    },
-    {
-      "q": "“Siti binti Ahmad”这个名字告诉我们什么？",
-      "options": [
-        "Ahmad 是她的儿子",
-        "Ahmad 是她的姓氏",
-        "Ahmad 是她的父亲",
-        "Ahmad 是她的老师"
-      ],
-      "marks": 1,
-      "py": "zhè ge míng zi gào su wǒ men shén me",
-      "optionsPy": [
-        "shì tā de ér zi",
-        "shì tā de xìng shì",
-        "shì tā de fù qīn",
-        "shì tā de lǎo shī"
-      ],
-      "ms": "Apakah yang kita tahu daripada nama “Siti binti Ahmad”?",
-      "en": "What does the name “Siti binti Ahmad” tell us?",
-      "optionsMs": [
-        "Ahmad ialah anak lelakinya",
-        "Ahmad ialah nama keluarganya",
-        "Ahmad ialah bapanya",
-        "Ahmad ialah gurunya"
-      ],
-      "optionsEn": [
-        "Ahmad is her son",
-        "Ahmad is her surname",
-        "Ahmad is her father",
-        "Ahmad is her teacher"
+        "hereditary"
       ]
     },
     {
@@ -350,123 +319,154 @@
       "options": [
         "植物名称",
         "君主所封的地",
-        "家族世袭的职业",
-        "自然现象或季节"
+        "自然现象或季节",
+        "家族世袭的职业"
       ],
       "marks": 1,
       "py": "yǐ léi yún xià qiū wèi xìng shì yǐ shén me wèi xìng",
       "optionsPy": [
         "zhí wù míng chēng",
         "jūn zhǔ suǒ fēng de dì",
-        "jiā zú shì xí de zhí yè",
-        "zì rán xiàn xiàng huò jì jié"
+        "zì rán xiàn xiàng huò jì jié",
+        "jiā zú shì xí de zhí yè"
       ],
       "ms": "Nama keluarga 雷 (guruh), 云 (awan), 夏 (musim panas) dan 秋 (musim luruh) diambil daripada apa?",
       "en": "Surnames 雷 (thunder), 云 (cloud), 夏 (summer) and 秋 (autumn) are taken from what?",
       "optionsMs": [
         "Nama tumbuhan",
         "Tanah kurniaan raja",
-        "Pekerjaan yang diwarisi keluarga",
-        "Fenomena alam atau musim"
+        "Fenomena alam atau musim",
+        "Pekerjaan yang diwarisi keluarga"
       ],
       "optionsEn": [
         "Plant names",
         "Land granted by a ruler",
-        "A trade passed down in the family",
-        "Natural phenomena or seasons"
-      ]
-    },
-    {
-      "q": "在大街上喊别人“毒先生”，会让对方感到“尴尬不已”。“尴尬不已”的意思是什么？",
-      "options": [
-        "非常难为情",
-        "十分得意",
-        "非常感激",
-        "毫不在意"
-      ],
-      "marks": 1,
-      "py": "zài dà jiē shàng hǎn bié rén dú xiān shēng huì ràng duì fāng gǎn dào gān gà bù yǐ gān gà bù yǐ de yì si shì shén me",
-      "optionsPy": [
-        "fēi cháng nán wéi qíng",
-        "shí fēn dé yì",
-        "fēi cháng gǎn jī",
-        "háo bú zài yì"
-      ],
-      "ms": "Memanggil orang 'Encik Du (racun)' di jalan akan membuatnya 尴尬不已. Apakah maksud 尴尬不已?",
-      "en": "Calling someone 'Mr Du (poison)' on the street makes them 尴尬不已. What does it mean?",
-      "optionsMs": [
-        "Sangat malu",
-        "Sangat bangga",
-        "Sangat berterima kasih",
-        "Langsung tidak kisah"
-      ],
-      "optionsEn": [
-        "Very embarrassed",
-        "Very proud",
-        "Very grateful",
-        "Not bothered at all"
+        "Natural phenomena or seasons",
+        "A trade passed down in the family"
       ]
     },
     {
       "q": "选词填空：爷爷常约老朋友到茶室喝茶____。",
       "options": [
         "尴尬",
-        "叙旧",
+        "世袭",
         "喧哗",
-        "世袭"
+        "叙旧"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng yé ye cháng yuē lǎo péng you dào chá shì hē chá",
       "optionsPy": [
         "gān gà",
-        "xù jiù",
+        "shì xí",
         "xuān huá",
-        "shì xí"
+        "xù jiù"
       ],
       "ms": "Isi tempat kosong: Datuk selalu mengajak kawan lama minum teh dan ____.",
       "en": "Fill in the blank: Grandpa often meets old friends at the coffee shop to ____.",
       "optionsMs": [
         "malu, janggal",
-        "berbual tentang masa dahulu",
+        "warisan (jawatan atau kerja)",
         "bising",
-        "warisan (jawatan atau kerja)"
+        "berbual tentang masa dahulu"
       ],
       "optionsEn": [
         "embarrassed",
-        "talk about old times",
+        "hereditary",
         "noisy",
-        "hereditary"
+        "talk about old times"
+      ]
+    },
+    {
+      "q": "“Siti binti Ahmad”这个名字告诉我们什么？",
+      "options": [
+        "Ahmad 是她的父亲",
+        "Ahmad 是她的姓氏",
+        "Ahmad 是她的儿子",
+        "Ahmad 是她的老师"
+      ],
+      "marks": 1,
+      "py": "zhè ge míng zi gào su wǒ men shén me",
+      "optionsPy": [
+        "shì tā de fù qīn",
+        "shì tā de xìng shì",
+        "shì tā de ér zi",
+        "shì tā de lǎo shī"
+      ],
+      "ms": "Apakah yang kita tahu daripada nama “Siti binti Ahmad”?",
+      "en": "What does the name “Siti binti Ahmad” tell us?",
+      "optionsMs": [
+        "Ahmad ialah bapanya",
+        "Ahmad ialah nama keluarganya",
+        "Ahmad ialah anak lelakinya",
+        "Ahmad ialah gurunya"
+      ],
+      "optionsEn": [
+        "Ahmad is her father",
+        "Ahmad is her surname",
+        "Ahmad is her son",
+        "Ahmad is her teacher"
+      ]
+    },
+    {
+      "q": "在大街上喊别人“毒先生”，会让对方感到“尴尬不已”。“尴尬不已”的意思是什么？",
+      "options": [
+        "十分得意",
+        "非常难为情",
+        "非常感激",
+        "毫不在意"
+      ],
+      "marks": 1,
+      "py": "zài dà jiē shàng hǎn bié rén dú xiān shēng huì ràng duì fāng gǎn dào gān gà bù yǐ gān gà bù yǐ de yì si shì shén me",
+      "optionsPy": [
+        "shí fēn dé yì",
+        "fēi cháng nán wéi qíng",
+        "fēi cháng gǎn jī",
+        "háo bú zài yì"
+      ],
+      "ms": "Memanggil orang 'Encik Du (racun)' di jalan akan membuatnya 尴尬不已. Apakah maksud 尴尬不已?",
+      "en": "Calling someone 'Mr Du (poison)' on the street makes them 尴尬不已. What does it mean?",
+      "optionsMs": [
+        "Sangat bangga",
+        "Sangat malu",
+        "Sangat berterima kasih",
+        "Langsung tidak kisah"
+      ],
+      "optionsEn": [
+        "Very proud",
+        "Very embarrassed",
+        "Very grateful",
+        "Not bothered at all"
       ]
     },
     {
       "q": "从《姓氏趣谈》中，我们可以得到什么启示？",
       "options": [
         "尊重各族的取名文化",
-        "只有华人的姓名才有意义",
         "称呼别人时可以随便叫",
-        "罕见的姓氏都应该改掉"
+        "罕见的姓氏都应该改掉",
+        "只有华人的姓名才有意义"
       ],
       "marks": 1,
       "py": "cóng xìng shì qù tán zhōng wǒ men kě yǐ dé dào shén me qǐ shì",
       "optionsPy": [
         "zūn zhòng gè zú de qǔ míng wén huà",
-        "zhǐ yǒu huá rén de xìng míng cái yǒu yì yì",
         "chēng hū bié rén shí kě yǐ suí biàn jiào",
-        "hǎn jiàn de xìng shì dōu yīng gāi gǎi diào"
+        "hǎn jiàn de xìng shì dōu yīng gāi gǎi diào",
+        "zhǐ yǒu huá rén de xìng míng cái yǒu yì yì"
       ],
       "ms": "Apakah pengajaran yang dapat diperoleh daripada teks 《姓氏趣谈》?",
       "en": "What lesson can we learn from the text?",
       "optionsMs": [
         "Menghormati budaya penamaan setiap kaum",
-        "Hanya nama orang Cina yang bermakna",
         "Boleh memanggil orang sesuka hati",
-        "Nama keluarga yang jarang ditemui patut ditukar"
+        "Nama keluarga yang jarang ditemui patut ditukar",
+        "Hanya nama orang Cina yang bermakna"
       ],
       "optionsEn": [
         "Respect the naming customs of every ethnic group",
-        "Only Chinese names are meaningful",
         "You can address people any way you like",
-        "Rare surnames should be changed"
+        "Rare surnames should be changed",
+        "Only Chinese names are meaningful"
       ]
     }
   ]

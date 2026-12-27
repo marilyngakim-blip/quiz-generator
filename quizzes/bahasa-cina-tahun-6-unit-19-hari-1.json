@@ -9,91 +9,91 @@
       "options": [
         "一千多个",
         "四百多个",
-        "四十多个",
-        "一百个"
+        "一百个",
+        "四十多个"
       ],
       "marks": 1,
       "py": "bǎi jiā xìng shōu lù le duō shǎo gè xìng shì",
       "optionsPy": [
         "yì qiān duō gè",
         "sì bǎi duō gè",
-        "sì shí duō gè",
-        "yì bǎi gè"
+        "yì bǎi gè",
+        "sì shí duō gè"
       ],
       "ms": "Berapakah nama keluarga yang tercatat dalam 《百家姓》?",
       "en": "How many surnames are recorded in 《百家姓》?",
       "optionsMs": [
         "lebih seribu",
         "lebih empat ratus",
-        "lebih empat puluh",
-        "seratus"
+        "seratus",
+        "lebih empat puluh"
       ],
       "optionsEn": [
         "over a thousand",
         "over four hundred",
-        "over forty",
-        "one hundred"
+        "one hundred",
+        "over forty"
       ]
     },
     {
       "q": "根据《姓氏趣谈》，最早的姓跟谁有关？",
       "options": [
-        "父亲",
-        "母亲",
         "老师",
-        "君主"
+        "母亲",
+        "君主",
+        "父亲"
       ],
       "marks": 1,
       "py": "gēn jù xìng shì qù tán zuì zǎo de xìng gēn shuí yǒu guān",
       "optionsPy": [
-        "fù qīn",
-        "mǔ qīn",
         "lǎo shī",
-        "jūn zhǔ"
+        "mǔ qīn",
+        "jūn zhǔ",
+        "fù qīn"
       ],
       "ms": "Menurut teks 《姓氏趣谈》, nama keluarga terawal berkaitan dengan siapa?",
       "en": "According to the text, the earliest surnames were related to whom?",
       "optionsMs": [
-        "Bapa",
-        "Ibu",
         "Guru",
-        "Raja"
+        "Ibu",
+        "Raja",
+        "Bapa"
       ],
       "optionsEn": [
-        "The father",
-        "The mother",
         "The teacher",
-        "The ruler"
+        "The mother",
+        "The ruler",
+        "The father"
       ]
     },
     {
       "q": "下列哪一个是《姓氏趣谈》中提到的复姓？",
       "options": [
         "马",
-        "陶",
         "龙",
+        "陶",
         "司马"
       ],
       "marks": 1,
       "py": "xià liè nǎ yí gè shì xìng shì qù tán zhōng tí dào de fù xìng",
       "optionsPy": [
         "mǎ",
-        "táo",
         "lóng",
+        "táo",
         "sī mǎ"
       ],
       "ms": "Antara berikut, yang manakah nama keluarga majmuk (dua aksara) yang disebut dalam teks 《姓氏趣谈》?",
       "en": "Which of these is a compound (two-character) surname mentioned in the text?",
       "optionsMs": [
         "Ma",
-        "Tao",
         "Long",
+        "Tao",
         "Sima"
       ],
       "optionsEn": [
         "Ma",
-        "Tao",
         "Long",
+        "Tao",
         "Sima"
       ]
     },
@@ -101,60 +101,60 @@
       "q": "华人姓名的第一个字通常是什么？",
       "options": [
         "姓",
-        "年龄",
         "名",
-        "职业"
+        "职业",
+        "年龄"
       ],
       "marks": 1,
       "py": "huá rén xìng míng de dì yī gè zì tōng cháng shì shén me",
       "optionsPy": [
         "xìng",
-        "nián líng",
         "míng",
-        "zhí yè"
+        "zhí yè",
+        "nián líng"
       ],
       "ms": "Huruf pertama dalam nama orang Cina biasanya ialah apa?",
       "en": "What is the first character of a Chinese name usually?",
       "optionsMs": [
         "nama keluarga",
-        "umur",
         "nama sendiri",
-        "pekerjaan"
+        "pekerjaan",
+        "umur"
       ],
       "optionsEn": [
         "the surname",
-        "the age",
         "the given name",
-        "the job"
+        "the job",
+        "the age"
       ]
     },
     {
       "q": "在《姓氏趣谈》中，“陶”姓是从哪一种来源而来的？",
       "options": [
-        "死后的称号",
         "图腾崇拜物",
+        "死后的称号",
         "家族世袭的职业",
         "君主所封的地"
       ],
       "marks": 1,
       "py": "zài xìng shì qù tán zhōng táo xìng shì cóng nǎ yì zhǒng lái yuán ér lái de",
       "optionsPy": [
-        "sǐ hòu de chēng hào",
         "tú téng chóng bài wù",
+        "sǐ hòu de chēng hào",
         "jiā zú shì xí de zhí yè",
         "jūn zhǔ suǒ fēng de dì"
       ],
       "ms": "Dalam teks 《姓氏趣谈》, nama keluarga 陶 berasal daripada sumber yang mana?",
       "en": "In the text, where does the surname 陶 come from?",
       "optionsMs": [
-        "Gelaran selepas mati",
         "Totem yang disembah",
+        "Gelaran selepas mati",
         "Pekerjaan yang diwarisi keluarga",
         "Tanah kurniaan raja"
       ],
       "optionsEn": [
-        "A posthumous title",
         "A worshipped totem",
+        "A posthumous title",
         "A trade passed down in the family",
         "Land granted by a ruler"
       ]
@@ -162,124 +162,124 @@
     {
       "q": "在《姓氏趣谈》中，伟康的姐夫根据什么给宝宝取名字？",
       "options": [
-        "生肖",
-        "族谱",
         "《百家姓》",
-        "字典"
+        "族谱",
+        "字典",
+        "生肖"
       ],
       "marks": 1,
       "py": "zài xìng shì qù tán zhōng wěi kāng de jiě fū gēn jù shén me gěi bǎo bǎo qǔ míng zì",
       "optionsPy": [
-        "shēng xiào",
-        "zú pǔ",
         "bǎi jiā xìng",
-        "zì diǎn"
+        "zú pǔ",
+        "zì diǎn",
+        "shēng xiào"
       ],
       "ms": "Dalam teks 《姓氏趣谈》, abang ipar Weikang menamakan bayi berdasarkan apa?",
       "en": "In the text, what did Weikang's brother-in-law use to name the baby?",
       "optionsMs": [
-        "Shio (zodiak Cina)",
-        "Salasilah keluarga",
         "Buku 'Seratus Nama Keluarga'",
-        "Kamus"
+        "Salasilah keluarga",
+        "Kamus",
+        "Shio (zodiak Cina)"
       ],
       "optionsEn": [
-        "The Chinese zodiac",
-        "The family genealogy book",
         "The 'Hundred Family Surnames' book",
-        "A dictionary"
+        "The family genealogy book",
+        "A dictionary",
+        "The Chinese zodiac"
       ]
     },
     {
       "q": "族谱是一本记录什么的书？",
       "options": [
+        "各种菜的做法",
         "每天的天气",
-        "动物的名称",
         "一个家族的子孙",
-        "各种菜的做法"
+        "动物的名称"
       ],
       "marks": 1,
       "py": "zú pǔ shì yì běn jì lù shén me de shū",
       "optionsPy": [
+        "gè zhǒng cài de zuò fǎ",
         "měi tiān de tiān qì",
-        "dòng wù de míng chēng",
         "yí gè jiā zú de zǐ sūn",
-        "gè zhǒng cài de zuò fǎ"
+        "dòng wù de míng chēng"
       ],
       "ms": "Buku salasilah mencatat tentang apa?",
       "en": "What does a family tree book record?",
       "optionsMs": [
+        "cara memasak lauk",
         "cuaca setiap hari",
-        "nama haiwan",
         "keturunan sesebuah keluarga",
-        "cara memasak lauk"
+        "nama haiwan"
       ],
       "optionsEn": [
+        "recipes for dishes",
         "the daily weather",
-        "names of animals",
         "the descendants of a clan",
-        "recipes for dishes"
+        "names of animals"
       ]
     },
     {
       "q": "根据《姓氏趣谈》，“姓”字是由哪两个字组成的？",
       "options": [
         "女和生",
-        "木和子",
         "女和子",
+        "木和子",
         "人和生"
       ],
       "marks": 1,
       "py": "gēn jù xìng shì qù tán xìng zì shì yóu nǎ liǎng gè zì zǔ chéng de",
       "optionsPy": [
         "nǚ hé shēng",
-        "mù hé zi",
         "nǚ hé zǐ",
+        "mù hé zi",
         "rén hé shēng"
       ],
       "ms": "Menurut teks 《姓氏趣谈》, aksara 姓 terdiri daripada dua aksara yang mana?",
       "en": "According to the text, which two characters make up 姓?",
       "optionsMs": [
         "女 (perempuan) dan 生 (lahir)",
-        "木 (kayu) dan 子 (anak)",
         "女 (perempuan) dan 子 (anak)",
+        "木 (kayu) dan 子 (anak)",
         "人 (orang) dan 生 (lahir)"
       ],
       "optionsEn": [
         "女 (woman) and 生 (birth)",
-        "木 (wood) and 子 (child)",
         "女 (woman) and 子 (child)",
+        "木 (wood) and 子 (child)",
         "人 (person) and 生 (birth)"
       ]
     },
     {
       "q": "族谱除了用来认祖归宗，还有什么用处？",
       "options": [
-        "告诉人们明天会不会下雨",
-        "让人知道东西的价钱",
         "教人怎样煮好吃的菜",
+        "让人知道东西的价钱",
+        "告诉人们明天会不会下雨",
         "帮助人们研究历史和民俗"
       ],
       "marks": 1,
       "py": "zú pǔ chú le yòng lái rèn zǔ guī zōng hái yǒu shén me yòng chù",
       "optionsPy": [
-        "gào su rén men míng tiān huì bú huì xià yǔ",
-        "ràng rén zhī dào dōng xi de jià qián",
         "jiāo rén zěn yàng zhǔ hǎo chī de cài",
+        "ràng rén zhī dào dōng xi de jià qián",
+        "gào su rén men míng tiān huì bú huì xià yǔ",
         "bāng zhù rén men yán jiū lì shǐ hé mín sú"
       ],
       "ms": "Selain mencari asal usul, apakah kegunaan buku salasilah?",
       "en": "Besides tracing ancestry, what else is a family tree book useful for?",
       "optionsMs": [
-        "memberitahu cuaca esok",
-        "memberitahu harga barang",
         "mengajar cara memasak",
+        "memberitahu harga barang",
+        "memberitahu cuaca esok",
         "membantu kajian sejarah dan adat"
       ],
       "optionsEn": [
-        "It forecasts the weather",
-        "It shows prices",
         "It teaches cooking",
+        "It shows prices",
+        "It forecasts the weather",
         "It helps the study of history and customs"
       ]
     },
@@ -317,61 +317,61 @@
     {
       "q": "从什么时候开始，“姓氏”有了统一的称呼？",
       "options": [
-        "上古时期",
+        "唐宋时期",
         "秦汉时期",
-        "去年",
-        "唐宋时期"
+        "上古时期",
+        "去年"
       ],
       "marks": 1,
       "py": "cóng shén me shí hou kāi shǐ xìng shì yǒu le tǒng yī de chēng hu",
       "optionsPy": [
-        "shàng gǔ shí qī",
+        "táng sòng shí qī",
         "qín hàn shí qī",
-        "qù nián",
-        "táng sòng shí qī"
+        "shàng gǔ shí qī",
+        "qù nián"
       ],
       "ms": "Sejak bilakah “姓氏” digunakan sebagai satu sebutan?",
       "en": "From when was the single term “姓氏” used?",
       "optionsMs": [
-        "zaman purba",
+        "zaman Tang dan Song",
         "zaman Qin dan Han",
-        "tahun lepas",
-        "zaman Tang dan Song"
+        "zaman purba",
+        "tahun lepas"
       ],
       "optionsEn": [
-        "ancient times",
+        "the Tang and Song period",
         "the Qin and Han period",
-        "last year",
-        "the Tang and Song period"
+        "ancient times",
+        "last year"
       ]
     },
     {
       "q": "祖先的图腾是熊，后代可能以什么为姓？",
       "options": [
-        "赵",
         "陶",
+        "赵",
         "熊",
         "李"
       ],
       "marks": 1,
       "py": "zǔ xiān de tú téng shì xióng hòu dài kě néng yǐ shén me wèi xìng",
       "optionsPy": [
-        "zhào",
         "táo",
+        "zhào",
         "xióng",
         "lǐ"
       ],
       "ms": "Jika totem nenek moyang ialah beruang, keturunannya mungkin bernama keluarga apa?",
       "en": "If the ancestors’ totem was a bear, what might the family’s surname be?",
       "optionsMs": [
-        "Zhao (nama tempat)",
         "Tao (tembikar)",
+        "Zhao (nama tempat)",
         "Xiong (beruang)",
         "Li (pokok plum)"
       ],
       "optionsEn": [
-        "Zhao (a place)",
         "Tao (pottery)",
+        "Zhao (a place)",
         "Xiong (bear)",
         "Li (plum)"
       ]
@@ -380,61 +380,61 @@
       "q": "学校来了一位叫“司马丽”的新老师，你应该怎样称呼这位老师？",
       "options": [
         "司马老师",
-        "马老师",
+        "丽老师",
         "司老师",
-        "丽老师"
+        "马老师"
       ],
       "marks": 1,
       "py": "xué xiào lái le yí wèi jiào sī mǎ lì de xīn lǎo shī nǐ yīng gāi zěn yàng chēng hū zhè wèi lǎo shī",
       "optionsPy": [
         "sī mǎ lǎo shī",
-        "mǎ lǎo shī",
+        "lì lǎo shī",
         "sī lǎo shī",
-        "lì lǎo shī"
+        "mǎ lǎo shī"
       ],
       "ms": "Seorang guru baharu bernama 司马丽 datang ke sekolah. Bagaimanakah anda patut memanggil guru itu?",
       "en": "A new teacher named 司马丽 comes to school. How should you address this teacher?",
       "optionsMs": [
         "Cikgu Sima",
-        "Cikgu Ma",
+        "Cikgu Li",
         "Cikgu Si",
-        "Cikgu Li"
+        "Cikgu Ma"
       ],
       "optionsEn": [
         "Teacher Sima",
-        "Teacher Ma",
+        "Teacher Li",
         "Teacher Si",
-        "Teacher Li"
+        "Teacher Ma"
       ]
     },
     {
       "q": "为什么华人的姓氏文化吸引了许多人去钻研？",
       "options": [
-        "姓氏都很容易书写",
-        "姓氏数量多、来源多样",
         "每个华人的姓都相同",
+        "姓氏数量多、来源多样",
+        "姓氏都很容易书写",
         "姓氏只有四百个"
       ],
       "marks": 1,
       "py": "wèi shén me huá rén de xìng shì wén huà xī yǐn le xǔ duō rén qù zuān yán",
       "optionsPy": [
-        "xìng shì dōu hěn róng yì shū xiě",
-        "xìng shì shù liàng duō lái yuán duō yàng",
         "měi gè huá rén de xìng dōu xiāng tóng",
+        "xìng shì shù liàng duō lái yuán duō yàng",
+        "xìng shì dōu hěn róng yì shū xiě",
         "xìng shì zhǐ yǒu sì bǎi gè"
       ],
       "ms": "Mengapakah budaya nama keluarga Cina menarik ramai orang untuk mengkajinya?",
       "en": "Why has Chinese surname culture attracted many people to study it?",
       "optionsMs": [
-        "Semua nama keluarga mudah ditulis",
-        "Nama keluarga sangat banyak dan sumbernya pelbagai",
         "Semua orang Cina mempunyai nama keluarga yang sama",
+        "Nama keluarga sangat banyak dan sumbernya pelbagai",
+        "Semua nama keluarga mudah ditulis",
         "Nama keluarga hanya ada empat ratus"
       ],
       "optionsEn": [
-        "All surnames are easy to write",
-        "There are many surnames with varied origins",
         "All Chinese share the same surname",
+        "There are many surnames with varied origins",
+        "All surnames are easy to write",
         "There are only 400 surnames"
       ]
     },
@@ -442,30 +442,30 @@
       "q": "《姓氏趣谈》主要介绍了什么？",
       "options": [
         "伟康外甥出世后的家庭生活",
-        "古代陶器的制作方法和用途",
         "阿兹曼转学到关丹的原因",
+        "古代陶器的制作方法和用途",
         "姓氏的由来与各族的取名方式"
       ],
       "marks": 1,
       "py": "xìng shì qù tán zhǔ yào jiè shào le shén me",
       "optionsPy": [
         "wěi kāng wài shēng chū shì hòu de jiā tíng shēng huó",
-        "gǔ dài táo qì de zhì zuò fāng fǎ hé yòng tú",
         "ā zī màn zhuǎn xué dào guān dān de yuán yīn",
+        "gǔ dài táo qì de zhì zuò fāng fǎ hé yòng tú",
         "xìng shì de yóu lái yǔ gè zú de qǔ míng fāng shì"
       ],
       "ms": "Apakah isi utama teks 《姓氏趣谈》?",
       "en": "What does the text mainly introduce?",
       "optionsMs": [
         "Kehidupan keluarga selepas anak saudara Weikang lahir",
-        "Cara membuat dan kegunaan tembikar purba",
         "Sebab Azman bertukar sekolah ke Kuantan",
+        "Cara membuat dan kegunaan tembikar purba",
         "Asal usul nama keluarga dan cara pelbagai kaum memberi nama"
       ],
       "optionsEn": [
         "Family life after Weikang's nephew was born",
-        "How ancient pottery was made and used",
         "Why Azman moved to a school in Kuantan",
+        "How ancient pottery was made and used",
         "The origins of surnames and how different ethnic groups name people"
       ]
     }

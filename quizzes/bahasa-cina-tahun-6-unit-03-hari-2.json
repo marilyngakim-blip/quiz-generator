@@ -7,9 +7,9 @@
     {
       "q": "“四面八____”，空格应该填哪个字？",
       "options": [
-        "房",
         "放",
         "芳",
+        "房",
         "方"
       ],
       "marks": 1,
@@ -36,43 +36,12 @@
       ]
     },
     {
-      "q": "根据课文的“认识汉字的演变”，“泉”的本义是什么？",
-      "options": [
-        "从天上落下的雨水",
-        "河里流动的江水",
-        "井底积存的泥水",
-        "水从泉眼往外流出"
-      ],
-      "marks": 1,
-      "py": "gēn jù kè wén de rèn shí hàn zì de yǎn biàn quán de běn yì shì shén me",
-      "optionsPy": [
-        "cóng tiān shàng luò xià de yǔ shuǐ",
-        "hé lǐ liú dòng de jiāng shuǐ",
-        "jǐng dǐ jī cún de ní shuǐ",
-        "shuǐ cóng quán yǎn wǎng wài liú chū"
-      ],
-      "ms": "Berdasarkan bahagian evolusi aksara Cina, apakah maksud asal \"泉\"?",
-      "en": "According to the section on the evolution of Chinese characters, what is the original meaning of '泉'?",
-      "optionsMs": [
-        "Air hujan yang turun dari langit",
-        "Air yang mengalir di sungai",
-        "Air berlumpur di dasar perigi",
-        "Air yang mengalir keluar dari mata air"
-      ],
-      "optionsEn": [
-        "Rain falling from the sky",
-        "Water flowing in a river",
-        "Muddy water at the bottom of a well",
-        "Water flowing out of a spring"
-      ]
-    },
-    {
       "q": "“陶冶情____”，空格应该填哪个字？",
       "options": [
-        "操",
         "澡",
         "躁",
-        "燥"
+        "燥",
+        "操"
       ],
       "marks": 1,
       "py": "táo yě qíng kòng gé yīng gāi tián nǎ ge zì",
@@ -100,10 +69,10 @@
     {
       "q": "“fù xiè”是哪个词语？",
       "options": [
-        "过滤",
         "腹泻",
+        "书籍",
         "概率",
-        "书籍"
+        "过滤"
       ],
       "marks": 1,
       "py": "shì nǎ ge cí yǔ",
@@ -131,10 +100,10 @@
     {
       "q": "“沟渠”的正确拼音是哪一个？",
       "options": [
-        "gōu qú",
-        "gòu qú",
         "kōu qú",
-        "gōu jù"
+        "gōu qú",
+        "gōu jù",
+        "gòu qú"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -163,16 +132,16 @@
       "q": "哪个词语的意思是“sangat gembira, melebihi harapan”？",
       "options": [
         "大喜过望",
-        "陶冶情操",
         "不同凡响",
+        "陶冶情操",
         "不可或缺"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "dà xǐ guò wàng",
-        "táo yě qíng cāo",
         "bù tóng fán xiǎng",
+        "táo yě qíng cāo",
         "bù kě huò quē"
       ],
       "ms": "Perkataan manakah bermaksud “sangat gembira, melebihi harapan”?",
@@ -193,17 +162,17 @@
     {
       "q": "哪个词语的意思是“tidak boleh tiada”？",
       "options": [
+        "不可或缺",
         "与众不同",
         "四面八方",
-        "不可或缺",
         "摇身一变"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
+        "bù kě huò quē",
         "yǔ zhòng bù tóng",
         "sì miàn bā fāng",
-        "bù kě huò quē",
         "yáo shēn yí biàn"
       ],
       "ms": "Perkataan manakah bermaksud “tidak boleh tiada”?",
@@ -222,43 +191,12 @@
       ]
     },
     {
-      "q": "根据课文的“认识汉字的演变”，“赴”的本义是什么？",
-      "options": [
-        "回家",
-        "快走",
-        "停下",
-        "慢走"
-      ],
-      "marks": 1,
-      "py": "gēn jù kè wén de rèn shí hàn zì de yǎn biàn fù de běn yì shì shén me",
-      "optionsPy": [
-        "huí jiā",
-        "kuài zǒu",
-        "tíng xià",
-        "màn zǒu"
-      ],
-      "ms": "Berdasarkan bahagian evolusi aksara Cina, apakah maksud asal \"赴\"?",
-      "en": "According to the section on the evolution of Chinese characters, what is the original meaning of '赴'?",
-      "optionsMs": [
-        "Pulang ke rumah",
-        "Berjalan pantas",
-        "Berhenti",
-        "Berjalan perlahan"
-      ],
-      "optionsEn": [
-        "To go home",
-        "To walk quickly",
-        "To stop",
-        "To walk slowly"
-      ]
-    },
-    {
       "q": "“浑浊”在马来文里是什么意思？",
       "options": [
-        "menapis",
         "sumber",
+        "sumbangan",
         "keruh",
-        "sumbangan"
+        "menapis"
       ],
       "marks": 1,
       "py": "hún zhuó zài mǎ lái wén lǐ shì shén me yì si",
@@ -284,12 +222,105 @@
       ]
     },
     {
+      "q": "“泉”字的上面是“白”，下面是什么？",
+      "options": [
+        "木",
+        "水",
+        "火",
+        "土"
+      ],
+      "marks": 1,
+      "py": "quán zì de shàng miàn shì bái xià miàn shì shén me",
+      "optionsPy": [
+        "mù",
+        "shuǐ",
+        "huǒ",
+        "tǔ"
+      ],
+      "ms": "Bahagian atas “泉” ialah “白”. Apakah bahagian bawahnya?",
+      "en": "The top of “泉” is “白”. What is the bottom part?",
+      "optionsMs": [
+        "kayu",
+        "air",
+        "api",
+        "tanah"
+      ],
+      "optionsEn": [
+        "wood",
+        "water",
+        "fire",
+        "earth"
+      ]
+    },
+    {
+      "q": "根据课文的“认识汉字的演变”，“泉”的本义是什么？",
+      "options": [
+        "从天上落下的雨水",
+        "河里流动的江水",
+        "水从泉眼往外流出",
+        "井底积存的泥水"
+      ],
+      "marks": 1,
+      "py": "gēn jù kè wén de rèn shí hàn zì de yǎn biàn quán de běn yì shì shén me",
+      "optionsPy": [
+        "cóng tiān shàng luò xià de yǔ shuǐ",
+        "hé lǐ liú dòng de jiāng shuǐ",
+        "shuǐ cóng quán yǎn wǎng wài liú chū",
+        "jǐng dǐ jī cún de ní shuǐ"
+      ],
+      "ms": "Berdasarkan bahagian evolusi aksara Cina, apakah maksud asal \"泉\"?",
+      "en": "According to the section on the evolution of Chinese characters, what is the original meaning of '泉'?",
+      "optionsMs": [
+        "Air hujan yang turun dari langit",
+        "Air yang mengalir di sungai",
+        "Air yang mengalir keluar dari mata air",
+        "Air berlumpur di dasar perigi"
+      ],
+      "optionsEn": [
+        "Rain falling from the sky",
+        "Water flowing in a river",
+        "Water flowing out of a spring",
+        "Muddy water at the bottom of a well"
+      ]
+    },
+    {
+      "q": "根据课文的“认识汉字的演变”，“赴”的本义是什么？",
+      "options": [
+        "慢走",
+        "回家",
+        "停下",
+        "快走"
+      ],
+      "marks": 1,
+      "py": "gēn jù kè wén de rèn shí hàn zì de yǎn biàn fù de běn yì shì shén me",
+      "optionsPy": [
+        "màn zǒu",
+        "huí jiā",
+        "tíng xià",
+        "kuài zǒu"
+      ],
+      "ms": "Berdasarkan bahagian evolusi aksara Cina, apakah maksud asal \"赴\"?",
+      "en": "According to the section on the evolution of Chinese characters, what is the original meaning of '赴'?",
+      "optionsMs": [
+        "Berjalan perlahan",
+        "Pulang ke rumah",
+        "Berhenti",
+        "Berjalan pantas"
+      ],
+      "optionsEn": [
+        "To walk slowly",
+        "To go home",
+        "To stop",
+        "To walk quickly"
+      ]
+    },
+    {
       "q": "哪一个字和“概”的韵母不同？",
       "options": [
-        "慨",
         "溉",
         "爱",
-        "论"
+        "论",
+        "慨"
       ],
       "marks": 1,
       "py": "nǎ yí gè zì hé gài de yùn mǔ bù tóng",
@@ -302,140 +333,109 @@
       "ms": "Huruf manakah mempunyai bunyi akhir yang berbeza daripada “概”?",
       "en": "Which character has a different final sound from “概”?",
       "optionsMs": [
-        "(kǎi)",
         "(gài)",
         "(ài)",
-        "(lùn)"
+        "(lùn)",
+        "(kǎi)"
       ],
       "optionsEn": [
-        "(kǎi)",
         "(gài)",
         "(ài)",
-        "(lùn)"
-      ]
-    },
-    {
-      "q": "“泉”字的上面是“白”，下面是什么？",
-      "options": [
-        "火",
-        "木",
-        "水",
-        "土"
-      ],
-      "marks": 1,
-      "py": "quán zì de shàng miàn shì bái xià miàn shì shén me",
-      "optionsPy": [
-        "huǒ",
-        "mù",
-        "shuǐ",
-        "tǔ"
-      ],
-      "ms": "Bahagian atas “泉” ialah “白”. Apakah bahagian bawahnya?",
-      "en": "The top of “泉” is “白”. What is the bottom part?",
-      "optionsMs": [
-        "api",
-        "kayu",
-        "air",
-        "tanah"
-      ],
-      "optionsEn": [
-        "fire",
-        "wood",
-        "water",
-        "earth"
-      ]
-    },
-    {
-      "q": "“如此一来，纸张便摇身一变，不仅可以滤水，还能传播知识。”句中“摇身一变”是什么意思？",
-      "options": [
-        "摇摇晃晃地移动",
-        "一下子变了样子",
-        "慢慢地损坏了",
-        "变得更加沉重"
-      ],
-      "marks": 1,
-      "py": "rú cǐ yì lái zhǐ zhāng biàn yáo shēn yí biàn bù jǐn kě yǐ lǜ shuǐ hái néng chuán bō zhī shí jù zhōng yáo shēn yí biàn shì shén me yì si",
-      "optionsPy": [
-        "yáo yáo huàng huàng de yí dòng",
-        "yí xià zi biàn le yàng zi",
-        "màn màn de sǔn huài le",
-        "biàn de gèng jiā chén zhòng"
-      ],
-      "ms": "\"如此一来，纸张便摇身一变，不仅可以滤水，还能传播知识。\" Apakah maksud \"摇身一变\"?",
-      "en": "'In this way, the paper 摇身一变: it can filter water and also spread knowledge.' What does '摇身一变' mean?",
-      "optionsMs": [
-        "Bergerak terhuyung-hayang",
-        "Tiba-tiba berubah rupa",
-        "Rosak perlahan-lahan",
-        "Menjadi lebih berat"
-      ],
-      "optionsEn": [
-        "Moving unsteadily",
-        "Suddenly transformed",
-        "Slowly getting damaged",
-        "Becoming heavier"
-      ]
-    },
-    {
-      "q": "汉字的样子怎样改变？按时间先后，哪一个顺序正确？",
-      "options": [
-        "篆书→甲骨文→楷书→金文",
-        "甲骨文→金文→篆书→楷书",
-        "金文→楷书→甲骨文→篆书",
-        "楷书→篆书→金文→甲骨文"
-      ],
-      "marks": 1,
-      "py": "hàn zì de yàng zi zěn yàng gǎi biàn àn shí jiān xiān hòu nǎ yí gè shùn xù zhèng què",
-      "optionsPy": [
-        "zhuàn shū jiǎ gǔ wén kǎi shū jīn wén",
-        "jiǎ gǔ wén jīn wén zhuàn shū kǎi shū",
-        "jīn wén kǎi shū jiǎ gǔ wén zhuàn shū",
-        "kǎi shū zhuàn shū jīn wén jiǎ gǔ wén"
-      ],
-      "ms": "Bagaimanakah bentuk tulisan Cina berubah? Pilih susunan mengikut masa.",
-      "en": "How did Chinese writing change? Choose the correct order in time.",
-      "optionsMs": [
-        "篆书 → tulang → 楷书 → gangsa",
-        "tulisan tulang → gangsa → 篆书 → 楷书",
-        "gangsa → 楷书 → tulang → 篆书",
-        "楷书 → 篆书 → gangsa → tulang"
-      ],
-      "optionsEn": [
-        "seal → oracle bone → regular → bronze",
-        "oracle bone → bronze → seal → regular script",
-        "bronze → regular → oracle bone → seal",
-        "regular → seal → bronze → oracle bone"
+        "(lùn)",
+        "(kǎi)"
       ]
     },
     {
       "q": "“赴”字现在常用的意思是什么？",
       "options": [
-        "前去",
         "回忆",
+        "前去",
         "休息",
         "睡觉"
       ],
       "marks": 1,
       "py": "fù zì xiàn zài cháng yòng de yì si shì shén me",
       "optionsPy": [
-        "qián qù",
         "huí yì",
+        "qián qù",
         "xiū xī",
         "shuì jiào"
       ],
       "ms": "Apakah maksud “赴” yang biasa digunakan sekarang?",
       "en": "What does “赴” usually mean now?",
       "optionsMs": [
-        "pergi ke",
         "mengenang",
+        "pergi ke",
         "berehat",
         "tidur"
       ],
       "optionsEn": [
-        "go to",
         "recall",
+        "go to",
         "rest",
         "sleep"
+      ]
+    },
+    {
+      "q": "“如此一来，纸张便摇身一变，不仅可以滤水，还能传播知识。”句中“摇身一变”是什么意思？",
+      "options": [
+        "变得更加沉重",
+        "一下子变了样子",
+        "慢慢地损坏了",
+        "摇摇晃晃地移动"
+      ],
+      "marks": 1,
+      "py": "rú cǐ yì lái zhǐ zhāng biàn yáo shēn yí biàn bù jǐn kě yǐ lǜ shuǐ hái néng chuán bō zhī shí jù zhōng yáo shēn yí biàn shì shén me yì si",
+      "optionsPy": [
+        "biàn de gèng jiā chén zhòng",
+        "yí xià zi biàn le yàng zi",
+        "màn màn de sǔn huài le",
+        "yáo yáo huàng huàng de yí dòng"
+      ],
+      "ms": "\"如此一来，纸张便摇身一变，不仅可以滤水，还能传播知识。\" Apakah maksud \"摇身一变\"?",
+      "en": "'In this way, the paper 摇身一变: it can filter water and also spread knowledge.' What does '摇身一变' mean?",
+      "optionsMs": [
+        "Menjadi lebih berat",
+        "Tiba-tiba berubah rupa",
+        "Rosak perlahan-lahan",
+        "Bergerak terhuyung-hayang"
+      ],
+      "optionsEn": [
+        "Becoming heavier",
+        "Suddenly transformed",
+        "Slowly getting damaged",
+        "Moving unsteadily"
+      ]
+    },
+    {
+      "q": "汉字的样子怎样改变？按时间先后，哪一个顺序正确？",
+      "options": [
+        "甲骨文→金文→篆书→楷书",
+        "楷书→篆书→金文→甲骨文",
+        "篆书→甲骨文→楷书→金文",
+        "金文→楷书→甲骨文→篆书"
+      ],
+      "marks": 1,
+      "py": "hàn zì de yàng zi zěn yàng gǎi biàn àn shí jiān xiān hòu nǎ yí gè shùn xù zhèng què",
+      "optionsPy": [
+        "jiǎ gǔ wén jīn wén zhuàn shū kǎi shū",
+        "kǎi shū zhuàn shū jīn wén jiǎ gǔ wén",
+        "zhuàn shū jiǎ gǔ wén kǎi shū jīn wén",
+        "jīn wén kǎi shū jiǎ gǔ wén zhuàn shū"
+      ],
+      "ms": "Bagaimanakah bentuk tulisan Cina berubah? Pilih susunan mengikut masa.",
+      "en": "How did Chinese writing change? Choose the correct order in time.",
+      "optionsMs": [
+        "tulisan tulang → gangsa → 篆书 → 楷书",
+        "楷书 → 篆书 → gangsa → tulang",
+        "篆书 → tulang → 楷书 → gangsa",
+        "gangsa → 楷书 → tulang → 篆书"
+      ],
+      "optionsEn": [
+        "oracle bone → bronze → seal → regular script",
+        "regular → seal → bronze → oracle bone",
+        "seal → oracle bone → regular → bronze",
+        "bronze → regular → oracle bone → seal"
       ]
     },
     {

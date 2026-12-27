@@ -7,10 +7,10 @@
     {
       "q": "“来龙去____”，空格应该填哪个字？",
       "options": [
-        "麦",
+        "迈",
         "脉",
-        "卖",
-        "迈"
+        "麦",
+        "卖"
       ],
       "marks": 1,
       "py": "lái lóng qù kòng gé yīng gāi tián nǎ ge zì",
@@ -39,17 +39,17 @@
       "q": "哪个词语的意思是“sangat berhati-hati”？",
       "options": [
         "视若无睹",
-        "来龙去脉",
+        "理直气壮",
         "小心翼翼",
-        "理直气壮"
+        "来龙去脉"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "shì ruò wú dǔ",
-        "lái lóng qù mài",
+        "lǐ zhí qì zhuàng",
         "xiǎo xīn yì yì",
-        "lǐ zhí qì zhuàng"
+        "lái lóng qù mài"
       ],
       "ms": "Perkataan manakah bermaksud “sangat berhati-hati”?",
       "en": "Which word means “very carefully”?",
@@ -69,41 +69,41 @@
     {
       "q": "在《谁拿走了钱袋》中，“踱来踱去”的“踱”是什么意思？",
       "options": [
+        "坐着休息",
         "快步奔跑",
-        "原地跳跃",
         "慢步行走",
-        "坐着休息"
+        "原地跳跃"
       ],
       "marks": 1,
       "py": "zài shuí ná zǒu le qián dài zhōng duó lái duó qù de duó shì shén me yì si",
       "optionsPy": [
+        "zuò zhe xiū xī",
         "kuài bù bēn pǎo",
-        "yuán dì tiào yuè",
         "màn bù xíng zǒu",
-        "zuò zhe xiū xī"
+        "yuán dì tiào yuè"
       ],
       "ms": "Dalam 《谁拿走了钱袋》, apakah maksud \"踱\" dalam \"踱来踱去\"?",
       "en": "In 'Who Took the Money Bag', what does '踱' in '踱来踱去' mean?",
       "optionsMs": [
+        "Duduk berehat",
         "Berlari laju",
-        "Melompat di tempat",
         "Berjalan perlahan-lahan",
-        "Duduk berehat"
+        "Melompat di tempat"
       ],
       "optionsEn": [
+        "To sit and rest",
         "To run fast",
-        "To jump on the spot",
         "To walk slowly",
-        "To sit and rest"
+        "To jump on the spot"
       ]
     },
     {
       "q": "“隧道”的正确拼音是哪一个？",
       "options": [
         "suì dào",
+        "duì dào",
         "suí dào",
-        "shuì dào",
-        "duì dào"
+        "shuì dào"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -131,16 +131,16 @@
     {
       "q": "哪个词语的意思是“berkata serentak”？",
       "options": [
-        "多管闲事",
         "视若无睹",
+        "多管闲事",
         "异口同声",
         "眉头深锁"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "duō guǎn xián shì",
         "shì ruò wú dǔ",
+        "duō guǎn xián shì",
         "yì kǒu tóng shēng",
         "méi tóu shēn suǒ"
       ],
@@ -162,8 +162,8 @@
     {
       "q": "“歹徒”在马来文里是什么意思？",
       "options": [
-        "rakan subahat",
         "perompak",
+        "rakan subahat",
         "detektif",
         "penjahat"
       ],
@@ -225,8 +225,8 @@
       "q": "“侦探”的正确拼音是哪一个？",
       "options": [
         "zēn tàn",
-        "zhēng tàn",
         "zhēn tān",
+        "zhēng tàn",
         "zhēn tàn"
       ],
       "marks": 1,
@@ -255,218 +255,218 @@
     {
       "q": "“倒霉”的反义词是什么？",
       "options": [
-        "勤劳",
+        "骄傲",
         "英俊",
         "幸运",
-        "骄傲"
+        "勤劳"
       ],
       "marks": 1,
       "py": "dǎo méi de fǎn yì cí shì shén me",
       "optionsPy": [
-        "qín láo",
+        "jiāo ào",
         "yīng jùn",
         "xìng yùn",
-        "jiāo ào"
+        "qín láo"
       ],
       "ms": "Apakah lawan kata bagi “倒霉”?",
       "en": "What is the opposite of “倒霉”?",
       "optionsMs": [
-        "rajin",
+        "sombong",
         "kacak",
         "bertuah",
-        "sombong"
+        "rajin"
       ],
       "optionsEn": [
-        "hardworking",
+        "proud",
         "handsome",
         "lucky",
-        "proud"
+        "hardworking"
       ]
     },
     {
       "q": "“虽然按照规定是不许给任何人开门，但是我以为是乘务员……”句中关联词表示什么关系？",
       "options": [
         "转折",
-        "条件",
+        "因果",
         "选择",
-        "因果"
+        "条件"
       ],
       "marks": 1,
       "py": "suī rán àn zhào guī dìng shì bù xǔ gěi rèn hé rén kāi mén dàn shì wǒ yǐ wéi shì chéng wù yuán jù zhōng guān lián cí biǎo shì shén me guān xì",
       "optionsPy": [
         "zhuǎn zhé",
-        "tiáo jiàn",
+        "yīn guǒ",
         "xuǎn zé",
-        "yīn guǒ"
+        "tiáo jiàn"
       ],
       "ms": "\"虽然按照规定是不许给任何人开门，但是我以为是乘务员……\" Kata hubung dalam ayat ini menunjukkan hubungan apa?",
       "en": "'Although the rules say not to open the door to anyone, I thought it was the attendant…' What relationship do the conjunctions show?",
       "optionsMs": [
         "Pertentangan",
-        "Syarat",
+        "Sebab dan akibat",
         "Pilihan",
-        "Sebab dan akibat"
+        "Syarat"
       ],
       "optionsEn": [
         "Contrast",
-        "Condition",
+        "Cause and effect",
         "Choice",
-        "Cause and effect"
+        "Condition"
       ]
     },
     {
       "q": "“你看到是谁把你撞倒吗？”句末用问号，表示什么语气？",
       "options": [
-        "感叹",
+        "命令",
         "陈述",
         "疑问",
-        "命令"
+        "感叹"
       ],
       "marks": 1,
       "py": "nǐ kàn dào shì shuí bǎ nǐ zhuàng dào ma jù mò yòng wèn hào biǎo shì shén me yǔ qì",
       "optionsPy": [
-        "gǎn tàn",
+        "mìng lìng",
         "chén shù",
         "yí wèn",
-        "mìng lìng"
+        "gǎn tàn"
       ],
       "ms": "\"你看到是谁把你撞倒吗？\" Tanda soal di hujung ayat menunjukkan nada apa?",
       "en": "'Did you see who knocked you down?' What tone does the question mark at the end show?",
       "optionsMs": [
-        "Seruan",
+        "Perintah",
         "Penyata",
         "Bertanya",
-        "Perintah"
+        "Seruan"
       ],
       "optionsEn": [
-        "Exclamation",
+        "Command",
         "Statement",
         "Questioning",
-        "Command"
-      ]
-    },
-    {
-      "q": "比尔说：“都怪我太鲁莽了！”结合上下文，“鲁莽”是什么意思？",
-      "options": [
-        "做事细心谨慎",
-        "做事轻率不谨慎",
-        "说话很有礼貌",
-        "身体非常强壮"
-      ],
-      "marks": 1,
-      "py": "bǐ ěr shuō dōu guài wǒ tài lǔ mǎng le jié hé shàng xià wén lǔ mǎng shì shén me yì si",
-      "optionsPy": [
-        "zuò shì xì xīn jǐn shèn",
-        "zuò shì qīng shuài bù jǐn shèn",
-        "shuō huà hěn yǒu lǐ mào",
-        "shēn tǐ fēi cháng qiáng zhuàng"
-      ],
-      "ms": "Bill berkata, \"Semuanya salah saya kerana terlalu 鲁莽!\" Berdasarkan konteks, apakah maksud \"鲁莽\"?",
-      "en": "Bill said, 'It's all my fault for being too 鲁莽!' From the context, what does '鲁莽' mean?",
-      "optionsMs": [
-        "Bertindak teliti dan berhati-hati",
-        "Bertindak gopoh tanpa berhati-hati",
-        "Bercakap dengan sopan",
-        "Badan sangat kuat"
-      ],
-      "optionsEn": [
-        "Acting carefully",
-        "Acting rashly without care",
-        "Speaking politely",
-        "Physically very strong"
-      ]
-    },
-    {
-      "q": "课文中与“到现场查勘”的“查勘”意思最接近的词语是哪一个？",
-      "options": [
-        "检查",
-        "休息",
-        "撞倒",
-        "逃走"
-      ],
-      "marks": 1,
-      "py": "kè wén zhōng yǔ dào xiàn chǎng chá kān de chá kān yì si zuì jiē jìn de cí yǔ shì nǎ yí gè",
-      "optionsPy": [
-        "jiǎn chá",
-        "xiū xī",
-        "zhuàng dào",
-        "táo zǒu"
-      ],
-      "ms": "Perkataan manakah dalam teks yang paling hampir maksudnya dengan \"查勘\" dalam \"到现场查勘\"?",
-      "en": "Which word in the text is closest in meaning to '查勘' in 'investigate at the scene'?",
-      "optionsMs": [
-        "Memeriksa",
-        "Berehat",
-        "Melanggar jatuh",
-        "Melarikan diri"
-      ],
-      "optionsEn": [
-        "To inspect",
-        "To rest",
-        "To knock down",
-        "To run away"
+        "Exclamation"
       ]
     },
     {
       "q": "“鲁莽”的近义词是什么？",
       "options": [
-        "勤劳",
         "活泼",
-        "谨慎",
-        "轻率"
+        "轻率",
+        "勤劳",
+        "谨慎"
       ],
       "marks": 1,
       "py": "lǔ mǎng de jìn yì cí shì shén me",
       "optionsPy": [
-        "qín láo",
         "huó pō",
-        "jǐn shèn",
-        "qīng shuài"
+        "qīng shuài",
+        "qín láo",
+        "jǐn shèn"
       ],
       "ms": "Apakah kata seerti bagi “鲁莽”?",
       "en": "What is a synonym of “鲁莽”?",
       "optionsMs": [
-        "rajin",
         "lincah",
-        "berhati-hati",
-        "gopoh, tidak berfikir panjang"
+        "gopoh, tidak berfikir panjang",
+        "rajin",
+        "berhati-hati"
       ],
       "optionsEn": [
-        "hardworking",
         "lively",
-        "cautious",
-        "rash"
+        "rash",
+        "hardworking",
+        "cautious"
+      ]
+    },
+    {
+      "q": "比尔说：“都怪我太鲁莽了！”结合上下文，“鲁莽”是什么意思？",
+      "options": [
+        "做事轻率不谨慎",
+        "说话很有礼貌",
+        "身体非常强壮",
+        "做事细心谨慎"
+      ],
+      "marks": 1,
+      "py": "bǐ ěr shuō dōu guài wǒ tài lǔ mǎng le jié hé shàng xià wén lǔ mǎng shì shén me yì si",
+      "optionsPy": [
+        "zuò shì qīng shuài bù jǐn shèn",
+        "shuō huà hěn yǒu lǐ mào",
+        "shēn tǐ fēi cháng qiáng zhuàng",
+        "zuò shì xì xīn jǐn shèn"
+      ],
+      "ms": "Bill berkata, \"Semuanya salah saya kerana terlalu 鲁莽!\" Berdasarkan konteks, apakah maksud \"鲁莽\"?",
+      "en": "Bill said, 'It's all my fault for being too 鲁莽!' From the context, what does '鲁莽' mean?",
+      "optionsMs": [
+        "Bertindak gopoh tanpa berhati-hati",
+        "Bercakap dengan sopan",
+        "Badan sangat kuat",
+        "Bertindak teliti dan berhati-hati"
+      ],
+      "optionsEn": [
+        "Acting rashly without care",
+        "Speaking politely",
+        "Physically very strong",
+        "Acting carefully"
+      ]
+    },
+    {
+      "q": "课文中与“到现场查勘”的“查勘”意思最接近的词语是哪一个？",
+      "options": [
+        "逃走",
+        "撞倒",
+        "休息",
+        "检查"
+      ],
+      "marks": 1,
+      "py": "kè wén zhōng yǔ dào xiàn chǎng chá kān de chá kān yì si zuì jiē jìn de cí yǔ shì nǎ yí gè",
+      "optionsPy": [
+        "táo zǒu",
+        "zhuàng dào",
+        "xiū xī",
+        "jiǎn chá"
+      ],
+      "ms": "Perkataan manakah dalam teks yang paling hampir maksudnya dengan \"查勘\" dalam \"到现场查勘\"?",
+      "en": "Which word in the text is closest in meaning to '查勘' in 'investigate at the scene'?",
+      "optionsMs": [
+        "Melarikan diri",
+        "Melanggar jatuh",
+        "Berehat",
+        "Memeriksa"
+      ],
+      "optionsEn": [
+        "To run away",
+        "To knock down",
+        "To rest",
+        "To inspect"
       ]
     },
     {
       "q": "司机“理直气壮”地为自己辩护。“理直气壮”是什么意思？",
       "options": [
-        "心里害怕，说话发抖",
+        "不讲道理，大吵大闹",
         "理由充分，说话气势足",
-        "气喘吁吁，说不出话",
-        "不讲道理，大吵大闹"
+        "心里害怕，说话发抖",
+        "气喘吁吁，说不出话"
       ],
       "marks": 1,
       "py": "sī jī lǐ zhí qì zhuàng de wèi zì jǐ biàn hù lǐ zhí qì zhuàng shì shén me yì si",
       "optionsPy": [
-        "xīn lǐ hài pà shuō huà fā dǒu",
+        "bù jiǎng dào lǐ dà chǎo dà nào",
         "lǐ yóu chōng fèn shuō huà qì shì zú",
-        "qì chuǎn xū xū shuō bu chū huà",
-        "bù jiǎng dào lǐ dà chǎo dà nào"
+        "xīn lǐ hài pà shuō huà fā dǒu",
+        "qì chuǎn xū xū shuō bu chū huà"
       ],
       "ms": "Pemandu membela diri dengan \"理直气壮\". Apakah maksud \"理直气壮\"?",
       "en": "The driver defended himself '理直气壮'. What does '理直气壮' mean?",
       "optionsMs": [
-        "Takut dan bercakap terketar-ketar",
+        "Tidak bertimbang rasa dan bising",
         "Yakin dirinya betul dan bercakap dengan tegas",
-        "Tercungap-cungap hingga tidak boleh bercakap",
-        "Tidak bertimbang rasa dan bising"
+        "Takut dan bercakap terketar-ketar",
+        "Tercungap-cungap hingga tidak boleh bercakap"
       ],
       "optionsEn": [
-        "Afraid and speaking shakily",
+        "Unreasonable and making a scene",
         "Confident of being right and speaking forcefully",
-        "Out of breath and unable to speak",
-        "Unreasonable and making a scene"
+        "Afraid and speaking shakily",
+        "Out of breath and unable to speak"
       ]
     }
   ]

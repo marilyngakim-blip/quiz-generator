@@ -9,61 +9,61 @@
       "options": [
         "一枚徽章和两支香烟",
         "一把钥匙和一个钱袋",
-        "一枚戒指和一副手套",
-        "一个打火机和头套"
+        "一个打火机和头套",
+        "一枚戒指和一副手套"
       ],
       "marks": 1,
       "py": "léi ní zài chē xiāng kào jìn chē mén de cè biān fā xiàn le shén me",
       "optionsPy": [
         "yì méi huī zhāng hé liǎng zhī xiāng yān",
         "yì bǎ yào shi hé yí gè qián dài",
-        "yì méi jiè zhǐ hé yí fù shǒu tào",
-        "yí gè dǎ huǒ jī hé tóu tào"
+        "yí gè dǎ huǒ jī hé tóu tào",
+        "yì méi jiè zhǐ hé yí fù shǒu tào"
       ],
       "ms": "Apakah yang ditemui Rennie di tepi pintu gerabak?",
       "en": "What did Rennie find beside the carriage door?",
       "optionsMs": [
         "Sebuah lencana dan dua batang rokok",
         "Sebatang kunci dan sebuah beg wang",
-        "Sebentuk cincin dan sepasang sarung tangan",
-        "Sebuah pemetik api dan topeng kepala"
+        "Sebuah pemetik api dan topeng kepala",
+        "Sebentuk cincin dan sepasang sarung tangan"
       ],
       "optionsEn": [
         "A badge and two cigarettes",
         "A key and a money bag",
-        "A ring and a pair of gloves",
-        "A lighter and a balaclava"
+        "A lighter and a balaclava",
+        "A ring and a pair of gloves"
       ]
     },
     {
       "q": "雷尼查看车厢的门以后，发现了什么？",
       "options": [
+        "门被火烧坏了",
         "门上有一封信",
-        "门已经不见了",
         "门没有被撬开",
-        "门被火烧坏了"
+        "门已经不见了"
       ],
       "marks": 1,
       "py": "léi ní chá kàn chē xiāng de mén yǐ hòu fā xiàn le shén me",
       "optionsPy": [
+        "mén bèi huǒ shāo huài le",
         "mén shàng yǒu yì fēng xìn",
-        "mén yǐ jīng bú jiàn le",
         "mén méi yǒu bèi qiào kāi",
-        "mén bèi huǒ shāo huài le"
+        "mén yǐ jīng bú jiàn le"
       ],
       "ms": "Apakah yang didapati oleh detektif selepas memeriksa pintu gerabak?",
       "en": "What did Rennie find when he checked the carriage door?",
       "optionsMs": [
+        "pintu rosak terbakar",
         "ada surat di pintu",
-        "pintu sudah hilang",
         "pintu tidak diumpil",
-        "pintu rosak terbakar"
+        "pintu sudah hilang"
       ],
       "optionsEn": [
+        "The door was burnt",
         "There was a letter on it",
-        "The door was gone",
         "The door hadn’t been forced open",
-        "The door was burnt"
+        "The door was gone"
       ]
     },
     {
@@ -101,123 +101,123 @@
       "q": "雷尼用什么小心翼翼地夹起香烟？",
       "options": [
         "镊子",
+        "筷子",
         "纸巾",
-        "手套",
-        "筷子"
+        "手套"
       ],
       "marks": 1,
       "py": "léi ní yòng shén me xiǎo xīn yì yì de jiā qǐ xiāng yān",
       "optionsPy": [
         "niè zi",
+        "kuài zi",
         "zhǐ jīn",
-        "shǒu tào",
-        "kuài zi"
+        "shǒu tào"
       ],
       "ms": "Dengan apakah Rennie mengepit rokok itu dengan berhati-hati?",
       "en": "What did Rennie use to carefully pick up the cigarettes?",
       "optionsMs": [
         "Penyepit (forseps)",
+        "Penyepit makan (chopstik)",
         "Tisu",
-        "Sarung tangan",
-        "Penyepit makan (chopstik)"
+        "Sarung tangan"
       ],
       "optionsEn": [
         "Tweezers",
+        "Chopsticks",
         "Tissue",
-        "Gloves",
-        "Chopsticks"
+        "Gloves"
       ]
     },
     {
       "q": "这列火车为什么要押送旧币？",
       "options": [
-        "要送给穷苦的人",
-        "要送去指定地点销毁",
         "要送去博物馆展览",
-        "要送去商店买东西"
+        "要送去指定地点销毁",
+        "要送去商店买东西",
+        "要送给穷苦的人"
       ],
       "marks": 1,
       "py": "zhè liè huǒ chē wèi shén me yào yā sòng jiù bì",
       "optionsPy": [
-        "yào sòng gěi qióng kǔ de rén",
-        "yào sòng qù zhǐ dìng dì diǎn xiāo huǐ",
         "yào sòng qù bó wù guǎn zhǎn lǎn",
-        "yào sòng qù shāng diàn mǎi dōng xi"
+        "yào sòng qù zhǐ dìng dì diǎn xiāo huǐ",
+        "yào sòng qù shāng diàn mǎi dōng xi",
+        "yào sòng gěi qióng kǔ de rén"
       ],
       "ms": "Mengapakah kereta api ini membawa wang lama?",
       "en": "Why was the train carrying old banknotes?",
       "optionsMs": [
-        "diberi kepada orang miskin",
-        "dihantar ke tempat tertentu untuk dimusnahkan",
         "dipamerkan di muzium",
-        "untuk membeli barang di kedai"
+        "dihantar ke tempat tertentu untuk dimusnahkan",
+        "untuk membeli barang di kedai",
+        "diberi kepada orang miskin"
       ],
       "optionsEn": [
-        "to give to the poor",
-        "to be destroyed at a set place",
         "to be shown in a museum",
-        "to buy things at a shop"
+        "to be destroyed at a set place",
+        "to buy things at a shop",
+        "to give to the poor"
       ]
     },
     {
       "q": "雷尼在比尔的制服上看见了什么？",
       "options": [
-        "一大片红色的血迹",
-        "两个像针孔的小洞",
         "三枚金色的徽章",
-        "一张旧的火车票"
+        "两个像针孔的小洞",
+        "一张旧的火车票",
+        "一大片红色的血迹"
       ],
       "marks": 1,
       "py": "léi ní zài bǐ ěr de zhì fú shàng kàn jiàn le shén me",
       "optionsPy": [
-        "yí dà piàn hóng sè de xuè jì",
-        "liǎng gè xiàng zhēn kǒng de xiǎo dòng",
         "sān méi jīn sè de huī zhāng",
-        "yì zhāng jiù de huǒ chē piào"
+        "liǎng gè xiàng zhēn kǒng de xiǎo dòng",
+        "yì zhāng jiù de huǒ chē piào",
+        "yí dà piàn hóng sè de xuè jì"
       ],
       "ms": "Apakah yang dilihat oleh detektif pada pakaian seragam Bill?",
       "en": "What did Rennie see on Bill’s uniform?",
       "optionsMs": [
-        "kesan darah merah yang besar",
-        "dua lubang kecil seperti bekas jarum",
         "tiga lencana emas",
-        "tiket kereta api lama"
+        "dua lubang kecil seperti bekas jarum",
+        "tiket kereta api lama",
+        "kesan darah merah yang besar"
       ],
       "optionsEn": [
-        "a big red bloodstain",
-        "two small holes like pinpricks",
         "three gold badges",
-        "an old train ticket"
+        "two small holes like pinpricks",
+        "an old train ticket",
+        "a big red bloodstain"
       ]
     },
     {
       "q": "在《谁拿走了钱袋》中，负责押送旧币的专员叫什么名字？",
       "options": [
-        "杰克",
         "雷尼",
         "汤姆",
+        "杰克",
         "比尔"
       ],
       "marks": 1,
       "py": "zài shuí ná zǒu le qián dài zhōng fù zé yā sòng jiù bì de zhuān yuán jiào shén me míng zì",
       "optionsPy": [
-        "jié kè",
         "léi ní",
         "tāng mǔ",
+        "jié kè",
         "bǐ ěr"
       ],
       "ms": "Dalam 《谁拿走了钱袋》, siapakah nama pegawai yang bertanggungjawab mengiringi wang lama?",
       "en": "In 'Who Took the Money Bag', what is the name of the officer in charge of escorting the old currency?",
       "optionsMs": [
-        "Jack",
         "Rennie",
         "Tom",
+        "Jack",
         "Bill"
       ],
       "optionsEn": [
-        "Jack",
         "Rennie",
         "Tom",
+        "Jack",
         "Bill"
       ]
     },
@@ -225,61 +225,61 @@
       "q": "比尔说，敲门的人戴着什么？",
       "options": [
         "头套和手套",
+        "口罩和围巾",
         "帽子和眼镜",
-        "头盔和雨衣",
-        "口罩和围巾"
+        "头盔和雨衣"
       ],
       "marks": 1,
       "py": "bǐ ěr shuō qiāo mén de rén dài zhe shén me",
       "optionsPy": [
         "tóu tào hé shǒu tào",
+        "kǒu zhào hé wéi jīn",
         "mào zi hé yǎn jìng",
-        "tóu kuī hé yǔ yī",
-        "kǒu zhào hé wéi jīn"
+        "tóu kuī hé yǔ yī"
       ],
       "ms": "Menurut Bill, apakah yang dipakai oleh orang yang mengetuk pintu?",
       "en": "According to Bill, what was the person who knocked on the door wearing?",
       "optionsMs": [
         "Topeng kepala dan sarung tangan",
+        "Pelitup muka dan selendang",
         "Topi dan cermin mata",
-        "Topi keledar dan baju hujan",
-        "Pelitup muka dan selendang"
+        "Topi keledar dan baju hujan"
       ],
       "optionsEn": [
         "A hood mask and gloves",
+        "A face mask and a scarf",
         "A hat and glasses",
-        "A helmet and a raincoat",
-        "A face mask and a scarf"
+        "A helmet and a raincoat"
       ]
     },
     {
       "q": "在《谁拿走了钱袋》中，警方派谁到现场查勘？",
       "options": [
-        "专员比尔",
-        "侦探雷尼",
         "年轻乘务员",
+        "侦探雷尼",
+        "专员比尔",
         "列车司机"
       ],
       "marks": 1,
       "py": "zài shuí ná zǒu le qián dài zhōng jǐng fāng pài shuí dào xiàn chǎng chá kān",
       "optionsPy": [
-        "zhuān yuán bǐ ěr",
-        "zhēn tàn léi ní",
         "nián qīng chéng wù yuán",
+        "zhēn tàn léi ní",
+        "zhuān yuán bǐ ěr",
         "liè chē sī jī"
       ],
       "ms": "Dalam 《谁拿走了钱袋》, siapakah yang dihantar oleh polis untuk menyiasat di tempat kejadian?",
       "en": "In 'Who Took the Money Bag', whom did the police send to investigate the scene?",
       "optionsMs": [
-        "Pegawai Bill",
-        "Detektif Rennie",
         "Atendan muda",
+        "Detektif Rennie",
+        "Pegawai Bill",
         "Pemandu kereta api"
       ],
       "optionsEn": [
-        "Officer Bill",
-        "Detective Rennie",
         "The young attendant",
+        "Detective Rennie",
+        "Officer Bill",
         "The train driver"
       ]
     },
@@ -287,60 +287,60 @@
       "q": "“乘务员一把眼泪，一把鼻涕地向雷尼澄清事实。”这表现了乘务员怎样的心情？",
       "options": [
         "十分开心得意",
-        "冷静毫不在乎",
+        "生气想要打人",
         "非常委屈伤心",
-        "生气想要打人"
+        "冷静毫不在乎"
       ],
       "marks": 1,
       "py": "chéng wù yuán yì bǎ yǎn lèi yì bǎ bí tì de xiàng léi ní chéng qīng shì shí zhè biǎo xiàn le chéng wù yuán zěn yàng de xīn qíng",
       "optionsPy": [
         "shí fēn kāi xīn dé yì",
-        "lěng jìng háo bú zài hū",
+        "shēng qì xiǎng yào dǎ rén",
         "fēi cháng wěi qū shāng xīn",
-        "shēng qì xiǎng yào dǎ rén"
+        "lěng jìng háo bú zài hū"
       ],
       "ms": "\"乘务员一把眼泪，一把鼻涕地向雷尼澄清事实。\" Apakah perasaan atendan itu?",
       "en": "'The attendant, in tears and with a runny nose, explained the facts to Rennie.' How did the attendant feel?",
       "optionsMs": [
         "Sangat gembira dan bangga",
-        "Tenang dan tidak peduli",
+        "Marah dan mahu memukul orang",
         "Sangat sedih dan berasa teraniaya",
-        "Marah dan mahu memukul orang"
+        "Tenang dan tidak peduli"
       ],
       "optionsEn": [
         "Very happy and proud",
-        "Calm and indifferent",
+        "Angry and wanting to hit someone",
         "Very upset and wronged",
-        "Angry and wanting to hit someone"
+        "Calm and indifferent"
       ]
     },
     {
       "q": "为什么说“里面的人开的门”？",
       "options": [
-        "窗口的玻璃破了",
         "车厢里没有灯光",
+        "窗口的玻璃破了",
         "门没有被撬开的痕迹",
         "门外贴着一张纸条"
       ],
       "marks": 1,
       "py": "wèi shén me shuō lǐ miàn de rén kāi de mén",
       "optionsPy": [
-        "chuāng kǒu de bō li pò le",
         "chē xiāng lǐ méi yǒu dēng guāng",
+        "chuāng kǒu de bō li pò le",
         "mén méi yǒu bèi qiào kāi de hén jì",
         "mén wài tiē zhe yì zhāng zhǐ tiáo"
       ],
       "ms": "Mengapakah kita tahu orang di dalam yang membuka pintu?",
       "en": "How do we know that someone inside opened the door?",
       "optionsMs": [
-        "cermin tingkap pecah",
         "gerabak tiada lampu",
+        "cermin tingkap pecah",
         "tiada kesan umpilan pada pintu",
         "ada nota di luar pintu"
       ],
       "optionsEn": [
-        "A window was broken",
         "There were no lights",
+        "A window was broken",
         "There were no signs of a break-in",
         "There was a note outside"
       ]
@@ -348,62 +348,62 @@
     {
       "q": "司机为什么没有停车，也没有鸣笛？",
       "options": [
-        "他在车上睡着了",
+        "他以为大家在玩游戏",
         "他怕迟到被人责骂",
         "他的汽笛坏掉了",
-        "他以为大家在玩游戏"
+        "他在车上睡着了"
       ],
       "marks": 1,
       "py": "sī jī wèi shén me méi yǒu tíng chē yě méi yǒu míng dí",
       "optionsPy": [
-        "tā zài chē shàng shuì zháo le",
+        "tā yǐ wéi dà jiā zài wán yóu xì",
         "tā pà chí dào bèi rén zé mà",
         "tā de qì dí huài diào le",
-        "tā yǐ wéi dà jiā zài wán yóu xì"
+        "tā zài chē shàng shuì zháo le"
       ],
       "ms": "Mengapakah pemandu tidak berhenti dan tidak membunyikan hon?",
       "en": "Why didn’t the driver stop or sound the whistle?",
       "optionsMs": [
-        "dia tertidur",
+        "dia fikir semua orang bermain",
         "dia takut lewat dan dimarahi",
         "honnya rosak",
-        "dia fikir semua orang bermain"
+        "dia tertidur"
       ],
       "optionsEn": [
-        "He had fallen asleep",
+        "He thought it was a game",
         "He feared being late and scolded",
         "His whistle was broken",
-        "He thought it was a game"
+        "He had fallen asleep"
       ]
     },
     {
       "q": "如果你是比尔，听到有人敲车厢的门，你应该先怎样做？",
       "options": [
-        "假装没有人在里面睡觉",
-        "把钱袋丢出窗外",
         "马上把门打开",
+        "把钱袋丢出窗外",
+        "假装没有人在里面睡觉",
         "先问清楚对方是谁"
       ],
       "marks": 1,
       "py": "rú guǒ nǐ shì bǐ ěr tīng dào yǒu rén qiāo chē xiāng de mén nǐ yīng gāi xiān zěn yàng zuò",
       "optionsPy": [
-        "jiǎ zhuāng méi yǒu rén zài lǐ miàn shuì jiào",
-        "bǎ qián dài diū chū chuāng wài",
         "mǎ shàng bǎ mén dǎ kāi",
+        "bǎ qián dài diū chū chuāng wài",
+        "jiǎ zhuāng méi yǒu rén zài lǐ miàn shuì jiào",
         "xiān wèn qīng chu duì fāng shì shuí"
       ],
       "ms": "Jika kamu Bill dan ada orang mengetuk pintu, apakah yang patut dibuat dahulu?",
       "en": "If you were Bill and heard a knock, what should you do first?",
       "optionsMs": [
-        "pura-pura tidur",
-        "buang beg wang ke luar tingkap",
         "terus buka pintu",
+        "buang beg wang ke luar tingkap",
+        "pura-pura tidur",
         "tanya dahulu siapa di luar"
       ],
       "optionsEn": [
-        "pretend to be asleep",
-        "throw the money bags out of the window",
         "open the door at once",
+        "throw the money bags out of the window",
+        "pretend to be asleep",
         "ask who it is first"
       ]
     },
@@ -411,30 +411,30 @@
       "q": "雷尼把香烟放进塑料袋带回去化验，这说明他是个怎样的侦探？",
       "options": [
         "贪心，喜欢香烟",
-        "胆小，害怕坏人",
         "懒惰，不爱工作",
+        "胆小，害怕坏人",
         "细心，重视证据"
       ],
       "marks": 1,
       "py": "léi ní bǎ xiāng yān fàng jìn sù liào dài dài huí qù huà yàn zhè shuō míng tā shì gè zěn yàng de zhēn tàn",
       "optionsPy": [
         "tān xīn xǐ huan xiāng yān",
-        "dǎn xiǎo hài pà huài rén",
         "lǎn duò bú ài gōng zuò",
+        "dǎn xiǎo hài pà huài rén",
         "xì xīn zhòng shì zhèng jù"
       ],
       "ms": "Detektif memasukkan rokok ke dalam beg plastik untuk diuji. Apakah sifatnya?",
       "en": "Rennie put the cigarettes in a plastic bag for testing. What kind of detective is he?",
       "optionsMs": [
         "tamak dan suka rokok",
-        "penakut",
         "malas bekerja",
+        "penakut",
         "teliti dan mementingkan bukti"
       ],
       "optionsEn": [
         "greedy and fond of cigarettes",
-        "afraid of bad people",
         "lazy",
+        "afraid of bad people",
         "careful and values evidence"
       ]
     },

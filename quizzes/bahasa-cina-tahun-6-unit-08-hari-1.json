@@ -7,31 +7,31 @@
     {
       "q": "在《传递温情的蓝丝带》中，老板雷恩回到家后，把一根蓝丝带送给了谁？",
       "options": [
-        "妻子",
-        "女儿",
         "员工",
+        "女儿",
+        "妻子",
         "儿子"
       ],
       "marks": 1,
       "py": "zài chuán dì wēn qíng de lán sī dài zhōng lǎo bǎn léi ēn huí dào jiā hòu bǎ yì gēn lán sī dài sòng gěi le shuí",
       "optionsPy": [
-        "qī zi",
-        "nǚ ér",
         "yuán gōng",
+        "nǚ ér",
+        "qī zi",
         "ér zi"
       ],
       "ms": "Dalam 《传递温情的蓝丝带》, selepas pulang ke rumah, kepada siapakah majikan Ryan memberikan sehelai reben biru?",
       "en": "In the text, after going home, to whom does the boss Ryan give one blue ribbon?",
       "optionsMs": [
-        "Isteri",
-        "Anak perempuan",
         "Pekerja",
+        "Anak perempuan",
+        "Isteri",
         "Anak lelaki"
       ],
       "optionsEn": [
-        "His wife",
-        "His daughter",
         "An employee",
+        "His daughter",
+        "His wife",
         "His son"
       ]
     },
@@ -39,154 +39,154 @@
       "q": "在《传递温情的蓝丝带》中，萨宾娜老师从抽屉里拿出几根蓝丝带？",
       "options": [
         "三根",
-        "五根",
         "一根",
+        "五根",
         "四根"
       ],
       "marks": 1,
       "py": "zài chuán dì wēn qíng de lán sī dài zhōng sà bīn nà lǎo shī cóng chōu tì lǐ ná chū jǐ gēn lán sī dài",
       "optionsPy": [
         "sān gēn",
-        "wǔ gēn",
         "yì gēn",
+        "wǔ gēn",
         "sì gēn"
       ],
       "ms": "Dalam 《传递温情的蓝丝带》, berapa helai reben biru yang dikeluarkan Cikgu Sabrina dari laci?",
       "en": "In the text, how many blue ribbons does teacher Sabrina take out of the drawer?",
       "optionsMs": [
         "Tiga helai",
-        "Lima helai",
         "Satu helai",
+        "Lima helai",
         "Empat helai"
       ],
       "optionsEn": [
         "Three",
-        "Five",
         "One",
+        "Five",
         "Four"
       ]
     },
     {
       "q": "在《传递温情的蓝丝带》中，萨宾娜的蓝丝带是谁在她小时候送给她的？",
       "options": [
-        "学生",
         "校长",
+        "父母",
         "爷爷",
-        "父母"
+        "学生"
       ],
       "marks": 1,
       "py": "zài chuán dì wēn qíng de lán sī dài zhōng sà bīn nà de lán sī dài shì shuí zài tā xiǎo shí hou sòng gěi tā de",
       "optionsPy": [
-        "xué shēng",
         "xiào zhǎng",
+        "fù mǔ",
         "yé ye",
-        "fù mǔ"
+        "xué shēng"
       ],
       "ms": "Dalam 《传递温情的蓝丝带》, siapakah yang memberi reben biru kepada Sabrina semasa dia kecil?",
       "en": "In the text, who gave Sabrina the blue ribbons when she was a child?",
       "optionsMs": [
-        "Murid",
         "Guru besar",
+        "Ibu bapa",
         "Datuk",
-        "Ibu bapa"
+        "Murid"
       ],
       "optionsEn": [
-        "A student",
         "The headmaster",
+        "Her parents",
         "Her grandfather",
-        "Her parents"
+        "A student"
       ]
     },
     {
       "q": "在《传递温情的蓝丝带》中，海莉思买了多少条蓝丝带送给身边的人？",
       "options": [
-        "四条",
+        "一百条",
         "一千条",
-        "一万条",
-        "一百条"
+        "四条",
+        "一万条"
       ],
       "marks": 1,
       "py": "zài chuán dì wēn qíng de lán sī dài zhōng hǎi lì sī mǎi le duō shǎo tiáo lán sī dài sòng gěi shēn biān de rén",
       "optionsPy": [
-        "sì tiáo",
+        "yì bǎi tiáo",
         "yī qiān tiáo",
-        "yī wàn tiáo",
-        "yì bǎi tiáo"
+        "sì tiáo",
+        "yī wàn tiáo"
       ],
       "ms": "Dalam 《传递温情的蓝丝带》, berapa helai reben biru yang dibeli Helice untuk diberikan kepada orang di sekelilingnya?",
       "en": "In the text, how many blue ribbons does Helice buy to give to people around her?",
       "optionsMs": [
-        "Empat helai",
+        "Seratus helai",
         "Seribu helai",
-        "Sepuluh ribu helai",
-        "Seratus helai"
+        "Empat helai",
+        "Sepuluh ribu helai"
       ],
       "optionsEn": [
-        "Four",
+        "One hundred",
         "One thousand",
-        "Ten thousand",
-        "One hundred"
+        "Four",
+        "Ten thousand"
       ]
     },
     {
       "q": "在《传递温情的蓝丝带》中，罗恩为什么情绪低落？",
       "options": [
+        "考试不及格",
         "被老板解雇",
-        "生病住院了",
         "工作压力大",
-        "考试不及格"
+        "生病住院了"
       ],
       "marks": 1,
       "py": "zài chuán dì wēn qíng de lán sī dài zhōng luó ēn wèi shén me qíng xù dī luò",
       "optionsPy": [
+        "kǎo shì bù jí gé",
         "bèi lǎo bǎn jiě gù",
-        "shēng bìng zhù yuàn le",
         "gōng zuò yā lì dà",
-        "kǎo shì bù jí gé"
+        "shēng bìng zhù yuàn le"
       ],
       "ms": "Dalam 《传递温情的蓝丝带》, mengapakah Ron berasa murung?",
       "en": "In the text, why is Ron feeling low?",
       "optionsMs": [
+        "Gagal peperiksaan",
         "Dipecat oleh majikan",
-        "Jatuh sakit dan dimasukkan ke hospital",
         "Tekanan kerja yang tinggi",
-        "Gagal peperiksaan"
+        "Jatuh sakit dan dimasukkan ke hospital"
       ],
       "optionsEn": [
+        "Failed an exam",
         "Was fired by his boss",
-        "Fell ill and was hospitalised",
         "Heavy work pressure",
-        "Failed an exam"
+        "Fell ill and was hospitalised"
       ]
     },
     {
       "q": "在《传递温情的蓝丝带》中，萨宾娜曾经看到小保罗做了什么事？",
       "options": [
+        "扶老人家过马路",
         "把钱包交给警察",
         "帮老师搬作业本",
-        "扶老人家过马路",
         "救起受伤的小松鼠"
       ],
       "marks": 1,
       "py": "zài chuán dì wēn qíng de lán sī dài zhōng sà bīn nà céng jīng kàn dào xiǎo bǎo luó zuò le shén me shì",
       "optionsPy": [
+        "fú lǎo rén jiā guò mǎ lù",
         "bǎ qián bāo jiāo gěi jǐng chá",
         "bāng lǎo shī bān zuò yè běn",
-        "fú lǎo rén jiā guò mǎ lù",
         "jiù qǐ shòu shāng de xiǎo sōng shǔ"
       ],
       "ms": "Dalam 《传递温情的蓝丝带》, apakah yang pernah dilihat Sabrina dilakukan oleh Paul kecil?",
       "en": "In the text, what had Sabrina once seen little Paul do?",
       "optionsMs": [
+        "Memimpin orang tua melintas jalan",
         "Menyerahkan dompet kepada polis",
         "Membantu guru mengangkat buku latihan",
-        "Memimpin orang tua melintas jalan",
         "Menyelamatkan tupai kecil yang cedera"
       ],
       "optionsEn": [
+        "Help an old person cross the road",
         "Hand a wallet to the police",
         "Carry exercise books for a teacher",
-        "Help an old person cross the road",
         "Rescue an injured little squirrel"
       ]
     },
@@ -225,93 +225,62 @@
       "q": "创造“一分钟蓝丝带颁奖仪式”的是谁？",
       "options": [
         "海莉思女士",
-        "萨宾娜老师",
         "老板雷恩",
-        "大学生罗恩"
+        "大学生罗恩",
+        "萨宾娜老师"
       ],
       "marks": 1,
       "py": "chuàng zào yì fēn zhōng lán sī dài bān jiǎng yí shì de shì shuí",
       "optionsPy": [
         "hǎi lì sī nǚ shì",
-        "sà bīn nà lǎo shī",
         "lǎo bǎn léi ēn",
-        "dà xué shēng luó ēn"
+        "dà xué shēng luó ēn",
+        "sà bīn nà lǎo shī"
       ],
       "ms": "Siapakah yang mencipta “majlis reben biru satu minit”?",
       "en": "Who created the “one-minute blue ribbon ceremony”?",
       "optionsMs": [
         "Puan Helice",
-        "Cikgu Sabina",
         "majikan Ryan",
-        "pelajar universiti Ron"
+        "pelajar universiti Ron",
+        "Cikgu Sabina"
       ],
       "optionsEn": [
         "Ms Helice",
-        "Ms Sabina",
         "the boss, Ryan",
-        "the undergraduate, Ron"
+        "the undergraduate, Ron",
+        "Ms Sabina"
       ]
     },
     {
       "q": "罗恩为什么把蓝丝带送给老板雷恩？",
       "options": [
-        "他不想再上班了",
         "老板向他要丝带",
+        "老板过生日请客",
         "感谢老板给他工作",
-        "老板过生日请客"
+        "他不想再上班了"
       ],
       "marks": 1,
       "py": "luó ēn wèi shén me bǎ lán sī dài sòng gěi lǎo bǎn léi ēn",
       "optionsPy": [
-        "tā bù xiǎng zài shàng bān le",
         "lǎo bǎn xiàng tā yào sī dài",
+        "lǎo bǎn guò shēng rì qǐng kè",
         "gǎn xiè lǎo bǎn gěi tā gōng zuò",
-        "lǎo bǎn guò shēng rì qǐng kè"
+        "tā bù xiǎng zài shàng bān le"
       ],
       "ms": "Mengapakah Ron memberikan reben kepada majikannya, Ryan?",
       "en": "Why did Ron give a ribbon to his boss, Ryan?",
       "optionsMs": [
-        "dia tidak mahu bekerja lagi",
         "majikan meminta reben itu",
+        "hari jadi majikannya",
         "berterima kasih kerana diberi kerja",
-        "hari jadi majikannya"
+        "dia tidak mahu bekerja lagi"
       ],
       "optionsEn": [
-        "he didn’t want to work any more",
         "the boss asked for it",
+        "it was the boss’s birthday",
         "to thank him for the job",
-        "it was the boss’s birthday"
-      ]
-    },
-    {
-      "q": "四根蓝丝带的故事，传递的顺序是什么？",
-      "options": [
-        "老师→小保罗→罗恩→雷恩→女儿",
-        "雷恩→女儿→老师→小保罗→罗恩",
-        "老师→罗恩→小保罗→女儿→雷恩",
-        "小保罗→老师→雷恩→罗恩→女儿"
-      ],
-      "marks": 1,
-      "py": "sì gēn lán sī dài de gù shi chuán dì de shùn xù shì shén me",
-      "optionsPy": [
-        "lǎo shī xiǎo bǎo luó luó ēn léi ēn nǚ ér",
-        "léi ēn nǚ ér lǎo shī xiǎo bǎo luó luó ēn",
-        "lǎo shī luó ēn xiǎo bǎo luó nǚ ér léi ēn",
-        "xiǎo bǎo luó lǎo shī léi ēn luó ēn nǚ ér"
-      ],
-      "ms": "Apakah urutan reben biru itu diberikan?",
-      "en": "In what order were the blue ribbons passed on?",
-      "optionsMs": [
-        "cikgu → Paul → Ron → Ryan → anak perempuan",
-        "Ryan → anak perempuan → cikgu → Paul → Ron",
-        "cikgu → Ron → Paul → anak perempuan → Ryan",
-        "Paul → cikgu → Ryan → Ron → anak perempuan"
-      ],
-      "optionsEn": [
-        "teacher → Paul → Ron → Ryan → daughter",
-        "Ryan → daughter → teacher → Paul → Ron",
-        "teacher → Ron → Paul → daughter → Ryan",
-        "Paul → teacher → Ryan → Ron → daughter"
+        "he didn’t want to work any more"
       ]
     },
     {
@@ -319,154 +288,185 @@
       "options": [
         "惊喜、羞涩、开心",
         "紧张、害怕、哭泣",
-        "冷漠、厌烦、失望",
-        "生气、伤心、害怕"
+        "生气、伤心、害怕",
+        "冷漠、厌烦、失望"
       ],
       "marks": 1,
       "py": "zài chuán dì wēn qíng de lán sī dài zhōng hái zi men shōu dào zuò zhě de lán sī dài shí lù chū le nǎ xiē biǎo qíng",
       "optionsPy": [
         "jīng xǐ xiū sè kāi xīn",
         "jǐn zhāng hài pà kū qì",
-        "lěng mò yàn fán shī wàng",
-        "shēng qì shāng xīn hài pà"
+        "shēng qì shāng xīn hài pà",
+        "lěng mò yàn fán shī wàng"
       ],
       "ms": "Dalam 《传递温情的蓝丝带》, apakah riak wajah murid apabila menerima reben biru daripada penulis?",
       "en": "In the text, what expressions do the children show when they receive the author's blue ribbons?",
       "optionsMs": [
         "Terkejut gembira, malu-malu, gembira",
         "Gementar, takut, menangis",
-        "Dingin, bosan, kecewa",
-        "Marah, sedih, takut"
+        "Marah, sedih, takut",
+        "Dingin, bosan, kecewa"
       ],
       "optionsEn": [
         "Pleasantly surprised, shy, happy",
         "Nervous, afraid, crying",
-        "Indifferent, bored, disappointed",
-        "Angry, sad, afraid"
+        "Angry, sad, afraid",
+        "Indifferent, bored, disappointed"
       ]
     },
     {
       "q": "蓝丝带在校园和社区带来了什么变化？",
       "options": [
-        "少年都不想上学",
         "成绩改善，自信增强",
-        "商店的生意变差",
-        "学生不用再考试"
+        "少年都不想上学",
+        "学生不用再考试",
+        "商店的生意变差"
       ],
       "marks": 1,
       "py": "lán sī dài zài xiào yuán hé shè qū dài lái le shén me biàn huà",
       "optionsPy": [
-        "shào nián dōu bù xiǎng shàng xué",
         "chéng jì gǎi shàn zì xìn zēng qiáng",
-        "shāng diàn de shēng yì biàn chà",
-        "xué sheng bú yòng zài kǎo shì"
+        "shào nián dōu bù xiǎng shàng xué",
+        "xué sheng bú yòng zài kǎo shì",
+        "shāng diàn de shēng yì biàn chà"
       ],
       "ms": "Apakah perubahan yang dibawa oleh reben biru di sekolah dan masyarakat?",
       "en": "What change did the ribbons bring to schools and the community?",
       "optionsMs": [
-        "remaja tidak mahu ke sekolah",
         "pencapaian lebih baik dan lebih yakin diri",
-        "perniagaan kedai merosot",
-        "murid tidak perlu peperiksaan"
+        "remaja tidak mahu ke sekolah",
+        "murid tidak perlu peperiksaan",
+        "perniagaan kedai merosot"
       ],
       "optionsEn": [
-        "teenagers refused to go to school",
         "better results and more confidence",
-        "shops did badly",
-        "no more exams"
+        "teenagers refused to go to school",
+        "no more exams",
+        "shops did badly"
+      ]
+    },
+    {
+      "q": "在《传递温情的蓝丝带》中，萨宾娜老师为什么把蓝丝带送给小保罗？",
+      "options": [
+        "他向老师要礼物",
+        "相信他心中有爱",
+        "他的成绩全班最好",
+        "他是班上的班长"
+      ],
+      "marks": 1,
+      "py": "zài chuán dì wēn qíng de lán sī dài zhōng sà bīn nà lǎo shī wèi shén me bǎ lán sī dài sòng gěi xiǎo bǎo luó",
+      "optionsPy": [
+        "tā xiàng lǎo shī yào lǐ wù",
+        "xiāng xìn tā xīn zhōng yǒu ài",
+        "tā de chéng jì quán bān zuì hǎo",
+        "tā shì bān shàng de bān zhǎng"
+      ],
+      "ms": "Dalam 《传递温情的蓝丝带》, mengapakah Cikgu Sabrina memberikan reben biru kepada Paul kecil?",
+      "en": "In the text, why does teacher Sabrina give the blue ribbons to little Paul?",
+      "optionsMs": [
+        "Dia meminta hadiah daripada guru",
+        "Dia yakin Paul mempunyai hati yang penyayang",
+        "Keputusannya terbaik dalam kelas",
+        "Dia ketua kelas"
+      ],
+      "optionsEn": [
+        "He asked the teacher for a gift",
+        "She believes he has love in his heart",
+        "He has the best results in class",
+        "He is the class monitor"
+      ]
+    },
+    {
+      "q": "四根蓝丝带的故事，传递的顺序是什么？",
+      "options": [
+        "老师→小保罗→罗恩→雷恩→女儿",
+        "雷恩→女儿→老师→小保罗→罗恩",
+        "小保罗→老师→雷恩→罗恩→女儿",
+        "老师→罗恩→小保罗→女儿→雷恩"
+      ],
+      "marks": 1,
+      "py": "sì gēn lán sī dài de gù shi chuán dì de shùn xù shì shén me",
+      "optionsPy": [
+        "lǎo shī xiǎo bǎo luó luó ēn léi ēn nǚ ér",
+        "léi ēn nǚ ér lǎo shī xiǎo bǎo luó luó ēn",
+        "xiǎo bǎo luó lǎo shī léi ēn luó ēn nǚ ér",
+        "lǎo shī luó ēn xiǎo bǎo luó nǚ ér léi ēn"
+      ],
+      "ms": "Apakah urutan reben biru itu diberikan?",
+      "en": "In what order were the blue ribbons passed on?",
+      "optionsMs": [
+        "cikgu → Paul → Ron → Ryan → anak perempuan",
+        "Ryan → anak perempuan → cikgu → Paul → Ron",
+        "Paul → cikgu → Ryan → Ron → anak perempuan",
+        "cikgu → Ron → Paul → anak perempuan → Ryan"
+      ],
+      "optionsEn": [
+        "teacher → Paul → Ron → Ryan → daughter",
+        "Ryan → daughter → teacher → Paul → Ron",
+        "Paul → teacher → Ryan → Ron → daughter",
+        "teacher → Ron → Paul → daughter → Ryan"
       ]
     },
     {
       "q": "在《传递温情的蓝丝带》中，小小的蓝丝带传达了什么讯息？",
       "options": [
-        "每个人都有可贵之处",
-        "只有老师值得尊重",
         "送礼物越多就越好",
-        "蓝丝带的价钱很贵"
+        "只有老师值得尊重",
+        "蓝丝带的价钱很贵",
+        "每个人都有可贵之处"
       ],
       "marks": 1,
       "py": "zài chuán dì wēn qíng de lán sī dài zhōng xiǎo xiǎo de lán sī dài chuán dá le shén me xùn xī",
       "optionsPy": [
-        "měi gè rén dōu yǒu kě guì zhī chù",
-        "zhǐ yǒu lǎo shī zhí de zūn zhòng",
         "sòng lǐ wù yuè duō jiù yuè hǎo",
-        "lán sī dài de jià qián hěn guì"
+        "zhǐ yǒu lǎo shī zhí de zūn zhòng",
+        "lán sī dài de jià qián hěn guì",
+        "měi gè rén dōu yǒu kě guì zhī chù"
       ],
       "ms": "Dalam 《传递温情的蓝丝带》, apakah mesej yang disampaikan oleh reben biru yang kecil itu?",
       "en": "In the text, what message does the small blue ribbon convey?",
       "optionsMs": [
-        "Setiap orang ada nilai yang berharga",
-        "Hanya guru layak dihormati",
         "Lebih banyak hadiah lebih baik",
-        "Reben biru sangat mahal"
+        "Hanya guru layak dihormati",
+        "Reben biru sangat mahal",
+        "Setiap orang ada nilai yang berharga"
       ],
       "optionsEn": [
-        "Everyone has something valuable about them",
-        "Only teachers deserve respect",
         "The more gifts, the better",
-        "Blue ribbons are very expensive"
+        "Only teachers deserve respect",
+        "Blue ribbons are very expensive",
+        "Everyone has something valuable about them"
       ]
     },
     {
       "q": "在《传递温情的蓝丝带》中，学生们收到蓝丝带后有了改变，开始学会发现别人的优点。这说明了什么？",
       "options": [
         "考试题目变容易了",
-        "蓝丝带有神奇魔法",
         "学生害怕老师责骂",
-        "肯定能带来正面改变"
+        "肯定能带来正面改变",
+        "蓝丝带有神奇魔法"
       ],
       "marks": 1,
       "py": "zài chuán dì wēn qíng de lán sī dài zhōng xué shēng men shōu dào lán sī dài hòu yǒu le gǎi biàn kāi shǐ xué huì fā xiàn bié rén de yōu diǎn zhè shuō míng le shén me",
       "optionsPy": [
         "kǎo shì tí mù biàn róng yì le",
-        "lán sī dài yǒu shén qí mó fǎ",
         "xué shēng hài pà lǎo shī zé mà",
-        "kěn dìng néng dài lái zhèng miàn gǎi biàn"
+        "kěn dìng néng dài lái zhèng miàn gǎi biàn",
+        "lán sī dài yǒu shén qí mó fǎ"
       ],
       "ms": "Dalam 《传递温情的蓝丝带》, murid berubah selepas menerima reben biru dan mula nampak kelebihan orang lain. Apakah yang ditunjukkan?",
       "en": "In the text, the students change after receiving the ribbons and start noticing others' strengths. What does this show?",
       "optionsMs": [
         "Soalan peperiksaan menjadi mudah",
-        "Reben biru ada kuasa ajaib",
         "Murid takut dimarahi guru",
-        "Penghargaan membawa perubahan positif"
+        "Penghargaan membawa perubahan positif",
+        "Reben biru ada kuasa ajaib"
       ],
       "optionsEn": [
         "The exam questions got easier",
-        "The blue ribbon has magic powers",
         "The students fear being scolded",
-        "Recognition brings positive change"
-      ]
-    },
-    {
-      "q": "在《传递温情的蓝丝带》中，萨宾娜老师为什么把蓝丝带送给小保罗？",
-      "options": [
-        "他是班上的班长",
-        "他向老师要礼物",
-        "相信他心中有爱",
-        "他的成绩全班最好"
-      ],
-      "marks": 1,
-      "py": "zài chuán dì wēn qíng de lán sī dài zhōng sà bīn nà lǎo shī wèi shén me bǎ lán sī dài sòng gěi xiǎo bǎo luó",
-      "optionsPy": [
-        "tā shì bān shàng de bān zhǎng",
-        "tā xiàng lǎo shī yào lǐ wù",
-        "xiāng xìn tā xīn zhōng yǒu ài",
-        "tā de chéng jì quán bān zuì hǎo"
-      ],
-      "ms": "Dalam 《传递温情的蓝丝带》, mengapakah Cikgu Sabrina memberikan reben biru kepada Paul kecil?",
-      "en": "In the text, why does teacher Sabrina give the blue ribbons to little Paul?",
-      "optionsMs": [
-        "Dia ketua kelas",
-        "Dia meminta hadiah daripada guru",
-        "Dia yakin Paul mempunyai hati yang penyayang",
-        "Keputusannya terbaik dalam kelas"
-      ],
-      "optionsEn": [
-        "He is the class monitor",
-        "He asked the teacher for a gift",
-        "She believes he has love in his heart",
-        "He has the best results in class"
+        "Recognition brings positive change",
+        "The blue ribbon has magic powers"
       ]
     }
   ]

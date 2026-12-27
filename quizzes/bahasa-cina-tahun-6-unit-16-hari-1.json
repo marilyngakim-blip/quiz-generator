@@ -8,40 +8,40 @@
       "q": "采燕人爬上什么，才能采到洞顶的燕窝？",
       "options": [
         "大树干",
-        "铁梯子",
         "石楼梯",
+        "铁梯子",
         "长竹竿"
       ],
       "marks": 1,
       "py": "cǎi yàn rén pá shàng shén me cái néng cǎi dào dòng dǐng de yàn wō",
       "optionsPy": [
         "dà shù gàn",
-        "tiě tī zi",
         "shí lóu tī",
+        "tiě tī zi",
         "zhǎng zhú gān"
       ],
       "ms": "Pengutip sarang burung memanjat apa untuk sampai ke bumbung gua?",
       "en": "What do the collectors climb to reach the nests on the cave roof?",
       "optionsMs": [
         "batang pokok",
-        "tangga besi",
         "tangga batu",
+        "tangga besi",
         "buluh yang panjang"
       ],
       "optionsEn": [
         "big tree trunks",
-        "iron ladders",
         "stone stairs",
+        "iron ladders",
         "long bamboo poles"
       ]
     },
     {
       "q": "尼亚洞的主洞宽多少米？",
       "options": [
-        "2500米",
+        "120米",
         "250米",
         "60米",
-        "120米"
+        "2500米"
       ],
       "marks": 1,
       "py": "ní yà dòng de zhǔ dòng kuān duō shǎo mǐ",
@@ -54,16 +54,16 @@
       "ms": "Berapakah lebar gua utama Gua Niah?",
       "en": "How wide is the main cave of the Niah Caves?",
       "optionsMs": [
-        "2500 meter",
+        "120 meter",
         "250 meter",
         "60 meter",
-        "120 meter"
+        "2500 meter"
       ],
       "optionsEn": [
-        "2,500 metres",
+        "120 metres",
         "250 metres",
         "60 metres",
-        "120 metres"
+        "2,500 metres"
       ]
     },
     {
@@ -71,30 +71,30 @@
       "options": [
         "榴梿",
         "燕窝",
-        "棕油",
-        "胡椒"
+        "胡椒",
+        "棕油"
       ],
       "marks": 1,
       "py": "ní yà dòng shì shā lā yuè nǎ yì zhǒng zhù míng tè chǎn de shēng chǎn dì zhī yī",
       "optionsPy": [
         "liú lián",
         "yàn wō",
-        "zōng yóu",
-        "hú jiāo"
+        "hú jiāo",
+        "zōng yóu"
       ],
       "ms": "Gua Niah ialah salah satu tempat pengeluaran hasil terkenal Sarawak yang mana?",
       "en": "The Niah Caves are one of the production sites of which famous Sarawak product?",
       "optionsMs": [
         "Durian",
         "Sarang burung walit",
-        "Minyak sawit",
-        "Lada hitam"
+        "Lada hitam",
+        "Minyak sawit"
       ],
       "optionsEn": [
         "Durian",
         "Edible bird's nest",
-        "Palm oil",
-        "Pepper"
+        "Pepper",
+        "Palm oil"
       ]
     },
     {
@@ -162,155 +162,155 @@
     {
       "q": "在《探索尼亚洞》中，尼亚洞位于我国哪一个州？",
       "options": [
-        "彭亨",
         "霹雳",
+        "沙巴",
         "砂拉越",
-        "沙巴"
+        "彭亨"
       ],
       "marks": 1,
       "py": "zài tàn suǒ ní yà dòng zhōng ní yà dòng wèi yú wǒ guó nǎ yí gè zhōu",
       "optionsPy": [
-        "péng hēng",
         "pī lì",
+        "shā bā",
         "shā lā yuè",
-        "shā bā"
+        "péng hēng"
       ],
       "ms": "Dalam \"探索尼亚洞\", Gua Niah terletak di negeri manakah?",
       "en": "In \"Exploring the Niah Caves\", in which state of our country are the Niah Caves located?",
       "optionsMs": [
-        "Pahang",
         "Perak",
+        "Sabah",
         "Sarawak",
-        "Sabah"
+        "Pahang"
       ],
       "optionsEn": [
-        "Pahang",
         "Perak",
+        "Sabah",
         "Sarawak",
-        "Sabah"
+        "Pahang"
       ]
     },
     {
       "q": "壁画洞岩壁上的壁画是什么颜色的？",
       "options": [
-        "金黄色",
         "碧绿色",
+        "黑白色",
         "赤红色",
-        "黑白色"
+        "金黄色"
       ],
       "marks": 1,
       "py": "bì huà dòng yán bì shàng de bì huà shì shén me yán sè de",
       "optionsPy": [
-        "jīn huáng sè",
         "bì lǜ sè",
+        "hēi bái sè",
         "chì hóng sè",
-        "hēi bái sè"
+        "jīn huáng sè"
       ],
       "ms": "Apakah warna lukisan pada dinding Gua Kain Hitam (Gua Lukisan)?",
       "en": "What colour are the paintings on the walls of the Painted Cave (Gua Kain Hitam)?",
       "optionsMs": [
-        "Kuning keemasan",
         "Hijau",
+        "Hitam putih",
         "Merah",
-        "Hitam putih"
+        "Kuning keemasan"
       ],
       "optionsEn": [
-        "Golden yellow",
         "Green",
+        "Black and white",
         "Red",
-        "Black and white"
+        "Golden yellow"
       ]
     },
     {
       "q": "《探索尼亚洞》中的“盐木”是指什么？",
       "options": [
-        "能产盐的树木",
+        "泡过盐水的竹子",
         "一种坚固的木材",
         "用盐腌过的木头",
-        "泡过盐水的竹子"
+        "能产盐的树木"
       ],
       "marks": 1,
       "py": "tàn suǒ ní yà dòng zhōng de yán mù shì zhǐ shén me",
       "optionsPy": [
-        "néng chǎn yán de shù mù",
+        "pào guò yán shuǐ de zhú zi",
         "yì zhǒng jiān gù de mù cái",
         "yòng yán yān guò de mù tou",
-        "pào guò yán shuǐ de zhú zi"
+        "néng chǎn yán de shù mù"
       ],
       "ms": "Apakah yang dimaksudkan dengan \"盐木\" dalam \"探索尼亚洞\"?",
       "en": "What does \"盐木\" refer to in \"Exploring the Niah Caves\"?",
       "optionsMs": [
-        "Pokok yang menghasilkan garam",
+        "Buluh yang direndam air garam",
         "Sejenis kayu yang kukuh",
         "Kayu yang diperap garam",
-        "Buluh yang direndam air garam"
+        "Pokok yang menghasilkan garam"
       ],
       "optionsEn": [
-        "A tree that produces salt",
+        "Bamboo soaked in salt water",
         "A kind of strong, sturdy timber",
         "Wood pickled in salt",
-        "Bamboo soaked in salt water"
+        "A tree that produces salt"
       ]
     },
     {
       "q": "每年四月至八月，为什么特别要保护燕子？",
       "options": [
+        "那是燕子换毛的日子",
         "那时燕子要去旅行",
         "那时洞里会下大雪",
-        "那是燕子换毛的日子",
         "那是燕子的繁殖期"
       ],
       "marks": 1,
       "py": "měi nián sì yuè zhì bā yuè wèi shén me tè bié yào bǎo hù yàn zi",
       "optionsPy": [
+        "nà shì yàn zi huàn máo de rì zi",
         "nà shí yàn zi yào qù lǚ xíng",
         "nà shí dòng lǐ huì xià dà xuě",
-        "nà shì yàn zi huàn máo de rì zi",
         "nà shì yàn zi de fán zhí qī"
       ],
       "ms": "Mengapakah burung layang-layang perlu dilindungi dari April hingga Ogos?",
       "en": "Why must the swifts be protected from April to August?",
       "optionsMs": [
+        "burung bertukar bulu",
         "burung akan melancong",
         "salji turun di gua",
-        "burung bertukar bulu",
         "itu musim pembiakan"
       ],
       "optionsEn": [
+        "They change feathers then",
         "They go travelling then",
         "It snows in the cave then",
-        "They change feathers then",
         "It is their breeding season"
       ]
     },
     {
       "q": "采燕人“必须具备如马戏团高空走钢索般的惊人平衡技术”，这说明采燕窝的工作怎样？",
       "options": [
-        "很轻松，人人都能做",
         "工人必须先学会马戏",
         "只要力气大就能做好",
+        "很轻松，人人都能做",
         "既危险又需要好平衡"
       ],
       "marks": 1,
       "py": "cǎi yàn rén bì xū jù bèi rú mǎ xì tuán gāo kōng zǒu gāng suǒ bān de jīng rén píng héng jì shù zhè shuō míng cǎi yàn wō de gōng zuò zěn yàng",
       "optionsPy": [
-        "hěn qīng sōng rén rén dōu néng zuò",
         "gōng rén bì xū xiān xué huì mǎ xì",
         "zhǐ yào lì qì dà jiù néng zuò hǎo",
+        "hěn qīng sōng rén rén dōu néng zuò",
         "jì wēi xiǎn yòu xū yào hǎo píng héng"
       ],
       "ms": "Pemungut sarang burung \"mesti mempunyai kemahiran imbangan yang menakjubkan seperti pemain sarkas meniti tali tinggi\". Ini menunjukkan kerja memungut sarang burung bagaimana?",
       "en": "Bird's-nest collectors \"must have amazing balance, like circus tightrope walkers high in the air\". What does this show about the work?",
       "optionsMs": [
-        "Mudah, semua orang boleh buat",
         "Pekerja mesti belajar sarkas dahulu",
         "Asal kuat sahaja boleh buat dengan baik",
+        "Mudah, semua orang boleh buat",
         "Berbahaya dan memerlukan imbangan badan yang baik"
       ],
       "optionsEn": [
-        "Easy, anyone can do it",
         "Workers must learn circus skills first",
         "Anyone strong can do it well",
+        "Easy, anyone can do it",
         "Dangerous and needing excellent balance"
       ]
     },
@@ -319,121 +319,121 @@
       "options": [
         "猎人、战士和动物",
         "高楼、街道和商店",
-        "冰山、企鹅和北极熊",
-        "汽车、火车和飞机"
+        "汽车、火车和飞机",
+        "冰山、企鹅和北极熊"
       ],
       "marks": 1,
       "py": "bì huà dòng de yán bì shàng huà le xiē shén me",
       "optionsPy": [
         "liè rén zhàn shì hé dòng wù",
         "gāo lóu jiē dào hé shāng diàn",
-        "bīng shān qǐ é hé běi jí xióng",
-        "qì chē huǒ chē hé fēi jī"
+        "qì chē huǒ chē hé fēi jī",
+        "bīng shān qǐ é hé běi jí xióng"
       ],
       "ms": "Apakah yang dilukis pada dinding gua lukisan?",
       "en": "What is painted on the walls of the Painted Cave?",
       "optionsMs": [
         "pemburu, pahlawan dan haiwan",
         "bangunan, jalan dan kedai",
-        "gunung ais, penguin dan beruang kutub",
-        "kereta, kereta api dan kapal terbang"
+        "kereta, kereta api dan kapal terbang",
+        "gunung ais, penguin dan beruang kutub"
       ],
       "optionsEn": [
         "hunters, warriors and animals",
         "tall buildings, streets and shops",
-        "icebergs, penguins and polar bears",
-        "cars, trains and planes"
+        "cars, trains and planes",
+        "icebergs, penguins and polar bears"
       ]
     },
     {
       "q": "采燕窝以前，原住民为什么举行祭拜仪式？",
       "options": [
+        "欢迎外国的游客",
         "庆祝学校放假",
-        "比赛谁爬得最高",
         "祈求平安和好收成",
-        "欢迎外国的游客"
+        "比赛谁爬得最高"
       ],
       "marks": 1,
       "py": "cǎi yàn wō yǐ qián yuán zhù mín wèi shén me jǔ xíng jì bài yí shì",
       "optionsPy": [
+        "huān yíng wài guó de yóu kè",
         "qìng zhù xué xiào fàng jià",
-        "bǐ sài shuí pá de zuì gāo",
         "qí qiú píng ān hé hǎo shōu chéng",
-        "huān yíng wài guó de yóu kè"
+        "bǐ sài shuí pá de zuì gāo"
       ],
       "ms": "Mengapakah orang asal mengadakan upacara sebelum mengutip sarang burung?",
       "en": "Why do the natives hold a ceremony before collecting nests?",
       "optionsMs": [
+        "menyambut pelancong asing",
         "meraikan cuti sekolah",
-        "bertanding siapa paling tinggi memanjat",
         "memohon keselamatan dan hasil yang baik",
-        "menyambut pelancong asing"
+        "bertanding siapa paling tinggi memanjat"
       ],
       "optionsEn": [
+        "to welcome foreign tourists",
         "to celebrate the school holidays",
-        "to see who climbs highest",
         "to pray for safety and a good harvest",
-        "to welcome foreign tourists"
+        "to see who climbs highest"
       ]
     },
     {
       "q": "有人在燕子繁殖期偷偷采收燕窝。你认为这种做法怎样？",
       "options": [
         "会破坏燕子的生态",
-        "是勇敢的好行为",
         "对环境没有影响",
+        "是勇敢的好行为",
         "可以帮助燕子繁殖"
       ],
       "marks": 1,
       "py": "yǒu rén zài yàn zi fán zhí qī tōu tōu cǎi shōu yàn wō nǐ rèn wéi zhè zhǒng zuò fǎ zěn yàng",
       "optionsPy": [
         "huì pò huài yàn zi de shēng tài",
-        "shì yǒng gǎn de hǎo xíng wéi",
         "duì huán jìng méi yǒu yǐng xiǎng",
+        "shì yǒng gǎn de hǎo xíng wéi",
         "kě yǐ bāng zhù yàn zi fán zhí"
       ],
       "ms": "Ada orang mencuri sarang burung secara senyap pada musim pembiakan burung walit. Apakah pendapat kamu tentang perbuatan ini?",
       "en": "Someone secretly harvests bird's nests during the swiftlets' breeding season. What do you think of this?",
       "optionsMs": [
         "Ia akan merosakkan ekologi burung walit",
-        "Ia perbuatan berani yang baik",
         "Ia tidak memberi kesan kepada alam sekitar",
+        "Ia perbuatan berani yang baik",
         "Ia membantu burung walit membiak"
       ],
       "optionsEn": [
         "It will damage the swiftlets' natural ecology",
-        "It is a brave and good act",
         "It has no effect on the environment",
+        "It is a brave and good act",
         "It helps the swiftlets breed"
       ]
     },
     {
       "q": "根据课文的描述，如果你要到尼亚洞的主洞参观，最应该准备什么？",
       "options": [
-        "风筝和滑板",
         "高跟鞋和礼服",
+        "风筝和滑板",
         "泳衣和游泳圈",
         "手电筒和防滑鞋"
       ],
       "marks": 1,
       "py": "gēn jù kè wén de miáo shù rú guǒ nǐ yào dào ní yà dòng de zhǔ dòng cān guān zuì yīng gāi zhǔn bèi shén me",
       "optionsPy": [
-        "fēng zhēng hé huá bǎn",
         "gāo gēn xié hé lǐ fú",
+        "fēng zhēng hé huá bǎn",
         "yǒng yī hé yóu yǒng quān",
         "shǒu diàn tǒng hé fáng huá xié"
       ],
       "ms": "Berdasarkan gambaran teks, jika kamu mahu melawat gua utama Gua Niah, apakah yang paling perlu disediakan?",
       "en": "Based on the text, if you want to visit the main cave of the Niah Caves, what should you most prepare?",
       "optionsMs": [
-        "Layang-layang dan papan luncur",
         "Kasut tumit tinggi dan gaun",
+        "Layang-layang dan papan luncur",
         "Pakaian renang dan pelampung",
         "Lampu suluh dan kasut tidak licin"
       ],
       "optionsEn": [
-        "A kite and a skateboard",
         "High heels and a gown",
+        "A kite and a skateboard",
         "Swimwear and a swim ring",
         "A torch and non-slip shoes"
       ]
@@ -442,30 +442,30 @@
       "q": "《探索尼亚洞》主要写了什么？",
       "options": [
         "介绍尼亚洞的历史与特色",
-        "说明怎样建造高脚木屋",
         "介绍燕窝的烹煮方法",
+        "说明怎样建造高脚木屋",
         "讲述采燕人的冒险故事"
       ],
       "marks": 1,
       "py": "tàn suǒ ní yà dòng zhǔ yào xiě le shén me",
       "optionsPy": [
         "jiè shào ní yà dòng de lì shǐ yǔ tè sè",
-        "shuō míng zěn yàng jiàn zào gāo jiǎo mù wū",
         "jiè shào yàn wō de pēng zhǔ fāng fǎ",
+        "shuō míng zěn yàng jiàn zào gāo jiǎo mù wū",
         "jiǎng shù cǎi yàn rén de mào xiǎn gù shì"
       ],
       "ms": "Apakah isi utama \"探索尼亚洞\"?",
       "en": "What is \"Exploring the Niah Caves\" mainly about?",
       "optionsMs": [
         "Memperkenalkan sejarah dan keistimewaan Gua Niah",
-        "Menerangkan cara membina rumah bertiang",
         "Memperkenalkan cara memasak sarang burung",
+        "Menerangkan cara membina rumah bertiang",
         "Menceritakan pengembaraan pemungut sarang burung"
       ],
       "optionsEn": [
         "Introducing the history and features of the Niah Caves",
-        "Explaining how to build a stilt house",
         "Introducing how to cook bird's nest",
+        "Explaining how to build a stilt house",
         "Telling the adventure story of nest collectors"
       ]
     }

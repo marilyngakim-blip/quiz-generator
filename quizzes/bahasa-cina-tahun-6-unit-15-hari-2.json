@@ -40,8 +40,8 @@
       "options": [
         "kemarau",
         "obor",
-        "tandus, terbiar",
-        "gua"
+        "gua",
+        "tandus, terbiar"
       ],
       "marks": 1,
       "py": "dà hàn zài mǎ lái wén lǐ shì shén me yì si",
@@ -69,9 +69,9 @@
     {
       "q": "“qiān jūn yí fà”的正确写法是哪一个？",
       "options": [
+        "千均一发",
         "千军一发",
         "千钩一发",
-        "千均一发",
         "千钧一发"
       ],
       "marks": 1,
@@ -131,8 +131,8 @@
     {
       "q": "“荒芜”在马来文里是什么意思？",
       "options": [
-        "menyulam",
         "tanaman ladang",
+        "menyulam",
         "tandus, terbiar",
         "air sungai"
       ],
@@ -191,43 +191,12 @@
       ]
     },
     {
-      "q": "《巧儿绣龙》中的“天色刚泛起鱼肚白”是什么意思？",
-      "options": [
-        "天刚刚亮",
-        "鱼浮出水",
-        "天空下雨",
-        "天快要黑"
-      ],
-      "marks": 1,
-      "py": "qiǎo ér xiù lóng zhōng de tiān sè gāng fàn qǐ yú dù bái shì shén me yì si",
-      "optionsPy": [
-        "tiān gāng gāng liàng",
-        "yú fú chū shuǐ",
-        "tiān kōng xià yǔ",
-        "tiān kuài yào hēi"
-      ],
-      "ms": "Apakah maksud \"天色刚泛起鱼肚白\" dalam \"巧儿绣龙\"?",
-      "en": "What does \"天色刚泛起鱼肚白\" mean in \"Qiao Er Embroiders a Dragon\"?",
-      "optionsMs": [
-        "Hari baru sahaja subuh/cerah",
-        "Ikan timbul di permukaan air",
-        "Langit sedang hujan",
-        "Hari hampir gelap"
-      ],
-      "optionsEn": [
-        "Day had just broken",
-        "Fish came to the surface",
-        "It was raining",
-        "It was about to get dark"
-      ]
-    },
-    {
       "q": "“huǒ jù”是哪个词语？",
       "options": [
-        "瀑布",
         "火炬",
-        "洞穴",
-        "歌谣"
+        "歌谣",
+        "瀑布",
+        "洞穴"
       ],
       "marks": 1,
       "py": "shì nǎ ge cí yǔ",
@@ -253,43 +222,12 @@
       ]
     },
     {
-      "q": "选词填空：一阵大风吹来，____，风筝就不见了。",
-      "options": [
-        "无所不知",
-        "爱莫能助",
-        "顷刻之间",
-        "愁眉不展"
-      ],
-      "marks": 1,
-      "py": "xuǎn cí tián kòng yí zhèn dà fēng chuī lái fēng zhēng jiù bú jiàn le",
-      "optionsPy": [
-        "wú suǒ bù zhī",
-        "ài mò néng zhù",
-        "qǐng kè zhī jiān",
-        "chóu méi bù zhǎn"
-      ],
-      "ms": "Isi tempat kosong: Angin kencang bertiup dan ____ layang-layang pun hilang.",
-      "en": "Fill in the blank: A strong wind blew and ____ the kite was gone.",
-      "optionsMs": [
-        "tahu semuanya",
-        "mahu menolong tetapi tidak dapat",
-        "dalam sekelip mata",
-        "dahi berkerut kerana risau"
-      ],
-      "optionsEn": [
-        "know everything",
-        "willing but unable to help",
-        "in an instant",
-        "frown with worry"
-      ]
-    },
-    {
       "q": "“这是什么字啊？”句中的“啊”应该读作什么？",
       "options": [
-        "ra",
         "ya",
+        "za",
         "wa",
-        "za"
+        "ra"
       ],
       "marks": 1,
       "py": "zhè shì shén me zì a jù zhōng de a yīng gāi dú zuò shén me",
@@ -315,12 +253,74 @@
       ]
     },
     {
+      "q": "《巧儿绣龙》中的“天色刚泛起鱼肚白”是什么意思？",
+      "options": [
+        "天快要黑",
+        "鱼浮出水",
+        "天刚刚亮",
+        "天空下雨"
+      ],
+      "marks": 1,
+      "py": "qiǎo ér xiù lóng zhōng de tiān sè gāng fàn qǐ yú dù bái shì shén me yì si",
+      "optionsPy": [
+        "tiān kuài yào hēi",
+        "yú fú chū shuǐ",
+        "tiān gāng gāng liàng",
+        "tiān kōng xià yǔ"
+      ],
+      "ms": "Apakah maksud \"天色刚泛起鱼肚白\" dalam \"巧儿绣龙\"?",
+      "en": "What does \"天色刚泛起鱼肚白\" mean in \"Qiao Er Embroiders a Dragon\"?",
+      "optionsMs": [
+        "Hari hampir gelap",
+        "Ikan timbul di permukaan air",
+        "Hari baru sahaja subuh/cerah",
+        "Langit sedang hujan"
+      ],
+      "optionsEn": [
+        "It was about to get dark",
+        "Fish came to the surface",
+        "Day had just broken",
+        "It was raining"
+      ]
+    },
+    {
+      "q": "选词填空：一阵大风吹来，____，风筝就不见了。",
+      "options": [
+        "无所不知",
+        "愁眉不展",
+        "爱莫能助",
+        "顷刻之间"
+      ],
+      "marks": 1,
+      "py": "xuǎn cí tián kòng yí zhèn dà fēng chuī lái fēng zhēng jiù bú jiàn le",
+      "optionsPy": [
+        "wú suǒ bù zhī",
+        "chóu méi bù zhǎn",
+        "ài mò néng zhù",
+        "qǐng kè zhī jiān"
+      ],
+      "ms": "Isi tempat kosong: Angin kencang bertiup dan ____ layang-layang pun hilang.",
+      "en": "Fill in the blank: A strong wind blew and ____ the kite was gone.",
+      "optionsMs": [
+        "tahu semuanya",
+        "dahi berkerut kerana risau",
+        "mahu menolong tetapi tidak dapat",
+        "dalam sekelip mata"
+      ],
+      "optionsEn": [
+        "know everything",
+        "frown with worry",
+        "willing but unable to help",
+        "in an instant"
+      ]
+    },
+    {
       "q": "“老爷爷拄着拐____。”空格里应填入哪个字？",
       "options": [
         "帐",
         "杖",
-        "账",
-        "胀"
+        "胀",
+        "账"
       ],
       "marks": 1,
       "py": "lǎo yé ye zhǔ zhe guǎi kòng gé lǐ yīng tián rù nǎ ge zì",
@@ -346,96 +346,96 @@
       ]
     },
     {
+      "q": "选词填空：军人们踏着整齐的步伐，看起来____。",
+      "options": [
+        "疮痍满目",
+        "惊魂未定",
+        "茶饭不思",
+        "神气十足"
+      ],
+      "marks": 1,
+      "py": "xuǎn cí tián kòng jūn rén men tà zhe zhěng qí de bù fá kàn qǐ lái",
+      "optionsPy": [
+        "chuāng yí mǎn mù",
+        "jīng hún wèi dìng",
+        "chá fàn bù sī",
+        "shén qì shí zú"
+      ],
+      "ms": "Isi tempat kosong: Askar berkawad dengan langkah yang teratur dan kelihatan ____.",
+      "en": "Fill in the blank: The soldiers marched in step, looking ____.",
+      "optionsMs": [
+        "kemusnahan di mana-mana",
+        "masih terkejut",
+        "tidak lalu makan dan minum",
+        "penuh gaya dan yakin"
+      ],
+      "optionsEn": [
+        "devastation everywhere",
+        "still shaken",
+        "have no appetite",
+        "full of confidence"
+      ]
+    },
+    {
       "q": "老僧侣说：“这下恐怕它也爱莫能助。”“爱莫能助”是什么意思？",
       "options": [
-        "很喜欢帮助别人",
-        "已经帮了大忙",
         "根本不想帮助人",
-        "想帮忙却无能为力"
+        "想帮忙却无能为力",
+        "已经帮了大忙",
+        "很喜欢帮助别人"
       ],
       "marks": 1,
       "py": "lǎo sēng lǚ shuō zhè xià kǒng pà tā yě ài mò néng zhù ài mò néng zhù shì shén me yì si",
       "optionsPy": [
-        "hěn xǐ huan bāng zhù bié rén",
-        "yǐ jīng bāng le dà máng",
         "gēn běn bù xiǎng bāng zhù rén",
-        "xiǎng bāng máng què wú néng wéi lì"
+        "xiǎng bāng máng què wú néng wéi lì",
+        "yǐ jīng bāng le dà máng",
+        "hěn xǐ huan bāng zhù bié rén"
       ],
       "ms": "Sami tua berkata: \"Kali ini mungkin ia pun 爱莫能助.\" Apakah maksud \"爱莫能助\"?",
       "en": "The old monk said: \"I am afraid it is 爱莫能助 this time.\" What does \"爱莫能助\" mean?",
       "optionsMs": [
-        "Sangat suka membantu orang",
-        "Sudah banyak membantu",
         "Langsung tidak mahu membantu",
-        "Ingin membantu tetapi tidak berdaya"
+        "Ingin membantu tetapi tidak berdaya",
+        "Sudah banyak membantu",
+        "Sangat suka membantu orang"
       ],
       "optionsEn": [
-        "Loves helping others",
-        "Has already helped a lot",
         "Does not want to help at all",
-        "Wanting to help but being unable to"
+        "Wanting to help but being unable to",
+        "Has already helped a lot",
+        "Loves helping others"
       ]
     },
     {
       "q": "“千钧一发之时，一个拄着杖的老者拉住了她！”句中“千钧一发”是什么意思？",
       "options": [
         "时间非常充裕",
-        "情况非常危急",
         "头发非常多",
+        "情况非常危急",
         "力气非常大"
       ],
       "marks": 1,
       "py": "qiān jūn yí fà zhī shí yí gè zhǔ zhe zhàng de lǎo zhě lā zhù le tā jù zhōng qiān jūn yí fà shì shén me yì si",
       "optionsPy": [
         "shí jiān fēi cháng chōng yù",
-        "qíng kuàng fēi cháng wēi jí",
         "tóu fà fēi cháng duō",
+        "qíng kuàng fēi cháng wēi jí",
         "lì qì fēi cháng dà"
       ],
       "ms": "\"Pada saat 千钧一发, seorang tua bertongkat menarik dia!\" Apakah maksud \"千钧一发\"?",
       "en": "\"At that 千钧一发 moment, an old man leaning on a staff grabbed her!\" What does \"千钧一发\" mean?",
       "optionsMs": [
         "Masa sangat mencukupi",
-        "Keadaan sangat genting/berbahaya",
         "Rambut sangat banyak",
+        "Keadaan sangat genting/berbahaya",
         "Tenaga sangat kuat"
       ],
       "optionsEn": [
         "Plenty of time",
-        "An extremely critical moment",
         "A lot of hair",
+        "An extremely critical moment",
         "Very great strength"
-      ]
-    },
-    {
-      "q": "选词填空：军人们踏着整齐的步伐，看起来____。",
-      "options": [
-        "疮痍满目",
-        "茶饭不思",
-        "神气十足",
-        "惊魂未定"
-      ],
-      "marks": 1,
-      "py": "xuǎn cí tián kòng jūn rén men tà zhe zhěng qí de bù fá kàn qǐ lái",
-      "optionsPy": [
-        "chuāng yí mǎn mù",
-        "chá fàn bù sī",
-        "shén qì shí zú",
-        "jīng hún wèi dìng"
-      ],
-      "ms": "Isi tempat kosong: Askar berkawad dengan langkah yang teratur dan kelihatan ____.",
-      "en": "Fill in the blank: The soldiers marched in step, looking ____.",
-      "optionsMs": [
-        "kemusnahan di mana-mana",
-        "tidak lalu makan dan minum",
-        "penuh gaya dan yakin",
-        "masih terkejut"
-      ],
-      "optionsEn": [
-        "devastation everywhere",
-        "have no appetite",
-        "full of confidence",
-        "still shaken"
       ]
     },
     {

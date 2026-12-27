@@ -7,16 +7,16 @@
     {
       "q": "哪个词语的意思是“mengharumkan nama negara”？",
       "options": [
-        "满腔热情",
         "发扬光大",
+        "满腔热情",
         "为国争光",
         "勤能补拙"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "mǎn qiāng rè qíng",
         "fā yáng guāng dà",
+        "mǎn qiāng rè qíng",
         "wèi guó zhēng guāng",
         "qín néng bǔ zhuō"
       ],
@@ -40,38 +40,38 @@
       "options": [
         "停下脚步",
         "踮起脚尖",
-        "加快脚步",
-        "站立不稳"
+        "站立不稳",
+        "加快脚步"
       ],
       "marks": 1,
       "py": "zài yóu zǒu yú liǎng gēn gùn zi shàng de jīng líng zhōng zhù zú de yì si shì shén me",
       "optionsPy": [
         "tíng xià jiǎo bù",
         "diǎn qǐ jiǎo jiān",
-        "jiā kuài jiǎo bù",
-        "zhàn lì bù wěn"
+        "zhàn lì bù wěn",
+        "jiā kuài jiǎo bù"
       ],
       "ms": "Dalam teks 《游走于两根棍子上的精灵》, apakah maksud perkataan 驻足?",
       "en": "In the text, what does the word 驻足 mean?",
       "optionsMs": [
         "Berhenti melangkah",
         "Berjengket",
-        "Mempercepat langkah",
-        "Berdiri tidak stabil"
+        "Berdiri tidak stabil",
+        "Mempercepat langkah"
       ],
       "optionsEn": [
         "To stop walking",
         "To stand on tiptoe",
-        "To walk faster",
-        "To stand unsteadily"
+        "To stand unsteadily",
+        "To walk faster"
       ]
     },
     {
       "q": "“yì lì”是哪个词语？",
       "options": [
-        "宏愿",
-        "毅力",
         "技艺",
+        "毅力",
+        "宏愿",
         "闲暇"
       ],
       "marks": 1,
@@ -100,9 +100,9 @@
     {
       "q": "“咬紧牙____”，空格应该填哪个字？",
       "options": [
+        "恨",
         "很",
         "跟",
-        "恨",
         "根"
       ],
       "marks": 1,
@@ -133,8 +133,8 @@
       "options": [
         "chuò bài",
         "cuò bài",
-        "cuō bài",
-        "zuò bài"
+        "zuò bài",
+        "cuō bài"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -160,43 +160,12 @@
       ]
     },
     {
-      "q": "在《游走于两根棍子上的精灵》中，“出征”比喻什么？",
-      "options": [
-        "出外旅行",
-        "离家求学",
-        "上战场打仗",
-        "外出参赛"
-      ],
-      "marks": 1,
-      "py": "zài yóu zǒu yú liǎng gēn gùn zi shàng de jīng líng zhōng chū zhēng bǐ yù shén me",
-      "optionsPy": [
-        "chū wài lǚ xíng",
-        "lí jiā qiú xué",
-        "shàng zhàn chǎng dǎ zhàng",
-        "wài chū cān sài"
-      ],
-      "ms": "Dalam teks 《游走于两根棍子上的精灵》, perkataan 出征 digunakan secara kiasan untuk maksud apa?",
-      "en": "In the text, what does the word 出征 figuratively refer to?",
-      "optionsMs": [
-        "Melancong ke luar",
-        "Meninggalkan rumah untuk belajar",
-        "Pergi berperang",
-        "Keluar menyertai pertandingan"
-      ],
-      "optionsEn": [
-        "Travelling abroad",
-        "Leaving home to study",
-        "Going to war",
-        "Going out to take part in competitions"
-      ]
-    },
-    {
       "q": "“锦标赛”在马来文里是什么意思？",
       "options": [
-        "kegagalan",
+        "hidup mesra",
         "diabolo",
-        "kejohanan",
-        "hidup mesra"
+        "kegagalan",
+        "kejohanan"
       ],
       "marks": 1,
       "py": "jǐn biāo sài zài mǎ lái wén lǐ shì shén me yì si",
@@ -224,10 +193,10 @@
     {
       "q": "“闲暇”在马来文里是什么意思？",
       "options": [
-        "masa lapang",
-        "kemahiran seni",
         "cita-cita besar",
-        "ketabahan"
+        "ketabahan",
+        "masa lapang",
+        "kemahiran seni"
       ],
       "marks": 1,
       "py": "xián xiá zài mǎ lái wén lǐ shì shén me yì si",
@@ -256,9 +225,9 @@
       "q": "“和睦”的正确拼音是哪一个？",
       "options": [
         "hé mù",
+        "huò mù",
         "hé lù",
-        "hè mù",
-        "huò mù"
+        "hè mù"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -284,158 +253,189 @@
       ]
     },
     {
+      "q": "在《游走于两根棍子上的精灵》中，“出征”比喻什么？",
+      "options": [
+        "外出参赛",
+        "出外旅行",
+        "上战场打仗",
+        "离家求学"
+      ],
+      "marks": 1,
+      "py": "zài yóu zǒu yú liǎng gēn gùn zi shàng de jīng líng zhōng chū zhēng bǐ yù shén me",
+      "optionsPy": [
+        "wài chū cān sài",
+        "chū wài lǚ xíng",
+        "shàng zhàn chǎng dǎ zhàng",
+        "lí jiā qiú xué"
+      ],
+      "ms": "Dalam teks 《游走于两根棍子上的精灵》, perkataan 出征 digunakan secara kiasan untuk maksud apa?",
+      "en": "In the text, what does the word 出征 figuratively refer to?",
+      "optionsMs": [
+        "Keluar menyertai pertandingan",
+        "Melancong ke luar",
+        "Pergi berperang",
+        "Meninggalkan rumah untuk belajar"
+      ],
+      "optionsEn": [
+        "Going out to take part in competitions",
+        "Travelling abroad",
+        "Going to war",
+        "Leaving home to study"
+      ]
+    },
+    {
       "q": "“连教练都对我刮目相看呢！”句中“刮目相看”的意思是什么？",
       "options": [
-        "看不起别人的表现",
-        "用怀疑的眼光看人",
         "生气地瞪着别人",
+        "用怀疑的眼光看人",
+        "看不起别人的表现",
         "用新的眼光看待"
       ],
       "marks": 1,
       "py": "lián jiào liàn dōu duì wǒ guā mù xiāng kàn ne jù zhōng guā mù xiāng kàn de yì si shì shén me",
       "optionsPy": [
-        "kàn bu qǐ bié rén de biǎo xiàn",
-        "yòng huái yí de yǎn guāng kàn rén",
         "shēng qì de dèng zhe bié rén",
+        "yòng huái yí de yǎn guāng kàn rén",
+        "kàn bu qǐ bié rén de biǎo xiàn",
         "yòng xīn de yǎn guāng kàn dài"
       ],
       "ms": "Dalam ayat 'malah jurulatih pun 刮目相看 terhadap saya', apakah maksud 刮目相看?",
       "en": "In 'even the coach 刮目相看 me', what does 刮目相看 mean?",
       "optionsMs": [
-        "Memandang rendah prestasi orang",
-        "Memandang orang dengan curiga",
         "Menjeling orang dengan marah",
+        "Memandang orang dengan curiga",
+        "Memandang rendah prestasi orang",
         "Memandang dengan pandangan baharu"
       ],
       "optionsEn": [
-        "To look down on others' performance",
-        "To look at someone with suspicion",
         "To glare angrily at others",
+        "To look at someone with suspicion",
+        "To look down on others' performance",
         "To see someone in a new light"
-      ]
-    },
-    {
-      "q": "塔莎说“我相信勤能补拙”，“勤能补拙”的意思是什么？",
-      "options": [
-        "笨拙的人学不会技艺",
-        "做事要快才能成功",
-        "天资好就不必勤奋",
-        "勤奋可以弥补天资不足"
-      ],
-      "marks": 1,
-      "py": "tǎ shā shuō wǒ xiāng xìn qín néng bǔ zhuō qín néng bǔ zhuō de yì si shì shén me",
-      "optionsPy": [
-        "bèn zhuō de rén xué bú huì jì yì",
-        "zuò shì yào kuài cái néng chéng gōng",
-        "tiān zī hǎo jiù bú bì qín fèn",
-        "qín fèn kě yǐ mí bǔ tiān zī bù zú"
-      ],
-      "ms": "Tasha berkata dia percaya 勤能补拙. Apakah maksud 勤能补拙?",
-      "en": "Tasha says she believes in 勤能补拙. What does it mean?",
-      "optionsMs": [
-        "Orang yang kekok tidak dapat belajar sesuatu seni",
-        "Buat kerja mesti cepat baru berjaya",
-        "Orang berbakat tidak perlu rajin",
-        "Kerajinan boleh menampung kekurangan bakat"
-      ],
-      "optionsEn": [
-        "Clumsy people cannot learn a skill",
-        "You must work fast to succeed",
-        "Talented people need not work hard",
-        "Hard work can make up for a lack of talent"
       ]
     },
     {
       "q": "选词填空：马来西亚各族人民____，一起庆祝佳节。",
       "options": [
-        "咬紧牙根",
-        "和睦共处",
         "勤能补拙",
-        "刮目相看"
+        "刮目相看",
+        "咬紧牙根",
+        "和睦共处"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng mǎ lái xī yà gè zú rén mín yì qǐ qìng zhù jiā jié",
       "optionsPy": [
-        "yǎo jǐn yá gēn",
-        "hé mù gòng chǔ",
         "qín néng bǔ zhuō",
-        "guā mù xiāng kàn"
+        "guā mù xiāng kàn",
+        "yǎo jǐn yá gēn",
+        "hé mù gòng chǔ"
       ],
       "ms": "Isi tempat kosong: Rakyat Malaysia pelbagai kaum ____ dan meraikan perayaan bersama.",
       "en": "Fill in the blank: Malaysians of all races ____ and celebrate festivals together.",
       "optionsMs": [
-        "tabah menahan susah",
-        "hidup bersama dengan aman",
         "kerajinan dapat mengatasi kelemahan",
-        "memandang dengan penuh hormat kerana kemajuan"
+        "memandang dengan penuh hormat kerana kemajuan",
+        "tabah menahan susah",
+        "hidup bersama dengan aman"
       ],
       "optionsEn": [
-        "grit one’s teeth",
-        "live in harmony",
         "diligence makes up for lack of talent",
-        "see someone in a new light"
+        "see someone in a new light",
+        "grit one’s teeth",
+        "live in harmony"
       ]
     },
     {
       "q": "“粗糙”的反义词是什么？",
       "options": [
-        "明亮",
         "困难",
         "光滑",
+        "明亮",
         "沉重"
       ],
       "marks": 1,
       "py": "cū cāo de fǎn yì cí shì shén me",
       "optionsPy": [
-        "míng liàng",
         "kùn nan",
         "guāng huá",
+        "míng liàng",
         "chén zhòng"
       ],
       "ms": "Apakah lawan kata bagi “粗糙”?",
       "en": "What is the opposite of “粗糙”?",
       "optionsMs": [
-        "terang",
         "susah",
         "licin",
+        "terang",
         "berat"
       ],
       "optionsEn": [
-        "bright",
         "difficult",
         "smooth",
+        "bright",
         "heavy"
+      ]
+    },
+    {
+      "q": "塔莎说“我相信勤能补拙”，“勤能补拙”的意思是什么？",
+      "options": [
+        "天资好就不必勤奋",
+        "做事要快才能成功",
+        "勤奋可以弥补天资不足",
+        "笨拙的人学不会技艺"
+      ],
+      "marks": 1,
+      "py": "tǎ shā shuō wǒ xiāng xìn qín néng bǔ zhuō qín néng bǔ zhuō de yì si shì shén me",
+      "optionsPy": [
+        "tiān zī hǎo jiù bú bì qín fèn",
+        "zuò shì yào kuài cái néng chéng gōng",
+        "qín fèn kě yǐ mí bǔ tiān zī bù zú",
+        "bèn zhuō de rén xué bú huì jì yì"
+      ],
+      "ms": "Tasha berkata dia percaya 勤能补拙. Apakah maksud 勤能补拙?",
+      "en": "Tasha says she believes in 勤能补拙. What does it mean?",
+      "optionsMs": [
+        "Orang berbakat tidak perlu rajin",
+        "Buat kerja mesti cepat baru berjaya",
+        "Kerajinan boleh menampung kekurangan bakat",
+        "Orang yang kekok tidak dapat belajar sesuatu seni"
+      ],
+      "optionsEn": [
+        "Talented people need not work hard",
+        "You must work fast to succeed",
+        "Hard work can make up for a lack of talent",
+        "Clumsy people cannot learn a skill"
       ]
     },
     {
       "q": "怎样做才能把传统技艺“发扬光大”？",
       "options": [
         "告诉别人它已经过时了",
-        "只在家里偷偷地练习",
+        "把它锁进箱子里收藏",
         "用心学习，再教给更多人",
-        "把它锁进箱子里收藏"
+        "只在家里偷偷地练习"
       ],
       "marks": 1,
       "py": "zěn yàng zuò cái néng bǎ chuán tǒng jì yì fā yáng guāng dà",
       "optionsPy": [
         "gào su bié rén tā yǐ jīng guò shí le",
-        "zhǐ zài jiā lǐ tōu tōu de liàn xí",
+        "bǎ tā suǒ jìn xiāng zi lǐ shōu cáng",
         "yòng xīn xué xí zài jiāo gěi gèng duō rén",
-        "bǎ tā suǒ jìn xiāng zi lǐ shōu cáng"
+        "zhǐ zài jiā lǐ tōu tōu de liàn xí"
       ],
       "ms": "Bagaimanakah kita dapat mengembangkan seni tradisional?",
       "en": "How can we carry forward a traditional craft?",
       "optionsMs": [
         "memberitahu orang ia sudah lapuk",
-        "berlatih senyap-senyap di rumah",
+        "menguncinya dalam kotak",
         "belajar bersungguh-sungguh dan mengajar lebih ramai orang",
-        "menguncinya dalam kotak"
+        "berlatih senyap-senyap di rumah"
       ],
       "optionsEn": [
         "tell others it is out of date",
-        "practise it secretly at home",
+        "lock it away in a box",
         "learn it well and teach more people",
-        "lock it away in a box"
+        "practise it secretly at home"
       ]
     },
     {

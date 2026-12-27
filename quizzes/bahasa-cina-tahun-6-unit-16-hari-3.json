@@ -7,10 +7,10 @@
     {
       "q": "“同到牵牛____女家”，空格应该填哪个字？",
       "options": [
-        "积",
+        "职",
         "织",
-        "识",
-        "职"
+        "积",
+        "识"
       ],
       "marks": 1,
       "py": "tóng dào qiān niú nǚ jiā kòng gé yīng gāi tián nǎ ge zì",
@@ -38,18 +38,18 @@
     {
       "q": "哪个词语的意思是“beribu-ribu”？",
       "options": [
-        "毛发耸然",
+        "气喘吁吁",
         "阴森可怖",
         "成千上万",
-        "气喘吁吁"
+        "毛发耸然"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "máo fà sǒng rán",
+        "qì chuǎn xū xū",
         "yīn sēn kě bù",
         "chéng qiān shàng wàn",
-        "qì chuǎn xū xū"
+        "máo fà sǒng rán"
       ],
       "ms": "Perkataan manakah bermaksud “beribu-ribu”?",
       "en": "Which word means “thousands upon thousands”?",
@@ -70,9 +70,9 @@
       "q": "“如今直上____河去”，空格应该填哪个字？",
       "options": [
         "很",
-        "根",
+        "跟",
         "银",
-        "跟"
+        "根"
       ],
       "marks": 1,
       "py": "rú jīn zhí shàng hé qù kòng gé yīng gāi tián nǎ ge zì",
@@ -162,18 +162,18 @@
     {
       "q": "哪个词语的意思是“gua”？",
       "options": [
-        "考古",
         "壁画",
+        "燕窝",
         "洞穴",
-        "燕窝"
+        "考古"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "kǎo gǔ",
         "bì huà",
+        "yàn wō",
         "dòng xué",
-        "yàn wō"
+        "kǎo gǔ"
       ],
       "ms": "Perkataan manakah bermaksud “gua”?",
       "en": "Which word means “cave”?",
@@ -193,31 +193,31 @@
     {
       "q": "“九曲黄河万里沙”的下一句是什么？",
       "options": [
-        "同到牵牛织女家",
-        "如今直上银河去",
         "三万里河东入海",
+        "如今直上银河去",
+        "同到牵牛织女家",
         "浪淘风簸自天涯"
       ],
       "marks": 1,
       "py": "jiǔ qū huáng hé wàn lǐ shā de xià yí jù shì shén me",
       "optionsPy": [
-        "tóng dào qiān niú zhī nǚ jiā",
-        "rú jīn zhí shàng yín hé qù",
         "sān wàn lǐ hé dōng rù hǎi",
+        "rú jīn zhí shàng yín hé qù",
+        "tóng dào qiān niú zhī nǚ jiā",
         "làng táo fēng bǒ zì tiān yá"
       ],
       "ms": "Apakah baris selepas “九曲黄河万里沙”?",
       "en": "Which line follows “九曲黄河万里沙”?",
       "optionsMs": [
-        "bersama singgah ke rumah Gembala dan Gadis Penenun",
-        "kini terus naik ke Bima Sakti",
         "sungai tiga puluh ribu li ke laut timur",
+        "kini terus naik ke Bima Sakti",
+        "bersama singgah ke rumah Gembala dan Gadis Penenun",
         "dipukul ombak dan ditiup angin dari hujung langit"
       ],
       "optionsEn": [
-        "together to the Cowherd and the Weaver Girl’s home",
-        "now go straight up to the Milky Way",
         "the long river flows east into the sea",
+        "now go straight up to the Milky Way",
+        "together to the Cowherd and the Weaver Girl’s home",
         "tossed by waves and wind from the edge of the sky"
       ]
     },
@@ -225,31 +225,31 @@
       "q": "要说明主洞很大，哪一句最清楚？",
       "options": [
         "洞宽250米、高60米。",
-        "洞真的非常非常大。",
+        "洞比我的房间还大。",
         "我觉得洞有一点大。",
-        "洞比我的房间还大。"
+        "洞真的非常非常大。"
       ],
       "marks": 1,
       "py": "yào shuō míng zhǔ dòng hěn dà nǎ yí jù zuì qīng chu",
       "optionsPy": [
         "dòng kuān mǐ gāo mǐ",
-        "dòng zhēn de fēi cháng fēi cháng dà",
+        "dòng bǐ wǒ de fáng jiān hái dà",
         "wǒ jué de dòng yǒu yì diǎn dà",
-        "dòng bǐ wǒ de fáng jiān hái dà"
+        "dòng zhēn de fēi cháng fēi cháng dà"
       ],
       "ms": "Untuk menerangkan bahawa gua utama sangat besar, ayat manakah paling jelas?",
       "en": "Which sentence most clearly explains that the main cave is big?",
       "optionsMs": [
         "Gua itu 250 meter lebar dan 60 meter tinggi.",
-        "Gua itu memang sangat-sangat besar.",
+        "Gua itu lebih besar daripada bilik saya.",
         "Saya rasa gua itu agak besar.",
-        "Gua itu lebih besar daripada bilik saya."
+        "Gua itu memang sangat-sangat besar."
       ],
       "optionsEn": [
         "The cave is 250 metres wide and 60 metres high.",
-        "The cave is really, really big.",
+        "The cave is bigger than my room.",
         "I think the cave is quite big.",
-        "The cave is bigger than my room."
+        "The cave is really, really big."
       ]
     },
     {
@@ -286,31 +286,31 @@
     {
       "q": "“绳索和藤的另一头则拴在地上，看起来好像停泊在海港上帆船的桅杆。”这个句子使用了什么修辞手法？",
       "options": [
-        "反问",
-        "排比",
         "拟人",
+        "排比",
+        "反问",
         "比喻"
       ],
       "marks": 1,
       "py": "shéng suǒ hé téng de lìng yì tóu zé shuān zài dì shàng kàn qǐ lái hǎo xiàng tíng bó zài hǎi gǎng shàng fān chuán de wéi gān zhè ge jù zi shǐ yòng le shén me xiū cí shǒu fǎ",
       "optionsPy": [
-        "fǎn wèn",
-        "pái bǐ",
         "nǐ rén",
+        "pái bǐ",
+        "fǎn wèn",
         "bǐ yù"
       ],
       "ms": "\"Hujung tali dan rotan yang satu lagi diikat ke tanah, kelihatan seperti tiang kapal layar yang berlabuh di pelabuhan.\" Ayat ini menggunakan gaya bahasa apa?",
       "en": "\"The other ends of the ropes and rattan are tied to the ground, looking like the masts of sailing ships moored in a harbour.\" Which rhetorical device is used?",
       "optionsMs": [
-        "Soalan retorik",
-        "Paralelisme",
         "Personifikasi",
+        "Paralelisme",
+        "Soalan retorik",
         "Simile/metafora"
       ],
       "optionsEn": [
-        "Rhetorical question",
-        "Parallelism",
         "Personification",
+        "Parallelism",
+        "Rhetorical question",
         "Simile/metaphor"
       ]
     },
@@ -318,123 +318,123 @@
       "q": "“浪淘风簸自天涯”中的“天涯”是什么意思？",
       "options": [
         "很远很远的地方",
+        "天上的一朵白云",
         "家门前的小河",
-        "山洞里的石头",
-        "天上的一朵白云"
+        "山洞里的石头"
       ],
       "marks": 1,
       "py": "làng táo fēng bǒ zì tiān yá zhōng de tiān yá shì shén me yì si",
       "optionsPy": [
         "hěn yuǎn hěn yuǎn de dì fang",
+        "tiān shàng de yì duǒ bái yún",
         "jiā mén qián de xiǎo hé",
-        "shān dòng lǐ de shí tou",
-        "tiān shàng de yì duǒ bái yún"
+        "shān dòng lǐ de shí tou"
       ],
       "ms": "Apakah maksud “天涯” dalam “浪淘风簸自天涯”?",
       "en": "What does “天涯” mean in “浪淘风簸自天涯”?",
       "optionsMs": [
         "tempat yang sangat jauh",
+        "awan putih di langit",
         "sungai di hadapan rumah",
-        "batu di dalam gua",
-        "awan putih di langit"
+        "batu di dalam gua"
       ],
       "optionsEn": [
         "a very faraway place",
+        "a white cloud in the sky",
         "the stream outside the house",
-        "a rock in a cave",
-        "a white cloud in the sky"
+        "a rock in a cave"
       ]
     },
     {
       "q": "介绍“学校的角落”时，应该抓住什么来写？",
       "options": [
         "那个角落的特点",
-        "自己的生日愿望",
         "同学吃的早餐",
-        "昨天的足球比赛"
+        "昨天的足球比赛",
+        "自己的生日愿望"
       ],
       "marks": 1,
       "py": "jiè shào xué xiào de jiǎo luò shí yīng gāi zhuā zhù shén me lái xiě",
       "optionsPy": [
         "nà ge jiǎo luò de tè diǎn",
-        "zì jǐ de shēng rì yuàn wàng",
         "tóng xué chī de zǎo cān",
-        "zuó tiān de zú qiú bǐ sài"
+        "zuó tiān de zú qiú bǐ sài",
+        "zì jǐ de shēng rì yuàn wàng"
       ],
       "ms": "Semasa memperkenalkan “sudut sekolah”, apakah yang patut ditekankan?",
       "en": "What should we focus on when introducing a corner of the school?",
       "optionsMs": [
         "ciri khas sudut itu",
-        "hajat hari jadi",
         "sarapan rakan",
-        "perlawanan bola semalam"
+        "perlawanan bola semalam",
+        "hajat hari jadi"
       ],
       "optionsEn": [
         "the special features of the corner",
-        "my birthday wish",
         "what classmates had for breakfast",
-        "yesterday’s football match"
+        "yesterday’s football match",
+        "my birthday wish"
       ]
     },
     {
       "q": "写说明文时，怎样才能得到准确的数字？",
       "options": [
-        "自己随便猜一个",
-        "查阅可靠的资料",
         "写越大的数字越好",
+        "查阅可靠的资料",
+        "自己随便猜一个",
         "问三岁的弟弟"
       ],
       "marks": 1,
       "py": "xiě shuō míng wén shí zěn yàng cái néng dé dào zhǔn què de shù zì",
       "optionsPy": [
-        "zì jǐ suí biàn cāi yí gè",
-        "chá yuè kě kào de zī liào",
         "xiě yuè dà de shù zì yuè hǎo",
+        "chá yuè kě kào de zī liào",
+        "zì jǐ suí biàn cāi yí gè",
         "wèn sān suì de dì di"
       ],
       "ms": "Bagaimanakah kita mendapat angka yang tepat untuk karangan penerangan?",
       "en": "How can we get accurate figures for an expository text?",
       "optionsMs": [
-        "meneka sendiri",
-        "merujuk sumber yang boleh dipercayai",
         "menulis angka sebesar mungkin",
+        "merujuk sumber yang boleh dipercayai",
+        "meneka sendiri",
         "bertanya adik berumur tiga tahun"
       ],
       "optionsEn": [
-        "make a guess",
-        "check reliable sources",
         "the bigger the number the better",
+        "check reliable sources",
+        "make a guess",
         "ask a three-year-old brother"
       ]
     },
     {
       "q": "下面哪一句不适合写在说明文里？",
       "options": [
-        "洞内很暗，必须带手电筒。",
-        "壁画洞因岩壁上的壁画而得名。",
         "尼亚洞位于砂拉越州。",
+        "壁画洞因岩壁上的壁画而得名。",
+        "洞内很暗，必须带手电筒。",
         "燕子对我说：“欢迎光临！”"
       ],
       "marks": 1,
       "py": "xià miàn nǎ yí jù bú shì hé xiě zài shuō míng wén lǐ",
       "optionsPy": [
-        "dòng nèi hěn àn bì xū dài shǒu diàn tǒng",
-        "bì huà dòng yīn yán bì shàng de bì huà ér de míng",
         "ní yà dòng wèi yú shā lā yuè zhōu",
+        "bì huà dòng yīn yán bì shàng de bì huà ér de míng",
+        "dòng nèi hěn àn bì xū dài shǒu diàn tǒng",
         "yàn zi duì wǒ shuō huān yíng guāng lín"
       ],
       "ms": "Ayat manakah tidak sesuai ditulis dalam karangan penerangan?",
       "en": "Which sentence doesn’t suit an expository text?",
       "optionsMs": [
-        "Gua gelap, mesti bawa lampu suluh.",
-        "Gua lukisan dinamakan kerana lukisan pada dindingnya.",
         "Gua Niah terletak di Sarawak.",
+        "Gua lukisan dinamakan kerana lukisan pada dindingnya.",
+        "Gua gelap, mesti bawa lampu suluh.",
         "Burung layang-layang berkata kepada saya: “Selamat datang!”"
       ],
       "optionsEn": [
-        "The cave is dark, so bring a torch.",
-        "The Painted Cave is named after its wall paintings.",
         "The Niah Caves are in Sarawak.",
+        "The Painted Cave is named after its wall paintings.",
+        "The cave is dark, so bring a torch.",
         "The swift said to me, “Welcome!”"
       ]
     },

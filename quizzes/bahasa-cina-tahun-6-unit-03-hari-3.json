@@ -8,77 +8,77 @@
       "q": "选择正确的关联词：这本书____看起来很普通，____改变了很多人的命运。",
       "options": [
         "因为……所以",
-        "只要……就",
+        "一边……一边",
         "虽然……却",
-        "一边……一边"
+        "只要……就"
       ],
       "marks": 1,
       "py": "xuǎn zé zhèng què de guān lián cí zhè běn shū kàn qǐ lái hěn pǔ tōng gǎi biàn le hěn duō rén de mìng yùn",
       "optionsPy": [
         "yīn wèi suǒ yǐ",
-        "zhǐ yào jiù",
+        "yì biān yì biān",
         "suī rán què",
-        "yì biān yì biān"
+        "zhǐ yào jiù"
       ],
       "ms": "Pilih kata hubung yang betul: Buku ini ____ nampak biasa, ____ mengubah nasib ramai orang.",
       "en": "Choose the correct conjunction: The book ____ looks ordinary, ____ it changed many lives.",
       "optionsMs": [
         "kerana … maka",
-        "asalkan … pasti",
+        "sambil … sambil",
         "walaupun … tetapi",
-        "sambil … sambil"
+        "asalkan … pasti"
       ],
       "optionsEn": [
         "because … so",
-        "as long as … then",
+        "while",
         "although … yet",
-        "while"
+        "as long as … then"
       ]
     },
     {
       "q": "选择正确的关联词：____我们肯动脑筋，____能想出好办法。",
       "options": [
-        "尽管……可是",
-        "只要……就",
         "一边……一边",
-        "虽然……却"
+        "只要……就",
+        "虽然……却",
+        "尽管……可是"
       ],
       "marks": 1,
       "py": "xuǎn zé zhèng què de guān lián cí wǒ men kěn dòng nǎo jīn néng xiǎng chū hǎo bàn fǎ",
       "optionsPy": [
-        "jǐn guǎn kě shì",
-        "zhǐ yào jiù",
         "yì biān yì biān",
-        "suī rán què"
+        "zhǐ yào jiù",
+        "suī rán què",
+        "jǐn guǎn kě shì"
       ],
       "ms": "Pilih kata hubung yang betul: ____ kita mahu berfikir, ____ jumpa cara yang baik.",
       "en": "Choose the correct conjunction: ____ we are willing to think, ____ we will find a good way.",
       "optionsMs": [
-        "meskipun … tetapi",
-        "asalkan … pasti",
         "sambil … sambil",
-        "walaupun … tetapi"
+        "asalkan … pasti",
+        "walaupun … tetapi",
+        "meskipun … tetapi"
       ],
       "optionsEn": [
-        "even though … but",
-        "as long as … then",
         "while",
-        "although … yet"
+        "as long as … then",
+        "although … yet",
+        "even though … but"
       ]
     },
     {
       "q": "哪个词语的意思是“luar biasa”？",
       "options": [
-        "摇身一变",
         "大喜过望",
+        "摇身一变",
         "不同凡响",
         "不可或缺"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "yáo shēn yí biàn",
         "dà xǐ guò wàng",
+        "yáo shēn yí biàn",
         "bù tóng fán xiǎng",
         "bù kě huò quē"
       ],
@@ -101,8 +101,8 @@
       "q": "“四面八方”在马来文里是什么意思？",
       "options": [
         "dari segala arah",
-        "membentuk peribadi yang baik",
         "sangat gembira, melebihi harapan",
+        "membentuk peribadi yang baik",
         "tidak boleh tiada"
       ],
       "marks": 1,
@@ -132,61 +132,61 @@
       "q": "“这把雨伞是蓝色的，打开后像一朵大花。”这句话在介绍什么？",
       "options": [
         "外形",
-        "价钱",
         "使用方法",
-        "发明原因"
+        "发明原因",
+        "价钱"
       ],
       "marks": 1,
       "py": "zhè bǎ yǔ sǎn shì lán sè de dǎ kāi hòu xiàng yì duǒ dà huā zhè jù huà zài jiè shào shén me",
       "optionsPy": [
         "wài xíng",
-        "jià qián",
         "shǐ yòng fāng fǎ",
-        "fā míng yuán yīn"
+        "fā míng yuán yīn",
+        "jià qián"
       ],
       "ms": "Ayat ini memperkenalkan apa tentang payung?",
       "en": "What does this sentence tell us about the umbrella?",
       "optionsMs": [
         "bentuk luar",
-        "harga",
         "cara menggunakan",
-        "sebab dicipta"
+        "sebab dicipta",
+        "harga"
       ],
       "optionsEn": [
         "its appearance",
-        "its price",
         "how to use it",
-        "why it was invented"
+        "why it was invented",
+        "its price"
       ]
     },
     {
       "q": "选择正确的关联词：《可以喝的书》____能滤水，____能传播知识。",
       "options": [
+        "因为……所以",
         "尽管……可是",
         "只要……就",
-        "因为……所以",
         "不但……而且"
       ],
       "marks": 1,
       "py": "xuǎn zé zhèng què de guān lián cí kě yǐ hē de shū néng lǜ shuǐ néng chuán bō zhī shi",
       "optionsPy": [
+        "yīn wèi suǒ yǐ",
         "jǐn guǎn kě shì",
         "zhǐ yào jiù",
-        "yīn wèi suǒ yǐ",
         "bú dàn ér qiě"
       ],
       "ms": "Pilih kata hubung yang betul: Buku ini ____ dapat menapis air, ____ dapat menyebarkan ilmu.",
       "en": "Choose the correct conjunction: This book ____ filters water ____ spreads knowledge.",
       "optionsMs": [
+        "kerana … maka",
         "meskipun … tetapi",
         "asalkan … pasti",
-        "kerana … maka",
         "bukan sahaja … malah"
       ],
       "optionsEn": [
+        "because … so",
         "even though … but",
         "as long as … then",
-        "because … so",
         "not only … but also"
       ]
     },
@@ -194,185 +194,185 @@
       "q": "哪一个句子没有错误？",
       "options": [
         "因为下大雨，所以比赛取消了。",
-        "因为下大雨，可是比赛取消了。",
         "只要下大雨，但是比赛取消了。",
+        "因为下大雨，可是比赛取消了。",
         "虽然下大雨，所以比赛取消了。"
       ],
       "marks": 1,
       "py": "nǎ yí gè jù zi méi yǒu cuò wù",
       "optionsPy": [
         "yīn wèi xià dà yǔ suǒ yǐ bǐ sài qǔ xiāo le",
-        "yīn wèi xià dà yǔ kě shì bǐ sài qǔ xiāo le",
         "zhǐ yào xià dà yǔ dàn shì bǐ sài qǔ xiāo le",
+        "yīn wèi xià dà yǔ kě shì bǐ sài qǔ xiāo le",
         "suī rán xià dà yǔ suǒ yǐ bǐ sài qǔ xiāo le"
       ],
       "ms": "Ayat manakah betul?",
       "en": "Which sentence is correct?",
       "optionsMs": [
         "Kerana hujan lebat, maka perlawanan dibatalkan.",
-        "Kerana hujan lebat, tetapi perlawanan dibatalkan.",
         "Asalkan hujan lebat, tetapi perlawanan dibatalkan.",
+        "Kerana hujan lebat, tetapi perlawanan dibatalkan.",
         "Walaupun hujan lebat, maka perlawanan dibatalkan."
       ],
       "optionsEn": [
         "Because it rained heavily, the match was cancelled.",
-        "Because it rained heavily, but the match was cancelled.",
         "As long as it rained heavily, but the match was cancelled.",
+        "Because it rained heavily, but the match was cancelled.",
         "Although it rained heavily, so the match was cancelled."
-      ]
-    },
-    {
-      "q": "“尽管特丽莎面对重重困难，可是她仍然坚持试验。”这句话告诉我们特丽莎怎样？",
-      "options": [
-        "不喜欢做试验",
-        "遇到困难就停止",
-        "觉得试验很容易",
-        "不怕困难，坚持到底"
-      ],
-      "marks": 1,
-      "py": "jǐn guǎn tè lì shā miàn duì chóng chóng kùn nan kě shì tā réng rán jiān chí shì yàn zhè jù huà gào su wǒ men tè lì shā zěn yàng",
-      "optionsPy": [
-        "bù xǐ huan zuò shì yàn",
-        "yù dào kùn nan jiù tíng zhǐ",
-        "jué de shì yàn hěn róng yì",
-        "bú pà kùn nan jiān chí dào dǐ"
-      ],
-      "ms": "Apakah yang ayat ini beritahu tentang Theresa?",
-      "en": "What does this sentence tell us about Theresa?",
-      "optionsMs": [
-        "tidak suka membuat ujian",
-        "berhenti apabila susah",
-        "rasa ujian itu mudah",
-        "tidak takut susah dan terus berusaha"
-      ],
-      "optionsEn": [
-        "She disliked experiments",
-        "She stopped when it got hard",
-        "She found the tests easy",
-        "She kept going despite difficulties"
-      ]
-    },
-    {
-      "q": "“只要我们善用智慧，就能为社会作出一些贡献。”句中“只要……就……”表示什么关系？",
-      "options": [
-        "条件",
-        "选择",
-        "并列",
-        "转折"
-      ],
-      "marks": 1,
-      "py": "zhǐ yào wǒ men shàn yòng zhì huì jiù néng wèi shè huì zuò chū yì xiē gòng xiàn jù zhōng zhǐ yào jiù biǎo shì shén me guān xì",
-      "optionsPy": [
-        "tiáo jiàn",
-        "xuǎn zé",
-        "bìng liè",
-        "zhuǎn zhé"
-      ],
-      "ms": "\"只要我们善用智慧，就能为社会作出一些贡献。\" Apakah hubungan yang ditunjukkan oleh \"只要……就……\"?",
-      "en": "'As long as we use our wisdom well, we can contribute to society.' What relationship does '只要……就……' show?",
-      "optionsMs": [
-        "Syarat",
-        "Pilihan",
-        "Setara",
-        "Pertentangan"
-      ],
-      "optionsEn": [
-        "Condition",
-        "Choice",
-        "Parallel",
-        "Contrast"
       ]
     },
     {
       "q": "“先按下开关，再设定地点。”这句话适合写在说明文的哪一部分？",
       "options": [
+        "结尾感想",
         "发明原因",
         "外形特征",
-        "结尾感想",
         "使用方法"
       ],
       "marks": 1,
       "py": "xiān àn xià kāi guān zài shè dìng dì diǎn zhè jù huà shì hé xiě zài shuō míng wén de nǎ yí bù fen",
       "optionsPy": [
+        "jié wěi gǎn xiǎng",
         "fā míng yuán yīn",
         "wài xíng tè zhēng",
-        "jié wěi gǎn xiǎng",
         "shǐ yòng fāng fǎ"
       ],
       "ms": "Ayat ini sesuai ditulis di bahagian mana dalam karangan penerangan?",
       "en": "Which part of an expository text does this sentence belong to?",
       "optionsMs": [
+        "perasaan di penutup",
         "sebab dicipta",
         "ciri luar",
-        "perasaan di penutup",
         "cara menggunakan"
       ],
       "optionsEn": [
+        "closing thoughts",
         "why it was invented",
         "appearance",
-        "closing thoughts",
         "how to use it"
+      ]
+    },
+    {
+      "q": "“尽管特丽莎面对重重困难，可是她仍然坚持试验。”这句话告诉我们特丽莎怎样？",
+      "options": [
+        "不怕困难，坚持到底",
+        "觉得试验很容易",
+        "遇到困难就停止",
+        "不喜欢做试验"
+      ],
+      "marks": 1,
+      "py": "jǐn guǎn tè lì shā miàn duì chóng chóng kùn nan kě shì tā réng rán jiān chí shì yàn zhè jù huà gào su wǒ men tè lì shā zěn yàng",
+      "optionsPy": [
+        "bú pà kùn nan jiān chí dào dǐ",
+        "jué de shì yàn hěn róng yì",
+        "yù dào kùn nan jiù tíng zhǐ",
+        "bù xǐ huan zuò shì yàn"
+      ],
+      "ms": "Apakah yang ayat ini beritahu tentang Theresa?",
+      "en": "What does this sentence tell us about Theresa?",
+      "optionsMs": [
+        "tidak takut susah dan terus berusaha",
+        "rasa ujian itu mudah",
+        "berhenti apabila susah",
+        "tidak suka membuat ujian"
+      ],
+      "optionsEn": [
+        "She kept going despite difficulties",
+        "She found the tests easy",
+        "She stopped when it got hard",
+        "She disliked experiments"
+      ]
+    },
+    {
+      "q": "“只要我们善用智慧，就能为社会作出一些贡献。”句中“只要……就……”表示什么关系？",
+      "options": [
+        "转折",
+        "并列",
+        "选择",
+        "条件"
+      ],
+      "marks": 1,
+      "py": "zhǐ yào wǒ men shàn yòng zhì huì jiù néng wèi shè huì zuò chū yì xiē gòng xiàn jù zhōng zhǐ yào jiù biǎo shì shén me guān xì",
+      "optionsPy": [
+        "zhuǎn zhé",
+        "bìng liè",
+        "xuǎn zé",
+        "tiáo jiàn"
+      ],
+      "ms": "\"只要我们善用智慧，就能为社会作出一些贡献。\" Apakah hubungan yang ditunjukkan oleh \"只要……就……\"?",
+      "en": "'As long as we use our wisdom well, we can contribute to society.' What relationship does '只要……就……' show?",
+      "optionsMs": [
+        "Pertentangan",
+        "Setara",
+        "Pilihan",
+        "Syarat"
+      ],
+      "optionsEn": [
+        "Contrast",
+        "Parallel",
+        "Choice",
+        "Condition"
       ]
     },
     {
       "q": "哪一句话也用了比喻？",
       "options": [
-        "我每天晚上看半小时书。",
         "这本书一共有二十五页。",
+        "图书馆里非常安静。",
         "知识像一把打开世界的钥匙。",
-        "图书馆里非常安静。"
+        "我每天晚上看半小时书。"
       ],
       "marks": 1,
       "py": "nǎ yí jù huà yě yòng le bǐ yù",
       "optionsPy": [
-        "wǒ měi tiān wǎn shàng kàn bàn xiǎo shí shū",
         "zhè běn shū yí gòng yǒu èr shí wǔ yè",
+        "tú shū guǎn lǐ fēi cháng ān jìng",
         "zhī shi xiàng yì bǎ dǎ kāi shì jiè de yào shi",
-        "tú shū guǎn lǐ fēi cháng ān jìng"
+        "wǒ měi tiān wǎn shàng kàn bàn xiǎo shí shū"
       ],
       "ms": "Ayat manakah juga menggunakan perumpamaan?",
       "en": "Which sentence also uses a simile?",
       "optionsMs": [
-        "Saya membaca setengah jam setiap malam.",
         "Buku ini ada dua puluh lima halaman.",
+        "Perpustakaan sangat sunyi.",
         "Ilmu umpama kunci yang membuka dunia.",
-        "Perpustakaan sangat sunyi."
+        "Saya membaca setengah jam setiap malam."
       ],
       "optionsEn": [
-        "I read for half an hour every night.",
         "This book has twenty-five pages.",
+        "The library is very quiet.",
         "Knowledge is like a key that opens the world.",
-        "The library is very quiet."
+        "I read for half an hour every night."
       ]
     },
     {
       "q": "“这本书的封面虽然看起来和一般的书没什么不同，却改变了6.63亿人的命运。”句中关联词表示什么关系？",
       "options": [
-        "条件",
-        "并列",
         "因果",
+        "并列",
+        "条件",
         "转折"
       ],
       "marks": 1,
       "py": "zhè běn shū de fēng miàn suī rán kàn qǐ lái hé yì bān de shū méi shén me bù tóng què gǎi biàn le yì rén de mìng yùn jù zhōng guān lián cí biǎo shì shén me guān xì",
       "optionsPy": [
-        "tiáo jiàn",
-        "bìng liè",
         "yīn guǒ",
+        "bìng liè",
+        "tiáo jiàn",
         "zhuǎn zhé"
       ],
       "ms": "\"这本书的封面虽然看起来和一般的书没什么不同，却改变了6.63亿人的命运。\" Kata hubung dalam ayat ini menunjukkan hubungan apa?",
       "en": "'Although this book's cover looks no different from ordinary books, it changed the fate of 663 million people.' What relationship do the conjunctions show?",
       "optionsMs": [
-        "Syarat",
-        "Setara",
         "Sebab dan akibat",
+        "Setara",
+        "Syarat",
         "Pertentangan"
       ],
       "optionsEn": [
-        "Condition",
-        "Parallel",
         "Cause and effect",
+        "Parallel",
+        "Condition",
         "Contrast"
       ]
     },
@@ -412,59 +412,59 @@
       "options": [
         "假装没看见就走开",
         "想出好办法改善问题",
-        "抱怨别人不爱护环境",
-        "等别人来解决问题"
+        "等别人来解决问题",
+        "抱怨别人不爱护环境"
       ],
       "marks": 1,
       "py": "xué xiào yǐn shuǐ jī páng cháng yǒu hěn duō fèi zhǐ bēi xué xí tè lì shā de jīng shén nǐ huì zěn me zuò",
       "optionsPy": [
         "jiǎ zhuāng méi kàn jiàn jiù zǒu kāi",
         "xiǎng chū hǎo bàn fǎ gǎi shàn wèn tí",
-        "bào yuàn bié rén bú ài hù huán jìng",
-        "děng bié rén lái jiě jué wèn tí"
+        "děng bié rén lái jiě jué wèn tí",
+        "bào yuàn bié rén bú ài hù huán jìng"
       ],
       "ms": "Selalu ada banyak cawan kertas terbuang di tepi mesin air minuman sekolah. Mencontohi semangat Theresa, apakah yang akan kamu lakukan?",
       "en": "There are often many used paper cups beside the school water dispenser. Following Theresa's spirit, what would you do?",
       "optionsMs": [
         "Berpura-pura tidak nampak dan pergi",
         "Mencari cara yang baik untuk mengatasi masalah",
-        "Merungut orang lain tidak menjaga alam",
-        "Menunggu orang lain menyelesaikannya"
+        "Menunggu orang lain menyelesaikannya",
+        "Merungut orang lain tidak menjaga alam"
       ],
       "optionsEn": [
         "Pretend not to see it and walk away",
         "Think of a good way to solve the problem",
-        "Complain that others don't care for the environment",
-        "Wait for others to solve it"
+        "Wait for others to solve it",
+        "Complain that others don't care for the environment"
       ]
     },
     {
       "q": "你想改良书包，让同学的背不会疼。哪个设计最合适？",
       "options": [
-        "画上更多漂亮的图案",
         "把书包的带子剪掉",
+        "画上更多漂亮的图案",
         "装上轮子，可以拉着走",
         "把书包做得更大更重"
       ],
       "marks": 1,
       "py": "nǐ xiǎng gǎi liáng shū bāo ràng tóng xué de bèi bú huì téng nǎ ge shè jì zuì hé shì",
       "optionsPy": [
-        "huà shàng gèng duō piào liang de tú àn",
         "bǎ shū bāo de dài zi jiǎn diào",
+        "huà shàng gèng duō piào liang de tú àn",
         "zhuāng shàng lún zi kě yǐ lā zhe zǒu",
         "bǎ shū bāo zuò de gèng dà gèng zhòng"
       ],
       "ms": "Kamu mahu menambah baik beg sekolah supaya belakang tidak sakit. Reka bentuk manakah paling sesuai?",
       "en": "You want to improve the school bag so backs don’t hurt. Which design is best?",
       "optionsMs": [
-        "lukis lebih banyak gambar cantik",
         "potong tali beg",
+        "lukis lebih banyak gambar cantik",
         "pasang roda supaya boleh ditarik",
         "buat beg lebih besar dan berat"
       ],
       "optionsEn": [
-        "draw more pretty pictures",
         "cut off the straps",
+        "draw more pretty pictures",
         "add wheels so it can be pulled",
         "make it bigger and heavier"
       ]

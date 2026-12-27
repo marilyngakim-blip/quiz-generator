@@ -8,9 +8,9 @@
       "q": "“辍学”的正确拼音是哪一个？",
       "options": [
         "cuò xué",
-        "chuō xué",
+        "zhuì xué",
         "chuò xué",
-        "zhuì xué"
+        "chuō xué"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -69,9 +69,9 @@
     {
       "q": "“繁琐”在马来文里是什么意思？",
       "options": [
-        "kayu api",
         "berhenti sekolah",
         "debu arang",
+        "kayu api",
         "rumit dan leceh"
       ],
       "marks": 1,
@@ -101,9 +101,9 @@
       "q": "“繁琐”的正确拼音是哪一个？",
       "options": [
         "fán suǒ",
+        "fán shuǒ",
         "fán suò",
-        "fàn suǒ",
-        "fán shuǒ"
+        "fàn suǒ"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -132,30 +132,30 @@
       "q": "在《薪火相传》中，“跟班”是什么意思？",
       "options": [
         "随同某一集体劳动或学习",
-        "在后面排队等候领东西",
         "跟着老师到班上去上课",
+        "在后面排队等候领东西",
         "负责管理一个班的学生"
       ],
       "marks": 1,
       "py": "zài xīn huǒ xiāng chuán zhōng gēn bān shì shén me yì si",
       "optionsPy": [
         "suí tóng mǒu yì jí tǐ láo dòng huò xué xí",
-        "zài hòu miàn pái duì děng hòu lǐng dōng xī",
         "gēn zhe lǎo shī dào bān shàng qù shàng kè",
+        "zài hòu miàn pái duì děng hòu lǐng dōng xī",
         "fù zé guǎn lǐ yí gè bān de xué shēng"
       ],
       "ms": "Dalam teks 《薪火相传》, apakah maksud 跟班?",
       "en": "In the text, what does 跟班 mean?",
       "optionsMs": [
         "Mengikut sesuatu kumpulan bekerja atau belajar",
-        "Beratur di belakang menunggu mengambil barang",
         "Mengikut guru masuk ke kelas",
+        "Beratur di belakang menunggu mengambil barang",
         "Bertanggungjawab mengurus murid sekelas"
       ],
       "optionsEn": [
         "To join a group in its work or study",
-        "Queuing at the back to collect things",
         "Following the teacher to class",
+        "Queuing at the back to collect things",
         "Being in charge of a class of pupils"
       ]
     },
@@ -191,135 +191,11 @@
       ]
     },
     {
-      "q": "“我见状想依样画葫芦，便试图把窑外的树桐扛进窑里。”“依样画葫芦”的意思是什么？",
-      "options": [
-        "在纸上画葫芦",
-        "模仿别人的做法",
-        "请别人来帮忙",
-        "自己想出新办法"
-      ],
-      "marks": 1,
-      "py": "wǒ jiàn zhuàng xiǎng yī yàng huà hú lú biàn shì tú bǎ yáo wài de shù tóng káng jìn yáo lǐ yī yàng huà hú lú de yì si shì shén me",
-      "optionsPy": [
-        "zài zhǐ shàng huà hú lú",
-        "mó fǎng bié rén de zuò fǎ",
-        "qǐng bié rén lái bāng máng",
-        "zì jǐ xiǎng chū xīn bàn fǎ"
-      ],
-      "ms": "Dalam ayat ini, apakah maksud 依样画葫芦?",
-      "en": "In this sentence, what does 依样画葫芦 mean?",
-      "optionsMs": [
-        "Melukis labu di atas kertas",
-        "Meniru cara orang lain",
-        "Meminta orang lain membantu",
-        "Mencipta cara baharu sendiri"
-      ],
-      "optionsEn": [
-        "To draw a gourd on paper",
-        "To copy what others do",
-        "To ask someone else for help",
-        "To think of a new method oneself"
-      ]
-    },
-    {
-      "q": "“再交由工人把袋子勒紧绑好”中，“勒”是什么意思？",
-      "options": [
-        "用两手举起重物",
-        "用肩膀承担物体",
-        "强逼别人做事",
-        "用绳套住拉紧"
-      ],
-      "marks": 1,
-      "py": "zài jiāo yóu gōng rén bǎ dài zi lēi jǐn bǎng hǎo zhōng lēi shì shén me yì si",
-      "optionsPy": [
-        "yòng liǎng shǒu jǔ qǐ zhòng wù",
-        "yòng jiān bǎng chéng dān wù tǐ",
-        "qiǎng bī bié rén zuò shì",
-        "yòng shéng tào zhù lā jǐn"
-      ],
-      "ms": "Dalam frasa 'pekerja 勒紧 dan mengikat beg', apakah maksud 勒?",
-      "en": "In 'the workers 勒紧 and tie the bags', what does 勒 mean?",
-      "optionsMs": [
-        "Mengangkat barang berat dengan dua tangan",
-        "Memikul barang di bahu",
-        "Memaksa orang lain",
-        "Menjerut dengan tali hingga ketat"
-      ],
-      "optionsEn": [
-        "To lift something heavy with both hands",
-        "To carry on the shoulder",
-        "To force someone",
-        "To tie tightly with a rope"
-      ]
-    },
-    {
-      "q": "爸爸和工人“三两下功夫”就把树桐拿起，“三两下功夫”是什么意思？",
-      "options": [
-        "花了很长时间",
-        "很快、很轻松地",
-        "用了三两个人",
-        "做了两三次"
-      ],
-      "marks": 1,
-      "py": "bà ba hé gōng rén sān liǎng xià gōng fū jiù bǎ shù tóng ná qǐ sān liǎng xià gōng fū shì shén me yì si",
-      "optionsPy": [
-        "huā le hěn cháng shí jiān",
-        "hěn kuài hěn qīng sōng de",
-        "yòng le sān liǎng gè rén",
-        "zuò le liǎng sān cì"
-      ],
-      "ms": "Ayah dan pekerja mengangkat kayu dengan 三两下功夫. Apakah maksudnya?",
-      "en": "Father and the workers lifted the logs with 三两下功夫. What does it mean?",
-      "optionsMs": [
-        "Mengambil masa yang lama",
-        "Dengan cepat dan mudah",
-        "Menggunakan dua tiga orang",
-        "Melakukan dua tiga kali"
-      ],
-      "optionsEn": [
-        "Taking a long time",
-        "Quickly and easily",
-        "Using two or three people",
-        "Doing it two or three times"
-      ]
-    },
-    {
-      "q": "“即使面对亲戚的冷嘲热讽，他仍坚守对事业的执着”中“冷嘲热讽”的意思是什么？",
-      "options": [
-        "尖刻的讥笑和讽刺",
-        "冷淡的问候和关心",
-        "严厉的批评和惩罚",
-        "热情的鼓励和称赞"
-      ],
-      "marks": 1,
-      "py": "jí shǐ miàn duì qīn qī de lěng cháo rè fěng tā réng jiān shǒu duì shì yè de zhí zhuó zhōng lěng cháo rè fěng de yì si shì shén me",
-      "optionsPy": [
-        "jiān kè de jī xiào hé fěng cì",
-        "lěng dàn de wèn hòu hé guān xīn",
-        "yán lì de pī píng hé chéng fá",
-        "rè qíng de gǔ lì hé chēng zàn"
-      ],
-      "ms": "Dalam ayat ini, apakah maksud 冷嘲热讽?",
-      "en": "In this sentence, what does 冷嘲热讽 mean?",
-      "optionsMs": [
-        "Ejekan dan sindiran yang tajam",
-        "Sapaan dan ambil berat yang dingin",
-        "Kritikan dan hukuman yang keras",
-        "Galakan dan pujian yang mesra"
-      ],
-      "optionsEn": [
-        "Sharp mockery and sarcasm",
-        "Cold greetings and concern",
-        "Harsh criticism and punishment",
-        "Warm encouragement and praise"
-      ]
-    },
-    {
       "q": "“看守”的“看”应该读作什么？",
       "options": [
-        "kàn",
         "gān",
         "kān",
+        "kàn",
         "kǎn"
       ],
       "marks": 1,
@@ -348,10 +224,10 @@
     {
       "q": "“扛锄头”的“扛”应该读作什么？",
       "options": [
-        "kàng",
-        "káng",
+        "gāng",
         "gōng",
-        "gāng"
+        "kàng",
+        "káng"
       ],
       "marks": 1,
       "py": "？ chú tou de ？ yīng gāi dú zuò shén me",
@@ -377,95 +253,219 @@
       ]
     },
     {
+      "q": "“再交由工人把袋子勒紧绑好”中，“勒”是什么意思？",
+      "options": [
+        "用两手举起重物",
+        "用绳套住拉紧",
+        "强逼别人做事",
+        "用肩膀承担物体"
+      ],
+      "marks": 1,
+      "py": "zài jiāo yóu gōng rén bǎ dài zi lēi jǐn bǎng hǎo zhōng lēi shì shén me yì si",
+      "optionsPy": [
+        "yòng liǎng shǒu jǔ qǐ zhòng wù",
+        "yòng shéng tào zhù lā jǐn",
+        "qiǎng bī bié rén zuò shì",
+        "yòng jiān bǎng chéng dān wù tǐ"
+      ],
+      "ms": "Dalam frasa 'pekerja 勒紧 dan mengikat beg', apakah maksud 勒?",
+      "en": "In 'the workers 勒紧 and tie the bags', what does 勒 mean?",
+      "optionsMs": [
+        "Mengangkat barang berat dengan dua tangan",
+        "Menjerut dengan tali hingga ketat",
+        "Memaksa orang lain",
+        "Memikul barang di bahu"
+      ],
+      "optionsEn": [
+        "To lift something heavy with both hands",
+        "To tie tightly with a rope",
+        "To force someone",
+        "To carry on the shoulder"
+      ]
+    },
+    {
+      "q": "爸爸和工人“三两下功夫”就把树桐拿起，“三两下功夫”是什么意思？",
+      "options": [
+        "很快、很轻松地",
+        "做了两三次",
+        "花了很长时间",
+        "用了三两个人"
+      ],
+      "marks": 1,
+      "py": "bà ba hé gōng rén sān liǎng xià gōng fū jiù bǎ shù tóng ná qǐ sān liǎng xià gōng fū shì shén me yì si",
+      "optionsPy": [
+        "hěn kuài hěn qīng sōng de",
+        "zuò le liǎng sān cì",
+        "huā le hěn cháng shí jiān",
+        "yòng le sān liǎng gè rén"
+      ],
+      "ms": "Ayah dan pekerja mengangkat kayu dengan 三两下功夫. Apakah maksudnya?",
+      "en": "Father and the workers lifted the logs with 三两下功夫. What does it mean?",
+      "optionsMs": [
+        "Dengan cepat dan mudah",
+        "Melakukan dua tiga kali",
+        "Mengambil masa yang lama",
+        "Menggunakan dua tiga orang"
+      ],
+      "optionsEn": [
+        "Quickly and easily",
+        "Doing it two or three times",
+        "Taking a long time",
+        "Using two or three people"
+      ]
+    },
+    {
       "q": "“不仅须把沉甸甸的树桐搬进搬出……还得经得住熬夜看顾窑火”中的关联词是哪一组？",
       "options": [
-        "尽管……仍",
-        "不仅……还",
+        "不但……也",
         "因为……所以",
-        "不但……也"
+        "不仅……还",
+        "尽管……仍"
       ],
       "marks": 1,
       "py": "bù jǐn xū bǎ chén diàn diàn de shù tóng bān jìn bān chū hái děi jīng de zhù áo yè kàn gù yáo huǒ zhōng de guān lián cí shì nǎ yì zǔ",
       "optionsPy": [
-        "jǐn guǎn réng",
-        "bù jǐn hái",
+        "bú dàn yě",
         "yīn wèi suǒ yǐ",
-        "bú dàn yě"
+        "bù jǐn hái",
+        "jǐn guǎn réng"
       ],
       "ms": "Ayat ini menggunakan kata hubung berpasangan yang manakah?",
       "en": "Which pair of conjunctions is used in this sentence?",
       "optionsMs": [
-        "尽管……仍 (walaupun… tetap)",
-        "不仅……还 (bukan sahaja… malah)",
+        "不但……也 (bukan sahaja… juga)",
         "因为……所以 (kerana… maka)",
-        "不但……也 (bukan sahaja… juga)"
+        "不仅……还 (bukan sahaja… malah)",
+        "尽管……仍 (walaupun… tetap)"
       ],
       "optionsEn": [
-        "尽管……仍 (although… still)",
-        "不仅……还 (not only… but also)",
+        "不但……也 (not only… also)",
         "因为……所以 (because… so)",
-        "不但……也 (not only… also)"
+        "不仅……还 (not only… but also)",
+        "尽管……仍 (although… still)"
       ]
     },
     {
       "q": "“繁琐”的反义词是什么？",
       "options": [
-        "困难",
-        "漂亮",
         "明亮",
-        "简单"
+        "简单",
+        "困难",
+        "漂亮"
       ],
       "marks": 1,
       "py": "fán suǒ de fǎn yì cí shì shén me",
       "optionsPy": [
-        "kùn nan",
-        "piào liang",
         "míng liàng",
-        "jiǎn dān"
+        "jiǎn dān",
+        "kùn nan",
+        "piào liang"
       ],
       "ms": "Apakah lawan kata bagi “繁琐”?",
       "en": "What is the opposite of “繁琐”?",
       "optionsMs": [
-        "susah",
-        "cantik",
         "terang",
-        "mudah"
+        "mudah",
+        "susah",
+        "cantik"
       ],
       "optionsEn": [
-        "difficult",
-        "pretty",
         "bright",
-        "simple"
+        "simple",
+        "difficult",
+        "pretty"
+      ]
+    },
+    {
+      "q": "“我见状想依样画葫芦，便试图把窑外的树桐扛进窑里。”“依样画葫芦”的意思是什么？",
+      "options": [
+        "在纸上画葫芦",
+        "模仿别人的做法",
+        "自己想出新办法",
+        "请别人来帮忙"
+      ],
+      "marks": 1,
+      "py": "wǒ jiàn zhuàng xiǎng yī yàng huà hú lú biàn shì tú bǎ yáo wài de shù tóng káng jìn yáo lǐ yī yàng huà hú lú de yì si shì shén me",
+      "optionsPy": [
+        "zài zhǐ shàng huà hú lú",
+        "mó fǎng bié rén de zuò fǎ",
+        "zì jǐ xiǎng chū xīn bàn fǎ",
+        "qǐng bié rén lái bāng máng"
+      ],
+      "ms": "Dalam ayat ini, apakah maksud 依样画葫芦?",
+      "en": "In this sentence, what does 依样画葫芦 mean?",
+      "optionsMs": [
+        "Melukis labu di atas kertas",
+        "Meniru cara orang lain",
+        "Mencipta cara baharu sendiri",
+        "Meminta orang lain membantu"
+      ],
+      "optionsEn": [
+        "To draw a gourd on paper",
+        "To copy what others do",
+        "To think of a new method oneself",
+        "To ask someone else for help"
+      ]
+    },
+    {
+      "q": "“即使面对亲戚的冷嘲热讽，他仍坚守对事业的执着”中“冷嘲热讽”的意思是什么？",
+      "options": [
+        "热情的鼓励和称赞",
+        "严厉的批评和惩罚",
+        "冷淡的问候和关心",
+        "尖刻的讥笑和讽刺"
+      ],
+      "marks": 1,
+      "py": "jí shǐ miàn duì qīn qī de lěng cháo rè fěng tā réng jiān shǒu duì shì yè de zhí zhuó zhōng lěng cháo rè fěng de yì si shì shén me",
+      "optionsPy": [
+        "rè qíng de gǔ lì hé chēng zàn",
+        "yán lì de pī píng hé chéng fá",
+        "lěng dàn de wèn hòu hé guān xīn",
+        "jiān kè de jī xiào hé fěng cì"
+      ],
+      "ms": "Dalam ayat ini, apakah maksud 冷嘲热讽?",
+      "en": "In this sentence, what does 冷嘲热讽 mean?",
+      "optionsMs": [
+        "Galakan dan pujian yang mesra",
+        "Kritikan dan hukuman yang keras",
+        "Sapaan dan ambil berat yang dingin",
+        "Ejekan dan sindiran yang tajam"
+      ],
+      "optionsEn": [
+        "Warm encouragement and praise",
+        "Harsh criticism and punishment",
+        "Cold greetings and concern",
+        "Sharp mockery and sarcasm"
       ]
     },
     {
       "q": "“他以为没人看见，殊不知闭路电视拍下了一切。”这句话说明什么？",
       "options": [
-        "他是修理电视的人",
-        "他早就知道有闭路电视",
         "他把闭路电视弄坏了",
+        "他早就知道有闭路电视",
+        "他是修理电视的人",
         "他不知道自己被拍下来了"
       ],
       "marks": 1,
       "py": "tā yǐ wéi méi rén kàn jiàn shū bù zhī bì lù diàn shì pāi xià le yí qiè zhè jù huà shuō míng shén me",
       "optionsPy": [
-        "tā shì xiū lǐ diàn shì de rén",
-        "tā zǎo jiù zhī dào yǒu bì lù diàn shì",
         "tā bǎ bì lù diàn shì nòng huài le",
+        "tā zǎo jiù zhī dào yǒu bì lù diàn shì",
+        "tā shì xiū lǐ diàn shì de rén",
         "tā bù zhī dào zì jǐ bèi pāi xià lái le"
       ],
       "ms": "“Dia sangka tiada orang nampak, 殊不知 CCTV merakam semuanya.” Apakah maksudnya?",
       "en": "“He thought no one saw, 殊不知 the CCTV recorded it all.” What does it tell us?",
       "optionsMs": [
-        "dia tukang baiki televisyen",
-        "dia sudah lama tahu ada CCTV",
         "dia merosakkan CCTV",
+        "dia sudah lama tahu ada CCTV",
+        "dia tukang baiki televisyen",
         "dia tidak tahu dirinya dirakam"
       ],
       "optionsEn": [
-        "He repairs televisions",
-        "He knew about the CCTV all along",
         "He broke the CCTV",
+        "He knew about the CCTV all along",
+        "He repairs televisions",
         "He didn’t know he was filmed"
       ]
     }

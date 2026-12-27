@@ -7,92 +7,92 @@
     {
       "q": "妈妈说，灰尘里的每立方米能承载多少个细菌？",
       "options": [
-        "一万个",
         "一百个",
+        "一千个",
         "十万个",
-        "一千个"
+        "一万个"
       ],
       "marks": 1,
       "py": "mā ma shuō huī chén lǐ de měi lì fāng mǐ néng chéng zài duō shǎo gè xì jūn",
       "optionsPy": [
-        "yī wàn gè",
         "yì bǎi gè",
+        "yī qiān gè",
         "shí wàn gè",
-        "yī qiān gè"
+        "yī wàn gè"
       ],
       "ms": "Menurut ibu, setiap meter padu habuk boleh membawa berapa banyak bakteria?",
       "en": "According to Mother, how many bacteria can each cubic metre of dust carry?",
       "optionsMs": [
-        "Sepuluh ribu",
         "Seratus",
+        "Seribu",
         "Seratus ribu",
-        "Seribu"
+        "Sepuluh ribu"
       ],
       "optionsEn": [
-        "Ten thousand",
         "A hundred",
+        "A thousand",
         "A hundred thousand",
-        "A thousand"
+        "Ten thousand"
       ]
     },
     {
       "q": "《细菌也搬家》中的“我”叫什么名字？",
       "options": [
         "小蒲",
-        "小甲",
         "小乙",
-        "小英"
+        "小英",
+        "小甲"
       ],
       "marks": 1,
       "py": "xì jūn yě bān jiā zhōng de wǒ jiào shén me míng zì",
       "optionsPy": [
         "xiǎo pú",
-        "xiǎo jiǎ",
         "xiǎo yǐ",
-        "xiǎo yīng"
+        "xiǎo yīng",
+        "xiǎo jiǎ"
       ],
       "ms": "Siapakah nama \"aku\" dalam \"细菌也搬家\"?",
       "en": "What is the name of \"I\" in \"Bacteria Move House Too\"?",
       "optionsMs": [
         "Xiao Pu",
-        "Xiao Jia",
         "Xiao Yi",
-        "Xiao Ying"
+        "Xiao Ying",
+        "Xiao Jia"
       ],
       "optionsEn": [
         "Xiao Pu",
-        "Xiao Jia",
         "Xiao Yi",
-        "Xiao Ying"
+        "Xiao Ying",
+        "Xiao Jia"
       ]
     },
     {
       "q": "在《细菌也搬家》中，人类透过什么找到了细菌？",
       "options": [
-        "放大镜",
         "望远镜",
+        "放大镜",
         "照相机",
         "显微镜"
       ],
       "marks": 1,
       "py": "zài xì jūn yě bān jiā zhōng rén lèi tòu guò shén me zhǎo dào le xì jūn",
       "optionsPy": [
-        "fàng dà jìng",
         "wàng yuǎn jìng",
+        "fàng dà jìng",
         "zhào xiàng jī",
         "xiǎn wēi jìng"
       ],
       "ms": "Dalam \"细菌也搬家\", manusia menemui bakteria melalui apa?",
       "en": "In \"Bacteria Move House Too\", what did humans use to find the bacteria?",
       "optionsMs": [
-        "Kanta pembesar",
         "Teleskop",
+        "Kanta pembesar",
         "Kamera",
         "Mikroskop"
       ],
       "optionsEn": [
-        "A magnifying glass",
         "A telescope",
+        "A magnifying glass",
         "A camera",
         "A microscope"
       ]
@@ -100,61 +100,61 @@
     {
       "q": "在《细菌也搬家》中，人类打算用什么来消灭细菌的村子？",
       "options": [
-        "大火",
+        "杀虫剂",
         "消毒剂",
         "洗洁精",
-        "杀虫剂"
+        "大火"
       ],
       "marks": 1,
       "py": "zài xì jūn yě bān jiā zhōng rén lèi dǎ suàn yòng shén me lái xiāo miè xì jūn de cūn zi",
       "optionsPy": [
-        "dà huǒ",
+        "shā chóng jì",
         "xiāo dú jì",
         "xǐ jié jīng",
-        "shā chóng jì"
+        "dà huǒ"
       ],
       "ms": "Dalam \"细菌也搬家\", manusia bercadang menggunakan apa untuk memusnahkan kampung bakteria?",
       "en": "In \"Bacteria Move House Too\", what were humans planning to use to wipe out the bacteria's village?",
       "optionsMs": [
-        "Api besar",
+        "Racun serangga",
         "Bahan pembasmi kuman",
         "Sabun pencuci pinggan",
-        "Racun serangga"
+        "Api besar"
       ],
       "optionsEn": [
-        "A big fire",
+        "Insecticide",
         "Disinfectant",
         "Dishwashing liquid",
-        "Insecticide"
+        "A big fire"
       ]
     },
     {
       "q": "智者说，再过几天人类就会来消灭它们的村子？",
       "options": [
-        "一天",
         "三十天",
+        "一天",
         "三天",
         "七天"
       ],
       "marks": 1,
       "py": "zhì zhě shuō zài guò jǐ tiān rén lèi jiù huì lái xiāo miè tā men de cūn zi",
       "optionsPy": [
-        "yì tiān",
         "sān shí tiān",
+        "yì tiān",
         "sān tiān",
         "qī tiān"
       ],
       "ms": "Menurut si bijak, berapa hari lagi manusia akan memusnahkan kampung mereka?",
       "en": "In how many days would humans come to destroy their village?",
       "optionsMs": [
-        "satu hari",
         "tiga puluh hari",
+        "satu hari",
         "tiga hari",
         "tujuh hari"
       ],
       "optionsEn": [
-        "one day",
         "thirty days",
+        "one day",
         "three days",
         "seven days"
       ]
@@ -194,123 +194,123 @@
       "q": "细菌们坐在灰尘上，飞了多久才着陆？",
       "options": [
         "十几个小时",
+        "三个月",
         "一整年",
-        "几分钟",
-        "三个月"
+        "几分钟"
       ],
       "marks": 1,
       "py": "xì jūn men zuò zài huī chén shàng fēi le duō jiǔ cái zhuó lù",
       "optionsPy": [
         "shí jǐ gè xiǎo shí",
+        "sān gè yuè",
         "yì zhěng nián",
-        "jǐ fēn zhōng",
-        "sān gè yuè"
+        "jǐ fēn zhōng"
       ],
       "ms": "Berapa lama mereka terbang di atas debu sebelum mendarat?",
       "en": "How long did they fly on the dust before landing?",
       "optionsMs": [
         "belasan jam",
+        "tiga bulan",
         "setahun penuh",
-        "beberapa minit",
-        "tiga bulan"
+        "beberapa minit"
       ],
       "optionsEn": [
         "over ten hours",
+        "three months",
         "a whole year",
-        "a few minutes",
-        "three months"
+        "a few minutes"
       ]
     },
     {
       "q": "在《细菌也搬家》中，小蒲是哪一个细菌族群的一分子？",
       "options": [
-        "丙",
+        "丁",
         "甲",
-        "乙",
-        "丁"
+        "丙",
+        "乙"
       ],
       "marks": 1,
       "py": "zài xì jūn yě bān jiā zhōng xiǎo pú shì nǎ yí gè xì jūn zú qún de yí fèn zǐ",
       "optionsPy": [
-        "bǐng",
+        "dīng",
         "jiǎ",
-        "yǐ",
-        "dīng"
+        "bǐng",
+        "yǐ"
       ],
       "ms": "Dalam \"细菌也搬家\", Xiao Pu ialah ahli kumpulan bakteria yang mana?",
       "en": "In \"Bacteria Move House Too\", which bacteria group does Xiao Pu belong to?",
       "optionsMs": [
-        "Kumpulan \"Bing\" (丙)",
+        "Kumpulan \"Ding\" (丁)",
         "Kumpulan \"Jia\" (甲)",
-        "Kumpulan \"Yi\" (乙)",
-        "Kumpulan \"Ding\" (丁)"
+        "Kumpulan \"Bing\" (丙)",
+        "Kumpulan \"Yi\" (乙)"
       ],
       "optionsEn": [
-        "Group \"Bing\" (丙)",
+        "Group \"Ding\" (丁)",
         "Group \"Jia\" (甲)",
-        "Group \"Yi\" (乙)",
-        "Group \"Ding\" (丁)"
+        "Group \"Bing\" (丙)",
+        "Group \"Yi\" (乙)"
       ]
     },
     {
       "q": "在《细菌也搬家》中，细菌族群“乙”的村子建在哪里？",
       "options": [
         "树木上",
-        "灰尘里",
         "砖屋里",
-        "湖水里"
+        "湖水里",
+        "灰尘里"
       ],
       "marks": 1,
       "py": "zài xì jūn yě bān jiā zhōng xì jūn zú qún yǐ de cūn zi jiàn zài nǎ lǐ",
       "optionsPy": [
         "shù mù shàng",
-        "huī chén lǐ",
         "zhuān wū lǐ",
-        "hú shuǐ lǐ"
+        "hú shuǐ lǐ",
+        "huī chén lǐ"
       ],
       "ms": "Dalam \"细菌也搬家\", di manakah kampung kumpulan bakteria \"乙\" dibina?",
       "en": "In \"Bacteria Move House Too\", where was the village of bacteria group \"Yi\" built?",
       "optionsMs": [
         "Di atas pokok",
-        "Di dalam habuk",
         "Di dalam rumah batu",
-        "Di dalam air tasik"
+        "Di dalam air tasik",
+        "Di dalam habuk"
       ],
       "optionsEn": [
         "On trees",
-        "Inside dust",
         "Inside brick houses",
-        "In lake water"
+        "In lake water",
+        "Inside dust"
       ]
     },
     {
       "q": "灰尘为什么能带着细菌到各地去？",
       "options": [
         "它有一对大翅膀",
-        "它跑得比汽车快",
         "它认识每一条路",
+        "它跑得比汽车快",
         "它很轻，能随风飘"
       ],
       "marks": 1,
       "py": "huī chén wèi shén me néng dài zhe xì jūn dào gè dì qù",
       "optionsPy": [
         "tā yǒu yí duì dà chì bǎng",
-        "tā pǎo de bǐ qì chē kuài",
         "tā rèn shí měi yì tiáo lù",
+        "tā pǎo de bǐ qì chē kuài",
         "tā hěn qīng néng suí fēng piāo"
       ],
       "ms": "Mengapakah debu dapat membawa bakteria ke merata tempat?",
       "en": "Why can dust carry bacteria everywhere?",
       "optionsMs": [
         "ia ada sepasang sayap besar",
-        "ia lebih laju daripada kereta",
         "ia kenal semua jalan",
+        "ia lebih laju daripada kereta",
         "ia ringan dan ditiup angin"
       ],
       "optionsEn": [
         "It has big wings",
-        "It is faster than a car",
         "It knows every road",
+        "It is faster than a car",
         "It is light and drifts with the wind"
       ]
     },
@@ -319,90 +319,90 @@
       "options": [
         "兴奋又期待搬家",
         "担心又不想搬家",
-        "生气又讨厌妈妈",
-        "得意又看不起人"
+        "得意又看不起人",
+        "生气又讨厌妈妈"
       ],
       "marks": 1,
       "py": "mèi mei sā jiāo shuō mā ma wǒ men bù bān hǎo ma zhè biǎo xiàn le mèi mei zěn yàng de xīn qíng",
       "optionsPy": [
         "xīng fèn yòu qī dài bān jiā",
         "dān xīn yòu bù xiǎng bān jiā",
-        "shēng qì yòu tǎo yàn mā ma",
-        "dé yì yòu kàn bu qǐ rén"
+        "dé yì yòu kàn bu qǐ rén",
+        "shēng qì yòu tǎo yàn mā ma"
       ],
       "ms": "Adik merengek: \"Ibu — kita tak payah pindah, boleh?\" Ini menunjukkan perasaan adik yang bagaimana?",
       "en": "The little sister whined: \"Mum — let's not move, OK?\" What feeling does this show?",
       "optionsMs": [
         "Teruja dan menanti-nanti untuk berpindah",
         "Risau dan tidak mahu berpindah",
-        "Marah dan benci ibu",
-        "Bangga dan memandang rendah orang"
+        "Bangga dan memandang rendah orang",
+        "Marah dan benci ibu"
       ],
       "optionsEn": [
         "Excited and looking forward to moving",
         "Worried and not wanting to move",
-        "Angry and hating Mother",
-        "Proud and looking down on others"
+        "Proud and looking down on others",
+        "Angry and hating Mother"
       ]
     },
     {
       "q": "飞行途中，细菌们靠什么充饥？",
       "options": [
+        "妈妈做的饼干",
         "路上摘的水果",
-        "小鸟送的种子",
         "灰尘里的矿物",
-        "妈妈做的饼干"
+        "小鸟送的种子"
       ],
       "marks": 1,
       "py": "fēi xíng tú zhōng xì jūn men kào shén me chōng jī",
       "optionsPy": [
+        "mā ma zuò de bǐng gān",
         "lù shàng zhāi de shuǐ guǒ",
-        "xiǎo niǎo sòng de zhǒng zi",
         "huī chén lǐ de kuàng wù",
-        "mā ma zuò de bǐng gān"
+        "xiǎo niǎo sòng de zhǒng zi"
       ],
       "ms": "Apakah yang dimakan oleh bakteria semasa penerbangan?",
       "en": "What did the bacteria live on during the flight?",
       "optionsMs": [
+        "biskut buatan ibu",
         "buah yang dipetik",
-        "biji benih daripada burung",
         "mineral dalam debu",
-        "biskut buatan ibu"
+        "biji benih daripada burung"
       ],
       "optionsEn": [
+        "Mum’s biscuits",
         "fruit picked on the way",
-        "seeds from birds",
         "minerals in the dust",
-        "Mum’s biscuits"
+        "seeds from birds"
       ]
     },
     {
       "q": "小华转学后，很快和新同学成为朋友，还互相学习。这和课文中哪一部分最相似？",
       "options": [
-        "细菌躲避人类的消毒剂",
         "妹妹撒娇央求不要搬家",
+        "细菌躲避人类的消毒剂",
         "甲乙细菌互学并结下友谊",
         "探险团队发现了灰尘"
       ],
       "marks": 1,
       "py": "xiǎo huá zhuǎn xué hòu hěn kuài hé xīn tóng xué chéng wéi péng yǒu hái hù xiāng xué xí zhè hé kè wén zhōng nǎ yí bù fèn zuì xiāng sì",
       "optionsPy": [
-        "xì jūn duǒ bì rén lèi de xiāo dú jì",
         "mèi mei sā jiāo yāng qiú bú yào bān jiā",
+        "xì jūn duǒ bì rén lèi de xiāo dú jì",
         "jiǎ yǐ xì jūn hù xué bìng jié xià yǒu yì",
         "tàn xiǎn tuán duì fā xiàn le huī chén"
       ],
       "ms": "Selepas bertukar sekolah, Hua cepat berkawan dengan rakan baharu dan mereka saling belajar. Bahagian teks yang manakah paling serupa dengan situasi ini?",
       "en": "After changing schools, Xiao Hua quickly made friends with new classmates and they learned from each other. Which part of the text is most similar?",
       "optionsMs": [
-        "Bakteria mengelak pembasmi kuman manusia",
         "Adik merengek merayu supaya tidak berpindah",
+        "Bakteria mengelak pembasmi kuman manusia",
         "Bakteria 甲 dan 乙 saling belajar dan menjalin persahabatan",
         "Pasukan peneroka menemui habuk"
       ],
       "optionsEn": [
-        "The bacteria escape human disinfectant",
         "The little sister begs not to move",
+        "The bacteria escape human disinfectant",
         "Bacteria Jia and Yi learned from each other and became friends",
         "The exploration team discovers dust"
       ]
@@ -442,30 +442,30 @@
       "q": "《细菌也搬家》主要讲述了什么？",
       "options": [
         "人类如何发明消毒剂消灭细菌",
-        "蒲公英怎样随风飞到各地",
         "细菌族群互相打仗争夺村子",
+        "蒲公英怎样随风飞到各地",
         "细菌为逃避消毒剂乘灰尘搬家"
       ],
       "marks": 1,
       "py": "xì jūn yě bān jiā zhǔ yào jiǎng shù le shén me",
       "optionsPy": [
         "rén lèi rú hé fā míng xiāo dú jì xiāo miè xì jūn",
-        "pú gōng yīng zěn yàng suí fēng fēi dào gè dì",
         "xì jūn zú qún hù xiāng dǎ zhàng zhēng duó cūn zi",
+        "pú gōng yīng zěn yàng suí fēng fēi dào gè dì",
         "xì jūn wèi táo bì xiāo dú jì chéng huī chén bān jiā"
       ],
       "ms": "Apakah isi utama \"细菌也搬家\"?",
       "en": "What is \"Bacteria Move House Too\" mainly about?",
       "optionsMs": [
         "Bagaimana manusia mencipta pembasmi kuman",
-        "Bagaimana dandelion terbang ke merata tempat",
         "Kumpulan bakteria berperang merebut kampung",
+        "Bagaimana dandelion terbang ke merata tempat",
         "Bakteria menumpang habuk untuk berpindah bagi mengelak pembasmi kuman"
       ],
       "optionsEn": [
         "How humans invented disinfectant to kill bacteria",
-        "How dandelions fly everywhere with the wind",
         "Bacteria groups fight over a village",
+        "How dandelions fly everywhere with the wind",
         "Bacteria ride on dust to move house and escape disinfectant"
       ]
     }

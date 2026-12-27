@@ -8,40 +8,40 @@
       "q": "“山外青山楼外楼”的下一句是什么？",
       "options": [
         "但悲不见九州同",
-        "暖风熏得游人醉",
+        "直把杭州作汴州",
         "西湖歌舞几时休？",
-        "直把杭州作汴州"
+        "暖风熏得游人醉"
       ],
       "marks": 1,
       "py": "shān wài qīng shān lóu wài lóu de xià yí jù shì shén me",
       "optionsPy": [
         "dàn bēi bú jiàn jiǔ zhōu tóng",
-        "nuǎn fēng xūn de yóu rén zuì",
+        "zhí bǎ háng zhōu zuò biàn zhōu",
         "xī hú gē wǔ jǐ shí xiū",
-        "zhí bǎ háng zhōu zuò biàn zhōu"
+        "nuǎn fēng xūn de yóu rén zuì"
       ],
       "ms": "Apakah baris selepas “山外青山楼外楼”?",
       "en": "Which line follows “山外青山楼外楼”?",
       "optionsMs": [
         "cuma sedih tidak melihat negara bersatu",
-        "angin hangat membuat pelancong mabuk leka",
+        "menganggap Hangzhou sebagai Bianzhou",
         "Bilakah nyanyian dan tarian di Tasik Barat berhenti?",
-        "menganggap Hangzhou sebagai Bianzhou"
+        "angin hangat membuat pelancong mabuk leka"
       ],
       "optionsEn": [
         "I only grieve not to see the nation united",
-        "the warm breeze leaves visitors drunk",
+        "taking Hangzhou for Bianzhou",
         "When will the songs and dances on West Lake end?",
-        "taking Hangzhou for Bianzhou"
+        "the warm breeze leaves visitors drunk"
       ]
     },
     {
       "q": "“民以食为天”在马来文里是什么意思？",
       "options": [
-        "membaca sangat pantas",
+        "mendengar dengan penuh hormat",
         "makanan ialah keperluan utama rakyat",
-        "tidak lalu makan",
-        "mendengar dengan penuh hormat"
+        "membaca sangat pantas",
+        "tidak lalu makan"
       ],
       "marks": 1,
       "py": "mín yǐ shí wéi tiān zài mǎ lái wén lǐ shì shén me yì si",
@@ -69,10 +69,10 @@
     {
       "q": "“暖风____得游人醉”，空格应该填哪个字？",
       "options": [
-        "勋",
+        "董",
         "熏",
-        "黑",
-        "董"
+        "勋",
+        "黑"
       ],
       "marks": 1,
       "py": "nuǎn fēng de yóu rén zuì kòng gé yīng gāi tián nǎ ge zì",
@@ -101,40 +101,40 @@
       "q": "在辩论会里，负责开篇立论的是哪一位辩手？",
       "options": [
         "一辩",
-        "三辩",
         "四辩",
-        "二辩"
+        "二辩",
+        "三辩"
       ],
       "marks": 1,
       "py": "zài biàn lùn huì lǐ fù zé kāi piān lì lùn de shì nǎ yí wèi biàn shǒu",
       "optionsPy": [
         "yí biàn",
-        "sān biàn",
         "sì biàn",
-        "èr biàn"
+        "èr biàn",
+        "sān biàn"
       ],
       "ms": "Dalam pertandingan bahas, siapakah yang membuka hujah?",
       "en": "In a debate, who opens the argument?",
       "optionsMs": [
         "pembahas pertama",
-        "pembahas ketiga",
         "pembahas keempat",
-        "pembahas kedua"
+        "pembahas kedua",
+        "pembahas ketiga"
       ],
       "optionsEn": [
         "the first speaker",
-        "the third speaker",
         "the fourth speaker",
-        "the second speaker"
+        "the second speaker",
+        "the third speaker"
       ]
     },
     {
       "q": "“懒惰虫”在马来文里是什么意思？",
       "options": [
         "tepat masa",
-        "sangat sopan",
+        "kelas dalam talian",
         "si pemalas",
-        "kelas dalam talian"
+        "sangat sopan"
       ],
       "marks": 1,
       "py": "lǎn duò chóng zài mǎ lái wén lǐ shì shén me yì si",
@@ -162,31 +162,31 @@
     {
       "q": "《题临安邸》的作者林升是哪个朝代的诗人？",
       "options": [
-        "唐朝",
-        "清朝",
         "明朝",
+        "清朝",
+        "唐朝",
         "宋朝"
       ],
       "marks": 1,
       "py": "tí lín ān dǐ de zuò zhě lín shēng shì nǎ ge cháo dài de shī rén",
       "optionsPy": [
-        "táng cháo",
-        "qīng cháo",
         "míng cháo",
+        "qīng cháo",
+        "táng cháo",
         "sòng cháo"
       ],
       "ms": "Lin Sheng, penulis 《题临安邸》, ialah penyair dinasti mana?",
       "en": "In which dynasty did Lin Sheng, who wrote 《题临安邸》, live?",
       "optionsMs": [
-        "Dinasti Tang",
-        "Dinasti Qing",
         "Dinasti Ming",
+        "Dinasti Qing",
+        "Dinasti Tang",
         "Dinasti Song"
       ],
       "optionsEn": [
-        "Tang dynasty",
-        "Qing dynasty",
         "Ming dynasty",
+        "Qing dynasty",
+        "Tang dynasty",
         "Song dynasty"
       ]
     },
@@ -194,8 +194,8 @@
       "q": "“直把杭州作____州”，空格应该填哪个字？",
       "options": [
         "广",
-        "扬",
         "苏",
+        "扬",
         "汴"
       ],
       "marks": 1,
@@ -226,123 +226,123 @@
       "options": [
         "杜甫",
         "林升",
-        "李白",
-        "王维"
+        "王维",
+        "李白"
       ],
       "marks": 1,
       "py": "gǔ shī tí lín ān dǐ de zuò zhě shì shuí",
       "optionsPy": [
         "dù fǔ",
         "lín shēng",
-        "lǐ bái",
-        "wáng wéi"
+        "wáng wéi",
+        "lǐ bái"
       ],
       "ms": "Siapakah penulis puisi klasik 《题临安邸》?",
       "en": "Who wrote the classical poem 'Written on a Wall in Lin'an'?",
       "optionsMs": [
         "Du Fu",
         "Lin Sheng",
-        "Li Bai",
-        "Wang Wei"
+        "Wang Wei",
+        "Li Bai"
       ],
       "optionsEn": [
         "Du Fu",
         "Lin Sheng",
-        "Li Bai",
-        "Wang Wei"
+        "Wang Wei",
+        "Li Bai"
       ]
     },
     {
       "q": "“西湖歌舞几时休”中的“几时休”是什么意思？",
       "options": [
         "什么时候停止",
-        "什么时候开始",
         "什么时候放假",
+        "什么时候开始",
         "什么时候睡觉"
       ],
       "marks": 1,
       "py": "xī hú gē wǔ jǐ shí xiū zhōng de jǐ shí xiū shì shén me yì si",
       "optionsPy": [
         "shén me shí hou tíng zhǐ",
-        "shén me shí hou kāi shǐ",
         "shén me shí hou fàng jià",
+        "shén me shí hou kāi shǐ",
         "shén me shí hou shuì jiào"
       ],
       "ms": "Apakah maksud “几时休” dalam “西湖歌舞几时休”?",
       "en": "What does “几时休” mean in “西湖歌舞几时休”?",
       "optionsMs": [
         "bilakah berhenti",
-        "bilakah bermula",
         "bilakah cuti",
+        "bilakah bermula",
         "bilakah tidur"
       ],
       "optionsEn": [
         "when will it stop",
-        "when will it start",
         "when is the holiday",
+        "when will it start",
         "when is bedtime"
       ]
     },
     {
       "q": "“直把杭州作汴州”是说那些人怎样？",
       "options": [
-        "找不到回家的路",
-        "想把杭州卖掉",
         "不认识杭州的字",
+        "想把杭州卖掉",
+        "找不到回家的路",
         "忘记了失去的旧都"
       ],
       "marks": 1,
       "py": "zhí bǎ háng zhōu zuò biàn zhōu shì shuō nà xiē rén zěn yàng",
       "optionsPy": [
-        "zhǎo bu dào huí jiā de lù",
-        "xiǎng bǎ háng zhōu mài diào",
         "bú rèn shí háng zhōu de zì",
+        "xiǎng bǎ háng zhōu mài diào",
+        "zhǎo bu dào huí jiā de lù",
         "wàng jì le shī qù de jiù dū"
       ],
       "ms": "“直把杭州作汴州” bermaksud orang-orang itu bagaimana?",
       "en": "What does “直把杭州作汴州” say about those people?",
       "optionsMs": [
-        "tidak jumpa jalan pulang",
-        "mahu menjual Hangzhou",
         "tidak kenal tulisan “Hangzhou”",
+        "mahu menjual Hangzhou",
+        "tidak jumpa jalan pulang",
         "melupakan ibu kota lama yang hilang"
       ],
       "optionsEn": [
-        "They couldn’t find the way home",
-        "They wanted to sell Hangzhou",
         "They couldn’t read “Hangzhou”",
+        "They wanted to sell Hangzhou",
+        "They couldn’t find the way home",
         "They forgot the old capital they had lost"
       ]
     },
     {
       "q": "写“网课的优点与缺点”时，结尾最好写什么？",
       "options": [
-        "弟弟吃了几碗饭",
+        "明天上课的时间",
         "自己的立场和原因",
-        "老师的电话号码",
-        "明天上课的时间"
+        "弟弟吃了几碗饭",
+        "老师的电话号码"
       ],
       "marks": 1,
       "py": "xiě wǎng kè de yōu diǎn yǔ quē diǎn shí jié wěi zuì hǎo xiě shén me",
       "optionsPy": [
-        "dì di chī le jǐ wǎn fàn",
+        "míng tiān shàng kè de shí jiān",
         "zì jǐ de lì chǎng hé yuán yīn",
-        "lǎo shī de diàn huà hào mǎ",
-        "míng tiān shàng kè de shí jiān"
+        "dì di chī le jǐ wǎn fàn",
+        "lǎo shī de diàn huà hào mǎ"
       ],
       "ms": "Semasa menulis “Kebaikan dan keburukan kelas dalam talian”, apakah yang baik ditulis di penutup?",
       "en": "What should the ending of “Pros and Cons of Online Classes” contain?",
       "optionsMs": [
-        "berapa mangkuk nasi adik makan",
+        "waktu kelas esok",
         "pendirian sendiri dan sebabnya",
-        "nombor telefon guru",
-        "waktu kelas esok"
+        "berapa mangkuk nasi adik makan",
+        "nombor telefon guru"
       ],
       "optionsEn": [
-        "how many bowls of rice my brother ate",
+        "tomorrow’s class time",
         "my own stand and the reason",
-        "the teacher’s phone number",
-        "tomorrow’s class time"
+        "how many bowls of rice my brother ate",
+        "the teacher’s phone number"
       ]
     },
     {
@@ -381,30 +381,30 @@
       "options": [
         "只顾玩乐的人",
         "保卫国家的士兵",
-        "在湖边洗衣的人",
-        "认真耕田的农人"
+        "认真耕田的农人",
+        "在湖边洗衣的人"
       ],
       "marks": 1,
       "py": "nuǎn fēng xūn de yóu rén zuì zhōng de yóu rén shì zhǐ nǎ xiē rén",
       "optionsPy": [
         "zhǐ gù wán lè de rén",
         "bǎo wèi guó jiā de shì bīng",
-        "zài hú biān xǐ yī de rén",
-        "rèn zhēn gēng tián de nóng rén"
+        "rèn zhēn gēng tián de nóng rén",
+        "zài hú biān xǐ yī de rén"
       ],
       "ms": "Siapakah “游人” dalam “暖风熏得游人醉”?",
       "en": "Who are the “游人” in “暖风熏得游人醉”?",
       "optionsMs": [
         "orang yang asyik berhibur",
         "askar yang menjaga negara",
-        "orang yang mencuci baju di tasik",
-        "petani yang rajin"
+        "petani yang rajin",
+        "orang yang mencuci baju di tasik"
       ],
       "optionsEn": [
         "people who care only for fun",
         "soldiers guarding the country",
-        "people washing clothes by the lake",
-        "farmers hard at work"
+        "farmers hard at work",
+        "people washing clothes by the lake"
       ]
     },
     {
@@ -441,31 +441,31 @@
     {
       "q": "辩论时，对方说“网课让学生更懒惰”。哪一句是有理的反驳？",
       "options": [
+        "我不喜欢你，所以你一定错。",
         "懒惰的人都长得很高。",
         "你们说得真难听，快点坐下。",
-        "我不喜欢你，所以你一定错。",
         "只要自律，在家也能认真学习。"
       ],
       "marks": 1,
       "py": "biàn lùn shí duì fāng shuō wǎng kè ràng xué sheng gèng lǎn duò nǎ yí jù shì yǒu lǐ de fǎn bó",
       "optionsPy": [
+        "wǒ bù xǐ huan nǐ suǒ yǐ nǐ yí dìng cuò",
         "lǎn duò de rén dōu zhǎng de hěn gāo",
         "nǐ men shuō de zhēn nán tīng kuài diǎn zuò xià",
-        "wǒ bù xǐ huan nǐ suǒ yǐ nǐ yí dìng cuò",
         "zhǐ yào zì lǜ zài jiā yě néng rèn zhēn xué xí"
       ],
       "ms": "Lawan berkata “kelas dalam talian membuat murid malas”. Manakah bantahan yang munasabah?",
       "en": "Your opponent says “online classes make pupils lazy.” Which reply is reasonable?",
       "optionsMs": [
+        "Saya tidak suka kamu, jadi kamu mesti salah.",
         "Orang malas semuanya tinggi.",
         "Kata-kata kamu buruk, cepat duduk.",
-        "Saya tidak suka kamu, jadi kamu mesti salah.",
         "Asalkan berdisiplin, kita boleh belajar dengan serius di rumah."
       ],
       "optionsEn": [
+        "I don’t like you, so you must be wrong.",
         "Lazy people are all tall.",
         "What you said sounds awful; sit down.",
-        "I don’t like you, so you must be wrong.",
         "With self-discipline we can study seriously at home too."
       ]
     }

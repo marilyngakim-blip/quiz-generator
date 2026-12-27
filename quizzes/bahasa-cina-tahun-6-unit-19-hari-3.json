@@ -69,70 +69,70 @@
     {
       "q": "“亲戚”的“戚”应该怎样读？",
       "options": [
-        "读第二声",
+        "读第三声",
         "读第四声",
         "读轻声",
-        "读第三声"
+        "读第二声"
       ],
       "marks": 1,
       "py": "qīn qi de qī yīng gāi zěn yàng dú",
       "optionsPy": [
-        "dú dì èr shēng",
+        "dú dì sān shēng",
         "dú dì sì shēng",
         "dú qīng shēng",
-        "dú dì sān shēng"
+        "dú dì èr shēng"
       ],
       "ms": "Bagaimanakah “戚” dibaca dalam “亲戚”?",
       "en": "How should “戚” be read in “亲戚”?",
       "optionsMs": [
-        "nada kedua",
+        "nada ketiga",
         "nada keempat",
         "nada ringan",
-        "nada ketiga"
+        "nada kedua"
       ],
       "optionsEn": [
-        "in the second tone",
+        "in the third tone",
         "in the fourth tone",
         "in the neutral tone",
-        "in the third tone"
+        "in the second tone"
       ]
     },
     {
       "q": "第十九课背诵的古诗《送元二使安西》是谁写的？",
       "options": [
-        "杜甫",
-        "王维",
         "孟浩然",
+        "王维",
+        "杜甫",
         "李白"
       ],
       "marks": 1,
       "py": "dì shí jiǔ kè bèi sòng de gǔ shī sòng yuán èr shǐ ān xī shì shuí xiě de",
       "optionsPy": [
-        "dù fǔ",
-        "wáng wéi",
         "mèng hào rán",
+        "wáng wéi",
+        "dù fǔ",
         "lǐ bái"
       ],
       "ms": "Siapakah penulis puisi klasik 送元二使安西 dalam unit 19?",
       "en": "Who wrote the classical poem 送元二使安西 in Unit 19?",
       "optionsMs": [
-        "Du Fu",
-        "Wang Wei",
         "Meng Haoran",
+        "Wang Wei",
+        "Du Fu",
         "Li Bai"
       ],
       "optionsEn": [
-        "Du Fu",
-        "Wang Wei",
         "Meng Haoran",
+        "Wang Wei",
+        "Du Fu",
         "Li Bai"
       ]
     },
     {
       "q": "“客舍青青____色新”，空格应该填哪个字？",
       "options": [
-        "桃",
         "梳",
+        "桃",
         "柳",
         "抑"
       ],
@@ -162,18 +162,18 @@
     {
       "q": "哪个词语的意思是“anak saudara lelaki”？",
       "options": [
-        "姓氏",
+        "叙旧",
         "外甥",
         "图腾",
-        "叙旧"
+        "姓氏"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
-        "xìng shì",
+        "xù jiù",
         "wài sheng",
         "tú téng",
-        "xù jiù"
+        "xìng shì"
       ],
       "ms": "Perkataan manakah bermaksud “anak saudara lelaki”?",
       "en": "Which word means “nephew (sister’s son)”?",
@@ -193,10 +193,10 @@
     {
       "q": "“西出阳关无____人”，空格应该填哪个字？",
       "options": [
-        "古",
         "顾",
+        "固",
         "故",
-        "固"
+        "古"
       ],
       "marks": 1,
       "py": "xī chū yáng guān wú rén kòng gé yīng gāi tián nǎ ge zì",
@@ -222,96 +222,96 @@
       ]
     },
     {
+      "q": "“渭城朝雨”中的“朝”是什么意思？",
+      "options": [
+        "向着",
+        "皇帝",
+        "朝代",
+        "早晨"
+      ],
+      "marks": 1,
+      "py": "wèi chéng cháo yǔ zhōng de cháo shì shén me yì si",
+      "optionsPy": [
+        "xiàng zhe",
+        "huáng dì",
+        "cháo dài",
+        "zǎo chén"
+      ],
+      "ms": "Apakah maksud “朝” dalam “渭城朝[zhāo]雨”?",
+      "en": "What does “朝” mean in “渭城朝雨”?",
+      "optionsMs": [
+        "menghala ke",
+        "maharaja",
+        "dinasti",
+        "pagi"
+      ],
+      "optionsEn": [
+        "towards",
+        "emperor",
+        "dynasty",
+        "morning"
+      ]
+    },
+    {
       "q": "“小明气喘吁吁地说：‘我……我……迟到了。’”句中的省略号表示什么？",
       "options": [
-        "声音越来越大",
         "列举没有写完",
         "引用别人的话",
+        "声音越来越大",
         "说话断断续续"
       ],
       "marks": 1,
       "py": "xiǎo míng qì chuǎn xū xū de shuō wǒ wǒ chí dào le jù zhōng de shěng lüè hào biǎo shì shén me",
       "optionsPy": [
-        "shēng yīn yuè lái yuè dà",
         "liè jǔ méi yǒu xiě wán",
         "yǐn yòng bié rén de huà",
+        "shēng yīn yuè lái yuè dà",
         "shuō huà duàn duàn xù xù"
       ],
       "ms": "Apakah fungsi elipsis dalam “我……我……迟到了”?",
       "en": "What do the dots show in “我……我……迟到了”?",
       "optionsMs": [
-        "suara semakin kuat",
         "senarai belum habis",
         "memetik kata orang",
+        "suara semakin kuat",
         "percakapan tersekat-sekat"
       ],
       "optionsEn": [
-        "a voice getting louder",
         "an unfinished list",
         "quoting someone",
+        "a voice getting louder",
         "broken speech"
       ]
     },
     {
       "q": "“华人的姓氏＿＿常见的单姓，＿＿司徒、司马等复姓。”应该填入哪一组关联词？",
       "options": [
-        "如果……就",
         "虽然……但是",
         "因为……所以",
-        "除了……还有"
+        "除了……还有",
+        "如果……就"
       ],
       "marks": 1,
       "py": "huá rén de xìng shì cháng jiàn de dān xìng sī tú sī mǎ děng fù xìng yīng gāi tián rù nǎ yì zǔ guān lián cí",
       "optionsPy": [
-        "rú guǒ jiù",
         "suī rán dàn shì",
         "yīn wèi suǒ yǐ",
-        "chú le hái yǒu"
+        "chú le hái yǒu",
+        "rú guǒ jiù"
       ],
       "ms": "Pasangan kata hubung manakah sesuai diisi: nama keluarga Cina ___ nama satu aksara yang biasa, ___ nama majmuk seperti Situ dan Sima?",
       "en": "Which pair of conjunctions fits: Chinese surnames, ___ common single surnames, ___ compound ones like Situ and Sima?",
       "optionsMs": [
-        "如果……就 (jika… maka)",
         "虽然……但是 (walaupun… tetapi)",
         "因为……所以 (kerana… maka)",
-        "除了……还有 (selain… ada juga)"
+        "除了……还有 (selain… ada juga)",
+        "如果……就 (jika… maka)"
       ],
       "optionsEn": [
-        "如果……就 (if… then)",
         "虽然……但是 (although… but)",
         "因为……所以 (because… so)",
-        "除了……还有 (besides… there are also)"
-      ]
-    },
-    {
-      "q": "“有些是非常罕见的，如香、黑、死、姬、老、毒……”句中的省略号表示什么？",
-      "options": [
-        "说话断断续续",
-        "声音的延长",
-        "列举的省略",
-        "引用别人的话"
-      ],
-      "marks": 1,
-      "py": "yǒu xiē shì fēi cháng hǎn jiàn de rú xiāng hēi sǐ jī lǎo dú jù zhōng de shěng lüè hào biǎo shì shén me",
-      "optionsPy": [
-        "shuō huà duàn duàn xù xù",
-        "shēng yīn de yán cháng",
-        "liè jǔ de shěng lüè",
-        "yǐn yòng bié rén de huà"
-      ],
-      "ms": "Dalam ayat 'ada yang sangat jarang ditemui, seperti 香、黑、死、姬、老、毒……', apakah fungsi tanda elipsis (……)?",
-      "en": "In this sentence listing rare surnames, what does the ellipsis (……) show?",
-      "optionsMs": [
-        "Percakapan terputus-putus",
-        "Bunyi yang dipanjangkan",
-        "Senarai yang tidak dihabiskan",
-        "Memetik kata-kata orang lain"
-      ],
-      "optionsEn": [
-        "Broken, halting speech",
-        "A drawn-out sound",
-        "An unfinished list",
-        "Quoting someone's words"
+        "除了……还有 (besides… there are also)",
+        "如果……就 (if… then)"
       ]
     },
     {
@@ -346,127 +346,127 @@
       ]
     },
     {
+      "q": "“快……快……快跑，那个黑影追过来了！”句中的省略号表示什么？",
+      "options": [
+        "引用别人的话",
+        "说话断断续续",
+        "语气的转折",
+        "列举的省略"
+      ],
+      "marks": 1,
+      "py": "kuài kuài kuài pǎo nà ge hēi yǐng zhuī guò lái le jù zhōng de shěng lüè hào biǎo shì shén me",
+      "optionsPy": [
+        "yǐn yòng bié rén de huà",
+        "shuō huà duàn duàn xù xù",
+        "yǔ qì de zhuǎn zhé",
+        "liè jǔ de shěng lüè"
+      ],
+      "ms": "Dalam ayat 'Ce… cepat… cepat lari, bayang hitam itu mengejar!', apakah fungsi tanda elipsis?",
+      "en": "In 'Run… run… run, that dark shadow is chasing us!', what does the ellipsis show?",
+      "optionsMs": [
+        "Memetik kata-kata orang lain",
+        "Percakapan terputus-putus",
+        "Perubahan nada ayat",
+        "Senarai yang tidak dihabiskan"
+      ],
+      "optionsEn": [
+        "Quoting someone's words",
+        "Broken, halting speech",
+        "A change of tone",
+        "An unfinished list"
+      ]
+    },
+    {
+      "q": "“有些是非常罕见的，如香、黑、死、姬、老、毒……”句中的省略号表示什么？",
+      "options": [
+        "列举的省略",
+        "说话断断续续",
+        "引用别人的话",
+        "声音的延长"
+      ],
+      "marks": 1,
+      "py": "yǒu xiē shì fēi cháng hǎn jiàn de rú xiāng hēi sǐ jī lǎo dú jù zhōng de shěng lüè hào biǎo shì shén me",
+      "optionsPy": [
+        "liè jǔ de shěng lüè",
+        "shuō huà duàn duàn xù xù",
+        "yǐn yòng bié rén de huà",
+        "shēng yīn de yán cháng"
+      ],
+      "ms": "Dalam ayat 'ada yang sangat jarang ditemui, seperti 香、黑、死、姬、老、毒……', apakah fungsi tanda elipsis (……)?",
+      "en": "In this sentence listing rare surnames, what does the ellipsis (……) show?",
+      "optionsMs": [
+        "Senarai yang tidak dihabiskan",
+        "Percakapan terputus-putus",
+        "Memetik kata-kata orang lain",
+        "Bunyi yang dipanjangkan"
+      ],
+      "optionsEn": [
+        "An unfinished list",
+        "Broken, halting speech",
+        "Quoting someone's words",
+        "A drawn-out sound"
+      ]
+    },
+    {
       "q": "诗人为什么劝朋友再喝一杯酒？",
       "options": [
+        "因为天气很寒冷",
         "想和朋友比酒量",
         "舍不得朋友离开",
-        "因为天气很寒冷",
         "因为酒太便宜了"
       ],
       "marks": 1,
       "py": "shī rén wéi shén me quàn péng you zài hē yì bēi jiǔ",
       "optionsPy": [
+        "yīn wèi tiān qì hěn hán lěng",
         "xiǎng hé péng you bǐ jiǔ liàng",
         "shě bu dé péng you lí kāi",
-        "yīn wèi tiān qì hěn hán lěng",
         "yīn wèi jiǔ tài pián yi le"
       ],
       "ms": "Mengapakah penyair mengajak kawannya minum secawan lagi?",
       "en": "Why does the poet ask his friend to drink one more cup?",
       "optionsMs": [
+        "kerana cuaca sejuk",
         "mahu berlawan minum",
         "berat hati berpisah dengan kawannya",
-        "kerana cuaca sejuk",
         "kerana arak murah"
       ],
       "optionsEn": [
+        "The weather was cold",
         "He wanted a drinking contest",
         "He can’t bear to see his friend go",
-        "The weather was cold",
         "The wine was cheap"
-      ]
-    },
-    {
-      "q": "“渭城朝雨”中的“朝”是什么意思？",
-      "options": [
-        "早晨",
-        "朝代",
-        "向着",
-        "皇帝"
-      ],
-      "marks": 1,
-      "py": "wèi chéng cháo yǔ zhōng de cháo shì shén me yì si",
-      "optionsPy": [
-        "zǎo chén",
-        "cháo dài",
-        "xiàng zhe",
-        "huáng dì"
-      ],
-      "ms": "Apakah maksud “朝” dalam “渭城朝[zhāo]雨”?",
-      "en": "What does “朝” mean in “渭城朝雨”?",
-      "optionsMs": [
-        "pagi",
-        "dinasti",
-        "menghala ke",
-        "maharaja"
-      ],
-      "optionsEn": [
-        "morning",
-        "dynasty",
-        "towards",
-        "emperor"
-      ]
-    },
-    {
-      "q": "“快……快……快跑，那个黑影追过来了！”句中的省略号表示什么？",
-      "options": [
-        "列举的省略",
-        "引用别人的话",
-        "说话断断续续",
-        "语气的转折"
-      ],
-      "marks": 1,
-      "py": "kuài kuài kuài pǎo nà ge hēi yǐng zhuī guò lái le jù zhōng de shěng lüè hào biǎo shì shén me",
-      "optionsPy": [
-        "liè jǔ de shěng lüè",
-        "yǐn yòng bié rén de huà",
-        "shuō huà duàn duàn xù xù",
-        "yǔ qì de zhuǎn zhé"
-      ],
-      "ms": "Dalam ayat 'Ce… cepat… cepat lari, bayang hitam itu mengejar!', apakah fungsi tanda elipsis?",
-      "en": "In 'Run… run… run, that dark shadow is chasing us!', what does the ellipsis show?",
-      "optionsMs": [
-        "Senarai yang tidak dihabiskan",
-        "Memetik kata-kata orang lain",
-        "Percakapan terputus-putus",
-        "Perubahan nada ayat"
-      ],
-      "optionsEn": [
-        "An unfinished list",
-        "Quoting someone's words",
-        "Broken, halting speech",
-        "A change of tone"
       ]
     },
     {
       "q": "好朋友要转学到很远的地方。哪一句诗最适合送给他？",
       "options": [
-        "三万里河东入海，五千仞岳上摩天",
-        "劝君更尽一杯酒，西出阳关无故人",
         "好雨知时节，当春乃发生",
-        "千锤万击出深山，烈火焚烧若等闲"
+        "劝君更尽一杯酒，西出阳关无故人",
+        "千锤万击出深山，烈火焚烧若等闲",
+        "三万里河东入海，五千仞岳上摩天"
       ],
       "marks": 1,
       "py": "hǎo péng you yào zhuǎn xué dào hěn yuǎn de dì fang nǎ yí jù shī zuì shì hé sòng gěi tā",
       "optionsPy": [
-        "sān wàn lǐ hé dōng rù hǎi wǔ qiān rèn yuè shàng mó tiān",
-        "quàn jūn gèng jìn yì bēi jiǔ xī chū yáng guān wú gù rén",
         "hǎo yǔ zhī shí jié dāng chūn nǎi fā shēng",
-        "qiān chuí wàn jī chū shēn shān liè huǒ fén shāo ruò děng xián"
+        "quàn jūn gèng jìn yì bēi jiǔ xī chū yáng guān wú gù rén",
+        "qiān chuí wàn jī chū shēn shān liè huǒ fén shāo ruò děng xián",
+        "sān wàn lǐ hé dōng rù hǎi wǔ qiān rèn yuè shàng mó tiān"
       ],
       "ms": "Kawan baik akan berpindah ke sekolah yang jauh. Baris puisi manakah sesuai untuknya?",
       "en": "A good friend is moving to a faraway school. Which line suits the farewell?",
       "optionsMs": [
-        "sungai tiga puluh ribu li ke laut, gunung lima ribu ren mencecah langit",
-        "minumlah secawan lagi, sahabatku; selepas Yangguan tiada kawan lama",
         "hujan yang baik tahu musimnya, turun pada musim bunga",
-        "dipukul beribu kali keluar dari gunung, dibakar pun dianggap biasa"
+        "minumlah secawan lagi, sahabatku; selepas Yangguan tiada kawan lama",
+        "dipukul beribu kali keluar dari gunung, dibakar pun dianggap biasa",
+        "sungai tiga puluh ribu li ke laut, gunung lima ribu ren mencecah langit"
       ],
       "optionsEn": [
-        "the long river flows to the sea, the high peaks touch the sky",
-        "drink one more cup, my friend; west of Yangguan there are no old friends",
         "good rain knows its season and comes in spring",
-        "hammered out of the deep hills, raging fire seems nothing"
+        "drink one more cup, my friend; west of Yangguan there are no old friends",
+        "hammered out of the deep hills, raging fire seems nothing",
+        "the long river flows to the sea, the high peaks touch the sky"
       ]
     }
   ]

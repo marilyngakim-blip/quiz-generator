@@ -5,43 +5,12 @@
   "pinyin": true,
   "questions": [
     {
-      "q": "哪个词语的意思是“berasa sangat lega dan gembira”？",
-      "options": [
-        "不吝于",
-        "半工半读",
-        "一传十，十传百",
-        "倍感欣慰"
-      ],
-      "marks": 1,
-      "py": "nǎ ge cí yǔ de yì si shì",
-      "optionsPy": [
-        "bú lìn yú",
-        "bàn gōng bàn dú",
-        "yì chuán shí shí chuán bǎi",
-        "bèi gǎn xīn wèi"
-      ],
-      "ms": "Perkataan manakah bermaksud “berasa sangat lega dan gembira”?",
-      "en": "Which word means “feel greatly comforted”?",
-      "optionsMs": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "optionsEn": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "q": "“氛围”的正确拼音是哪一个？",
       "options": [
-        "fēn wěi",
-        "fēn wéi",
         "fén wéi",
-        "fèn wéi"
+        "fèn wéi",
+        "fēn wěi",
+        "fēn wéi"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -69,9 +38,9 @@
     {
       "q": "“chéng nuò”的正确写法是哪一个？",
       "options": [
-        "呈诺",
-        "承诺",
         "成诺",
+        "承诺",
+        "呈诺",
         "诚诺"
       ],
       "marks": 1,
@@ -100,10 +69,10 @@
     {
       "q": "“徐徐”的正确拼音是哪一个？",
       "options": [
-        "xǔ xǔ",
         "xū xū",
+        "xú xú",
         "sú sú",
-        "xú xú"
+        "xǔ xǔ"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -131,10 +100,10 @@
     {
       "q": "“nán guān”是哪个词语？",
       "options": [
-        "难关",
         "松鼠",
+        "感恩",
         "温情",
-        "感恩"
+        "难关"
       ],
       "marks": 1,
       "py": "shì nǎ ge cí yǔ",
@@ -193,10 +162,10 @@
     {
       "q": "“羞涩”的正确拼音是哪一个？",
       "options": [
-        "xiù sè",
-        "xiū shè",
         "xiū sè",
-        "chōu sè"
+        "xiù sè",
+        "chōu sè",
+        "xiū shè"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -224,8 +193,8 @@
     {
       "q": "“宗教”在马来文里是什么意思？",
       "options": [
-        "umur",
         "saat yang susah",
+        "umur",
         "agama",
         "mesej"
       ],
@@ -255,10 +224,10 @@
     {
       "q": "“氛围”在马来文里是什么意思？",
       "options": [
-        "berjanji",
         "budi baik",
-        "tupai",
-        "suasana"
+        "berjanji",
+        "suasana",
+        "tupai"
       ],
       "marks": 1,
       "py": "fēn wéi zài mǎ lái wén lǐ shì shén me yì si",
@@ -284,33 +253,64 @@
       ]
     },
     {
+      "q": "哪个词语的意思是“berasa sangat lega dan gembira”？",
+      "options": [
+        "一传十，十传百",
+        "不吝于",
+        "半工半读",
+        "倍感欣慰"
+      ],
+      "marks": 1,
+      "py": "nǎ ge cí yǔ de yì si shì",
+      "optionsPy": [
+        "yì chuán shí shí chuán bǎi",
+        "bú lìn yú",
+        "bàn gōng bàn dú",
+        "bèi gǎn xīn wèi"
+      ],
+      "ms": "Perkataan manakah bermaksud “berasa sangat lega dan gembira”?",
+      "en": "Which word means “feel greatly comforted”?",
+      "optionsMs": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "optionsEn": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
       "q": "选词填空：图书馆里充满安静的学习____。",
       "options": [
-        "恩惠",
-        "氛围",
         "承诺",
+        "氛围",
+        "恩惠",
         "难关"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng tú shū guǎn lǐ chōng mǎn ān jìng de xué xí",
       "optionsPy": [
-        "ēn huì",
-        "fēn wéi",
         "chéng nuò",
+        "fēn wéi",
+        "ēn huì",
         "nán guān"
       ],
       "ms": "Isi tempat kosong: Perpustakaan dipenuhi ____ belajar yang tenang.",
       "en": "Fill in the blank: The library is filled with a quiet study ____.",
       "optionsMs": [
-        "budi baik",
-        "suasana",
         "berjanji",
+        "suasana",
+        "budi baik",
         "saat yang susah"
       ],
       "optionsEn": [
-        "kindness",
-        "atmosphere",
         "promise",
+        "atmosphere",
+        "kindness",
         "hard times"
       ]
     },
@@ -319,8 +319,8 @@
       "options": [
         "欣",
         "辛",
-        "新",
-        "心"
+        "心",
+        "新"
       ],
       "marks": 1,
       "py": "bèi gǎn wèi kòng gé yīng gāi tián nǎ ge zì",
@@ -346,127 +346,127 @@
       ]
     },
     {
-      "q": "“效仿”的近义词是什么？",
-      "options": [
-        "忘记",
-        "模仿",
-        "拒绝",
-        "责骂"
-      ],
-      "marks": 1,
-      "py": "xiào fǎng de jìn yì cí shì shén me",
-      "optionsPy": [
-        "wàng jì",
-        "mó fǎng",
-        "jù jué",
-        "zé mà"
-      ],
-      "ms": "Apakah kata seerti bagi “效仿”?",
-      "en": "What is a synonym of “效仿”?",
-      "optionsMs": [
-        "lupa",
-        "meniru",
-        "menolak",
-        "memarahi"
-      ],
-      "optionsEn": [
-        "forget",
-        "imitate",
-        "refuse",
-        "scold"
-      ]
-    },
-    {
       "q": "选词填空：微风____吹来，让人感到很舒服。",
       "options": [
-        "诚恳",
         "温情",
-        "羞涩",
-        "徐徐"
+        "徐徐",
+        "诚恳",
+        "羞涩"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng wēi fēng chuī lái ràng rén gǎn dào hěn shū fu",
       "optionsPy": [
-        "chéng kěn",
         "wēn qíng",
-        "xiū sè",
-        "xú xú"
+        "xú xú",
+        "chéng kěn",
+        "xiū sè"
       ],
       "ms": "Isi tempat kosong: Angin sepoi-sepoi bertiup ____, sungguh selesa.",
       "en": "Fill in the blank: A gentle breeze blew ____; it felt so nice.",
       "optionsMs": [
-        "ikhlas",
         "kasih sayang",
-        "malu-malu",
-        "perlahan-lahan"
+        "perlahan-lahan",
+        "ikhlas",
+        "malu-malu"
       ],
       "optionsEn": [
-        "sincere",
         "warm affection",
-        "shy",
-        "slowly and gently"
+        "slowly and gently",
+        "sincere",
+        "shy"
+      ]
+    },
+    {
+      "q": "“效仿”的近义词是什么？",
+      "options": [
+        "拒绝",
+        "责骂",
+        "忘记",
+        "模仿"
+      ],
+      "marks": 1,
+      "py": "xiào fǎng de jìn yì cí shì shén me",
+      "optionsPy": [
+        "jù jué",
+        "zé mà",
+        "wàng jì",
+        "mó fǎng"
+      ],
+      "ms": "Apakah kata seerti bagi “效仿”?",
+      "en": "What is a synonym of “效仿”?",
+      "optionsMs": [
+        "menolak",
+        "memarahi",
+        "lupa",
+        "meniru"
+      ],
+      "optionsEn": [
+        "refuse",
+        "scold",
+        "forget",
+        "imitate"
       ]
     },
     {
       "q": "哪一句正确使用了“不吝于”？",
       "options": [
-        "我不吝于忘记带雨伞上学。",
+        "今天的太阳不吝于非常热。",
         "小狗不吝于在草地上睡觉。",
         "王老师不吝于称赞努力的学生。",
-        "今天的太阳不吝于非常热。"
+        "我不吝于忘记带雨伞上学。"
       ],
       "marks": 1,
       "py": "nǎ yí jù zhèng què shǐ yòng le bú lìn yú",
       "optionsPy": [
-        "wǒ bú lìn yú wàng jì dài yǔ sǎn shàng xué",
+        "jīn tiān de tài yáng bú lìn yú fēi cháng rè",
         "xiǎo gǒu bú lìn yú zài cǎo dì shàng shuì jiào",
         "wáng lǎo shī bú lìn yú chēng zàn nǔ lì de xué sheng",
-        "jīn tiān de tài yáng bú lìn yú fēi cháng rè"
+        "wǒ bú lìn yú wàng jì dài yǔ sǎn shàng xué"
       ],
       "ms": "Ayat manakah menggunakan “不吝于” dengan betul?",
       "en": "Which sentence uses “不吝于” correctly?",
       "optionsMs": [
-        "Saya tidak lokek terlupa membawa payung.",
+        "Matahari hari ini tidak lokek sangat panas.",
         "Anjing kecil tidak lokek tidur di atas rumput.",
         "Cikgu Wang tidak lokek memuji murid yang berusaha.",
-        "Matahari hari ini tidak lokek sangat panas."
+        "Saya tidak lokek terlupa membawa payung."
       ],
       "optionsEn": [
-        "I am generous in forgetting my umbrella.",
+        "The sun today is generous in being very hot.",
         "The puppy is generous in sleeping on the grass.",
         "Mr Wang is generous in praising hardworking pupils.",
-        "The sun today is generous in being very hot."
+        "I am generous in forgetting my umbrella."
       ]
     },
     {
       "q": "消息“一传十，十传百”，结果会怎样？",
       "options": [
-        "消息会变成秘密",
         "只有一个人能知道",
+        "大家都不想听消息",
         "很快就有很多人知道",
-        "大家都不想听消息"
+        "消息会变成秘密"
       ],
       "marks": 1,
       "py": "xiāo xi yì chuán shí shí chuán bǎi jié guǒ huì zěn yàng",
       "optionsPy": [
-        "xiāo xi huì biàn chéng mì mì",
         "zhǐ yǒu yí gè rén néng zhī dào",
+        "dà jiā dōu bù xiǎng tīng xiāo xi",
         "hěn kuài jiù yǒu hěn duō rén zhī dào",
-        "dà jiā dōu bù xiǎng tīng xiāo xi"
+        "xiāo xi huì biàn chéng mì mì"
       ],
       "ms": "Jika berita “一传十，十传百”, apakah akibatnya?",
       "en": "If news spreads “one to ten, ten to a hundred”, what happens?",
       "optionsMs": [
-        "berita menjadi rahsia",
         "hanya seorang yang tahu",
+        "tiada siapa mahu dengar",
         "cepat diketahui ramai orang",
-        "tiada siapa mahu dengar"
+        "berita menjadi rahsia"
       ],
       "optionsEn": [
-        "It becomes a secret",
         "Only one person can know it",
+        "Nobody wants to hear it",
         "Many people soon know it",
-        "Nobody wants to hear it"
+        "It becomes a secret"
       ]
     }
   ]

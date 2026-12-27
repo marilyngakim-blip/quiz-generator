@@ -9,8 +9,8 @@
       "options": [
         "wān yán",
         "yuān yán",
-        "wān yàn",
-        "wǎn yán"
+        "wǎn yán",
+        "wān yàn"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -39,9 +39,9 @@
       "q": "“栖息”的正确拼音是哪一个？",
       "options": [
         "qī xī",
-        "qī xí",
+        "jī xī",
         "xī xī",
-        "jī xī"
+        "qī xí"
       ],
       "marks": 1,
       "py": "？ ？ de zhèng què pīn yīn shì nǎ yí gè",
@@ -69,10 +69,10 @@
     {
       "q": "“栖息”在马来文里是什么意思？",
       "options": [
-        "arkeologi",
-        "bertenggek, tinggal",
         "berliku-liku",
-        "mengupah"
+        "bertenggek, tinggal",
+        "mengupah",
+        "arkeologi"
       ],
       "marks": 1,
       "py": "qī xī zài mǎ lái wén lǐ shì shén me yì si",
@@ -100,10 +100,10 @@
     {
       "q": "“伸手不____五指”，空格应该填哪个字？",
       "options": [
-        "贝",
+        "现",
         "间",
         "见",
-        "现"
+        "贝"
       ],
       "marks": 1,
       "py": "shēn shǒu bù wǔ zhǐ kòng gé yīng gāi tián nǎ ge zì",
@@ -132,8 +132,8 @@
       "q": "“层出不____”，空格应该填哪个字？",
       "options": [
         "琼",
-        "穿",
         "穹",
+        "穿",
         "穷"
       ],
       "marks": 1,
@@ -193,10 +193,10 @@
     {
       "q": "“yí zhǐ”是哪个词语？",
       "options": [
-        "考古",
+        "壁画",
         "遗址",
-        "陶瓷",
-        "壁画"
+        "考古",
+        "陶瓷"
       ],
       "marks": 1,
       "py": "shì nǎ ge cí yǔ",
@@ -225,17 +225,17 @@
       "q": "哪个词语的意思是“berlaku berulang-ulang”？",
       "options": [
         "层出不穷",
-        "小心翼翼",
         "叹为观止",
-        "成千上万"
+        "成千上万",
+        "小心翼翼"
       ],
       "marks": 1,
       "py": "nǎ ge cí yǔ de yì si shì",
       "optionsPy": [
         "céng chū bù qióng",
-        "xiǎo xīn yì yì",
         "tàn wéi guān zhǐ",
-        "chéng qiān shàng wàn"
+        "chéng qiān shàng wàn",
+        "xiǎo xīn yì yì"
       ],
       "ms": "Perkataan manakah bermaksud “berlaku berulang-ulang”?",
       "en": "Which word means “happen again and again”?",
@@ -255,30 +255,30 @@
     {
       "q": "选词填空：一条小路____地伸向山顶，走起来弯弯曲曲。",
       "options": [
-        "考古",
         "栖息",
+        "考古",
         "雇佣",
         "蜿蜒"
       ],
       "marks": 1,
       "py": "xuǎn cí tián kòng yì tiáo xiǎo lù dì shēn xiàng shān dǐng zǒu qǐ lái wān wān qū qū",
       "optionsPy": [
-        "kǎo gǔ",
         "qī xī",
+        "kǎo gǔ",
         "gù yōng",
         "wān yán"
       ],
       "ms": "Isi tempat kosong: Sebatang jalan kecil ____ menuju ke puncak gunung, laluannya berliku.",
       "en": "Fill in the blank: A path ran ____ up to the mountain top, winding all the way.",
       "optionsMs": [
-        "arkeologi",
         "bertenggek, tinggal",
+        "arkeologi",
         "mengupah",
         "berliku-liku"
       ],
       "optionsEn": [
-        "archaeology",
         "roost",
+        "archaeology",
         "hire",
         "winding"
       ]
@@ -286,102 +286,40 @@
     {
       "q": "“在第一个洞口——“贸易者之洞”（Gun Kira）……”句中括号的作用是什么？",
       "options": [
-        "表示话题突然转换",
+        "表示特别强调的词",
         "注明马来文的名称",
         "表示人物所说的话",
-        "表示特别强调的词"
+        "表示话题突然转换"
       ],
       "marks": 1,
       "py": "zài dì yí gè dòng kǒu mào yì zhě zhī dòng jù zhōng kuò hào de zuò yòng shì shén me",
       "optionsPy": [
-        "biǎo shì huà tí tū rán zhuǎn huàn",
+        "biǎo shì tè bié qiáng diào de cí",
         "zhù míng mǎ lái wén de míng chēng",
         "biǎo shì rén wù suǒ shuō de huà",
-        "biǎo shì tè bié qiáng diào de cí"
+        "biǎo shì huà tí tū rán zhuǎn huàn"
       ],
       "ms": "Dalam ayat \"在第一个洞口——“贸易者之洞”（Gun Kira）……\", apakah fungsi tanda kurung?",
       "en": "In the sentence \"在第一个洞口——“贸易者之洞”（Gun Kira）……\", what is the function of the brackets?",
       "optionsMs": [
-        "Menunjukkan pertukaran topik secara tiba-tiba",
+        "Menunjukkan perkataan yang ditekankan",
         "Mencatat nama dalam bahasa Melayu",
         "Menunjukkan kata-kata watak",
-        "Menunjukkan perkataan yang ditekankan"
+        "Menunjukkan pertukaran topik secara tiba-tiba"
       ],
       "optionsEn": [
-        "To show a sudden change of topic",
+        "To show a stressed word",
         "To note the name in Malay",
         "To show what a character says",
-        "To show a stressed word"
-      ]
-    },
-    {
-      "q": "“还有一些蝙蝠在头顶上低飞，更令人毛发耸然。”句中“毛发耸然”表示人感到怎样？",
-      "options": [
-        "非常生气",
-        "非常疲倦",
-        "非常害怕",
-        "非常兴奋"
-      ],
-      "marks": 1,
-      "py": "hái yǒu yì xiē biān fú zài tóu dǐng shàng dī fēi gèng lìng rén máo fà sǒng rán jù zhōng máo fà sǒng rán biǎo shì rén gǎn dào zěn yàng",
-      "optionsPy": [
-        "fēi cháng shēng qì",
-        "fēi cháng pí juàn",
-        "fēi cháng hài pà",
-        "fēi cháng xīng fèn"
-      ],
-      "ms": "\"Ada pula kelawar terbang rendah di atas kepala, lebih-lebih lagi membuat orang 毛发耸然.\" \"毛发耸然\" menunjukkan orang berasa bagaimana?",
-      "en": "\"There are also bats flying low overhead, making people even more 毛发耸然.\" What feeling does \"毛发耸然\" show?",
-      "optionsMs": [
-        "Sangat marah",
-        "Sangat letih",
-        "Sangat takut",
-        "Sangat teruja"
-      ],
-      "optionsEn": [
-        "Very angry",
-        "Very tired",
-        "Very frightened",
-        "Very excited"
-      ]
-    },
-    {
-      "q": "“他是我们班的‘小博士’。”句中的引号有什么作用？",
-      "options": [
-        "表示声音拉长",
-        "表示话没说完",
-        "表示并列的词语",
-        "表示特别的称呼"
-      ],
-      "marks": 1,
-      "py": "tā shì wǒ men bān de xiǎo bó shì jù zhōng de yǐn hào yǒu shén me zuò yòng",
-      "optionsPy": [
-        "biǎo shì shēng yīn lā cháng",
-        "biǎo shì huà méi shuō wán",
-        "biǎo shì bìng liè de cí yǔ",
-        "biǎo shì tè bié de chēng hu"
-      ],
-      "ms": "Apakah fungsi tanda petik dalam “他是我们班的‘小博士’。”?",
-      "en": "What do the quotation marks do in “他是我们班的‘小博士’。”?",
-      "optionsMs": [
-        "menunjukkan bunyi panjang",
-        "menunjukkan ayat belum habis",
-        "menunjukkan senarai perkataan",
-        "menunjukkan gelaran khas"
-      ],
-      "optionsEn": [
-        "They show a drawn-out sound",
-        "They show an unfinished sentence",
-        "They mark a list of words",
-        "They mark a special nickname"
+        "To show a sudden change of topic"
       ]
     },
     {
       "q": "“竹竿儿”应该怎样读？",
       "options": [
-        "zhú gānr",
-        "zhǔ gānr",
         "zhú gàn ěr",
+        "zhǔ gānr",
+        "zhú gānr",
         "zhú gān ér"
       ],
       "marks": 1,
@@ -410,32 +348,94 @@
     {
       "q": "“若独自在这种伸手不见五指的环境中走着……”句中“伸手不见五指”是什么意思？",
       "options": [
-        "非常黑暗",
-        "非常寒冷",
         "非常狭窄",
-        "手指受伤"
+        "非常寒冷",
+        "手指受伤",
+        "非常黑暗"
       ],
       "marks": 1,
       "py": "ruò dú zì zài zhè zhǒng shēn shǒu bú jiàn wǔ zhǐ de huán jìng zhōng zǒu zhe jù zhōng shēn shǒu bú jiàn wǔ zhǐ shì shén me yì si",
       "optionsPy": [
-        "fēi cháng hēi àn",
-        "fēi cháng hán lěng",
         "fēi cháng xiá zhǎi",
-        "shǒu zhǐ shòu shāng"
+        "fēi cháng hán lěng",
+        "shǒu zhǐ shòu shāng",
+        "fēi cháng hēi àn"
       ],
       "ms": "\"Jika berjalan seorang diri dalam keadaan 伸手不见五指 ini……\" Apakah maksud \"伸手不见五指\"?",
       "en": "\"If you walk alone in this 伸手不见五指 environment…\" What does \"伸手不见五指\" mean?",
       "optionsMs": [
-        "Sangat gelap",
-        "Sangat sejuk",
         "Sangat sempit",
-        "Jari tercedera"
+        "Sangat sejuk",
+        "Jari tercedera",
+        "Sangat gelap"
       ],
       "optionsEn": [
-        "Pitch dark",
-        "Very cold",
         "Very narrow",
-        "Injured fingers"
+        "Very cold",
+        "Injured fingers",
+        "Pitch dark"
+      ]
+    },
+    {
+      "q": "“还有一些蝙蝠在头顶上低飞，更令人毛发耸然。”句中“毛发耸然”表示人感到怎样？",
+      "options": [
+        "非常害怕",
+        "非常兴奋",
+        "非常生气",
+        "非常疲倦"
+      ],
+      "marks": 1,
+      "py": "hái yǒu yì xiē biān fú zài tóu dǐng shàng dī fēi gèng lìng rén máo fà sǒng rán jù zhōng máo fà sǒng rán biǎo shì rén gǎn dào zěn yàng",
+      "optionsPy": [
+        "fēi cháng hài pà",
+        "fēi cháng xīng fèn",
+        "fēi cháng shēng qì",
+        "fēi cháng pí juàn"
+      ],
+      "ms": "\"Ada pula kelawar terbang rendah di atas kepala, lebih-lebih lagi membuat orang 毛发耸然.\" \"毛发耸然\" menunjukkan orang berasa bagaimana?",
+      "en": "\"There are also bats flying low overhead, making people even more 毛发耸然.\" What feeling does \"毛发耸然\" show?",
+      "optionsMs": [
+        "Sangat takut",
+        "Sangat teruja",
+        "Sangat marah",
+        "Sangat letih"
+      ],
+      "optionsEn": [
+        "Very frightened",
+        "Very excited",
+        "Very angry",
+        "Very tired"
+      ]
+    },
+    {
+      "q": "“他是我们班的‘小博士’。”句中的引号有什么作用？",
+      "options": [
+        "表示特别的称呼",
+        "表示并列的词语",
+        "表示话没说完",
+        "表示声音拉长"
+      ],
+      "marks": 1,
+      "py": "tā shì wǒ men bān de xiǎo bó shì jù zhōng de yǐn hào yǒu shén me zuò yòng",
+      "optionsPy": [
+        "biǎo shì tè bié de chēng hu",
+        "biǎo shì bìng liè de cí yǔ",
+        "biǎo shì huà méi shuō wán",
+        "biǎo shì shēng yīn lā cháng"
+      ],
+      "ms": "Apakah fungsi tanda petik dalam “他是我们班的‘小博士’。”?",
+      "en": "What do the quotation marks do in “他是我们班的‘小博士’。”?",
+      "optionsMs": [
+        "menunjukkan gelaran khas",
+        "menunjukkan senarai perkataan",
+        "menunjukkan ayat belum habis",
+        "menunjukkan bunyi panjang"
+      ],
+      "optionsEn": [
+        "They mark a special nickname",
+        "They mark a list of words",
+        "They show an unfinished sentence",
+        "They show a drawn-out sound"
       ]
     },
     {

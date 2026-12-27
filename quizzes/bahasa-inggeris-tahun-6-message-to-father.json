@@ -6,10 +6,10 @@
     {
       "q": "Read the message below. Who wrote the message?",
       "options": [
-        "Uncle Joe",
+        "Larry's classmate",
         "Father",
         "Larry",
-        "Larry's classmate"
+        "Uncle Joe"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
@@ -17,9 +17,9 @@
     {
       "q": "Larry cannot join his father for",
       "options": [
-        "breakfast",
-        "lunch",
         "dinner",
+        "lunch",
+        "breakfast",
         "a football match"
       ],
       "marks": 1,
@@ -39,10 +39,10 @@
     {
       "q": "What will Larry and his father have together later?",
       "options": [
-        "Dinner",
         "Breakfast",
+        "Lunch",
         "Afternoon tea",
-        "Lunch"
+        "Dinner"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
@@ -52,8 +52,8 @@
       "options": [
         "At Uncle Ken's Café",
         "At Uncle Joe's Café",
-        "At the school canteen",
-        "At the night market"
+        "At the night market",
+        "At the school canteen"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
@@ -63,30 +63,8 @@
       "options": [
         "Your father, Larry",
         "Your son, Larry",
-        "Your friend, Larry",
-        "Dear Father, Larry"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
-    },
-    {
-      "q": "What does 'stay behind' mean?",
-      "options": [
-        "Walk slowly behind someone",
-        "Hide behind a big door",
-        "Go home earlier than others",
-        "Remain after others have left"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
-    },
-    {
-      "q": "'The message is left for someone who is unavailable.' What does 'unavailable' mean?",
-      "options": [
-        "Always ready to help others",
-        "Not able to read or write",
-        "Not able to be met or contacted",
-        "Very rich and very famous"
+        "Dear Father, Larry",
+        "Your friend, Larry"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
@@ -94,10 +72,43 @@
     {
       "q": "Why does Larry tell his father, 'Do not worry about me'?",
       "options": [
-        "He already has a ride home",
+        "He does not like his father",
         "He wants to eat lunch alone",
         "He will walk home by himself",
-        "He does not like his father"
+        "He already has a ride home"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
+    },
+    {
+      "q": "Which information is NOT given in the message?",
+      "options": [
+        "Who will drive Larry home",
+        "Why Larry cannot join the lunch",
+        "Where Larry's father is having lunch",
+        "What Larry wants his father to buy"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
+    },
+    {
+      "q": "What does 'stay behind' mean?",
+      "options": [
+        "Remain after others have left",
+        "Walk slowly behind someone",
+        "Hide behind a big door",
+        "Go home earlier than others"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
+    },
+    {
+      "q": "'The message is left for someone who is unavailable.' What does 'unavailable' mean?",
+      "options": [
+        "Very rich and very famous",
+        "Always ready to help others",
+        "Not able to read or write",
+        "Not able to be met or contacted"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
@@ -105,10 +116,10 @@
     {
       "q": "'Do enjoy your lunch.' The word 'your' refers to",
       "options": [
-        "Larry's classmate",
         "Uncle Joe",
         "Larry",
-        "Larry's father"
+        "Larry's father",
+        "Larry's classmate"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
@@ -116,10 +127,10 @@
     {
       "q": "Which sentence talks about the future?",
       "options": [
-        "I'm sorry for not being able to join you.",
-        "I have just been informed about it.",
         "My classmate's dad will drive me home.",
-        "Please buy me two red bean buns."
+        "Please buy me two red bean buns.",
+        "I have just been informed about it.",
+        "I'm sorry for not being able to join you."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
@@ -127,10 +138,10 @@
     {
       "q": "Which statements are true according to the message? I. Larry has an extra class after school. II. Larry's father will fetch him from school. III. Larry would like some red bean buns. IV. Larry will have lunch with his father.",
       "options": [
-        "I and III only",
-        "II and IV only",
         "I and II only",
-        "I, III and IV only"
+        "II and IV only",
+        "I, III and IV only",
+        "I and III only"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
@@ -147,23 +158,12 @@
       "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
     },
     {
-      "q": "Which information is NOT given in the message?",
-      "options": [
-        "Who will drive Larry home",
-        "Why Larry cannot join the lunch",
-        "What Larry wants his father to buy",
-        "Where Larry's father is having lunch"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"
-    },
-    {
       "q": "Larry's father reaches Uncle Joe's Café, but the red bean buns are sold out. What is the best thing for him to do?",
       "options": [
         "Buy another snack for Larry",
+        "Throw away Larry's message",
         "Go home and scold Larry",
-        "Wait at the café until tomorrow",
-        "Throw away Larry's message"
+        "Wait at the café until tomorrow"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-message-to-father/S1_Q1.png"

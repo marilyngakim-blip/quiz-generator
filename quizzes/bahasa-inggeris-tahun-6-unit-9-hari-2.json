@@ -6,9 +6,9 @@
     {
       "q": "I’ve lost my tablet. I can’t find it ___.",
       "options": [
-        "nowhere",
-        "someone",
         "somewhere",
+        "someone",
+        "nowhere",
         "anywhere"
       ],
       "marks": 1
@@ -16,9 +16,9 @@
     {
       "q": "Listen! ___ is singing in the next room.",
       "options": [
+        "Anything",
         "Anyone",
         "Somewhere",
-        "Anything",
         "Someone"
       ],
       "marks": 1
@@ -26,20 +26,60 @@
     {
       "q": "The box is empty. There’s ___ in it.",
       "options": [
-        "anything",
+        "something",
         "nothing",
         "somewhere",
-        "something"
+        "anything"
       ],
       "marks": 1
     },
     {
       "q": "‘I’m cooking soup,’ said Mum. → Mum said she ___ soup.",
       "options": [
+        "is cook",
         "am cooking",
-        "were cooking",
         "was cooking",
-        "is cook"
+        "were cooking"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Have you told ___ else about the surprise party?",
+      "options": [
+        "anyone",
+        "nothing",
+        "no one",
+        "nowhere"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘I am happy,’ said Lina. → Lina said she ___ happy.",
+      "options": [
+        "is",
+        "was",
+        "be",
+        "were"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘They are late,’ said the teacher. → The teacher said they ___ late.",
+      "options": [
+        "was",
+        "are",
+        "were",
+        "is"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Let’s go ___ nice for our holiday.",
+      "options": [
+        "anywhere",
+        "nowhere",
+        "somewhere",
+        "nothing"
       ],
       "marks": 1
     },
@@ -48,108 +88,68 @@
       "options": [
         "were",
         "was",
-        "be",
-        "been"
+        "been",
+        "be"
       ],
       "marks": 1
     },
     {
       "q": "Zara said she was tired. What were Zara’s words?",
       "options": [
-        "‘I tired am.’",
         "‘I’m tired.’",
         "‘I be tired.’",
-        "‘You’re tired.’"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Have you told ___ else about the surprise party?",
-      "options": [
-        "nowhere",
-        "no one",
-        "anyone",
-        "nothing"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘I am happy,’ said Lina. → Lina said she ___ happy.",
-      "options": [
-        "were",
-        "is",
-        "was",
-        "be"
+        "‘You’re tired.’",
+        "‘I tired am.’"
       ],
       "marks": 1
     },
     {
       "q": "‘We play football every day,’ said the boys. → The boys said they ___ football every day.",
       "options": [
-        "played",
         "playing",
+        "plays",
         "play",
-        "plays"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘They are late,’ said the teacher. → The teacher said they ___ late.",
-      "options": [
-        "were",
-        "is",
-        "are",
-        "was"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘I’m reading a book,’ said Amir. → Amir said he ___ a book.",
-      "options": [
-        "is reading",
-        "were reading",
-        "reads",
-        "was reading"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Mei said she was hungry. What were Mei’s exact words?",
-      "options": [
-        "‘You are hungry.’",
-        "‘I’m hungry.’",
-        "‘They were hungry.’",
-        "‘She is hungry.’"
+        "played"
       ],
       "marks": 1
     },
     {
       "q": "I knocked on the door, but ___ answered. The house was empty.",
       "options": [
-        "anything",
+        "anyone",
         "no one",
         "someone",
-        "anyone"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Let’s go ___ nice for our holiday.",
-      "options": [
-        "somewhere",
-        "nowhere",
-        "nothing",
-        "anywhere"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "There isn’t ___ in the fridge. We need to buy food.",
-      "options": [
-        "something",
-        "no one",
-        "nothing",
         "anything"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘I’m reading my book,’ said Amir. Choose the correct reported speech.",
+      "options": [
+        "Amir said he were reading his book.",
+        "Amir said he was reading his book.",
+        "Amir said I was reading my book.",
+        "Amir said he is reading my book."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mei said that they were hungry. What were Mei’s exact words?",
+      "options": [
+        "‘We’re hungry.’",
+        "‘You’re hungry.’",
+        "‘I’m hungry.’",
+        "‘They were hungry.’"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence is correct?",
+      "options": [
+        "There isn’t something in the fridge.",
+        "There isn’t nothing in the fridge.",
+        "There is anything in the fridge.",
+        "There isn’t anything in the fridge."
       ],
       "marks": 1
     }

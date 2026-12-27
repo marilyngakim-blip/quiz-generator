@@ -6,30 +6,50 @@
     {
       "q": "Which animal gives us milk?",
       "options": [
-        "a wolf",
-        "a cow",
         "a duck",
-        "a mouse"
+        "a cow",
+        "a mouse",
+        "a wolf"
       ],
       "marks": 1
     },
     {
       "q": "One goat, five ___.",
       "options": [
-        "goates",
-        "goats",
         "goatses",
-        "goat"
+        "goats",
+        "goat",
+        "goates"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "One horse, three ___.",
+      "options": [
+        "horsies",
+        "horsen",
+        "horses",
+        "horse"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "One chicken, many ___.",
+      "options": [
+        "chickens",
+        "childrens",
+        "chickenes",
+        "chicken"
       ],
       "marks": 1
     },
     {
       "q": "One mouse, two ___.",
       "options": [
-        "mouse",
         "mices",
+        "mouses",
         "mice",
-        "mouses"
+        "mouse"
       ],
       "marks": 1
     },
@@ -38,48 +58,28 @@
       "options": [
         "sheep",
         "sheeps",
-        "ships",
-        "sheepes"
+        "sheepes",
+        "ships"
       ],
       "marks": 1
     },
     {
       "q": "Uncle Sam has got 3 cows and 1 horse. How many legs have these animals got altogether?",
       "options": [
+        "14",
         "8",
         "12",
-        "16",
-        "14"
+        "16"
       ],
       "marks": 1
     },
     {
-      "q": "One horse, three ___.",
+      "q": "A farmer has got four sheep and six chickens. Which sentence is correct?",
       "options": [
-        "horses",
-        "horse",
-        "horsen",
-        "horsies"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "One chicken, many ___.",
-      "options": [
-        "chickenes",
-        "chicken",
-        "childrens",
-        "chickens"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "How many legs has a chicken got?",
-      "options": [
-        "eight",
-        "four",
-        "six",
-        "two"
+        "He has got ten chickens and no sheep.",
+        "He has got six sheep and four chickens.",
+        "He has got more sheeps than chickens.",
+        "He has got more chickens than sheep."
       ],
       "marks": 1
     }

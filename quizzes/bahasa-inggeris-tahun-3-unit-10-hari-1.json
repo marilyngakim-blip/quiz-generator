@@ -16,9 +16,9 @@
     {
       "q": "Giraffes are ___ than zebras.",
       "options": [
-        "more taller",
-        "tall",
         "tallest",
+        "tall",
+        "more taller",
         "taller"
       ],
       "marks": 1
@@ -26,31 +26,51 @@
     {
       "q": "Sue got a present. She is ___ than Lucy today.",
       "options": [
-        "happyer",
-        "happier",
         "happiest",
+        "happier",
+        "happyer",
         "happy"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "An elephant is ___ than a mouse.",
+      "options": [
+        "bigger",
+        "biger",
+        "big",
+        "more big"
       ],
       "marks": 1
     },
     {
       "q": "Look at the table. Which sentence is true?",
       "options": [
-        "Ali is taller than Ben.",
-        "Ali is older than Ben.",
+        "Chong is older than Ali.",
         "Ben is taller than Chong.",
-        "Chong is older than Ali."
+        "Ali is taller than Ben.",
+        "Ali is older than Ben."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-10-the-world-around-us/S1_Q12.png"
     },
     {
+      "q": "My pencil is good, but your pencil is ___.",
+      "options": [
+        "gooder",
+        "more good",
+        "better",
+        "best"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Look at the table. Put the animals in order from the shortest to the tallest.",
       "options": [
-        "giraffe, elephant, zebra, cat",
-        "zebra, cat, giraffe, elephant",
         "cat, zebra, elephant, giraffe",
-        "cat, elephant, zebra, giraffe"
+        "giraffe, elephant, zebra, cat",
+        "cat, elephant, zebra, giraffe",
+        "zebra, cat, giraffe, elephant"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-10-the-world-around-us/S1_Q17.png"
@@ -58,33 +78,13 @@
     {
       "q": "How much taller is the giraffe than the elephant?",
       "options": [
-        "3 m",
         "5 m",
-        "2 m",
-        "8 m"
+        "3 m",
+        "8 m",
+        "2 m"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-10-the-world-around-us/S1_Q17.png"
-    },
-    {
-      "q": "An elephant is ___ than a mouse.",
-      "options": [
-        "bigger",
-        "more big",
-        "biger",
-        "big"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "My pencil is good, but your pencil is ___.",
-      "options": [
-        "best",
-        "gooder",
-        "more good",
-        "better"
-      ],
-      "marks": 1
     }
   ]
 }

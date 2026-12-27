@@ -6,8 +6,8 @@
     {
       "q": "act → actor, direct → ___",
       "options": [
-        "direction",
         "directing",
+        "direction",
         "director",
         "directer"
       ],
@@ -16,80 +16,20 @@
     {
       "q": "A person who builds houses is a ___.",
       "options": [
-        "built",
+        "buildor",
         "builder",
-        "building",
-        "buildor"
+        "built",
+        "building"
       ],
       "marks": 1
     },
     {
       "q": "A person who works on a ship is a ___.",
       "options": [
-        "sailer",
-        "sailing",
         "sails",
+        "sailing",
+        "sailer",
         "sailor"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "You couldn’t hear the speaker clearly. What should you say?",
-      "options": [
-        "Could you repeat that, please?",
-        "I’m going to talk about food.",
-        "Welcome to our museum.",
-        "What a wonderful day!"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "You don’t understand the word ‘servant’. What should you ask?",
-      "options": [
-        "Who called the servant?",
-        "What do you mean by ‘servant’?",
-        "How old is the servant?",
-        "Where does the servant live?"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence is most likely from a diary?",
-      "options": [
-        "Dear Sir, I would like to apply for the job.",
-        "Mix the flour and the eggs in a bowl.",
-        "What a day!! I missed the bus AGAIN!",
-        "Turn left at the traffic lights."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which things did people NOT have 300 years ago? I. mobile phones II. candles III. cars IV. vacuum cleaners",
-      "options": [
-        "I, II and III",
-        "I, II and IV",
-        "I, III and IV",
-        "II, III and IV"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘In 2120 there won’t be any shops. People will buy everything online.’ What kind of sentence is this?",
-      "options": [
-        "a rule",
-        "an order",
-        "a memory",
-        "a prediction"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is the best reason for learning about the past?",
-      "options": [
-        "It helps us to understand how life has changed.",
-        "It helps us to forget our history.",
-        "It shows us that everything was easier before.",
-        "It proves that old things are always better."
       ],
       "marks": 1
     },
@@ -97,59 +37,119 @@
       "q": "A person who visits a place is a ___.",
       "options": [
         "visitor",
-        "visiter",
         "visitman",
-        "visiting"
+        "visiting",
+        "visiter"
       ],
       "marks": 1
     },
     {
       "q": "A person who invents new things is an ___.",
       "options": [
-        "inventman",
+        "invention",
         "inventor",
-        "inventer",
-        "invention"
+        "inventman",
+        "inventer"
       ],
       "marks": 1
     },
     {
       "q": "A person who paints pictures is a ___.",
       "options": [
-        "painting",
-        "paintist",
         "paintor",
-        "painter"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Why do people write a diary?",
-      "options": [
-        "to give news to the whole country",
-        "to write about their own day and feelings",
-        "to sell things",
-        "to write the rules of a game"
+        "paintist",
+        "painter",
+        "painting"
       ],
       "marks": 1
     },
     {
       "q": "You didn’t hear the teacher’s question. What is the polite thing to say?",
       "options": [
+        "Say it again now! I want to hear it!",
+        "What?!",
         "Sorry, could you say that again, please?",
-        "Say it again!",
-        "I don’t care.",
-        "What?!"
+        "I don’t care."
       ],
       "marks": 1
     },
     {
       "q": "You don’t know what ‘cottage’ means. What do you ask?",
       "options": [
+        "Where is cottage?",
         "Why cottage?",
         "Cottage is what?",
-        "Where is cottage?",
         "What does ‘cottage’ mean?"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "You couldn’t hear the speaker clearly. What should you say?",
+      "options": [
+        "Could you repeat that, please?",
+        "What a wonderful day!",
+        "I’m going to talk about food.",
+        "Welcome to our museum."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "You don’t understand the word ‘servant’. What should you ask?",
+      "options": [
+        "What do you mean by ‘servant’?",
+        "How old is the servant?",
+        "Where does the servant live?",
+        "Who called the servant?"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘In 2120 there won’t be any shops. People will buy everything online.’ What kind of sentence is this?",
+      "options": [
+        "a rule",
+        "a prediction",
+        "a memory",
+        "an order"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Why do people write a diary?",
+      "options": [
+        "to sell things",
+        "to give news to the whole country",
+        "to write the rules of a game",
+        "to write about their own day and feelings"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence is most likely from a diary?",
+      "options": [
+        "Turn left at the traffic lights.",
+        "What a day!! I missed the bus AGAIN!",
+        "Mix the flour and the eggs in a bowl.",
+        "Dear Sir, I would like to apply for the job."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which things did people NOT have 300 years ago? I. mobile phones II. candles III. cars IV. vacuum cleaners",
+      "options": [
+        "I, III and IV",
+        "II, III and IV",
+        "I, II and III",
+        "I, II and IV"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What is the best reason for learning about the past?",
+      "options": [
+        "It helps us to forget our history.",
+        "It proves that old things are always better.",
+        "It shows us that everything was easier before.",
+        "It helps us to understand how life has changed."
       ],
       "marks": 1
     }

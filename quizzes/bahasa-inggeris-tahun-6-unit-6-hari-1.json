@@ -6,8 +6,8 @@
     {
       "q": "Jeans are made of a strong material called ___.",
       "options": [
-        "wood",
         "glass",
+        "wood",
         "denim",
         "leather"
       ],
@@ -17,8 +17,8 @@
       "q": "___ comes from a plant and is used to make T-shirts.",
       "options": [
         "Cotton",
-        "Plastic",
         "Leather",
+        "Plastic",
         "Metal"
       ],
       "marks": 1
@@ -27,8 +27,8 @@
       "q": "We use ___ to change the colour of cloth.",
       "options": [
         "flour",
-        "yarn",
         "seeds",
+        "yarn",
         "dye"
       ],
       "marks": 1
@@ -37,8 +37,8 @@
       "q": "When farmers ___ the rice, they cut and collect it from the field.",
       "options": [
         "harvest",
-        "plant",
         "pack",
+        "plant",
         "water"
       ],
       "marks": 1
@@ -46,10 +46,40 @@
     {
       "q": "Many shoes and belts are made of ___, which comes from animal skin.",
       "options": [
-        "glass",
+        "cotton",
         "leather",
-        "metal",
+        "glass",
+        "metal"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Paper is made from ___.",
+      "options": [
+        "glass",
+        "wood",
+        "plastic",
+        "stone"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which material can break easily if you drop it?",
+      "options": [
+        "glass",
+        "rubber",
+        "wool",
         "cotton"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The opposite of ‘soft’ is ___.",
+      "options": [
+        "light",
+        "smooth",
+        "dark",
+        "hard"
       ],
       "marks": 1
     },
@@ -57,8 +87,8 @@
       "q": "You can see through this bottle because it is made of ___.",
       "options": [
         "wood",
-        "glass",
         "leather",
+        "glass",
         "denim"
       ],
       "marks": 1
@@ -66,80 +96,50 @@
     {
       "q": "A pillow is ___, but a stone is hard.",
       "options": [
-        "soft",
         "strong",
-        "light",
-        "dark"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "About 10,000 litres of water are used to make one pair of jeans. How much water is used to make three pairs?",
-      "options": [
-        "3,000 litres",
-        "13,000 litres",
-        "10,003 litres",
-        "30,000 litres"
+        "soft",
+        "dark",
+        "light"
       ],
       "marks": 1
     },
     {
       "q": "A table that is made of wood is a ___ table.",
       "options": [
+        "woody",
         "woods",
-        "wood",
         "wooden",
-        "woody"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Paper is made from ___.",
-      "options": [
-        "stone",
-        "wood",
-        "glass",
-        "plastic"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Drink cans are usually made of ___.",
-      "options": [
-        "wool",
-        "paper",
-        "metal",
-        "cotton"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which material can break easily if you drop it?",
-      "options": [
-        "wool",
-        "cotton",
-        "rubber",
-        "glass"
+        "wood"
       ],
       "marks": 1
     },
     {
       "q": "Which of these keeps you dry in the rain?",
       "options": [
-        "a plastic raincoat",
         "a cotton T-shirt",
         "a wool hat",
-        "a paper bag"
+        "a paper bag",
+        "a plastic raincoat"
       ],
       "marks": 1
     },
     {
-      "q": "The opposite of ‘soft’ is ___.",
+      "q": "About 10,000 litres of water are used to make one pair of jeans. How much water is used to make three pairs?",
       "options": [
-        "dark",
-        "hard",
-        "light",
-        "smooth"
+        "30,000 litres",
+        "10,003 litres",
+        "3,000 litres",
+        "13,000 litres"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Put the steps in order. I. The cotton is made into cloth. II. Farmers plant cotton seeds. III. The jeans are sold in shops. IV. Farmers harvest the cotton.",
+      "options": [
+        "IV, II, I, III",
+        "II, IV, I, III",
+        "II, I, IV, III",
+        "I, II, III, IV"
       ],
       "marks": 1
     },
@@ -147,9 +147,9 @@
       "q": "Why is it good to wear our jeans for many years?",
       "options": [
         "It makes more rubbish.",
-        "It makes jeans dirty.",
+        "It uses more cotton.",
         "It saves a lot of water.",
-        "It uses more cotton."
+        "It makes jeans dirty."
       ],
       "marks": 1
     }

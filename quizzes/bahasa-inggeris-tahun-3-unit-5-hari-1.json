@@ -14,73 +14,73 @@
       "marks": 1
     },
     {
-      "q": "Which one do you see in a bedroom?",
-      "options": [
-        "a fridge",
-        "a cooker",
-        "a car",
-        "a wardrobe"
-      ],
-      "marks": 1
-    },
-    {
       "q": "We keep milk cold in the ___.",
       "options": [
-        "fridge",
-        "wardrobe",
         "bookcase",
-        "armchair"
+        "armchair",
+        "wardrobe",
+        "fridge"
       ],
       "marks": 1
-    },
-    {
-      "q": "You can see your face in a ___.",
-      "options": [
-        "cushion",
-        "mirror",
-        "cupboard",
-        "carpet"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Read about the house. What is upstairs?",
-      "options": [
-        "the living room and the kitchen",
-        "a green sofa and a cat",
-        "two bedrooms and a bathroom",
-        "four cushions and a clock"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-5-my-new-house/S1_Q13.png"
     },
     {
       "q": "We take a bath in the ___.",
       "options": [
-        "bedroom",
-        "living room",
         "bathroom",
-        "kitchen"
+        "kitchen",
+        "bedroom",
+        "living room"
       ],
       "marks": 1
     },
     {
       "q": "We sleep in the ___.",
       "options": [
-        "bathroom",
-        "garden",
         "kitchen",
-        "bedroom"
+        "bedroom",
+        "bathroom",
+        "garden"
       ],
       "marks": 1
     },
     {
-      "q": "We put our clothes in a ___.",
+      "q": "Which one do you see in a bedroom?",
       "options": [
-        "wardrobe",
+        "a fridge",
+        "a cooker",
+        "a wardrobe",
+        "a car"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "You can see your face in a ___.",
+      "options": [
+        "carpet",
+        "cupboard",
         "mirror",
-        "fridge",
-        "sink"
+        "cushion"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Read about the house. What is upstairs?",
+      "options": [
+        "a green sofa and a cat",
+        "four cushions and a clock",
+        "the living room and the kitchen",
+        "two bedrooms and a bathroom"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-3-unit-5-my-new-house/S1_Q13.png"
+    },
+    {
+      "q": "Mum can’t find her coat. It is upstairs with her other clothes. Where is it?",
+      "options": [
+        "in the wardrobe",
+        "in the fridge",
+        "in the sink",
+        "in the cooker"
       ],
       "marks": 1
     }

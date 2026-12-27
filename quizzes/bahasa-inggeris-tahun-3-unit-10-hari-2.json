@@ -6,10 +6,10 @@
     {
       "q": "good → better → the ___",
       "options": [
-        "most good",
+        "goodest",
         "best",
-        "bettest",
-        "goodest"
+        "most good",
+        "bettest"
       ],
       "marks": 1
     },
@@ -27,40 +27,9 @@
       "q": "Which word is the opposite of ‘slow’?",
       "options": [
         "fast",
-        "ugly",
         "far",
-        "tall"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Look at the table. Who is the tallest?",
-      "options": [
-        "Ali",
-        "Ben",
-        "Chong",
-        "Ali and Ben"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-10-the-world-around-us/S1_Q12.png"
-    },
-    {
-      "q": "Tom is faster than Sam. Sam is faster than Ken. Who is the slowest?",
-      "options": [
-        "Tom and Sam",
-        "Sam",
-        "Tom",
-        "Ken"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Ali is 9, Ben is 10 and Chong is 8. Who is the youngest?",
-      "options": [
-        "Chong",
-        "Ben",
-        "They are the same.",
-        "Ali"
+        "tall",
+        "ugly"
       ],
       "marks": 1
     },
@@ -75,12 +44,43 @@
       "marks": 1
     },
     {
+      "q": "Look at the table. Who is the tallest?",
+      "options": [
+        "Ben",
+        "Ali",
+        "Ali and Ben",
+        "Chong"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-3-unit-10-the-world-around-us/S1_Q12.png"
+    },
+    {
       "q": "happy → happier → the ___",
       "options": [
-        "happyest",
         "happiest",
-        "happier",
-        "most happy"
+        "happyest",
+        "most happy",
+        "happier"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Tom is faster than Sam. Sam is faster than Ken. Who is the slowest?",
+      "options": [
+        "Tom",
+        "Tom and Sam",
+        "Ken",
+        "Sam"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Ali is 9, Ben is 10 and Chong is 8. Who is the youngest?",
+      "options": [
+        "Ali",
+        "Chong",
+        "Ben",
+        "They are the same."
       ],
       "marks": 1
     }

@@ -7,18 +7,18 @@
       "q": "What is the past participle of ‘write’?",
       "options": [
         "written",
-        "writed",
         "wrote",
-        "writing"
+        "writing",
+        "writed"
       ],
       "marks": 1
     },
     {
       "q": "I ___ never travelled by hot-air balloon.",
       "options": [
+        "did",
         "has",
         "am",
-        "did",
         "have"
       ],
       "marks": 1
@@ -27,91 +27,19 @@
       "q": "‘Have you ever ridden a motorbike?’ ‘No, I ___.’",
       "options": [
         "haven’t",
-        "hasn’t",
         "didn’t",
+        "hasn’t",
         "don’t"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "I’ve ___ to Penang twice. It’s a beautiful place.",
-      "options": [
-        "go",
-        "gone",
-        "went",
-        "been"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence is correct?",
-      "options": [
-        "We seen that film yesterday.",
-        "We have seen that film yesterday.",
-        "We saw that film yesterday.",
-        "We have saw that film yesterday."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "This is my first time in London. Which sentence has the same meaning?",
-      "options": [
-        "I was in London last year.",
-        "I’ve never been to London before.",
-        "I’ve gone to London many times.",
-        "I’ve been to London before."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which statement about the trip is true?",
-      "options": [
-        "The uncle’s bicycle has had problems.",
-        "Jason’s bicycle has broken down.",
-        "Jason has often travelled like this.",
-        "They have cycled for five days."
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q25.png"
-    },
-    {
-      "q": "How does Jason feel about the trip?",
-      "options": [
-        "sad but calm",
-        "tired but happy",
-        "angry and hungry",
-        "bored and lonely"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q25.png"
-    },
-    {
-      "q": "‘Have you ever been to Japan?’ ‘No, but I’d love to!’ What do we know about the second speaker?",
-      "options": [
-        "The speaker doesn’t like travelling.",
-        "The speaker lives in Japan now.",
-        "The speaker wants to visit Japan.",
-        "The speaker has just come back from Japan."
       ],
       "marks": 1
     },
     {
       "q": "She has ___ to Sabah three times.",
       "options": [
-        "gone",
         "went",
         "go",
-        "been"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Where’s Dad? He has ___ to the market. He’ll be back soon.",
-      "options": [
-        "go",
         "gone",
-        "been",
-        "went"
+        "been"
       ],
       "marks": 1
     },
@@ -119,39 +47,111 @@
       "q": "Have you ever ___ a camel?",
       "options": [
         "ride",
-        "rode",
+        "riding",
         "ridden",
-        "riding"
+        "rode"
       ],
       "marks": 1
     },
     {
       "q": "We are still on the bus. We haven’t arrived ___.",
       "options": [
+        "ever",
         "yet",
-        "just",
         "already",
-        "ever"
+        "just"
       ],
       "marks": 1
     },
     {
       "q": "‘Have you ever flown in a plane?’ ‘Yes, I ___.’",
       "options": [
-        "did",
         "have",
+        "has",
         "am",
-        "has"
+        "did"
       ],
       "marks": 1
     },
     {
       "q": "What is the past participle of ‘fly’?",
       "options": [
-        "flew",
-        "flying",
+        "flied",
         "flown",
-        "flied"
+        "flying",
+        "flew"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "I’ve ___ to Penang twice. It’s a beautiful place.",
+      "options": [
+        "go",
+        "went",
+        "been",
+        "gone"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which statement about the trip is true?",
+      "options": [
+        "They have cycled for five days.",
+        "Jason’s bicycle has broken down.",
+        "Jason has often travelled like this.",
+        "The uncle’s bicycle has had problems."
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q25.png"
+    },
+    {
+      "q": "How does Jason feel about the trip?",
+      "options": [
+        "angry and hungry",
+        "tired but happy",
+        "bored and lonely",
+        "sad but calm"
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q25.png"
+    },
+    {
+      "q": "Where’s Dad? He has ___ to the market. He’ll be back soon.",
+      "options": [
+        "been",
+        "went",
+        "gone",
+        "go"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence is correct?",
+      "options": [
+        "We saw that film yesterday.",
+        "We seen that film yesterday.",
+        "We have seen that film yesterday.",
+        "We have saw that film yesterday."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "This is my first time in London. Which sentence has the same meaning?",
+      "options": [
+        "I’ve gone to London many times.",
+        "I’ve never been to London before.",
+        "I’ve been to London before.",
+        "I was in London last year."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Have you ever been to Japan?’ ‘No, but I’d love to!’ What do we know about the second speaker?",
+      "options": [
+        "The speaker doesn’t like travelling.",
+        "The speaker has just come back from Japan.",
+        "The speaker wants to visit Japan.",
+        "The speaker lives in Japan now."
       ],
       "marks": 1
     }

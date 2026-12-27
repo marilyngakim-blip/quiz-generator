@@ -6,8 +6,8 @@
     {
       "q": "A painting, drawing or photo of a person is a ___.",
       "options": [
-        "calculator",
         "possession",
+        "calculator",
         "cottage",
         "portrait"
       ],
@@ -16,9 +16,9 @@
     {
       "q": "In the past, rich families had ___ who cooked and cleaned for them.",
       "options": [
-        "visitors",
-        "sailors",
         "soldiers",
+        "sailors",
+        "visitors",
         "servants"
       ],
       "marks": 1
@@ -27,19 +27,19 @@
       "q": "Wear your thick coat! It’s ___ outside.",
       "options": [
         "freezing",
-        "dusty",
+        "sunny",
         "boiling",
-        "sunny"
+        "dusty"
       ],
       "marks": 1
     },
     {
       "q": "They ___ a hole in the garden yesterday.",
       "options": [
-        "digged",
+        "digging",
         "dig",
         "dug",
-        "digging"
+        "digged"
       ],
       "marks": 1
     },
@@ -64,11 +64,31 @@
       "marks": 1
     },
     {
+      "q": "In the past, people washed their clothes ___.",
+      "options": [
+        "with a washing machine",
+        "with a vacuum cleaner",
+        "by hand",
+        "with a dishwasher"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What is the past tense of ‘bury’?",
+      "options": [
+        "buryed",
+        "buried",
+        "burried",
+        "bury"
+      ],
+      "marks": 1
+    },
+    {
       "q": "There was a big fire and the old wooden house ___.",
       "options": [
+        "burned down",
         "tidied up",
         "dug up",
-        "burned down",
         "switched on"
       ],
       "marks": 1
@@ -84,52 +104,12 @@
       "marks": 1
     },
     {
-      "q": "Mr Brock lived 300 years ago. Which sentence is from the WRONG time?",
-      "options": [
-        "He switched on the lamp to read.",
-        "He rode his horse to the village.",
-        "He wrote a letter with pen and ink.",
-        "He lit a candle and read his book."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "During the fire, soldiers pulled down some houses in front of it. Why?",
-      "options": [
-        "to punish the owners",
-        "to stop the fire spreading",
-        "to look for hidden cheese",
-        "to build a new palace"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Samuel buried a block of cheese in his garden during the fire. What does this tell us?",
-      "options": [
-        "The cheese was old and bad.",
-        "He didn’t like cheese at all.",
-        "He wanted to feed the birds.",
-        "The cheese was valuable to him."
-      ],
-      "marks": 1
-    },
-    {
       "q": "Long ago, people cooked food over a ___ because there were no electric cookers.",
       "options": [
         "phone",
-        "wood fire",
         "calculator",
-        "fridge"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "In the past, people washed their clothes ___.",
-      "options": [
-        "with a washing machine",
-        "with a vacuum cleaner",
-        "by hand",
-        "with a dishwasher"
+        "fridge",
+        "wood fire"
       ],
       "marks": 1
     },
@@ -138,18 +118,38 @@
       "options": [
         "aeroplane",
         "horse and carriage",
-        "motorbike",
-        "electric train"
+        "electric train",
+        "motorbike"
       ],
       "marks": 1
     },
     {
-      "q": "What is the past tense of ‘bury’?",
+      "q": "Mr Brock lived 300 years ago. Which sentence is from the WRONG time?",
       "options": [
-        "buryed",
-        "burried",
-        "buried",
-        "bury"
+        "He lit a candle and read his book.",
+        "He wrote a letter with pen and ink.",
+        "He switched on the lamp to read.",
+        "He rode his horse to the village."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "During the fire, soldiers pulled down some houses in front of it. Why?",
+      "options": [
+        "to look for hidden cheese",
+        "to stop the fire spreading",
+        "to build a new palace",
+        "to punish the owners"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Samuel buried a block of cheese in his garden during the fire. What does this tell us?",
+      "options": [
+        "He didn’t like cheese at all.",
+        "The cheese was old and bad.",
+        "The cheese was valuable to him.",
+        "He wanted to feed the birds."
       ],
       "marks": 1
     }

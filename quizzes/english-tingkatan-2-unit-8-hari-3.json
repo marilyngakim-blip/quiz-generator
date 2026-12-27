@@ -16,8 +16,8 @@
     {
       "q": "Why isn’t Daniel’s mother happy about the socks?",
       "options": [
-        "They are too expensive.",
         "They are the wrong colour.",
+        "They are too expensive.",
         "They belong to his coach.",
         "They are old and full of holes."
       ],
@@ -25,63 +25,22 @@
       "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q25.png"
     },
     {
-      "q": "What does the coach believe?",
-      "options": [
-        "Hard training helps Daniel to win.",
-        "Daniel should buy new socks.",
-        "Daniel should stop playing.",
-        "Lucky socks help Daniel to win."
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q25.png"
-    },
-    {
-      "q": "In Britain, people say that some of these bring BAD luck. Which ones? I. walking under a ladder II. breaking a mirror III. picking a four-leaf clover IV. opening an umbrella indoors",
-      "options": [
-        "II, III and IV",
-        "I, II and III",
-        "I, II and IV",
-        "I, III and IV"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Many athletes follow the same routine because it helps them relax.’ What can we conclude?",
-      "options": [
-        "Relaxed athletes don’t need to train.",
-        "A routine can help an athlete feel calm.",
-        "Athletes never change their routine.",
-        "A routine makes an athlete win every match."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Sara broke a mirror on Monday. On Tuesday she failed her test because she hadn’t studied. What was the real reason that she failed?",
-      "options": [
-        "She was unlucky.",
-        "It was a Tuesday.",
-        "She broke a mirror.",
-        "She didn’t study."
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which thing do people in Britain say brings GOOD luck?",
       "options": [
-        "walking under a ladder",
-        "a broken mirror",
         "a four-leaf clover",
-        "an umbrella opened indoors"
+        "an umbrella opened indoors",
+        "a broken mirror",
+        "walking under a ladder"
       ],
       "marks": 1
     },
     {
       "q": "‘Shall we play tennis tomorrow?’ Which reply AGREES with the suggestion?",
       "options": [
-        "That’s a great idea!",
-        "Maybe another time.",
+        "No, I don’t want to.",
         "I’m afraid I can’t.",
-        "No, I don’t want to."
+        "That’s a great idea!",
+        "Maybe another time."
       ],
       "marks": 1
     },
@@ -89,19 +48,19 @@
       "q": "Which reply says no to a suggestion politely?",
       "options": [
         "No way!",
+        "Sorry, I can’t. I’m busy on Saturday.",
         "That’s boring!",
-        "Never ask me again.",
-        "Sorry, I can’t. I’m busy on Saturday."
+        "That’s boring! I don’t want to go with you."
       ],
       "marks": 1
     },
     {
       "q": "What does the emoticon 😊 usually show in an email?",
       "options": [
-        "The writer is happy.",
-        "The writer is angry.",
         "The writer is sad.",
-        "The writer is bored."
+        "The writer is angry.",
+        "The writer is bored.",
+        "The writer is happy."
       ],
       "marks": 1
     },
@@ -116,12 +75,33 @@
       "marks": 1
     },
     {
+      "q": "What is the best way to do well in a competition?",
+      "options": [
+        "Practise regularly and prepare well.",
+        "Find a four-leaf clover.",
+        "Wear the same socks every day.",
+        "Never walk under a ladder."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What does the coach believe?",
+      "options": [
+        "Daniel should stop playing.",
+        "Daniel should buy new socks.",
+        "Lucky socks help Daniel to win.",
+        "Hard training helps Daniel to win."
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q25.png"
+    },
+    {
       "q": "The coach says, ‘You win because you train hard.’ What does the coach mean?",
       "options": [
-        "Only lucky people win.",
         "Success comes from practice, not luck.",
-        "Luck is the most important thing.",
-        "Training is not useful."
+        "Only lucky people win.",
+        "Training is not useful.",
+        "Luck is the most important thing."
       ],
       "marks": 1
     },
@@ -138,20 +118,40 @@
     {
       "q": "Which sentence describes a SUPERSTITION?",
       "options": [
-        "Training hard helps you win.",
+        "Sleep is good for your body.",
         "Opening an umbrella indoors brings bad luck.",
         "Breakfast gives you energy.",
-        "Sleep is good for your body."
+        "Training hard every day helps you to win."
       ],
       "marks": 1
     },
     {
-      "q": "What is the best way to do well in a competition?",
+      "q": "In Britain, people say that some of these bring BAD luck. Which ones? I. walking under a ladder II. breaking a mirror III. picking a four-leaf clover IV. opening an umbrella indoors",
       "options": [
-        "Practise regularly and prepare well.",
-        "Find a four-leaf clover.",
-        "Wear the same socks every day.",
-        "Never walk under a ladder."
+        "I, II and III",
+        "I, III and IV",
+        "I, II and IV",
+        "II, III and IV"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Many athletes follow the same routine because it helps them relax.’ What can we conclude?",
+      "options": [
+        "A routine makes an athlete win every match.",
+        "A routine can help an athlete feel calm.",
+        "Relaxed athletes don’t need to train.",
+        "Athletes never change their routine."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Sara broke a mirror on Monday. On Tuesday she failed her test because she hadn’t studied. What was the real reason that she failed?",
+      "options": [
+        "She didn’t study.",
+        "It was a Tuesday.",
+        "She was unlucky.",
+        "She broke a mirror."
       ],
       "marks": 1
     }

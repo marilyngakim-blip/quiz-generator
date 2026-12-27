@@ -8,8 +8,8 @@
       "options": [
         "It’s half past four.",
         "It’s a quarter past four.",
-        "It’s a quarter to four.",
-        "It’s four o’clock."
+        "It’s four o’clock.",
+        "It’s a quarter to four."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-7-out-and-about/S1_Q5.png"
@@ -17,61 +17,19 @@
     {
       "q": "Look left and right before you ___ the street.",
       "options": [
-        "cut",
+        "throw",
         "pick",
         "cross",
-        "throw"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Look at the map. You go straight from the school and turn left. Where are you?",
-      "options": [
-        "at the museum",
-        "at the park",
-        "at the library",
-        "at the school"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-7-out-and-about/S1_Q13.png"
-    },
-    {
-      "q": "You go straight from the school and you don’t turn. Where are you now?",
-      "options": [
-        "at the library",
-        "at the hospital",
-        "at the museum",
-        "at the park"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-7-out-and-about/S1_Q13.png"
-    },
-    {
-      "q": "The film starts at a quarter past four. It’s four o’clock now. How many minutes must we wait?",
-      "options": [
-        "10",
-        "15",
-        "30",
-        "45"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "We help one another in our team. We practise together and we win the match! What do we learn?",
-      "options": [
-        "Work together to win.",
-        "Winning is easy for everyone.",
-        "Never help your friends.",
-        "Play alone all the time."
+        "cut"
       ],
       "marks": 1
     },
     {
       "q": "It’s 6.15. It’s a quarter ___ six.",
       "options": [
-        "past",
-        "half",
         "o’clock",
+        "half",
+        "past",
         "to"
       ],
       "marks": 1
@@ -79,10 +37,52 @@
     {
       "q": "It’s 8.45. It’s a quarter to ___.",
       "options": [
-        "ten",
-        "seven",
         "eight",
+        "seven",
+        "ten",
         "nine"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Look at the map. You go straight from the school and turn left. Where are you?",
+      "options": [
+        "at the museum",
+        "at the library",
+        "at the school",
+        "at the park"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-3-unit-7-out-and-about/S1_Q13.png"
+    },
+    {
+      "q": "You go straight from the school and you don’t turn. Where are you now?",
+      "options": [
+        "at the park",
+        "at the library",
+        "at the museum",
+        "at the hospital"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-3-unit-7-out-and-about/S1_Q13.png"
+    },
+    {
+      "q": "The film starts at a quarter past four. It’s four o’clock now. How many minutes must we wait?",
+      "options": [
+        "15",
+        "45",
+        "30",
+        "10"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "We help one another in our team. We practise together and we win the match! What do we learn?",
+      "options": [
+        "Winning is easy for everyone.",
+        "Play alone all the time.",
+        "Never help your friends.",
+        "Work together to win."
       ],
       "marks": 1
     }

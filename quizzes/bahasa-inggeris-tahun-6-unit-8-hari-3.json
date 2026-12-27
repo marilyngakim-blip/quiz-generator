@@ -6,9 +6,9 @@
     {
       "q": "The lesson that we learn from a story is its ___.",
       "options": [
-        "title",
-        "setting",
         "character",
+        "setting",
+        "title",
         "moral"
       ],
       "marks": 1
@@ -18,26 +18,16 @@
       "options": [
         "summary",
         "setting",
-        "ending",
-        "moral"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘I opened the old box and my hands began to shake.’ Which point of view is this?",
-      "options": [
-        "third person",
-        "no person",
-        "second person",
-        "first person"
+        "moral",
+        "ending"
       ],
       "marks": 1
     },
     {
       "q": "Why was the king furious at first?",
       "options": [
-        "The cup was full of water.",
         "The cup was broken.",
+        "The cup was full of water.",
         "The cup was too expensive.",
         "The cup looked too plain."
       ],
@@ -47,10 +37,10 @@
     {
       "q": "What happened to the golden cups in the desert?",
       "options": [
-        "They fell into the sand.",
-        "They became very hot.",
         "A servant sold them.",
-        "A thief stole them."
+        "They fell into the sand.",
+        "A thief stole them.",
+        "They became very hot."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-8-tell-me-a-story/S1_Q25.png"
@@ -59,20 +49,62 @@
       "q": "What did Suri do at the end of the story?",
       "options": [
         "She broke the clay cup.",
-        "She shouted at the king.",
         "She forgave the king.",
-        "She asked for more gold."
+        "She asked for more gold.",
+        "She shouted at the king."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-8-tell-me-a-story/S1_Q25.png"
     },
     {
+      "q": "Look at the books. Farah says, ‘I love stories about machines and the future.’ Which book is best for her?",
+      "options": [
+        "The Last Drum",
+        "The Silent Island",
+        "Robot 9",
+        "none of these books"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-8-tell-me-a-story/S1_Q36.png"
+    },
+    {
+      "q": "Jason enjoys history and brave heroes. Which book is best for him?",
+      "options": [
+        "The Last Drum",
+        "The Silent Island",
+        "Robot 9",
+        "none of these books"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-8-tell-me-a-story/S1_Q36.png"
+    },
+    {
+      "q": "‘She ran into the forest. She was afraid.’ Which point of view is this?",
+      "options": [
+        "first person",
+        "third person",
+        "a diary",
+        "a play script"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘I opened the old box and my hands began to shake.’ Which point of view is this?",
+      "options": [
+        "first person",
+        "no person",
+        "third person",
+        "second person"
+      ],
+      "marks": 1
+    },
+    {
       "q": "What is the moral of the story?",
       "options": [
-        "Don’t judge things only by how they look.",
-        "Gold is the most useful thing in the world.",
         "Never travel across a hot desert alone.",
-        "Always ask for money before you work."
+        "Always ask for money before you work.",
+        "Don’t judge things only by how they look.",
+        "Gold is the most useful thing in the world."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-8-tell-me-a-story/S1_Q25.png"
@@ -80,13 +112,23 @@
     {
       "q": "How do we know that the story is told in the third person?",
       "options": [
+        "The narrator talks to the reader.",
         "The narrator is the king.",
         "The narrator uses ‘he’ and ‘she’.",
-        "The narrator talks to the reader.",
         "The narrator uses ‘I’ and ‘we’."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-8-tell-me-a-story/S1_Q25.png"
+    },
+    {
+      "q": "The person or animal that a story is mostly about is the ___.",
+      "options": [
+        "setting",
+        "main character",
+        "summary",
+        "moral"
+      ],
+      "marks": 1
     },
     {
       "q": "Complete the summary: ‘A king wanted a clay cup, but ___, so he sent it away. Then he learnt that he was wrong.’",
@@ -102,62 +144,20 @@
     {
       "q": "Put the events in order. I. A real lion comes, but nobody helps. II. A boy looks after some goats. III. He shouts ‘Lion!’ as a joke. IV. His parents run to help and are angry.",
       "options": [
-        "II, IV, III, I",
-        "I, III, II, IV",
+        "III, II, IV, I",
         "II, III, IV, I",
-        "III, II, IV, I"
+        "II, IV, III, I",
+        "I, III, II, IV"
       ],
       "marks": 1
-    },
-    {
-      "q": "Look at the books. Farah says, ‘I love stories about machines and the future.’ Which book is best for her?",
-      "options": [
-        "The Silent Island",
-        "none of these books",
-        "Robot 9",
-        "The Last Drum"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-8-tell-me-a-story/S1_Q36.png"
-    },
-    {
-      "q": "Jason enjoys history and brave heroes. Which book is best for him?",
-      "options": [
-        "The Silent Island",
-        "The Last Drum",
-        "Robot 9",
-        "none of these books"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-8-tell-me-a-story/S1_Q36.png"
     },
     {
       "q": "An emperor was angry because an artist painted a perfect swan in two minutes. Later he found thousands of swan paintings in the artist’s room. What did he understand?",
       "options": [
-        "The artist had practised for a long time.",
-        "The artist had been lazy all the time.",
         "The artist wanted to leave the palace.",
+        "The artist had been lazy all the time.",
+        "The artist had practised for a long time.",
         "The artist didn’t like painting swans."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The person or animal that a story is mostly about is the ___.",
-      "options": [
-        "setting",
-        "main character",
-        "moral",
-        "summary"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘She ran into the forest. She was afraid.’ Which point of view is this?",
-      "options": [
-        "a play script",
-        "first person",
-        "third person",
-        "a diary"
       ],
       "marks": 1
     }

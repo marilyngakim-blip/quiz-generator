@@ -16,60 +16,30 @@
     {
       "q": "We ___ visited Toronto twice.",
       "options": [
-        "are",
+        "did",
         "have",
-        "has",
-        "did"
+        "are",
+        "has"
       ],
       "marks": 1
     },
     {
       "q": "What is the past participle of ‘fly’?",
       "options": [
-        "flying",
-        "flew",
         "flied",
+        "flew",
+        "flying",
         "flown"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Have you ever slept in a tent?’ ‘Yes, I ___.’",
-      "options": [
-        "do",
-        "has",
-        "have",
-        "did"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Put the words in the correct order: ever / been / camping / Have / you",
-      "options": [
-        "Have you ever been camping?",
-        "You have ever been camping?",
-        "Have you been ever camping?",
-        "Have ever you been camping?"
       ],
       "marks": 1
     },
     {
       "q": "I’ve ___ a blog about my trip.",
       "options": [
-        "wrote",
         "write",
+        "writing",
         "written",
-        "writing"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which verb has a past participle that is different from its past simple?",
-      "options": [
-        "sleep",
-        "play",
-        "make",
-        "see"
+        "wrote"
       ],
       "marks": 1
     },
@@ -77,19 +47,89 @@
       "q": "Which sentences use the present perfect? I. I’ve tried skiing. II. She went to Paris. III. They have never flown. IV. Has he eaten yet?",
       "options": [
         "I, III and IV",
-        "I, II and IV",
         "I, II and III",
-        "II, III and IV"
+        "II, III and IV",
+        "I, II and IV"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Have you ever ___ a horse?",
+      "options": [
+        "riding",
+        "ride",
+        "ridden",
+        "rode"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "I have never ___ durian.",
+      "options": [
+        "eating",
+        "eat",
+        "ate",
+        "eaten"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What is the past participle of ‘write’?",
+      "options": [
+        "written",
+        "wrote",
+        "writed",
+        "writing"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Have you ever slept in a tent?’ ‘Yes, I ___.’",
+      "options": [
+        "have",
+        "has",
+        "do",
+        "did"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Put the words in the correct order: ever / been / camping / Have / you",
+      "options": [
+        "Have you been ever camping?",
+        "Have you ever been camping?",
+        "Have ever you been camping?",
+        "You have ever been camping?"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which verb has a past participle that is different from its past simple?",
+      "options": [
+        "make",
+        "play",
+        "see",
+        "sleep"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Has she ever flown in a helicopter?’ ‘No, she ___.’",
+      "options": [
+        "hasn’t",
+        "didn’t",
+        "haven’t",
+        "isn’t"
       ],
       "marks": 1
     },
     {
       "q": "Study the table. Who should get the job as a coach?",
       "options": [
-        "Jessica",
-        "Ravi",
         "Nadia",
-        "Marcus"
+        "Ravi",
+        "Marcus",
+        "Jessica"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-3-adventure-time/S1_Q32.png"
@@ -108,50 +148,10 @@
     {
       "q": "Ahmad has been to three countries. Bella has been to five. Chen has been to two more countries than Ahmad. Who has visited the most countries?",
       "options": [
-        "Bella only",
         "Chen only",
-        "Bella and Chen",
-        "Ahmad and Bella"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Have you ever ___ a horse?",
-      "options": [
-        "ridden",
-        "rode",
-        "ride",
-        "riding"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "I have never ___ durian.",
-      "options": [
-        "eat",
-        "ate",
-        "eating",
-        "eaten"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Has she ever flown in a helicopter?’ ‘No, she ___.’",
-      "options": [
-        "haven’t",
-        "hasn’t",
-        "isn’t",
-        "didn’t"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is the past participle of ‘write’?",
-      "options": [
-        "wrote",
-        "writed",
-        "writing",
-        "written"
+        "Bella only",
+        "Ahmad and Bella",
+        "Bella and Chen"
       ],
       "marks": 1
     }

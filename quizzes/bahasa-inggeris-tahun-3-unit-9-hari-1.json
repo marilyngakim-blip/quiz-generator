@@ -7,8 +7,8 @@
       "q": "Today I eat fish. Yesterday I ___ chicken.",
       "options": [
         "eated",
-        "eat",
         "eating",
+        "eat",
         "ate"
       ],
       "marks": 1
@@ -26,10 +26,20 @@
     {
       "q": "We ___ our bags before the holiday.",
       "options": [
-        "cooked",
-        "packed",
         "caught",
+        "packed",
+        "cooked",
         "sailed"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Today I go to school. Yesterday I ___ to the park.",
+      "options": [
+        "going",
+        "went",
+        "goed",
+        "go"
       ],
       "marks": 1
     },
@@ -37,19 +47,19 @@
       "q": "Greg ___ a big fish last Sunday.",
       "options": [
         "catch",
+        "catches",
         "caught",
-        "catching",
-        "catches"
+        "catching"
       ],
       "marks": 1
     },
     {
       "q": "What did they do at the museum?",
       "options": [
-        "They sailed a boat.",
         "They caught a fish.",
+        "They swam in a pool.",
         "They bought postcards.",
-        "They swam in a pool."
+        "They sailed a boat."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-9-on-holiday/S1_Q12.png"
@@ -57,30 +67,20 @@
     {
       "q": "Which sentence is about the past?",
       "options": [
-        "I am going to Mexico now.",
-        "I go to Mexico every July.",
         "I went to Mexico in July.",
-        "I want to go to Mexico."
+        "I want to go to Mexico.",
+        "I am going to Mexico now.",
+        "I go to Mexico every July."
       ],
       "marks": 1
     },
     {
-      "q": "Today I go to school. Yesterday I ___ to the park.",
+      "q": "Which sentence about last weekend is correct?",
       "options": [
-        "went",
-        "going",
-        "go",
-        "goed"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Last week Mum ___ a new bag.",
-      "options": [
-        "buyed",
-        "buy",
-        "buys",
-        "bought"
+        "We went to the beach and swim in the sea.",
+        "We go to the beach and swam in the sea.",
+        "We goed to the beach and swam in the sea.",
+        "We went to the beach and swam in the sea."
       ],
       "marks": 1
     }

@@ -17,18 +17,18 @@
       "q": "A ___ flies planes or helicopters.",
       "options": [
         "pilot",
+        "dentist",
         "farmer",
-        "vet",
-        "dentist"
+        "vet"
       ],
       "marks": 1
     },
     {
       "q": "A ___ takes care of plants in a park or a garden.",
       "options": [
+        "paramedic",
         "vet",
         "pilot",
-        "paramedic",
         "gardener"
       ],
       "marks": 1
@@ -36,20 +36,20 @@
     {
       "q": "We buy and eat our lunch in the school ___.",
       "options": [
-        "locker",
-        "canteen",
         "gym",
-        "cloakroom"
+        "canteen",
+        "cloakroom",
+        "locker"
       ],
       "marks": 1
     },
     {
       "q": "You can hang your jacket in the ___.",
       "options": [
-        "gym",
+        "battery",
         "cloakroom",
-        "canteen",
-        "battery"
+        "gym",
+        "canteen"
       ],
       "marks": 1
     },
@@ -57,9 +57,9 @@
       "q": "We play basketball indoors in the school ___.",
       "options": [
         "canteen",
-        "cloakroom",
+        "library",
         "gym",
-        "library"
+        "cloakroom"
       ],
       "marks": 1
     },
@@ -67,18 +67,28 @@
       "q": "People and machines make things in a ___.",
       "options": [
         "factory",
-        "locker",
         "canteen",
-        "cloakroom"
+        "cloakroom",
+        "locker"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A ___ looks after the animals at a zoo.",
+      "options": [
+        "zookeeper",
+        "pilot",
+        "waiter",
+        "librarian"
       ],
       "marks": 1
     },
     {
       "q": "Vanilla, chocolate and durian are ice cream ___.",
       "options": [
-        "flavours",
         "spoons",
         "batteries",
+        "flavours",
         "lockers"
       ],
       "marks": 1
@@ -86,10 +96,30 @@
     {
       "q": "‘My job is very rewarding.’ What does this mean?",
       "options": [
-        "It is far from my house.",
         "It is easy and boring.",
-        "It makes me feel good.",
-        "It gives me no free time."
+        "It gives me no free time.",
+        "It is far from my house.",
+        "It makes me feel good."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Farid moves the turtle eggs to a ___ place.",
+      "options": [
+        "dangerous",
+        "crowded",
+        "safe",
+        "noisy"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A person who is kind and does things for others is ___.",
+      "options": [
+        "lazy",
+        "rude",
+        "careless",
+        "helpful"
       ],
       "marks": 1
     },
@@ -97,59 +127,29 @@
       "q": "Why must a paramedic make decisions quickly?",
       "options": [
         "Hospitals close at noon.",
+        "People may be in danger.",
         "The work is not important.",
-        "Ambulances are very noisy.",
-        "People may be in danger."
+        "Ambulances are very noisy."
       ],
       "marks": 1
     },
     {
-      "q": "A ___ helps sick people in a hospital and works with doctors.",
+      "q": "Daniel loves animals, but he is afraid of flying and he doesn’t want to work indoors. Which job is the best for him?",
       "options": [
-        "pilot",
         "chef",
-        "nurse",
-        "gardener"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A ___ looks after the animals at a zoo.",
-      "options": [
-        "librarian",
-        "waiter",
         "pilot",
+        "librarian",
         "zookeeper"
       ],
       "marks": 1
     },
     {
-      "q": "Farid moves the turtle eggs to a ___ place.",
+      "q": "A pilot, a nurse and a paramedic all say, ‘I sometimes work at night.’ What can we understand from this?",
       "options": [
-        "crowded",
-        "safe",
-        "noisy",
-        "dangerous"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Where do we borrow books at school?",
-      "options": [
-        "in the canteen",
-        "in the gym",
-        "in the cloakroom",
-        "in the library"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A person who is kind and does things for others is ___.",
-      "options": [
-        "helpful",
-        "rude",
-        "lazy",
-        "careless"
+        "Some jobs must be done at any time of the day.",
+        "People who work at night never sleep.",
+        "Only pilots work during the day.",
+        "All jobs finish at midnight."
       ],
       "marks": 1
     }

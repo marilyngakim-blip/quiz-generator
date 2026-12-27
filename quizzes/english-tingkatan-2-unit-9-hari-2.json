@@ -6,19 +6,19 @@
     {
       "q": "You have a high fever. You ___ see a doctor.",
       "options": [
+        "shouldn’t",
         "don’t",
-        "mustn’t",
         "should",
-        "shouldn’t"
+        "mustn’t"
       ],
       "marks": 1
     },
     {
       "q": "You ___ eat so many sweets. They are bad for your teeth.",
       "options": [
-        "must",
-        "need to",
         "should",
+        "need to",
+        "must",
         "shouldn’t"
       ],
       "marks": 1
@@ -26,33 +26,103 @@
     {
       "q": "Students ___ use their phones in the exam. It is not allowed.",
       "options": [
-        "should",
+        "have to",
         "must",
         "mustn’t",
-        "have to"
+        "should"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "You have a toothache. You ___ see a dentist.",
+      "options": [
+        "don’t have to",
+        "mustn’t",
+        "should",
+        "shouldn’t"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "You ___ stay up so late. You will be tired tomorrow.",
+      "options": [
+        "shouldn’t",
+        "should",
+        "have to",
+        "must"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "All students ___ wear a helmet on the cycling trip. It’s a school rule.",
+      "options": [
+        "must",
+        "mustn’t",
+        "shouldn’t",
+        "might"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘I’m always tired.’ ‘___ go to bed earlier?’",
+      "options": [
+        "Do you why",
+        "Why don’t you",
+        "Why not you",
+        "Why you don’t"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What is the best advice for someone with sunburn?",
+      "options": [
+        "You shouldn’t drink any water.",
+        "You should lie on the beach all day.",
+        "You must play football at noon.",
+        "You should stay out of the sun."
       ],
       "marks": 1
     },
     {
       "q": "Which sentence is a rule, not advice?",
       "options": [
-        "You should eat less fast food.",
         "You could try a new hobby.",
-        "You must wear a school uniform.",
-        "You should go to bed early."
+        "You should eat less fast food.",
+        "You should go to bed early.",
+        "You must wear a school uniform."
       ],
       "marks": 1
     },
     {
       "q": "Read the notice. Which activity is NOT allowed on the trail?",
       "options": [
-        "swimming in the river",
-        "starting at eight in the morning",
         "carrying a lot of water",
-        "wearing long sleeves"
+        "swimming in the river",
+        "wearing long sleeves",
+        "starting at eight in the morning"
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-9-take-care/S1_Q31.png"
+    },
+    {
+      "q": "Which sentence gives ADVICE?",
+      "options": [
+        "Students must wear uniforms.",
+        "You should drink more water.",
+        "You mustn’t smoke here.",
+        "You must stop at a red light."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A sign says, ‘No swimming in the river.’ Which sentence has the same meaning?",
+      "options": [
+        "You mustn’t swim in the river.",
+        "You must swim in the river.",
+        "You don’t have to swim in the river.",
+        "You should swim in the river."
+      ],
+      "marks": 1
     },
     {
       "q": "Which of these is advice, not a rule?",
@@ -68,90 +138,20 @@
     {
       "q": "Which sentence has a grammar mistake?",
       "options": [
+        "You shouldn’t reply to the bully.",
         "You should tell your teacher about it.",
         "You mustn’t to forward nasty messages.",
-        "You must keep your password secret.",
-        "You shouldn’t reply to the bully."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "You have a toothache. You ___ see a dentist.",
-      "options": [
-        "mustn’t",
-        "shouldn’t",
-        "don’t have to",
-        "should"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "You ___ stay up so late. You will be tired tomorrow.",
-      "options": [
-        "have to",
-        "should",
-        "must",
-        "shouldn’t"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "All students ___ wear a helmet on the cycling trip. It’s a school rule.",
-      "options": [
-        "shouldn’t",
-        "must",
-        "mustn’t",
-        "might"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘I’m always tired.’ ‘___ go to bed earlier?’",
-      "options": [
-        "Why not you",
-        "Why don’t you",
-        "Do you why",
-        "Why you don’t"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence gives ADVICE?",
-      "options": [
-        "You should drink more water.",
-        "You mustn’t smoke here.",
-        "Students must wear uniforms.",
-        "You must stop at a red light."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A sign says, ‘No swimming in the river.’ Which sentence has the same meaning?",
-      "options": [
-        "You mustn’t swim in the river.",
-        "You should swim in the river.",
-        "You don’t have to swim in the river.",
-        "You must swim in the river."
+        "You must keep your password secret."
       ],
       "marks": 1
     },
     {
       "q": "‘You don’t have to bring food.’ What does this mean?",
       "options": [
-        "You must bring food.",
         "You are not allowed to bring food.",
         "It is not necessary to bring food.",
+        "You must bring food.",
         "You should bring a lot of food."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is the best advice for someone with sunburn?",
-      "options": [
-        "You should lie on the beach all day.",
-        "You should stay out of the sun.",
-        "You must play football at noon.",
-        "You shouldn’t drink any water."
       ],
       "marks": 1
     }

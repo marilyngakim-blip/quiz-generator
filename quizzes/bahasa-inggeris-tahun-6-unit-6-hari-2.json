@@ -6,19 +6,19 @@
     {
       "q": "Cotton ___ grown in India.",
       "options": [
-        "are",
+        "be",
         "is",
-        "do",
-        "be"
+        "are",
+        "do"
       ],
       "marks": 1
     },
     {
       "q": "These jeans ___ washed with stones.",
       "options": [
-        "is",
-        "are",
         "has",
+        "are",
+        "is",
         "do"
       ],
       "marks": 1
@@ -27,107 +27,44 @@
       "q": "‘What’s it made ___?’ ‘It’s made of wood.’",
       "options": [
         "for",
-        "by",
+        "to",
         "of",
-        "to"
+        "by"
       ],
       "marks": 1
     },
     {
       "q": "Which sentence is in the passive?",
       "options": [
-        "She baked bread yesterday.",
-        "Bread is baked every morning.",
         "They are baking some bread.",
+        "Bread is baked every morning.",
+        "She baked bread yesterday.",
         "The baker bakes the bread."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘They sell fresh fish here.’ Choose the correct passive sentence.",
-      "options": [
-        "Fresh fish are selling here.",
-        "Fresh fish is sell here.",
-        "Fresh fish is sells here.",
-        "Fresh fish is sold here."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence is correct?",
-      "options": [
-        "The T-shirts are take to the shops.",
-        "The T-shirts are taken to the shops.",
-        "The T-shirts is taken to the shops.",
-        "The T-shirts are took to the shops."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which noun comes from the verb ‘explode’?",
-      "options": [
-        "explodation",
-        "explotion",
-        "explosion",
-        "explodement"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The teacher ___ the children. A good ___ is important.",
-      "options": [
-        "educates / education",
-        "educate / education",
-        "education / educates",
-        "educates / educasion"
       ],
       "marks": 1
     },
     {
       "q": "‘What’s it used for?’ ‘___’",
       "options": [
-        "It’s used for opening bottles.",
-        "It’s made of metal.",
         "It’s on the kitchen table.",
-        "It’s from my grandfather."
+        "It’s made of metal.",
+        "It’s from my grandfather.",
+        "It’s used for opening bottles."
       ],
       "marks": 1
     },
     {
-      "q": "Look at the infographic. What happens just after the beans are dried?",
-      "options": [
-        "They are harvested.",
-        "They are packed.",
-        "They are roasted.",
-        "They are poured."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q25.png"
-    },
-    {
-      "q": "When are milk and sugar added?",
-      "options": [
-        "after the beans are ground into a paste",
-        "before the beans are roasted",
-        "before the beans are dried in the sun",
-        "after the bars are packed"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q25.png"
-    },
-    {
-      "q": "Complete the sentence about step 7: ‘The paste ___ into moulds.’",
-      "options": [
-        "be poured",
-        "are poured",
-        "is pour",
-        "is poured"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q25.png"
-    },
-    {
       "q": "Rice ___ grown in Kedah.",
+      "options": [
+        "be",
+        "is",
+        "are",
+        "am"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "These cars ___ made in Japan.",
       "options": [
         "is",
         "be",
@@ -137,24 +74,87 @@
       "marks": 1
     },
     {
-      "q": "These cars ___ made in Japan.",
+      "q": "‘People speak English here.’ Choose the passive sentence.",
       "options": [
-        "be",
-        "am",
-        "is",
-        "are"
+        "English is spoken here.",
+        "English are spoken here.",
+        "English speaks here.",
+        "English is speak here."
       ],
       "marks": 1
     },
     {
-      "q": "‘People speak English here.’ Choose the passive sentence.",
+      "q": "‘They sell fresh fish here.’ Choose the correct passive sentence.",
       "options": [
-        "English are spoken here.",
-        "English speaks here.",
-        "English is speak here.",
-        "English is spoken here."
+        "Fresh fish is sold here.",
+        "Fresh fish are selling here.",
+        "Fresh fish is sell here.",
+        "Fresh fish is sells here."
       ],
       "marks": 1
+    },
+    {
+      "q": "Which noun comes from the verb ‘explode’?",
+      "options": [
+        "explotion",
+        "explodation",
+        "explosion",
+        "explodement"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Look at the infographic. What happens just after the beans are dried?",
+      "options": [
+        "They are roasted.",
+        "They are poured.",
+        "They are harvested.",
+        "They are packed."
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q25.png"
+    },
+    {
+      "q": "When are milk and sugar added?",
+      "options": [
+        "after the bars are packed",
+        "before the beans are dried in the sun",
+        "before the beans are roasted",
+        "after the beans are ground into a paste"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q25.png"
+    },
+    {
+      "q": "Which sentence is correct?",
+      "options": [
+        "The T-shirts are taken to the shops.",
+        "The T-shirts is taken to the shops.",
+        "The T-shirts are take to the shops.",
+        "The T-shirts are took to the shops."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The teacher ___ the children. A good ___ is important.",
+      "options": [
+        "education / educates",
+        "educate / education",
+        "educates / educasion",
+        "educates / education"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Complete the sentence about step 7: ‘The paste ___ into moulds.’",
+      "options": [
+        "is pour",
+        "be poured",
+        "are poured",
+        "is poured"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q25.png"
     }
   ]
 }

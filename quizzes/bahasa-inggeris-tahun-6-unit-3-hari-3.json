@@ -8,130 +8,58 @@
       "options": [
         "Canada is the perfect place for a holiday.",
         "The CN Tower is 553 metres high.",
-        "The views from the tower are amazing.",
-        "Skiing is the best sport in the world."
+        "Skiing is the best sport in the world.",
+        "The views from the tower are amazing."
       ],
       "marks": 1
     },
     {
       "q": "Which sentence is an OPINION?",
       "options": [
-        "Ottawa is the capital city of Canada.",
+        "A compass shows directions.",
         "Kayaking is great fun for everyone.",
-        "A kayak is a small, narrow boat.",
-        "A compass shows directions."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Your friend says, ‘I’ve swum with dolphins!’ Which reply shows that you are interested?",
-      "options": [
-        "I don’t like the sea at all.",
-        "I haven’t got time to listen now.",
-        "Really? Can you tell me more?",
-        "That isn’t important to me."
+        "Ottawa is the capital city of Canada.",
+        "A kayak is a small, narrow boat."
       ],
       "marks": 1
     },
     {
       "q": "When you make a mind map, what do you write in the middle?",
       "options": [
-        "the readers’ names",
+        "the last sentence",
         "the smallest idea",
         "the main topic",
-        "the last sentence"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Read the blog. What is Aisyah’s plan for this year?",
-      "options": [
-        "to try a new adventure every month",
-        "to become a rafting instructor",
-        "to write a blog about frogs",
-        "to move to a new house in Kuching"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-3-adventure-time/S1_Q25.png"
-    },
-    {
-      "q": "How did Aisyah feel about rafting?",
-      "options": [
-        "sad, because it was slow",
-        "bored, but she finished it",
-        "angry, because she fell in",
-        "frightened, but she enjoyed it"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-3-adventure-time/S1_Q25.png"
-    },
-    {
-      "q": "Why is it important for a coach at an adventure camp to know first aid?",
-      "options": [
-        "The camp may need more tents.",
-        "The coach may forget the rules.",
-        "The children may want to play music.",
-        "Someone may get hurt during an activity."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘It’s the most exciting experience I’ve ever had!’ What does the writer mean?",
-      "options": [
-        "She doesn’t want to do it again.",
-        "The experience wasn’t very exciting.",
-        "She has never had any experiences.",
-        "It is number one in her life so far."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "You are lost during a jungle walk with your group. What is the most sensible thing to do?",
-      "options": [
-        "Throw away your rucksacks.",
-        "Walk alone in the dark.",
-        "Run in different directions.",
-        "Stay together and stay calm."
+        "the readers’ names"
       ],
       "marks": 1
     },
     {
       "q": "What can we learn when we travel to new places?",
       "options": [
-        "how other people live",
         "that all food tastes the same",
         "that our home is the only good place",
+        "how other people live",
         "how to stay away from people"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence is a FACT?",
-      "options": [
-        "Mount Kinabalu is the most beautiful mountain.",
-        "Mount Kinabalu is in Sabah.",
-        "Everybody loves hiking.",
-        "Climbing is the best hobby."
       ],
       "marks": 1
     },
     {
       "q": "Which word often shows that a sentence is an OPINION?",
       "options": [
-        "Tuesday",
-        "seven",
         "best",
-        "metres"
+        "metres",
+        "Tuesday",
+        "seven"
       ],
       "marks": 1
     },
     {
       "q": "Where do we usually read a blog?",
       "options": [
-        "on a website",
         "on a ticket",
         "on the back of a cereal box",
-        "on a road sign"
+        "on a road sign",
+        "on a website"
       ],
       "marks": 1
     },
@@ -139,19 +67,91 @@
       "q": "Your friend says, ‘I climbed a mountain last week!’ Which reply shows the LEAST interest?",
       "options": [
         "Wow! What was it like?",
-        "Oh. OK.",
         "Really? How high was it?",
-        "Amazing! Tell me more."
+        "Amazing! Tell me more.",
+        "Oh. OK."
       ],
       "marks": 1
     },
     {
       "q": "Which is the best opening for a blog post?",
       "options": [
-        "Hi everyone! Welcome back to my blog.",
         "The End",
-        "Chapter 1",
-        "Dear Sir,"
+        "Dear Sir,",
+        "Yours sincerely, Mr Ahmad (class teacher)",
+        "Hi everyone! Welcome back to my blog."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Your friend says, ‘I’ve swum with dolphins!’ Which reply shows that you are interested?",
+      "options": [
+        "That isn’t important to me.",
+        "I don’t like the sea at all.",
+        "I haven’t got time to listen now.",
+        "Really? Can you tell me more?"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Read the blog. What is Aisyah’s plan for this year?",
+      "options": [
+        "to try a new adventure every month",
+        "to move to a new house in Kuching",
+        "to write a blog about frogs",
+        "to become a rafting instructor"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-3-adventure-time/S1_Q25.png"
+    },
+    {
+      "q": "How did Aisyah feel about rafting?",
+      "options": [
+        "bored, but she finished it",
+        "frightened, but she enjoyed it",
+        "sad, because it was slow",
+        "angry, because she fell in"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-3-adventure-time/S1_Q25.png"
+    },
+    {
+      "q": "Why is it important for a coach at an adventure camp to know first aid?",
+      "options": [
+        "The children may want to play music.",
+        "The camp may need more tents.",
+        "Someone may get hurt during an activity.",
+        "The coach may forget the rules."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘It’s the most exciting experience I’ve ever had!’ What does the writer mean?",
+      "options": [
+        "It is number one in her life so far.",
+        "She has never had any experiences.",
+        "She doesn’t want to do it again.",
+        "The experience wasn’t very exciting."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "You are lost during a jungle walk with your group. What is the most sensible thing to do?",
+      "options": [
+        "Run in different directions.",
+        "Stay together and stay calm.",
+        "Walk alone in the dark.",
+        "Throw away your rucksacks."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence has both a fact and an opinion?",
+      "options": [
+        "Mount Kinabalu is in Sabah and it is the best place to climb.",
+        "Everybody loves climbing and mountains are really beautiful.",
+        "Mount Kinabalu is in Sabah and it is over 4,000 metres high.",
+        "Kayaking is more exciting than skiing and climbing."
       ],
       "marks": 1
     }

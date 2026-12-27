@@ -7,9 +7,9 @@
       "q": "An ___ tries to make people buy something.",
       "options": [
         "advert",
-        "alarm",
+        "orchestra",
         "experiment",
-        "orchestra"
+        "alarm"
       ],
       "marks": 1
     },
@@ -17,19 +17,9 @@
       "q": "A TV programme that gives facts about real animals, places or people is a ___.",
       "options": [
         "documentary",
-        "comedy",
         "cartoon",
-        "fairy tale"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence in a chair advert is an OPINION?",
-      "options": [
-        "It’s made of wood and strong metal.",
-        "It comes in two different colours.",
-        "It’s the most beautiful chair ever.",
-        "It costs RM90 with free delivery."
+        "fairy tale",
+        "comedy"
       ],
       "marks": 1
     },
@@ -37,92 +27,38 @@
       "q": "Why doesn’t the SunCap need batteries?",
       "options": [
         "It hasn’t got a fan.",
-        "It comes with a free bag.",
+        "It is made of soft cotton.",
         "It uses power from the sun.",
-        "It is made of soft cotton."
+        "It comes with a free bag."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q28.png"
-    },
-    {
-      "q": "Which sentence from the advert is an opinion?",
-      "options": [
-        "The SunCap costs RM39.",
-        "The SunCap has a small fan at the front.",
-        "No other cap is as cool as the SunCap!",
-        "It comes in red, blue or green."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q28.png"
-    },
-    {
-      "q": "Who would find the SunCap most useful?",
-      "options": [
-        "a pupil who reads in a library",
-        "a baker who works at night",
-        "a diver who swims under water",
-        "a gardener who works in the sun"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q28.png"
-    },
-    {
-      "q": "How much do you pay for one CityBag with delivery?",
-      "options": [
-        "RM40",
-        "RM45",
-        "RM15",
-        "RM25"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q32.png"
-    },
-    {
-      "q": "Aina wants to help other people and to use less new plastic. Which bag is best for her?",
-      "options": [
-        "EasyBag",
-        "CityBag",
-        "CityBag or EasyBag",
-        "EcoPack"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q32.png"
     },
     {
       "q": "Why is it a good idea to reuse old jeans?",
       "options": [
+        "It makes jeans more expensive.",
         "It helps cotton to grow faster.",
         "It saves water and energy.",
-        "It makes the denim change colour.",
-        "It makes jeans more expensive."
+        "It makes the denim change colour."
       ],
       "marks": 1
     },
     {
       "q": "You want to know what your town was like 60 years ago. Where should you look?",
       "options": [
-        "in today’s weather forecast",
-        "in old newspapers at the library",
+        "in a new cookery book",
         "in an advert for a new shop",
-        "in a new cookery book"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "An advert says, ‘Everybody loves our toothbrush!’ What should a smart shopper do?",
-      "options": [
-        "Believe every word of the advert.",
-        "Check the facts before buying it.",
-        "Buy ten toothbrushes at once.",
-        "Stop brushing his or her teeth."
+        "in old newspapers at the library",
+        "in today’s weather forecast"
       ],
       "marks": 1
     },
     {
       "q": "Which of these is most likely from an advert?",
       "options": [
-        "Once upon a time, there was a king.",
         "Turn left at the traffic lights.",
+        "Once upon a time, there was a king.",
         "The pupils will have a test on Monday.",
         "Buy one, get one FREE! Hurry!"
       ],
@@ -131,30 +67,94 @@
     {
       "q": "Which sentence about a phone is a FACT?",
       "options": [
-        "Everyone will love it!",
-        "No phone is better.",
+        "The phone weighs 150 grams.",
         "It’s the coolest phone ever!",
-        "The phone weighs 150 grams."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What does a smart shopper do before buying something?",
-      "options": [
-        "believes every advert",
-        "buys the first thing they see",
-        "compares prices and checks the facts",
-        "spends all their money"
+        "No phone is better.",
+        "Everyone will love it!"
       ],
       "marks": 1
     },
     {
       "q": "A bag costs RM25 and delivery costs RM5. How much do you pay altogether?",
       "options": [
-        "RM30",
-        "RM35",
         "RM20",
-        "RM25"
+        "RM35",
+        "RM25",
+        "RM30"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence in a chair advert is an OPINION?",
+      "options": [
+        "It’s made of wood and strong metal.",
+        "It’s the most beautiful chair ever.",
+        "It comes in two different colours.",
+        "It costs RM90 with free delivery."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence from the advert is an opinion?",
+      "options": [
+        "The SunCap has a small fan at the front.",
+        "No other cap is as cool as the SunCap!",
+        "The SunCap costs RM39.",
+        "It comes in red, blue or green."
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q28.png"
+    },
+    {
+      "q": "How much do you pay for one CityBag with delivery?",
+      "options": [
+        "RM15",
+        "RM40",
+        "RM25",
+        "RM45"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q32.png"
+    },
+    {
+      "q": "What does a smart shopper do before buying something?",
+      "options": [
+        "spends all their money",
+        "believes every advert",
+        "buys the first thing they see",
+        "compares prices and checks the facts"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Who would find the SunCap most useful?",
+      "options": [
+        "a diver who swims under water",
+        "a pupil who reads in a library",
+        "a baker who works at night",
+        "a gardener who works in the sun"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q28.png"
+    },
+    {
+      "q": "Aina wants to help other people and to use less new plastic. Which bag is best for her?",
+      "options": [
+        "CityBag",
+        "EasyBag",
+        "EcoPack",
+        "CityBag or EasyBag"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-6-how-is-it-made/S1_Q32.png"
+    },
+    {
+      "q": "An advert says, ‘Everybody loves our toothbrush!’ What should a smart shopper do?",
+      "options": [
+        "Check the facts before buying it.",
+        "Buy ten toothbrushes at once.",
+        "Stop brushing his or her teeth.",
+        "Believe every word of the advert."
       ],
       "marks": 1
     }

@@ -7,9 +7,9 @@
       "q": "Look at the picture. How many shells are there?",
       "options": [
         "forty",
-        "thirty",
+        "fifty",
         "fourteen",
-        "fifty"
+        "thirty"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-1-welcome/S1_Q4.png"
@@ -17,10 +17,30 @@
     {
       "q": "Which number is ‘ninety’?",
       "options": [
-        "99",
         "19",
+        "9",
         "90",
-        "9"
+        "99"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which number is ‘sixty’?",
+      "options": [
+        "6",
+        "60",
+        "16",
+        "70"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "It’s half past three. The long hand is on ___.",
+      "options": [
+        "9",
+        "12",
+        "6",
+        "3"
       ],
       "marks": 1
     },
@@ -38,10 +58,10 @@
     {
       "q": "Look at the clock. What’s the time?",
       "options": [
-        "It’s six o’clock.",
         "It’s seven o’clock.",
-        "It’s half past seven.",
-        "It’s half past six."
+        "It’s half past six.",
+        "It’s six o’clock.",
+        "It’s half past seven."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-1-welcome/S1_Q11.png"
@@ -49,40 +69,20 @@
     {
       "q": "Anna has got a hundred shells. She gives ten shells to Greg. How many shells has she got now?",
       "options": [
+        "sixty",
         "ten",
-        "ninety",
         "eighty",
-        "sixty"
+        "ninety"
       ],
       "marks": 1
     },
     {
       "q": "It’s four o’clock now. Jerry’s lesson is at half past four. How long must he wait?",
       "options": [
+        "30 minutes",
         "10 minutes",
         "40 minutes",
-        "60 minutes",
-        "30 minutes"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which number is ‘sixty’?",
-      "options": [
-        "6",
-        "70",
-        "16",
-        "60"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "It’s half past three. The long hand is on ___.",
-      "options": [
-        "6",
-        "12",
-        "9",
-        "3"
+        "60 minutes"
       ],
       "marks": 1
     }

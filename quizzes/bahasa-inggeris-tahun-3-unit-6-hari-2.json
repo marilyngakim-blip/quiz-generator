@@ -6,8 +6,8 @@
     {
       "q": "‘Would you like some water?’ ‘___’",
       "options": [
-        "No, it isn’t.",
         "Yes, there is.",
+        "No, it isn’t.",
         "Yes, please.",
         "Yes, it does."
       ],
@@ -17,31 +17,61 @@
       "q": "Look at the menu. How much is the tomato soup?",
       "options": [
         "RM5",
-        "RM2",
         "RM6",
+        "RM2",
         "RM4"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-6-food-please/S1_Q12.png"
     },
     {
+      "q": "‘Would you like some juice?’ ‘No, ___.’",
+      "options": [
+        "thanks",
+        "yes",
+        "sorry",
+        "please"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which is the polite way to order food?",
+      "options": [
+        "I want rice, no.",
+        "I’d like some rice, please.",
+        "Rice now.",
+        "Give me rice!"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Ravi wants fried noodles and lemonade. How much does he pay?",
       "options": [
-        "RM9",
+        "RM7",
         "RM8",
         "RM10",
-        "RM7"
+        "RM9"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-6-food-please/S1_Q12.png"
     },
     {
+      "q": "A sandwich is RM4. A glass of milk is RM2. How much are they together?",
+      "options": [
+        "RM6",
+        "RM8",
+        "RM5",
+        "RM2"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Sara has only RM5. What can she NOT buy?",
       "options": [
-        "lemonade",
+        "pancakes",
         "fried noodles",
         "tomato soup",
-        "pancakes"
+        "lemonade"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-6-food-please/S1_Q12.png"
@@ -49,40 +79,10 @@
     {
       "q": "How do we make vegetable soup? I. Cook it for 15 minutes. II. Cut the vegetables. III. Eat the soup. IV. Put the vegetables in a pot.",
       "options": [
-        "IV, II, III, I",
         "II, I, III, IV",
         "I, II, IV, III",
-        "II, IV, I, III"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Would you like some juice?’ ‘No, ___.’",
-      "options": [
-        "thanks",
-        "please",
-        "sorry",
-        "yes"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A sandwich is RM4. A glass of milk is RM2. How much are they together?",
-      "options": [
-        "RM5",
-        "RM6",
-        "RM8",
-        "RM2"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which is the polite way to order food?",
-      "options": [
-        "Give me rice!",
-        "I want rice, no.",
-        "I’d like some rice, please.",
-        "Rice now."
+        "II, IV, I, III",
+        "IV, II, III, I"
       ],
       "marks": 1
     }

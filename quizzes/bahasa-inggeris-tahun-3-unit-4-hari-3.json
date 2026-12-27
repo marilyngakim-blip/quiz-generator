@@ -24,16 +24,6 @@
       "marks": 1
     },
     {
-      "q": "I have karate ___ Saturday.",
-      "options": [
-        "on",
-        "at",
-        "to",
-        "in"
-      ],
-      "marks": 1
-    },
-    {
       "q": "What is the first month of the year?",
       "options": [
         "January",
@@ -44,42 +34,52 @@
       "marks": 1
     },
     {
-      "q": "Which month comes between July and September?",
-      "options": [
-        "November",
-        "June",
-        "October",
-        "August"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Today is Tuesday. Mei’s party is in three days. When is the party?",
-      "options": [
-        "on Wednesday",
-        "on Thursday",
-        "on Saturday",
-        "on Friday"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which day comes before Monday?",
       "options": [
-        "Tuesday",
         "Sunday",
         "Saturday",
-        "Friday"
+        "Friday",
+        "Tuesday"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "I have karate ___ Saturday.",
+      "options": [
+        "to",
+        "at",
+        "in",
+        "on"
       ],
       "marks": 1
     },
     {
       "q": "We go swimming ___ summer.",
       "options": [
+        "on",
         "at",
         "to",
-        "in",
-        "on"
+        "in"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which month comes between July and September?",
+      "options": [
+        "October",
+        "August",
+        "November",
+        "June"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Today is Tuesday. Mei’s party is in three days. When is the party?",
+      "options": [
+        "on Thursday",
+        "on Wednesday",
+        "on Friday",
+        "on Saturday"
       ],
       "marks": 1
     }

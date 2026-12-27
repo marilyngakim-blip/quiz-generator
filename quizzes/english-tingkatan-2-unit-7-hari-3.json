@@ -6,10 +6,80 @@
     {
       "q": "Which is the best way to ask for travel information?",
       "options": [
-        "Can you tell how I get me to the museum?",
-        "Could you tell me how to get to the museum?",
         "Could you tell me how do I get the museum?",
+        "Could you tell me how to get to the museum?",
+        "Can you tell how I get me to the museum?",
         "Do you tell me how get to the museum?"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which question asks for directions politely?",
+      "options": [
+        "Hey you! Tell me where the train station is now.",
+        "Excuse me, could you tell me where the station is?",
+        "Station where?",
+        "Tell me the station."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Go straight on and take the second turning on the left.’ What is the speaker doing?",
+      "options": [
+        "ordering food",
+        "describing a holiday",
+        "asking for a ticket",
+        "giving directions"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "On a tram map, where can you change from one line to another?",
+      "options": [
+        "in the middle of the tram",
+        "at the end of every line",
+        "at a stop where two lines meet",
+        "at any stop"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What does ‘change lines’ mean?",
+      "options": [
+        "buy a new ticket for another day or another city",
+        "walk home",
+        "buy a new ticket",
+        "get off one train or tram and get on another"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Route 66 is a famous old ___ in the USA.",
+      "options": [
+        "airport",
+        "river",
+        "road",
+        "railway"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which information is NOT usually on a bus timetable?",
+      "options": [
+        "the driver’s name",
+        "arrival times",
+        "departure times",
+        "the names of the stops"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Could you tell me what time the next bus leaves?’ Which reply is correct?",
+      "options": [
+        "It leaves at half past four.",
+        "The bus is red.",
+        "Yes, I could.",
+        "It left yesterday."
       ],
       "marks": 1
     },
@@ -17,30 +87,50 @@
       "q": "Which statements about the Amish are true? I. They often travel by horse and carriage. II. They prefer an old-fashioned way of life. III. Every Amish home has a computer. IV. Many of them live on farms.",
       "options": [
         "I, III and IV",
-        "I, II and IV",
         "I, II and III",
-        "II, III and IV"
+        "II, III and IV",
+        "I, II and IV"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which journey can you make without changing trams?",
+      "options": [
+        "the Stadium to the Zoo",
+        "City Centre to the Beach",
+        "the Airport to the Hospital",
+        "the Library to the Beach"
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q31.png"
+    },
+    {
+      "q": "A ferry leaves at 9.15 a.m. and arrives at 10.05 a.m. How long is the journey?",
+      "options": [
+        "55 minutes",
+        "40 minutes",
+        "50 minutes",
+        "1 hour"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "An adult ticket is RM12 and a child ticket is RM6. How much do 1 adult and 3 children pay?",
+      "options": [
+        "RM30",
+        "RM36",
+        "RM18",
+        "RM24"
       ],
       "marks": 1
     },
     {
       "q": "Study the map. You are at Park Road and want to go to the Library. Where must you change trams?",
       "options": [
+        "at City Centre",
         "at the Stadium",
-        "at the Museum",
         "at the Airport",
-        "at City Centre"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q31.png"
-    },
-    {
-      "q": "Which journey can you make without changing trams?",
-      "options": [
-        "the Stadium to the Zoo",
-        "the Airport to the Hospital",
-        "City Centre to the Beach",
-        "the Library to the Beach"
+        "at the Museum"
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q31.png"
@@ -49,8 +139,8 @@
       "q": "Look at the timetable. Amir wants to arrive before 10.30 a.m. and he wants the fastest ferry. Which one should he take?",
       "options": [
         "Ferry D",
-        "Ferry A",
         "Ferry C",
+        "Ferry A",
         "Ferry B"
       ],
       "marks": 1,
@@ -60,102 +150,12 @@
       "q": "Mr and Mrs Lee take Ferry A with their children, aged 7 and 9. How much do they pay altogether?",
       "options": [
         "RM48",
-        "RM24",
         "RM36",
-        "RM30"
+        "RM30",
+        "RM24"
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q34.png"
-    },
-    {
-      "q": "Which question asks for directions politely?",
-      "options": [
-        "Excuse me, could you tell me where the station is?",
-        "Station where?",
-        "Where’s the station?!",
-        "Tell me the station."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Go straight on and take the second turning on the left.’ What is the speaker doing?",
-      "options": [
-        "giving directions",
-        "ordering food",
-        "asking for a ticket",
-        "describing a holiday"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A ferry leaves at 9.15 a.m. and arrives at 10.05 a.m. How long is the journey?",
-      "options": [
-        "1 hour",
-        "40 minutes",
-        "55 minutes",
-        "50 minutes"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "An adult ticket is RM12 and a child ticket is RM6. How much do 1 adult and 3 children pay?",
-      "options": [
-        "RM24",
-        "RM30",
-        "RM36",
-        "RM18"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "On a tram map, where can you change from one line to another?",
-      "options": [
-        "at the end of every line",
-        "in the middle of the tram",
-        "at a stop where two lines meet",
-        "at any stop"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What does ‘change lines’ mean?",
-      "options": [
-        "get off one train or tram and get on another",
-        "walk home",
-        "buy a new ticket",
-        "sit in a different seat"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Route 66 is a famous old ___ in the USA.",
-      "options": [
-        "road",
-        "airport",
-        "railway",
-        "river"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which information is NOT usually on a bus timetable?",
-      "options": [
-        "the names of the stops",
-        "arrival times",
-        "departure times",
-        "the driver’s name"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Could you tell me what time the next bus leaves?’ Which reply is correct?",
-      "options": [
-        "It left yesterday.",
-        "It leaves at half past four.",
-        "The bus is red.",
-        "Yes, I could."
-      ],
-      "marks": 1
     }
   ]
 }

@@ -16,10 +16,10 @@
     {
       "q": "A ___ takes passengers around a city on rails in the street.",
       "options": [
-        "caravan",
+        "yacht",
         "tram",
         "coach",
-        "yacht"
+        "caravan"
       ],
       "marks": 1
     },
@@ -27,9 +27,9 @@
       "q": "My grandparents can sleep and cook in their ___ when they go on holiday.",
       "options": [
         "caravan",
-        "tram",
         "bicycle",
-        "motorbike"
+        "motorbike",
+        "tram"
       ],
       "marks": 1
     },
@@ -37,19 +37,9 @@
       "q": "Look left and right before you ___ the road.",
       "options": [
         "cross",
-        "land",
+        "sail",
         "fly",
-        "sail"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which word means ‘not modern’?",
-      "options": [
-        "curious",
-        "fashionable",
-        "old-fashioned",
-        "up-to-date"
+        "land"
       ],
       "marks": 1
     },
@@ -57,17 +47,57 @@
       "q": "A small, useful electronic machine such as a smartwatch is a ___.",
       "options": [
         "carriage",
-        "gadget",
         "scenery",
+        "gadget",
         "version"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Planes take off and land at an ___.",
+      "options": [
+        "harbour",
+        "airport",
+        "station",
+        "garage"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A person who travels on a bus, a train or a plane is a ___.",
+      "options": [
+        "pilot",
+        "mechanic",
+        "passenger",
+        "driver"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "You should always wear a ___ in a car.",
+      "options": [
+        "seat belt",
+        "helmet",
+        "life jacket",
+        "caravan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which word means ‘not modern’?",
+      "options": [
+        "fashionable",
+        "curious",
+        "up-to-date",
+        "old-fashioned"
       ],
       "marks": 1
     },
     {
       "q": "Read the blog. How are Jason and his uncle travelling?",
       "options": [
-        "by car",
         "by motorbike",
+        "by car",
         "by bicycle",
         "by bus"
       ],
@@ -75,42 +105,11 @@
       "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q25.png"
     },
     {
-      "q": "What happened yesterday?",
-      "options": [
-        "They stopped because of the rain.",
-        "They cooked noodles for a family.",
-        "They arrived at the Tip of Borneo.",
-        "Jason’s bicycle broke down twice."
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q25.png"
-    },
-    {
-      "q": "Planes take off and land at an ___.",
-      "options": [
-        "garage",
-        "station",
-        "harbour",
-        "airport"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A person who travels on a bus, a train or a plane is a ___.",
-      "options": [
-        "driver",
-        "pilot",
-        "passenger",
-        "mechanic"
-      ],
-      "marks": 1
-    },
-    {
       "q": "The opposite of ‘take off’ is ‘___’.",
       "options": [
+        "fly",
         "depart",
         "cross",
-        "fly",
         "land"
       ],
       "marks": 1
@@ -126,32 +125,33 @@
       "marks": 1
     },
     {
-      "q": "A ___ is a car that you pay to take you somewhere.",
+      "q": "What happened yesterday?",
       "options": [
-        "ferry",
-        "caravan",
-        "taxi",
-        "tram"
+        "They cooked noodles for a family.",
+        "Jason’s bicycle broke down twice.",
+        "They stopped because of the rain.",
+        "They arrived at the Tip of Borneo."
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-7-journeys/S1_Q25.png"
+    },
+    {
+      "q": "Your group of forty students is going on a trip from Ipoh to Melaka. Which is the most suitable transport?",
+      "options": [
+        "a coach",
+        "a taxi",
+        "a bicycle",
+        "a ferry"
       ],
       "marks": 1
     },
     {
-      "q": "We put our suitcases in the ___ of the car before a long trip.",
+      "q": "‘Our plane landed at noon. Then a coach took us to the hotel.’ Which statement is true?",
       "options": [
-        "boot",
-        "bonnet",
-        "seat belt",
-        "wheel"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "You should always wear a ___ in a car.",
-      "options": [
-        "helmet",
-        "seat belt",
-        "caravan",
-        "life jacket"
+        "They travelled by sea and then by road.",
+        "They travelled by air and then by road.",
+        "They travelled by road and then by air.",
+        "They travelled by rail and then by road."
       ],
       "marks": 1
     }

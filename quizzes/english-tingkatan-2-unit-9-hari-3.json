@@ -7,61 +7,100 @@
       "q": "‘What’s the matter?’ ‘___’",
       "options": [
         "I’ve got a stomach ache.",
-        "It’s on Friday evening.",
+        "I’m fourteen years old.",
         "He’s a very good doctor.",
-        "I’m fourteen years old."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "When you don’t pay any attention to a rude message, you ___ it.",
-      "options": [
-        "ignore",
-        "forward",
-        "answer",
-        "print"
+        "It’s on Friday evening."
       ],
       "marks": 1
     },
     {
       "q": "A person who is hurt by a bully is the ___ of bullying.",
       "options": [
-        "filter",
+        "victim",
         "dentist",
-        "proof",
+        "filter",
+        "proof"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What happened yesterday?",
+      "options": [
+        "Irfan went to the doctor.",
+        "Irfan finished all his homework.",
+        "Irfan played a sport.",
+        "Irfan fell asleep in class."
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-9-take-care/S1_Q25.png"
+    },
+    {
+      "q": "Which sentence describes a problem?",
+      "options": [
+        "I had a great time at the beach with my family.",
+        "The bus leaves at 7.",
+        "I can’t sleep at night because I worry about exams.",
+        "My favourite food is rice."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "I had a cold, but I have felt much better ___ three days.",
+      "options": [
+        "from",
+        "since",
+        "ago",
+        "for"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which is a safe thing to do online?",
+      "options": [
+        "Keep your password secret.",
+        "Share your home address with strangers.",
+        "Click on every link that you get.",
+        "Meet an online friend alone."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Someone who hurts or frightens other people again and again is a ___.",
+      "options": [
+        "coach",
+        "supporter",
+        "bully",
         "victim"
       ],
       "marks": 1
     },
     {
-      "q": "Read the letters. What is Irfan’s main problem?",
+      "q": "While I ___ my bike, it started to rain.",
       "options": [
-        "He doesn’t like his teacher.",
-        "He has too much homework.",
-        "He stays up late to play games.",
-        "He can’t sleep because of noise."
+        "am riding",
+        "rode",
+        "was riding",
+        "ride"
       ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-9-take-care/S1_Q25.png"
+      "marks": 1
+    },
+    {
+      "q": "When you don’t pay any attention to a rude message, you ___ it.",
+      "options": [
+        "print",
+        "ignore",
+        "answer",
+        "forward"
+      ],
+      "marks": 1
     },
     {
       "q": "How long has Irfan had headaches?",
       "options": [
         "for a month",
+        "since last week",
         "since yesterday",
-        "for a year",
-        "since last week"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-9-take-care/S1_Q25.png"
-    },
-    {
-      "q": "What happened yesterday?",
-      "options": [
-        "Irfan fell asleep in class.",
-        "Irfan played a sport.",
-        "Irfan went to the doctor.",
-        "Irfan finished all his homework."
+        "for a year"
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-9-take-care/S1_Q25.png"
@@ -69,10 +108,31 @@
     {
       "q": "When should Irfan see a doctor?",
       "options": [
+        "after he plays a sport",
         "when his teacher is upset",
         "before he goes to school",
-        "if his headaches continue",
-        "after he plays a sport"
+        "if his headaches continue"
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-9-take-care/S1_Q25.png"
+    },
+    {
+      "q": "In a problem letter, the writer usually ___.",
+      "options": [
+        "sells a product",
+        "explains a problem and asks for advice",
+        "gives a weather report for the next week",
+        "tells a fairy tale"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Read the letters. What is Irfan’s main problem?",
+      "options": [
+        "He has too much homework.",
+        "He stays up late to play games.",
+        "He can’t sleep because of noise.",
+        "He doesn’t like his teacher."
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-9-take-care/S1_Q25.png"
@@ -80,9 +140,9 @@
     {
       "q": "What should you do if someone bullies you online? I. Save the messages as proof. II. Tell an adult you trust. III. Send nasty messages back. IV. Block the bully.",
       "options": [
-        "I, II and III",
-        "II, III and IV",
         "I, II and IV",
+        "II, III and IV",
+        "I, II and III",
         "I, III and IV"
       ],
       "marks": 1
@@ -91,69 +151,9 @@
       "q": "Your friend writes, ‘I’ve had an argument with my sister. What should I do?’ Which reply is the most helpful?",
       "options": [
         "You should tell everyone at school about it.",
-        "You should talk to her calmly and say sorry.",
         "You mustn’t speak to her ever again.",
-        "You must shout louder than she does."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence describes a problem?",
-      "options": [
-        "The bus leaves at 7.",
-        "I can’t sleep at night because I worry about exams.",
-        "I had a great time at the beach.",
-        "My favourite food is rice."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "I had a cold, but I have felt much better ___ three days.",
-      "options": [
-        "since",
-        "ago",
-        "from",
-        "for"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which is a safe thing to do online?",
-      "options": [
-        "Meet an online friend alone.",
-        "Keep your password secret.",
-        "Click on every link that you get.",
-        "Share your home address with strangers."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Someone who hurts or frightens other people again and again is a ___.",
-      "options": [
-        "supporter",
-        "bully",
-        "coach",
-        "victim"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "In a problem letter, the writer usually ___.",
-      "options": [
-        "explains a problem and asks for advice",
-        "sells a product",
-        "gives a weather report",
-        "tells a fairy tale"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "While I ___ my bike, it started to rain.",
-      "options": [
-        "ride",
-        "rode",
-        "am riding",
-        "was riding"
+        "You must shout louder than she does.",
+        "You should talk to her calmly and say sorry."
       ],
       "marks": 1
     }

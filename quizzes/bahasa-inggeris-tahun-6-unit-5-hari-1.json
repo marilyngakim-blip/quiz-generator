@@ -7,18 +7,18 @@
       "q": "A very tall building in a city is called a ___.",
       "options": [
         "skyscraper",
-        "workshop",
+        "cycle path",
         "ferry",
-        "cycle path"
+        "workshop"
       ],
       "marks": 1
     },
     {
       "q": "Smoke from cars makes the air dirty. The air is ___.",
       "options": [
-        "skilful",
         "virtual",
         "popular",
+        "skilful",
         "polluted"
       ],
       "marks": 1
@@ -26,10 +26,60 @@
     {
       "q": "You play ___ tennis on a tablet, not on a real court.",
       "options": [
+        "return",
         "polluted",
-        "crowded",
         "virtual",
-        "return"
+        "crowded"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Always wear a ___ to protect your head when you cycle.",
+      "options": [
+        "travel card",
+        "ticket",
+        "helmet",
+        "pedal"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "You push the ___ with your feet to make a bicycle go.",
+      "options": [
+        "tickets",
+        "seats",
+        "helmets",
+        "pedals"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "We wait for the train at the ___.",
+      "options": [
+        "airport",
+        "harbour",
+        "station",
+        "car park"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Buses, trains and ferries are called ___ transport.",
+      "options": [
+        "private",
+        "polluted",
+        "virtual",
+        "public"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "With a ___ ticket, you can only go one way.",
+      "options": [
+        "single",
+        "return",
+        "free",
+        "double"
       ],
       "marks": 1
     },
@@ -37,29 +87,9 @@
       "q": "There were so many people on the bus that nobody could move. The bus was ___.",
       "options": [
         "fearless",
-        "empty",
         "crowded",
+        "empty",
         "colourful"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Always wear a ___ to protect your head when you cycle.",
-      "options": [
-        "pedal",
-        "travel card",
-        "ticket",
-        "helmet"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "You push the ___ with your feet to make a bicycle go.",
-      "options": [
-        "seats",
-        "tickets",
-        "pedals",
-        "helmets"
       ],
       "marks": 1
     },
@@ -67,79 +97,19 @@
       "q": "With a ___ ticket, you can go to a place and come back again.",
       "options": [
         "single",
-        "discount",
+        "return",
         "virtual",
-        "return"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which of these can make the air in a city cleaner? I. cycling to school II. using public transport III. driving one person in each car IV. planting more trees",
-      "options": [
-        "I, II and IV",
-        "I, III and IV",
-        "I, II and III",
-        "II, III and IV"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A cheap helmet breaks easily. A strong helmet costs more. Which should you buy, and why?",
-      "options": [
-        "the cheap one, because it breaks easily",
-        "the strong one, because it protects you better",
-        "the cheap one, because helmets are toys",
-        "neither, because cycling is never dangerous"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "We wait for the train at the ___.",
-      "options": [
-        "car park",
-        "station",
-        "airport",
-        "harbour"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "We catch a plane at the ___.",
-      "options": [
-        "garage",
-        "airport",
-        "station",
-        "harbour"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Buses, trains and ferries are called ___ transport.",
-      "options": [
-        "public",
-        "polluted",
-        "virtual",
-        "private"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "With a ___ ticket, you can only go one way.",
-      "options": [
-        "free",
-        "single",
-        "double",
-        "return"
+        "discount"
       ],
       "marks": 1
     },
     {
       "q": "The roads are full of cars at 7 am. There is a lot of ___.",
       "options": [
-        "harvest",
-        "wildlife",
         "rhythm",
-        "traffic"
+        "traffic",
+        "harvest",
+        "wildlife"
       ],
       "marks": 1
     },
@@ -150,6 +120,36 @@
         "to go faster",
         "to look taller",
         "to keep your hair dry"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which of these can make the air in a city cleaner? I. cycling to school II. using public transport III. driving one person in each car IV. planting more trees",
+      "options": [
+        "I, III and IV",
+        "I, II and IV",
+        "II, III and IV",
+        "I, II and III"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A cheap helmet breaks easily. A strong helmet costs more. Which should you buy, and why?",
+      "options": [
+        "neither, because cycling is never dangerous",
+        "the cheap one, because helmets are toys",
+        "the cheap one, because it breaks easily",
+        "the strong one, because it protects you better"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mia travels to school and back by bus every day. A single ticket costs RM2 and a return ticket costs RM3. How can she save money?",
+      "options": [
+        "buy a return ticket every day",
+        "buy one single ticket every day",
+        "buy two single tickets every day",
+        "buy a return ticket and a single ticket every day"
       ],
       "marks": 1
     }

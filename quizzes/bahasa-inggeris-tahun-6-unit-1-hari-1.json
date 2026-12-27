@@ -17,18 +17,18 @@
       "q": "An ___ takes sick or hurt people to hospital.",
       "options": [
         "ambulance",
-        "alarm",
         "engine",
-        "experiment"
+        "experiment",
+        "alarm"
       ],
       "marks": 1
     },
     {
       "q": "We ___ the play every day before the concert.",
       "options": [
+        "whispered",
         "escaped",
         "hit",
-        "whispered",
         "rehearsed"
       ],
       "marks": 1
@@ -36,8 +36,8 @@
     {
       "q": "When you ___, you speak so quietly that only one person can hear you.",
       "options": [
-        "scream",
         "shout",
+        "scream",
         "explain",
         "whisper"
       ],
@@ -47,8 +47,8 @@
       "q": "Which word is the opposite of ‘safe’?",
       "options": [
         "dangerous",
-        "busy",
         "careful",
+        "busy",
         "quiet"
       ],
       "marks": 1
@@ -58,18 +58,38 @@
       "options": [
         "power cut",
         "fire drill",
-        "school trip",
-        "music lesson"
+        "music lesson",
+        "school trip"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "There’s a fire! Call 999 quickly! This is an ___.",
+      "options": [
+        "adventure",
+        "exercise",
+        "emergency",
+        "holiday"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A ___ rings to tell everybody that there is a fire.",
+      "options": [
+        "fire alarm",
+        "ambulance",
+        "life jacket",
+        "doorbell"
       ],
       "marks": 1
     },
     {
       "q": "In which sentence is ‘scream’ a noun?",
       "options": [
+        "Please don’t scream.",
         "They scream on the ride.",
         "We scream for ice cream.",
-        "I heard a loud scream.",
-        "Please don’t scream."
+        "I heard a loud scream."
       ],
       "marks": 1
     },
@@ -77,49 +97,19 @@
       "q": "How should people behave in an emergency?",
       "options": [
         "They should stay calm.",
+        "They should hide from the rescuers.",
         "They should push one another.",
-        "They should scream loudly.",
-        "They should hide from the rescuers."
+        "They should scream loudly."
       ],
       "marks": 1
     },
     {
       "q": "‘Look! It’s the rescue boat!’ How would people in a lifeboat most likely say this?",
       "options": [
-        "They would ask it politely.",
-        "They would whisper it sadly.",
         "They would say it in a bored voice.",
-        "They would shout it happily."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Someone forgot to close the gate, so the elephant escaped. How can the zoo stop this from happening again?",
-      "options": [
-        "Check that every gate is locked.",
-        "Give the elephant more food.",
-        "Close the zoo at noon every day.",
-        "Paint the gate a bright colour."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The lift, the electric cooker and the lamps in a building all stopped at the same time. What is the most likely reason?",
-      "options": [
-        "The building was too old.",
-        "The cooker was too hot.",
-        "The electricity went off.",
-        "Nobody cleaned the lamps."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "There’s a fire! Call 999 quickly! This is an ___.",
-      "options": [
-        "holiday",
-        "adventure",
-        "exercise",
-        "emergency"
+        "They would ask it politely.",
+        "They would shout it happily.",
+        "They would whisper it sadly."
       ],
       "marks": 1
     },
@@ -127,29 +117,39 @@
       "q": "Which word means ‘a loud, high cry of fear’?",
       "options": [
         "rhythm",
+        "chorus",
         "whisper",
-        "scream",
-        "chorus"
+        "scream"
       ],
       "marks": 1
     },
     {
-      "q": "A ___ rings to tell everybody that there is a fire.",
+      "q": "Someone forgot to close the gate, so the elephant escaped. How can the zoo stop this from happening again?",
       "options": [
-        "life jacket",
-        "fire alarm",
-        "ambulance",
-        "doorbell"
+        "Paint the gate a bright colour.",
+        "Close the zoo at noon every day.",
+        "Check that every gate is locked.",
+        "Give the elephant more food."
       ],
       "marks": 1
     },
     {
-      "q": "The boat was sinking, so the ___ went out to save the people.",
+      "q": "The lift, the electric cooker and the lamps in a building all stopped at the same time. What is the most likely reason?",
       "options": [
-        "school bus",
-        "ice cream van",
-        "rescue boat",
-        "taxi"
+        "Nobody cleaned the lamps.",
+        "The electricity went off.",
+        "The building was too old.",
+        "The cooker was too hot."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The lights went out while forty people were in a lift and in the corridors. A teacher told everybody to stand still and wait. Why was this good advice?",
+      "options": [
+        "People must never use a lift during the day.",
+        "The teacher wanted to use the lift first.",
+        "People can fall or get hurt when they move in the dark.",
+        "The lights come back faster when nobody moves."
       ],
       "marks": 1
     }

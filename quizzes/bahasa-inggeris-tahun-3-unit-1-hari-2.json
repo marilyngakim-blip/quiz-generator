@@ -6,8 +6,8 @@
     {
       "q": "‘___ is your name?’ ‘My name is Greg.’",
       "options": [
-        "Who",
         "Where",
+        "Who",
         "How",
         "What"
       ],
@@ -17,60 +17,19 @@
       "q": "He can ___ football very well.",
       "options": [
         "play",
-        "playing",
         "plays",
-        "played"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A fish ___ swim, but it ___ paint a picture.",
-      "options": [
-        "is / isn’t",
-        "can’t / can",
-        "can / can’t",
-        "has / hasn’t"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Read about Meera. What can’t she do?",
-      "options": [
-        "play badminton",
-        "swim",
-        "walk",
-        "dance"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-1-welcome/S1_Q12.png"
-    },
-    {
-      "q": "Which sentence is written correctly?",
-      "options": [
-        "she is my best friend.",
-        "She is my best friend.",
-        "she Is my best friend",
-        "She is my best friend"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Ali hides his friend’s shoes for fun. His friend is sad and late for class. What should Ali learn?",
-      "options": [
-        "Buy new shoes every day.",
-        "Never go to class with friends.",
-        "Don’t play tricks on your friends.",
-        "Always hide your own shoes."
+        "played",
+        "playing"
       ],
       "marks": 1
     },
     {
       "q": "A cat can climb a tree, but it ___ fly.",
       "options": [
-        "can’t",
         "has",
-        "can",
-        "is"
+        "is",
+        "can’t",
+        "can"
       ],
       "marks": 1
     },
@@ -78,9 +37,50 @@
       "q": "‘Can you ride a bicycle?’ ‘Yes, I ___.’",
       "options": [
         "can’t",
+        "can",
         "do",
-        "am",
-        "can"
+        "am"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A fish ___ swim, but it ___ paint a picture.",
+      "options": [
+        "has / hasn’t",
+        "can / can’t",
+        "is / isn’t",
+        "can’t / can"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Read about Meera. What can’t she do?",
+      "options": [
+        "walk",
+        "dance",
+        "swim",
+        "play badminton"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-3-unit-1-welcome/S1_Q12.png"
+    },
+    {
+      "q": "Which sentence is written correctly?",
+      "options": [
+        "She is my best friend.",
+        "she is my best friend.",
+        "She is my best friend",
+        "she Is my best friend"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Ali hides his friend’s shoes for fun. His friend is sad and late for class. What should Ali learn?",
+      "options": [
+        "Buy new shoes every day.",
+        "Always hide your own shoes.",
+        "Never go to class with friends.",
+        "Don’t play tricks on your friends."
       ],
       "marks": 1
     }

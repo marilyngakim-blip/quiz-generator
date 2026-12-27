@@ -6,9 +6,9 @@
     {
       "q": "Suzie ___ to school every day.",
       "options": [
-        "walk",
-        "walking",
         "to walk",
+        "walking",
+        "walk",
         "walks"
       ],
       "marks": 1
@@ -16,10 +16,10 @@
     {
       "q": "___ you take the bus to school?",
       "options": [
-        "Does",
+        "Is",
         "Has",
         "Do",
-        "Is"
+        "Does"
       ],
       "marks": 1
     },
@@ -27,9 +27,19 @@
       "q": "What do you want to ___ when you grow up?",
       "options": [
         "being",
-        "is",
         "am",
+        "is",
         "be"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "We ___ to school every day.",
+      "options": [
+        "is walk",
+        "walk",
+        "walks",
+        "walking"
       ],
       "marks": 1
     },
@@ -37,49 +47,39 @@
       "q": "‘Does your dad drive to work?’ ‘Yes, he ___.’",
       "options": [
         "is",
+        "do",
         "does",
-        "drives",
-        "do"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which question is written correctly?",
-      "options": [
-        "What does you do in the morning?",
-        "what do you do in the morning?",
-        "What do you do in the morning?",
-        "What do you do in the morning."
+        "drives"
       ],
       "marks": 1
     },
     {
       "q": "My brother ___ to be a doctor.",
       "options": [
-        "to want",
-        "wants",
         "want",
-        "wanting"
+        "wants",
+        "wanting",
+        "to want"
       ],
       "marks": 1
     },
     {
-      "q": "We ___ to school every day.",
+      "q": "Which question is written correctly?",
       "options": [
-        "walk",
-        "walks",
-        "is walk",
-        "walking"
+        "What do you do in the morning?",
+        "What does you do in the morning?",
+        "what do you do in the morning?",
+        "What do you do in the morning."
       ],
       "marks": 1
     },
     {
-      "q": "___ your sister like apples?",
+      "q": "Your friend asks about your sister. Which question is correct?",
       "options": [
-        "Does",
-        "Do",
-        "Are",
-        "Is"
+        "Does your sister like apples?",
+        "Is your sister like apples?",
+        "Does your sister likes apples?",
+        "Do your sister like apples?"
       ],
       "marks": 1
     }

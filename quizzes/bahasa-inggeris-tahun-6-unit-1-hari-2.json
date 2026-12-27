@@ -6,9 +6,9 @@
     {
       "q": "He was feeding the elephant when it ___.",
       "options": [
-        "escape",
-        "escaped",
         "escapes",
+        "escaped",
+        "escape",
         "was escaping"
       ],
       "marks": 1
@@ -17,8 +17,8 @@
       "q": "I ___ doing my homework when the lights went out.",
       "options": [
         "was",
-        "am",
         "did",
+        "am",
         "were"
       ],
       "marks": 1
@@ -28,8 +28,8 @@
       "options": [
         "was",
         "were",
-        "did",
-        "are"
+        "are",
+        "did"
       ],
       "marks": 1
     },
@@ -37,49 +37,19 @@
       "q": "I was ___ when I fell down in front of my class.",
       "options": [
         "embarrassed",
+        "embarrasses",
         "embarrassing",
-        "embarrass",
-        "embarrasses"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The alarm rang ___ I was painting in art class.",
-      "options": [
-        "so",
-        "but",
-        "or",
-        "while"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Mum was cooking dinner ___ the electricity went off.",
-      "options": [
-        "or",
-        "if",
-        "when",
-        "than"
+        "embarrass"
       ],
       "marks": 1
     },
     {
       "q": "‘What were you doing when the alarm rang?’ ‘___’",
       "options": [
+        "I do a science experiment.",
         "I will do a science experiment.",
         "I am doing a science experiment.",
-        "I was doing a science experiment.",
-        "I do a science experiment."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The news was ___, so everybody was ___.",
-      "options": [
-        "shocking / shocked",
-        "shock / shocking",
-        "shocked / shocking",
-        "shocks / shock"
+        "I was doing a science experiment."
       ],
       "marks": 1
     },
@@ -97,19 +67,49 @@
     {
       "q": "We ___ playing badminton when it started to rain.",
       "options": [
-        "are",
-        "did",
         "was",
-        "were"
+        "did",
+        "were",
+        "are"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The roller coaster was ___. I screamed all the way!",
+      "options": [
+        "exciting",
+        "excite",
+        "excitement",
+        "excited"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The alarm rang ___ I was painting in art class.",
+      "options": [
+        "but",
+        "or",
+        "while",
+        "so"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mum was cooking dinner ___ the electricity went off.",
+      "options": [
+        "if",
+        "or",
+        "than",
+        "when"
       ],
       "marks": 1
     },
     {
       "q": "She was reading a book when the phone ___.",
       "options": [
-        "ringing",
         "was ringing",
         "rings",
+        "ringing",
         "rang"
       ],
       "marks": 1
@@ -117,40 +117,40 @@
     {
       "q": "While Ali ___ his bicycle, he saw a snake.",
       "options": [
-        "is riding",
+        "rides",
         "was riding",
         "rode",
-        "rides"
+        "is riding"
       ],
       "marks": 1
     },
     {
-      "q": "The roller coaster was ___. I screamed all the way!",
+      "q": "The news was ___, so everybody was ___.",
       "options": [
-        "excited",
-        "exciting",
-        "excite",
-        "excitement"
+        "shock / shocking",
+        "shocking / shocked",
+        "shocks / shock",
+        "shocked / shocking"
       ],
       "marks": 1
     },
     {
-      "q": "We were ___ when our team won the match.",
+      "q": "Which sentence is correct?",
       "options": [
-        "excite",
-        "exciting",
-        "excited",
-        "excites"
+        "While I was cycling home, it starting to rain.",
+        "While I cycled home, it was starting to rain.",
+        "While I was cycling home, it started to rain.",
+        "While I am cycling home, it started to rain."
       ],
       "marks": 1
     },
     {
-      "q": "The lesson was very long and boring, so the pupils felt ___.",
+      "q": "‘When Dad came home, we were eating dinner.’ What does this mean?",
       "options": [
-        "bore",
-        "bores",
-        "boring",
-        "bored"
+        "We finished dinner before Dad came home.",
+        "We didn’t eat dinner before Dad came home.",
+        "We started dinner after Dad came home.",
+        "We started dinner before Dad came home."
       ],
       "marks": 1
     }

@@ -6,48 +6,38 @@
     {
       "q": "An emperor lives in a ___.",
       "options": [
-        "workshop",
-        "palace",
         "tent",
-        "cottage"
+        "palace",
+        "cottage",
+        "workshop"
       ],
       "marks": 1
     },
     {
       "q": "Someone who is very, very angry is ___.",
       "options": [
-        "astonished",
+        "lazy",
         "furious",
-        "cheerful",
-        "lazy"
+        "astonished",
+        "cheerful"
       ],
       "marks": 1
     },
     {
       "q": "When you are very surprised, you are ___.",
       "options": [
-        "sleepy",
+        "powerful",
         "astonished",
-        "furious",
-        "powerful"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A person who becomes angry very quickly has a ___.",
-      "options": [
-        "long rope",
-        "big palace",
-        "bad temper",
-        "good memory"
+        "sleepy",
+        "furious"
       ],
       "marks": 1
     },
     {
       "q": "A ___ is a large white bird with a long neck.",
       "options": [
-        "parrot",
         "goat",
+        "parrot",
         "swan",
         "bat"
       ],
@@ -56,20 +46,10 @@
     {
       "q": "I said sorry and Aida ___ me. Now we are friends again.",
       "options": [
-        "forgave",
-        "forgiving",
+        "forgive",
         "forgived",
-        "forgive"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Big’ and ‘large’ have the same meaning. They are ___.",
-      "options": [
-        "opposites",
-        "prefixes",
-        "verbs",
-        "synonyms"
+        "forgave",
+        "forgiving"
       ],
       "marks": 1
     },
@@ -77,79 +57,99 @@
       "q": "The opposite of ‘tell the truth’ is ‘___’.",
       "options": [
         "tell lies",
-        "tell jokes",
         "tell a friend",
-        "tell the time"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "When you rescue someone, you ___.",
-      "options": [
-        "save them from danger",
-        "tie them up with a rope",
-        "tell them a long story",
-        "play a trick on them"
+        "tell the time",
+        "tell jokes"
       ],
       "marks": 1
     },
     {
       "q": "Which word is a synonym of ‘fantastic’?",
       "options": [
+        "ordinary",
         "terrible",
         "careful",
-        "ordinary",
         "wonderful"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Dina breaks your ruler by accident. She tells you at once and says sorry. What kind of person is she?",
-      "options": [
-        "bad-tempered",
-        "lazy",
-        "greedy",
-        "honest"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which word is a synonym of ‘big’?",
-      "options": [
-        "thin",
-        "short",
-        "large",
-        "tiny"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What is the opposite of ‘brave’?",
-      "options": [
-        "cowardly",
-        "kind",
-        "strong",
-        "fearless"
       ],
       "marks": 1
     },
     {
       "q": "‘Once upon a time…’ is often the beginning of a ___.",
       "options": [
-        "recipe",
-        "timetable",
+        "fairy tale",
         "newspaper article",
-        "fairy tale"
+        "recipe",
+        "timetable"
       ],
       "marks": 1
     },
     {
-      "q": "The prince was very, very scared when he saw the dragon. He was ___.",
+      "q": "A person who becomes angry very quickly has a ___.",
       "options": [
-        "delighted",
-        "terrified",
-        "bored",
-        "furious"
+        "bad temper",
+        "big palace",
+        "good memory",
+        "long rope"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Big’ and ‘large’ have the same meaning. They are ___.",
+      "options": [
+        "prefixes",
+        "verbs",
+        "opposites",
+        "synonyms"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "When you rescue someone, you ___.",
+      "options": [
+        "tell them a long story",
+        "tie them up with a rope",
+        "play a trick on them",
+        "save them from danger"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What is the opposite of ‘brave’?",
+      "options": [
+        "fearless",
+        "strong",
+        "cowardly",
+        "kind"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Dina breaks your ruler by accident. She tells you at once and says sorry. What kind of person is she?",
+      "options": [
+        "honest",
+        "lazy",
+        "greedy",
+        "bad-tempered"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘The furious king shouted at his servants.’ Which word can replace ‘furious’ without changing the meaning?",
+      "options": [
+        "powerful",
+        "cheerful",
+        "sleepy",
+        "angry"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Ben told lies three times. Today he is telling the truth, but nobody believes him. What can we learn?",
+      "options": [
+        "Friends must never listen to the truth.",
+        "People stop trusting someone who tells lies.",
+        "It is better to tell lies than to be quiet.",
+        "People always believe a story the fourth time."
       ],
       "marks": 1
     }

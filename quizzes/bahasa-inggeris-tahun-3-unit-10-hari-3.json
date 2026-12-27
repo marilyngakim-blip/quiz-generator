@@ -17,19 +17,39 @@
       "q": "We live on planet ___.",
       "options": [
         "Earth",
-        "Mars",
         "Venus",
+        "Jupiter",
+        "Mars"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which planet is the farthest from the sun?",
+      "options": [
+        "Earth",
+        "Neptune",
+        "Mercury",
         "Jupiter"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mercury is the closest planet to the sun. What do you think it is like there?",
+      "options": [
+        "snowy",
+        "very cold",
+        "very hot",
+        "rainy"
       ],
       "marks": 1
     },
     {
       "q": "Look at the picture. How many planets are there?",
       "options": [
-        "ten",
+        "nine",
         "eight",
         "seven",
-        "nine"
+        "ten"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-10-the-world-around-us/S1_Q5.png"
@@ -48,10 +68,10 @@
     {
       "q": "Neptune is the farthest planet from the sun. What do you think it is like there?",
       "options": [
-        "very hot",
         "very cold",
-        "full of people",
-        "full of flowers"
+        "full of flowers",
+        "very hot",
+        "full of people"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-10-the-world-around-us/S1_Q5.png"
@@ -59,30 +79,10 @@
     {
       "q": "Papigo wasn’t strong or funny, but he was very fast. He ran after the horse and saved the Princess! What do we learn?",
       "options": [
-        "Never try to help.",
         "Horses are always slow.",
-        "Believe in yourself.",
-        "Only strong people win."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which planet is the farthest from the sun?",
-      "options": [
-        "Neptune",
-        "Jupiter",
-        "Mercury",
-        "Earth"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Mercury is the closest planet to the sun. What do you think it is like there?",
-      "options": [
-        "rainy",
-        "snowy",
-        "very cold",
-        "very hot"
+        "Never try to help.",
+        "Only strong people win.",
+        "Believe in yourself."
       ],
       "marks": 1
     }

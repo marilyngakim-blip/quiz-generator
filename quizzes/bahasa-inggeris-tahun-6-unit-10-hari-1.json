@@ -7,9 +7,9 @@
       "q": "When a thief steals things from a bank or a museum, it is a ___.",
       "options": [
         "robbery",
+        "hobby",
         "holiday",
-        "payment",
-        "hobby"
+        "payment"
       ],
       "marks": 1
     },
@@ -24,62 +24,91 @@
       "marks": 1
     },
     {
-      "q": "This diamond ring costs RM50,000. It is very ___.",
-      "options": [
-        "smart",
-        "valuable",
-        "polite",
-        "cheap"
-      ],
-      "marks": 1
-    },
-    {
       "q": "When you ___ a book from the library, you must give it back.",
       "options": [
+        "solve",
         "borrow",
         "prove",
-        "solve",
         "steal"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Collecting stamps is my ___.",
-      "options": [
-        "clue",
-        "hobby",
-        "robbery",
-        "crime"
       ],
       "marks": 1
     },
     {
       "q": "A good detective can ___ a crime.",
       "options": [
+        "solve",
         "borrow",
-        "flow",
         "behave",
-        "solve"
+        "flow"
       ],
       "marks": 1
     },
     {
-      "q": "Look at the table and the clues. Who is most likely the thief?",
+      "q": "Why should we protect caves with very old paintings?",
       "options": [
-        "Ms White",
-        "Ms Grey",
-        "Mr Green",
-        "Mr Black"
+        "They make good places for shops.",
+        "They teach us about people in the past.",
+        "They are the coolest places to sleep.",
+        "They are easy to paint again."
       ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-10-it-s-a-mystery/S1_Q33.png"
+      "marks": 1
+    },
+    {
+      "q": "A person who steals things is a ___.",
+      "options": [
+        "guide",
+        "ranger",
+        "detective",
+        "thief"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The marks that your feet leave in mud or sand are ___.",
+      "options": [
+        "headlines",
+        "handprints",
+        "footprints",
+        "fingerprints"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Can I ___ your pencil? I’ll give it back after class.’",
+      "options": [
+        "steal",
+        "borrow",
+        "own",
+        "lend"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "This diamond ring costs RM50,000. It is very ___.",
+      "options": [
+        "polite",
+        "smart",
+        "cheap",
+        "valuable"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Collecting stamps is my ___.",
+      "options": [
+        "hobby",
+        "crime",
+        "clue",
+        "robbery"
+      ],
+      "marks": 1
     },
     {
       "q": "Why can’t Ms White be the thief?",
       "options": [
+        "She was alone in the park at 4 pm.",
         "Her shoes are size 8.",
         "She was with other people at 4 pm.",
-        "She was alone in the park at 4 pm.",
         "Her jacket is blue."
       ],
       "marks": 1,
@@ -89,9 +118,20 @@
       "q": "Which clue shows that Mr Black isn’t the thief?",
       "options": [
         "the size 8 footprints",
-        "the place where he was",
         "the time of the robbery",
-        "the red thread"
+        "the red thread",
+        "the place where he was"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-10-it-s-a-mystery/S1_Q33.png"
+    },
+    {
+      "q": "Look at the table and the clues. Who is most likely the thief?",
+      "options": [
+        "Mr Black",
+        "Ms White",
+        "Ms Grey",
+        "Mr Green"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-10-it-s-a-mystery/S1_Q33.png"
@@ -99,60 +139,20 @@
     {
       "q": "Put the events in order. I. The police catch the thief. II. A painting disappears. III. A clue leads the police to a house. IV. Detectives look for clues.",
       "options": [
-        "II, IV, III, I",
         "IV, II, I, III",
-        "II, III, IV, I",
-        "I, II, III, IV"
+        "II, IV, III, I",
+        "I, II, III, IV",
+        "II, III, IV, I"
       ],
       "marks": 1
     },
     {
       "q": "A lost bag has a plane ticket, a map of Rome, a false beard and dark glasses in it. What is most likely about the owner?",
       "options": [
-        "He never went on trips.",
+        "He was a small child.",
         "He wanted to sell fruit.",
         "He wanted to hide who he was.",
-        "He was a small child."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Why should we protect caves with very old paintings?",
-      "options": [
-        "They make good places for shops.",
-        "They are easy to paint again.",
-        "They teach us about people in the past.",
-        "They are the coolest places to sleep."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A person who steals things is a ___.",
-      "options": [
-        "guide",
-        "detective",
-        "ranger",
-        "thief"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The marks that your feet leave in mud or sand are ___.",
-      "options": [
-        "fingerprints",
-        "footprints",
-        "headlines",
-        "handprints"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Can I ___ your pencil? I’ll give it back after class.’",
-      "options": [
-        "lend",
-        "own",
-        "borrow",
-        "steal"
+        "He never went on trips."
       ],
       "marks": 1
     }

@@ -6,8 +6,8 @@
     {
       "q": "I’ve been a pilot ___ 12 years.",
       "options": [
-        "from",
         "at",
+        "from",
         "for",
         "since"
       ],
@@ -18,8 +18,8 @@
       "options": [
         "since",
         "for",
-        "during",
-        "ago"
+        "ago",
+        "during"
       ],
       "marks": 1
     },
@@ -27,9 +27,9 @@
       "q": "How long ___ Derek worked at the park?",
       "options": [
         "has",
+        "have",
         "did",
-        "is",
-        "have"
+        "is"
       ],
       "marks": 1
     },
@@ -38,18 +38,8 @@
       "options": [
         "I’m afraid I haven’t had time.",
         "I clean it since Monday.",
-        "Would you like me to clean?",
-        "That would be great."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence is an OFFER to help?",
-      "options": [
-        "How long have you worked here?",
-        "I’m sorry, I haven’t finished yet.",
-        "Would you like me to carry that bag?",
-        "Have you met the head teacher yet?"
+        "That would be great.",
+        "Would you like me to clean?"
       ],
       "marks": 1
     },
@@ -57,62 +47,9 @@
       "q": "A: ‘Shall I show you the library?’ B: ‘___’",
       "options": [
         "I’ve read since Monday.",
-        "Yes, I shall show it.",
         "I’m afraid of the book.",
-        "Yes, that would be great."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Why does Farid move the turtle eggs?",
-      "options": [
-        "to show them to visitors",
-        "to keep them safe from animals",
-        "to put them in the sea",
-        "to sell them at the market"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-4-cool-jobs/S1_Q25.png"
-    },
-    {
-      "q": "When do the baby turtles come out of the eggs?",
-      "options": [
-        "after one night",
-        "after one week",
-        "after nine years",
-        "after two months"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-4-cool-jobs/S1_Q25.png"
-    },
-    {
-      "q": "What is difficult about Farid’s job?",
-      "options": [
-        "He has to work in an office.",
-        "He works at night and gets tired.",
-        "He doesn’t like animals.",
-        "He is afraid of the sea."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-4-cool-jobs/S1_Q25.png"
-    },
-    {
-      "q": "Adela became a pilot in 2015. It is 2027 now. Which sentence is correct?",
-      "options": [
-        "She has been a pilot for 12 years.",
-        "She has been a pilot for 2015.",
-        "She was a pilot for 2015.",
-        "She has been a pilot since 12 years."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "You need the opening time of a gym from a long leaflet. What is the quickest way to find it?",
-      "options": [
-        "Look at the pictures only.",
-        "Look for numbers and the word ‘open’.",
-        "Read only the last sentence.",
-        "Read every word slowly from the start."
+        "Yes, that would be great.",
+        "Yes, I shall show it."
       ],
       "marks": 1
     },
@@ -120,29 +57,19 @@
       "q": "Your classmate helped you to carry some heavy books. How can you show that you appreciate it?",
       "options": [
         "Ask him to carry more books.",
-        "Tell him that he was slow.",
         "Walk away without a word.",
+        "Tell him that he was slow.",
         "Thank him and help him next time."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "I have known Amy ___ we were six.",
-      "options": [
-        "ago",
-        "from",
-        "since",
-        "for"
       ],
       "marks": 1
     },
     {
       "q": "‘How long have you had your cat?’ ‘___ three years.’",
       "options": [
-        "Since",
+        "Ago",
         "For",
         "In",
-        "Ago"
+        "Since"
       ],
       "marks": 1
     },
@@ -153,6 +80,79 @@
         "Open the window!",
         "The window is open.",
         "Shall I open the window for you?"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence is an OFFER to help?",
+      "options": [
+        "I’m sorry, I haven’t finished yet.",
+        "Would you like me to carry that bag?",
+        "Have you met the head teacher yet?",
+        "How long have you worked here?"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Why does Farid move the turtle eggs?",
+      "options": [
+        "to keep them safe from animals",
+        "to sell them at the market",
+        "to put them in the sea",
+        "to show them to visitors"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-4-cool-jobs/S1_Q25.png"
+    },
+    {
+      "q": "When do the baby turtles come out of the eggs?",
+      "options": [
+        "after one night",
+        "after two months",
+        "after nine years",
+        "after one week"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-4-cool-jobs/S1_Q25.png"
+    },
+    {
+      "q": "I have known Amy ___ we were six.",
+      "options": [
+        "from",
+        "ago",
+        "for",
+        "since"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What is difficult about Farid’s job?",
+      "options": [
+        "He is afraid of the sea.",
+        "He has to work in an office.",
+        "He works at night and gets tired.",
+        "He doesn’t like animals."
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-4-cool-jobs/S1_Q25.png"
+    },
+    {
+      "q": "Adela became a pilot in 2015. It is 2027 now. Which sentence is correct?",
+      "options": [
+        "She was a pilot for 2015.",
+        "She has been a pilot for 12 years.",
+        "She has been a pilot for 2015.",
+        "She has been a pilot since 12 years."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "You need the opening time of a gym from a long leaflet. What is the quickest way to find it?",
+      "options": [
+        "Look at the pictures only.",
+        "Read every word slowly from the start.",
+        "Read only the last sentence.",
+        "Look for numbers and the word ‘open’."
       ],
       "marks": 1
     }

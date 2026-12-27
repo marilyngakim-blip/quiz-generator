@@ -8,8 +8,8 @@
       "options": [
         "opponent",
         "coach",
-        "supporter",
-        "team-mate"
+        "team-mate",
+        "supporter"
       ],
       "marks": 1
     },
@@ -17,19 +17,9 @@
       "q": "People watch big football matches in a ___.",
       "options": [
         "tournament",
-        "goal",
+        "library",
         "stadium",
-        "library"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "My sister ___ judo every Friday.",
-      "options": [
-        "plays",
-        "goes",
-        "does",
-        "makes"
+        "goal"
       ],
       "marks": 1
     },
@@ -37,91 +27,38 @@
       "q": "A person who loves a team and cheers for it is a ___.",
       "options": [
         "loser",
-        "supporter",
         "coach",
+        "supporter",
         "opponent"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Identical twins look ___.",
-      "options": [
-        "exactly the same",
-        "really old",
-        "quite small",
-        "very different"
       ],
       "marks": 1
     },
     {
       "q": "Oh no! I’ve ___ milk all over the table.",
       "options": [
-        "spilled",
-        "opened",
         "picked",
-        "crossed"
+        "spilled",
+        "crossed",
+        "opened"
       ],
       "marks": 1
     },
     {
-      "q": "Study the timetable. Lina is free only after 6.30 p.m. When can she do archery?",
-      "options": [
-        "on Wednesday",
-        "on Saturday",
-        "on Monday",
-        "on Friday"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q31.png"
-    },
-    {
-      "q": "How many times a week can people do yoga?",
-      "options": [
-        "four times",
-        "three times",
-        "once",
-        "twice"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q31.png"
-    },
-    {
-      "q": "Ravi and Ben each need a bat. They play table tennis for two hours. How much do they pay altogether?",
-      "options": [
-        "RM20",
-        "RM6",
-        "RM12",
-        "RM9"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q31.png"
-    },
-    {
       "q": "We ___ basketball after school.",
       "options": [
+        "play",
         "do",
         "make",
-        "go",
-        "play"
+        "go"
       ],
       "marks": 1
     },
     {
       "q": "My brother ___ cycling on Sundays.",
       "options": [
-        "does",
-        "makes",
-        "plays",
-        "goes"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "She ___ gymnastics three times a week.",
-      "options": [
-        "makes",
-        "does",
         "goes",
+        "does",
+        "makes",
         "plays"
       ],
       "marks": 1
@@ -129,10 +66,10 @@
     {
       "q": "A person who trains a team is a ___.",
       "options": [
-        "captain",
+        "supporter",
         "referee",
-        "coach",
-        "supporter"
+        "captain",
+        "coach"
       ],
       "marks": 1
     },
@@ -141,18 +78,81 @@
       "options": [
         "supporter",
         "captain",
-        "opponent",
-        "referee"
+        "referee",
+        "opponent"
       ],
       "marks": 1
     },
     {
-      "q": "A sports competition with many matches is a ___.",
+      "q": "My sister ___ judo every Friday.",
       "options": [
-        "tournament",
-        "routine",
-        "habit",
-        "stadium"
+        "goes",
+        "plays",
+        "does",
+        "makes"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Identical twins look ___.",
+      "options": [
+        "quite small",
+        "really old",
+        "very different",
+        "exactly the same"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "How many times a week can people do yoga?",
+      "options": [
+        "once",
+        "twice",
+        "four times",
+        "three times"
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q31.png"
+    },
+    {
+      "q": "She ___ gymnastics three times a week.",
+      "options": [
+        "goes",
+        "does",
+        "makes",
+        "plays"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Study the timetable. Lina is free only after 6.30 p.m. When can she do archery?",
+      "options": [
+        "on Monday",
+        "on Wednesday",
+        "on Friday",
+        "on Saturday"
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q31.png"
+    },
+    {
+      "q": "Ravi and Ben each need a bat. They play table tennis for two hours. How much do they pay altogether?",
+      "options": [
+        "RM20",
+        "RM12",
+        "RM6",
+        "RM9"
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q31.png"
+    },
+    {
+      "q": "Which sentence uses the sports verbs correctly?",
+      "options": [
+        "She does judo, plays tennis and goes swimming.",
+        "She goes judo, plays tennis and does swimming.",
+        "She plays judo, does tennis and goes swimming.",
+        "She does judo, goes tennis and plays swimming."
       ],
       "marks": 1
     }

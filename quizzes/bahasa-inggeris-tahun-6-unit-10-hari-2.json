@@ -8,8 +8,8 @@
       "options": [
         "can’t you",
         "aren’t you",
-        "don’t you",
-        "isn’t you"
+        "isn’t you",
+        "don’t you"
       ],
       "marks": 1
     },
@@ -17,8 +17,8 @@
       "q": "She can swim, ___?",
       "options": [
         "isn’t she",
-        "doesn’t she",
         "don’t she",
+        "doesn’t she",
         "can’t she"
       ],
       "marks": 1
@@ -26,10 +26,10 @@
     {
       "q": "They live near the museum, ___?",
       "options": [
-        "doesn’t they",
+        "can’t they",
         "don’t they",
         "aren’t they",
-        "can’t they"
+        "doesn’t they"
       ],
       "marks": 1
     },
@@ -37,9 +37,9 @@
       "q": "You ___ stop at a red light. It’s the law.",
       "options": [
         "may",
-        "could",
+        "might",
         "must",
-        "might"
+        "could"
       ],
       "marks": 1
     },
@@ -47,48 +47,58 @@
       "q": "You look tired. You ___ go to bed early tonight.",
       "options": [
         "should",
-        "can’t",
         "mustn’t",
-        "shouldn’t"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "He can’t prove it, ___?",
-      "options": [
-        "does he",
-        "can’t he",
-        "can he",
-        "is he"
+        "shouldn’t",
+        "can’t"
       ],
       "marks": 1
     },
     {
       "q": "You don’t know where it is, ___?",
       "options": [
+        "are you",
         "don’t you",
         "do you",
-        "is it",
-        "are you"
+        "is it"
       ],
       "marks": 1
     },
     {
-      "q": "There’s a cafeteria at the museum, so you ___ bring lunch.",
+      "q": "He isn’t at home, ___?",
       "options": [
-        "must",
-        "have to",
-        "don’t have to",
-        "might have to"
+        "was he",
+        "is he",
+        "does he",
+        "isn’t he"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "You ___ touch the paintings. It isn’t allowed.",
+      "options": [
+        "might",
+        "should",
+        "mustn’t",
+        "don’t have to"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "He can’t prove it, ___?",
+      "options": [
+        "can he",
+        "does he",
+        "can’t he",
+        "is he"
       ],
       "marks": 1
     },
     {
       "q": "Which sentence shows that something is POSSIBLE?",
       "options": [
-        "It might be cold in the museum.",
-        "You must be quiet in the museum.",
         "You have to pay at the door.",
+        "You must be quiet in the museum.",
+        "It might be cold in the museum.",
         "You mustn’t run inside."
       ],
       "marks": 1
@@ -98,19 +108,8 @@
       "options": [
         "It is a museum rule.",
         "They have to look smart.",
-        "It might be cold.",
-        "It might be sunny."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-10-it-s-a-mystery/S1_Q28.png"
-    },
-    {
-      "q": "Which sentence about the trip is true?",
-      "options": [
-        "Photos aren’t allowed in the garden.",
-        "The pupils must arrive by 8.30 am.",
-        "The pupils can walk around alone.",
-        "It isn’t necessary to bring lunch."
+        "It might be sunny.",
+        "It might be cold."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-10-it-s-a-mystery/S1_Q28.png"
@@ -119,39 +118,40 @@
       "q": "It’s a beautiful day, ___?",
       "options": [
         "isn’t it",
+        "is it",
         "aren’t it",
-        "doesn’t it",
-        "is it"
+        "doesn’t it"
       ],
       "marks": 1
     },
     {
-      "q": "He isn’t at home, ___?",
+      "q": "There’s a cafeteria at the museum, so you ___ bring lunch.",
       "options": [
-        "is he",
-        "isn’t he",
-        "was he",
-        "does he"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "You ___ touch the paintings. It isn’t allowed.",
-      "options": [
-        "should",
-        "might",
         "don’t have to",
-        "mustn’t"
+        "have to",
+        "might have to",
+        "must"
       ],
       "marks": 1
     },
     {
-      "q": "Tomorrow is a holiday, so we ___ go to school.",
+      "q": "Which sentence about the trip is true?",
       "options": [
-        "must",
-        "mustn’t",
-        "should",
-        "don’t have to"
+        "The pupils must arrive by 8.30 am.",
+        "Photos aren’t allowed in the garden.",
+        "The pupils can walk around alone.",
+        "It isn’t necessary to bring lunch."
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-10-it-s-a-mystery/S1_Q28.png"
+    },
+    {
+      "q": "Which two sentences have the same meaning?",
+      "options": [
+        "You should run here. / Running isn’t allowed here.",
+        "You mustn’t run here. / It isn’t necessary to run here.",
+        "You don’t have to run here. / Running isn’t allowed here.",
+        "You mustn’t run here. / Running isn’t allowed here."
       ],
       "marks": 1
     }

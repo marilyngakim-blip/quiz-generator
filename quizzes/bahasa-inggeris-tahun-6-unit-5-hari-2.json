@@ -14,102 +14,42 @@
       "marks": 1
     },
     {
-      "q": "Walking isn’t as ___ as taking a taxi.",
-      "options": [
-        "expensiver",
-        "more expensive",
-        "most expensive",
-        "expensive"
-      ],
-      "marks": 1
-    },
-    {
       "q": "These shoes are ___ small. I can’t put them on.",
       "options": [
         "enough",
         "as",
-        "too",
-        "than"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Careful’ means ‘full of care’. What does ‘careless’ mean?",
-      "options": [
-        "without care",
-        "with a lot of care",
-        "after some care",
-        "before care"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A person who isn’t afraid of anything is ___.",
-      "options": [
-        "fearless",
-        "fearful",
-        "homeless",
-        "tasteless"
+        "than",
+        "too"
       ],
       "marks": 1
     },
     {
       "q": "The garden has red, yellow, pink and purple flowers. It is very ___.",
       "options": [
-        "tasteless",
+        "colourless",
         "careless",
         "colourful",
-        "colourless"
+        "tasteless"
       ],
       "marks": 1
     },
     {
       "q": "Rina is 140 cm tall. Siti is 140 cm tall too. Which sentence is correct?",
       "options": [
-        "Siti is the tallest of all.",
-        "Rina isn’t as tall as Siti.",
         "Rina is just as tall as Siti.",
-        "Rina is much taller than Siti."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The bus costs RM2. The taxi costs RM15. Which sentence is correct?",
-      "options": [
-        "The taxi is just as cheap as the bus.",
-        "The bus is just as expensive as the taxi.",
-        "The taxi isn’t as expensive as the bus.",
-        "The bus isn’t as expensive as the taxi."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence is correct?",
-      "options": [
-        "I’m not fit enough to cycle uphill.",
-        "I’m enough not fit to cycle uphill.",
-        "I’m not fit to enough cycle uphill.",
-        "I’m not enough fit to cycle uphill."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Your car has enough fuel for 50 km. The finish line is 100 km away and there is a fuel station after 40 km. What should you do?",
-      "options": [
-        "Stop at the fuel station for more fuel.",
-        "Go back to the start after 50 km.",
-        "Drive to the finish without stopping.",
-        "Wait at the start for a new car."
+        "Rina is much taller than Siti.",
+        "Siti is the tallest of all.",
+        "Rina isn’t as tall as Siti."
       ],
       "marks": 1
     },
     {
       "q": "My bag isn’t as heavy ___ yours.",
       "options": [
-        "than",
         "as",
         "so",
-        "to"
+        "to",
+        "than"
       ],
       "marks": 1
     },
@@ -117,17 +57,17 @@
       "q": "I can’t drink this tea. It’s ___ hot.",
       "options": [
         "enough",
-        "very enough",
         "as",
-        "too"
+        "too",
+        "very enough"
       ],
       "marks": 1
     },
     {
       "q": "Be ___ when you cross the road.",
       "options": [
-        "tasteless",
         "careless",
+        "tasteless",
         "careful",
         "fearless"
       ],
@@ -137,9 +77,39 @@
       "q": "The boy threw his rubbish on the floor. He was ___.",
       "options": [
         "helpful",
-        "careless",
         "careful",
-        "colourful"
+        "colourful",
+        "careless"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Walking isn’t as ___ as taking a taxi.",
+      "options": [
+        "expensive",
+        "most expensive",
+        "expensiver",
+        "more expensive"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Careful’ means ‘full of care’. What does ‘careless’ mean?",
+      "options": [
+        "without care",
+        "before care",
+        "with a lot of care",
+        "after some care"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A person who isn’t afraid of anything is ___.",
+      "options": [
+        "fearful",
+        "fearless",
+        "tasteless",
+        "homeless"
       ],
       "marks": 1
     },
@@ -147,9 +117,39 @@
       "q": "‘This map is very useful.’ What does ‘useful’ mean?",
       "options": [
         "It has no colour.",
-        "It helps us a lot.",
+        "It is broken.",
         "It is very old.",
-        "It is broken."
+        "It helps us a lot."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The bus costs RM2. The taxi costs RM15. Which sentence is correct?",
+      "options": [
+        "The bus is just as expensive as the taxi.",
+        "The taxi isn’t as expensive as the bus.",
+        "The bus isn’t as expensive as the taxi.",
+        "The taxi is just as cheap as the bus."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence is correct?",
+      "options": [
+        "I’m enough not fit to cycle uphill.",
+        "I’m not fit enough to cycle uphill.",
+        "I’m not enough fit to cycle uphill.",
+        "I’m not fit to enough cycle uphill."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Your car has enough fuel for 50 km. The finish line is 100 km away and there is a fuel station after 40 km. What should you do?",
+      "options": [
+        "Drive to the finish without stopping.",
+        "Stop at the fuel station for more fuel.",
+        "Go back to the start after 50 km.",
+        "Wait at the start for a new car."
       ],
       "marks": 1
     }

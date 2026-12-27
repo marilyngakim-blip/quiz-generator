@@ -16,19 +16,29 @@
     {
       "q": "They ___ playing volleyball.",
       "options": [
-        "am",
+        "does",
         "are",
-        "is",
-        "does"
+        "am",
+        "is"
       ],
       "marks": 1
     },
     {
       "q": "I ___ making a cake now.",
       "options": [
-        "is",
-        "do",
         "are",
+        "do",
+        "is",
+        "am"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Dad ___ reading a book.",
+      "options": [
+        "is",
+        "are",
+        "be",
         "am"
       ],
       "marks": 1
@@ -37,18 +47,28 @@
       "q": "Read about the Lee family. What is Mrs Lee doing?",
       "options": [
         "watering the plants",
-        "watching TV",
         "sleeping in a chair",
-        "making a cake"
+        "making a cake",
+        "watching TV"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-3-right-now/S1_Q11.png"
     },
     {
+      "q": "We ___ watching a cartoon now.",
+      "options": [
+        "am",
+        "be",
+        "is",
+        "are"
+      ],
+      "marks": 1
+    },
+    {
       "q": "May and Jin ___ exercising. They are sleeping.",
       "options": [
-        "aren’t",
         "don’t",
+        "aren’t",
         "are",
         "isn’t"
       ],
@@ -59,31 +79,11 @@
       "options": [
         "Adam",
         "Danny",
-        "Cindy",
-        "Bella"
+        "Bella",
+        "Cindy"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-3-right-now/S1_Q17.png"
-    },
-    {
-      "q": "We ___ watching a cartoon now.",
-      "options": [
-        "be",
-        "are",
-        "is",
-        "am"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Dad ___ reading a book.",
-      "options": [
-        "be",
-        "are",
-        "is",
-        "am"
-      ],
-      "marks": 1
     }
   ]
 }

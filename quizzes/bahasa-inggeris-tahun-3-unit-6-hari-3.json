@@ -6,9 +6,9 @@
     {
       "q": "Which one is a drink?",
       "options": [
+        "lettuce",
         "an onion",
         "a biscuit",
-        "lettuce",
         "lemonade"
       ],
       "marks": 1
@@ -17,8 +17,8 @@
       "q": "Coconuts and pineapples are ___.",
       "options": [
         "fruit",
-        "vegetables",
         "drinks",
+        "vegetables",
         "meat"
       ],
       "marks": 1
@@ -26,20 +26,40 @@
     {
       "q": "Noodles come ___ China.",
       "options": [
-        "to",
+        "at",
         "from",
-        "in",
-        "at"
+        "to",
+        "in"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which one is a vegetable?",
+      "options": [
+        "lettuce",
+        "lemonade",
+        "pineapple",
+        "coconut"
       ],
       "marks": 1
     },
     {
       "q": "We need flour, eggs and milk to make ___.",
       "options": [
-        "pancakes",
+        "a salad",
         "fried rice",
+        "pancakes",
+        "lemonade"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "We need ___ to make bread.",
+      "options": [
+        "pineapple",
+        "flour",
         "lemonade",
-        "a salad"
+        "lettuce"
       ],
       "marks": 1
     },
@@ -47,39 +67,19 @@
       "q": "Fay isn’t good at cooking. She practises with her dad every evening. Then she wins the cooking competition! What do we learn?",
       "options": [
         "Cooking is only for dads.",
-        "Competitions are boring.",
+        "We must never try again.",
         "Practice makes us better.",
-        "We must never try again."
+        "Competitions are boring."
       ],
       "marks": 1
     },
     {
       "q": "Which sentence has the commas (,) in the correct places?",
       "options": [
-        "I, like carrots peas and onions.",
-        "I like carrots, peas and onions.",
+        "I like, carrots peas and onions.",
         "I like carrots peas, and, onions.",
-        "I like, carrots peas and onions."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "We need ___ to make bread.",
-      "options": [
-        "lemonade",
-        "pineapple",
-        "flour",
-        "lettuce"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which one is a vegetable?",
-      "options": [
-        "lemonade",
-        "coconut",
-        "pineapple",
-        "lettuce"
+        "I, like carrots peas and onions.",
+        "I like carrots, peas and onions."
       ],
       "marks": 1
     }

@@ -7,79 +7,99 @@
       "q": "A large group of musicians who play together is an ___.",
       "options": [
         "orchestra",
-        "accordion",
         "advert",
-        "audience"
+        "audience",
+        "accordion"
       ],
       "marks": 1
     },
     {
       "q": "___ music is traditional music. Its songs often tell old stories.",
       "options": [
-        "Pop",
         "Rap",
+        "Rock",
         "Folk",
-        "Rock"
+        "Pop"
       ],
       "marks": 1
     },
     {
       "q": "The regular pattern of beats in a song is its ___.",
       "options": [
-        "calendar",
+        "tour",
         "rhythm",
         "title",
-        "tour"
+        "calendar"
       ],
       "marks": 1
     },
     {
       "q": "Twelve o’clock at night is ___.",
       "options": [
+        "morning",
         "sunset",
         "noon",
-        "morning",
         "midnight"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The orchestra practises for the concert at a ___.",
-      "options": [
-        "verse",
-        "rehearsal",
-        "tour",
-        "chorus"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "This song is so ___! I can’t stop singing it.",
-      "options": [
-        "quiet",
-        "boring",
-        "sad",
-        "catchy"
       ],
       "marks": 1
     },
     {
       "q": "The band is going on ___. They will play in ten different cities.",
       "options": [
-        "time",
         "tune",
         "tour",
-        "stage"
+        "stage",
+        "time"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The words of a song are called the ___.",
+      "options": [
+        "audience",
+        "orchestra",
+        "rhythm",
+        "lyrics"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A ___ has strings and you play it with a bow.",
+      "options": [
+        "flute",
+        "drum",
+        "violin",
+        "trumpet"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Music from long ago that is often played by an orchestra is ___ music.",
+      "options": [
+        "rap",
+        "pop",
+        "classical",
+        "rock"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The orchestra practises for the concert at a ___.",
+      "options": [
+        "rehearsal",
+        "chorus",
+        "tour",
+        "verse"
       ],
       "marks": 1
     },
     {
       "q": "Read the interview. Why did Mei Ling start to play the violin?",
       "options": [
-        "She heard it in a pop song.",
-        "She wanted to be in a magazine.",
+        "Her brother gave her one.",
         "Her grandfather used to play it.",
-        "Her brother gave her one."
+        "She heard it in a pop song.",
+        "She wanted to be in a magazine."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-7-music-and-song/S1_Q25.png"
@@ -88,70 +108,50 @@
       "q": "Which kind of music does Mei Ling like most?",
       "options": [
         "classical music",
-        "folk music",
+        "rap",
         "pop music",
-        "rap"
+        "folk music"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-7-music-and-song/S1_Q25.png"
     },
     {
-      "q": "The words of a song are called the ___.",
-      "options": [
-        "orchestra",
-        "lyrics",
-        "audience",
-        "rhythm"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A ___ has strings and you play it with a bow.",
-      "options": [
-        "violin",
-        "drum",
-        "flute",
-        "trumpet"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "You hit a ___ with sticks to make music.",
-      "options": [
-        "flute",
-        "guitar",
-        "violin",
-        "drum"
-      ],
-      "marks": 1
-    },
-    {
       "q": "At the end of the concert, the audience ___ loudly.",
       "options": [
         "cried",
-        "clapped",
+        "slept",
         "whispered",
-        "slept"
+        "clapped"
       ],
       "marks": 1
     },
     {
-      "q": "A ___ is a group of people who sing together.",
+      "q": "‘I heard the song only once, but I sang it all day!’ Which word describes the song?",
       "options": [
-        "crew",
-        "class",
-        "choir",
-        "audience"
+        "long",
+        "catchy",
+        "quiet",
+        "boring"
       ],
       "marks": 1
     },
     {
-      "q": "Music from long ago that is often played by an orchestra is ___ music.",
+      "q": "Which instruments can you play without blowing? I. a violin II. a flute III. a drum IV. a trumpet",
       "options": [
-        "classical",
-        "rap",
-        "pop",
-        "rock"
+        "III and IV only",
+        "I and II only",
+        "I and III only",
+        "II and IV only"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The band played badly at the rehearsal, but the concert was perfect. What probably happened?",
+      "options": [
+        "The band practised hard after the rehearsal.",
+        "The band forgot all the songs.",
+        "The concert came before the rehearsal.",
+        "The audience left before the concert."
       ],
       "marks": 1
     }

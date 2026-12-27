@@ -16,44 +16,12 @@
     {
       "q": "‘Did he swim?’ ‘No, he ___.’",
       "options": [
+        "wasn’t",
         "doesn’t",
         "isn’t",
-        "wasn’t",
         "didn’t"
       ],
       "marks": 1
-    },
-    {
-      "q": "She didn’t ___ to the forest.",
-      "options": [
-        "going",
-        "go",
-        "went",
-        "goes"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Why didn’t they go to the beach on the second day?",
-      "options": [
-        "It rained.",
-        "It was too hot.",
-        "They were hungry.",
-        "The beach was closed."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-9-on-holiday/S1_Q12.png"
-    },
-    {
-      "q": "Read the postcard again. Put these in order. I. They bought postcards. II. They swam in the sea. III. They looked at the stars.",
-      "options": [
-        "III, II, I",
-        "II, III, I",
-        "I, II, III",
-        "II, I, III"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-9-on-holiday/S1_Q12.png"
     },
     {
       "q": "‘Did you eat breakfast?’ ‘Yes, I ___.’",
@@ -68,20 +36,52 @@
     {
       "q": "He didn’t ___ his homework.",
       "options": [
-        "did",
-        "does",
         "do",
+        "does",
+        "did",
         "doing"
       ],
       "marks": 1
     },
     {
+      "q": "She didn’t ___ to the forest.",
+      "options": [
+        "went",
+        "goes",
+        "going",
+        "go"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Why didn’t they go to the beach on the second day?",
+      "options": [
+        "It was too hot.",
+        "It rained.",
+        "They were hungry.",
+        "The beach was closed."
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-3-unit-9-on-holiday/S1_Q12.png"
+    },
+    {
+      "q": "Read the postcard again. Put these in order. I. They bought postcards. II. They swam in the sea. III. They looked at the stars.",
+      "options": [
+        "II, III, I",
+        "I, II, III",
+        "II, I, III",
+        "III, II, I"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-3-unit-9-on-holiday/S1_Q12.png"
+    },
+    {
       "q": "It was cold, ___ I wore a jacket.",
       "options": [
         "so",
+        "or",
         "and",
-        "but",
-        "or"
+        "but"
       ],
       "marks": 1
     }

@@ -6,9 +6,9 @@
     {
       "q": "If it rains, we ___ at home.",
       "options": [
-        "stayed",
-        "will stay",
         "stays",
+        "will stay",
+        "stayed",
         "staying"
       ],
       "marks": 1
@@ -17,69 +17,29 @@
       "q": "If you ___ now, you’ll catch the bus.",
       "options": [
         "leaving",
-        "will leave",
         "left",
+        "will leave",
         "leave"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence is correct?",
-      "options": [
-        "If you not rest, you’ll get ill.",
-        "If you don’t rest, you got ill.",
-        "If you won’t rest, you got ill.",
-        "If you don’t rest, you’ll get ill."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence has the correct punctuation?",
-      "options": [
-        "If, it’s sunny we’ll go sailing.",
-        "If it’s sunny, we’ll go sailing.",
-        "If it’s sunny we’ll, go sailing.",
-        "We’ll go sailing, if, it’s sunny."
       ],
       "marks": 1
     },
     {
       "q": "He ___ escape, but I’m not sure.",
       "options": [
-        "might to",
         "mights",
-        "might",
-        "is might"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘The ship may not see her.’ What does this mean?",
-      "options": [
-        "The ship saw her yesterday.",
-        "The ship has already seen her.",
-        "The ship will certainly see her.",
-        "Perhaps the ship won’t see her."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which futures are possible but NOT certain? I. It might rain. II. She could win. III. She will be 13 tomorrow. IV. They may come.",
-      "options": [
-        "I, III and IV",
-        "II, III and IV",
-        "I, II and IV",
-        "I, II and III"
+        "might to",
+        "is might",
+        "might"
       ],
       "marks": 1
     },
     {
       "q": "If you study hard, you ___ pass the test.",
       "options": [
-        "are",
+        "did",
         "will",
-        "was",
-        "did"
+        "are",
+        "was"
       ],
       "marks": 1
     },
@@ -94,31 +54,11 @@
       "marks": 1
     },
     {
-      "q": "If you don’t hurry, ___",
-      "options": [
-        "you’ll miss the bus.",
-        "you miss the bus yesterday.",
-        "you missing the bus.",
-        "you missed the bus."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What will happen if you leave ice in the hot sun?",
-      "options": [
-        "It will melt.",
-        "It will grow.",
-        "It melted.",
-        "It will freeze."
-      ],
-      "marks": 1
-    },
-    {
       "q": "Which sentence is correct?",
       "options": [
+        "If she came, I will tells her.",
         "If she come, I tell her.",
         "If she will come, I will tell her.",
-        "If she came, I will tells her.",
         "If she comes, I will tell her."
       ],
       "marks": 1
@@ -126,20 +66,10 @@
     {
       "q": "Which word shows that something is CERTAIN?",
       "options": [
-        "will",
-        "might",
         "may",
-        "could"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘She may come to the party.’ What does this mean?",
-      "options": [
-        "Perhaps she will come.",
-        "She can’t come.",
-        "She will certainly come.",
-        "She came yesterday."
+        "could",
+        "will",
+        "might"
       ],
       "marks": 1
     },
@@ -147,9 +77,79 @@
       "q": "We ___ go to Penang next month. We haven’t decided yet.",
       "options": [
         "did",
-        "will",
         "might",
+        "will",
         "must"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence is correct?",
+      "options": [
+        "If you won’t rest, you got ill.",
+        "If you not rest, you’ll get ill.",
+        "If you don’t rest, you’ll get ill.",
+        "If you don’t rest, you got ill."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘The ship may not see her.’ What does this mean?",
+      "options": [
+        "Perhaps the ship won’t see her.",
+        "The ship saw her yesterday.",
+        "The ship has already seen her.",
+        "The ship will certainly see her."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "If you don’t hurry, ___",
+      "options": [
+        "you’ll miss the bus.",
+        "you missing the bus.",
+        "you miss the bus yesterday.",
+        "you missed the bus."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘She may come to the party.’ What does this mean?",
+      "options": [
+        "She can’t come.",
+        "She came yesterday.",
+        "She will certainly come.",
+        "Perhaps she will come."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence has the correct punctuation?",
+      "options": [
+        "If it’s sunny, we’ll go sailing.",
+        "We’ll go sailing, if, it’s sunny.",
+        "If it’s sunny we’ll, go sailing.",
+        "If, it’s sunny we’ll go sailing."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which futures are possible but NOT certain? I. It might rain. II. She could win. III. She will be 13 tomorrow. IV. They may come.",
+      "options": [
+        "I, II and IV",
+        "II, III and IV",
+        "I, III and IV",
+        "I, II and III"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What will happen if you leave ice in the hot sun?",
+      "options": [
+        "It melted.",
+        "It will grow.",
+        "It will melt.",
+        "It will freeze."
       ],
       "marks": 1
     }

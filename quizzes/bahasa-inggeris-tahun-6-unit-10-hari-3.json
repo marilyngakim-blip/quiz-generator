@@ -6,10 +6,10 @@
     {
       "q": "pay → payment, agree → ___",
       "options": [
-        "agreeful",
-        "agreement",
         "agreetion",
-        "agreeness"
+        "agreement",
+        "agreeness",
+        "agreeful"
       ],
       "marks": 1
     },
@@ -17,133 +17,60 @@
       "q": "Which verb can we add -ment to?",
       "options": [
         "believe",
-        "collect",
+        "solve",
         "excite",
-        "solve"
+        "collect"
       ],
       "marks": 1
     },
     {
       "q": "They have made all the ___ for the party.",
       "options": [
-        "arrangings",
-        "arrangements",
         "arrangetions",
-        "arrangers"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "How does a play script show who is speaking?",
-      "options": [
-        "It gives the name before the words.",
-        "It adds ‘he said’ after the words.",
-        "It writes the words in capital letters.",
-        "It puts speech marks round the words."
+        "arrangements",
+        "arrangers",
+        "arrangings"
       ],
       "marks": 1
     },
     {
       "q": "Read the script. What is missing?",
       "options": [
+        "a trophy",
         "a glass case",
         "a football",
-        "a computer",
-        "a trophy"
+        "a computer"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-10-it-s-a-mystery/S1_Q25.png"
-    },
-    {
-      "q": "Who can prove that Kavin wasn’t in the library?",
-      "options": [
-        "Puan Devi",
-        "Cikgu Lim",
-        "Mr Raju",
-        "Siew Mei"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-10-it-s-a-mystery/S1_Q25.png"
-    },
-    {
-      "q": "Read the script again. Why wasn’t the trophy in its case?",
-      "options": [
-        "Siew Mei had borrowed it.",
-        "Kavin was playing with it.",
-        "Arif was hiding it as a joke.",
-        "Mr Raju was cleaning it."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-10-it-s-a-mystery/S1_Q25.png"
-    },
-    {
-      "q": "What do the drops of water and the smell of soap tell us?",
-      "options": [
-        "It was raining in the library.",
-        "Someone was washing something.",
-        "Someone was cooking lunch.",
-        "The trophy was made of ice."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-10-it-s-a-mystery/S1_Q25.png"
-    },
-    {
-      "q": "Which are good tips when a task is difficult? I. Take one step at a time. II. Give up quickly. III. Be positive. IV. Ask for help when you need it.",
-      "options": [
-        "I, III and IV",
-        "I, II and IV",
-        "I, II and III",
-        "II, III and IV"
-      ],
-      "marks": 1
     },
     {
       "q": "enjoy → ___",
       "options": [
         "enjoyless",
+        "enjoyion",
         "enjoysion",
-        "enjoyment",
-        "enjoyion"
+        "enjoyment"
       ],
       "marks": 1
     },
     {
       "q": "The children were full of ___ before the trip.",
       "options": [
-        "excite",
+        "excitement",
         "exciting",
         "excited",
-        "excitement"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "We made an ___: I will bring the food and you will bring the drinks.",
-      "options": [
-        "agreeful",
-        "agree",
-        "agreement",
-        "agreeing"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which line is written correctly as a play script?",
-      "options": [
-        "‘Where were you at 4 pm?’ asked the detective.",
-        "Detective said, where were you at 4 pm",
-        "The detective asked where he was at 4 pm.",
-        "DETECTIVE: Where were you at 4 pm?"
+        "excite"
       ],
       "marks": 1
     },
     {
       "q": "‘(whispers) Be quiet!’ What should the actor do?",
       "options": [
+        "sing the line",
         "run off the stage",
         "shout loudly",
-        "speak very quietly",
-        "sing the line"
+        "speak very quietly"
       ],
       "marks": 1
     },
@@ -152,8 +79,81 @@
       "options": [
         "on a postcard",
         "on a stage",
-        "in a timetable",
-        "in a newspaper"
+        "in a newspaper",
+        "in a timetable"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "How does a play script show who is speaking?",
+      "options": [
+        "It gives the name before the words.",
+        "It adds ‘he said’ after the words.",
+        "It puts speech marks round the words.",
+        "It writes the words in capital letters."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Who can prove that Kavin wasn’t in the library?",
+      "options": [
+        "Siew Mei",
+        "Cikgu Lim",
+        "Puan Devi",
+        "Mr Raju"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-10-it-s-a-mystery/S1_Q25.png"
+    },
+    {
+      "q": "We made an ___: I will bring the food and you will bring the drinks.",
+      "options": [
+        "agreeful",
+        "agree",
+        "agreeing",
+        "agreement"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which line is written correctly as a play script?",
+      "options": [
+        "Detective said, where were you at 4 pm",
+        "The detective asked where he was at 4 pm.",
+        "DETECTIVE: Where were you at 4 pm?",
+        "‘Where were you at 4 pm?’ asked the detective."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Read the script again. Why wasn’t the trophy in its case?",
+      "options": [
+        "Arif was hiding it as a joke.",
+        "Siew Mei had borrowed it.",
+        "Kavin was playing with it.",
+        "Mr Raju was cleaning it."
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-10-it-s-a-mystery/S1_Q25.png"
+    },
+    {
+      "q": "What do the drops of water and the smell of soap tell us?",
+      "options": [
+        "Someone was cooking lunch.",
+        "The trophy was made of ice.",
+        "Someone was washing something.",
+        "It was raining in the library."
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-10-it-s-a-mystery/S1_Q25.png"
+    },
+    {
+      "q": "Which are good tips when a task is difficult? I. Take one step at a time. II. Give up quickly. III. Be positive. IV. Ask for help when you need it.",
+      "options": [
+        "I, II and IV",
+        "I, III and IV",
+        "I, II and III",
+        "II, III and IV"
       ],
       "marks": 1
     }

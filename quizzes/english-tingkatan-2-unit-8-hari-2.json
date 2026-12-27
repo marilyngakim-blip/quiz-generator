@@ -6,19 +6,19 @@
     {
       "q": "I have been in the chess club ___ 2024.",
       "options": [
+        "during",
         "ago",
-        "for",
         "since",
-        "during"
+        "for"
       ],
       "marks": 1
     },
     {
       "q": "We have lived here ___ ten years.",
       "options": [
+        "since",
         "ago",
         "from",
-        "since",
         "for"
       ],
       "marks": 1
@@ -26,70 +26,19 @@
     {
       "q": "How long ___ you known Wei Jie?",
       "options": [
-        "did",
+        "are",
         "have",
         "has",
-        "are"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Our team ___ the final last night.",
-      "options": [
-        "won",
-        "wins",
-        "has won",
-        "have won"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Look! I ___ a four-leaf clover!",
-      "options": [
-        "was just find",
-        "have just found",
-        "am just found",
-        "just finds"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Anna and Jack have been friends since they were four.’ What does this tell us?",
-      "options": [
-        "They met at the age of four and are still friends.",
-        "They have only four friends in their class.",
-        "They were friends for four years and then stopped.",
-        "They became friends four years ago at school."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "What happened two years ago?",
-      "options": [
-        "Daniel lost his yellow socks.",
-        "Daniel won his first tournament.",
-        "Daniel became the state champion.",
-        "Daniel started playing badminton."
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q25.png"
-    },
-    {
-      "q": "Which sentence tells us that Maya is still the captain now?",
-      "options": [
-        "Maya became the captain and then left.",
-        "Maya wanted to be the captain.",
-        "Maya has been the captain for two years.",
-        "Maya was the captain for two years."
+        "did"
       ],
       "marks": 1
     },
     {
       "q": "She has worked at the sports centre ___ 2020.",
       "options": [
-        "in",
-        "ago",
         "since",
+        "ago",
+        "in",
         "for"
       ],
       "marks": 1
@@ -97,40 +46,101 @@
     {
       "q": "‘How long have you played chess?’ ‘___ I was eight.’",
       "options": [
+        "For",
         "Since",
-        "When",
         "Ago",
-        "For"
+        "When"
       ],
       "marks": 1
     },
     {
       "q": "Which time expression can we use with ‘for’?",
       "options": [
-        "last Monday",
-        "2019",
+        "two weeks",
         "Christmas",
-        "two weeks"
+        "last Monday",
+        "2019"
       ],
       "marks": 1
     },
     {
       "q": "The match has ___ started. Hurry up!",
       "options": [
-        "ever",
         "yet",
+        "just",
         "since",
-        "just"
+        "ever"
       ],
       "marks": 1
     },
     {
+      "q": "How long ___ she been the captain?",
+      "options": [
+        "have",
+        "is",
+        "has",
+        "did"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Our team ___ the final last night.",
+      "options": [
+        "have won",
+        "has won",
+        "won",
+        "wins"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Look! I ___ a four-leaf clover!",
+      "options": [
+        "have just found",
+        "was just find",
+        "just finds",
+        "am just found"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "What happened two years ago?",
+      "options": [
+        "Daniel became the state champion.",
+        "Daniel lost his yellow socks.",
+        "Daniel started playing badminton.",
+        "Daniel won his first tournament."
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-8-good-luck-bad-luck/S1_Q25.png"
+    },
+    {
       "q": "Which sentence is correct?",
       "options": [
+        "I just have finished my homework yesterday.",
         "I have finished just my homework last night.",
         "I have just finish my homework.",
-        "I have just finished my homework.",
-        "I just have finished my homework yesterday."
+        "I have just finished my homework."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Anna and Jack have been friends since they were four.’ What does this tell us?",
+      "options": [
+        "They became friends four years ago at school.",
+        "They were friends for four years and then stopped.",
+        "They met at the age of four and are still friends.",
+        "They have only four friends in their class."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence tells us that Maya is still the captain now?",
+      "options": [
+        "Maya was the captain for two years.",
+        "Maya became the captain and then left.",
+        "Maya wanted to be the captain.",
+        "Maya has been the captain for two years."
       ],
       "marks": 1
     },
@@ -138,19 +148,9 @@
       "q": "Mia joined the team in 2023. It is 2027 now. Which sentence is correct?",
       "options": [
         "She is in the team four years ago.",
-        "She has been in the team since four years.",
+        "She has been in the team for four years.",
         "She has been in the team for 2023.",
-        "She has been in the team for four years."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "How long ___ she been the captain?",
-      "options": [
-        "is",
-        "has",
-        "did",
-        "have"
+        "She has been in the team since four years."
       ],
       "marks": 1
     }

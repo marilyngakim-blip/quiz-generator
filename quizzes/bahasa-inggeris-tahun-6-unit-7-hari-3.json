@@ -7,18 +7,18 @@
       "q": "Which word rhymes with ‘game’?",
       "options": [
         "same",
-        "gate",
+        "goal",
         "green",
-        "goal"
+        "gate"
       ],
       "marks": 1
     },
     {
       "q": "This song ___ me of our holiday in Sabah.",
       "options": [
-        "feels",
-        "remembers",
         "makes",
+        "remembers",
+        "feels",
         "reminds"
       ],
       "marks": 1
@@ -28,91 +28,18 @@
       "options": [
         "feel",
         "feels",
-        "to feel",
-        "felt"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Read the song. Why is the singer unhappy at the beginning?",
-      "options": [
-        "The kite has flown away in the wind.",
-        "The bird won’t sing a happy song.",
-        "The sun is too hot to play outside.",
-        "The rain stops the children from playing."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-7-music-and-song/S1_Q32.png"
-    },
-    {
-      "q": "What good news does the bird bring?",
-      "options": [
-        "The kite will fly away.",
-        "The clouds will get darker.",
-        "The rain will stop soon.",
-        "The street will be full of water."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-7-music-and-song/S1_Q32.png"
-    },
-    {
-      "q": "Which pair of words from the song rhyme?",
-      "options": [
-        "tune / soon",
-        "rain / sun",
-        "street / door",
-        "kite / sky"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-6-unit-7-music-and-song/S1_Q32.png"
-    },
-    {
-      "q": "Which sentences describe a chorus? I. It is repeated. II. It gives the main idea of the song. III. It is sung only once. IV. It comes after a verse.",
-      "options": [
-        "II, III and IV",
-        "I, II and III",
-        "I, II and IV",
-        "I, III and IV"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A: ‘Hold the rope!’ B: ‘The bridge is breaking!’ A: ‘Jump now!’ What type of film is this from?",
-      "options": [
-        "a cookery show",
-        "a romantic film",
-        "an action film",
-        "a weather report"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which music is best for a scary scene in a dark, old house?",
-      "options": [
-        "a happy children’s song",
-        "slow, strange music",
-        "a lively dance tune",
-        "a cheerful birthday song"
+        "felt",
+        "to feel"
       ],
       "marks": 1
     },
     {
       "q": "Which word rhymes with ‘sing’?",
       "options": [
+        "sun",
         "sang",
-        "ring",
         "song",
-        "sun"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which word rhymes with ‘night’?",
-      "options": [
-        "knit",
-        "nine",
-        "note",
-        "light"
+        "ring"
       ],
       "marks": 1
     },
@@ -120,9 +47,9 @@
       "q": "The song was slow, ___ it was beautiful.",
       "options": [
         "or",
+        "so",
         "but",
-        "because",
-        "so"
+        "because"
       ],
       "marks": 1
     },
@@ -131,8 +58,8 @@
       "options": [
         "chorus",
         "setting",
-        "headline",
-        "caption"
+        "caption",
+        "headline"
       ],
       "marks": 1
     },
@@ -140,19 +67,92 @@
       "q": "Slow, soft music makes me feel ___.",
       "options": [
         "angry",
+        "energetic",
         "relaxed",
-        "hungry",
-        "energetic"
+        "hungry"
       ],
       "marks": 1
     },
     {
       "q": "This photo ___ me of my first day at school.",
       "options": [
-        "remind",
         "remembers",
         "reminding",
-        "reminds"
+        "reminds",
+        "remind"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Read the song. Why is the singer unhappy at the beginning?",
+      "options": [
+        "The bird won’t sing a happy song.",
+        "The rain stops the children from playing.",
+        "The kite has flown away in the wind.",
+        "The sun is too hot to play outside."
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-7-music-and-song/S1_Q32.png"
+    },
+    {
+      "q": "What good news does the bird bring?",
+      "options": [
+        "The street will be full of water.",
+        "The rain will stop soon.",
+        "The kite will fly away.",
+        "The clouds will get darker."
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-7-music-and-song/S1_Q32.png"
+    },
+    {
+      "q": "Which pair of words from the song rhyme?",
+      "options": [
+        "kite / sky",
+        "street / door",
+        "rain / sun",
+        "tune / soon"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-6-unit-7-music-and-song/S1_Q32.png"
+    },
+    {
+      "q": "Which music is best for a scary scene in a dark, old house?",
+      "options": [
+        "a cheerful birthday song",
+        "slow, strange music",
+        "a happy children’s song",
+        "a lively dance tune"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentences describe a chorus? I. It is repeated. II. It gives the main idea of the song. III. It is sung only once. IV. It comes after a verse.",
+      "options": [
+        "I, II and IV",
+        "I, III and IV",
+        "II, III and IV",
+        "I, II and III"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A: ‘Hold the rope!’ B: ‘The bridge is breaking!’ A: ‘Jump now!’ What type of film is this from?",
+      "options": [
+        "a weather report",
+        "an action film",
+        "a cookery show",
+        "a romantic film"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which two lines rhyme?",
+      "options": [
+        "The stars are shining bright, / We sing until the morning.",
+        "The moon is in the sky, / We dance around the room.",
+        "The rain is falling down, / We play beside the door.",
+        "The stars are shining bright, / We sing all through the night."
       ],
       "marks": 1
     }

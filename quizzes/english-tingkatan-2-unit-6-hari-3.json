@@ -6,83 +6,39 @@
     {
       "q": "50% of the students save their money. Which fraction is the same as 50%?",
       "options": [
+        "a quarter",
         "a third",
         "a tenth",
-        "a quarter",
         "a half"
       ],
       "marks": 1
     },
     {
-      "q": "How much more money does DaniBoy need to buy the new bicycle?",
-      "options": [
-        "RM150",
-        "RM550",
-        "RM250",
-        "RM280"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-6-money/S1_Q25.png"
-    },
-    {
       "q": "Study the chart. How many of the 200 students get money by doing chores?",
       "options": [
-        "25 students",
-        "75 students",
         "100 students",
-        "50 students"
+        "75 students",
+        "50 students",
+        "25 students"
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-6-money/S1_Q31.png"
-    },
-    {
-      "q": "Which two groups together make a quarter of the students?",
-      "options": [
-        "online sellers and part-time workers",
-        "online sellers and chore helpers",
-        "part-time workers and chore helpers",
-        "part-time workers and those with parents’ money"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-6-money/S1_Q31.png"
-    },
-    {
-      "q": "Look at the price list. Hani is going to buy a second-hand jacket and two second-hand storybooks. How much will she pay?",
-      "options": [
-        "RM140",
-        "RM55",
-        "RM46",
-        "RM38"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-6-money/S1_Q34.png"
-    },
-    {
-      "q": "Which item gives the biggest saving if you buy it second-hand?",
-      "options": [
-        "the jacket",
-        "the trainers",
-        "the storybook",
-        "the school bag"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-6-money/S1_Q34.png"
     },
     {
       "q": "What is 25% of RM80?",
       "options": [
-        "RM40",
-        "RM20",
         "RM25",
-        "RM8"
+        "RM40",
+        "RM8",
+        "RM20"
       ],
       "marks": 1
     },
     {
       "q": "What is 10% of 300?",
       "options": [
-        "3",
         "30",
+        "3",
         "10",
         "33"
       ],
@@ -92,9 +48,9 @@
       "q": "Which fraction is the same as 25%?",
       "options": [
         "a half",
-        "a tenth",
+        "three quarters",
         "a quarter",
-        "three quarters"
+        "a tenth"
       ],
       "marks": 1
     },
@@ -103,8 +59,8 @@
       "options": [
         "60",
         "40",
-        "50",
-        "12"
+        "12",
+        "50"
       ],
       "marks": 1
     },
@@ -119,42 +75,86 @@
       "marks": 1
     },
     {
-      "q": "A pie chart shows that 10% of 200 students save nothing. How many students is that?",
-      "options": [
-        "40",
-        "2",
-        "10",
-        "20"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Ali has RM60. He spends a third of it. How much has he got left?",
-      "options": [
-        "RM50",
-        "RM20",
-        "RM30",
-        "RM40"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "A bag was RM100. Now it is RM75. How much cheaper is it?",
-      "options": [
-        "75%",
-        "50%",
-        "25%",
-        "10%"
-      ],
-      "marks": 1
-    },
-    {
       "q": "In a bar chart, the tallest bar shows ___.",
       "options": [
         "the title",
         "the biggest number",
         "the date",
         "the smallest number"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "How much more money does DaniBoy need to buy the new bicycle?",
+      "options": [
+        "RM280",
+        "RM150",
+        "RM250",
+        "RM550"
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-6-money/S1_Q25.png"
+    },
+    {
+      "q": "Which two groups together make a quarter of the students?",
+      "options": [
+        "online sellers and part-time workers",
+        "part-time workers and those with parents’ money",
+        "part-time workers and chore helpers",
+        "online sellers and chore helpers"
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-6-money/S1_Q31.png"
+    },
+    {
+      "q": "A pie chart shows that 10% of 200 students save nothing. How many students is that?",
+      "options": [
+        "10",
+        "20",
+        "2",
+        "40"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "A bag was RM100. Now it is RM75. How much cheaper is it?",
+      "options": [
+        "10%",
+        "75%",
+        "50%",
+        "25%"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Look at the price list. Hani is going to buy a second-hand jacket and two second-hand storybooks. How much will she pay?",
+      "options": [
+        "RM55",
+        "RM38",
+        "RM140",
+        "RM46"
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-6-money/S1_Q34.png"
+    },
+    {
+      "q": "Which item gives the biggest saving if you buy it second-hand?",
+      "options": [
+        "the trainers",
+        "the storybook",
+        "the jacket",
+        "the school bag"
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-6-money/S1_Q34.png"
+    },
+    {
+      "q": "Ali has RM60. He spends a third of it. How much has he got left?",
+      "options": [
+        "RM20",
+        "RM40",
+        "RM30",
+        "RM50"
       ],
       "marks": 1
     }

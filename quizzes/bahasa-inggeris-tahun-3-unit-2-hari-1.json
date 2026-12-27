@@ -6,10 +6,10 @@
     {
       "q": "I ___ my teeth every morning.",
       "options": [
-        "ride",
+        "comb",
         "brush",
-        "drink",
-        "comb"
+        "ride",
+        "drink"
       ],
       "marks": 1
     },
@@ -24,54 +24,12 @@
       "marks": 1
     },
     {
-      "q": "Look at Haziq’s day. What does he do at half past six?",
-      "options": [
-        "He has lunch.",
-        "He gets up.",
-        "He has breakfast.",
-        "He goes to bed."
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-2-every-day/S1_Q11.png"
-    },
-    {
-      "q": "How does Haziq go to school?",
-      "options": [
-        "on foot",
-        "by bus",
-        "by car",
-        "by train"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-2-every-day/S1_Q11.png"
-    },
-    {
-      "q": "Joe never brushes his teeth. What can happen?",
-      "options": [
-        "His teeth can hurt.",
-        "His hair can grow.",
-        "He can run faster.",
-        "He can fly a plane."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Put these in order. I. go to school II. get up III. have lunch after school IV. have breakfast",
-      "options": [
-        "II, I, IV, III",
-        "I, II, III, IV",
-        "IV, II, I, III",
-        "II, IV, I, III"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Haziq takes the bus. He goes to school ___ bus.",
       "options": [
-        "on",
-        "in",
         "with",
-        "by"
+        "on",
+        "by",
+        "in"
       ],
       "marks": 1
     },
@@ -79,9 +37,51 @@
       "q": "Joe ___ brushes his teeth. That is bad for him!",
       "options": [
         "very",
-        "always",
         "never",
-        "every"
+        "every",
+        "always"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Look at Haziq’s day. What does he do at half past six?",
+      "options": [
+        "He has breakfast.",
+        "He has lunch.",
+        "He goes to bed.",
+        "He gets up."
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-3-unit-2-every-day/S1_Q11.png"
+    },
+    {
+      "q": "How does Haziq go to school?",
+      "options": [
+        "by car",
+        "by train",
+        "on foot",
+        "by bus"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-3-unit-2-every-day/S1_Q11.png"
+    },
+    {
+      "q": "Joe never brushes his teeth. What can happen?",
+      "options": [
+        "He can fly a plane.",
+        "His hair can grow.",
+        "He can run faster.",
+        "His teeth can hurt."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Put these in order. I. go to school II. get up III. have lunch after school IV. have breakfast",
+      "options": [
+        "II, I, IV, III",
+        "IV, II, I, III",
+        "II, IV, I, III",
+        "I, II, III, IV"
       ],
       "marks": 1
     }

@@ -6,8 +6,8 @@
     {
       "q": "Mum is ___ the plants in the garden.",
       "options": [
-        "cooking",
         "hitting",
+        "cooking",
         "throwing",
         "watering"
       ],
@@ -28,28 +28,8 @@
       "options": [
         "running",
         "runned",
-        "runs",
-        "runing"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘What are you doing?’ ‘___’",
-      "options": [
-        "Yes, I am.",
-        "I’m nine years old.",
-        "It’s a big picture.",
-        "I’m drawing a picture."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Is she doing gymnastics?’ ‘No, she ___.’",
-      "options": [
-        "aren’t",
-        "isn’t",
-        "doesn’t",
-        "don’t"
+        "runing",
+        "runs"
       ],
       "marks": 1
     },
@@ -57,29 +37,49 @@
       "q": "swim → ___",
       "options": [
         "swimeing",
+        "swims",
         "swiming",
-        "swimming",
-        "swims"
+        "swimming"
       ],
       "marks": 1
     },
     {
-      "q": "write → ___",
+      "q": "‘What are you doing?’ ‘___’",
       "options": [
-        "writing",
-        "writes",
-        "writeing",
-        "writting"
+        "It’s a big picture.",
+        "I’m drawing a picture.",
+        "I’m nine years old.",
+        "Yes, I am."
       ],
       "marks": 1
     },
     {
-      "q": "sing → ___",
+      "q": "‘Is she doing gymnastics?’ ‘No, she ___.’",
       "options": [
-        "sings",
-        "singeing",
-        "singing",
-        "singging"
+        "doesn’t",
+        "aren’t",
+        "isn’t",
+        "don’t"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Look! Mia and Jane ___ on the stage.",
+      "options": [
+        "are dancing",
+        "are dance",
+        "are danceing",
+        "is dancing"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence is correct?",
+      "options": [
+        "They’re sing in the hall.",
+        "They’re singging in the hall.",
+        "They’re singing in the hall.",
+        "They singing in the hall."
       ],
       "marks": 1
     }

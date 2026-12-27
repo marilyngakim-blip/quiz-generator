@@ -24,32 +24,12 @@
       "marks": 1
     },
     {
-      "q": "‘Can I ___ RM5? I will give it back tomorrow.’",
-      "options": [
-        "earn",
-        "sell",
-        "borrow",
-        "lend"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Things that other people have used or owned before are ___.",
       "options": [
+        "up-to-date",
         "brand-new",
         "second-hand",
-        "home-made",
-        "up-to-date"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "The jacket was RM80 but I paid only RM15. It was a real ___!",
-      "options": [
-        "bargain",
-        "charity",
-        "poverty",
-        "stall"
+        "home-made"
       ],
       "marks": 1
     },
@@ -57,50 +37,29 @@
       "q": "What do we call the money that parents often give their children every week?",
       "options": [
         "a charity",
-        "a price tag",
         "pocket money",
-        "a bargain"
+        "a bargain",
+        "a price tag"
       ],
       "marks": 1
     },
     {
       "q": "Read the forum. Why does DaniBoy need money?",
       "options": [
-        "He wants to buy a car.",
-        "He wants to buy some comics.",
         "His bicycle is broken.",
-        "He has to pay Mrs Lim."
+        "He has to pay Mrs Lim.",
+        "He wants to buy some comics.",
+        "He wants to buy a car."
       ],
       "marks": 1,
       "image": "img/english-tingkatan-2-unit-6-money/S1_Q25.png"
-    },
-    {
-      "q": "How does Mei Ling earn money?",
-      "options": [
-        "She washes a neighbour’s car.",
-        "She babysits every Sunday.",
-        "She works in a shop.",
-        "She sells her old comics."
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-6-money/S1_Q25.png"
-    },
-    {
-      "q": "Which statements about second-hand shopping are true? I. Charity shops use the money to help people in need. II. At a swap shop, people exchange clothes. III. At a car boot sale, people sell things from their cars. IV. Swap shops sell only brand-new clothes.",
-      "options": [
-        "II, III and IV",
-        "I, III and IV",
-        "I, II and IV",
-        "I, II and III"
-      ],
-      "marks": 1
     },
     {
       "q": "Money that you keep and do not spend is your ___.",
       "options": [
+        "bills",
         "debts",
         "savings",
-        "bills",
         "prices"
       ],
       "marks": 1
@@ -109,29 +68,70 @@
       "q": "When you buy something, you ___ money.",
       "options": [
         "lend",
-        "earn",
         "save",
-        "spend"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Could you ___ me RM10? I’ll pay you back on Friday.’",
-      "options": [
-        "owe",
-        "earn",
-        "borrow",
-        "lend"
+        "spend",
+        "earn"
       ],
       "marks": 1
     },
     {
       "q": "At a ___, people sell their old things from the back of their cars.",
       "options": [
-        "charity shop",
-        "shopping mall",
         "car boot sale",
-        "bookshop"
+        "charity shop",
+        "bookshop",
+        "shopping mall"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Can I ___ RM5? I will give it back tomorrow.’",
+      "options": [
+        "earn",
+        "sell",
+        "lend",
+        "borrow"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "The jacket was RM80 but I paid only RM15. It was a real ___!",
+      "options": [
+        "poverty",
+        "bargain",
+        "charity",
+        "stall"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "How does Mei Ling earn money?",
+      "options": [
+        "She works in a shop.",
+        "She babysits every Sunday.",
+        "She sells her old comics.",
+        "She washes a neighbour’s car."
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-6-money/S1_Q25.png"
+    },
+    {
+      "q": "‘Could you ___ me RM10? I’ll pay you back on Friday.’",
+      "options": [
+        "owe",
+        "borrow",
+        "earn",
+        "lend"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which statements about second-hand shopping are true? I. Charity shops use the money to help people in need. II. At a swap shop, people exchange clothes. III. At a car boot sale, people sell things from their cars. IV. Swap shops sell only brand-new clothes.",
+      "options": [
+        "II, III and IV",
+        "I, III and IV",
+        "I, II and III",
+        "I, II and IV"
       ],
       "marks": 1
     },
@@ -140,7 +140,7 @@
       "options": [
         "I want your calculator.",
         "Could you possibly lend me your calculator?",
-        "Give me your calculator.",
+        "I want your calculator right now, please.",
         "Calculator, now."
       ],
       "marks": 1
@@ -149,8 +149,8 @@
       "q": "‘Would you mind closing the door?’ Which reply means ‘Yes, I will do it’?",
       "options": [
         "Yes, I mind.",
-        "Yes, I would.",
         "I don’t want to.",
+        "Yes, I would.",
         "No, not at all."
       ],
       "marks": 1

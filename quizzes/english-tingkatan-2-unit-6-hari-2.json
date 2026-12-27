@@ -6,9 +6,9 @@
     {
       "q": "Which sentence talks about a future plan?",
       "options": [
-        "I visit my aunt every Saturday.",
         "I was visiting my aunt on Saturday.",
         "I visited my aunt last Saturday.",
+        "I visit my aunt every Saturday.",
         "I’m going to visit my aunt on Saturday."
       ],
       "marks": 1
@@ -16,10 +16,10 @@
     {
       "q": "Choose the correct negative form of ‘I’m going to buy it.’",
       "options": [
-        "I don’t going to buy it.",
+        "I’m going not buying it.",
         "I’m not going to buy it.",
         "I not going to buy it.",
-        "I’m going not buying it."
+        "I don’t going to buy it."
       ],
       "marks": 1
     },
@@ -28,129 +28,129 @@
       "options": [
         "to buy",
         "buying",
-        "buy",
-        "bought"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "When we ___ to Kuala Lumpur, we will visit a second-hand market.",
-      "options": [
-        "go",
-        "went",
-        "will go",
-        "going"
+        "bought",
+        "buy"
       ],
       "marks": 1
     },
     {
       "q": "‘Would you like to go shopping?’ What is the correct short answer?",
       "options": [
-        "Yes, I will like.",
-        "Yes, I like.",
+        "Yes, I would.",
         "Yes, I am.",
-        "Yes, I would."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which question is correct?",
-      "options": [
-        "What do you going to do with your money?",
-        "What you are going to do with your money?",
-        "What are you go to do with your money?",
-        "What are you going to do with your money?"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Whose advice is DaniBoy going to follow?",
-      "options": [
-        "his brother’s",
-        "Arjun’s",
-        "BookWorm’s",
-        "Mei Ling’s"
-      ],
-      "marks": 1,
-      "image": "img/english-tingkatan-2-unit-6-money/S1_Q25.png"
-    },
-    {
-      "q": "Nurul writes, ‘When I will get paid, I will buy a bag.’ How should she correct the sentence?",
-      "options": [
-        "Change ‘When’ to ‘While’",
-        "Change ‘will get’ to ‘get’",
-        "Change ‘will buy’ to ‘bought’",
-        "Change ‘a bag’ to ‘an bag’"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Look at that long queue! We ___ be late for the film.",
-      "options": [
-        "would like",
-        "going",
-        "are going to",
-        "will to"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "We ___ open a savings account next month. We decided last week.",
-      "options": [
-        "will to",
-        "would like",
-        "are going to",
-        "going"
+        "Yes, I like.",
+        "Yes, I will like."
       ],
       "marks": 1
     },
     {
       "q": "I’d like ___ some money for a new phone.",
       "options": [
-        "to save",
         "saved",
+        "save",
         "saving",
-        "save"
+        "to save"
       ],
       "marks": 1
     },
     {
       "q": "‘Would you like a drink?’ ‘___’",
       "options": [
+        "Yes, I like.",
         "Yes, I do.",
-        "Yes, please.",
         "Yes, I would like.",
-        "Yes, I like."
+        "Yes, please."
       ],
       "marks": 1
     },
     {
       "q": "I’ll call you when I ___ home.",
       "options": [
-        "getting",
-        "get",
+        "got",
         "will get",
-        "got"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Which sentence shows a decision made at the moment of speaking?",
-      "options": [
-        "She’s going to buy a car.",
-        "I’m going to study medicine next year.",
-        "It’s cold. I’ll close the window.",
-        "We are going to move house in June."
+        "get",
+        "getting"
       ],
       "marks": 1
     },
     {
       "q": "‘What are you going to do this weekend?’ ‘___’",
       "options": [
+        "I have cleaned my room.",
         "I’m going to clean my room.",
         "I clean my room yesterday.",
-        "I cleaned my room.",
-        "I have cleaned my room."
+        "I cleaned my room."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "When we ___ to Kuala Lumpur, we will visit a second-hand market.",
+      "options": [
+        "will go",
+        "went",
+        "go",
+        "going"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which question is correct?",
+      "options": [
+        "What you are going to do with your money?",
+        "What do you going to do with your money?",
+        "What are you going to do with your money?",
+        "What are you go to do with your money?"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Whose advice is DaniBoy going to follow?",
+      "options": [
+        "BookWorm’s",
+        "Mei Ling’s",
+        "his brother’s",
+        "Arjun’s"
+      ],
+      "marks": 1,
+      "image": "img/english-tingkatan-2-unit-6-money/S1_Q25.png"
+    },
+    {
+      "q": "We ___ open a savings account next month. We decided last week.",
+      "options": [
+        "going",
+        "are going to",
+        "would like",
+        "will to"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Nurul writes, ‘When I will get paid, I will buy a bag.’ How should she correct the sentence?",
+      "options": [
+        "Change ‘When’ to ‘While’",
+        "Change ‘will get’ to ‘get’",
+        "Change ‘a bag’ to ‘an bag’",
+        "Change ‘will buy’ to ‘bought’"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Look at that long queue! We ___ be late for the film.",
+      "options": [
+        "will to",
+        "going",
+        "are going to",
+        "would like"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Which sentence shows a decision made at the moment of speaking?",
+      "options": [
+        "It’s cold. I’ll close the window.",
+        "She’s going to buy a car.",
+        "I’m going to study medicine next year.",
+        "We are going to move house in June."
       ],
       "marks": 1
     }

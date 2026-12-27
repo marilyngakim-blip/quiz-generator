@@ -8,8 +8,8 @@
       "options": [
         "was",
         "is",
-        "am",
-        "were"
+        "were",
+        "am"
       ],
       "marks": 1
     },
@@ -24,22 +24,42 @@
       "marks": 1
     },
     {
-      "q": "‘Wasn’t’ is the short form of ___.",
+      "q": "___ you at home last night?",
       "options": [
-        "is not",
-        "were not",
-        "was not",
-        "has not"
+        "Is",
+        "Was",
+        "Were",
+        "Are"
       ],
       "marks": 1
     },
     {
-      "q": "___ you at home last night?",
+      "q": "She ___ at the library yesterday.",
       "options": [
-        "Are",
-        "Were",
-        "Was",
-        "Is"
+        "are",
+        "was",
+        "is",
+        "were"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Wasn’t’ is the short form of ___.",
+      "options": [
+        "were not",
+        "is not",
+        "has not",
+        "was not"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Were they at school?’ ‘No, they ___.’",
+      "options": [
+        "aren’t",
+        "weren’t",
+        "didn’t",
+        "wasn’t"
       ],
       "marks": 1
     },
@@ -47,39 +67,19 @@
       "q": "There ___ many cars in the year 1900.",
       "options": [
         "wasn’t",
-        "aren’t",
         "isn’t",
-        "weren’t"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "She ___ at the library yesterday.",
-      "options": [
-        "were",
-        "was",
-        "are",
-        "is"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "We ___ happy at the party last night.",
-      "options": [
-        "was",
-        "am",
-        "were",
-        "is"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Were they at school?’ ‘No, they ___.’",
-      "options": [
         "weren’t",
-        "didn’t",
-        "wasn’t",
         "aren’t"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Tom was at home yesterday. Amy and Sue weren’t at home. Which question has the answer ‘No, they weren’t’?",
+      "options": [
+        "Were Amy and Sue at home?",
+        "Was Tom at home yesterday?",
+        "Was Amy and Sue at home?",
+        "Were Tom at home yesterday?"
       ],
       "marks": 1
     }

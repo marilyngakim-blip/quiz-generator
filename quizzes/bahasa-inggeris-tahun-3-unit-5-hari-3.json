@@ -4,62 +4,32 @@
   "createdAt": "2026-12-27T01:30:00.000Z",
   "questions": [
     {
-      "q": "‘___ shirt is this?’ ‘It’s Sue’s.’",
-      "options": [
-        "When",
-        "Whose",
-        "Who",
-        "Where"
-      ],
-      "marks": 1
-    },
-    {
       "q": "This is my coat. It’s ___.",
       "options": [
-        "my",
-        "me",
+        "I",
         "mine",
-        "I"
+        "my",
+        "me"
       ],
       "marks": 1
     },
     {
       "q": "These are Tony’s socks. They’re ___.",
       "options": [
-        "his",
-        "hers",
+        "yours",
         "mine",
-        "yours"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "‘Whose trainers are these?’ ‘___’",
-      "options": [
-        "He’s Tim.",
-        "It’s Tim’s.",
-        "They’re Tim.",
-        "They’re Tim’s."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Emily eats crisps in the living room. There are crisps all over the floor. What should she do?",
-      "options": [
-        "Clean the floor.",
-        "Go to sleep.",
-        "Watch more TV.",
-        "Open more crisps."
+        "his",
+        "hers"
       ],
       "marks": 1
     },
     {
       "q": "This is her bag. It’s ___.",
       "options": [
-        "his",
-        "her",
         "hers",
-        "mine"
+        "mine",
+        "his",
+        "her"
       ],
       "marks": 1
     },
@@ -74,12 +44,42 @@
       "marks": 1
     },
     {
+      "q": "‘___ shirt is this?’ ‘It’s Sue’s.’",
+      "options": [
+        "Whose",
+        "Who",
+        "Where",
+        "When"
+      ],
+      "marks": 1
+    },
+    {
       "q": "‘Whose ball is this?’ ‘It’s ___.’ (Tom)",
       "options": [
         "Tom",
+        "Toms",
         "Tom’s",
-        "Tom is",
-        "Toms"
+        "Tom is"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "‘Whose trainers are these?’ ‘___’",
+      "options": [
+        "He’s Tim.",
+        "They’re Tim.",
+        "It’s Tim’s.",
+        "They’re Tim’s."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Emily eats crisps in the living room. There are crisps all over the floor. What should she do?",
+      "options": [
+        "Go to sleep.",
+        "Clean the floor.",
+        "Open more crisps.",
+        "Watch more TV."
       ],
       "marks": 1
     }

@@ -8,17 +8,38 @@
       "options": [
         "zoo",
         "cinema",
-        "restaurant",
-        "bookshop"
+        "bookshop",
+        "restaurant"
       ],
       "marks": 1
     },
     {
       "q": "We can see lions and elephants at the ___.",
       "options": [
-        "theatre",
         "toy shop",
         "library",
+        "theatre",
+        "zoo"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Who was with the writer?",
+      "options": [
+        "the writer’s grandma",
+        "the writer’s brother",
+        "the writer’s teacher",
+        "the writer’s father"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-inggeris-tahun-3-unit-8-where-were-you-yesterday/S1_Q11.png"
+    },
+    {
+      "q": "We buy food and clothes at the ___.",
+      "options": [
+        "cinema",
+        "park",
+        "shopping centre",
         "zoo"
       ],
       "marks": 1
@@ -26,32 +47,31 @@
     {
       "q": "Read the diary. Where was the writer in the morning?",
       "options": [
+        "at the cinema",
         "at the zoo",
         "at home",
-        "at the cinema",
         "at a noodle shop"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-8-where-were-you-yesterday/S1_Q11.png"
     },
     {
-      "q": "Who was with the writer?",
+      "q": "In the past, there weren’t many cars. What pulled the carriages in the streets?",
       "options": [
-        "the writer’s brother",
-        "the writer’s teacher",
-        "the writer’s grandma",
-        "the writer’s father"
+        "horses",
+        "mice",
+        "elephants",
+        "dolphins"
       ],
-      "marks": 1,
-      "image": "img/bahasa-inggeris-tahun-3-unit-8-where-were-you-yesterday/S1_Q11.png"
+      "marks": 1
     },
     {
       "q": "Look at the table. Which sentence is true?",
       "options": [
-        "Chandra was at school in the morning.",
-        "Ali and Bee Ling were at school in the morning.",
         "Bee Ling was at home in the evening.",
-        "Dina and Ali were at the park in the afternoon."
+        "Dina and Ali were at the park in the afternoon.",
+        "Ali and Bee Ling were at school in the morning.",
+        "Chandra was at school in the morning."
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-3-unit-8-where-were-you-yesterday/S1_Q16.png"
@@ -59,30 +79,10 @@
     {
       "q": "In 1900 there weren’t any cinemas in New York. Today there are a lot of cinemas. What does this tell us?",
       "options": [
-        "The city is different today.",
         "People don’t like films today.",
         "There are no shops today.",
-        "The city is very quiet today."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "In the past, there weren’t many cars. What pulled the carriages in the streets?",
-      "options": [
-        "elephants",
-        "mice",
-        "horses",
-        "dolphins"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "We buy food and clothes at the ___.",
-      "options": [
-        "cinema",
-        "zoo",
-        "park",
-        "shopping centre"
+        "The city is very quiet today.",
+        "The city is different today."
       ],
       "marks": 1
     }

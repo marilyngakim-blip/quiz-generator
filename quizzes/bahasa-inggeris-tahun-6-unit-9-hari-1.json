@@ -6,10 +6,10 @@
     {
       "q": "A small amount of food that you eat between meals is a ___.",
       "options": [
-        "dinner",
-        "snack",
         "barcode",
-        "debate"
+        "snack",
+        "debate",
+        "dinner"
       ],
       "marks": 1
     },
@@ -36,9 +36,9 @@
     {
       "q": "The food that you usually eat is your ___.",
       "options": [
+        "research",
         "choice",
         "debate",
-        "research",
         "diet"
       ],
       "marks": 1
@@ -46,10 +46,10 @@
     {
       "q": "Cakes, honey and chocolate taste ___.",
       "options": [
+        "sour",
         "salty",
-        "spicy",
         "sweet",
-        "sour"
+        "spicy"
       ],
       "marks": 1
     },
@@ -58,8 +58,28 @@
       "options": [
         "lose",
         "concentrate",
-        "advertise",
-        "blame"
+        "blame",
+        "advertise"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "In my ___, school uniforms are a good idea.",
+      "options": [
+        "opinion",
+        "diet",
+        "debate",
+        "research"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Too much sugar is bad for your ___.",
+      "options": [
+        "hair",
+        "clothes",
+        "shoes",
+        "teeth"
       ],
       "marks": 1
     },
@@ -74,32 +94,22 @@
       "marks": 1
     },
     {
-      "q": "In my ___, school uniforms are a good idea.",
-      "options": [
-        "debate",
-        "research",
-        "diet",
-        "opinion"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Only the boys can play. That isn’t right for the girls. It’s ___!",
       "options": [
-        "unfair",
-        "clever",
         "polite",
-        "healthy"
+        "clever",
+        "healthy",
+        "unfair"
       ],
       "marks": 1
     },
     {
       "q": "Look at the chart. How many teaspoons of sugar are there in one cup of iced tea?",
       "options": [
+        "five",
         "eight",
-        "three",
         "four",
-        "five"
+        "three"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-9-what-s-your-opinion/S1_Q30.png"
@@ -107,8 +117,8 @@
     {
       "q": "Adam has one cup of iced tea and one cup of chocolate milk. How many teaspoons of sugar is that?",
       "options": [
-        "nine",
         "twelve",
+        "nine",
         "eight",
         "seven"
       ],
@@ -118,39 +128,29 @@
     {
       "q": "We shouldn’t have more than six teaspoons of sugar a day. Which drink has too much sugar in just one cup?",
       "options": [
-        "chocolate milk",
         "cola",
         "iced tea",
+        "chocolate milk",
         "juice"
       ],
       "marks": 1,
       "image": "img/bahasa-inggeris-tahun-6-unit-9-what-s-your-opinion/S1_Q30.png"
     },
     {
-      "q": "Fruit and vegetables are ___ for us.",
+      "q": "An advert says, ‘Choco Pops: every star eats them, so they are good for you!’ What should you do before you buy them?",
       "options": [
-        "healthy",
-        "unhealthy",
-        "sugary",
-        "unfair"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Too much sugar is bad for your ___.",
-      "options": [
-        "clothes",
-        "hair",
-        "teeth",
-        "shoes"
+        "Buy ten packets because stars eat them.",
+        "Ask a star to buy them for you.",
+        "Read how much sugar there is on the packet.",
+        "Believe the advert because it is on TV."
       ],
       "marks": 1
     },
     {
       "q": "A drink has 3 teaspoons of sugar. Siti drinks two cups. How many teaspoons of sugar is that?",
       "options": [
-        "three",
         "nine",
+        "three",
         "five",
         "six"
       ],

@@ -6,10 +6,10 @@
     {
       "q": "Berapa lamakah masa yang diambil untuk satu peredaran bumi yang lengkap mengelilingi matahari?",
       "options": [
-        "30 hari",
+        "24 jam",
         "365¼ hari",
         "366½ hari",
-        "24 jam"
+        "30 hari"
       ],
       "marks": 1
     },
@@ -18,8 +18,8 @@
       "options": [
         "Timur ke barat",
         "Lawan jam",
-        "Utara ke selatan",
-        "Pusingan jam"
+        "Pusingan jam",
+        "Utara ke selatan"
       ],
       "marks": 1
     },
@@ -27,8 +27,8 @@
       "q": "Apakah kesan peredaran bumi di kawasan beriklim sederhana?",
       "options": [
         "Kejadian empat musim",
-        "Pembiasan angin lazim",
         "Kejadian siang dan malam",
+        "Pembiasan angin lazim",
         "Kejadian pasang surut"
       ],
       "marks": 1
@@ -36,9 +36,9 @@
     {
       "q": "Afelion ialah kedudukan bumi yang",
       "options": [
-        "Paling hampir dengan bulan",
-        "Paling hampir dengan matahari",
         "Tegak di atas Garisan Khatulistiwa",
+        "Paling hampir dengan matahari",
+        "Paling hampir dengan bulan",
         "Paling jauh dari matahari"
       ],
       "marks": 1
@@ -46,8 +46,8 @@
     {
       "q": "Ekuinoks musim bunga berlaku pada",
       "options": [
-        "21 Jun",
         "23 September",
+        "21 Jun",
         "21 Mac",
         "22 Disember"
       ],
@@ -56,9 +56,9 @@
     {
       "q": "Ekuinoks musim luruh berlaku pada",
       "options": [
+        "21 Jun",
         "21 Mac",
         "22 Disember",
-        "21 Jun",
         "23 September"
       ],
       "marks": 1
@@ -66,9 +66,9 @@
     {
       "q": "Semasa ekuinoks, matahari tengah hari tegak di atas",
       "options": [
-        "Kutub Utara",
         "Garisan Jadi",
         "Garisan Sartan",
+        "Kutub Utara",
         "Garisan Khatulistiwa"
       ],
       "marks": 1
@@ -84,45 +84,12 @@
       "marks": 1
     },
     {
-      "q": "Rajah di bawah menunjukkan matahari tengah hari tegak di atas garisan X. Bilakah keadaan ini berlaku?",
-      "options": [
-        "22 Disember",
-        "21 Mac",
-        "21 Jun",
-        "23 September"
-      ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S6_Q16.png"
-    },
-    {
-      "q": "Berdasarkan rajah, apakah musim yang dialami oleh hemisfera utara dan hemisfera selatan masing-masing?",
-      "options": [
-        "Sejuk dan panas",
-        "Panas dan sejuk",
-        "Luruh dan bunga",
-        "Bunga dan luruh"
-      ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S6_Q16.png"
-    },
-    {
       "q": "Rajah di bawah menunjukkan satu fenomena gerhana. Apakah fenomena tersebut?",
       "options": [
+        "Pasang perbani",
         "Gerhana bulan",
         "Gerhana matahari",
-        "Pasang perbani",
         "Solstis"
-      ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S6_Q21.png"
-    },
-    {
-      "q": "Berdasarkan rajah, apakah zon X yang mengalami gerhana penuh?",
-      "options": [
-        "Umbra",
-        "Penumbra",
-        "Korona",
-        "Orbit"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S6_Q21.png"
@@ -131,19 +98,52 @@
       "q": "Jalur cahaya terang di sekeliling matahari semasa gerhana penuh matahari dikenali sebagai",
       "options": [
         "Umbra",
-        "Perihelion",
+        "Korona",
         "Penumbra",
-        "Korona"
+        "Perihelion"
       ],
       "marks": 1
+    },
+    {
+      "q": "Rajah di bawah menunjukkan matahari tengah hari tegak di atas garisan X. Bilakah keadaan ini berlaku?",
+      "options": [
+        "22 Disember",
+        "21 Jun",
+        "21 Mac",
+        "23 September"
+      ],
+      "marks": 1,
+      "image": "img/geografi-tingkatan-2/S6_Q16.png"
+    },
+    {
+      "q": "Berdasarkan rajah, apakah musim yang dialami oleh hemisfera utara dan hemisfera selatan masing-masing?",
+      "options": [
+        "Panas dan sejuk",
+        "Luruh dan bunga",
+        "Sejuk dan panas",
+        "Bunga dan luruh"
+      ],
+      "marks": 1,
+      "image": "img/geografi-tingkatan-2/S6_Q16.png"
+    },
+    {
+      "q": "Berdasarkan rajah, apakah zon X yang mengalami gerhana penuh?",
+      "options": [
+        "Korona",
+        "Penumbra",
+        "Orbit",
+        "Umbra"
+      ],
+      "marks": 1,
+      "image": "img/geografi-tingkatan-2/S6_Q21.png"
     },
     {
       "q": "Rajah di bawah menunjukkan kedudukan bumi pada bulan Januari dan Julai. Apakah nama kedudukan bumi di P?",
       "options": [
         "Solstis",
-        "Afelion",
+        "Ekuinoks",
         "Perihelion",
-        "Ekuinoks"
+        "Afelion"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S6_Q25.png"
@@ -152,8 +152,8 @@
       "q": "Berdasarkan rajah, berapakah jarak bumi dari matahari pada kedudukan Q?",
       "options": [
         "152 juta km",
-        "150 juta km",
         "5 juta km",
+        "150 juta km",
         "147 juta km"
       ],
       "marks": 1,
@@ -162,10 +162,10 @@
     {
       "q": "Mengapakah gerhana matahari tidak meliputi seluruh permukaan bumi?",
       "options": [
+        "Bumi lebih kecil daripada bulan",
         "Matahari lebih kecil daripada bulan",
-        "Bulan berada jauh di belakang bumi",
         "Bulan lebih kecil daripada bumi",
-        "Bumi lebih kecil daripada bulan"
+        "Bulan berada jauh di belakang bumi"
       ],
       "marks": 1
     },
@@ -173,18 +173,18 @@
       "q": "Mengapakah Perth dan London mengalami musim yang berbeza pada hari Krismas?",
       "options": [
         "London lebih hampir dengan Garisan Khatulistiwa",
-        "Kedua-dua tempat berada pada longitud yang sama",
+        "Perth mengalami 24 jam malam",
         "Kedua-dua tempat berada di hemisfera yang berbeza",
-        "Perth mengalami 24 jam malam"
+        "Kedua-dua tempat berada pada longitud yang sama"
       ],
       "marks": 1
     },
     {
       "q": "Seorang pelancong ingin melihat suasana musim bunga di Jepun. Bulan manakah paling sesuai?",
       "options": [
+        "Julai",
         "Oktober",
         "Januari",
-        "Julai",
         "April"
       ],
       "marks": 1
@@ -193,19 +193,19 @@
       "q": "Jika paksi bumi tidak condong, apakah kesan yang paling mungkin?",
       "options": [
         "Kejadian empat musim tidak berlaku",
-        "Bumi tidak lagi beredar mengelilingi matahari",
+        "Pasang surut berlaku sekali sehari",
         "Kejadian siang dan malam tidak berlaku",
-        "Pasang surut berlaku sekali sehari"
+        "Bumi tidak lagi beredar mengelilingi matahari"
       ],
       "marks": 1
     },
     {
-      "q": "Ramai mengaitkan ekuinoks Mac 2016 dengan kenaikan suhu. Pernyataan manakah yang disokong oleh petikan dalam buku teks?",
+      "q": "Bumi berada paling dekat dengan matahari pada bulan Januari, tetapi London mengalami musim sejuk ketika itu. Apakah kesimpulan yang tepat?",
       "options": [
-        "Tiada kaitan langsung antara ekuinoks dengan peningkatan suhu di bumi",
-        "Ekuinoks berlaku empat kali setahun dan menyebabkan suhu meningkat",
-        "Ekuinoks menyebabkan waktu siang lebih panjang di Garisan Khatulistiwa",
-        "Ekuinoks ialah punca utama pemanasan global dan perubahan iklim"
+        "Musim ditentukan oleh kecondongan paksi bumi",
+        "Musim ditentukan oleh jarak bumi dari matahari",
+        "Musim ditentukan oleh kedudukan bulan",
+        "Musim ditentukan oleh kelajuan putaran bumi"
       ],
       "marks": 1
     }

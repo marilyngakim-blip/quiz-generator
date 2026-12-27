@@ -6,18 +6,18 @@
     {
       "q": "Ciri pandang darat fizikal merujuk",
       "options": [
-        "Kegiatan ekonomi penduduk seperti pertanian, perikanan dan perlombongan",
         "Ciri buatan manusia seperti petempatan, jalan raya, jalan kereta api dan lapangan terbang",
+        "Kemudahan sosial seperti sekolah, hospital, balai polis dan pejabat pos",
         "Ciri semula jadi seperti bentuk muka bumi, saliran dan tumbuh-tumbuhan semula jadi",
-        "Kemudahan sosial seperti sekolah, hospital, balai polis dan pejabat pos"
+        "Kegiatan ekonomi penduduk seperti pertanian, perikanan dan perlombongan"
       ],
       "marks": 1
     },
     {
       "q": "Ciri pandang darat budaya merujuk",
       "options": [
-        "Bentuk muka bumi",
         "Tumbuh-tumbuhan semula jadi",
+        "Bentuk muka bumi",
         "Ciri buatan manusia",
         "Ciri semula jadi"
       ],
@@ -28,8 +28,8 @@
       "options": [
         "Jalan kereta api",
         "Paya bakau",
-        "Kontur",
-        "Tasik"
+        "Tasik",
+        "Kontur"
       ],
       "marks": 1
     },
@@ -37,18 +37,18 @@
       "q": "Antara berikut, yang manakah tumbuh-tumbuhan semula jadi?",
       "options": [
         "Paya nipah",
+        "Getah",
         "Kelapa sawit",
-        "Padi sawah",
-        "Getah"
+        "Padi sawah"
       ],
       "marks": 1
     },
     {
       "q": "Jabatan manakah yang menerbitkan peta topografi di Malaysia?",
       "options": [
-        "Jabatan Alam Sekitar",
-        "Jabatan Ukur dan Pemetaan Malaysia",
         "Jabatan Meteorologi Malaysia",
+        "Jabatan Ukur dan Pemetaan Malaysia",
+        "Jabatan Alam Sekitar",
         "Jabatan Perhutanan"
       ],
       "marks": 1
@@ -56,8 +56,8 @@
     {
       "q": "Tanaman yang sesuai diusahakan di kawasan tanah tinggi ialah",
       "options": [
-        "Padi sawah dan nanas di kawasan paya",
         "Getah dan kelapa sawit secara ladang",
+        "Padi sawah dan nanas di kawasan paya",
         "Kelapa dan nipah di pinggir pantai",
         "Teh dan sayur-sayuran hawa sederhana"
       ],
@@ -67,8 +67,8 @@
       "q": "Tanaman yang biasa diusahakan di kawasan tanah beralun ialah",
       "options": [
         "Getah dan kelapa sawit",
-        "Teh dan sayur-sayuran",
         "Strawberi dan bunga ros",
+        "Teh dan sayur-sayuran",
         "Padi sawah dan nanas"
       ],
       "marks": 1
@@ -76,10 +76,10 @@
     {
       "q": "Apakah langkah pertama untuk mentafsir peta topografi?",
       "options": [
-        "Kaitkan ciri fizikal dengan ciri budaya",
+        "Tafsirkan peta menggunakan bukti",
         "Perhatikan peta secara keseluruhan",
         "Kira jarak sebenar dalam peta",
-        "Tafsirkan peta menggunakan bukti"
+        "Kaitkan ciri fizikal dengan ciri budaya"
       ],
       "marks": 1
     },
@@ -94,32 +94,22 @@
       "marks": 1
     },
     {
-      "q": "Antara berikut, yang manakah ciri pandang darat fizikal? I. Paya bakau II. Jeti III. Kontur IV. Ladang getah",
-      "options": [
-        "III dan IV sahaja",
-        "I dan II sahaja",
-        "I dan III sahaja",
-        "II dan IV sahaja"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Selain menghubungkaitkan ciri pandang darat, mentafsir peta topografi membolehkan kita menentukan",
-      "options": [
-        "Arah tiupan angin monsun sepanjang tahun",
-        "Suhu harian dan jumlah hujan tahunan kawasan",
-        "Taburan penduduk, kedudukan dan pola petempatan",
-        "Jarak relatif berdasarkan kos dan masa perjalanan"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Berdasarkan contoh tafsiran Peta Jerteh dalam buku teks, apakah saliran utama di kawasan itu?",
       "options": [
         "Sungai Jernih",
-        "Sungai Timah",
         "Sungai Meranti",
-        "Sungai Nering"
+        "Sungai Nering",
+        "Sungai Timah"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Antara berikut, yang manakah ciri pandang darat fizikal? I. Paya bakau II. Jeti III. Kontur IV. Ladang getah",
+      "options": [
+        "I dan II sahaja",
+        "II dan IV sahaja",
+        "I dan III sahaja",
+        "III dan IV sahaja"
       ],
       "marks": 1
     },
@@ -127,9 +117,9 @@
       "q": "Peta di bawah ialah peta topografi Sentosa. Apakah pola petempatan di Pekan Sentosa?",
       "options": [
         "Berkelompok",
-        "Berpusat",
         "Berselerak",
-        "Berjajar"
+        "Berjajar",
+        "Berpusat"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S4_Q24.png"
@@ -138,9 +128,9 @@
       "q": "Berdasarkan peta, apakah pola petempatan di sepanjang jalan raya di bahagian utara peta?",
       "options": [
         "Berkelompok",
-        "Berselerak",
+        "Berjajar",
         "Berpusat",
-        "Berjajar"
+        "Berselerak"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S4_Q24.png"
@@ -148,10 +138,10 @@
     {
       "q": "Berdasarkan peta, petempatan berjajar terletak dalam segi empat grid",
       "options": [
-        "RG 2311",
-        "RG 1123",
+        "RG 1223",
         "RG 1122",
-        "RG 1223"
+        "RG 2311",
+        "RG 1123"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S4_Q24.png"
@@ -159,10 +149,31 @@
     {
       "q": "Berdasarkan contoh tafsiran Peta Jerteh dalam buku teks, mengapakah Pekan Jabir menjadi kawasan tumpuan penduduk?",
       "options": [
-        "Terletak di kawasan tanah tinggi yang berhawa sederhana dan bebas daripada banjir",
         "Dikelilingi kawasan hutan dan paya nipah yang kaya dengan hasil hutan",
-        "Mempunyai kem pembalakan, kawasan perlombongan dan ladang teh yang luas",
-        "Mempunyai kemudahan sosial seperti sekolah, klinik, balai polis dan pejabat pos"
+        "Mempunyai kemudahan sosial seperti sekolah, klinik, balai polis dan pejabat pos",
+        "Terletak di kawasan tanah tinggi yang berhawa sederhana dan bebas daripada banjir",
+        "Mempunyai kem pembalakan, kawasan perlombongan dan ladang teh yang luas"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Berdasarkan peta, apakah kegiatan ekonomi utama penduduk di Kg. Nelayan?",
+      "options": [
+        "Penanaman teh",
+        "Penanaman padi",
+        "Pembalakan",
+        "Perikanan"
+      ],
+      "marks": 1,
+      "image": "img/geografi-tingkatan-2/S4_Q24.png"
+    },
+    {
+      "q": "Peta topografi menunjukkan kontur yang rapat, hutan tebal dan sebatang sungai yang deras. Projek manakah paling sesuai di kawasan itu?",
+      "options": [
+        "Empangan hidroelektrik",
+        "Ladang padi sawah",
+        "Kawasan perumahan",
+        "Lapangan terbang"
       ],
       "marks": 1
     },
@@ -178,23 +189,12 @@
       "image": "img/geografi-tingkatan-2/S4_Q24.png"
     },
     {
-      "q": "Berdasarkan peta, apakah kegiatan ekonomi utama penduduk di Kg. Nelayan?",
-      "options": [
-        "Perikanan",
-        "Pembalakan",
-        "Penanaman teh",
-        "Penanaman padi"
-      ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S4_Q24.png"
-    },
-    {
       "q": "Berdasarkan peta, mengapakah padi sawah banyak ditanam di sepanjang Sungai Damai?",
       "options": [
         "Kawasannya paya bakau di pinggir laut dan berair masin",
         "Kawasannya tanah pamah dan mudah mendapat bekalan air",
-        "Kawasannya tanah tinggi berhawa sederhana dan berbukit",
-        "Kawasannya hutan yang tebal dan jauh dari sungai"
+        "Kawasannya hutan yang tebal dan jauh dari sungai",
+        "Kawasannya tanah tinggi berhawa sederhana dan berbukit"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S4_Q24.png"
@@ -202,10 +202,10 @@
     {
       "q": "Antara pernyataan berikut, yang manakah tafsiran peta yang disokong oleh bukti dalam peta?",
       "options": [
-        "Penduduk menjalankan perlombongan kerana terdapat banyak sungai dan kawasan paya",
         "Kawasan itu tanah tinggi kerana terdapat banyak sawah padi di lembah",
+        "Penduduk menangkap ikan kerana terdapat banyak ladang getah dan sawah",
         "Penduduk menjalankan pertanian kerana terdapat banyak sawah padi dan ladang getah",
-        "Penduduk menangkap ikan kerana terdapat banyak ladang getah dan sawah"
+        "Penduduk menjalankan perlombongan kerana terdapat banyak sungai dan kawasan paya"
       ],
       "marks": 1
     }

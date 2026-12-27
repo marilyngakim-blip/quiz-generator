@@ -7,9 +7,9 @@
       "q": "Bangunan hijau di Putrajaya yang disebut dalam buku teks ialah",
       "options": [
         "Bangunan Berlian Suruhanjaya Tenaga",
-        "Bangunan Parlimen Malaysia",
         "Stesen Sentral Kuala Lumpur",
-        "Menara Berkembar Petronas KLCC"
+        "Menara Berkembar Petronas KLCC",
+        "Bangunan Parlimen Malaysia"
       ],
       "marks": 1
     },
@@ -17,19 +17,19 @@
       "q": "Malaysia berikrar menurunkan intensiti karbon sehingga 40 peratus menjelang tahun",
       "options": [
         "2020",
-        "2030",
+        "2050",
         "2013",
-        "2050"
+        "2030"
       ],
       "marks": 1
     },
     {
       "q": "MyHijau mempromosikan",
       "options": [
-        "Produk dan perkhidmatan yang berasaskan arang batu",
-        "Produk dan perkhidmatan yang menepati ciri-ciri mesra alam",
         "Kenderaan diesel dan petrol yang berkuasa tinggi dan murah",
-        "Produk plastik sekali guna yang murah dan mudah didapati"
+        "Produk dan perkhidmatan yang menepati ciri-ciri mesra alam",
+        "Produk plastik sekali guna yang murah dan mudah didapati",
+        "Produk dan perkhidmatan yang berasaskan arang batu"
       ],
       "marks": 1
     },
@@ -46,10 +46,10 @@
     {
       "q": "Suhu minimum penyaman udara yang disarankan ialah",
       "options": [
+        "18°C",
         "20°C",
-        "16°C",
         "24°C",
-        "18°C"
+        "16°C"
       ],
       "marks": 1
     },
@@ -66,10 +66,10 @@
     {
       "q": "Antara berikut, yang manakah amalan penjimatan air?",
       "options": [
+        "Membiarkan pili air terbuka",
         "Mencuci kereta dengan air paip setiap hari",
-        "Mengabaikan paip yang bocor",
         "Menadah air hujan untuk digunakan semula",
-        "Membiarkan pili air terbuka"
+        "Mengabaikan paip yang bocor"
       ],
       "marks": 1
     },
@@ -77,9 +77,9 @@
       "q": "Antara berikut, yang manakah langkah zon bebas asap rokok?",
       "options": [
         "Menetapkan kawasan larangan merokok",
-        "Membenarkan merokok di kantin",
+        "Menjual rokok di sekolah",
         "Menyediakan bekas abu rokok di kelas",
-        "Menjual rokok di sekolah"
+        "Membenarkan merokok di kantin"
       ],
       "marks": 1
     },
@@ -88,8 +88,8 @@
       "options": [
         "Menambah tempat letak kereta di pusat bandar",
         "Mengurangkan kesesakan jalan raya",
-        "Menambah bilangan kereta di bandar",
-        "Menggalakkan memandu seorang diri"
+        "Menggalakkan memandu seorang diri",
+        "Menambah bilangan kereta di bandar"
       ],
       "marks": 1
     },
@@ -97,8 +97,8 @@
       "q": "Bangunan Pusat Tenaga Malaysia (PTM) dilengkapi dengan",
       "options": [
         "Dandang arang batu untuk menjana tenaga",
-        "Penjana diesel berkuasa tinggi (genset)",
         "Sistem penyaman udara bersuhu 16°C",
+        "Penjana diesel berkuasa tinggi (genset)",
         "Sistem fotovolta bersepadu bangunan (BIPV)"
       ],
       "marks": 1
@@ -106,10 +106,10 @@
     {
       "q": "Jadual di bawah menunjukkan kepentingan teknologi hijau. Apakah Y?",
       "options": [
-        "Mengurangkan pencemaran bunyi",
+        "Meningkatkan keselesaan masyarakat",
         "Meningkatkan kualiti udara",
         "Meningkatkan nilai aset dan keuntungan",
-        "Meningkatkan keselesaan masyarakat"
+        "Mengurangkan pencemaran bunyi"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S22_Q19.png"
@@ -117,60 +117,20 @@
     {
       "q": "Berdasarkan jadual kepentingan teknologi hijau, apakah X?",
       "options": [
-        "Meneroka peluang mengeksport produk hijau",
-        "Mengurangkan kos operasi syarikat dan kilang",
         "Meningkatkan produktiviti dan kepuasan pekerja",
+        "Mengurangkan kos operasi syarikat dan kilang",
+        "Meneroka peluang mengeksport produk hijau",
         "Meningkatkan keselesaan dan kesihatan masyarakat"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S22_Q19.png"
     },
     {
-      "q": "Pengurangan sisa pepejal dapat dilakukan dengan cara",
-      "options": [
-        "Meminimumkan penggunaan peralatan pakai buang",
-        "Menggunakan lebih banyak barang pakai buang",
-        "Membakar sampah secara terbuka",
-        "Membuang sampah ke sungai"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Mencetak di kedua-dua belah muka surat merupakan",
-      "options": [
-        "Amalan penjimatan air",
-        "Amalan 5R",
-        "Amalan landskap",
-        "Zon bebas asap rokok"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Jika terdapat kebocoran paip, kita perlu",
-      "options": [
-        "Menutup laporan",
-        "Membiarkan sahaja",
-        "Membuka pili dengan lebih besar",
-        "Membuat aduan dengan segera"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Air hujan yang ditadah boleh digunakan untuk",
-      "options": [
-        "Bahan api kenderaan bermotor",
-        "Air minuman tanpa dirawat",
-        "Mencuci kereta dan menyiram tumbuhan",
-        "Membersihkan tumpahan minyak di laut"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Jadual di bawah menunjukkan empat situasi. Situasi P ialah contoh",
       "options": [
-        "Penjimatan air",
         "Amalan 5R",
         "Zon bebas asap rokok",
+        "Penjimatan air",
         "Perolehan produk hijau"
       ],
       "marks": 1,
@@ -180,9 +140,9 @@
       "q": "Berdasarkan jadual situasi, situasi Q tergolong dalam amalan",
       "options": [
         "Pengangkutan",
-        "Landskap",
         "Perkhidmatan makanan",
-        "Penjimatan air"
+        "Penjimatan air",
+        "Landskap"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S22_Q32.png"
@@ -190,8 +150,8 @@
     {
       "q": "Sebuah rumah memasang panel solar di atas bumbung. Apakah kepentingan utamanya?",
       "options": [
-        "Menambah penggunaan arang batu untuk menjana tenaga elektrik",
         "Meningkatkan pelepasan karbon dan kebergantungan kepada petroleum",
+        "Menambah penggunaan arang batu untuk menjana tenaga elektrik",
         "Menambah bil elektrik bulanan kerana kos penyelenggaraan tinggi",
         "Menjana tenaga dan mengurangkan kebergantungan kepada bahan api fosil"
       ],
@@ -200,13 +160,53 @@
     {
       "q": "Berdasarkan jadual situasi, situasi S tergolong dalam amalan",
       "options": [
+        "Zon bebas asap rokok",
         "Penjimatan air",
         "Pengangkutan",
-        "Perkhidmatan makanan",
-        "Zon bebas asap rokok"
+        "Perkhidmatan makanan"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S22_Q32.png"
+    },
+    {
+      "q": "Sebuah sekolah mahu mengurangkan bil elektrik sebanyak 20 peratus. Langkah manakah patut dibuat dahulu?",
+      "options": [
+        "Memasang lebih banyak lampu di setiap koridor",
+        "Mengenal pasti alat yang paling banyak menggunakan elektrik",
+        "Membeli penyaman udara baharu untuk semua kelas",
+        "Membiarkan semua kipas terpasang sepanjang hari"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Suhu penyaman udara dinaikkan daripada 18°C kepada 24°C. Apakah kesan yang paling tepat?",
+      "options": [
+        "Penggunaan elektrik bertambah dan bil lebih tinggi",
+        "Penggunaan elektrik kekal tetapi bilik lebih sejuk",
+        "Penggunaan elektrik berkurang dan bil lebih rendah",
+        "Penyaman udara berhenti berfungsi serta-merta"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Bandar P menyediakan tong kitar semula, tetapi penduduk masih mencampurkan sampah. Tindakan manakah paling sesuai?",
+      "options": [
+        "Mengalihkan semua tong kitar semula dari bandar",
+        "Menambah tong sampah biasa di setiap rumah",
+        "Membakar sampah yang telah dicampurkan",
+        "Mengadakan kempen dan memberi ganjaran kepada penduduk"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Sebuah rumah menadah 300 liter air hujan seminggu dan menggunakannya untuk menyiram pokok. Apakah faedah yang paling tepat?",
+      "options": [
+        "Air hujan boleh diminum terus tanpa dimasak",
+        "Penggunaan air terawat dapat dikurangkan",
+        "Pokok tidak lagi memerlukan cahaya matahari",
+        "Bil elektrik rumah itu akan meningkat"
+      ],
+      "marks": 1
     }
   ]
 }

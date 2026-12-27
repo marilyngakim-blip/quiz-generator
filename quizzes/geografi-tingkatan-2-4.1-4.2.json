@@ -6,10 +6,10 @@
     {
       "q": "Apakah jenis iklim di Malaysia?",
       "options": [
-        "Iklim Sederhana Sejuk",
+        "Iklim Monsun Tropika",
         "Iklim Gurun Panas",
         "Iklim Khatulistiwa",
-        "Iklim Monsun Tropika"
+        "Iklim Sederhana Sejuk"
       ],
       "marks": 1
     },
@@ -17,18 +17,18 @@
       "q": "Iklim Khatulistiwa dialami oleh kawasan yang terletak di antara garisan lintang",
       "options": [
         "0° hingga 10°U dan 0° hingga 10°S",
+        "0° hingga 23½°U dan 0° hingga 23½°S",
         "0° hingga 5°U dan 0° hingga 5°S",
-        "10°U hingga 23½°U dan 10°S hingga 23½°S",
-        "0° hingga 23½°U dan 0° hingga 23½°S"
+        "10°U hingga 23½°U dan 10°S hingga 23½°S"
       ],
       "marks": 1
     },
     {
       "q": "Jumlah hujan tahunan di Malaysia adalah kira-kira",
       "options": [
-        "600 mm",
         "1 500 mm",
         "5 000 mm",
+        "600 mm",
         "2 600 mm"
       ],
       "marks": 1
@@ -36,9 +36,9 @@
     {
       "q": "Apakah maksud iklim?",
       "options": [
+        "Keadaan atmosfera sesuatu tempat pada satu masa dalam tempoh yang singkat",
         "Jumlah hujan dan suhu yang diterima oleh sesuatu tempat dalam sebulan",
         "Perbezaan antara suhu maksimum dengan suhu minimum harian sesuatu tempat",
-        "Keadaan atmosfera sesuatu tempat pada satu masa dalam tempoh yang singkat",
         "Purata suhu, hujan, tekanan udara dan angin sesuatu tempat selama 30 tahun"
       ],
       "marks": 1
@@ -47,38 +47,38 @@
       "q": "Angin Monsun Barat Daya bertiup dari",
       "options": [
         "Awal November hingga akhir Mac",
-        "Pertengahan Januari hingga akhir April",
+        "Awal Oktober hingga pertengahan Disember",
         "Pertengahan Mei hingga akhir September",
-        "Awal Oktober hingga pertengahan Disember"
+        "Pertengahan Januari hingga akhir April"
       ],
       "marks": 1
     },
     {
       "q": "Angin Sumatera juga dikenali sebagai",
       "options": [
-        "Bayu darat",
+        "Monsun",
         "Skual",
-        "Bayu laut",
-        "Monsun"
+        "Bayu darat",
+        "Bayu laut"
       ],
       "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah kawasan utama penanaman padi di Malaysia?",
       "options": [
-        "Sri Aman",
         "Segi Tiga Jengka",
+        "Lahad Datu",
         "Dataran Kedah–Perlis",
-        "Lahad Datu"
+        "Sri Aman"
       ],
       "marks": 1
     },
     {
       "q": "Lada hitam banyak ditanam di sekitar",
       "options": [
-        "Lahad Datu (Sabah)",
         "Dataran Kelantan",
         "Segi Tiga Jengka (Pahang)",
+        "Lahad Datu (Sabah)",
         "Kuching dan Sri Aman (Sarawak)"
       ],
       "marks": 1
@@ -87,9 +87,9 @@
       "q": "Antara berikut, yang manakah pokok kayu keras di hutan hujan tropika?",
       "options": [
         "Cengal",
-        "Kelapa sawit",
+        "Koko",
         "Getah",
-        "Koko"
+        "Kelapa sawit"
       ],
       "marks": 1
     },
@@ -98,8 +98,8 @@
       "options": [
         "Lewat petang disertai kilat dan petir",
         "Tengah malam di kawasan lindungan hujan",
-        "Waktu subuh di cerun terlindung",
-        "Awal pagi tanpa awan"
+        "Awal pagi tanpa awan",
+        "Waktu subuh di cerun terlindung"
       ],
       "marks": 1
     },
@@ -107,81 +107,51 @@
       "q": "Rajah di bawah menunjukkan pembentukan hujan bukit. Kawasan Q dikenali sebagai",
       "options": [
         "Kawasan lindungan hujan",
-        "Cerun yang menghadap udara lembap",
+        "Kawasan bayu laut",
         "Kawasan hujan perolakan",
-        "Kawasan bayu laut"
+        "Cerun yang menghadap udara lembap"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S7_Q20.png"
     },
     {
-      "q": "Hujan maksimum di Malaysia diterima semasa",
-      "options": [
-        "Bayu darat bertiup",
-        "Angin Sumatera bertiup",
-        "Peralihan monsun",
-        "Pertengahan Monsun Barat Daya"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Rajah di bawah menunjukkan sejenis angin tempatan. Apakah angin itu dan bilakah ia berlaku?",
       "options": [
-        "Bayu laut, pada waktu malam",
-        "Bayu darat, pada waktu siang",
         "Bayu darat, pada waktu malam",
-        "Bayu laut, pada waktu siang"
+        "Bayu laut, pada waktu malam",
+        "Bayu laut, pada waktu siang",
+        "Bayu darat, pada waktu siang"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S7_Q24.png"
     },
     {
-      "q": "Angin Sumatera bertiup dengan kencang secara tiba-tiba pada waktu",
-      "options": [
-        "Pagi hingga tengah hari",
-        "Lewat petang",
-        "Malam hingga subuh",
-        "Tengah hari"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Mengapakah nelayan di pantai barat Semenanjung Malaysia dapat menangkap ikan sepanjang tahun?",
       "options": [
-        "Selat Melaka tidak menerima hujan dan ribut sepanjang tahun",
-        "Selat Melaka terlindung oleh Banjaran Titiwangsa dan Sumatera",
+        "Pantai barat menerima tiupan angin Sumatera sepanjang tahun",
         "Pantai barat tidak mengalami bayu laut dan bayu darat",
-        "Pantai barat menerima tiupan angin Sumatera sepanjang tahun"
+        "Selat Melaka tidak menerima hujan dan ribut sepanjang tahun",
+        "Selat Melaka terlindung oleh Banjaran Titiwangsa dan Sumatera"
       ],
       "marks": 1
     },
     {
-      "q": "Suhu air laut antara 20°C hingga 30°C menggalakkan",
+      "q": "Suhu berkurang kira-kira 6.5°C bagi setiap kenaikan 1 000 m. Jika suhu di kaki gunung ialah 30°C, berapakah suhu pada ketinggian 2 000 m?",
       "options": [
-        "Penanaman teh dan sayur-sayuran hawa sederhana",
-        "Pertumbuhan batu karang dan aktiviti menyelam skuba",
-        "Penanaman padi sawah di sepanjang kawasan pantai",
-        "Pertumbuhan hutan paya bakau dan paya nipah di pedalaman"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Antara berikut, yang manakah kawasan peranginan tanah tinggi di Malaysia?",
-      "options": [
-        "Pulau Sipadan",
-        "Pulau Redang",
-        "Pantai Damai",
-        "Cameron Highlands"
+        "23.5°C",
+        "43°C",
+        "17°C",
+        "13°C"
       ],
       "marks": 1
     },
     {
       "q": "Berdasarkan jadual, bulan manakah mencatatkan min suhu bulanan tertinggi di Malaysia pada tahun 2016?",
       "options": [
-        "Disember",
-        "April",
         "Mei",
-        "Mac"
+        "April",
+        "Mac",
+        "Disember"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S7_Q31.png"
@@ -189,20 +159,50 @@
     {
       "q": "Jadual di bawah menunjukkan jumlah hujan bulanan Malaysia pada tahun 2016. Bulan manakah menerima hujan paling banyak?",
       "options": [
+        "Mei",
         "November",
         "Disember",
-        "Mei",
         "Oktober"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S7_Q34.png"
     },
     {
+      "q": "Penduduk Kelantan membuat persediaan menghadapi banjir pada bulan November hingga Mac. Apakah sebab yang paling tepat?",
+      "options": [
+        "Bayu darat membawa salji cair ke pantai timur",
+        "Angin Monsun Barat Daya membawa hujan lebat ke pantai timur",
+        "Angin Sumatera membawa udara kering ke pantai timur",
+        "Angin Monsun Timur Laut membawa hujan lebat ke pantai timur"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Seorang nelayan tradisional menggunakan perahu layar. Bilakah masa terbaik untuk ke laut dan pulang dengan bantuan angin?",
+      "options": [
+        "Keluar waktu siang dan pulang waktu malam",
+        "Keluar waktu malam dan pulang waktu siang",
+        "Keluar dan pulang pada waktu tengah hari",
+        "Keluar dan pulang pada waktu tengah malam"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Seorang petani ingin menanam teh dan strawberi di Malaysia. Mengapakah Cameron Highlands lebih sesuai daripada Dataran Kedah?",
+      "options": [
+        "Suhunya lebih rendah kerana terletak di tanah tinggi",
+        "Suhunya lebih tinggi kerana dekat dengan matahari",
+        "Tanahnya lebih rata dan mudah ditakungi air",
+        "Hujannya lebih sedikit kerana jauh dari Khatulistiwa"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Berdasarkan rajah hujan bukit, mengapakah kawasan P menerima hujan lebih banyak daripada kawasan Q?",
       "options": [
-        "Kawasan P lebih jauh dari laut dan menerima udara yang kering",
-        "Kawasan P terletak di cerun yang menghadap udara lembap dari laut",
         "Kawasan P terletak di kawasan lindungan hujan di sebalik bukit",
+        "Kawasan P terletak di cerun yang menghadap udara lembap dari laut",
+        "Kawasan P lebih jauh dari laut dan menerima udara yang kering",
         "Kawasan P menerima bayu darat yang kering pada waktu malam"
       ],
       "marks": 1,

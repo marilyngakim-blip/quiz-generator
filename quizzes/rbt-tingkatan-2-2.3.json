@@ -16,9 +16,9 @@
     {
       "q": "Medium dalam sistem elektrik berfungsi untuk",
       "options": [
+        "membekalkan tenaga elektrik kepada litar",
         "memutus dan menyambung litar dengan selamat",
         "menghasilkan kesan cahaya, putaran atau bunyi",
-        "membekalkan tenaga elektrik kepada litar",
         "mengalirkan arus elektrik dari sumber ke beban"
       ],
       "marks": 1
@@ -26,9 +26,9 @@
     {
       "q": "Kawalan elektrik bermaksud",
       "options": [
-        "menghantar arus dari stesen jana kuasa ke rumah",
         "mengukur nilai voltan dan arus dalam litar",
         "menukar arus ulang-alik kepada arus terus",
+        "menghantar arus dari stesen jana kuasa ke rumah",
         "memutus dan menyambung litar secara selamat"
       ],
       "marks": 1
@@ -47,9 +47,9 @@
       "q": "Voltan arus ulang-alik boleh dinaikkan dan diturunkan dengan menggunakan",
       "options": [
         "ammeter",
-        "dinamo",
+        "perintang",
         "transformer",
-        "perintang"
+        "dinamo"
       ],
       "marks": 1
     },
@@ -58,8 +58,8 @@
       "options": [
         "Soket dinding rumah",
         "Bateri",
-        "Pencawang elektrik",
-        "Transformer"
+        "Transformer",
+        "Pencawang elektrik"
       ],
       "marks": 1
     },
@@ -76,10 +76,10 @@
     {
       "q": "Unit bagi rintangan ialah",
       "options": [
-        "watt (W)",
+        "ampere (A)",
         "volt (V)",
         "ohm (Ω)",
-        "ampere (A)"
+        "watt (W)"
       ],
       "marks": 1
     },
@@ -95,21 +95,32 @@
       "image": "img/rbt-tingkatan-2-2.3/S1_Q17.png"
     },
     {
+      "q": "Berdasarkan jadual, apakah fungsi Y?",
+      "options": [
+        "Menaikkan voltan bekalan elektrik",
+        "Mengukur voltan dalam litar",
+        "Menghasilkan kesan cahaya",
+        "Menukar arus ulang-alik kepada arus terus"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.3/S1_Q28.png"
+    },
+    {
       "q": "LED dalam sebuah litar tidak menyala kerana kaki katodnya disambung pada punca positif bateri. Litar ini dikenali sebagai",
       "options": [
-        "litar tertutup",
         "litar arus bocor",
+        "litar bypass",
         "litar salah kekutuban",
-        "litar bypass"
+        "litar tertutup"
       ],
       "marks": 1
     },
     {
       "q": "Rajah menunjukkan sebuah litar lengkap. Berapakah nilai voltan V?",
       "options": [
+        "3 V",
         "75 V",
         "14.8 V",
-        "3 V",
         "15.2 V"
       ],
       "marks": 1,
@@ -118,8 +129,8 @@
     {
       "q": "Berdasarkan rajah yang sama, berapakah kuasa elektrik dalam litar itu?",
       "options": [
-        "0.6 W",
         "45 W",
+        "0.6 W",
         "15 W",
         "3.2 W"
       ],
@@ -129,10 +140,10 @@
     {
       "q": "Rajah menunjukkan sebuah suis mikro. Untuk berfungsi sebagai suis tekan buka, wayar disambung pada terminal",
       "options": [
-        "COM dan NO",
-        "COM dan NC",
         "NO dan NC",
-        "NC sahaja"
+        "NC sahaja",
+        "COM dan NC",
+        "COM dan NO"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.3/S1_Q25.png"
@@ -140,24 +151,23 @@
     {
       "q": "Jadual menunjukkan analisis elemen sistem elektrik bagi gajet lampu almari. Apakah X?",
       "options": [
-        "Kuasa",
         "Rintangan",
         "Medium",
+        "Kuasa",
         "Voltan"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.3/S1_Q28.png"
     },
     {
-      "q": "Berdasarkan jadual yang sama, apakah fungsi Y?",
+      "q": "Antara berikut, yang manakah langkah keselamatan elektrik? I. Pastikan tangan kering semasa menyentuh peralatan elektrik II. Jauhi kawasan pencawang elektrik III. Gunakan satu fius untuk beberapa perkakasan besar IV. Letakkan litar di bahagian yang tidak dapat dicapai tangan",
       "options": [
-        "Menukar arus ulang-alik kepada arus terus",
-        "Menghasilkan kesan cahaya",
-        "Mengukur voltan dalam litar",
-        "Menaikkan voltan bekalan elektrik"
+        "I dan III sahaja",
+        "II dan III sahaja",
+        "I, II dan III sahaja",
+        "I, II dan IV sahaja"
       ],
-      "marks": 1,
-      "image": "img/rbt-tingkatan-2-2.3/S1_Q28.png"
+      "marks": 1
     },
     {
       "q": "Rajah menunjukkan sebuah litar selari. Hitung jumlah rintangan litar itu.",
@@ -173,10 +183,10 @@
     {
       "q": "Berdasarkan rajah yang sama, hitung jumlah arus yang mengalir dari bateri.",
       "options": [
+        "3 A",
         "12 A",
         "0.67 A",
-        "1 A",
-        "3 A"
+        "1 A"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.3/S1_Q31.png"
@@ -184,30 +194,20 @@
     {
       "q": "Empat mentol dalam gajet lampu almari disambung secara siri. Jika satu mentol terbakar, apakah yang berlaku?",
       "options": [
-        "Semua mentol lain turut padam",
-        "Hanya mentol bersebelahan yang padam",
+        "Mentol lain menyala seperti biasa",
         "Mentol lain menyala lebih terang",
-        "Mentol lain menyala seperti biasa"
+        "Hanya mentol bersebelahan yang padam",
+        "Semua mentol lain turut padam"
       ],
       "marks": 1
     },
     {
-      "q": "Antara berikut, yang manakah langkah keselamatan elektrik? I. Pastikan tangan kering semasa menyentuh peralatan elektrik II. Jauhi kawasan pencawang elektrik III. Gunakan satu fius untuk beberapa perkakasan besar IV. Letakkan litar di bahagian yang tidak dapat dicapai tangan",
+      "q": "Gajet lampu Mei menyala malap kerana tiga LED disambung secara siri pada satu bateri. Perubahan manakah paling sesuai supaya LED lebih terang?",
       "options": [
-        "II dan III sahaja",
-        "I, II dan III sahaja",
-        "I dan III sahaja",
-        "I, II dan IV sahaja"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Mengapakah lakaran litar perlu dibuat sebelum membina gajet elektrik?",
-      "options": [
-        "Untuk memastikan kuantiti dan kedudukan komponen yang betul",
-        "Untuk menambah nilai voltan bateri di dalam litar",
-        "Untuk menggantikan proses pengujian dan penilaian gajet",
-        "Untuk menentukan harga jualan gajet itu di pasaran"
+        "Menyambungkan LED secara selari",
+        "Menambah satu lagi LED secara siri",
+        "Menyongsangkan kekutuban bateri",
+        "Menambah perintang di dalam litar"
       ],
       "marks": 1
     }

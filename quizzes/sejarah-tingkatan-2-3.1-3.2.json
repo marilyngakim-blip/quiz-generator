@@ -6,59 +6,39 @@
     {
       "q": "Kalendar yang digunakan oleh kerajaan Funan ialah",
       "options": [
-        "Kalendar Hijrah",
         "Kalendar Masihi",
+        "Kalendar Hijrah",
         "Kalendar Cina",
         "Kalendar Saka"
       ],
       "marks": 1
     },
     {
-      "q": "Kalendar Saka berasal dari",
-      "options": [
-        "China",
-        "Parsi",
-        "Arab",
-        "India"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Jenis tulisan yang digunakan oleh masyarakat kerajaan Champa ialah",
       "options": [
-        "Tulisan Jawi dan tulisan Kawi",
-        "Tulisan Palava dan tulisan Champa Kuno",
         "Tulisan Khmer dan tulisan Kawi",
-        "Tulisan Kawi dan tulisan Pegon"
+        "Tulisan Jawi dan tulisan Kawi",
+        "Tulisan Kawi dan tulisan Pegon",
+        "Tulisan Palava dan tulisan Champa Kuno"
       ],
       "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah batu bersurat kerajaan Srivijaya?",
       "options": [
-        "Trowulan",
         "Sdok Kok Thom",
         "Kedukan Bukit",
-        "Cherok Tok Kun"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Masyarakat kerajaan Angkor menggunakan bahasa",
-      "options": [
-        "Sanskrit dan Khmer",
-        "Melayu dan Sanskrit",
-        "Jawa Kuno dan Khmer",
-        "Tamil dan Khmer"
+        "Cherok Tok Kun",
+        "Trowulan"
       ],
       "marks": 1
     },
     {
       "q": "Apakah bahasa utama masyarakat kerajaan Majapahit?",
       "options": [
-        "Jawa Kuno",
         "Khmer",
         "Sanskrit",
+        "Jawa Kuno",
         "Melayu Champa"
       ],
       "marks": 1
@@ -66,52 +46,20 @@
     {
       "q": "Tulisan yang menggunakan huruf Arab untuk menulis bahasa Jawa dikenali sebagai",
       "options": [
-        "Tulisan Kawi",
         "Tulisan Pegon",
-        "Tulisan Palava",
-        "Tulisan Rumi"
+        "Tulisan Rumi",
+        "Tulisan Kawi",
+        "Tulisan Palava"
       ],
       "marks": 1
-    },
-    {
-      "q": "Jadual di bawah menunjukkan bahasa dan tulisan empat kerajaan Alam Melayu. Apakah kerajaan Q?",
-      "options": [
-        "Majapahit",
-        "Champa",
-        "Angkor",
-        "Srivijaya"
-      ],
-      "marks": 1,
-      "image": "img/sejarah-tingkatan-2/S1_Q13.png"
-    },
-    {
-      "q": "Berdasarkan jadual bahasa dan tulisan, apakah kerajaan P?",
-      "options": [
-        "Champa",
-        "Kedah Tua",
-        "Funan",
-        "Majapahit"
-      ],
-      "marks": 1,
-      "image": "img/sejarah-tingkatan-2/S1_Q13.png"
     },
     {
       "q": "Sejak bilakah agama Islam tersebar di Champa?",
       "options": [
         "Abad kelapan",
-        "Abad kedua",
         "Abad ke-18",
-        "Abad ke-15"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Kalendar Saka diperkenalkan oleh Raja Kanishka daripada dinasti",
-      "options": [
-        "Cola",
-        "Gupta",
-        "Kushan",
-        "Ming"
+        "Abad ke-15",
+        "Abad kedua"
       ],
       "marks": 1
     },
@@ -119,8 +67,8 @@
       "q": "Batu bersurat Talang Tuwo mencatatkan pembukaan taman Sriksetra di bawah pimpinan",
       "options": [
         "Raja Sambhuvarman",
-        "Fan Shih-man",
         "Sri Jayanasa",
+        "Fan Shih-man",
         "Prapanca"
       ],
       "marks": 1
@@ -128,81 +76,133 @@
     {
       "q": "Perkataan Kawi diambil daripada istilah Kavi dalam bahasa Sanskrit yang bermaksud",
       "options": [
-        "Pendeta",
         "Penyair",
+        "Pendeta",
         "Pedagang",
         "Raja"
       ],
       "marks": 1
     },
     {
-      "q": "Berapakah huruf yang ditambah kepada huruf Arab untuk membentuk tulisan Jawi?",
-      "options": [
-        "Sepuluh",
-        "Tujuh",
-        "Tiga",
-        "Lima"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Rajah di bawah menunjukkan asal usul dua perkataan dalam bahasa Melayu. Apakah bahasa P dan Q?",
-      "options": [
-        "Cina dan Arab",
-        "Sanskrit dan Parsi",
-        "Tamil dan Arab",
-        "Arab dan Tamil"
-      ],
-      "marks": 1,
-      "image": "img/sejarah-tingkatan-2/S1_Q23.png"
-    },
-    {
-      "q": "Batu bersurat Sdok Kok Thom mengisahkan pemerintahan",
-      "options": [
-        "Sri Jayanasa",
-        "Suryavarman II",
-        "Hayam Wuruk",
-        "Jayavarman II"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Mengapakah penemuan batu bersurat penting kepada ahli sejarah hari ini?",
-      "options": [
-        "Menjadi bahan binaan bangunan",
-        "Menggantikan buku teks sekolah",
-        "Menjadi sumber rujukan dan dokumentasi untuk memahami tamadun silam",
-        "Menunjukkan harga barang dagangan hari ini"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Apabila Islam tersebar ke Alam Melayu, bentuk sastera manakah mula mempengaruhi persuratan Melayu? I. Syair II. Gurindam III. Hikayat IV. Nazam",
-      "options": [
-        "II, III dan IV sahaja",
-        "I dan III sahaja",
-        "I dan II sahaja",
-        "I, II, III dan IV"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Apakah maksud saduran?",
       "options": [
-        "Cerita yang ditulis pada batu",
         "Cerita yang isi utamanya diambil daripada karya lain",
-        "Cerita yang dilakonkan di istana",
-        "Cerita asli tanpa pengaruh luar"
+        "Cerita asli yang bebas daripada sebarang pengaruh luar",
+        "Cerita yang hanya dilakonkan di istana raja",
+        "Cerita yang diukir pada batu bersurat oleh pemerintah"
       ],
       "marks": 1
     },
     {
       "q": "Sebahagian besar inskripsi yang ditemukan di Kedah Tua menyentuh tentang",
       "options": [
-        "Kisah nabi-nabi",
         "Doa dan amalan dalam agama Buddha",
         "Perdagangan rempah",
-        "Peperangan dengan Majapahit"
+        "Peperangan dengan Majapahit",
+        "Kisah nabi-nabi"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Jadual di bawah menunjukkan bahasa dan tulisan empat kerajaan Alam Melayu. Apakah kerajaan Q?",
+      "options": [
+        "Champa",
+        "Srivijaya",
+        "Majapahit",
+        "Angkor"
+      ],
+      "marks": 1,
+      "image": "img/sejarah-tingkatan-2/S1_Q13.png"
+    },
+    {
+      "q": "Berdasarkan jadual bahasa dan tulisan, apakah kerajaan P?",
+      "options": [
+        "Kedah Tua",
+        "Majapahit",
+        "Champa",
+        "Funan"
+      ],
+      "marks": 1,
+      "image": "img/sejarah-tingkatan-2/S1_Q13.png"
+    },
+    {
+      "q": "Rajah di bawah menunjukkan asal usul dua perkataan dalam bahasa Melayu. Apakah bahasa P dan Q?",
+      "options": [
+        "Sanskrit dan Parsi",
+        "Tamil dan Arab",
+        "Cina dan Arab",
+        "Arab dan Tamil"
+      ],
+      "marks": 1,
+      "image": "img/sejarah-tingkatan-2/S1_Q23.png"
+    },
+    {
+      "q": "Antara berikut, yang manakah benar tentang tulisan di Alam Melayu? I. Tulisan Palava berasal dari India II. Tulisan Jawi menggunakan huruf Arab III. Tulisan Pegon digunakan untuk bahasa Jawa IV. Tulisan Kawi berasal dari China",
+      "options": [
+        "I, II, III dan IV",
+        "II, III dan IV sahaja",
+        "I dan IV sahaja",
+        "I, II dan III sahaja"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mengapakah penemuan batu bersurat penting kepada ahli sejarah hari ini?",
+      "options": [
+        "Menjadi bahan binaan untuk bangunan baharu",
+        "Menunjukkan harga barang dagangan hari ini",
+        "Menjadi sumber rujukan tentang tamadun silam",
+        "Menggantikan buku teks sejarah di sekolah"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Apabila Islam tersebar ke Alam Melayu, bentuk sastera manakah mula mempengaruhi persuratan Melayu? I. Syair II. Gurindam III. Hikayat IV. Nazam",
+      "options": [
+        "I dan III sahaja",
+        "II, III dan IV sahaja",
+        "I dan II sahaja",
+        "I, II, III dan IV"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Batu bersurat Kedukan Bukit di Srivijaya ditulis dalam bahasa Melayu Kuno pada abad ketujuh. Apakah kesimpulan yang paling sesuai?",
+      "options": [
+        "Bahasa Melayu hanya wujud selepas kedatangan Islam",
+        "Bahasa Melayu hanya digunakan oleh golongan hamba",
+        "Bahasa Melayu telah digunakan dalam urusan kerajaan sejak awal",
+        "Bahasa Melayu dibawa masuk oleh pedagang dari Eropah"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Seorang murid mendapati batu bersurat awal di Alam Melayu menggunakan tulisan Palava dan bahasa Sanskrit. Apakah inferens yang boleh dibuat?",
+      "options": [
+        "Masyarakat Alam Melayu dijajah oleh kerajaan India",
+        "Masyarakat Alam Melayu berpindah dari India beramai-ramai",
+        "Masyarakat Alam Melayu tidak mempunyai bahasa sendiri",
+        "Masyarakat Alam Melayu menerima pengaruh India melalui hubungan luar"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Tulisan Jawi menggunakan huruf Arab, tetapi beberapa huruf baharu ditambah untuk bunyi seperti \"ga\" dan \"nya\". Apakah yang ditunjukkan oleh tindakan ini?",
+      "options": [
+        "Masyarakat Melayu mahu menggantikan bahasa Arab",
+        "Masyarakat Melayu bijak menyesuaikan pengaruh luar dengan bahasa sendiri",
+        "Masyarakat Melayu tidak memahami huruf Arab yang asal",
+        "Masyarakat Melayu menolak sepenuhnya pengaruh daripada luar"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Sebuah batu bersurat lama ditemukan oleh penduduk kampung semasa menggali tanah. Apakah tindakan yang paling wajar?",
+      "options": [
+        "Menyimpan batu itu sebagai hiasan di rumah",
+        "Melaporkan penemuan itu kepada pihak muzium atau Jabatan Warisan",
+        "Membersihkan tulisan pada batu itu dengan bahan kimia",
+        "Menjual batu itu kepada pengumpul barang antik"
       ],
       "marks": 1
     }

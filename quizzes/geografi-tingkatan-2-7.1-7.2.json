@@ -6,9 +6,9 @@
     {
       "q": "Benua Asia boleh dibahagikan kepada berapa zon iklim?",
       "options": [
-        "Tiga",
-        "Lima",
         "Enam",
+        "Lima",
+        "Tiga",
         "Empat"
       ],
       "marks": 1
@@ -17,8 +17,8 @@
       "q": "Iklim Tundra terletak dalam zon",
       "options": [
         "Sejuk sederhana",
-        "Panas",
         "Panas sederhana",
+        "Panas",
         "Sejuk"
       ],
       "marks": 1
@@ -27,9 +27,9 @@
       "q": "Iklim Mediterranean, iklim Steppe dan iklim China terletak dalam zon",
       "options": [
         "Panas sederhana",
-        "Panas",
+        "Sejuk sederhana",
         "Sejuk",
-        "Sejuk sederhana"
+        "Panas"
       ],
       "marks": 1
     },
@@ -37,9 +37,9 @@
       "q": "Antara negara berikut, yang manakah mengalami iklim Gurun Panas?",
       "options": [
         "Arab Saudi",
+        "Korea Selatan",
         "Laos",
-        "Brunei Darussalam",
-        "Korea Selatan"
+        "Brunei Darussalam"
       ],
       "marks": 1
     },
@@ -57,19 +57,19 @@
       "q": "Antara negara berikut, yang manakah mengalami iklim Steppe?",
       "options": [
         "Mongolia",
-        "India",
+        "Brunei Darussalam",
         "Lubnan",
-        "Brunei Darussalam"
+        "India"
       ],
       "marks": 1
     },
     {
       "q": "Kawasan manakah mengalami iklim Tundra?",
       "options": [
-        "Arab Saudi",
+        "China (selatan)",
         "Rusia (utara)",
         "Malaysia",
-        "China (selatan)"
+        "Arab Saudi"
       ],
       "marks": 1
     },
@@ -86,10 +86,10 @@
     {
       "q": "Kerpasan di kawasan beriklim Tundra turun dalam bentuk",
       "options": [
-        "Hujan perolakan sepanjang tahun",
+        "Hujan asid",
         "Hujan bukit",
         "Salji",
-        "Hujan asid"
+        "Hujan perolakan sepanjang tahun"
       ],
       "marks": 1
     },
@@ -106,60 +106,20 @@
     {
       "q": "Iklim manakah mengalami ribut salji pada musim sejuk dan suhu musim panas kira-kira 21°C?",
       "options": [
-        "Mediterranean",
+        "Khatulistiwa",
         "Gurun Panas",
         "Steppe",
-        "Khatulistiwa"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Min suhu tahunan iklim Khatulistiwa ialah",
-      "options": [
-        "15°C",
-        "35°C",
-        "21°C",
-        "27°C"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Jumlah hujan tahunan iklim Monsun Tropika ialah",
-      "options": [
-        "Kira-kira 500 mm",
-        "Kurang daripada 250 mm",
-        "250 mm hingga 300 mm",
-        "1 000 mm hingga 2 000 mm"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Jepun (selatan) mengalami iklim",
-      "options": [
-        "China",
-        "Laurentia",
-        "Tundra",
-        "Gurun Panas"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Suhu musim panas iklim Siberia ialah",
-      "options": [
-        "15°C hingga 20°C",
-        "32°C hingga 38°C",
-        "Tidak melebihi 5°C",
-        "28°C"
+        "Mediterranean"
       ],
       "marks": 1
     },
     {
       "q": "Rajah di bawah menunjukkan zon iklim Benua Asia mengikut garisan lintang. Apakah zon P?",
       "options": [
-        "Zon panas",
-        "Zon sejuk",
         "Zon panas sederhana",
-        "Zon sejuk sederhana"
+        "Zon panas",
+        "Zon sejuk sederhana",
+        "Zon sejuk"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S14_Q29.png"
@@ -168,9 +128,9 @@
       "q": "Jadual di bawah menunjukkan ciri iklim empat kawasan. Apakah iklim kawasan A?",
       "options": [
         "Mediterranean",
+        "Monsun Tropika",
         "Khatulistiwa",
-        "Gurun Panas",
-        "Monsun Tropika"
+        "Gurun Panas"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S14_Q31.png"
@@ -178,10 +138,10 @@
     {
       "q": "Berdasarkan jadual, apakah iklim kawasan B?",
       "options": [
-        "Steppe",
-        "Gurun Panas",
+        "Khatulistiwa",
         "Laurentia",
-        "Khatulistiwa"
+        "Gurun Panas",
+        "Steppe"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S14_Q31.png"
@@ -189,10 +149,10 @@
     {
       "q": "Berdasarkan jadual, apakah iklim kawasan D?",
       "options": [
-        "Gurun Panas",
         "Monsun Tropika",
         "Laurentia",
-        "Khatulistiwa"
+        "Khatulistiwa",
+        "Gurun Panas"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S14_Q31.png"
@@ -202,8 +162,48 @@
       "options": [
         "Malaysia kering dengan hujan sedikit, Iraq lembap dengan hujan banyak",
         "Malaysia lembap dengan hujan banyak, Iraq kering dengan hujan sedikit",
-        "Kedua-duanya lembap dan mengalami salji pada musim sejuk",
-        "Kedua-duanya kering dan mengalami iklim Gurun Panas"
+        "Kedua-duanya kering dan mengalami iklim Gurun Panas",
+        "Kedua-duanya lembap dan mengalami salji pada musim sejuk"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Sebuah kawasan mempunyai hujan 200 mm setahun, siang yang sangat panas dan malam yang sejuk. Pakaian manakah paling sesuai pada waktu siang?",
+      "options": [
+        "Baju hujan yang kalis air",
+        "Pakaian ketat yang berwarna gelap",
+        "Pakaian longgar yang menutup badan",
+        "Pakaian tebal yang diperbuat daripada bulu"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mengapakah padi sawah lebih sesuai ditanam di kawasan Monsun Tropika berbanding dengan kawasan Steppe?",
+      "options": [
+        "Suhunya sentiasa berada di bawah takat beku",
+        "Hujannya terlalu sedikit sepanjang tahun",
+        "Tanahnya sentiasa dilitupi salji yang tebal",
+        "Hujan dan suhunya mencukupi untuk padi"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Dua bandar terletak pada garisan lintang yang sama, tetapi satu di tepi laut dan satu di pedalaman. Bandar manakah mempunyai julat suhu yang lebih kecil?",
+      "options": [
+        "Bandar tepi laut, kerana laut menyimpan salji",
+        "Bandar tepi laut, kerana laut menyederhanakan suhu",
+        "Bandar pedalaman, kerana lebih dekat dengan matahari",
+        "Bandar pedalaman, kerana jauh daripada pengaruh laut"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Jika suhu dunia terus meningkat, perubahan manakah paling mungkin berlaku di kawasan beriklim Tundra?",
+      "options": [
+        "Kawasan itu bertukar menjadi gurun panas",
+        "Lapisan ais dan salji mencair lebih awal",
+        "Musim sejuk menjadi lebih panjang dan sejuk",
+        "Kerpasan salji bertambah pada musim panas"
       ],
       "marks": 1
     }

@@ -7,8 +7,8 @@
       "q": "Peningkatan aras laut berpunca daripada",
       "options": [
         "Pembinaan empangan",
-        "Penambahan hutan",
         "Penurunan suhu air laut",
+        "Penambahan hutan",
         "Pencairan ais di kutub"
       ],
       "marks": 1
@@ -18,18 +18,18 @@
       "options": [
         "Malaysia",
         "Greenland",
-        "Jepun",
-        "Arab Saudi"
+        "Arab Saudi",
+        "Jepun"
       ],
       "marks": 1
     },
     {
       "q": "Kemerosotan sumber makanan berlaku kerana",
       "options": [
-        "Hasil tanaman bertambah",
+        "Tanah menjadi lebih subur",
         "Tanah menjadi tandus",
         "Suhu bumi menurun",
-        "Tanah menjadi lebih subur"
+        "Hasil tanaman bertambah"
       ],
       "marks": 1
     },
@@ -37,8 +37,8 @@
       "q": "Antara berikut, yang manakah contoh gangguan cuaca?",
       "options": [
         "Banjir, ribut dan taufan",
-        "Pasang surut dan arus laut",
         "Siang dan malam silih berganti",
+        "Pasang surut dan arus laut",
         "Gerhana bulan dan gerhana matahari"
       ],
       "marks": 1
@@ -56,8 +56,8 @@
     {
       "q": "Penyakit berkaitan haba termasuk",
       "options": [
-        "Selesema dan batuk",
         "Cacar air dan campak",
+        "Selesema dan batuk",
         "Katarak dan kanser kulit",
         "Patah tulang dan sakit gigi"
       ],
@@ -66,9 +66,9 @@
     {
       "q": "Amalan 5R terdiri daripada",
       "options": [
-        "Reduce, refill, review, rest dan run",
-        "Rethink, repair, reuse, reduce dan recycle",
         "Read, run, rest, reuse dan relax",
+        "Rethink, repair, reuse, reduce dan recycle",
+        "Reduce, refill, review, rest dan run",
         "Repair, rebuild, retry, return dan reuse"
       ],
       "marks": 1
@@ -76,83 +76,53 @@
     {
       "q": "Sidang Kemuncak Bumi tahun 1992 diadakan di",
       "options": [
+        "Kyoto, Jepun",
         "Kuala Lumpur, Malaysia",
-        "Paris, Perancis",
         "Rio de Janeiro, Brazil",
-        "Kyoto, Jepun"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Apakah tujuan Protokol Kyoto 1997?",
-      "options": [
-        "Membina lebih banyak kilang arang batu untuk membekalkan tenaga",
-        "Menggalakkan pembalakan untuk meningkatkan ekonomi negara membangun",
-        "Mengambil langkah mengurangkan pencemaran udara dan kesan rumah hijau",
-        "Meningkatkan penggunaan petroleum dan gas asli di seluruh dunia"
+        "Paris, Perancis"
       ],
       "marks": 1
     },
     {
       "q": "Akta Perhutanan dikuatkuasakan pada tahun",
       "options": [
-        "1976",
         "1966",
+        "2012",
         "1984",
-        "2012"
+        "1976"
       ],
       "marks": 1
-    },
-    {
-      "q": "Apakah kesan air laut yang menjadi lebih panas?",
-      "options": [
-        "Menyejukkan suhu bumi",
-        "Menambah hidupan marin",
-        "Menambah ais di kutub",
-        "Mengganggu ekosistem marin"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Apabila udara menjadi kering akibat gangguan cuaca,",
-      "options": [
-        "Banjir tidak berlaku",
-        "Ais di kutub bertambah",
-        "Jerebu mudah terbentuk",
-        "Salji mudah turun"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Rajah di bawah menunjukkan rantaian punca dan kesan pemanasan global. Apakah X?",
-      "options": [
-        "Peningkatan aras laut",
-        "Pertambahan ais di kutub",
-        "Kemerosotan sumber makanan",
-        "Penurunan suhu air laut"
-      ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S20_Q24.png"
     },
     {
       "q": "Pendidikan alam sekitar boleh diserap di peringkat",
       "options": [
         "Lapangan terbang sahaja",
         "Pelabuhan sahaja",
-        "Kilang dan lombong",
-        "Sekolah dan komuniti"
+        "Sekolah dan komuniti",
+        "Kilang dan lombong"
       ],
       "marks": 1
     },
     {
-      "q": "IPCC ialah singkatan bagi",
+      "q": "Apakah kesan air laut yang menjadi lebih panas?",
       "options": [
-        "Pertubuhan Iklim Pasifik",
-        "Panel Antara Kerajaan tentang Perubahan Cuaca",
-        "Persidangan Antarabangsa Pencemaran Udara",
-        "Panel Industri Petroleum dan Karbon"
+        "Menambah hidupan marin",
+        "Menyejukkan suhu bumi",
+        "Menambah ais di kutub",
+        "Mengganggu ekosistem marin"
       ],
       "marks": 1
+    },
+    {
+      "q": "Rajah di bawah menunjukkan rantaian punca dan kesan pemanasan global. Apakah X?",
+      "options": [
+        "Penurunan suhu air laut",
+        "Pertambahan ais di kutub",
+        "Peningkatan aras laut",
+        "Kemerosotan sumber makanan"
+      ],
+      "marks": 1,
+      "image": "img/geografi-tingkatan-2/S20_Q24.png"
     },
     {
       "q": "Jadual di bawah menunjukkan empat situasi. Situasi manakah menunjukkan amalan 5R?",
@@ -168,10 +138,10 @@
     {
       "q": "Berdasarkan jadual situasi, situasi Q termasuk dalam langkah",
       "options": [
-        "Penggunaan tenaga mesra alam",
+        "Penguatkuasaan undang-undang",
         "Amalan pembakaran terbuka",
         "Kerjasama antarabangsa",
-        "Penguatkuasaan undang-undang"
+        "Penggunaan tenaga mesra alam"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S20_Q33.png"
@@ -179,10 +149,10 @@
     {
       "q": "Berdasarkan jadual situasi, situasi manakah menunjukkan kerjasama antarabangsa?",
       "options": [
+        "P",
         "R",
         "Q",
-        "S",
-        "P"
+        "S"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S20_Q33.png"
@@ -190,13 +160,43 @@
     {
       "q": "Berdasarkan jadual situasi, situasi S ialah contoh langkah",
       "options": [
-        "Pendidikan alam sekitar",
         "Penguatkuasaan undang-undang",
-        "Kerjasama antarabangsa",
-        "Amalan kitar semula"
+        "Pendidikan alam sekitar",
+        "Amalan kitar semula",
+        "Kerjasama antarabangsa"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S20_Q33.png"
+    },
+    {
+      "q": "Sebuah negara mengurangkan pembebasan gas rumah hijau, tetapi negara jirannya tidak. Mengapakah kerjasama antarabangsa penting?",
+      "options": [
+        "Kesan pemanasan global merentas sempadan negara",
+        "Hanya negara yang mencemar akan menerima kesannya",
+        "Setiap negara mempunyai atmosfera yang berasingan",
+        "Pemanasan global hanya berlaku di negara maju"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Kantin sekolah menggunakan bekas polistirena setiap hari. Cadangan manakah paling selaras dengan amalan 5R?",
+      "options": [
+        "Menggalakkan murid membawa bekas makanan sendiri",
+        "Membakar bekas polistirena selepas waktu rehat",
+        "Menggantikan polistirena dengan beg plastik hitam",
+        "Membeli lebih banyak polistirena supaya lebih murah"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Kemarau panjang menyebabkan hasil gandum dunia merosot. Apakah kesan yang paling mungkin di Malaysia?",
+      "options": [
+        "Harga roti dan tepung menurun",
+        "Harga roti dan tepung meningkat",
+        "Hasil gandum di Malaysia bertambah",
+        "Petani Malaysia berhenti menanam padi"
+      ],
+      "marks": 1
     },
     {
       "q": "IPCC menjangkakan suhu global meningkat 1.5°C hingga 4.0°C dalam abad ini. Apakah kesan paling mungkin terhadap kawasan pantai yang rendah?",

@@ -6,9 +6,9 @@
     {
       "q": "Peta topografi ialah peta yang menggambarkan",
       "options": [
-        "Jarak relatif di antara tempat berdasarkan kos dan masa perjalanan",
         "Taburan suhu, hujan dan tiupan angin sesuatu kawasan sepanjang tahun",
         "Sempadan negeri dan negara sahaja tanpa ciri pandang darat",
+        "Jarak relatif di antara tempat berdasarkan kos dan masa perjalanan",
         "Ciri pandang darat fizikal dan ciri pandang darat budaya sesuatu kawasan"
       ],
       "marks": 1
@@ -26,8 +26,8 @@
     {
       "q": "Sebuah peta topografi perlu mempunyai",
       "options": [
-        "Petunjuk, jadual dan carta",
         "Skala, gambar dan jadual",
+        "Petunjuk, jadual dan carta",
         "Tajuk, gambar dan graf",
         "Tajuk, petunjuk dan skala"
       ],
@@ -36,8 +36,8 @@
     {
       "q": "Nilai garisan utaraan semakin bertambah ke arah",
       "options": [
-        "Selatan",
         "Barat",
+        "Selatan",
         "Timur",
         "Utara"
       ],
@@ -48,8 +48,8 @@
       "options": [
         "Kombinasi nilai garisan timuran dengan nilai garisan utaraan pada titik persilangan",
         "Simbol dan warna yang mewakili ciri pandang darat budaya dan fizikal pada peta topografi",
-        "Nisbah jarak di atas peta berbanding dengan jarak sebenar di permukaan bumi",
-        "Garisan yang menyambungkan tempat-tempat yang sama tinggi dari aras laut"
+        "Garisan yang menyambungkan tempat-tempat yang sama tinggi dari aras laut",
+        "Nisbah jarak di atas peta berbanding dengan jarak sebenar di permukaan bumi"
       ],
       "marks": 1
     },
@@ -57,9 +57,9 @@
       "q": "Apakah dua cara untuk menyatakan rujukan grid?",
       "options": [
         "Rujukan grid 6 angka dan 8 angka",
-        "Rujukan grid 4 angka dan 8 angka",
+        "Rujukan grid 2 angka dan 4 angka",
         "Rujukan grid 4 angka dan 6 angka",
-        "Rujukan grid 2 angka dan 4 angka"
+        "Rujukan grid 4 angka dan 8 angka"
       ],
       "marks": 1
     },
@@ -67,9 +67,9 @@
       "q": "Rujukan grid 6 angka digunakan untuk menentukan kedudukan",
       "options": [
         "Objek atau ciri geografi yang kecil secara spesifik",
-        "Kawasan hutan yang luas dalam satu segi empat grid",
+        "Kawasan pertanian yang luas seperti ladang kelapa sawit",
         "Seluruh kawasan yang ditunjukkan dalam peta topografi",
-        "Kawasan pertanian yang luas seperti ladang kelapa sawit"
+        "Kawasan hutan yang luas dalam satu segi empat grid"
       ],
       "marks": 1
     },
@@ -86,10 +86,20 @@
     {
       "q": "Garisan grid ialah garisan dalam peta topografi yang dilukis secara",
       "options": [
-        "Bulat dan berliku",
-        "Menegak dan melintang",
         "Melengkung sahaja",
-        "Condong dan melengkung"
+        "Menegak dan melintang",
+        "Condong dan melengkung",
+        "Bulat dan berliku"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Peta topografi dilukis menggunakan",
+      "options": [
+        "Graf dan carta",
+        "Gambar foto sebenar sahaja",
+        "Skala dan simbol-simbol tertentu",
+        "Jarak relatif dan kos"
       ],
       "marks": 1
     },
@@ -97,28 +107,18 @@
       "q": "Berdasarkan peta, apakah rujukan grid 4 angka bagi Kg. Jambu?",
       "options": [
         "RG 2953",
+        "RG 3052",
         "RG 5229",
-        "RG 2952",
-        "RG 3052"
+        "RG 2952"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S3_Q16.png"
     },
     {
-      "q": "Untuk membaca rujukan grid 6 angka, jarak di antara dua garisan grid dibahagikan kepada",
-      "options": [
-        "6 bahagian yang sekata",
-        "4 bahagian yang sekata",
-        "100 bahagian yang sekata",
-        "10 bahagian yang sekata"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Berdasarkan peta, kawasan hutan terletak dalam segi empat grid",
       "options": [
-        "RG 5131",
         "RG 3051",
+        "RG 5131",
         "RG 3151",
         "RG 3152"
       ],
@@ -126,53 +126,22 @@
       "image": "img/geografi-tingkatan-2/S3_Q16.png"
     },
     {
-      "q": "Apakah kebaikan menggunakan kaedah rujukan grid?",
-      "options": [
-        "Jarak relatif antara dua tempat dapat dikira dengan lebih tepat",
-        "Ketinggian bukit dan cerun dapat ditentukan dengan cepat dan mudah",
-        "Skala peta dapat ditukar kepada pecahan wakilan dengan mudah",
-        "Kedudukan tempat atau objek dapat ditentukan dengan cepat dan mudah"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Seorang murid menulis RG 5329 bagi tempat di garisan timuran 29 dan garisan utaraan 53. Apakah kesalahannya?",
       "options": [
-        "Nilai garisan utaraan ditulis dahulu",
-        "Rujukan grid sepatutnya 6 angka",
         "Nilai garisan timuran ditulis dahulu",
-        "Nilai garisan timuran sepatutnya 53"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Rajah di bawah menunjukkan kedudukan sebuah sekolah dalam segi empat grid 3052. Apakah rujukan grid 6 angka sekolah itu?",
-      "options": [
-        "RG 306524",
-        "RG 524306",
-        "RG 3052",
-        "RG 304526"
-      ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S3_Q25.png"
-    },
-    {
-      "q": "Peta topografi dilukis menggunakan",
-      "options": [
-        "Gambar foto sebenar sahaja",
-        "Skala dan simbol-simbol tertentu",
-        "Jarak relatif dan kos",
-        "Graf dan carta"
+        "Nilai garisan timuran sepatutnya 53",
+        "Rujukan grid sepatutnya 6 angka",
+        "Nilai garisan utaraan ditulis dahulu"
       ],
       "marks": 1
     },
     {
       "q": "Berdasarkan peta, di arah manakah Kg. Raya dari Kg. Timbau?",
       "options": [
-        "Tenggara",
         "Timur laut",
         "Barat laut",
-        "Barat daya"
+        "Barat daya",
+        "Tenggara"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S3_Q16.png"
@@ -180,9 +149,9 @@
     {
       "q": "Berdasarkan peta, apakah rujukan grid 4 angka bagi kawasan Bukit Kelang?",
       "options": [
-        "RG 2853",
-        "RG 3053",
         "RG 2953",
+        "RG 3053",
+        "RG 2853",
         "RG 5329"
       ],
       "marks": 1,
@@ -191,23 +160,53 @@
     {
       "q": "Sebuah ladang kelapa sawit memenuhi satu segi empat grid. Rujukan grid manakah paling sesuai untuk menyatakan kedudukannya?",
       "options": [
-        "Rujukan grid 4 angka kerana kawasannya luas",
         "Rujukan grid 6 angka kerana kawasannya luas",
-        "Rujukan grid 4 angka kerana objeknya kecil",
-        "Rujukan grid 6 angka kerana ladang ialah objek kecil"
+        "Rujukan grid 4 angka kerana kawasannya luas",
+        "Rujukan grid 6 angka kerana ladang ialah objek kecil",
+        "Rujukan grid 4 angka kerana objeknya kecil"
       ],
       "marks": 1
     },
     {
-      "q": "Berdasarkan peta topografi Kuala Krau, berapakah bilangan segi empat grid yang lengkap dalam peta itu?",
+      "q": "Pasukan penyelamat menerima rujukan grid 4 angka bagi seorang pendaki yang sesat di hutan. Mengapakah rujukan grid 6 angka lebih membantu?",
       "options": [
-        "20",
-        "12",
-        "9",
-        "16"
+        "Kawasan pencarian menjadi lebih luas dan selamat",
+        "Kawasan pencarian menjadi lebih kecil dan tepat",
+        "Garisan utaraan tidak perlu digunakan lagi",
+        "Nombornya lebih mudah diingat oleh pendaki"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Tempat P berada di RG 2456 dan tempat Q berada di RG 2856. Di manakah kedudukan Q dari P?",
+      "options": [
+        "Utara, kerana nilai utaraannya lebih besar",
+        "Selatan, kerana nilai utaraannya lebih kecil",
+        "Timur, kerana nilai timurannya lebih besar",
+        "Barat, kerana nilai timurannya lebih besar"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Rajah di bawah menunjukkan kedudukan sebuah sekolah dalam segi empat grid 3052. Apakah rujukan grid 6 angka sekolah itu?",
+      "options": [
+        "RG 306524",
+        "RG 304526",
+        "RG 3052",
+        "RG 524306"
       ],
       "marks": 1,
-      "image": "img/geografi-tingkatan-2/S3_Q16.png"
+      "image": "img/geografi-tingkatan-2/S3_Q25.png"
+    },
+    {
+      "q": "Murid menyatakan kedudukan sekolah sebagai RG 4530, tetapi peta menunjukkan sekolah di timuran 30 dan utaraan 45. Apakah kesannya jika rakannya mengikut rujukan itu?",
+      "options": [
+        "Dia akan mendapat skala peta yang salah",
+        "Dia akan pergi ke tempat yang salah",
+        "Dia akan sampai ke sekolah lebih cepat",
+        "Dia akan sampai ke sekolah seperti biasa"
+      ],
+      "marks": 1
     }
   ]
 }

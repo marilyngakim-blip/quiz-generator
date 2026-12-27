@@ -16,19 +16,19 @@
     {
       "q": "Apakah dua cara pergerakan bumi?",
       "options": [
-        "Gerhana bumi dan pasang surut",
         "Peredaran bumi dan peredaran matahari",
+        "Putaran bumi dan putaran bulan",
         "Putaran bumi dan peredaran bumi",
-        "Putaran bumi dan putaran bulan"
+        "Gerhana bumi dan pasang surut"
       ],
       "marks": 1
     },
     {
       "q": "Apakah bentuk orbit bumi mengelilingi matahari?",
       "options": [
-        "Bulat sempurna",
         "Garis lurus",
         "Segi empat",
+        "Bulat sempurna",
         "Elips (bujur)"
       ],
       "marks": 1
@@ -46,20 +46,20 @@
     {
       "q": "Berapakah kecondongan paksi bumi pada satah tegak?",
       "options": [
-        "90°",
         "66½°",
+        "45°",
         "23½°",
-        "45°"
+        "90°"
       ],
       "marks": 1
     },
     {
       "q": "Bahagian bumi yang menghadap matahari akan mengalami",
       "options": [
-        "Waktu malam",
-        "Waktu siang",
         "Gerhana",
-        "Air surut"
+        "Waktu siang",
+        "Air surut",
+        "Waktu malam"
       ],
       "marks": 1
     },
@@ -67,8 +67,8 @@
       "q": "Dalam satu jam, bumi berputar sebanyak",
       "options": [
         "1° longitud",
-        "4° longitud",
         "24° longitud",
+        "4° longitud",
         "15° longitud"
       ],
       "marks": 1
@@ -77,28 +77,38 @@
       "q": "Putaran bumi dari barat ke timur menghasilkan daya yang dinamakan",
       "options": [
         "Daya koriolis",
-        "Daya apungan",
+        "Daya magnet",
         "Daya geseran",
-        "Daya magnet"
+        "Daya apungan"
       ],
       "marks": 1
     },
     {
       "q": "Di hemisfera utara, tiupan angin lazim terbias ke arah",
       "options": [
-        "Tidak terbias",
+        "Kiri",
         "Kanan",
         "Atas",
-        "Kiri"
+        "Tidak terbias"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Pasang perbani juga dikenali sebagai",
+      "options": [
+        "Pasang anak",
+        "Air surut besar",
+        "Air pasang besar",
+        "Air pasang kecil"
       ],
       "marks": 1
     },
     {
       "q": "Rajah di bawah menunjukkan kedudukan matahari, bumi dan bulan dalam satu garis lurus. Apakah jenis pasang surut yang berlaku?",
       "options": [
-        "Air surut kecil",
         "Pasang tegak",
         "Pasang perbani",
+        "Air surut kecil",
         "Pasang anak"
       ],
       "marks": 1,
@@ -107,31 +117,21 @@
     {
       "q": "Rajah di bawah menunjukkan bulan, bumi dan matahari berada pada sudut tegak. Apakah jenis pasang surut yang berlaku?",
       "options": [
-        "Air pasang besar",
         "Pasang anak",
-        "Pasang garis lurus",
-        "Pasang perbani"
+        "Air pasang besar",
+        "Pasang perbani",
+        "Pasang garis lurus"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S5_Q20.png"
     },
     {
-      "q": "Apakah maksud daya koriolis?",
+      "q": "Apakah kesan daya koriolis terhadap angin di hemisfera utara dan selatan?",
       "options": [
-        "Daya pesongan aliran udara yang terhasil kesan putaran bumi pada paksinya",
-        "Daya yang menggerakkan bumi mengelilingi matahari mengikut orbitnya",
-        "Daya tarikan bulan terhadap air laut yang menyebabkan pasang surut",
-        "Daya yang menyebabkan bulan melindungi cahaya matahari daripada bumi"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Pasang perbani juga dikenali sebagai",
-      "options": [
-        "Air pasang kecil",
-        "Air surut besar",
-        "Air pasang besar",
-        "Pasang anak"
+        "Utara terbias ke kiri, selatan terbias ke kanan",
+        "Kedua-duanya terbias ke arah kanan",
+        "Utara terbias ke kanan, selatan terbias ke kiri",
+        "Kedua-duanya terbias ke arah kiri"
       ],
       "marks": 1
     },
@@ -140,49 +140,49 @@
       "options": [
         "Air pasang",
         "Waktu malam",
-        "Waktu siang",
-        "Musim panas"
+        "Musim panas",
+        "Waktu siang"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S5_Q25.png"
     },
     {
-      "q": "Planet manakah terletak di antara Zuhrah dengan Marikh?",
+      "q": "Bumi berputar 15° longitud dalam satu jam. Berapakah perbezaan waktu antara dua tempat yang berbeza 45° longitud?",
       "options": [
-        "Bumi",
-        "Zuhal",
-        "Musytari",
-        "Utarid"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Apakah maksud graviti?",
-      "options": [
-        "Daya tarikan yang menggerakkan jasad ke arah pusat bulan atau bumi",
-        "Daya pesongan aliran udara yang terhasil kesan putaran bumi",
-        "Sudut kecondongan paksi bumi sebanyak 23½° pada satah tegak",
-        "Laluan yang diikuti oleh planet dan satelit mengelilingi matahari"
+        "3 jam",
+        "4 jam",
+        "2 jam",
+        "45 minit"
       ],
       "marks": 1
     },
     {
       "q": "Berdasarkan rajah kedudukan bumi dan bulan, semasa kawasan B dan D mengalami air pasang, kawasan A dan C mengalami air surut kerana",
       "options": [
-        "Bumi berhenti berputar seketika",
-        "Daya koriolis menolak air ke A dan C",
+        "Air laut tertarik ke kawasan B dan D",
         "Kawasan A dan C menghadap bulan",
-        "Air laut tertarik ke kawasan B dan D"
+        "Daya koriolis menolak air ke A dan C",
+        "Bumi berhenti berputar seketika"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S5_Q23.png"
     },
     {
+      "q": "Seorang nelayan mahu mengutip kepah di pantai yang airnya paling surut. Bilakah masa yang paling sesuai?",
+      "options": [
+        "Semasa air surut pada hari pasang anak",
+        "Semasa air pasang pada hari pasang anak",
+        "Semasa air pasang pada hari pasang perbani",
+        "Semasa air surut pada hari pasang perbani"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Rajah di bawah menunjukkan waktu tempatan di beberapa tempat. Pada pukul 11.30 malam hari Rabu di London (0°), pukul berapakah di Lahore (75°T)?",
       "options": [
         "6.30 pagi Khamis",
-        "6.30 petang Rabu",
         "4.30 petang Rabu",
+        "6.30 petang Rabu",
         "4.30 pagi Khamis"
       ],
       "marks": 1,
@@ -203,8 +203,8 @@
       "q": "Jika bumi tidak berputar pada paksinya, apakah kesan yang paling mungkin?",
       "options": [
         "Tiada kejadian siang dan malam yang silih berganti",
-        "Tiada kejadian empat musim",
         "Tiada fenomena gerhana",
+        "Tiada kejadian empat musim",
         "Bumi tidak lagi beredar mengelilingi matahari"
       ],
       "marks": 1

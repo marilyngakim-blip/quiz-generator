@@ -6,10 +6,10 @@
     {
       "q": "Isu atau tajuk kerja lapangan perlu dipilih daripada tema atau isu geografi yang ditetapkan dalam",
       "options": [
-        "Akta Komunikasi dan Multimedia 1998",
         "Rancangan Malaysia Kesebelas (RMK-11)",
+        "Laporan Tahunan Jabatan Ukur dan Pemetaan Malaysia",
         "Dokumen Standard Kurikulum dan Pentaksiran (DSKP)",
-        "Laporan Tahunan Jabatan Ukur dan Pemetaan Malaysia"
+        "Akta Komunikasi dan Multimedia 1998"
       ],
       "marks": 1
     },
@@ -17,9 +17,9 @@
       "q": "Objektif kajian menerangkan",
       "options": [
         "Tujuan anda melakukan kajian",
+        "Susunan kandungan dalam laporan",
         "Tempat kajian itu dijalankan",
-        "Bilangan responden yang terlibat",
-        "Susunan kandungan dalam laporan"
+        "Bilangan responden yang terlibat"
       ],
       "marks": 1
     },
@@ -27,8 +27,8 @@
       "q": "Objektif kajian perlu dimulakan dengan",
       "options": [
         "Nama sekolah dan alamat",
-        "Tarikh dan masa kajian",
         "Senarai rujukan dan lampiran",
+        "Tarikh dan masa kajian",
         "Kata kerja seperti mengkaji"
       ],
       "marks": 1
@@ -36,20 +36,20 @@
     {
       "q": "Dalam kaedah soal selidik, orang yang menjawab soalan dalam borang dipanggil",
       "options": [
-        "Penulis laporan",
+        "Pemerhati",
         "Responden",
-        "Orang sumber",
-        "Pemerhati"
+        "Penulis laporan",
+        "Orang sumber"
       ],
       "marks": 1
     },
     {
       "q": "Kaedah kajian yang menggunakan foto sebagai bahan bukti ialah",
       "options": [
+        "Temu bual",
         "Soal selidik",
-        "Rujukan",
         "Pemerhatian",
-        "Temu bual"
+        "Rujukan"
       ],
       "marks": 1
     },
@@ -58,18 +58,18 @@
       "options": [
         "Borang soal selidik yang diedarkan kepada responden",
         "Buku, majalah, jurnal dan keratan akhbar",
-        "Temu bual dengan orang sumber",
-        "Pemerhatian di kawasan kajian"
+        "Pemerhatian di kawasan kajian",
+        "Temu bual dengan orang sumber"
       ],
       "marks": 1
     },
     {
       "q": "Data yang telah dianalisis kebiasaannya dipersembahkan dalam bentuk",
       "options": [
-        "Surat akuan diri murid",
+        "Surat makluman kepada ibu bapa",
         "Jadual, rajah dan peta pemikiran",
         "Borang temu bual yang kosong",
-        "Surat makluman kepada ibu bapa"
+        "Surat akuan diri murid"
       ],
       "marks": 1
     },
@@ -77,8 +77,8 @@
       "q": "Kerja lapangan memberi peluang kepada murid untuk",
       "options": [
         "Mempraktikkan kemahiran geografi yang dipelajari",
-        "Mengelakkan penggunaan peta dan rajah",
         "Menggantikan semua pembelajaran di bilik darjah",
+        "Mengelakkan penggunaan peta dan rajah",
         "Menulis surat rasmi kepada pengetua"
       ],
       "marks": 1
@@ -86,21 +86,31 @@
     {
       "q": "Rajah di bawah menunjukkan kaedah pemilihan tajuk kerja lapangan. Apakah X?",
       "options": [
-        "Laporan",
-        "Objektif",
         "Rumusan",
+        "Objektif",
+        "Laporan",
         "Lokasi"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S23_Q13.png"
     },
     {
+      "q": "Laporan kerja lapangan yang telah siap perlu dihantar kepada",
+      "options": [
+        "Guru mata pelajaran untuk ditaksir dan dinilai",
+        "Responden kajian untuk disemak semula",
+        "Ibu bapa atau penjaga untuk ditandatangani",
+        "Pengetua sekolah untuk dicop dan disimpan"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Seorang murid berjumpa ketua kampung dan bertanya tentang sejarah kampung itu secara lisan. Apakah kaedah kajian dan bahan yang diperlukan?",
       "options": [
-        "Temu bual, dengan borang temu bual",
-        "Rujukan, dengan keratan akhbar",
+        "Soal selidik, dengan borang soal selidik",
         "Pemerhatian, dengan kamera dan foto",
-        "Soal selidik, dengan borang soal selidik"
+        "Temu bual, dengan borang temu bual",
+        "Rujukan, dengan keratan akhbar"
       ],
       "marks": 1
     },
@@ -109,8 +119,8 @@
       "options": [
         "Mengurangkan kesesakan lalu lintas",
         "Mengurangkan pencemaran udara",
-        "Mengurangkan kos",
-        "Menjimatkan masa"
+        "Menjimatkan masa",
+        "Mengurangkan kos"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S23_Q17.png"
@@ -118,21 +128,10 @@
     {
       "q": "Berdasarkan jadual, berapakah jumlah responden dalam kajian itu?",
       "options": [
-        "12",
         "34",
         "26",
-        "30"
-      ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S23_Q17.png"
-    },
-    {
-      "q": "Berdasarkan jadual, berapakah beza bilangan responden antara kepentingan yang paling banyak dipilih dengan yang paling sedikit dipilih?",
-      "options": [
-        "4",
-        "16",
-        "8",
-        "6"
+        "30",
+        "12"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S23_Q17.png"
@@ -152,8 +151,8 @@
       "q": "Rajah di bawah menunjukkan proses menilai hasil kerja lapangan murid. Apakah X?",
       "options": [
         "Proses awal",
-        "Rumusan",
         "Lampiran",
+        "Rumusan",
         "Penghargaan"
       ],
       "marks": 1,
@@ -162,21 +161,21 @@
     {
       "q": "Jadual di bawah menunjukkan format laporan kajian lapangan. Apakah X?",
       "options": [
-        "Surat makluman",
+        "Jadual kerja",
         "Hasil kajian",
         "Isu kajian",
-        "Jadual kerja"
+        "Surat makluman"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S23_Q23.png"
     },
     {
-      "q": "Laporan kerja lapangan yang telah siap perlu dihantar kepada",
+      "q": "Seorang murid hanya menemu bual lima orang rakan karibnya untuk mengkaji pengangkutan awam di sebuah bandar. Apakah kelemahan utama kajian ini?",
       "options": [
-        "Ibu bapa atau penjaga untuk ditandatangani",
-        "Pengetua sekolah untuk dicop dan disimpan",
-        "Responden kajian untuk disemak semula",
-        "Guru mata pelajaran untuk ditaksir dan dinilai"
+        "Tajuk kajian itu tidak berkaitan dengan geografi",
+        "Responden terlalu ramai dan sukar untuk ditemu bual",
+        "Temu bual tidak boleh digunakan dalam kerja lapangan",
+        "Responden terlalu sedikit dan tidak mewakili penduduk"
       ],
       "marks": 1
     },
@@ -184,8 +183,8 @@
       "q": "Seorang murid ingin menunjukkan sebab dan kesan kesesakan lalu lintas di bandar. Peta pemikiran manakah paling sesuai digunakan?",
       "options": [
         "Peta buih berganda",
-        "Peta dakap",
         "Peta pokok",
+        "Peta dakap",
         "Peta pelbagai alir"
       ],
       "marks": 1
@@ -194,19 +193,19 @@
       "q": "Syafiq memilih tajuk \"Pengangkutan Awam di Taman Tun Syed Nasir\" bagi kerja lapangannya. Mengapakah tajuk ini sesuai?",
       "options": [
         "Topiknya sudah dipelajari dan datanya mudah diperoleh",
-        "Kawasan itu terletak jauh dan sukar dilawati murid",
+        "Tajuk itu tidak memerlukan objektif dan kaedah kajian",
         "Tajuk itu tiada kaitan dengan tema dalam DSKP",
-        "Tajuk itu tidak memerlukan objektif dan kaedah kajian"
+        "Kawasan itu terletak jauh dan sukar dilawati murid"
       ],
       "marks": 1
     },
     {
-      "q": "Mengapakah murid perlu membawa surat akuan diri semasa menjalankan kerja lapangan?",
+      "q": "Dapatan soal selidik menyatakan jalan tidak sesak, tetapi pemerhatian murid menunjukkan sebaliknya. Apakah tindakan terbaik?",
       "options": [
-        "Mendapatkan kebenaran ibu bapa untuk menyertai kajian",
-        "Menggantikan borang soal selidik untuk responden",
-        "Memohon kerjasama pihak berkenaan untuk memberi maklumat",
-        "Menunjukkan hasil kajian kepada orang sumber"
+        "Menukar jawapan responden supaya sama",
+        "Menghentikan kajian tanpa membuat laporan",
+        "Mengumpul data tambahan pada waktu yang berbeza",
+        "Memadam data pemerhatian supaya laporan kemas"
       ],
       "marks": 1
     }

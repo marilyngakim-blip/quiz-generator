@@ -14,62 +14,30 @@
       "marks": 1
     },
     {
-      "q": "Jadual di bawah menunjukkan tinggalan candi beberapa kerajaan Alam Melayu. Apakah kerajaan Q?",
-      "options": [
-        "Majapahit",
-        "Funan",
-        "Srivijaya",
-        "Champa"
-      ],
-      "marks": 1,
-      "image": "img/sejarah-tingkatan-2/S2_Q7.png"
-    },
-    {
       "q": "Antara berikut, yang manakah candi kerajaan Srivijaya?",
       "options": [
+        "Candi Go Cay Thi",
         "Candi Tikus",
-        "Candi Muara Takus",
         "Candi Po Nagar",
-        "Candi Go Cay Thi"
+        "Candi Muara Takus"
       ],
       "marks": 1
     },
     {
       "q": "Ibu kota Srivijaya, Palembang, dicatatkan oleh kerajaan China sebagai pusat binaan",
       "options": [
-        "Candi Buddha terbesar",
-        "Patung gangsa",
+        "Baray yang luas",
         "Kapal-kapal Melayu (Kun-lun-po)",
-        "Baray yang luas"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Berdasarkan jadual tinggalan candi, apakah kerajaan S?",
-      "options": [
-        "Kedah Tua",
-        "Champa",
-        "Angkor",
-        "Majapahit"
-      ],
-      "marks": 1,
-      "image": "img/sejarah-tingkatan-2/S2_Q7.png"
-    },
-    {
-      "q": "Seni bina kerajaan Kedah Tua banyak tertumpu kepada binaan candi di",
-      "options": [
-        "Lembah Kinta",
-        "Lembah Bujang",
-        "Lembah Sungai Musi",
-        "Lembah Mi Son"
+        "Patung gangsa",
+        "Candi Buddha terbesar"
       ],
       "marks": 1
     },
     {
       "q": "Rajah di bawah menunjukkan struktur sosial masyarakat kerajaan Alam Melayu. Apakah golongan S?",
       "options": [
-        "Pedagang asing",
         "Bangsawan",
+        "Pedagang asing",
         "Hamba",
         "Golongan agama"
       ],
@@ -80,90 +48,92 @@
       "q": "Berdasarkan rajah struktur sosial, apakah golongan P yang mempunyai status tertinggi?",
       "options": [
         "Golongan agama",
-        "Golongan diraja",
         "Golongan bangsawan",
-        "Rakyat merdeka"
+        "Rakyat merdeka",
+        "Golongan diraja"
       ],
       "marks": 1,
       "image": "img/sejarah-tingkatan-2/S2_Q13.png"
     },
     {
-      "q": "Kerajaan Funan membina sistem pengairan untuk",
-      "options": [
-        "Menghalang kedatangan pedagang",
-        "Membina kapal perang",
-        "Mengawal limpahan air dan mengalirkan air masin keluar dari tanah pertanian",
-        "Menyimpan air minuman di istana"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Baray kerajaan Angkor berukuran 2 x 8 kilometer dapat menampung",
-      "options": [
-        "300 juta meter padu air",
-        "30 juta meter padu air",
-        "30 ribu meter padu air",
-        "3 juta meter padu air"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Perahu panjang masyarakat kerajaan Funan boleh membawa",
-      "options": [
-        "1 000 orang penumpang",
-        "10 orang penumpang",
-        "100 orang penumpang",
-        "700 orang penumpang"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Berapakah bilangan patung Buddha di bahagian puncak Candi Borobudur?",
-      "options": [
-        "208 buah",
-        "100 buah",
-        "72 buah",
-        "65 buah"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Gapura Wringin Lawang di Majapahit berfungsi sebagai",
       "options": [
         "Pintu masuk bangunan suci",
-        "Tempat menyimpan air",
+        "Pintu gerbang laluan raja",
         "Pusat binaan kapal",
-        "Pintu gerbang laluan raja"
+        "Tempat menyimpan air"
       ],
       "marks": 1
     },
     {
       "q": "Seni bina arca Buddha kerajaan Gangga Nagara menerima pengaruh daripada kerajaan",
       "options": [
-        "Ming, China",
-        "Cola, India",
         "Khmer, Angkor",
-        "Gupta, India"
+        "Ming, China",
+        "Gupta, India",
+        "Cola, India"
       ],
       "marks": 1
     },
     {
       "q": "Golongan bangsawan terdiri daripada",
       "options": [
+        "Petani, nelayan, pedagang dan artisan",
+        "Pembesar, ilmuwan, pujangga dan pendeta istana",
         "Tawanan perang dan hamba berhutang",
-        "Pembesar, ilmuwan, golongan agama, pujangga dan pendeta istana",
-        "Raja, permaisuri dan putera",
-        "Petani, nelayan dan pedagang"
+        "Raja, permaisuri dan putera-puteri raja"
       ],
       "marks": 1
     },
     {
       "q": "Rakyat merdeka terdiri daripada",
       "options": [
-        "Pekerja istana, askar, petani, penternak, pedagang, nelayan dan artisan",
-        "Raja dan kerabat diraja",
-        "Pembesar dan pendeta istana",
-        "Tawanan perang dan hamba berhutang"
+        "Tawanan perang dan hamba berhutang",
+        "Pembesar, ilmuwan dan pendeta istana",
+        "Askar, petani, pedagang, nelayan dan artisan",
+        "Raja, permaisuri dan kerabat diraja"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Apakah peranan kelas atasan terhadap kelas bawahan?",
+      "options": [
+        "Memberikan taat setia kepada rakyat",
+        "Menjaga dan melindungi rakyat",
+        "Berkhidmat sebagai hamba",
+        "Menjalankan kegiatan menangkap ikan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Jadual di bawah menunjukkan tinggalan candi beberapa kerajaan Alam Melayu. Apakah kerajaan Q?",
+      "options": [
+        "Funan",
+        "Srivijaya",
+        "Champa",
+        "Majapahit"
+      ],
+      "marks": 1,
+      "image": "img/sejarah-tingkatan-2/S2_Q7.png"
+    },
+    {
+      "q": "Berdasarkan jadual tinggalan candi, apakah kerajaan S?",
+      "options": [
+        "Kedah Tua",
+        "Angkor",
+        "Majapahit",
+        "Champa"
+      ],
+      "marks": 1,
+      "image": "img/sejarah-tingkatan-2/S2_Q7.png"
+    },
+    {
+      "q": "Kerajaan Funan membina sistem pengairan untuk",
+      "options": [
+        "Memudahkan pembinaan kapal perang diraja",
+        "Menghalang kedatangan kapal pedagang dari luar",
+        "Menyimpan air minuman untuk kegunaan istana",
+        "Mengawal limpahan air dan mengalirkan air masin keluar"
       ],
       "marks": 1
     },
@@ -179,32 +149,62 @@
       "image": "img/sejarah-tingkatan-2/S2_Q13.png"
     },
     {
-      "q": "Apakah peranan kelas atasan terhadap kelas bawahan?",
-      "options": [
-        "Menjaga dan melindungi rakyat",
-        "Menjalankan kegiatan menangkap ikan",
-        "Memberikan taat setia kepada rakyat",
-        "Berkhidmat sebagai hamba"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Kapal besar kerajaan Funan yang memuatkan 1 000 tan kargo membuktikan bahawa",
       "options": [
-        "Masyarakatnya mahir dalam seni bina perkapalan untuk perdagangan",
-        "Masyarakatnya hanya bergantung kepada pertanian",
+        "Masyarakatnya bergantung pada pertanian sahaja",
+        "Masyarakatnya mahir membina kapal perdagangan",
         "Masyarakatnya tidak menjalankan perdagangan",
-        "Masyarakatnya tidak tahu belayar"
+        "Masyarakatnya tidak mahir belayar di laut"
       ],
       "marks": 1
     },
     {
       "q": "Mengapakah warisan seni bina seperti Angkor Wat perlu dipelihara dan dipulihara?",
       "options": [
-        "Merupakan khazanah sejarah dan bukti kebijaksanaan masyarakat silam",
-        "Supaya dapat dijadikan gudang",
-        "Kerana tiada nilai sejarah",
-        "Supaya boleh dirobohkan kemudian"
+        "Merupakan bukti kebijaksanaan masyarakat silam",
+        "Merupakan binaan yang mudah dibina semula",
+        "Merupakan tempat tinggal yang selesa",
+        "Merupakan ruang simpanan barang yang luas"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Kerajaan Angkor membina baray yang luas untuk menyimpan air. Jika baray tidak dibina, apakah kesan yang paling mungkin?",
+      "options": [
+        "Pembinaan candi tidak dapat dijalankan langsung",
+        "Penduduk tidak dapat berhubung dengan pedagang",
+        "Kerajaan tidak dapat melantik pembesar baharu",
+        "Penanaman padi terjejas semasa musim kemarau"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Kerajaan bercadang membina hotel di tapak candi Lembah Bujang. Apakah hujah terbaik untuk memelihara tapak itu?",
+      "options": [
+        "Tapak itu bukti tamadun awal negara yang tidak dapat diganti",
+        "Tapak itu terlalu kecil untuk dijadikan kawasan hotel",
+        "Tapak itu hanya sesuai untuk kawasan pertanian",
+        "Tapak itu tidak pernah dilawati oleh pelancong luar"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Candi Borobudur dan Angkor Wat dibina dengan ukiran yang halus dan struktur yang besar. Apakah yang dapat disimpulkan tentang masyarakat ketika itu?",
+      "options": [
+        "Mempunyai kemahiran seni bina dan organisasi tenaga kerja yang baik",
+        "Mempunyai kemahiran pertukangan kayu sahaja",
+        "Mempunyai mesin pembinaan moden yang dibawa dari Eropah",
+        "Mempunyai masa lapang kerana tidak menjalankan pertanian"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Dalam struktur sosial kerajaan Alam Melayu, raja melindungi rakyat dan rakyat memberikan taat setia. Apakah yang akan berlaku jika raja mengabaikan tanggungjawab ini?",
+      "options": [
+        "Kesetiaan rakyat berkurang dan kedudukan kerajaan menjadi lemah",
+        "Pedagang asing akan melantik raja yang baharu",
+        "Rakyat akan membayar cukai yang lebih tinggi secara sukarela",
+        "Golongan hamba akan terus menjadi golongan bangsawan"
       ],
       "marks": 1
     }

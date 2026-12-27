@@ -6,10 +6,10 @@
     {
       "q": "Iklim China juga dikenali sebagai",
       "options": [
-        "Iklim Gurun Panas",
+        "Iklim Tundra",
         "Iklim monsun panas sederhana",
         "Iklim monsun sejuk sederhana",
-        "Iklim Tundra"
+        "Iklim Gurun Panas"
       ],
       "marks": 1
     },
@@ -17,8 +17,8 @@
       "q": "Kawasan manakah mengalami iklim China?",
       "options": [
         "Gurun Arab di Asia Barat",
-        "China (utara) dan Korea Utara",
         "Siberia (utara) dan Rusia (utara)",
+        "China (utara) dan Korea Utara",
         "China (tengah dan selatan)"
       ],
       "marks": 1
@@ -26,20 +26,20 @@
     {
       "q": "Angin manakah membawa hujan lebat ke kawasan beriklim China pada musim panas?",
       "options": [
-        "Angin Monsun Barat Laut",
-        "Angin Monsun Tenggara",
         "Angin Baratan",
-        "Angin Timuran yang kering"
+        "Angin Monsun Tenggara",
+        "Angin Timuran yang kering",
+        "Angin Monsun Barat Laut"
       ],
       "marks": 1
     },
     {
       "q": "Apakah maksud siklon tropika?",
       "options": [
-        "Angin sepoi-sepoi yang bertiup dari laut ke darat pada waktu siang",
+        "Hujan yang turun di cerun bukit yang menghadap angin lembap",
         "Ribut ganas yang berputar dan terbentuk di perairan tropika",
         "Angin kering dan panas yang bertiup dari kawasan gurun",
-        "Hujan yang turun di cerun bukit yang menghadap angin lembap"
+        "Angin sepoi-sepoi yang bertiup dari laut ke darat pada waktu siang"
       ],
       "marks": 1
     },
@@ -56,10 +56,10 @@
     {
       "q": "Kawasan pengeluaran gandum utama di China ialah",
       "options": [
+        "Wilayah Qasim",
         "Gurun Arab",
-        "Dataran Manchuria",
         "Dataran China Tengah",
-        "Wilayah Qasim"
+        "Dataran Manchuria"
       ],
       "marks": 1
     },
@@ -77,29 +77,19 @@
       "q": "Jumlah hujan tahunan iklim Gurun Panas ialah",
       "options": [
         "Kurang daripada 250 mm",
-        "500 mm hingga 1 000 mm",
         "508 mm hingga 1 520 mm",
-        "Melebihi 2 600 mm"
+        "Melebihi 2 600 mm",
+        "500 mm hingga 1 000 mm"
       ],
       "marks": 1
     },
     {
       "q": "Apakah maksud oasis?",
       "options": [
-        "Kawasan hutan tebal yang lembap di kawasan Khatulistiwa",
         "Lembah sungai yang luas dan subur di kawasan Tundra",
+        "Kawasan hutan tebal yang lembap di kawasan Khatulistiwa",
         "Kawasan bersalji dan berais di kawasan kutub",
         "Kawasan yang subur dan mempunyai air di padang pasir"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Mengapakah China (selatan), Hong Kong dan Taiwan mengalami ribut taufan pada akhir musim panas?",
-      "options": [
-        "Arus sejuk Oyashio menyejukkan perairan pantai",
-        "Angin Timuran yang kering bertiup dari gurun",
-        "Angin Baratan membawa salji dari Benua Asia",
-        "Siklon tropika bertiup dari Lautan Pasifik"
       ],
       "marks": 1
     },
@@ -114,11 +104,21 @@
       "marks": 1
     },
     {
+      "q": "Mengapakah China (selatan), Hong Kong dan Taiwan mengalami ribut taufan pada akhir musim panas?",
+      "options": [
+        "Arus sejuk Oyashio menyejukkan perairan pantai",
+        "Angin Timuran yang kering bertiup dari gurun",
+        "Angin Baratan membawa salji dari Benua Asia",
+        "Siklon tropika bertiup dari Lautan Pasifik"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Mengapakah cuaca di gurun panas pada waktu siang?",
       "options": [
         "Kekurangan litupan awan menyebabkan pancaran matahari terus ke permukaan bumi",
-        "Hujan lebat turun setiap hari dan meningkatkan kelembapan udara di gurun",
         "Salji memantulkan cahaya matahari ke permukaan bumi pada waktu siang",
+        "Hujan lebat turun setiap hari dan meningkatkan kelembapan udara di gurun",
         "Angin lembap bertiup dari laut dan membawa awan tebal ke kawasan gurun"
       ],
       "marks": 1
@@ -127,39 +127,19 @@
       "q": "Mengapakah cuaca di gurun sejuk pada waktu malam?",
       "options": [
         "Langit tidak berawan dan haba dibalikkan ke atmosfera dengan cepat",
+        "Angin lembap bertiup dari laut dan membawa salji ke kawasan gurun",
         "Hujan lebat turun pada waktu malam dan menyejukkan permukaan bumi",
-        "Awan tebal memerangkap haba dan menghalang pancaran matahari",
-        "Angin lembap bertiup dari laut dan membawa salji ke kawasan gurun"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Pokok kurma dapat tumbuh pada suhu",
-      "options": [
-        "16°C hingga 18°C",
-        "Kira-kira –10°C hingga 0°C",
-        "Kira-kira –32°C hingga –5°C",
-        "7°C hingga 40°C"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Ladang buah kurma terdapat di wilayah",
-      "options": [
-        "Shandong, China",
-        "Hunan, China",
-        "Qasim, Arab Saudi",
-        "Hokkaido, Jepun"
+        "Awan tebal memerangkap haba dan menghalang pancaran matahari"
       ],
       "marks": 1
     },
     {
       "q": "Rajah di bawah menunjukkan graf suhu dan hujan bulanan dua kawasan, X dan Y. Apakah iklim kawasan Y?",
       "options": [
-        "Gurun Panas",
         "Laurentia",
         "China",
-        "Khatulistiwa"
+        "Khatulistiwa",
+        "Gurun Panas"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S16_Q32.png"
@@ -167,21 +147,10 @@
     {
       "q": "Berdasarkan graf, berapakah julat suhu tahunan kawasan Y?",
       "options": [
+        "14°C",
         "50°C",
-        "36°C",
         "22°C",
-        "14°C"
-      ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S16_Q32.png"
-    },
-    {
-      "q": "Berdasarkan graf kawasan X dan Y, apakah perbezaan utama antara iklim kedua-dua kawasan itu?",
-      "options": [
-        "Kedua-dua kawasan menerima hujan yang sama",
-        "Kawasan X menerima lebih banyak hujan daripada kawasan Y",
-        "Kawasan Y menerima lebih banyak hujan daripada kawasan X",
-        "Kawasan X lebih panas sepanjang tahun"
+        "36°C"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S16_Q32.png"
@@ -189,20 +158,51 @@
     {
       "q": "Rumput dan semak samun yang tumbuh renek di gurun digunakan sebagai",
       "options": [
-        "Bahan api untuk kilang dan stesen jana kuasa",
-        "Baja kompos untuk tanaman padi di lembah sungai",
         "Makanan ternakan seperti unta, kambing dan lembu",
-        "Bahan binaan untuk membina rumah dan khemah"
+        "Bahan binaan untuk membina rumah dan khemah",
+        "Bahan api untuk kilang dan stesen jana kuasa",
+        "Baja kompos untuk tanaman padi di lembah sungai"
       ],
       "marks": 1
     },
     {
+      "q": "Sebuah syarikat mahu membina ladang tenaga solar. Mengapakah kawasan Gurun Panas sesuai?",
+      "options": [
+        "Anginnya sentiasa membawa ribut salji",
+        "Tanahnya dipenuhi hutan yang tebal",
+        "Langitnya kurang berawan dan cahaya matahari terik",
+        "Hujannya lebat dan sungainya mengalir deras"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Penduduk di sekitar oasis bertambah dengan cepat. Masalah manakah paling mungkin timbul?",
+      "options": [
+        "Suhu siang menjadi sangat sejuk",
+        "Bekalan air tidak mencukupi",
+        "Banjir kerap berlaku setiap bulan",
+        "Pokok kurma mendapat air berlebihan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Berdasarkan graf kawasan X dan Y, apakah perbezaan utama antara iklim kedua-dua kawasan itu?",
+      "options": [
+        "Kawasan Y menerima lebih banyak hujan daripada kawasan X",
+        "Kawasan X lebih panas sepanjang tahun",
+        "Kawasan X menerima lebih banyak hujan daripada kawasan Y",
+        "Kedua-dua kawasan menerima hujan yang sama"
+      ],
+      "marks": 1,
+      "image": "img/geografi-tingkatan-2/S16_Q32.png"
+    },
+    {
       "q": "Seorang petani ingin menanam teh di China. Kawasan manakah paling sesuai?",
       "options": [
-        "Kawasan gurun yang kering dan berpasir di bahagian utara China",
+        "Kawasan oasis di Wilayah Qasim, Arab Saudi yang kering",
         "Kawasan bukit antara lembangan Chang Jiang dengan Xijiang",
-        "Kawasan pantai yang bersalji di Dataran Manchuria",
-        "Kawasan oasis di Wilayah Qasim, Arab Saudi yang kering"
+        "Kawasan gurun yang kering dan berpasir di bahagian utara China",
+        "Kawasan pantai yang bersalji di Dataran Manchuria"
       ],
       "marks": 1
     }

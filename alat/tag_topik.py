@@ -33,9 +33,9 @@ TAG = {
   S+'bab-2-set-1': {'2.2 Nutrient Cycle': '7-8,11-12,14-15,18,20', '2.1 Energy Flow': '*'},
   S+'bab-3-set-1': {'3.1 Classes of Food': '1-7,11-14', '3.2 Importance of a Balanced Diet': '*'},
   S+'bab-3-set-2': {'3.4 Absorption and Transportation': '7,14-17', '3.5 Defecation': '8,20', '3.3 Human Digestive System': '*'},
-  'sejarah-tingkatan-2-3.3-3.4': {'3.4 Struktur Sosial': '7-8,15-18', '3.3 Seni Bina': '*'},
-  'geografi-tingkatan-2-1.1-1.2': {'1.2 Jarak': '6-8,13-15,17-20', '1.1 Skala': '*'},
-  'geografi-tingkatan-2-2.1-2.3': {'Bab 2 Ciri Peta Topografi': '1-3,16', 'Bab 2 Garisan Grid': '4,9,20', 'Bab 2 Rujukan Grid dan Arah': '*'},
+  'sejarah-tingkatan-2-3.3-3.4': {'3.4 Struktur Sosial': '4,5,8,9,10,14', '3.3 Seni Bina': '*'},
+  'geografi-tingkatan-2-1.1-1.2': {'1.2 Jarak': '6,7,8,13,14,15,17,18,19,20', '1.1 Skala': '*'},
+  'geografi-tingkatan-2-2.1-2.3': {'Bab 2 Ciri Peta Topografi': '1,2,3,10', 'Bab 2 Garisan Grid': '4,9,20', 'Bab 2 Rujukan Grid dan Arah': '*'},
   'matematik-tahun-6-8.1-8.2': {'8.1 Carta Pai': '1-4,9-11,17-19', '8.2 Kebolehjadian': '*'},
   'matematik-tahun-6-2.1-2.2': {'2.1 Pecahan': '1-4,13,14,17', '2.2 Perpuluhan': '*'},
 }

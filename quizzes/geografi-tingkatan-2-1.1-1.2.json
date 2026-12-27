@@ -6,9 +6,9 @@
     {
       "q": "Apakah yang dimaksudkan dengan skala?",
       "options": [
+        "Garisan yang dilukis secara menegak dan melintang di atas peta topografi",
         "Ukuran jauh di antara satu tempat dengan tempat yang lain di atas permukaan bumi",
         "Jarak di antara dua tempat yang diukur berdasarkan kos dan masa perjalanan",
-        "Garisan yang dilukis secara menegak dan melintang di atas peta topografi",
         "Nisbah jarak di atas peta berbanding dengan jarak sebenar di atas permukaan bumi"
       ],
       "marks": 1
@@ -16,9 +16,9 @@
     {
       "q": "Skala yang berbentuk satu garisan lurus yang dibahagikan kepada beberapa bahagian yang sama jaraknya dikenali sebagai",
       "options": [
-        "Pecahan wakilan",
-        "Skala penyata",
         "Skala kontur",
+        "Skala penyata",
+        "Pecahan wakilan",
         "Skala lurus"
       ],
       "marks": 1
@@ -28,8 +28,8 @@
       "options": [
         "Skala grid",
         "Skala penyata",
-        "Pecahan wakilan",
-        "Skala lurus"
+        "Skala lurus",
+        "Pecahan wakilan"
       ],
       "marks": 1
     },
@@ -37,9 +37,9 @@
       "q": "1 cm mewakili 1 km ialah contoh",
       "options": [
         "Pecahan wakilan",
-        "Skala lurus",
+        "Jarak relatif",
         "Skala penyata",
-        "Jarak relatif"
+        "Skala lurus"
       ],
       "marks": 1
     },
@@ -47,8 +47,8 @@
       "q": "1 m bersamaan dengan",
       "options": [
         "100 cm",
-        "1 000 cm",
         "10 cm",
+        "1 000 cm",
         "1 cm"
       ],
       "marks": 1
@@ -56,9 +56,9 @@
     {
       "q": "Apakah yang dimaksudkan dengan jarak?",
       "options": [
-        "Simbol yang mewakili ciri pandang darat di atas peta",
-        "Tambang dan kos perjalanan ke sesuatu tempat yang dituju",
         "Nisbah jarak di atas peta dengan jarak sebenar di bumi",
+        "Tambang dan kos perjalanan ke sesuatu tempat yang dituju",
+        "Simbol yang mewakili ciri pandang darat di atas peta",
         "Ukuran jauh di antara satu tempat dengan tempat yang lain"
       ],
       "marks": 1
@@ -66,10 +66,10 @@
     {
       "q": "Antara berikut, yang manakah ciri jarak mutlak?",
       "options": [
-        "Diukur dalam unit minit",
+        "Berubah mengikut jenis pengangkutan",
         "Tetap dan tidak berubah",
-        "Diukur dalam unit ringgit",
-        "Berubah mengikut jenis pengangkutan"
+        "Diukur dalam unit minit",
+        "Diukur dalam unit ringgit"
       ],
       "marks": 1
     },
@@ -77,8 +77,8 @@
       "q": "Jarak relatif berubah-ubah berdasarkan",
       "options": [
         "Jenis pengangkutan",
-        "Jenis skala peta",
         "Arah utara peta",
+        "Jenis skala peta",
         "Nilai garisan grid"
       ],
       "marks": 1
@@ -94,12 +94,22 @@
       "marks": 1
     },
     {
+      "q": "Bagaimanakah pecahan wakilan 1 : 100 000 disebut?",
+      "options": [
+        "1 nisbah 100 000",
+        "1 darab 100 000",
+        "1 tolak 100 000",
+        "1 bahagi 100 000"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Rajah di bawah menunjukkan sejenis skala pada peta. Apakah jenis skala tersebut?",
       "options": [
-        "Skala lurus penuh",
-        "Pecahan wakilan",
         "Skala lurus mudah",
-        "Skala penyata"
+        "Skala lurus penuh",
+        "Skala penyata",
+        "Pecahan wakilan"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S1_Q16.png"
@@ -107,30 +117,20 @@
     {
       "q": "Berdasarkan skala dalam rajah, setiap bahagian utama di sebelah kanan angka 0 mewakili jarak sebenar",
       "options": [
-        "100 m",
         "1 km",
+        "10 km",
         "1 000 km",
-        "10 km"
+        "100 m"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S1_Q16.png"
     },
     {
-      "q": "Bagaimanakah pecahan wakilan 1 : 100 000 disebut?",
-      "options": [
-        "1 nisbah 100 000",
-        "1 bahagi 100 000",
-        "1 tolak 100 000",
-        "1 darab 100 000"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Jadual di bawah menunjukkan jarak mutlak dan jarak relatif di antara rumah tiga orang murid dengan sekolah. Berapakah jarak mutlak rumah Adeline dari sekolah?",
       "options": [
         "10 km",
-        "8.0 km",
         "2.5 km",
+        "8.0 km",
         "5.0 km"
       ],
       "marks": 1,
@@ -139,10 +139,10 @@
     {
       "q": "Berdasarkan jadual, berapakah tambang teksi dari rumah Kavitha ke sekolah?",
       "options": [
+        "RM4.80",
         "RM8.00",
-        "RM10.00",
         "RM16.00",
-        "RM4.80"
+        "RM10.00"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S1_Q25.png"
@@ -162,8 +162,8 @@
       "q": "Skala manakah yang lebih besar, 1 : 30 000 atau 1 : 300 000?",
       "options": [
         "1 : 300 000, kerana kawasan yang ditunjukkan lebih luas",
-        "1 : 300 000, kerana nilai penyebutnya lebih besar",
         "Kedua-duanya sama besar kerana pengangkanya 1",
+        "1 : 300 000, kerana nilai penyebutnya lebih besar",
         "1 : 30 000, kerana nilai penyebutnya lebih kecil"
       ],
       "marks": 1
@@ -182,8 +182,8 @@
     {
       "q": "Berdasarkan jadual, berapa minitkah lebih lama masa perjalanan Adeline jika dia berbasikal berbanding menaiki teksi?",
       "options": [
-        "20 minit",
         "40 minit",
+        "20 minit",
         "30 minit",
         "10 minit"
       ],
@@ -191,23 +191,22 @@
       "image": "img/geografi-tingkatan-2/S1_Q25.png"
     },
     {
-      "q": "Berdasarkan jadual, kenderaan manakah paling menjimatkan kos?",
+      "q": "Sebuah peta pelancongan bandar kecil perlu menunjukkan nama setiap jalan dan bangunan. Skala manakah paling sesuai?",
       "options": [
-        "Teksi",
-        "Bas",
-        "Teksi dan komuter",
-        "Komuter"
+        "1 : 250 000, kerana jalannya lebih pendek",
+        "1 : 5 000, kerana butirannya lebih terperinci",
+        "1 : 1 000 000, kerana petanya lebih kecil",
+        "1 : 500 000, kerana kawasannya lebih luas"
       ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S1_Q33.png"
+      "marks": 1
     },
     {
       "q": "Berdasarkan jadual, mengapakah komuter ialah pilihan yang paling baik?",
       "options": [
-        "Jarak mutlaknya paling dekat",
+        "Masa perjalanannya paling lama tetapi paling murah",
         "Masa perjalanannya paling singkat dan tambangnya rendah",
-        "Tambangnya paling mahal tetapi paling selesa",
-        "Masa perjalanannya paling lama tetapi paling murah"
+        "Jarak mutlaknya paling dekat",
+        "Tambangnya paling mahal tetapi paling selesa"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S1_Q33.png"

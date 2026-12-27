@@ -6,10 +6,10 @@
     {
       "q": "Iklim Tundra mengalami musim sejuk yang",
       "options": [
-        "Singkat dan nyaman",
+        "Lembap dan panas",
         "Pendek dan panas",
         "Panjang dan melampau",
-        "Lembap dan panas"
+        "Singkat dan nyaman"
       ],
       "marks": 1
     },
@@ -26,9 +26,9 @@
     {
       "q": "Kawasan manakah paling sejuk di dunia?",
       "options": [
-        "Hakodate, Jepun",
         "Hokkaido, Jepun",
         "Oymyakon, Rusia",
+        "Hakodate, Jepun",
         "Vostok, Antartika"
       ],
       "marks": 1
@@ -36,20 +36,20 @@
     {
       "q": "Tempat paling sejuk yang didiami manusia di benua Asia ialah",
       "options": [
-        "Riyadh (Arab Saudi)",
+        "Vostok (Antartika)",
         "Oymyakon (Rusia)",
         "Hakodate (Jepun)",
-        "Vostok (Antartika)"
+        "Riyadh (Arab Saudi)"
       ],
       "marks": 1
     },
     {
       "q": "Apakah maksud harpoon?",
       "options": [
+        "Rumah yang dibina daripada blok ais",
         "Sejenis haiwan kutub yang diburu untuk makanan",
-        "Sejenis perahu kecil yang diperbuat daripada kulit",
         "Sejenis lembing pendek untuk menangkap ikan",
-        "Rumah yang dibina daripada blok ais"
+        "Sejenis perahu kecil yang diperbuat daripada kulit"
       ],
       "marks": 1
     },
@@ -57,48 +57,38 @@
       "q": "Apakah maksud Eskimo?",
       "options": [
         "Orang yang mendiami kawasan Artik",
-        "Sejenis haiwan di Siberia",
         "Orang yang mendiami gurun",
+        "Sejenis haiwan di Siberia",
         "Orang yang mendiami kawasan Khatulistiwa"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Orang Eskimo menggunakan lemak haiwan buruan untuk",
-      "options": [
-        "Membuat rangka khemah dan kayak",
-        "Membuat pakaian dan kasut tebal",
-        "Membuat kayak dan kereta luncur",
-        "Menyalakan pelita dan memanaskan iglu"
       ],
       "marks": 1
     },
     {
       "q": "Iklim Laurentia juga dikenali sebagai",
       "options": [
+        "Iklim Khatulistiwa",
         "Iklim panas sederhana pantai timur",
-        "Iklim sejuk sederhana pantai timur",
         "Iklim Gurun Panas",
-        "Iklim Khatulistiwa"
+        "Iklim sejuk sederhana pantai timur"
       ],
       "marks": 1
     },
     {
       "q": "Apakah maksud kerpasan?",
       "options": [
-        "Wap air yang tersejat dari permukaan laut, tasik dan sungai ke atmosfera",
         "Angin kencang yang membawa salji dan ais dari kawasan kutub pada musim sejuk",
         "Hujan, hujan batu, salji dan sebagainya yang terhasil daripada pemeluwapan wap air",
-        "Air yang mengalir di permukaan bumi dan masuk ke dalam sungai serta tasik"
+        "Air yang mengalir di permukaan bumi dan masuk ke dalam sungai serta tasik",
+        "Wap air yang tersejat dari permukaan laut, tasik dan sungai ke atmosfera"
       ],
       "marks": 1
     },
     {
       "q": "Pada musim sejuk, orang Eskimo memburu",
       "options": [
-        "Walrus, serigala dan karibu",
-        "Ayam, itik dan khinzir",
         "Ikan paus, kod dan salmon",
+        "Ayam, itik dan khinzir",
+        "Walrus, serigala dan karibu",
         "Unta, kambing dan biri-biri"
       ],
       "marks": 1
@@ -106,18 +96,28 @@
     {
       "q": "Pada musim panas, kegiatan menangkap ikan di kawasan Tundra melibatkan",
       "options": [
-        "Walrus dan karibu",
         "Ikan paus, kod dan salmon",
+        "Walrus dan karibu",
         "Ikan tuna dan sardin",
         "Udang dan ketam"
       ],
       "marks": 1
     },
     {
+      "q": "Orang Eskimo menggunakan lemak haiwan buruan untuk",
+      "options": [
+        "Membuat pakaian dan kasut tebal",
+        "Menyalakan pelita dan memanaskan iglu",
+        "Membuat rangka khemah dan kayak",
+        "Membuat kayak dan kereta luncur"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Mengapakah musim dingin di kawasan Laurentia kering?",
       "options": [
-        "Kawasan itu terletak di Khatulistiwa",
         "Arus panas meningkatkan suhu",
+        "Kawasan itu terletak di Khatulistiwa",
         "Angin Monsun Tenggara bertiup dari laut",
         "Angin Monsun Barat Laut bertiup dari darat"
       ],
@@ -127,29 +127,9 @@
       "q": "Apakah kesan arus sejuk terhadap kawasan pantai Jepun, China, Korea Utara dan Siberia?",
       "options": [
         "Merendahkan suhu",
-        "Membawa hujan lebat sepanjang tahun",
+        "Menyebabkan kemarau",
         "Meningkatkan suhu",
-        "Menyebabkan kemarau"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Tanaman yang diusahakan di kawasan beriklim Laurentia ialah",
-      "options": [
-        "Gandum, kentang, sayur-sayuran dan buah-buahan",
-        "Kelapa sawit, koko, getah dan lada hitam",
-        "Padi sawah, getah, nanas dan buah-buahan tropika",
-        "Kurma, kaktus dan rumput renek di oasis"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Antara kawasan berikut, yang manakah kawasan pertanian beriklim Laurentia?",
-      "options": [
-        "Gurun Arab",
-        "Lembah Sungai Yangtze",
-        "Wilayah Qasim, Arab Saudi",
-        "Dataran Manchuria, China"
+        "Membawa hujan lebat sepanjang tahun"
       ],
       "marks": 1
     },
@@ -158,19 +138,8 @@
       "options": [
         "Arus panas Kurashio",
         "Arus sejuk Oyashio",
-        "Arus panas Oyashio",
-        "Arus sejuk Kurashio"
-      ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S15_Q30.png"
-    },
-    {
-      "q": "Berdasarkan rajah arus laut, mengapakah kawasan X di pantai Jepun kaya dengan hasil ikan?",
-      "options": [
-        "Suhu laut di kawasan X sangat panas dan menghalang pertumbuhan plankton",
-        "Pertemuan arus panas dan arus sejuk menggalakkan pertumbuhan plankton",
-        "Air laut di kawasan X membeku sepanjang tahun dan memerangkap ikan",
-        "Kawasan X tidak dilalui kapal kerana dilindungi oleh banjaran"
+        "Arus sejuk Kurashio",
+        "Arus panas Oyashio"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S15_Q30.png"
@@ -178,9 +147,9 @@
     {
       "q": "Graf di bawah menunjukkan suhu dan hujan bulanan sebuah kawasan di Asia. Apakah iklim kawasan tersebut?",
       "options": [
+        "Siberia",
         "Laurentia",
         "Steppe",
-        "Siberia",
         "Tundra"
       ],
       "marks": 1,
@@ -189,21 +158,52 @@
     {
       "q": "Berdasarkan graf, berapakah julat suhu tahunan kawasan tersebut?",
       "options": [
-        "31°C",
-        "23°C",
         "39°C",
+        "23°C",
+        "31°C",
         "8°C"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S15_Q35.png"
     },
     {
+      "q": "Tempoh tanpa fros di kawasan Tundra sangat pendek. Mengapakah penduduknya lebih bergantung kepada memburu dan menangkap ikan?",
+      "options": [
+        "Tanahnya terlalu subur untuk ditanam",
+        "Tanaman tidak sempat tumbuh sehingga matang",
+        "Penduduknya dilarang bercucuk tanam",
+        "Hujannya terlalu banyak sepanjang tahun"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Orang Eskimo kini menggunakan motor salji dan tinggal di rumah moden. Apakah rumusan yang paling sesuai?",
+      "options": [
+        "Kegiatan memburu dilakukan tanpa sebarang alat",
+        "Penduduk Tundra tidak lagi mengalami musim sejuk",
+        "Iklim Tundra telah bertukar menjadi panas",
+        "Teknologi mengubah cara manusia menyesuaikan diri"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Berdasarkan rajah arus laut, mengapakah kawasan X di pantai Jepun kaya dengan hasil ikan?",
+      "options": [
+        "Suhu laut di kawasan X sangat panas dan menghalang pertumbuhan plankton",
+        "Kawasan X tidak dilalui kapal kerana dilindungi oleh banjaran",
+        "Pertemuan arus panas dan arus sejuk menggalakkan pertumbuhan plankton",
+        "Air laut di kawasan X membeku sepanjang tahun dan memerangkap ikan"
+      ],
+      "marks": 1,
+      "image": "img/geografi-tingkatan-2/S15_Q30.png"
+    },
+    {
       "q": "Graf di bawah menunjukkan suhu dan hujan bulanan di Hakodate, Jepun. Mengapakah hujan lebih banyak pada musim panas?",
       "options": [
-        "Ribut salji membawa hujan",
+        "Angin Monsun Barat Laut bertiup dari darat",
         "Angin Monsun Tenggara membawa hujan dari laut",
         "Arus sejuk membawa hujan",
-        "Angin Monsun Barat Laut bertiup dari darat"
+        "Ribut salji membawa hujan"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S15_Q37.png"

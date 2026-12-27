@@ -6,9 +6,9 @@
     {
       "q": "Apakah maksud teknologi hijau?",
       "options": [
-        "Teknologi yang menggunakan cat dan bahan berwarna hijau pada semua produk, peralatan dan bangunan baharu",
-        "Teknologi yang hanya digunakan dalam sektor pertanian untuk meningkatkan hasil tanaman dan ternakan negara",
         "Pembangunan produk, peralatan dan sistem yang menggunakan banyak bahan api fosil untuk menjana tenaga",
+        "Teknologi yang hanya digunakan dalam sektor pertanian untuk meningkatkan hasil tanaman dan ternakan negara",
+        "Teknologi yang menggunakan cat dan bahan berwarna hijau pada semua produk, peralatan dan bangunan baharu",
         "Pembangunan produk, peralatan dan sistem untuk memelihara dan memulihara alam sekitar serta sumber semula jadi"
       ],
       "marks": 1
@@ -16,10 +16,10 @@
     {
       "q": "Aplikasi teknologi hijau selaras dengan konsep",
       "options": [
-        "Penyahhutanan",
+        "Penggunaan bahan api fosil",
         "Pembangunan lestari",
-        "Pembangunan pesat tanpa had",
-        "Penggunaan bahan api fosil"
+        "Penyahhutanan",
+        "Pembangunan pesat tanpa had"
       ],
       "marks": 1
     },
@@ -28,8 +28,8 @@
       "options": [
         "Menggunakan semua sumber alam dengan segera untuk memenuhi keperluan semasa",
         "Memenuhi keperluan semasa tanpa menjejaskan keperluan generasi masa depan",
-        "Hanya mementingkan keuntungan tanpa mengambil kira kesan kepada alam sekitar",
-        "Tidak memerlukan perancangan kerana sumber alam tidak akan habis"
+        "Tidak memerlukan perancangan kerana sumber alam tidak akan habis",
+        "Hanya mementingkan keuntungan tanpa mengambil kira kesan kepada alam sekitar"
       ],
       "marks": 1
     },
@@ -37,9 +37,9 @@
       "q": "Perniagaan teknologi hijau diunjurkan menyumbang kepada KDNK menjelang tahun 2020 sebanyak lebih",
       "options": [
         "RM22 bilion",
+        "RM2.2 bilion",
         "RM55 bilion",
-        "RM60 bilion",
-        "RM2.2 bilion"
+        "RM60 bilion"
       ],
       "marks": 1
     },
@@ -47,48 +47,38 @@
       "q": "Antara berikut, yang manakah contoh teras ekonomi?",
       "options": [
         "Industri fotovolta",
-        "Baja kompos",
+        "Kenderaan elektrik",
         "Bekas makanan daripada ubi kayu",
-        "Kenderaan elektrik"
+        "Baja kompos"
       ],
       "marks": 1
     },
     {
       "q": "Apakah maksud biodegradasi?",
       "options": [
-        "Proses membakar sampah secara terbuka di tapak pelupusan",
         "Proses penghasilan plastik daripada petroleum",
+        "Proses mengitar semula logam dan kaca di kilang",
         "Proses pereputan bahan organik secara semula jadi",
-        "Proses mengitar semula logam dan kaca di kilang"
+        "Proses membakar sampah secara terbuka di tapak pelupusan"
       ],
       "marks": 1
     },
     {
       "q": "NGV ialah singkatan bagi",
       "options": [
-        "Kenderaan berenjin wap",
-        "Kenderaan elektrik nasional",
         "Kenderaan diesel baharu",
+        "Kenderaan elektrik nasional",
+        "Kenderaan berenjin wap",
         "Kenderaan gas asli"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Antara berikut, yang manakah ciri produk teknologi hijau?",
-      "options": [
-        "Kadar pembebasan gas rumah hijau adalah rendah atau sifar",
-        "Kadar pembebasan gas rumah hijau adalah tinggi dan berterusan",
-        "Sukar digunakan dan memerlukan kos penyelenggaraan yang tinggi",
-        "Tidak boleh dikitar semula dan perlu dibuang selepas sekali guna"
       ],
       "marks": 1
     },
     {
       "q": "Produk teknologi hijau sepatutnya",
       "options": [
-        "Dibakar selepas digunakan",
-        "Dibuang selepas sekali guna",
         "Boleh dikitar semula",
+        "Dibuang selepas sekali guna",
+        "Dibakar selepas digunakan",
         "Mencemarkan alam sekitar"
       ],
       "marks": 1
@@ -96,9 +86,9 @@
     {
       "q": "Teras alam sekitar bertujuan supaya",
       "options": [
-        "Kesan kepada alam sekitar dapat diminimumkan",
         "Pencemaran meningkat",
         "Hutan dimusnahkan",
+        "Kesan kepada alam sekitar dapat diminimumkan",
         "Kesan kepada alam sekitar dimaksimumkan"
       ],
       "marks": 1
@@ -106,30 +96,20 @@
     {
       "q": "Teras sosial bertujuan",
       "options": [
+        "Meningkatkan kualiti hidup rakyat",
         "Meningkatkan pencemaran",
         "Mengurangkan kemudahan awam",
-        "Meningkatkan kualiti hidup rakyat",
         "Mengurangkan kesihatan"
       ],
       "marks": 1
     },
     {
-      "q": "Piawaian kualiti produk teknologi hijau menjadi ukuran penting dari segi",
+      "q": "Antara berikut, yang manakah ciri produk teknologi hijau?",
       "options": [
-        "Bilangan pekerja asing",
-        "Penerimaan masyarakat",
-        "Bilangan kilang",
-        "Jumlah karbon dilepaskan"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Reka bentuk produk teknologi hijau harus berdasarkan",
-      "options": [
-        "Kos pengeluaran yang paling mahal",
-        "Pengalaman lepas untuk membantu manusia",
-        "Penggunaan bahan api fosil yang banyak",
-        "Fesyen dan trend semasa sahaja"
+        "Sukar digunakan dan memerlukan kos penyelenggaraan yang tinggi",
+        "Tidak boleh dikitar semula dan perlu dibuang selepas sekali guna",
+        "Kadar pembebasan gas rumah hijau adalah rendah atau sifar",
+        "Kadar pembebasan gas rumah hijau adalah tinggi dan berterusan"
       ],
       "marks": 1
     },
@@ -137,8 +117,8 @@
       "q": "Rajah di bawah menunjukkan empat teras utama teknologi hijau dan contoh produknya. Apakah teras P?",
       "options": [
         "Ekonomi",
-        "Tenaga",
         "Alam sekitar",
+        "Tenaga",
         "Sosial"
       ],
       "marks": 1,
@@ -147,10 +127,10 @@
     {
       "q": "Berdasarkan rajah empat teras teknologi hijau, apakah teras Q?",
       "options": [
-        "Ekonomi",
         "Tenaga",
-        "Alam sekitar",
-        "Sosial"
+        "Sosial",
+        "Ekonomi",
+        "Alam sekitar"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S21_Q26.png"
@@ -158,54 +138,74 @@
     {
       "q": "Rajah di bawah menunjukkan matlamat teknologi hijau. Apakah X?",
       "options": [
-        "Mengurangkan impak negatif daripada aktiviti manusia",
         "Menggalakkan pembakaran terbuka di kawasan pertanian",
         "Meningkatkan pelepasan karbon daripada aktiviti manusia",
+        "Mengurangkan impak negatif daripada aktiviti manusia",
         "Menambah penggunaan bahan api fosil dalam industri"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S21_Q29.png"
     },
     {
-      "q": "Teknologi hijau juga bertujuan",
-      "options": [
-        "Menambah kos sara hidup penduduk di kawasan bandar",
-        "Menjadi alternatif untuk menggalakkan perkembangan ekonomi",
-        "Mengurangkan peluang pekerjaan dalam sektor teknologi",
-        "Menghentikan perkembangan ekonomi untuk melindungi alam"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Apakah kelebihan kereta hibrid berbanding dengan kereta biasa?",
       "options": [
-        "Tidak boleh digunakan di jalan raya pada waktu malam",
-        "Membebaskan lebih banyak asap dan gas rumah hijau",
         "Menggunakan lebih banyak bahan api dan membebaskan lebih gas",
+        "Membebaskan lebih banyak asap dan gas rumah hijau",
+        "Tidak boleh digunakan di jalan raya pada waktu malam",
         "Menggunakan kurang bahan api dan membebaskan kurang gas"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Sebuah syarikat ingin menghasilkan beg plastik yang reput secara semula jadi. Produk ini dikenali sebagai",
-      "options": [
-        "Biodiesel",
-        "Kenderaan elektrik",
-        "Produk biodegradasi",
-        "Produk fotovolta"
       ],
       "marks": 1
     },
     {
       "q": "Berdasarkan jadual ciri produk, produk manakah TIDAK memenuhi kriteria produk teknologi hijau?",
       "options": [
-        "Q",
+        "P",
         "S",
         "R",
-        "P"
+        "Q"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S21_Q35.png"
+    },
+    {
+      "q": "Lampu LED lebih mahal daripada lampu biasa, tetapi menggunakan kurang elektrik dan tahan lebih lama. Apakah rumusan terbaik?",
+      "options": [
+        "LED sentiasa lebih mahal dalam jangka masa panjang",
+        "LED lebih menjimatkan dalam jangka masa panjang",
+        "Lampu biasa tidak menggunakan tenaga elektrik",
+        "Lampu biasa lebih mesra alam daripada LED"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Sebuah kampung pedalaman tiada bekalan elektrik tetapi mempunyai sungai yang deras. Teknologi hijau manakah paling sesuai?",
+      "options": [
+        "Penjana diesel",
+        "Stesen jana kuasa arang batu",
+        "Dapur gas asli",
+        "Mini hidroelektrik"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Kereta elektrik tidak membebaskan asap, tetapi elektriknya mungkin dijana daripada arang batu. Bagaimanakah kereta itu boleh menjadi lebih hijau?",
+      "options": [
+        "Mengecasnya lebih kerap pada waktu malam",
+        "Menambah berat bateri di dalam kereta",
+        "Mengecasnya dengan tenaga solar atau angin",
+        "Mengecasnya dengan penjana diesel di rumah"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Beg \"biodegradasi\" sebuah syarikat masih elok selepas lima tahun ditanam di dalam tanah. Apakah penilaian yang tepat?",
+      "options": [
+        "Semua beg plastik mereput dalam lima tahun",
+        "Tanah itu tidak pernah menerima hujan",
+        "Beg itu terbukti mereput dengan cepat",
+        "Dakwaan syarikat itu perlu diuji semula"
+      ],
+      "marks": 1
     }
   ]
 }

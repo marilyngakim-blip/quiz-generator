@@ -6,10 +6,10 @@
     {
       "q": "Apakah maksud global?",
       "options": [
-        "Berlaku dan mempengaruhi satu kawasan kecil sahaja",
+        "Berlaku pada waktu malam di kawasan tertentu sahaja",
         "Meliputi, mempengaruhi atau mengenai seluruh dunia",
         "Berkaitan dengan satu negara atau satu benua sahaja",
-        "Berlaku pada waktu malam di kawasan tertentu sahaja"
+        "Berlaku dan mempengaruhi satu kawasan kecil sahaja"
       ],
       "marks": 1
     },
@@ -17,47 +17,37 @@
       "q": "Gas manakah terlibat dalam pemanasan global?",
       "options": [
         "Karbon dioksida dan klorofluorokarbon",
-        "Oksigen, nitrogen, argon dan helium",
         "Hidrogen, helium dan neon",
-        "Nitrogen, oksigen dan hidrogen"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Mengapakah suhu bumi semakin panas?",
-      "options": [
-        "Bumi berhenti berputar pada paksinya dan sentiasa menghadap matahari",
-        "Bumi bergerak semakin hampir dengan matahari pada setiap tahun dan menerima lebih haba",
-        "Haba yang dibalikkan oleh bumi terperangkap dalam atmosfera oleh gas rumah hijau",
-        "Bulan memancarkan haba ke bumi pada waktu malam melalui lapisan atmosfera"
+        "Nitrogen, oksigen dan hidrogen",
+        "Oksigen, nitrogen, argon dan helium"
       ],
       "marks": 1
     },
     {
       "q": "Tahun manakah mencatatkan suhu permukaan terpanas sejak rekod moden bermula?",
       "options": [
-        "2010",
         "1980",
+        "1997",
         "2016",
-        "1997"
+        "2010"
       ],
       "marks": 1
     },
     {
       "q": "Berapakah peningkatan suhu permukaan pada tahun 2016?",
       "options": [
-        "Kira-kira 0.1°C",
+        "Kira-kira 5°C",
         "Kira-kira 11°C",
         "Kira-kira 1.1°C",
-        "Kira-kira 5°C"
+        "Kira-kira 0.1°C"
       ],
       "marks": 1
     },
     {
       "q": "Faktor-faktor pemanasan global terbahagi kepada",
       "options": [
-        "Faktor ekonomi negara dan faktor politik dunia",
         "Faktor bentuk muka bumi dan faktor lautan",
+        "Faktor ekonomi negara dan faktor politik dunia",
         "Faktor aktiviti manusia dan faktor semula jadi",
         "Faktor suhu udara dan faktor jumlah hujan"
       ],
@@ -76,10 +66,10 @@
     {
       "q": "Simbol NO2 bermaksud",
       "options": [
+        "Natrium oksida",
         "Nitrus oksida",
         "Nitrogen dioksida",
-        "Nitrogen monoksida",
-        "Natrium oksida"
+        "Nitrogen monoksida"
       ],
       "marks": 1
     },
@@ -87,38 +77,48 @@
       "q": "Pembakaran terbuka membebaskan gas",
       "options": [
         "Nitrus oksida",
+        "Karbon dioksida",
         "Metana",
-        "Oksigen",
-        "Karbon dioksida"
+        "Oksigen"
       ],
       "marks": 1
     },
     {
       "q": "Penyahhutanan secara besar-besaran dijalankan untuk",
       "options": [
-        "Pertanian, petempatan dan perindustrian",
-        "Pemuliharaan hidupan liar dan flora",
+        "Mewujudkan kawasan tadahan air baharu",
         "Pendidikan alam sekitar di sekolah",
-        "Mewujudkan kawasan tadahan air baharu"
+        "Pemuliharaan hidupan liar dan flora",
+        "Pertanian, petempatan dan perindustrian"
       ],
       "marks": 1
     },
     {
       "q": "Kenderaan bermotor dan aktiviti perindustrian menggunakan bahan bakar utama, iaitu",
       "options": [
-        "Tenaga ombak",
         "Bahan api fosil",
+        "Tenaga suria",
         "Tenaga angin",
-        "Tenaga suria"
+        "Tenaga ombak"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mengapakah suhu bumi semakin panas?",
+      "options": [
+        "Bumi berhenti berputar pada paksinya dan sentiasa menghadap matahari",
+        "Haba yang dibalikkan oleh bumi terperangkap dalam atmosfera oleh gas rumah hijau",
+        "Bumi bergerak semakin hampir dengan matahari pada setiap tahun dan menerima lebih haba",
+        "Bulan memancarkan haba ke bumi pada waktu malam melalui lapisan atmosfera"
       ],
       "marks": 1
     },
     {
       "q": "Jadual di bawah menunjukkan sumber gas rumah hijau. Berdasarkan jadual, gas manakah dibebaskan oleh pengangkutan?",
       "options": [
-        "Metana dan nitrus oksida sahaja",
         "Oksigen, hidrogen dan nitrogen",
         "CFC dan nitrogen dioksida sahaja",
+        "Metana dan nitrus oksida sahaja",
         "Karbon dioksida dan karbon monoksida"
       ],
       "marks": 1,
@@ -139,72 +139,71 @@
       "q": "Berdasarkan rajah kesan rumah hijau, apakah yang ditunjukkan oleh proses Q?",
       "options": [
         "Sebahagian besar haba daripada pancaran matahari diserap oleh bumi",
-        "Haba daripada pancaran matahari dipantulkan oleh salji di kutub",
         "Sebahagian haba daripada pancaran matahari terbebas semula ke angkasa",
-        "Sebahagian besar haba daripada pancaran matahari diserap oleh bulan"
+        "Sebahagian besar haba daripada pancaran matahari diserap oleh bulan",
+        "Haba daripada pancaran matahari dipantulkan oleh salji di kutub"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S19_Q23.png"
     },
     {
-      "q": "Letusan gunung berapi menyumbang kepada pemanasan global kerana",
-      "options": [
-        "Menambah hutan",
-        "Mengeluarkan banyak asap dan debu",
-        "Mengurangkan gas rumah hijau",
-        "Menyejukkan suhu bumi"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Seorang petani menggunakan baja kimia dan racun serangga secara berlebihan. Faktor manakah ditunjukkan?",
       "options": [
-        "Faktor semula jadi",
-        "Penerimaan pancaran matahari berlebihan",
         "Letusan gunung berapi",
-        "Aktiviti manusia (pertanian)"
+        "Aktiviti manusia (pertanian)",
+        "Penerimaan pancaran matahari berlebihan",
+        "Faktor semula jadi"
       ],
       "marks": 1
     },
     {
       "q": "Berdasarkan jadual sumber gas rumah hijau, antara aktiviti manusia berikut, yang manakah membebaskan paling banyak jenis gas?",
       "options": [
-        "Perindustrian",
         "Pengangkutan",
+        "Penjanaan tenaga elektrik terma",
         "Pembakaran terbuka",
-        "Penjanaan tenaga elektrik terma"
+        "Perindustrian"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S19_Q20.png"
     },
     {
+      "q": "Mengapakah pemanasan global berlaku lebih cepat sejak Revolusi Perindustrian?",
+      "options": [
+        "Pembakaran bahan api fosil meningkat dengan banyak",
+        "Bilangan gunung berapi berkurang dengan cepat",
+        "Kawasan hutan dunia bertambah luas",
+        "Bumi bergerak lebih dekat dengan matahari"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Mengapakah penebangan hutan secara besar-besaran meningkatkan pemanasan global?",
       "options": [
-        "Hujan bertambah lebat di kawasan yang ditebang",
         "Suhu bumi menjadi lebih sejuk tanpa pokok",
+        "Hujan bertambah lebat di kawasan yang ditebang",
         "Lebih banyak oksigen dihasilkan oleh tanah terbuka",
         "Pokok yang menyerap karbon dioksida berkurang"
       ],
       "marks": 1
     },
     {
-      "q": "Berdasarkan jadual sumber gas rumah hijau, pasangan aktiviti dan gas manakah BETUL?",
+      "q": "Ais putih di kutub memantulkan cahaya matahari, manakala laut yang gelap menyerap haba. Apakah yang berlaku apabila ais mencair?",
       "options": [
-        "Pertanian: Metana",
-        "Letusan gunung berapi: CFC",
-        "Pembakaran terbuka: Metana",
-        "Pengangkutan: CFC"
+        "Lebih banyak haba diserap dan pemanasan bertambah cepat",
+        "Lebih banyak haba dipantulkan dan bumi menjadi sejuk",
+        "Laut menjadi beku semula dalam masa yang singkat",
+        "Jumlah haba yang diserap oleh laut tidak berubah"
       ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S19_Q20.png"
+      "marks": 1
     },
     {
-      "q": "Mengapakah fenomena pemanasan global ketara di kawasan kutub?",
+      "q": "Tindakan manakah paling berkesan mengurangkan pembebasan karbon dioksida oleh sebuah keluarga?",
       "options": [
-        "Kawasan kutub mempunyai banyak kenderaan",
-        "Ais di kutub mencair apabila suhu meningkat",
-        "Kawasan kutub mempunyai banyak kilang",
-        "Kawasan kutub menerima hujan lebat"
+        "Membakar sampah di belakang rumah setiap minggu",
+        "Berkongsi kereta dan menjimatkan elektrik setiap hari",
+        "Menggunakan dua buah kereta untuk ke tempat yang sama",
+        "Menebang pokok di halaman untuk tempat letak kereta"
       ],
       "marks": 1
     }

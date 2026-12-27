@@ -6,8 +6,8 @@
     {
       "q": "Pada masa dahulu, gugusan tanah luas yang menghubungkan daratan dengan kepulauan di Alam Melayu dikenali sebagai",
       "options": [
-        "Segenting Kra",
         "Kepulauan Pasifik",
+        "Segenting Kra",
         "Pentas Sunda",
         "Pentas Sahul"
       ],
@@ -16,9 +16,9 @@
     {
       "q": "Konsep Alam Melayu boleh dilihat dari sudut",
       "options": [
-        "Geografi, ekonomi dan ketenteraan",
         "Bahasa, agama dan undang-undang",
         "Ekonomi, politik dan agama",
+        "Geografi, ekonomi dan ketenteraan",
         "Geografi, bahasa dan budaya"
       ],
       "marks": 1
@@ -26,30 +26,30 @@
     {
       "q": "Bahasa Melayu tergolong dalam rumpun bahasa",
       "options": [
-        "Sino-Tibet",
+        "Dravida",
         "Indo-Eropah",
         "Austronesia",
-        "Dravida"
+        "Sino-Tibet"
       ],
       "marks": 1
     },
     {
       "q": "Pada tahun 1972, UNESCO memilih istilah apakah bagi merujuk suku bangsa yang berbahasa Melayu di Asia Tenggara?",
       "options": [
-        "Melayu Polinesia",
+        "Nusantara",
         "Melayu",
         "Austronesia",
-        "Nusantara"
+        "Melayu Polinesia"
       ],
       "marks": 1
     },
     {
       "q": "Kepandaian yang merupakan ciptaan asli di Alam Melayu ialah",
       "options": [
-        "Pembuatan kaca dan kain sutera",
+        "Pembuatan kaca berwarna dan kain sutera",
         "Pembuatan gangsa dan seni mempertahankan diri",
-        "Pembuatan kertas dan mesin cetak",
-        "Pembuatan tembikar porselin dan teh"
+        "Pembuatan kertas, mesin cetak dan jam tangan",
+        "Pembuatan tembikar porselin dan daun teh"
       ],
       "marks": 1
     },
@@ -57,9 +57,9 @@
       "q": "Kerajaan Funan terletak di",
       "options": [
         "Lembah Sungai Mekong",
-        "Lembah Sungai Brantas",
+        "Lembah Sungai Musi",
         "Sungai Mas dan Sungai Bujang",
-        "Lembah Sungai Musi"
+        "Lembah Sungai Brantas"
       ],
       "marks": 1
     },
@@ -67,8 +67,8 @@
       "q": "Pusat kerajaan Srivijaya ialah",
       "options": [
         "Hariharalaya",
-        "Indrapura",
         "Vyadhapura",
+        "Indrapura",
         "Palembang"
       ],
       "marks": 1
@@ -76,74 +76,53 @@
     {
       "q": "Kerajaan Gangga Nagara terletak di",
       "options": [
-        "Pantai barat bahagian tengah Tanah Melayu",
-        "Lembah Sungai Mekong",
+        "Pantai barat Tanah Melayu",
         "Selatan dan tengah Vietnam",
-        "Lembah Sungai Brantas, Jawa Timur"
+        "Lembah Sungai Mekong",
+        "Lembah Sungai Brantas"
       ],
       "marks": 1
-    },
-    {
-      "q": "Alfred Russel Wallace berpendapat bahawa Kepulauan Melayu meliputi",
-      "options": [
-        "Selatan Vietnam dan Kemboja sahaja",
-        "Tanah Melayu hingga Tenasserim dan Kepulauan Nicobar, Filipina dan Kepulauan Solomon hingga Papua New Guinea",
-        "Malaysia, Indonesia, Brunei, Singapura, selatan Thailand dan Filipina sahaja",
-        "Madagaskar hingga Kepulauan Pasifik dan Taiwan"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Jadual di bawah menunjukkan sebutan perkataan 'empat' dan 'lima' dalam beberapa bahasa di Alam Melayu. Apakah kesimpulan yang dapat dibuat?",
-      "options": [
-        "Bahasa Melayu berasal dari Eropah",
-        "Bahasa-bahasa di Alam Melayu tidak mempunyai persamaan",
-        "Semua etnik menggunakan tulisan yang sama",
-        "Bahasa-bahasa di Alam Melayu adalah serumpun"
-      ],
-      "marks": 1,
-      "image": "img/sejarah-tingkatan-2-bab1-2/S1_Q15.png"
     },
     {
       "q": "Berdasarkan jadual sebutan perkataan, apakah sebutan 'empat' dalam bahasa Melanau?",
       "options": [
-        "Papat",
-        "Ampat",
+        "Apat",
         "Pat",
-        "Apat"
+        "Papat",
+        "Ampat"
       ],
       "marks": 1,
       "image": "img/sejarah-tingkatan-2-bab1-2/S1_Q15.png"
     },
     {
-      "q": "Jadual di bawah menunjukkan maklumat beberapa kerajaan Alam Melayu. Apakah P?",
+      "q": "Berdasarkan jadual maklumat kerajaan, apakah R?",
       "options": [
-        "Hariharalaya",
-        "Vyadhapura",
-        "Pangkalan",
-        "Indrapura"
+        "Palembang",
+        "Sungai Mas",
+        "Indrapura",
+        "Kota Trowulan"
       ],
       "marks": 1,
       "image": "img/sejarah-tingkatan-2-bab1-2/S1_Q19.png"
+    },
+    {
+      "q": "Jadual di bawah menunjukkan sebutan perkataan 'empat' dan 'lima' dalam beberapa bahasa di Alam Melayu. Apakah kesimpulan yang dapat dibuat?",
+      "options": [
+        "Semua etnik menggunakan tulisan yang sama",
+        "Bahasa Melayu berasal dari Eropah",
+        "Bahasa-bahasa di Alam Melayu adalah serumpun",
+        "Bahasa-bahasa di Alam Melayu tidak mempunyai persamaan"
+      ],
+      "marks": 1,
+      "image": "img/sejarah-tingkatan-2-bab1-2/S1_Q15.png"
     },
     {
       "q": "Berdasarkan jadual maklumat kerajaan, apakah Q?",
       "options": [
-        "Abad pertama",
         "Abad kesembilan",
-        "Abad ketujuh",
-        "Abad ke-13"
-      ],
-      "marks": 1,
-      "image": "img/sejarah-tingkatan-2-bab1-2/S1_Q19.png"
-    },
-    {
-      "q": "Berdasarkan jadual maklumat kerajaan, apakah R?",
-      "options": [
-        "Kota Trowulan",
-        "Sungai Mas",
-        "Indrapura",
-        "Palembang"
+        "Abad ke-13",
+        "Abad pertama",
+        "Abad ketujuh"
       ],
       "marks": 1,
       "image": "img/sejarah-tingkatan-2-bab1-2/S1_Q19.png"
@@ -160,21 +139,11 @@
       "image": "img/sejarah-tingkatan-2-bab1-2/S1_Q22.png"
     },
     {
-      "q": "Kerajaan Alam Melayu manakah yang berpusat di Sungai Mas dan Pangkalan Bujang?",
-      "options": [
-        "Gangga Nagara",
-        "Srivijaya",
-        "Funan",
-        "Kedah Tua"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Tokoh-tokoh mengemukakan pandangan yang hampir sama tentang aspek geografi Alam Melayu. Antara berikut, yang manakah kawasan yang dirangkumi? I. Malaysia II. Indonesia III. Selatan Thailand IV. Eropah Barat",
       "options": [
         "I, II dan III sahaja",
-        "I dan IV sahaja",
         "I, II, III dan IV",
+        "I dan IV sahaja",
         "II dan IV sahaja"
       ],
       "marks": 1
@@ -182,30 +151,60 @@
     {
       "q": "Sifat orang Melayu yang gemar belayar telah menyebabkan",
       "options": [
-        "Bahasa Melayu tidak lagi digunakan",
+        "Kerajaan di Alam Melayu dijajah oleh China",
+        "Perdagangan di Alam Melayu terhenti sepenuhnya",
         "Bahasa Melayu berkembang ke seluruh Alam Melayu",
-        "Kerajaan Alam Melayu dijajah",
-        "Perdagangan di Alam Melayu terhenti"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Walaupun penduduk Alam Melayu kini dibahagikan kepada beberapa buah negara, apakah yang masih kuat dalam kalangan mereka?",
-      "options": [
-        "Sistem pemerintahan yang sama",
-        "Ikatan keserumpunan bahasa dan budaya",
-        "Undang-undang yang sama",
-        "Mata wang yang sama"
+        "Bahasa Melayu tidak lagi digunakan di Alam Melayu"
       ],
       "marks": 1
     },
     {
       "q": "Kewujudan kerajaan Alam Melayu sejak abad pertama membuktikan bahawa",
       "options": [
-        "Alam Melayu mempunyai kerajaan yang sezaman dengan tamadun lain di dunia",
-        "Kerajaan Alam Melayu muncul selepas tamadun Eropah",
-        "Alam Melayu dijajah sejak abad pertama",
-        "Alam Melayu tidak mempunyai sejarah awal"
+        "Alam Melayu tidak mempunyai sejarah awal",
+        "Alam Melayu dijajah sejak abad pertama lagi",
+        "Alam Melayu muncul selepas tamadun Eropah",
+        "Alam Melayu sezaman dengan tamadun lain di dunia"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Perkataan \"lima\" dan \"mata\" hampir sama dalam banyak bahasa dari Madagaskar hingga Filipina. Bukti ini paling sesuai digunakan untuk menyokong idea bahawa",
+      "options": [
+        "penduduk kawasan itu berkongsi asal usul bahasa yang sama",
+        "penduduk kawasan itu menggunakan mata wang yang sama",
+        "penduduk kawasan itu belajar bahasa daripada orang Eropah",
+        "penduduk kawasan itu berada di bawah satu kerajaan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Kebanyakan kerajaan awal Alam Melayu berpusat di lembah sungai atau berhampiran laut. Apakah sebab yang paling menyeluruh?",
+      "options": [
+        "Lokasi itu tidak pernah mengalami banjir atau serangan",
+        "Lokasi itu memudahkan pertanian, pengangkutan dan perdagangan",
+        "Lokasi itu menjauhkan kerajaan daripada semua pedagang",
+        "Lokasi itu dipilih oleh ahli geografi dari Eropah"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Permukaan laut naik selepas zaman ais dan sebahagian Pentas Sunda tenggelam. Apakah kesan utama kepada penduduk Alam Melayu?",
+      "options": [
+        "Mereka kehilangan semua kemahiran bercucuk tanam",
+        "Mereka terpisah di pulau-pulau dan mahir belayar",
+        "Mereka berhenti menggunakan bahasa yang serumpun",
+        "Mereka berpindah ke benua Eropah melalui daratan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Penduduk Malaysia dan Indonesia tinggal di negara berbeza tetapi mempunyai bahasa dan budaya yang hampir sama. Bagaimanakah persamaan ini boleh dimanfaatkan?",
+      "options": [
+        "Mengeratkan kerjasama budaya dan pendidikan antara negara",
+        "Menghalang rakyat kedua-dua negara daripada berhubung",
+        "Menggantikan bahasa kebangsaan setiap negara",
+        "Menggabungkan semua undang-undang menjadi satu sahaja"
       ],
       "marks": 1
     }

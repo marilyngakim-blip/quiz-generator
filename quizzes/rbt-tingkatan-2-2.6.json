@@ -7,18 +7,18 @@
       "q": "Reka bentuk makanan ialah aktiviti",
       "options": [
         "merealisasikan idea kepada bentuk makanan secara kreatif",
-        "memasak makanan mengikut resipi asal tanpa perubahan",
+        "menjual makanan di pasar malam dengan harga murah",
         "menyimpan makanan di dalam peti sejuk dengan selamat",
-        "menjual makanan di pasar malam dengan harga murah"
+        "memasak makanan mengikut resipi asal tanpa perubahan"
       ],
       "marks": 1
     },
     {
       "q": "Keperluan makanan setiap individu dipengaruhi oleh faktor",
       "options": [
-        "pisau, ketuhar, pengukus dan periuk",
         "warna, saiz, bentuk dan tekstur",
         "harga, jenama, iklan dan kedai",
+        "pisau, ketuhar, pengukus dan periuk",
         "fisiologi, agama, budaya dan geografi"
       ],
       "marks": 1
@@ -26,8 +26,8 @@
     {
       "q": "Pisau yang paling banyak digunakan kerana mempunyai pelbagai fungsi ialah",
       "options": [
-        "pisau bulan sabit (mincing knife)",
         "pisau pengupas (peeling knife)",
+        "pisau bulan sabit (mincing knife)",
         "pisau tukang masak (chef's knife)",
         "pisau ukir (fruit carving knife)"
       ],
@@ -36,9 +36,9 @@
     {
       "q": "Alatan untuk mendapatkan bentuk bulat pada buah-buahan dan sayur-sayuran ialah",
       "options": [
-        "pisau bergerigi",
-        "parisian scoop",
         "redai kek",
+        "parisian scoop",
+        "pisau bergerigi",
         "pisau penyisih"
       ],
       "marks": 1
@@ -46,18 +46,18 @@
     {
       "q": "Antara berikut, yang manakah alatan menghias?",
       "options": [
-        "Pisau penyisih",
         "Pengukus elektrik",
+        "Pisau bergerigi",
         "Beg aising",
-        "Pisau bergerigi"
+        "Pisau penyisih"
       ],
       "marks": 1
     },
     {
       "q": "Lakaran ialah",
       "options": [
-        "gambar foto produk makanan yang telah siap dibuat",
         "lukisan akhir yang dihasilkan menggunakan perisian",
+        "gambar foto produk makanan yang telah siap dibuat",
         "lukisan awal yang dihasilkan dengan teknik lakaran bebas",
         "jadual kos bahan untuk menghasilkan sesuatu produk"
       ],
@@ -67,8 +67,8 @@
       "q": "Elemen reka bentuk tiga dimensi yang mempunyai ketinggian, kelebaran dan kedalaman ialah",
       "options": [
         "bentuk",
-        "rupa",
         "nilai",
+        "rupa",
         "garisan"
       ],
       "marks": 1
@@ -76,26 +76,15 @@
     {
       "q": "Pembungkusan makanan menggunakan kaedah sains dan teknologi untuk",
       "options": [
-        "menambah berat makanan supaya harganya lebih tinggi",
         "menukar rasa makanan supaya menjadi lebih manis",
         "menggantikan proses memasak makanan di rumah",
+        "menambah berat makanan supaya harganya lebih tinggi",
         "memelihara produk bagi tujuan pengedaran dan jualan"
       ],
       "marks": 1
     },
     {
-      "q": "Jadual menunjukkan beberapa alatan dan fungsinya. Apakah X?",
-      "options": [
-        "Menghias kek dengan krim aising",
-        "Memisahkan daging daripada tulang",
-        "Mengukir buah dan sayur-sayuran",
-        "Membentuk doh dan sayur berubi"
-      ],
-      "marks": 1,
-      "image": "img/rbt-tingkatan-2-2.6/S1_Q16.png"
-    },
-    {
-      "q": "Berdasarkan jadual yang sama, apakah alatan Y?",
+      "q": "Berdasarkan jadual, apakah alatan Y?",
       "options": [
         "Penerap (cutter)",
         "Pisau bulan sabit",
@@ -104,17 +93,6 @@
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.6/S1_Q16.png"
-    },
-    {
-      "q": "Rajah menunjukkan lima perkara penting semasa mereka bentuk makanan dalam pinggan. Apakah X?",
-      "options": [
-        "Harga",
-        "Jenama",
-        "Tipografi",
-        "Tekstur"
-      ],
-      "marks": 1,
-      "image": "img/rbt-tingkatan-2-2.6/S1_Q22.png"
     },
     {
       "q": "Rajah menunjukkan reka bentuk pembungkusan kerepek. Apakah elemen grafik P?",
@@ -128,6 +106,28 @@
       "image": "img/rbt-tingkatan-2-2.6/S1_Q24.png"
     },
     {
+      "q": "Jadual menunjukkan beberapa alatan dan fungsinya. Apakah X?",
+      "options": [
+        "Mengukir buah dan sayur-sayuran",
+        "Menghias kek dengan krim aising",
+        "Membentuk doh dan sayur berubi",
+        "Memisahkan daging daripada tulang"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.6/S1_Q16.png"
+    },
+    {
+      "q": "Rajah menunjukkan lima perkara penting semasa mereka bentuk makanan dalam pinggan. Apakah X?",
+      "options": [
+        "Tipografi",
+        "Tekstur",
+        "Harga",
+        "Jenama"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.6/S1_Q22.png"
+    },
+    {
       "q": "Berdasarkan rajah yang sama, apakah fungsi elemen Q?",
       "options": [
         "Menggambarkan produk yang dibungkus",
@@ -139,22 +139,12 @@
       "image": "img/rbt-tingkatan-2-2.6/S1_Q24.png"
     },
     {
-      "q": "Untuk mengelakkan lobak merah dan jagung bertukar warna semasa dimasak, tambahkan",
-      "options": [
-        "sedikit minyak masak",
-        "banyak garam kasar",
-        "sedikit cuka atau jus lemon",
-        "sedikit soda bikarbonat"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Rajah menunjukkan tahap penilaian reka bentuk makanan. Apakah X?",
       "options": [
-        "Tahap keupayaan penghasilan",
-        "Tahap pemasaran produk",
         "Tahap pembungkusan produk",
-        "Tahap pengedaran produk"
+        "Tahap pengedaran produk",
+        "Tahap keupayaan penghasilan",
+        "Tahap pemasaran produk"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.6/S1_Q29.png"
@@ -162,30 +152,10 @@
     {
       "q": "Antara berikut, yang manakah kepentingan reka bentuk makanan? I. Memenuhi keperluan psikologi dan sosial II. Memberi nilai tambah kepada produk III. Membuka peluang perniagaan IV. Menyentuh sensitiviti kaum dan agama",
       "options": [
-        "II dan IV sahaja",
+        "I, II dan III sahaja",
         "I dan IV sahaja",
-        "I, III dan IV sahaja",
-        "I, II dan III sahaja"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Mengapakah imej lebih baik digunakan pada pembungkusan berbanding teks yang panjang?",
-      "options": [
-        "Imej memanjangkan tarikh luput makanan di dalamnya",
-        "Imej mengurangkan berat bersih produk di dalamnya",
-        "Imej menggantikan keperluan label maklumat produk",
-        "Imej membawa maksud yang lebih tepat dan mudah difahami"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Dodol dan serunding dari kampung hendak dipasarkan ke peringkat antarabangsa. Apakah langkah yang paling sesuai?",
-      "options": [
-        "Jual tanpa pembungkusan supaya kelihatan lebih asli",
-        "Gunakan pembungkusan menarik dan label pelbagai bahasa",
-        "Gunakan satu bahasa tempatan sahaja pada label produk",
-        "Tambah lebih banyak bahan awet ke dalam produk itu"
+        "II dan IV sahaja",
+        "I, III dan IV sahaja"
       ],
       "marks": 1
     },
@@ -194,18 +164,48 @@
       "options": [
         "pengulangan",
         "pembahagian",
-        "penekanan",
-        "keringkasan"
+        "keringkasan",
+        "penekanan"
       ],
       "marks": 1
     },
     {
-      "q": "Mengapakah soda bikarbonat tidak digalakkan semasa memasak sayur-sayuran?",
+      "q": "Sebuah kedai mahu menghasilkan bekal untuk murid yang alah kepada kacang. Apakah tindakan yang paling penting?",
       "options": [
-        "Ia boleh memusnahkan kandungan vitamin",
-        "Ia menambah rasa manis pada sayur",
-        "Ia menambah kandungan protein sayur",
-        "Ia menjadikan warna sayur lebih terang"
+        "Mencetak imej kacang yang besar pada pembungkusan",
+        "Mengurangkan harga bekal supaya lebih ramai membeli",
+        "Menghias bekal dengan kacang supaya lebih menarik",
+        "Menyenaraikan ramuan dan mengelakkan penggunaan kacang"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mengapakah imej lebih baik digunakan pada pembungkusan berbanding teks yang panjang?",
+      "options": [
+        "Imej mengurangkan berat bersih produk di dalamnya",
+        "Imej membawa maksud yang lebih tepat dan mudah difahami",
+        "Imej menggantikan keperluan label maklumat produk",
+        "Imej memanjangkan tarikh luput makanan di dalamnya"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Dodol dan serunding dari kampung hendak dipasarkan ke peringkat antarabangsa. Apakah langkah yang paling sesuai?",
+      "options": [
+        "Tambah lebih banyak bahan awet ke dalam produk itu",
+        "Gunakan satu bahasa tempatan sahaja pada label produk",
+        "Gunakan pembungkusan menarik dan label pelbagai bahasa",
+        "Jual tanpa pembungkusan supaya kelihatan lebih asli"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Dua kerepek mempunyai rasa yang sama, tetapi kerepek P lebih laris kerana pembungkusannya kedap udara dan berlabel lengkap. Apakah rumusan terbaik?",
+      "options": [
+        "Pembungkusan mempengaruhi keyakinan dan mutu produk",
+        "Label yang lengkap menyebabkan kerepek cepat rosak",
+        "Rasa ialah satu-satunya faktor pembeli memilih produk",
+        "Pembungkusan hanya menambah kos tanpa sebarang faedah"
       ],
       "marks": 1
     }

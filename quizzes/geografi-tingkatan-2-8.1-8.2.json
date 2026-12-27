@@ -6,19 +6,19 @@
     {
       "q": "Berapakah panjang landasan kereta api di India?",
       "options": [
+        "847.7 km",
         "620 km",
-        "9 288 km",
         "66 687 km",
-        "847.7 km"
+        "9 288 km"
       ],
       "marks": 1
     },
     {
       "q": "Landasan Kereta Api Trans-Siberian menganjur dari Moscow ke",
       "options": [
+        "Beijing",
         "Shanghai",
         "Tokyo",
-        "Beijing",
         "Vladivostok"
       ],
       "marks": 1
@@ -26,9 +26,9 @@
     {
       "q": "Lapangan terbang manakah dikenali sebagai lapangan terbang terbaik di dunia?",
       "options": [
-        "Lapangan Terbang Antarabangsa Domodedovo Moscow",
         "Lapangan Terbang Antarabangsa Tokyo",
         "Lapangan Terbang Antarabangsa Dubai",
+        "Lapangan Terbang Antarabangsa Domodedovo Moscow",
         "Lapangan Terbang Antarabangsa Changi"
       ],
       "marks": 1
@@ -36,10 +36,10 @@
     {
       "q": "Lapangan terbang manakah unik kerana tapaknya wujud akibat penambakan laut?",
       "options": [
-        "Lapangan Terbang Antarabangsa Chengdu",
+        "Lapangan Terbang Antarabangsa Dubai",
         "Lapangan Terbang Antarabangsa Kuala Lumpur",
         "Lapangan Terbang Antarabangsa Hong Kong",
-        "Lapangan Terbang Antarabangsa Dubai"
+        "Lapangan Terbang Antarabangsa Chengdu"
       ],
       "marks": 1
     },
@@ -47,39 +47,39 @@
       "q": "Pelabuhan kontena terbesar di India ialah",
       "options": [
         "Pelabuhan Jawaharlal",
-        "Pelabuhan Singapura",
+        "Pelabuhan Tokyo",
         "Pelabuhan Hong Kong",
-        "Pelabuhan Tokyo"
+        "Pelabuhan Singapura"
       ],
       "marks": 1
     },
     {
       "q": "Pelabuhan Singapura mampu menampung kira-kira berapa buah kapal kontena pada satu-satu masa?",
       "options": [
-        "10 000",
+        "100",
         "500",
         "1 000",
-        "100"
+        "10 000"
       ],
       "marks": 1
     },
     {
       "q": "Lapangan terbang manakah merupakan hab penerbangan terbesar di China (tengah dan barat)?",
       "options": [
-        "Lapangan Terbang Antarabangsa Changi",
+        "Lapangan Terbang Antarabangsa Tokyo",
         "Lapangan Terbang Antarabangsa Chengdu",
         "Lapangan Terbang Antarabangsa Hong Kong",
-        "Lapangan Terbang Antarabangsa Tokyo"
+        "Lapangan Terbang Antarabangsa Changi"
       ],
       "marks": 1
     },
     {
       "q": "Lapangan Terbang Antarabangsa Domodedovo terletak di",
       "options": [
-        "Tokyo, Jepun",
+        "Dubai, UAE",
         "Chengdu, China",
         "Moscow, Rusia",
-        "Dubai, UAE"
+        "Tokyo, Jepun"
       ],
       "marks": 1
     },
@@ -88,8 +88,8 @@
       "options": [
         "Hokkaido, Honshu, Shikoku dan Kyushu",
         "Honshu, Luzon, Kyushu dan Jeju",
-        "Shikoku, Sakhalin, Kyushu dan Hainan",
-        "Hokkaido, Honshu, Taiwan dan Okinawa"
+        "Hokkaido, Honshu, Taiwan dan Okinawa",
+        "Shikoku, Sakhalin, Kyushu dan Hainan"
       ],
       "marks": 1
     },
@@ -98,16 +98,16 @@
       "options": [
         "Keretapi Tanah Melayu Berhad (KTMB)",
         "Japanese National Railways (JNR)",
-        "Dubai Airports",
-        "Jabatan Marin Hong Kong"
+        "Jabatan Marin Hong Kong",
+        "Dubai Airports"
       ],
       "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah keistimewaan kereta api berkelajuan tinggi Shinkansen? I. Menepati masa II. Kemalangan sifar sejak beroperasi selama 50 tahun III. Tahap keselesaan penumpang yang tinggi IV. Tambang percuma kepada semua penumpang",
       "options": [
-        "II, III dan IV sahaja",
         "I, II, III dan IV",
+        "II, III dan IV sahaja",
         "I dan IV sahaja",
         "I, II dan III sahaja"
       ],
@@ -117,59 +117,19 @@
       "q": "Sistem Maglev menggunakan",
       "options": [
         "Enjin wap yang menggunakan arang batu sebagai bahan api",
-        "Tenaga angin semata-mata untuk menggerakkan gerabak",
         "Enjin diesel berkuasa tinggi untuk memacu kereta api",
+        "Tenaga angin semata-mata untuk menggerakkan gerabak",
         "Daya elektromagnet untuk mengapung, memandu dan memacu enjin"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Terminal 3 Lapangan Terbang Antarabangsa Dubai dikhaskan untuk syarikat penerbangan",
-      "options": [
-        "Emirates",
-        "Malaysia Airlines",
-        "Cathay Pacific",
-        "Singapore Airlines"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Lapangan Terbang Antarabangsa Dubai menyediakan peluang pekerjaan kepada kira-kira",
-      "options": [
-        "9 juta penduduk",
-        "90 ribu penduduk",
-        "900 penduduk",
-        "9 ribu penduduk"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Pelabuhan Hong Kong berkedudukan strategik di",
-      "options": [
-        "Lautan Hindi yang bergelora dan berombak besar",
-        "Teluk Parsi yang cetek dan sempit di Asia Barat",
-        "Laut China Selatan yang terlindung secara semula jadi",
-        "Laut Jepun yang membeku sepanjang musim sejuk"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Proses pemunggahan kontena dan kargo di Pelabuhan Hong Kong mengambil masa purata",
-      "options": [
-        "10 jam",
-        "10 hari",
-        "1 jam",
-        "24 jam"
       ],
       "marks": 1
     },
     {
       "q": "Jadual di bawah menunjukkan bilangan penumpang di beberapa lapangan terbang utama di Asia pada tahun 2016. Lapangan terbang manakah mengendalikan 58.7 juta penumpang?",
       "options": [
-        "Chengdu",
         "Changi",
-        "Kuala Lumpur",
-        "Hong Kong"
+        "Chengdu",
+        "Hong Kong",
+        "Kuala Lumpur"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S17_Q30.png"
@@ -177,10 +137,10 @@
     {
       "q": "Jadual di bawah menunjukkan kelajuan kereta api berkelajuan tinggi di Asia. Berapakah jarak yang dilalui oleh kereta api Shinkansen dalam masa 2 jam?",
       "options": [
-        "500 km",
+        "700 km",
         "640 km",
         "160 km",
-        "700 km"
+        "500 km"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S17_Q31.png"
@@ -188,23 +148,63 @@
     {
       "q": "Mengapakah Shinkansen menjadi pilihan ramai penumpang di Jepun?",
       "options": [
-        "Menepati masa, selamat dan selesa",
-        "Hanya ada satu perkhidmatan sehari",
         "Tambangnya percuma",
-        "Bergerak perlahan"
+        "Bergerak perlahan",
+        "Menepati masa, selamat dan selesa",
+        "Hanya ada satu perkhidmatan sehari"
       ],
       "marks": 1
     },
     {
       "q": "Berdasarkan jadual bilangan penumpang 2016, lapangan terbang manakah mengendalikan penumpang paling ramai?",
       "options": [
-        "Changi",
-        "Kuala Lumpur",
+        "Dubai",
         "Hong Kong",
-        "Dubai"
+        "Changi",
+        "Kuala Lumpur"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S17_Q30.png"
+    },
+    {
+      "q": "Mengapakah lapangan terbang di Hong Kong dibina di atas kawasan penambakan laut?",
+      "options": [
+        "Laut di sekitarnya tidak digunakan oleh kapal",
+        "Tanah rata di daratannya sangat terhad",
+        "Tanah di laut lebih murah daripada tanah gurun",
+        "Kapal terbang perlu mendarat di atas air"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Barang segar perlu dihantar dari Jepun ke Dubai dalam masa sehari. Pengangkutan manakah paling sesuai?",
+      "options": [
+        "Kapal laut, kerana murah walaupun lambat",
+        "Kapal terbang, kerana cepat walaupun kosnya tinggi",
+        "Kereta api, kerana landasannya terus ke Dubai",
+        "Lori, kerana boleh melintasi laut dengan mudah"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Perjalanan sejauh 300 km mengambil masa satu jam dengan kereta api laju dan satu jam dengan kapal terbang. Mengapakah ramai memilih kereta api?",
+      "options": [
+        "Masa menunggu dan ke stesen lebih singkat",
+        "Kereta api laju tidak memerlukan tenaga elektrik",
+        "Tiket kereta api laju diberikan secara percuma",
+        "Kapal terbang tidak boleh mendarat di bandar besar"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Sebuah pelabuhan mengambil masa 10 jam untuk memunggah kontena, manakala pelabuhan lain mengambil masa 24 jam. Apakah kelebihan pelabuhan pertama?",
+      "options": [
+        "Lebih sedikit kapal mahu singgah di pelabuhan itu",
+        "Kapal perlu membayar kos menunggu yang tinggi",
+        "Barang lebih lambat sampai kepada pembeli",
+        "Lebih banyak kapal dapat dikendalikan setiap hari"
+      ],
+      "marks": 1
     }
   ]
 }

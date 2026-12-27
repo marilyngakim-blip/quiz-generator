@@ -7,8 +7,8 @@
       "q": "Akuaponik ialah teknologi pertanian yang menggabungkan",
       "options": [
         "akuakultur dan hidroponik",
-        "hidroponik dan ternakan lembu",
         "akuakultur dan pertanian tanah",
+        "hidroponik dan ternakan lembu",
         "fertigasi dan pertanian tanah"
       ],
       "marks": 1
@@ -16,9 +16,9 @@
     {
       "q": "Akuakultur bermaksud aktiviti",
       "options": [
-        "menapis air sisa daripada kilang",
-        "menternak hidupan akuatik seperti ikan",
         "menanam tanaman tanpa media tanah",
+        "menternak hidupan akuatik seperti ikan",
+        "menapis air sisa daripada kilang",
         "memproses makanan daripada ikan"
       ],
       "marks": 1
@@ -26,18 +26,18 @@
     {
       "q": "Hidroponik ialah aktiviti menanam tanaman",
       "options": [
-        "di kawasan tanah tinggi",
         "di dalam tanah liat",
+        "dengan baja kimia sahaja",
         "tanpa media tanah",
-        "dengan baja kimia sahaja"
+        "di kawasan tanah tinggi"
       ],
       "marks": 1
     },
     {
       "q": "Kadar ammonia yang tinggi di dalam air akan",
       "options": [
-        "menjernihkan air di dalam kolam",
         "menambah oksigen di dalam air",
+        "menjernihkan air di dalam kolam",
         "menyuburkan ikan dengan cepat",
         "menjadi racun kepada ikan"
       ],
@@ -46,9 +46,9 @@
     {
       "q": "Tangki ikan yang berwarna gelap digunakan untuk",
       "options": [
-        "menarik perhatian ikan kepada makanan",
-        "mempercepat pertumbuhan tanaman",
         "menambah suhu air di dalam kolam",
+        "mempercepat pertumbuhan tanaman",
+        "menarik perhatian ikan kepada makanan",
         "menghalang pertumbuhan lumut"
       ],
       "marks": 1
@@ -57,9 +57,9 @@
       "q": "Alat dalam sistem Ebb & Flow yang mengalirkan air keluar dari media penanaman apabila penuh ialah",
       "options": [
         "loceng sifon",
+        "pam udara",
         "tee sama",
-        "batu udara",
-        "pam udara"
+        "batu udara"
       ],
       "marks": 1
     },
@@ -67,8 +67,8 @@
       "q": "Media penanaman yang boleh digunakan dalam sistem NFT ialah",
       "options": [
         "pecahan genting dan hidroton",
-        "tanah liat dan pasir",
         "batu kerikil dan arang",
+        "tanah liat dan pasir",
         "rock wool atau kain flanel"
       ],
       "marks": 1
@@ -76,31 +76,20 @@
     {
       "q": "Model yang dibina menyerupai produk sebenar dan berfungsi mengikut tujuan asal ialah model",
       "options": [
-        "statik",
+        "awal 3D",
         "berfungsi sepenuhnya",
         "separa berfungsi",
-        "awal 3D"
+        "statik"
       ],
       "marks": 1
     },
     {
       "q": "Rajah menunjukkan kitaran dalam sistem akuaponik. Apakah P?",
       "options": [
+        "Serangga",
         "Kulat",
-        "Lumut",
         "Bakteria",
-        "Serangga"
-      ],
-      "marks": 1,
-      "image": "img/rbt-tingkatan-2-2.5/S1_Q16.png"
-    },
-    {
-      "q": "Berdasarkan rajah yang sama, apakah X yang diserap oleh tanaman sebagai nutrien?",
-      "options": [
-        "Nitrat",
-        "Oksigen",
-        "Ammonia",
-        "Karbon dioksida"
+        "Lumut"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.5/S1_Q16.png"
@@ -108,8 +97,8 @@
     {
       "q": "Rajah menunjukkan proses penguraian ammonia oleh bakteria. Apakah X?",
       "options": [
-        "Nitrat",
         "Nitrit",
+        "Nitrat",
         "Oksigen",
         "Urea"
       ],
@@ -117,23 +106,23 @@
       "image": "img/rbt-tingkatan-2-2.5/S1_Q18.png"
     },
     {
-      "q": "Rajah menunjukkan sebuah sistem akuaponik. Apakah fungsi P?",
+      "q": "Berdasarkan rajah yang sama, apakah X yang diserap oleh tanaman sebagai nutrien?",
       "options": [
-        "Menapis pepejal daripada air di dalam tangki",
-        "Membekalkan nitrat terus kepada akar tanaman",
-        "Memindahkan air dari tangki ikan ke bekas tanaman",
-        "Memegang tanaman supaya tumbuh dengan tegak"
+        "Oksigen",
+        "Nitrat",
+        "Ammonia",
+        "Karbon dioksida"
       ],
       "marks": 1,
-      "image": "img/rbt-tingkatan-2-2.5/S1_Q21.png"
+      "image": "img/rbt-tingkatan-2-2.5/S1_Q16.png"
     },
     {
-      "q": "Berdasarkan rajah yang sama, sistem akuaponik itu dilaksanakan secara",
+      "q": "Rajah menunjukkan sebuah sistem akuaponik. Apakah fungsi P?",
       "options": [
-        "takungan",
-        "kitaran",
-        "fertigasi",
-        "konvensional"
+        "Memegang tanaman supaya tumbuh dengan tegak",
+        "Menapis pepejal daripada air di dalam tangki",
+        "Memindahkan air dari tangki ikan ke bekas tanaman",
+        "Membekalkan nitrat terus kepada akar tanaman"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.5/S1_Q21.png"
@@ -141,10 +130,10 @@
     {
       "q": "Jadual menunjukkan ciri tiga model sistem akuaponik. Apakah X?",
       "options": [
-        "Ebb & Flow",
-        "Chinampa",
         "Akuakultur",
-        "Fertigasi"
+        "Ebb & Flow",
+        "Fertigasi",
+        "Chinampa"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.5/S1_Q27.png"
@@ -152,10 +141,10 @@
     {
       "q": "Berdasarkan jadual yang sama, apakah ciri Y?",
       "options": [
-        "Menggunakan loceng sifon untuk menapis air kolam",
-        "Menggunakan tanah sebagai media utama bagi tanaman",
         "Tanpa media, akar menyentuh lapisan air yang mengalir",
-        "Air bertakung lama di dalam bekas tanaman yang dalam"
+        "Air bertakung lama di dalam bekas tanaman yang dalam",
+        "Menggunakan tanah sebagai media utama bagi tanaman",
+        "Menggunakan loceng sifon untuk menapis air kolam"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.5/S1_Q27.png"
@@ -163,21 +152,41 @@
     {
       "q": "Jadual menunjukkan maklumat kos sebuah projek akuaponik. Hitung kos pengeluaran projek itu.",
       "options": [
-        "RM 95.00",
         "RM 110.00",
-        "RM 115.00",
-        "RM 125.00"
+        "RM 95.00",
+        "RM 125.00",
+        "RM 115.00"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.5/S1_Q31.png"
     },
     {
+      "q": "Antara berikut, yang manakah kelebihan akuaponik? I. Menjimatkan ruang II. Menghasilkan ikan dan sayur serentak III. Kos tenaga kerja lebih rendah IV. Memerlukan banyak baja kimia",
+      "options": [
+        "II dan IV sahaja",
+        "I dan IV sahaja",
+        "I, III dan IV sahaja",
+        "I, II dan III sahaja"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Bekalan elektrik terputus dan pam sistem akuaponik berhenti selama dua hari. Apakah kesan paling mungkin?",
+      "options": [
+        "Tanaman mendapat lebih banyak nutrien dan tumbuh lebih cepat",
+        "Ammonia terkumpul di dalam tangki dan ikan mungkin mati",
+        "Air di dalam tangki menjadi lebih jernih dan sejuk",
+        "Bakteria menghasilkan lebih banyak oksigen untuk ikan"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Berdasarkan jadual yang sama, berapakah kos upah projek itu?",
       "options": [
-        "RM 6.00",
-        "RM 30.00",
         "RM 10.00",
-        "RM 15.00"
+        "RM 6.00",
+        "RM 15.00",
+        "RM 30.00"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.5/S1_Q31.png"
@@ -185,30 +194,20 @@
     {
       "q": "Akar tanaman dalam sistem Raft mudah reput. Apakah punca masalah ini?",
       "options": [
-        "Kekurangan ammonia di dalam air kolam ikan",
+        "Akar terendam sesuai untuk bakteria patogenik",
         "Media tanaman terlalu keras untuk ditembusi akar",
         "Akar tidak menerima air yang mencukupi setiap hari",
-        "Akar terendam sesuai untuk bakteria patogenik"
+        "Kekurangan ammonia di dalam air kolam ikan"
       ],
       "marks": 1
     },
     {
-      "q": "Antara berikut, yang manakah kelebihan akuaponik? I. Menjimatkan ruang II. Menghasilkan ikan dan sayur serentak III. Kos tenaga kerja lebih rendah IV. Memerlukan banyak baja kimia",
+      "q": "Daun tanaman akuaponik menjadi kuning walaupun ikan sihat. Ujian menunjukkan ammonia tinggi tetapi nitrat rendah. Apakah punca yang paling mungkin?",
       "options": [
-        "I, II dan III sahaja",
-        "I dan IV sahaja",
-        "II dan IV sahaja",
-        "I, III dan IV sahaja"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Kriteria penilaian ergonomik bagi model akuaponik merujuk kepada",
-      "options": [
-        "kos bahan dan keuntungan projek",
-        "keaslian dan kreativiti idea reka bentuk",
-        "keselesaan dan keselamatan pengguna",
-        "nilai estetika dan penampilan model"
+        "Bilangan tanaman di dalam sistem terlalu sedikit",
+        "Media penanaman mengandungi terlalu banyak nitrat",
+        "Bakteria pengurai di dalam sistem tidak mencukupi",
+        "Pam mengalirkan air dengan terlalu lancar"
       ],
       "marks": 1
     }

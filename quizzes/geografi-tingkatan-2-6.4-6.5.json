@@ -16,8 +16,8 @@
     {
       "q": "Apakah maksud e-dagang?",
       "options": [
-        "Urusan rakyat dengan agensi kerajaan melalui Internet",
         "Mesyuarat secara maya melalui rangkaian telekomunikasi",
+        "Urusan rakyat dengan agensi kerajaan melalui Internet",
         "Urusan perniagaan melalui rangkaian komputer atau Internet",
         "Perkhidmatan kesihatan oleh doktor pakar secara jarak jauh"
       ],
@@ -26,10 +26,10 @@
     {
       "q": "Perkhidmatan telekesihatan membolehkan",
       "options": [
-        "Doktor pakar membuat lawatan ke rumah setiap pesakit",
         "Pesakit menonton siaran langsung televisyen di wad",
+        "Pesakit membeli ubat di farmasi berhampiran rumah",
         "Pesakit diperiksa oleh doktor pakar secara jarak jauh",
-        "Pesakit membeli ubat di farmasi berhampiran rumah"
+        "Doktor pakar membuat lawatan ke rumah setiap pesakit"
       ],
       "marks": 1
     },
@@ -38,18 +38,18 @@
       "options": [
         "Interaksi secara maya",
         "Pemeriksaan kesihatan di klinik",
-        "Penghantaran surat",
-        "Pembelian barang di kedai"
+        "Pembelian barang di kedai",
+        "Penghantaran surat"
       ],
       "marks": 1
     },
     {
       "q": "Apakah maksud etika?",
       "options": [
-        "Peraturan lalu lintas yang perlu dipatuhi oleh setiap pemandu",
+        "Undang-undang jenayah yang dikuatkuasakan oleh pihak polis",
         "Teknologi komunikasi terkini yang digunakan dalam kehidupan harian",
         "Prinsip dan tatacara moral atau nilai akhlak yang menjadi pegangan",
-        "Undang-undang jenayah yang dikuatkuasakan oleh pihak polis"
+        "Peraturan lalu lintas yang perlu dipatuhi oleh setiap pemandu"
       ],
       "marks": 1
     },
@@ -66,40 +66,40 @@
     {
       "q": "Melalui konsep dunia tanpa sempadan,",
       "options": [
-        "Telefon talian tetap digunakan semula oleh semua penduduk dunia",
-        "Maklumat dapat diperoleh dengan mudah dan cepat melalui Internet",
         "Semua sempadan negara dihapuskan dan pasport tidak diperlukan",
+        "Maklumat dapat diperoleh dengan mudah dan cepat melalui Internet",
+        "Telefon talian tetap digunakan semula oleh semua penduduk dunia",
         "Pengangkutan udara tidak lagi diperlukan untuk melancong"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Multimedia interaktif membantu dengan cara",
-      "options": [
-        "Menyebarkan khabar angin",
-        "Mengganggu sistem komunikasi",
-        "Mencuri maklumat peribadi",
-        "Memudahkan sistem pembelajaran"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Perkembangan pesat telekomunikasi dalam pelbagai sektor telah",
-      "options": [
-        "Mengurangkan semua peluang pekerjaan",
-        "Menghapuskan e-dagang",
-        "Menutup semua kedai",
-        "Mewujudkan banyak peluang pekerjaan"
       ],
       "marks": 1
     },
     {
       "q": "Seksyen 211 Akta Komunikasi dan Multimedia 1998 berkaitan dengan",
       "options": [
-        "Pembinaan stesen satelit",
-        "Larangan terhadap pemberian kandungan jelik",
+        "Pengecualian cukai syarikat ICT",
         "Penggunaan tidak wajar kemudahan rangkaian",
-        "Pengecualian cukai syarikat ICT"
+        "Pembinaan stesen satelit",
+        "Larangan terhadap pemberian kandungan jelik"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Menghargai hasil karya orang lain bermaksud",
+      "options": [
+        "Menjual karya orang lain",
+        "Menyalin karya tanpa kebenaran",
+        "Menukar nama penulis asal",
+        "Tidak melakukan aktiviti plagiat"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Alat telekomunikasi sepatutnya digunakan untuk",
+      "options": [
+        "Menyebarkan khabar angin",
+        "Hal-hal yang bermanfaat",
+        "Mengganggu orang lain",
+        "Mencuri maklumat"
       ],
       "marks": 1
     },
@@ -107,39 +107,19 @@
       "q": "Antara berikut, yang manakah contoh kesan negatif telekomunikasi?",
       "options": [
         "Maklumat berunsur keganasan, hasutan dan khabar angin sukar ditapis",
+        "Pesakit di pedalaman diperiksa oleh doktor pakar secara jarak jauh",
         "Rakyat dapat berurusan dengan agensi kerajaan dengan mudah dan cepat",
-        "Urusan jual beli barangan dapat dibuat secara atas talian",
-        "Pesakit di pedalaman diperiksa oleh doktor pakar secara jarak jauh"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Menghargai hasil karya orang lain bermaksud",
-      "options": [
-        "Menukar nama penulis asal",
-        "Tidak melakukan aktiviti plagiat",
-        "Menyalin karya tanpa kebenaran",
-        "Menjual karya orang lain"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Perkhidmatan e-kerajaan membolehkan rakyat",
-      "options": [
-        "Menonton siaran televisyen satelit secara percuma di rumah",
-        "Berurusan dengan agensi kerajaan secara lebih mudah dan cepat",
-        "Membeli barang dari luar negara tanpa membayar cukai",
-        "Bermain permainan maya bersama rakan dari seluruh dunia"
+        "Urusan jual beli barangan dapat dibuat secara atas talian"
       ],
       "marks": 1
     },
     {
       "q": "Jadual di bawah menunjukkan kesan telekomunikasi terhadap pembangunan negara. Apakah X?",
       "options": [
-        "Telekesihatan",
         "Maklumat tidak tepat",
-        "Pencurian maklumat",
-        "Penyebaran hasutan"
+        "Telekesihatan",
+        "Penyebaran hasutan",
+        "Pencurian maklumat"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S13_Q27.png"
@@ -147,39 +127,19 @@
     {
       "q": "Antara tindakan berikut, yang manakah melanggar etika?",
       "options": [
-        "Berkongsi kata laluan akaun dengan orang yang tidak dikenali",
         "Menghormati hak cipta dengan menyatakan sumber karya orang lain",
+        "Berkongsi kata laluan akaun dengan orang yang tidak dikenali",
         "Menggunakan bahasa yang sopan semasa berkomunikasi di media sosial",
         "Menyemak kesahihan berita sebelum berkongsi dengan orang lain"
       ],
       "marks": 1
     },
     {
-      "q": "Alat telekomunikasi sepatutnya digunakan untuk",
-      "options": [
-        "Mengganggu orang lain",
-        "Menyebarkan khabar angin",
-        "Hal-hal yang bermanfaat",
-        "Mencuri maklumat"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Ali menerima mesej berita yang mengejutkan dalam kumpulan WhatsApp. Apakah tindakan yang paling beretika?",
-      "options": [
-        "Menambah komen yang menghasut",
-        "Menyemak kesahihan berita sebelum berkongsi",
-        "Menyebarkan dengan nama orang lain",
-        "Berkongsi kepada semua kenalan dengan segera"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Jadual di bawah menunjukkan empat situasi penggunaan telekomunikasi. Situasi manakah menunjukkan perkhidmatan telekesihatan?",
       "options": [
-        "P",
-        "S",
         "Q",
+        "S",
+        "P",
         "R"
       ],
       "marks": 1,
@@ -188,10 +148,10 @@
     {
       "q": "Berdasarkan jadual situasi, situasi R ialah contoh",
       "options": [
-        "e-kerajaan",
-        "Telekesihatan",
+        "e-dagang",
         "Telesidang",
-        "e-dagang"
+        "Telekesihatan",
+        "e-kerajaan"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S13_Q33.png"
@@ -199,10 +159,50 @@
     {
       "q": "Akaun media sosial Ravi digodam dan maklumat peribadinya dicuri. Ini menunjukkan kesan",
       "options": [
-        "Positif, iaitu dunia tanpa sempadan dan maklumat pantas",
-        "Negatif, iaitu pencemaran bunyi dan pencemaran udara",
         "Positif, iaitu e-dagang dan e-perbankan yang lebih mudah",
-        "Negatif, iaitu pencerobohan dan pencurian maklumat"
+        "Negatif, iaitu pencemaran bunyi dan pencemaran udara",
+        "Negatif, iaitu pencerobohan dan pencurian maklumat",
+        "Positif, iaitu dunia tanpa sempadan dan maklumat pantas"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Sebuah laman web menawarkan telefon baharu pada harga RM50 dan meminta nombor kad bank melalui mesej. Apakah tindakan terbaik?",
+      "options": [
+        "Menghantar salinan kad pengenalan kepada penjual",
+        "Tidak memberikan maklumat dan melaporkan laman itu",
+        "Berkongsi tawaran itu dengan semua rakan",
+        "Memberikan nombor kad sebelum tawaran tamat"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Sebuah kedai runcit mula menjual barangan melalui Internet. Kesan manakah paling mungkin berlaku?",
+      "options": [
+        "Persaingannya hilang kerana semua pembeli berada dekat",
+        "Perniagaannya tidak lagi memerlukan khidmat penghantaran",
+        "Pasarannya bertambah luas tetapi persaingannya juga meningkat",
+        "Pasarannya terhad kepada penduduk di kawasan itu sahaja"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Murid menggunakan telefon sehingga lewat malam dan keputusan pelajarannya merosot. Penyelesaian manakah paling seimbang?",
+      "options": [
+        "Melarang semua murid menggunakan Internet selamanya",
+        "Membiarkan murid menggunakan telefon tanpa had",
+        "Membeli telefon baharu yang lebih canggih",
+        "Menetapkan had masa penggunaan setiap hari"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Ali menerima mesej berita yang mengejutkan dalam kumpulan WhatsApp. Apakah tindakan yang paling beretika?",
+      "options": [
+        "Berkongsi kepada semua kenalan dengan segera",
+        "Menyebarkan dengan nama orang lain",
+        "Menambah komen yang menghasut",
+        "Menyemak kesahihan berita sebelum berkongsi"
       ],
       "marks": 1
     }

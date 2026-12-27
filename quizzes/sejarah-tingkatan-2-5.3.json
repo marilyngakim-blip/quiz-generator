@@ -6,10 +6,10 @@
     {
       "q": "Lopez de Sequeira tiba di Melaka pada",
       "options": [
-        "10 Ogos 1511",
+        "25 Julai 1511",
         "24 Ogos 1511",
         "11 September 1509",
-        "25 Julai 1511"
+        "10 Ogos 1511"
       ],
       "marks": 1
     },
@@ -24,41 +24,21 @@
       "marks": 1
     },
     {
-      "q": "Berapa kalikah Portugis menyerang Melaka pada tahun 1511?",
-      "options": [
-        "Dua kali",
-        "Sekali",
-        "Lima kali",
-        "Tiga kali"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Kesultanan Melayu Melaka yang berpusat di Melaka berakhir pada",
       "options": [
+        "11 September 1509",
         "10 Ogos 1511",
         "25 Julai 1511",
-        "24 Ogos 1511",
-        "11 September 1509"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Antara berikut, yang manakah matlamat Portugis datang ke Alam Melayu? I. Kekayaan II. Membantu pedagang Islam III. Kemasyhuran IV. Keagamaan",
-      "options": [
-        "I dan III sahaja",
-        "II, III dan IV sahaja",
-        "I, III dan IV sahaja",
-        "I, II dan IV sahaja"
+        "24 Ogos 1511"
       ],
       "marks": 1
     },
     {
       "q": "Apakah maksud lancaran?",
       "options": [
-        "Sejenis perahu yang bergerak laju",
-        "Sejenis cukai pelabuhan",
         "Sejenis meriam besar",
+        "Sejenis cukai pelabuhan",
+        "Sejenis perahu yang bergerak laju",
         "Sejenis kubu pertahanan"
       ],
       "marks": 1
@@ -66,20 +46,81 @@
     {
       "q": "Legasi kegemilangan Kesultanan Melayu Melaka kemudiannya diteruskan oleh",
       "options": [
-        "Kesultanan Johor Riau",
-        "Kerajaan Pasai",
+        "Kesultanan Acheh",
         "Kerajaan Majapahit",
-        "Kerajaan Siam"
+        "Kesultanan Johor Riau",
+        "Kerajaan Pasai"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Selain mengawal perdagangan rempah, Portugis ingin",
+      "options": [
+        "Menyebarkan agama Kristian di Alam Melayu",
+        "Menyebarkan agama Islam kepada pedagang",
+        "Membina candi dan stupa di sekitar Melaka",
+        "Mengahwinkan puteri mereka dengan sultan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Antara tahun 1515 hingga 1519, Sultan Mahmud Shah melakukan",
+      "options": [
+        "Tiga serangan untuk mendapatkan semula Melaka",
+        "Perkahwinan dengan seorang puteri Portugis",
+        "Perjanjian damai dengan Portugis di Melaka",
+        "Pembinaan sebuah kota baharu di dalam Melaka"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Garis masa di bawah menunjukkan peristiwa selepas kedatangan Portugis. Apakah peristiwa X pada tahun 1526?",
+      "options": [
+        "Lopez de Sequeira tiba di pelabuhan Melaka",
+        "Sultan Mahmud Shah mangkat di Kampar",
+        "Kesultanan Johor Riau diasaskan di Pekan Tua",
+        "Pusat pemerintahan di Bentan dimusnahkan Portugis"
+      ],
+      "marks": 1,
+      "image": "img/sejarah-tingkatan-2/S5_Q24.png"
+    },
+    {
+      "q": "Perkataan 'kekayaan' sebagai matlamat Portugis merujuk kepada usaha",
+      "options": [
+        "Menyebarkan agama Kristian",
+        "Menguasai perdagangan rempah",
+        "Mendapat nama yang masyhur",
+        "Membina candi"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Kekalahan Melaka kepada Portugis bukan bermakna berakhirnya pemerintahan Kesultanan Melayu Melaka. Apakah buktinya?",
+      "options": [
+        "Portugis menyerahkan semula Melaka pada 1511",
+        "Sultan Mahmud Shah berpindah ke Portugal",
+        "Legasinya diteruskan oleh Kesultanan Johor Riau",
+        "Melaka tidak pernah diserang oleh Portugis"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Antara berikut, yang manakah matlamat Portugis datang ke Alam Melayu? I. Kekayaan II. Membantu pedagang Islam III. Kemasyhuran IV. Keagamaan",
+      "options": [
+        "I, III dan IV sahaja",
+        "II, III dan IV sahaja",
+        "I, II dan IV sahaja",
+        "I dan III sahaja"
       ],
       "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah faktor dalaman kejatuhan Melaka? I. Masalah kepimpinan II. Masalah perpaduan III. Kegagalan rundingan dengan Portugis IV. Kelengkapan senjata Portugis",
       "options": [
-        "II dan IV sahaja",
         "I dan III sahaja",
-        "III dan IV sahaja",
-        "I dan II sahaja"
+        "I dan II sahaja",
+        "II dan IV sahaja",
+        "III dan IV sahaja"
       ],
       "marks": 1
     },
@@ -87,122 +128,81 @@
       "q": "Mengapakah askar upahan dari luar melemahkan pertahanan Melaka?",
       "options": [
         "Mereka menjadi pembesar",
+        "Mereka terlalu taat setia",
         "Mereka tidak taat setia kepada Melaka",
-        "Mereka mahir menggunakan meriam",
-        "Mereka terlalu taat setia"
+        "Mereka mahir menggunakan meriam"
       ],
       "marks": 1
-    },
-    {
-      "q": "Selain mengawal perdagangan rempah, Portugis ingin",
-      "options": [
-        "Membina candi di Melaka",
-        "Menjalinkan hubungan perkahwinan dengan Melaka",
-        "Menyebarkan agama Kristian dan menghapuskan penguasaan pedagang Islam",
-        "Menyebarkan agama Islam"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Pertahanan Melaka di kawasan pantai diperteguhkan dengan",
-      "options": [
-        "Kayu-kayan, meriam dan peti-peti berisi serbuk peluru",
-        "Kapal jong dan bahtera",
-        "Candi dan stupa",
-        "Sawah padi dan baray"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Antara tahun 1515 hingga 1519, Sultan Mahmud Shah melakukan",
-      "options": [
-        "Pembinaan kota baharu di Melaka",
-        "Tiga kali serangan untuk mendapatkan semula Melaka",
-        "Perkahwinan dengan puteri Portugis",
-        "Perjanjian damai dengan Portugis"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Garis masa di bawah menunjukkan peristiwa selepas kedatangan Portugis. Apakah peristiwa X pada tahun 1526?",
-      "options": [
-        "Lopez de Sequeira tiba di Melaka",
-        "Sultan Mahmud Shah mangkat di Kampar",
-        "Pusat pemerintahan Sultan Mahmud Shah di Bentan dimusnahkan oleh Portugis",
-        "Kesultanan Johor Riau diasaskan di Pekan Tua"
-      ],
-      "marks": 1,
-      "image": "img/sejarah-tingkatan-2/S5_Q24.png"
     },
     {
       "q": "Rajah di bawah menunjukkan perjalanan Sultan Mahmud Shah selepas berundur dari Melaka. Apakah tempat X?",
       "options": [
-        "Johor Lama",
-        "Kampar",
         "Pahang",
-        "Acheh"
+        "Kampar",
+        "Acheh",
+        "Johor Lama"
       ],
       "marks": 1,
       "image": "img/sejarah-tingkatan-2/S5_Q25.png"
     },
     {
-      "q": "Askar tempatan Melaka digambarkan mempunyai",
-      "options": [
-        "Semangat keperwiraan yang tinggi",
-        "Sikap tidak peduli",
-        "Tiada senjata langsung",
-        "Semangat yang lemah"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Perkataan 'kekayaan' sebagai matlamat Portugis merujuk kepada usaha",
-      "options": [
-        "Membina candi",
-        "Mendapat nama yang masyhur",
-        "Menyebarkan agama Kristian",
-        "Menguasai perdagangan rempah"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Kekalahan Melaka kepada Portugis bukan bermakna berakhirnya pemerintahan Kesultanan Melayu Melaka. Apakah buktinya?",
-      "options": [
-        "Melaka tidak pernah diserang",
-        "Portugis menyerahkan semula Melaka pada 1511",
-        "Sultan Mahmud Shah memerintah Portugal",
-        "Sultan Mahmud Shah terus berjuang dan legasinya diteruskan oleh Kesultanan Johor Riau"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Apakah iktibar utama daripada kejatuhan Melaka?",
       "options": [
-        "Kepentingan bergantung kepada askar upahan",
-        "Kepentingan memelihara perpaduan untuk mengelakkan perpecahan",
-        "Kepentingan bersaing sesama pembesar",
-        "Kepentingan membenarkan rasuah"
+        "Memelihara perpaduan supaya tidak berpecah belah",
+        "Bergantung kepada askar upahan dari luar",
+        "Bersaing sesama pembesar untuk berkuasa",
+        "Membenarkan rasuah dalam pentadbiran"
       ],
       "marks": 1
     },
     {
       "q": "Berdasarkan garis masa, berapa tahunkah Sultan Mahmud Shah terus berjuang selepas Melaka jatuh sehingga baginda mangkat?",
       "options": [
-        "17 tahun",
-        "19 tahun",
         "15 tahun",
-        "2 tahun"
+        "19 tahun",
+        "2 tahun",
+        "17 tahun"
       ],
       "marks": 1,
       "image": "img/sejarah-tingkatan-2/S5_Q24.png"
     },
     {
-      "q": "Penggunaan tentera bergajah oleh Melaka menunjukkan bahawa Melaka",
+      "q": "Portugis hanya berjaya menawan Melaka pada serangan ketiga. Apakah yang dapat disimpulkan tentang Melaka?",
       "options": [
-        "Tidak menghadapi sebarang serangan",
-        "Menggunakan kekuatan tempatan untuk mempertahankan negeri",
-        "Tidak mempunyai tentera",
-        "Membeli tentera dari Portugis"
+        "Melaka menyerah kalah tanpa peperangan",
+        "Melaka mendapat bantuan tentera Belanda",
+        "Tentera Melaka tidak mempunyai sebarang senjata",
+        "Tentera Melaka memberikan tentangan yang hebat"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Masalah perpaduan pembesar dan askar upahan yang tidak setia melemahkan Melaka. Tindakan manakah paling berkesan untuk mengelakkan kelemahan ini?",
+      "options": [
+        "Menambah bilangan askar upahan dari negara luar",
+        "Memupuk kesetiaan dan menyelesaikan perselisihan pembesar",
+        "Membenarkan pembesar mengutip cukai sendiri",
+        "Mengurangkan pertahanan di kawasan pantai"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Selepas Portugis menguasai Melaka, ramai pedagang Islam beralih ke Acheh dan Johor. Apakah kesan paling mungkin kepada Melaka?",
+      "options": [
+        "Kepentingan Melaka sebagai pusat perdagangan merosot",
+        "Pendapatan cukai pelabuhan Melaka meningkat dengan cepat",
+        "Melaka menjadi pusat penyebaran Islam yang lebih besar",
+        "Kapal dari Gujerat bertambah di pelabuhan Melaka"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Pada pendapat anda, mengapakah perjuangan Sultan Mahmud Shah selepas 1511 patut dicontohi?",
+      "options": [
+        "Baginda bekerjasama dengan Portugis untuk berdagang",
+        "Baginda tidak berputus asa untuk mendapatkan semula Melaka",
+        "Baginda meninggalkan rakyat dan berpindah ke India",
+        "Baginda menyerahkan semua wilayah tanpa berperang"
       ],
       "marks": 1
     }

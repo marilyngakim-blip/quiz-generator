@@ -6,8 +6,8 @@
     {
       "q": "Rajah di bawah menunjukkan bentuk muka bumi di Sarawak dan Sabah. Apakah X?",
       "options": [
-        "Pulau",
         "Tanah tinggi",
+        "Pulau",
         "Delta",
         "Lembah sungai"
       ],
@@ -18,9 +18,9 @@
       "q": "Antara kegiatan ekonomi kaum di pedalaman Sabah ialah",
       "options": [
         "Mengutip sarang burung",
-        "Perusahaan sagu",
         "Membuat perahu lepa",
-        "Menangkap ikan di laut"
+        "Menangkap ikan di laut",
+        "Perusahaan sagu"
       ],
       "marks": 1
     },
@@ -28,39 +28,89 @@
       "q": "Kaum Bidayuh berasal dari",
       "options": [
         "Sungkung, Kalimantan",
-        "Sungai Kapuas",
         "Zamboanga",
-        "Sungai Kayan"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Antara berikut, yang manakah kaum yang tergolong dalam Orang Ulu? I. Kayan II. Kenyah III. Iban IV. Kelabit",
-      "options": [
-        "I, II, III dan IV",
-        "II dan III sahaja",
-        "I dan III sahaja",
-        "I, II dan IV sahaja"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Nama Murut yang diberikan oleh orang Brunei bermaksud",
-      "options": [
-        "Pedagang dari Sulu",
-        "Petani pedalaman",
-        "Orang pesisir pantai",
-        "Orang bukit atau orang dari pedalaman pergunungan"
+        "Sungai Kayan",
+        "Sungai Kapuas"
       ],
       "marks": 1
     },
     {
       "q": "Kaum Suluk berasal dari",
       "options": [
-        "Johor",
-        "Kepulauan Sulu",
         "Sungai Kapuas",
-        "Sungkung"
+        "Johor",
+        "Sungkung",
+        "Kepulauan Sulu"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Perayaan Gawai Dayak dirayakan oleh kaum",
+      "options": [
+        "Kadazandusun, Murut dan Rungus",
+        "Bajau, Suluk dan Iranun",
+        "Bisaya, Kadayan dan Melayu",
+        "Iban, Bidayuh dan Orang Ulu"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Keunikan kaum Bajau/Sama di pantai barat Sabah ialah budaya",
+      "options": [
+        "Membina rumah tinggi",
+        "Menunggang kuda",
+        "Menenun pua kumbu",
+        "Membuat terendak"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Keringkam merupakan kerja tangan kaum Melayu yang disulam dengan",
+      "options": [
+        "Daun serdang",
+        "Benang emas, perak dan tembaga",
+        "Manik dan bulu burung",
+        "Kulit kayu"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Kain dastar yang biasa digunakan sebagai tanjak dihasilkan oleh kaum",
+      "options": [
+        "Melanau",
+        "Rungus",
+        "Iranun",
+        "Iban"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Rumah baruk kaum Bidayuh berbentuk",
+      "options": [
+        "Panjang dan rendah",
+        "Bulat dan kon",
+        "Perahu terapung",
+        "Segi empat dan rata"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Persamaan seni bina rumah masyarakat Sarawak ialah",
+      "options": [
+        "Menggunakan konkrit dan besi yang diimport",
+        "Semua rumah berbentuk kon dan bulat",
+        "Semua rumah dibina terapung di atas air",
+        "Menggunakan sumber hutan seperti kayu belian"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Antara berikut, yang manakah kaum yang tergolong dalam Orang Ulu? I. Kayan II. Kenyah III. Iban IV. Kelabit",
+      "options": [
+        "II dan III sahaja",
+        "I dan III sahaja",
+        "I, II dan IV sahaja",
+        "I, II, III dan IV"
       ],
       "marks": 1
     },
@@ -68,121 +118,41 @@
       "q": "Jadual di bawah menunjukkan hasil kerja tangan beberapa kaum. Apakah hasil kerja tangan P?",
       "options": [
         "Inavol",
-        "Terendak",
         "Pua kumbu",
+        "Terendak",
         "Keringkam"
       ],
       "marks": 1,
       "image": "img/sejarah-tingkatan-2/S11_Q12.png"
     },
     {
-      "q": "Perayaan Gawai Dayak dirayakan oleh kaum",
-      "options": [
-        "Bajau dan Suluk",
-        "Bisaya dan Kadayan",
-        "Iban, Bidayuh dan Orang Ulu",
-        "Kadazandusun dan Murut"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Jadual di bawah menunjukkan perayaan beberapa kaum di Sarawak dan Sabah. Apakah perayaan X?",
       "options": [
-        "Gawai Dayak",
+        "Pesta Kaul",
         "Pesta Kaamatan",
         "Upacara Miring",
-        "Pesta Kaul"
+        "Gawai Dayak"
       ],
       "marks": 1,
       "image": "img/sejarah-tingkatan-2/S11_Q14.png"
     },
     {
-      "q": "Keunikan kaum Bajau/Sama di pantai barat Sabah ialah budaya",
-      "options": [
-        "Menenun pua kumbu",
-        "Membina rumah tinggi",
-        "Membuat terendak",
-        "Menunggang kuda"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Keringkam merupakan kerja tangan kaum Melayu yang disulam dengan",
-      "options": [
-        "Kulit kayu",
-        "Daun serdang",
-        "Benang emas, perak dan tembaga",
-        "Manik dan bulu burung"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Kaum Rungus terkenal menggubah",
-      "options": [
-        "Dastar",
-        "Keringkam",
-        "Inavol",
-        "Pua kumbu"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Kain dastar yang biasa digunakan sebagai tanjak dihasilkan oleh kaum",
-      "options": [
-        "Rungus",
-        "Iranun",
-        "Melanau",
-        "Iban"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Pertandingan ratu cantik dalam Pesta Kaamatan dikenali sebagai",
-      "options": [
-        "Regata Lepa",
-        "Unduk Ngadau",
-        "Kumang Gawai",
-        "Keling Gawai"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Rumah baruk kaum Bidayuh berbentuk",
-      "options": [
-        "Tinggi 10 meter dari tanah",
-        "Perahu terapung di laut",
-        "Memanjang dengan banyak bilik",
-        "Bulat dan kon dengan puncak berlambang burung kenyalang"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Mengapakah sungai dianggap nadi kehidupan masyarakat Sarawak dan Sabah?",
       "options": [
-        "Sungai menjadi sumber air, pengangkutan, petempatan, rezeki dan perdagangan",
-        "Sungai hanya untuk sempadan negeri",
-        "Sungai hanya digunakan untuk rekreasi",
-        "Sungai tidak digunakan oleh penduduk"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Persamaan seni bina rumah masyarakat Sarawak ialah",
-      "options": [
-        "Menggunakan bahan daripada sumber hutan seperti kayu belian",
-        "Semua rumah berbentuk kon",
-        "Semua rumah dibina di atas air",
-        "Menggunakan konkrit dan besi"
+        "Sungai menjadi sempadan antara semua negeri",
+        "Sungai menjadi sumber air dan laluan pengangkutan",
+        "Sungai menghalang penduduk daripada berdagang",
+        "Sungai digunakan untuk rekreasi pelancong sahaja"
       ],
       "marks": 1
     },
     {
       "q": "Pesta Kaamatan diadakan sebagai simbol kesyukuran kepada semangat padi. Apakah harapan penduduk?",
       "options": [
-        "Mengelak serangan musuh",
-        "Memilih Undang yang baharu",
-        "Mendapat lebih banyak hasil tuaian padi pada tahun hadapan",
-        "Menghalau semua pedagang"
+        "Menghalau semua pedagang yang datang dari luar",
+        "Memilih seorang Undang yang baharu di kampung",
+        "Mengelakkan serangan musuh dari kerajaan luar",
+        "Mendapat lebih banyak hasil padi pada tahun hadapan"
       ],
       "marks": 1
     },
@@ -190,19 +160,49 @@
       "q": "Masyarakat Sarawak dan Sabah menghasilkan barangan kesenian pada mulanya untuk kegunaan sendiri. Apabila ada permintaan, barangan itu dikomersialkan. Apakah kesannya?",
       "options": [
         "Pendapatan masyarakat bertambah",
+        "Kraf tangan tidak lagi dihasilkan",
         "Pendapatan masyarakat berkurang",
-        "Kesenian dilarang",
-        "Kraf tangan tidak lagi dihasilkan"
+        "Kesenian dilarang"
       ],
       "marks": 1
     },
     {
-      "q": "Kepelbagaian kaum di Sarawak dan Sabah disebabkan oleh",
+      "q": "Kaum Bajau Laut mahir membina perahu, manakala kaum Bidayuh mahir menanam padi bukit. Apakah faktor utama perbezaan ini?",
       "options": [
-        "Penjajahan Portugis",
-        "Perpindahan dari Eropah",
-        "Sejarah budaya setiap kaum yang berbeza-beza",
-        "Arahan kerajaan Brunei"
+        "Persekitaran tempat tinggal mempengaruhi kegiatan ekonomi",
+        "Arahan kerajaan Brunei menetapkan pekerjaan setiap kaum",
+        "Kaum Bidayuh tidak dibenarkan tinggal berhampiran sungai",
+        "Kaum Bajau tidak mempunyai kemahiran selain bertani"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Pemburu haram menebang pokok belian secara berleluasa. Apakah kesan paling mungkin kepada warisan masyarakat Sarawak?",
+      "options": [
+        "Bilangan rumah tradisional bertambah di kawasan bandar",
+        "Perayaan Gawai Dayak bertukar menjadi perayaan kaum lain",
+        "Bahan untuk membina rumah tradisional semakin sukar diperoleh",
+        "Rumah panjang menjadi lebih mudah dan lebih murah dibina"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Pelbagai kaum di Sarawak dan Sabah meraikan perayaan bersama melalui amalan rumah terbuka. Apakah kesan jangka panjang amalan ini?",
+      "options": [
+        "Persefahaman dan perpaduan antara kaum bertambah kukuh",
+        "Perayaan tradisional setiap kaum akan dihapuskan",
+        "Setiap kaum akan meninggalkan budaya masing-masing",
+        "Setiap kaum akan menggunakan satu bahasa sahaja"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Seorang usahawan mahu memasarkan pua kumbu ke luar negara tanpa menjejaskan nilai warisannya. Tindakan manakah paling sesuai?",
+      "options": [
+        "Menghasilkan tiruan dengan mesin tanpa menyebut asalnya",
+        "Menggantikan motif asal dengan gambar kartun yang terkenal",
+        "Mengekalkan motif asal dan menerangkan maksudnya kepada pembeli",
+        "Menjualnya sebagai hasil kraf tangan dari negara lain"
       ],
       "marks": 1
     }

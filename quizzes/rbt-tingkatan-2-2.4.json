@@ -6,9 +6,9 @@
     {
       "q": "Rajah menunjukkan gambar rajah blok sebuah mikropengawal. Apakah X?",
       "options": [
-        "Kapasitor",
-        "Diod",
         "Transistor",
+        "Diod",
+        "Kapasitor",
         "ROM"
       ],
       "marks": 1,
@@ -18,8 +18,8 @@
       "q": "Tiga bahagian utama mikropengawal ialah",
       "options": [
         "input, proses dan output",
-        "sumber, medium dan beban",
         "bateri, wayar dan suis",
+        "sumber, medium dan beban",
         "lakaran, simulasi dan laporan"
       ],
       "marks": 1
@@ -28,8 +28,8 @@
       "q": "Antara berikut, yang manakah peranti input digital?",
       "options": [
         "Penderia jarak",
-        "Penderia cahaya",
         "Penderia suhu",
+        "Penderia cahaya",
         "Penderia pergerakan"
       ],
       "marks": 1
@@ -37,9 +37,9 @@
     {
       "q": "Penderia pergerakan (motion sensor) berfungsi untuk mengesan",
       "options": [
+        "kehadiran air pada sesuatu tempat",
         "perubahan kecerahan cahaya",
         "jarak antara penderia dengan objek",
-        "kehadiran air pada sesuatu tempat",
         "pergerakan haba manusia atau haiwan"
       ],
       "marks": 1
@@ -48,9 +48,9 @@
       "q": "Data yang disimpan dalam RAM akan ___ apabila bekalan kuasa dimatikan.",
       "options": [
         "menjadi isyarat analog",
-        "berpindah ke ROM",
+        "kekal tersimpan",
         "terpadam",
-        "kekal tersimpan"
+        "berpindah ke ROM"
       ],
       "marks": 1
     },
@@ -59,8 +59,8 @@
       "options": [
         "Diod pemancar cahaya (LED)",
         "Motor arus terus",
-        "Perintang peka cahaya (LDR)",
-        "Geganti (relay)"
+        "Geganti (relay)",
+        "Perintang peka cahaya (LDR)"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.4/S1_Q10.png"
@@ -68,10 +68,10 @@
     {
       "q": "Geganti (relay) digunakan sebagai",
       "options": [
+        "pemancar isyarat Bluetooth tanpa wayar",
         "penyimpan cas elektrik dalam litar",
-        "penderia kecerahan cahaya di dalam bilik",
         "suis kawalan litar berarus tinggi",
-        "pemancar isyarat Bluetooth tanpa wayar"
+        "penderia kecerahan cahaya di dalam bilik"
       ],
       "marks": 1
     },
@@ -79,19 +79,9 @@
       "q": "Apakah fungsi diod dalam litar?",
       "options": [
         "Membenarkan arus mengalir satu arah sahaja",
-        "Merendahkan voltan daripada 12 V kepada 5 V",
         "Menjana isyarat jam (clock) bagi mikropengawal",
-        "Menyimpan dan membuang cas elektrik dalam litar"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Apakah perbezaan mikropengawal dengan mikropemproses?",
-      "options": [
-        "RAM dan ROM mikropemproses berada di dalam cip yang sama",
-        "CPU, RAM, ROM dan port I/O mikropengawal berada dalam satu cip",
-        "Mikropemproses tidak memerlukan sebarang cip sokongan luar",
-        "Mikropengawal hanya digunakan dalam komputer yang besar sahaja"
+        "Menyimpan dan membuang cas elektrik dalam litar",
+        "Merendahkan voltan daripada 12 V kepada 5 V"
       ],
       "marks": 1
     },
@@ -99,19 +89,40 @@
       "q": "Apakah fungsi bahagian input dalam mikropengawal?",
       "options": [
         "Membekalkan kuasa 12 V kepada papan litar",
+        "Menerima isyarat dan menghantarnya kepada CPU",
         "Menyimpan atur cara dan data secara kekal",
-        "Menghantar isyarat daripada CPU kepada peranti output",
-        "Menerima isyarat dan menghantarnya kepada CPU"
+        "Menghantar isyarat daripada CPU kepada peranti output"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Berdasarkan rajah, isyarat yang dihasilkan oleh peranti input itu adalah dalam bentuk",
+      "options": [
+        "haba",
+        "digital",
+        "bunyi",
+        "analog"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.4/S1_Q23.png"
+    },
+    {
+      "q": "Apakah perbezaan mikropengawal dengan mikropemproses?",
+      "options": [
+        "CPU, RAM, ROM dan port I/O mikropengawal berada dalam satu cip",
+        "RAM dan ROM mikropemproses berada di dalam cip yang sama",
+        "Mikropemproses tidak memerlukan sebarang cip sokongan luar",
+        "Mikropengawal hanya digunakan dalam komputer yang besar sahaja"
       ],
       "marks": 1
     },
     {
       "q": "Rajah menunjukkan graf ciri sebuah peranti input. Peranti manakah yang mempunyai ciri ini?",
       "options": [
-        "Perintang peka cahaya (LDR)",
-        "Suis mikro (micro switch)",
+        "Penderia pergerakan (motion sensor)",
         "Penderia air (water sensor)",
-        "Penderia pergerakan (motion sensor)"
+        "Perintang peka cahaya (LDR)",
+        "Suis mikro (micro switch)"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.4/S1_Q19.png"
@@ -119,31 +130,20 @@
     {
       "q": "Penderia air memberikan isyarat 0 (0 V) apabila",
       "options": [
-        "suis mikro ditekan",
+        "cahaya terlalu cerah",
         "tiada kehadiran air",
         "ada kehadiran air",
-        "cahaya terlalu cerah"
+        "suis mikro ditekan"
       ],
       "marks": 1
     },
     {
       "q": "Rajah menunjukkan gambar rajah blok lampu kawalan penderia cahaya. Apakah X?",
       "options": [
-        "Pembaz",
         "Diod",
         "Geganti",
+        "Pembaz",
         "Kapasitor"
-      ],
-      "marks": 1,
-      "image": "img/rbt-tingkatan-2-2.4/S1_Q23.png"
-    },
-    {
-      "q": "Berdasarkan rajah yang sama, isyarat yang dihasilkan oleh peranti input itu adalah dalam bentuk",
-      "options": [
-        "haba",
-        "analog",
-        "bunyi",
-        "digital"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.4/S1_Q23.png"
@@ -151,10 +151,20 @@
     {
       "q": "Litar simulasi dibina sebelum litar sebenar untuk",
       "options": [
-        "menggantikan litar sebenar secara sepenuhnya dan kekal",
-        "melihat cara sistem berfungsi dan mengurangkan kerosakan",
         "menambah bilangan komponen elektronik di dalam litar",
-        "menjimatkan penggunaan bateri telefon pintar pengguna"
+        "melihat cara sistem berfungsi dan mengurangkan kerosakan",
+        "menjimatkan penggunaan bateri telefon pintar pengguna",
+        "menggantikan litar sebenar secara sepenuhnya dan kekal"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mengapakah lampu LED 12 V tidak boleh disambung terus pada pin DOUT mikropengawal?",
+      "options": [
+        "Ia akan memadamkan semua atur cara di dalam ROM",
+        "Ia memerlukan bekalan kuasa tambahan dan geganti",
+        "Ia tidak dapat menghasilkan cahaya pada voltan 5 V",
+        "Ia hanya boleh menerima isyarat dalam bentuk analog"
       ],
       "marks": 1
     },
@@ -162,9 +172,9 @@
       "q": "Rajah menunjukkan pengaturcaraan bagi litar LED berkelip. Apakah yang berlaku apabila suis pada DIN1 ditekan?",
       "options": [
         "LED tidak menyala kerana arahan Goto = 1",
+        "LED menyala selama 1 saat kemudian terus padam",
         "LED menyala dan padam berselang 1 saat secara berterusan",
-        "LED menyala terus tanpa berkelip sehingga suis dilepas",
-        "LED menyala selama 1 saat kemudian terus padam"
+        "LED menyala terus tanpa berkelip sehingga suis dilepas"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.4/S1_Q31.png"
@@ -173,8 +183,8 @@
       "q": "Berdasarkan pengaturcaraan yang sama, selepas arahan pada baris 8 dilaksanakan, baris manakah yang dilaksanakan seterusnya?",
       "options": [
         "Baris 9",
-        "Baris 10",
         "Baris 4",
+        "Baris 10",
         "Baris 1"
       ],
       "marks": 1,
@@ -183,23 +193,13 @@
     {
       "q": "Rajah menunjukkan pengaturcaraan lampu kawalan penderia cahaya. Jika bacaan pada AIN1 ialah 120, apakah keadaan lampu?",
       "options": [
-        "Menyala, kerana bacaan melebihi 150",
         "Padam, kerana bacaan tidak melebihi 150",
+        "Berkelip, kerana bacaan sentiasa berubah",
         "Menyala, kerana bacaan kurang daripada 150",
-        "Berkelip, kerana bacaan sentiasa berubah"
+        "Menyala, kerana bacaan melebihi 150"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.4/S1_Q33.png"
-    },
-    {
-      "q": "Mengapakah lampu LED 12 V tidak boleh disambung terus pada pin DOUT mikropengawal?",
-      "options": [
-        "Ia memerlukan bekalan kuasa tambahan dan geganti",
-        "Ia akan memadamkan semua atur cara di dalam ROM",
-        "Ia tidak dapat menghasilkan cahaya pada voltan 5 V",
-        "Ia hanya boleh menerima isyarat dalam bentuk analog"
-      ],
-      "marks": 1
     },
     {
       "q": "Sebuah projek elektronik tidak berfungsi semasa pengujian. Apakah tindakan yang paling sesuai?",

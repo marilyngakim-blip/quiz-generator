@@ -6,9 +6,9 @@
     {
       "q": "Antara berikut, yang manakah kesan pengangkutan terhadap masyarakat?",
       "options": [
-        "Pertukaran mata wang asing",
         "Kemusnahan hutan",
         "Pencemaran bunyi",
+        "Pertukaran mata wang asing",
         "Memendekkan masa perjalanan"
       ],
       "marks": 1
@@ -46,19 +46,19 @@
     {
       "q": "Antara bandar berikut, yang manakah berkembang menjadi hab perdagangan di Jepun?",
       "options": [
-        "Vladivostok",
         "Chengdu",
+        "Riyadh",
         "Osaka",
-        "Riyadh"
+        "Vladivostok"
       ],
       "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah kesan positif pengangkutan terhadap alam sekitar?",
       "options": [
-        "Pencemaran bunyi dari lapangan terbang mengganggu penduduk sekitar",
-        "Kereta api berkelajuan tinggi mengurangkan pencemaran alam sekitar",
         "Kemusnahan hutan akibat pembinaan lebuh raya dan landasan kereta api",
+        "Kereta api berkelajuan tinggi mengurangkan pencemaran alam sekitar",
+        "Pencemaran bunyi dari lapangan terbang mengganggu penduduk sekitar",
         "Tumpahan minyak daripada kapal menyebabkan kepupusan hidupan akuatik"
       ],
       "marks": 1
@@ -76,20 +76,40 @@
     {
       "q": "Antara berikut, yang manakah kesan positif pengangkutan terhadap masyarakat?",
       "options": [
-        "Pencemaran bunyi di sekitar lapangan terbang",
+        "Kemusnahan hutan dan kawasan tadahan air",
         "Meningkatkan taraf hidup penduduk",
-        "Pencemaran air akibat tumpahan minyak",
-        "Kemusnahan hutan dan kawasan tadahan air"
+        "Pencemaran bunyi di sekitar lapangan terbang",
+        "Pencemaran air akibat tumpahan minyak"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Pencemaran bunyi dari lapangan terbang menjejaskan",
+      "options": [
+        "Kawasan tadahan air di sekitarnya",
+        "Kualiti air sungai yang berdekatan",
+        "Hasil tangkapan ikan para nelayan",
+        "Ketenteraman penduduk di sekitarnya"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Perkembangan pengangkutan memajukan sektor",
+      "options": [
+        "Perlombongan dan pembalakan sahaja",
+        "Pertanian dan penternakan sahaja",
+        "Perikanan dan akuakultur sahaja",
+        "Pertanian, perindustrian dan pelancongan"
       ],
       "marks": 1
     },
     {
       "q": "Rajah di bawah menunjukkan kesan pengangkutan di Asia. Apakah X?",
       "options": [
-        "Pembinaan hotel antarabangsa",
         "Pencemaran bunyi",
-        "Pertukaran mata wang asing",
-        "Meningkatkan darjah ketersampaian"
+        "Pembinaan hotel antarabangsa",
+        "Meningkatkan darjah ketersampaian",
+        "Pertukaran mata wang asing"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S18_Q16.png"
@@ -97,10 +117,10 @@
     {
       "q": "Berdasarkan rajah, apakah Y?",
       "options": [
-        "Memendekkan masa perjalanan antara bandar dan desa",
-        "Meningkatkan integrasi antara penduduk pelbagai kaum",
         "Kemusnahan hutan akibat pembinaan jaringan pengangkutan",
-        "Memperkembang perdagangan domestik dan antarabangsa"
+        "Memperkembang perdagangan domestik dan antarabangsa",
+        "Memendekkan masa perjalanan antara bandar dan desa",
+        "Meningkatkan integrasi antara penduduk pelbagai kaum"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S18_Q16.png"
@@ -108,33 +128,13 @@
     {
       "q": "Berdasarkan rajah, apakah Z?",
       "options": [
-        "Memajukan sektor pelancongan",
-        "Meningkatkan taraf hidup",
         "Pencemaran air",
-        "Mewujudkan peluang pekerjaan"
+        "Mewujudkan peluang pekerjaan",
+        "Meningkatkan taraf hidup",
+        "Memajukan sektor pelancongan"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S18_Q16.png"
-    },
-    {
-      "q": "Pencemaran bunyi dari lapangan terbang menjejaskan",
-      "options": [
-        "Hasil tangkapan ikan para nelayan",
-        "Ketenteraman penduduk di sekitarnya",
-        "Kawasan tadahan air di sekitarnya",
-        "Kualiti air sungai yang berdekatan"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Perkembangan pengangkutan memajukan sektor",
-      "options": [
-        "Pertanian, perindustrian dan pelancongan",
-        "Perlombongan dan pembalakan sahaja",
-        "Pertanian dan penternakan sahaja",
-        "Perikanan dan akuakultur sahaja"
-      ],
-      "marks": 1
     },
     {
       "q": "Mengapakah pertukaran mata wang asing meningkat kesan perkembangan pengangkutan?",
@@ -147,22 +147,12 @@
       "marks": 1
     },
     {
-      "q": "Apakah kesan kemusnahan kawasan tadahan air?",
-      "options": [
-        "Hidupan akuatik bertambah",
-        "Sumber bekalan air terjejas",
-        "Bekalan air bertambah",
-        "Hutan bertambah luas"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Jadual di bawah menunjukkan empat situasi akibat perkembangan pengangkutan. Situasi manakah menunjukkan pencemaran air?",
       "options": [
-        "R",
-        "P",
+        "S",
         "Q",
-        "S"
+        "R",
+        "P"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S18_Q31.png"
@@ -170,42 +160,51 @@
     {
       "q": "Berdasarkan jadual situasi, situasi manakah menunjukkan kesan positif pengangkutan?",
       "options": [
-        "R",
-        "S",
         "P",
-        "Q"
+        "Q",
+        "R",
+        "S"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S18_Q31.png"
     },
     {
-      "q": "Berdasarkan jadual situasi, situasi P dan S ialah contoh kesan negatif pengangkutan terhadap",
+      "q": "Kerajaan mahu membina lebuh raya melalui hutan simpan yang menjadi tadahan air. Cadangan manakah paling seimbang?",
       "options": [
-        "Iklim",
-        "Ekonomi",
-        "Alam sekitar",
-        "Masyarakat"
+        "Mengubah laluan supaya mengelakkan kawasan tadahan air",
+        "Menebang seluruh hutan supaya lebuh raya lebih lurus",
+        "Membina kilang di sepanjang lebuh raya di dalam hutan",
+        "Membatalkan semua projek pengangkutan di negara itu"
       ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S18_Q31.png"
+      "marks": 1
+    },
+    {
+      "q": "Sebuah kapal minyak bocor berhampiran kampung nelayan. Urutan kesan manakah paling logik?",
+      "options": [
+        "Pendapatan nelayan merosot, laut bersih, ikan bertambah",
+        "Ikan bertambah, laut tercemar, pendapatan nelayan meningkat",
+        "Laut tercemar, ikan berkurang, pendapatan nelayan merosot",
+        "Laut tercemar, ikan bertambah, pelancong semakin ramai"
+      ],
+      "marks": 1
     },
     {
       "q": "Pengangkutan manakah paling sesuai menghubungkan negara-negara Asia pada masa hadapan?",
       "options": [
         "Kereta api berkelajuan tinggi kerana cepat dan kurang mencemarkan",
-        "Kereta lembu kerana mesra alam dan tidak menggunakan bahan api",
+        "Kapal layar kerana bergerak lebih perlahan dan tidak berbunyi",
         "Kenderaan lama kerana harganya lebih murah dan mudah dibaiki",
-        "Kapal layar kerana bergerak lebih perlahan dan tidak berbunyi"
+        "Kereta lembu kerana mesra alam dan tidak menggunakan bahan api"
       ],
       "marks": 1
     },
     {
-      "q": "Pelabuhan Hong Kong mengendalikan jutaan kontena setahun. Apakah kesannya terhadap ekonomi?",
+      "q": "Penerbangan tambang murah menyebabkan bilangan pelancong ke sebuah pulau meningkat tiga kali ganda. Langkah manakah paling wajar?",
       "options": [
-        "Hidupan akuatik bertambah",
-        "Masa perjalanan bertambah",
-        "Perdagangan antarabangsa berkembang",
-        "Perdagangan antarabangsa merosot"
+        "Membuang sisa pepejal ke laut pada waktu malam",
+        "Menggalakkan pelancong mengambil batu karang",
+        "Mengehadkan bilangan pelawat dan mengurus sampah",
+        "Membina lebih banyak hotel di atas terumbu karang"
       ],
       "marks": 1
     }

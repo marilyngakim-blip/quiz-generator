@@ -9,17 +9,17 @@
     "Arus terus mengalir secara sehala. Cas elektrik mengalir dalam satu arah sahaja.",
     "Rintangan diukur dalam ohm (Ω). Volt bagi voltan, ampere bagi arus dan watt bagi kuasa.",
     "Wayar positif dan negatif bersambung terus tanpa melalui mentol (beban). Ini ialah litar pintas yang boleh menyebabkan percikan api.",
+    "Mentol ialah beban. Ia menghasilkan kesan cahaya apabila arus mengalir.",
     "Litar salah kekutuban ialah sambungan yang tersalah pasang. Kaki katod LED sepatutnya disambung pada punca negatif.",
     "V = I × R = 0.2 A × 15 Ω = 3 V.",
     "P = V × I = 3 V × 0.2 A = 0.6 W.",
     "Suis tekan buka: sambung wayar pada terminal COM dan NC (Normally Closed).",
     "Wayar lembar tunggal mengalirkan arus elektrik, jadi ia ialah elemen medium.",
-    "Mentol ialah beban. Ia menghasilkan kesan cahaya apabila arus mengalir.",
+    "III berbahaya kerana menyebabkan lebihan beban (litar bypass). I, II dan IV ialah langkah keselamatan.",
     "1/R = 1/6 + 1/3 = 1/2, jadi R = 2 Ω. Jumlah rintangan litar selari lebih kecil daripada setiap perintang.",
     "I = V ÷ R = 6 V ÷ 2 Ω = 3 A.",
     "Dalam litar siri, jika satu komponen rosak, seluruh litar tidak dapat berfungsi.",
-    "III berbahaya kerana menyebabkan lebihan beban (litar bypass). I, II dan IV ialah langkah keselamatan.",
-    "Lakaran memberi gambaran awal projek dan memastikan kuantiti serta kedudukan mentol, suis, bateri dan panjang wayar betul."
+    "Dalam litar selari, setiap LED menerima voltan penuh bateri. Dalam litar siri, voltan dikongsi."
   ],
   "jawapan": [
     "A",

@@ -16,9 +16,9 @@
     {
       "q": "Antara berikut, yang manakah contoh jarak melengkung pada peta?",
       "options": [
+        "Jalan raya yang lurus",
         "Garisan lurus di antara dua tanda ×",
         "Jarak lurus dari hospital ke sekolah",
-        "Jalan raya yang lurus",
         "Sungai yang berliku"
       ],
       "marks": 1
@@ -36,10 +36,10 @@
     {
       "q": "Jarak di antara sekolah dengan rumah Faiz pada peta ialah 11 cm. Skala peta ialah 1 cm mewakili 1 km. Berapakah jarak sebenar?",
       "options": [
-        "1.1 km",
+        "110 km",
         "12 km",
         "11 km",
-        "110 km"
+        "1.1 km"
       ],
       "marks": 1
     },
@@ -56,9 +56,9 @@
     {
       "q": "Selepas benang ditandakan pada titik akhir, apakah yang perlu dilakukan?",
       "options": [
+        "Potong benang itu mengikut panjang garisan grid",
         "Letakkan benang itu di atas tajuk peta topografi",
         "Gulung benang itu dan letakkan di atas petunjuk peta",
-        "Potong benang itu mengikut panjang garisan grid",
         "Rentangkan benang di atas pembaris dan ukur jaraknya"
       ],
       "marks": 1
@@ -67,39 +67,49 @@
       "q": "Alat manakah yang boleh digunakan untuk mengukur jarak lurus dan juga jarak melengkung?",
       "options": [
         "Benang",
-        "Jangka tolok",
+        "Protraktor",
         "Jalur kertas",
-        "Protraktor"
+        "Jangka tolok"
       ],
       "marks": 1
     },
     {
       "q": "Jarak di antara dua tempat di atas peta biasanya diukur dalam unit",
       "options": [
-        "Minit",
+        "Ringgit",
         "Sentimeter",
-        "Kilometer",
-        "Ringgit"
+        "Minit",
+        "Kilometer"
       ],
       "marks": 1
     },
     {
       "q": "Bagaimanakah jarak sebenar dikira?",
       "options": [
-        "Jarak pada peta dibahagi dengan nilai skala",
+        "Jarak pada peta ditambah dengan nilai skala",
         "Jarak pada peta didarab dengan nilai skala",
-        "Nilai skala ditolak dengan jarak pada peta",
-        "Jarak pada peta ditambah dengan nilai skala"
+        "Jarak pada peta dibahagi dengan nilai skala",
+        "Nilai skala ditolak dengan jarak pada peta"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Skala yang dilukis sebagai satu garisan bernombor 0, 1, 2 dan 3 km pada peta ialah",
+      "options": [
+        "Skala penyata",
+        "Rujukan grid",
+        "Skala lurus",
+        "Pecahan wakilan"
       ],
       "marks": 1
     },
     {
       "q": "Rajah di bawah menunjukkan jangka tolok yang diletakkan di atas skala lurus peta selepas mengukur jarak sekolah ke pejabat pos. Berapakah jarak sebenar di antara kedua-dua tempat itu?",
       "options": [
-        "10 km",
         "6 km",
+        "14 km",
         "12 km",
-        "14 km"
+        "10 km"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S2_Q16.png"
@@ -109,28 +119,18 @@
       "options": [
         "Kompas",
         "Protraktor",
-        "Benang",
-        "Jangka tolok"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Skala yang dilukis sebagai satu garisan bernombor 0, 1, 2 dan 3 km pada peta ialah",
-      "options": [
-        "Skala penyata",
-        "Pecahan wakilan",
-        "Rujukan grid",
-        "Skala lurus"
+        "Jangka tolok",
+        "Benang"
       ],
       "marks": 1
     },
     {
       "q": "Jadual di bawah menunjukkan maklumat perjalanan lima orang murid ke sekolah. Jika tambang bas ialah RM0.50 bagi setiap 1 km, berapakah tambang bas sehala Amirul ke sekolah?",
       "options": [
-        "RM1.00",
-        "RM2.00",
         "RM4.00",
-        "RM0.50"
+        "RM2.00",
+        "RM0.50",
+        "RM1.00"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S2_Q26.png"
@@ -149,9 +149,9 @@
     {
       "q": "Berdasarkan jadual, jika semua murid menaiki kereta pada kelajuan yang sama, siapakah yang akan sampai ke sekolah paling lewat?",
       "options": [
-        "Kok Ann",
-        "Lomas",
         "Amirul",
+        "Lomas",
+        "Kok Ann",
         "Suhaida"
       ],
       "marks": 1,
@@ -161,9 +161,9 @@
       "q": "Peta di bawah menunjukkan kedudukan rumah Steven dan sekolah. Berapakah jarak sebenar dari rumah Steven ke sekolah mengikut jalan raya?",
       "options": [
         "3 km",
-        "8 km",
+        "5 km",
         "4 km",
-        "5 km"
+        "8 km"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S2_Q31.png"
@@ -171,9 +171,9 @@
     {
       "q": "Berdasarkan peta, Steven berbasikal ke sekolah dengan kelajuan 5 minit bagi setiap 1 km. Jika dia bertolak dari rumah pada pukul 6.40 pagi, pukul berapakah dia sampai ke sekolah?",
       "options": [
-        "7.05 pagi",
         "6.45 pagi",
         "7.20 pagi",
+        "7.05 pagi",
         "7.00 pagi"
       ],
       "marks": 1,
@@ -183,9 +183,9 @@
       "q": "Jarak dua pekan pada peta ialah 9 cm dan skala peta ialah 1 cm mewakili 2 km. Sebuah bas bergerak sejauh 36 km dalam satu jam. Berapakah masa perjalanan bas itu?",
       "options": [
         "30 minit",
+        "45 minit",
         "60 minit",
-        "18 minit",
-        "45 minit"
+        "18 minit"
       ],
       "marks": 1
     },
@@ -193,9 +193,9 @@
       "q": "Jarak rumah Mei Ling ke pasar pada peta ialah 4 cm. Skala peta ialah 1 : 200 000. Tambang teksi ialah RM1.50 sekilometer. Berapakah tambang teksi sehala?",
       "options": [
         "RM12.00",
-        "RM3.00",
+        "RM6.00",
         "RM8.00",
-        "RM6.00"
+        "RM3.00"
       ],
       "marks": 1
     },
@@ -203,9 +203,9 @@
       "q": "Seorang murid mengukur jarak sungai yang berliku. Dengan jangka tolok dia mendapat 5 cm, manakala dengan benang dia mendapat 7 cm. Ukuran manakah yang lebih tepat?",
       "options": [
         "7 cm, kerana benang mengikut lengkungan sungai",
-        "Kedua-duanya sama tepat kerana skalanya sama",
+        "5 cm, kerana jangka tolok tepat untuk semua jenis jarak",
         "5 cm, kerana jarak lurus selalu lebih panjang",
-        "5 cm, kerana jangka tolok tepat untuk semua jenis jarak"
+        "Kedua-duanya sama tepat kerana skalanya sama"
       ],
       "marks": 1
     }

@@ -6,9 +6,9 @@
     {
       "q": "Apakah tujuan utama sistem mekanikal?",
       "options": [
-        "Menghasilkan tenaga elektrik untuk kegunaan harian di rumah",
         "Menyimpan bahan api di dalam enjin kenderaan dengan selamat",
         "Menambah berat produk supaya lebih stabil semasa digunakan",
+        "Menghasilkan tenaga elektrik untuk kegunaan harian di rumah",
         "Mengurangkan tenaga manusia dalam melakukan sesuatu pekerjaan"
       ],
       "marks": 1
@@ -18,26 +18,26 @@
       "options": [
         "gear",
         "gelongsor",
-        "bindu",
-        "pautan"
+        "pautan",
+        "bindu"
       ],
       "marks": 1
     },
     {
       "q": "Tuas ialah sistem yang berkaitan dengan",
       "options": [
-        "injap, aci dan enjin",
+        "roda, gandar dan tali",
         "daya, beban dan fulkrum",
         "gear, rantai dan pedal",
-        "roda, gandar dan tali"
+        "injap, aci dan enjin"
       ],
       "marks": 1
     },
     {
       "q": "Takal ialah mesin ringkas yang terdiri daripada",
       "options": [
-        "sebatang bar yang berpusing pada fulkrum",
         "dua gear yang disambung oleh rantai",
+        "sebatang bar yang berpusing pada fulkrum",
         "sebatang aci yang membuka dan menutup injap",
         "satu roda yang berputar pada gandar"
       ],
@@ -46,8 +46,8 @@
     {
       "q": "Rajah menunjukkan sejenis gear. Apakah nama gear itu?",
       "options": [
-        "Gear miter",
         "Gear serong pilin",
+        "Gear miter",
         "Gear rak dan pinan",
         "Gear tulang hering"
       ],
@@ -58,8 +58,8 @@
       "q": "Komponen yang menjadi penghubung sesuatu komponen atau bahan bagi melengkapkan suatu sistem ialah",
       "options": [
         "bindu (chuck)",
-        "takal (pulley)",
         "aci engkol (crank shaft)",
+        "takal (pulley)",
         "pautan (linkage)"
       ],
       "marks": 1
@@ -69,39 +69,49 @@
       "options": [
         "Gentian karbon",
         "Lekar",
-        "Galas bebola",
-        "Aci engkol"
+        "Aci engkol",
+        "Galas bebola"
       ],
       "marks": 1
     },
     {
       "q": "Bahan maju yang lebih tahan daripada logam dan sangat ringan ialah",
       "options": [
-        "kaca biasa",
+        "besi tuang",
         "gentian karbon",
         "kayu jati",
-        "besi tuang"
+        "kaca biasa"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Berdasarkan rajah, apakah bahagian X?",
+      "options": [
+        "Beban",
+        "Gandar",
+        "Fulkrum",
+        "Daya"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-2.2/S1_Q18.png"
+    },
+    {
+      "q": "Selepas lakaran akhir gajet dihasilkan, langkah seterusnya ialah",
+      "options": [
+        "mengadakan sesi brief bersama pelanggan",
+        "menganalisis kesesuaian komponen",
+        "memasarkan gajet kepada pengguna",
+        "melakukan kemasan akhir pada gajet"
       ],
       "marks": 1
     },
     {
       "q": "Rajah menunjukkan sebuah tuas. Tuas ini ialah tuas",
       "options": [
-        "kelas 1, kerana daya berada di hujung",
         "kelas 1, kerana fulkrum berada di tengah",
-        "kelas 2, kerana beban berada di tengah",
-        "kelas 3, kerana daya berada di tengah"
-      ],
-      "marks": 1,
-      "image": "img/rbt-tingkatan-2-2.2/S1_Q18.png"
-    },
-    {
-      "q": "Berdasarkan rajah yang sama, apakah bahagian X?",
-      "options": [
-        "Daya",
-        "Fulkrum",
-        "Beban",
-        "Gandar"
+        "kelas 1, kerana daya berada di hujung",
+        "kelas 3, kerana daya berada di tengah",
+        "kelas 2, kerana beban berada di tengah"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.2/S1_Q18.png"
@@ -109,10 +119,10 @@
     {
       "q": "Rajah menunjukkan sebuah basikal. Komponen mekanikal yang membolehkan bahagian P digerakkan dengan bebas ialah",
       "options": [
-        "aci engkol",
-        "tali sawat",
+        "galas bebola",
         "bindu",
-        "galas bebola"
+        "tali sawat",
+        "aci engkol"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.2/S1_Q21.png"
@@ -121,70 +131,28 @@
       "q": "Berdasarkan rajah yang sama, komponen yang menghantar kuasa daripada bahagian Q ke roda belakang ialah",
       "options": [
         "rantai dan gear",
-        "gelongsor dan pautan",
         "takal dan tali sawat",
+        "gelongsor dan pautan",
         "tuas dan fulkrum"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.2/S1_Q21.png"
     },
     {
-      "q": "Rajah menunjukkan sistem tali sawat pada sebuah mesin. Apakah X?",
-      "options": [
-        "Takal pemacu",
-        "Aci sesondol",
-        "Takal dipacu",
-        "Galas bebola"
-      ],
-      "marks": 1,
-      "image": "img/rbt-tingkatan-2-2.2/S1_Q24.png"
-    },
-    {
-      "q": "Selepas lakaran akhir gajet dihasilkan, langkah seterusnya ialah",
-      "options": [
-        "menganalisis kesesuaian komponen",
-        "mengadakan sesi brief bersama pelanggan",
-        "memasarkan gajet kepada pengguna",
-        "melakukan kemasan akhir pada gajet"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Rajah menunjukkan peringkat proses pembinaan gajet mekanikal. Apakah peringkat X?",
-      "options": [
-        "Sesi brief bersama pelanggan",
-        "Pemasaran produk",
-        "Penghasilan komponen",
-        "Kemasan akhir gajet"
-      ],
-      "marks": 1,
-      "image": "img/rbt-tingkatan-2-2.2/S1_Q28.png"
-    },
-    {
       "q": "Antara berikut, yang manakah fungsi galas bebola? I. Pengantara bagi objek yang berputar II. Mengurangkan geseran III. Memegang mata gerudi IV. Melancarkan pergerakan",
       "options": [
-        "I dan III sahaja",
         "I, II dan IV sahaja",
+        "I dan III sahaja",
         "II dan III sahaja",
         "I, II dan III sahaja"
       ],
       "marks": 1
     },
     {
-      "q": "Bekas pensel Khalish retak semasa digunakan dan mencederakan tangannya. Peringkat pembinaan manakah yang mungkin tidak dilakukan dengan sempurna?",
-      "options": [
-        "Pengujian ketahanan produk",
-        "Sesi brief bersama pelanggan",
-        "Penyediaan kotak pembungkusan",
-        "Pemilihan warna produk"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Jadual menunjukkan kekuatan dan kelemahan sistem mekanikal sebuah gajet lampu basikal. Apakah kelemahan X?",
       "options": [
-        "Mudah longgar jika terkena gegaran kuat",
         "Cengkaman pada hendal basikal tidak kuat",
+        "Mudah longgar jika terkena gegaran kuat",
         "Sukar dilaras jika diameter hendal berbeza",
         "Mudah terbuka jika tidak dipasang kemas"
       ],
@@ -194,20 +162,50 @@
     {
       "q": "Berdasarkan jadual yang sama, apakah sistem mekanikal Y?",
       "options": [
-        "Rantai",
         "Aci engkol",
         "Gelongsor",
+        "Rantai",
         "Bindu"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.2/S1_Q35.png"
     },
     {
+      "q": "Takal pemacu yang kecil menggerakkan takal besar melalui tali sawat. Apakah yang berlaku kepada takal besar?",
+      "options": [
+        "Berputar lebih perlahan daripada takal kecil",
+        "Tidak berputar kerana terlalu besar",
+        "Berputar lebih laju daripada takal kecil",
+        "Berputar pada kelajuan yang sama"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Seorang pekerja mahu mengalihkan batu yang berat dengan sebatang tuas kelas pertama. Tindakan manakah mengurangkan daya yang diperlukan?",
+      "options": [
+        "Menambah beban lain di atas batu itu",
+        "Memendekkan lengan tempat daya dikenakan",
+        "Meletakkan fulkrum lebih dekat dengan batu",
+        "Meletakkan fulkrum lebih jauh daripada batu"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Bekas pensel Khalish retak semasa digunakan dan mencederakan tangannya. Peringkat pembinaan manakah yang mungkin tidak dilakukan dengan sempurna?",
+      "options": [
+        "Pemilihan warna produk",
+        "Sesi brief bersama pelanggan",
+        "Pengujian ketahanan produk",
+        "Penyediaan kotak pembungkusan"
+      ],
+      "marks": 1
+    },
+    {
       "q": "Seorang pereka bentuk mendapati gajet logamnya mudah berkarat. Apakah cadangan penambahbaikan yang paling sesuai?",
       "options": [
-        "Membesarkan saiz keseluruhan gajet itu",
         "Menukar warna lampu pada gajet itu",
         "Menambah bilangan skru pada gajet itu",
+        "Membesarkan saiz keseluruhan gajet itu",
         "Menyapu cat sebagai kemasan pada permukaan"
       ],
       "marks": 1

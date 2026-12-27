@@ -8,8 +8,8 @@
       "options": [
         "Pusat dan wilayah",
         "Bandar dan luar bandar",
-        "Istana dan kampung",
-        "Kerajaan dan jajahan"
+        "Kerajaan dan jajahan",
+        "Istana dan kampung"
       ],
       "marks": 1
     },
@@ -17,8 +17,8 @@
       "q": "Ketua wilayah Funan yang terdiri daripada putera-putera raja digelar",
       "options": [
         "Datu",
-        "Raja Muda",
         "Yuvaraja",
+        "Raja Muda",
         "Raja Kecil"
       ],
       "marks": 1
@@ -27,29 +27,29 @@
       "q": "Raja Srivijaya dianggap sebagai Bodhisattva yang bermaksud",
       "options": [
         "Pemerintah alam sejagat",
-        "Raja gunung",
+        "Penjelmaan Dewa Siva",
         "Buddha di bumi",
-        "Penjelmaan Dewa Siva"
+        "Raja gunung"
       ],
       "marks": 1
     },
     {
       "q": "Yuvaraja dalam kerajaan Srivijaya merujuk kepada",
       "options": [
-        "Raja Muda",
         "Datu",
+        "Penjaga harta kerajaan",
         "Putera Mahkota",
-        "Penjaga harta kerajaan"
+        "Raja Muda"
       ],
       "marks": 1
     },
     {
       "q": "Sapta Prabu dalam kerajaan Majapahit ialah",
       "options": [
-        "Pemungut cukai",
-        "Majlis Penasihat Diraja",
         "Ketua angkatan tentera",
-        "Ketua wilayah"
+        "Majlis Penasihat Diraja",
+        "Ketua wilayah",
+        "Pemungut cukai"
       ],
       "marks": 1
     },
@@ -57,18 +57,18 @@
       "q": "Kolam yang dibina oleh pemerintah Angkor untuk menyimpan air dikenali sebagai",
       "options": [
         "Baray",
-        "Teres",
         "Relung",
-        "Daik"
+        "Daik",
+        "Teres"
       ],
       "marks": 1
     },
     {
       "q": "Bunga cengkih di Alam Melayu ditanam di",
       "options": [
-        "Lembah Sungai Mekong",
-        "Pulau Banda",
         "Sumatera",
+        "Pulau Banda",
+        "Lembah Sungai Mekong",
         "Kepulauan Maluku"
       ],
       "marks": 1
@@ -77,114 +77,84 @@
       "q": "Pelabuhan kerajaan Funan ialah",
       "options": [
         "Turan",
-        "Yasodharapura",
+        "Palembang",
         "Oc Eo",
-        "Palembang"
+        "Yasodharapura"
       ],
       "marks": 1
-    },
-    {
-      "q": "Di Angkor, bijih besi dilombong di",
-      "options": [
-        "Indrapura",
-        "Pergunungan Hue",
-        "Lembah Kinta",
-        "Pergunungan Phnom Dek"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Berdasarkan jadual gelaran raja, gelaran Rajadhiraja digunakan oleh raja-raja",
-      "options": [
-        "Angkor dan Majapahit",
-        "Funan dan Champa",
-        "Champa dan Angkor",
-        "Srivijaya dan Majapahit"
-      ],
-      "marks": 1,
-      "image": "img/sejarah-tingkatan-2-bab1-2/S3_Q13.png"
     },
     {
       "q": "Rajah di bawah menunjukkan pentadbiran wilayah kerajaan Srivijaya. Apakah X?",
       "options": [
-        "Pradatuan",
-        "Raja Kecil",
         "Kabupaten",
-        "Kebuyutan"
+        "Raja Kecil",
+        "Kebuyutan",
+        "Pradatuan"
       ],
       "marks": 1,
       "image": "img/sejarah-tingkatan-2-bab1-2/S3_Q15.png"
-    },
-    {
-      "q": "Berdasarkan rajah pentadbiran wilayah Srivijaya, siapakah yang mentadbir wilayah X?",
-      "options": [
-        "Putera Mahkota",
-        "Datu bukan berketurunan raja",
-        "Datu berketurunan raja",
-        "Raja Kecil"
-      ],
-      "marks": 1,
-      "image": "img/sejarah-tingkatan-2-bab1-2/S3_Q15.png"
-    },
-    {
-      "q": "Padi di kawasan tanah tinggi atau bukit yang kurang mendapat bekalan air ditanam dengan cara",
-      "options": [
-        "Membina daik",
-        "Menggali terusan di tepi laut",
-        "Membina baray",
-        "Membuat teres atau relung"
-      ],
-      "marks": 1
     },
     {
       "q": "Jadual di bawah menunjukkan pelabuhan dan barang dagangan beberapa kerajaan. Apakah kerajaan P?",
       "options": [
         "Champa",
         "Majapahit",
-        "Funan",
-        "Srivijaya"
+        "Srivijaya",
+        "Funan"
       ],
       "marks": 1,
       "image": "img/sejarah-tingkatan-2-bab1-2/S3_Q21.png"
+    },
+    {
+      "q": "Berdasarkan jadual gelaran raja, gelaran Rajadhiraja digunakan oleh raja-raja",
+      "options": [
+        "Funan dan Champa",
+        "Champa dan Angkor",
+        "Srivijaya dan Majapahit",
+        "Angkor dan Majapahit"
+      ],
+      "marks": 1,
+      "image": "img/sejarah-tingkatan-2-bab1-2/S3_Q13.png"
+    },
+    {
+      "q": "Berdasarkan rajah pentadbiran wilayah Srivijaya, siapakah yang mentadbir wilayah X?",
+      "options": [
+        "Datu berketurunan raja",
+        "Datu bukan berketurunan raja",
+        "Raja Kecil",
+        "Putera Mahkota"
+      ],
+      "marks": 1,
+      "image": "img/sejarah-tingkatan-2-bab1-2/S3_Q15.png"
     },
     {
       "q": "Berdasarkan jadual pelabuhan, apakah kerajaan Q?",
       "options": [
         "Srivijaya",
+        "Kedah Tua",
         "Angkor",
-        "Gangga Nagara",
-        "Kedah Tua"
+        "Gangga Nagara"
       ],
       "marks": 1,
       "image": "img/sejarah-tingkatan-2-bab1-2/S3_Q21.png"
     },
     {
-      "q": "Pedagang India membawa barangan seperti",
-      "options": [
-        "Kain kapas, tembikar dan batu berharga seperti akik dan karnelian",
-        "Sutera, payung dan gula",
-        "Gamat, mutiara dan rumpai laut",
-        "Rempah, gaharu dan kapur barus"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Antara berikut, yang manakah hasil hutan dan laut Alam Melayu yang mendapat permintaan tinggi daripada pedagang asing? I. Gaharu II. Sutera III. Sarang burung IV. Gamat",
       "options": [
-        "I, II, III dan IV",
+        "II dan IV sahaja",
         "I, III dan IV sahaja",
-        "I dan II sahaja",
-        "II dan IV sahaja"
+        "I, II, III dan IV",
+        "I dan II sahaja"
       ],
       "marks": 1
     },
     {
       "q": "Jadual di bawah menunjukkan hasil perlombongan dan kawasannya. Kerajaan manakah melombong emas dan perak seperti dalam jadual?",
       "options": [
-        "Funan",
         "Angkor",
+        "Majapahit",
         "Champa",
-        "Majapahit"
+        "Funan"
       ],
       "marks": 1,
       "image": "img/sejarah-tingkatan-2-bab1-2/S3_Q25.png"
@@ -193,19 +163,49 @@
       "q": "Masyarakat Majapahit menghasilkan garam, gula, pembungkusan daging kerbau dan mi daripada beras. Apakah nilai yang dapat dikaitkan?",
       "options": [
         "Kreatif dalam penciptaan",
-        "Bertoleransi dalam kehidupan",
         "Tabah menghadapi cabaran",
-        "Menghargai alam sekitar"
+        "Menghargai alam sekitar",
+        "Bertoleransi dalam kehidupan"
       ],
       "marks": 1
     },
     {
-      "q": "Pada peringkat awal, pertanian bertujuan menyara diri. Apakah yang berlaku apabila terdapat lebihan hasil?",
+      "q": "Masyarakat Angkor membina baray, manakala masyarakat Funan membina terusan. Apakah persamaan tujuan kedua-dua binaan ini?",
       "options": [
-        "Penduduk berhenti bertani",
-        "Lebihan diserahkan kepada kerajaan China",
-        "Lebihan dibuang ke laut",
-        "Lebihan dipasarkan atau dibekalkan kepada penduduk yang tidak bertani"
+        "Menyediakan tempat upacara keagamaan",
+        "Mengurus air untuk menjayakan pertanian",
+        "Mempamerkan kekayaan kepada pedagang",
+        "Menghalang serangan tentera dari laut"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Bunga cengkih dan pala hanya tumbuh di beberapa pulau, tetapi sangat diminati di Eropah dan China. Apakah kesannya kepada Alam Melayu?",
+      "options": [
+        "Alam Melayu terpaksa mengimport rempah dari Eropah",
+        "Pedagang China berhenti belayar ke Alam Melayu",
+        "Alam Melayu menjadi tumpuan pedagang dari seluruh dunia",
+        "Harga rempah di Eropah menjadi sangat murah"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Raja Srivijaya dianggap Bodhisattva dan raja Angkor dianggap Dewaraja. Bagaimanakah kepercayaan ini membantu pemerintahan?",
+      "options": [
+        "Rakyat lebih taat kerana raja dianggap mempunyai kuasa suci",
+        "Raja tidak perlu lagi melantik pembesar wilayah",
+        "Pembesar dapat mengambil alih kuasa raja dengan mudah",
+        "Rakyat bebas memilih raja baharu pada setiap tahun"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Seorang petani Majapahit mempunyai lebihan beras, manakala jirannya membuat garam. Perkembangan manakah paling mungkin berlaku?",
+      "options": [
+        "Kedua-duanya berhenti bekerja kerana hasil berlebihan",
+        "Raja melarang penduduk menghasilkan beras dan garam",
+        "Petani itu membuang lebihan beras ke dalam sungai",
+        "Pertukaran barang membawa kepada kegiatan perdagangan"
       ],
       "marks": 1
     }

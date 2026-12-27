@@ -26,9 +26,9 @@
     {
       "q": "Apakah maksud lestari?",
       "options": [
-        "Cepat, pantas dan sentiasa berubah",
-        "Tidak berubah-ubah, kekal atau tetap",
         "Baharu, moden dan berteknologi tinggi",
+        "Tidak berubah-ubah, kekal atau tetap",
+        "Cepat, pantas dan sentiasa berubah",
         "Mahal, mewah dan hanya untuk golongan kaya"
       ],
       "marks": 1
@@ -37,18 +37,18 @@
       "q": "Penggunaan kereta elektrik dan hibrid dapat mengurangkan pembebasan gas",
       "options": [
         "Karbon monoksida",
-        "Oksigen",
         "Hidrogen",
-        "Nitrogen"
+        "Nitrogen",
+        "Oksigen"
       ],
       "marks": 1
     },
     {
       "q": "Perkhidmatan bas bandar percuma di Kuala Lumpur dikenali sebagai",
       "options": [
+        "Bas Muafakat Johor",
         "KLIA Transit",
         "KTM Komuter",
-        "Bas Muafakat Johor",
         "GO KL"
       ],
       "marks": 1
@@ -56,9 +56,9 @@
     {
       "q": "Bas percuma yang disediakan di negeri Johor dikenali sebagai",
       "options": [
-        "GO KL City Bus",
-        "Bas Muafakat Johor",
         "Bas Smart Selangor",
+        "Bas Muafakat Johor",
+        "GO KL City Bus",
         "MRT Feeder"
       ],
       "marks": 1
@@ -66,59 +66,29 @@
     {
       "q": "Perkhidmatan teksi, bas dan rel bersepadu memudahkan pergerakan pelancong. Ini menunjukkan pengangkutan awam",
       "options": [
-        "Menambah kesesakan lalu lintas",
         "Meningkatkan pencemaran",
         "Mengurangkan peluang pekerjaan",
+        "Menambah kesesakan lalu lintas",
         "Memajukan industri pelancongan"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Pengangkutan awam mempertingkatkan darjah ketersampaian kerana",
-      "options": [
-        "Bilangan kenderaan persendirian di jalan raya bertambah",
-        "Perjalanan ke destinasi mengambil masa yang lebih lama",
-        "Kita dapat sampai ke destinasi dengan cepat dan mudah",
-        "Kos perjalanan ke destinasi menjadi semakin mahal"
       ],
       "marks": 1
     },
     {
       "q": "Selain mengurangkan kenderaan di jalan raya, amalan berkongsi kereta juga",
       "options": [
+        "Meningkatkan penggunaan bahan api",
         "Memanjangkan masa perjalanan",
-        "Menambah pencemaran udara",
         "Menjimatkan penggunaan bahan api",
-        "Meningkatkan penggunaan bahan api"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Apakah tujuan kerajaan menyediakan perkhidmatan bas percuma?",
-      "options": [
-        "Menggalakkan orang ramai menggunakan pengangkutan awam",
-        "Mengurangkan peluang pekerjaan dalam sektor pengangkutan",
-        "Menambah kesesakan lalu lintas di pusat bandar",
-        "Menggalakkan orang ramai membeli kereta persendirian"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Antara berikut, yang manakah BUKAN kepentingan sistem pengangkutan lestari?",
-      "options": [
-        "Mengurangkan kos penggunaan bahan api kenderaan",
-        "Mengurangkan hakisan tanah di kawasan sekitar",
-        "Meningkatkan pelepasan bahan pencemar ke udara",
-        "Mengelakkan kesesakan lalu lintas di bandar"
+        "Menambah pencemaran udara"
       ],
       "marks": 1
     },
     {
       "q": "Perkhidmatan manakah digunakan untuk mengangkut penumpang dari Kuala Kedah ke Pulau Langkawi?",
       "options": [
+        "LRT",
         "Monorel",
         "Feri",
-        "LRT",
         "ETS"
       ],
       "marks": 1
@@ -126,31 +96,41 @@
     {
       "q": "Rajah di bawah menunjukkan kepentingan pengangkutan awam di Malaysia. Apakah X?",
       "options": [
-        "Meningkatkan hakisan",
-        "Meningkatkan penggunaan bahan api",
         "Mengurangkan kos",
+        "Meningkatkan penggunaan bahan api",
+        "Meningkatkan hakisan",
         "Menambah kenderaan persendirian"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S11_Q24.png"
     },
     {
-      "q": "Mengapakah kerajaan memperkenalkan monorel, LRT dan MRT?",
+      "q": "Apakah tujuan kerajaan menyediakan perkhidmatan bas percuma?",
       "options": [
-        "Menghubungkan Sabah dengan Sarawak",
-        "Mengurangkan kesesakan lalu lintas di bandar",
-        "Menggantikan pengangkutan udara",
-        "Mengangkut barang pukal ke luar negara"
+        "Menggalakkan orang ramai membeli kereta persendirian",
+        "Menambah kesesakan lalu lintas di pusat bandar",
+        "Menggalakkan orang ramai menggunakan pengangkutan awam",
+        "Mengurangkan peluang pekerjaan dalam sektor pengangkutan"
       ],
       "marks": 1
     },
     {
-      "q": "Selain mengurangkan pencemaran, sistem pengangkutan lestari juga dapat mengurangkan",
+      "q": "Antara berikut, yang manakah BUKAN kepentingan sistem pengangkutan lestari?",
       "options": [
-        "Kualiti udara",
-        "Keselamatan pengangkutan",
-        "Peluang pekerjaan",
-        "Hakisan"
+        "Mengurangkan hakisan tanah di kawasan sekitar",
+        "Meningkatkan pelepasan bahan pencemar ke udara",
+        "Mengurangkan kos penggunaan bahan api kenderaan",
+        "Mengelakkan kesesakan lalu lintas di bandar"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mengapakah kerajaan memperkenalkan monorel, LRT dan MRT?",
+      "options": [
+        "Menghubungkan Sabah dengan Sarawak",
+        "Menggantikan pengangkutan udara",
+        "Mengurangkan kesesakan lalu lintas di bandar",
+        "Mengangkut barang pukal ke luar negara"
       ],
       "marks": 1
     },
@@ -158,9 +138,9 @@
       "q": "Antara berikut, yang manakah amalan pengangkutan lestari? I. Menggunakan kereta elektrik atau hibrid II. Berkongsi kereta III. Memandu seorang diri setiap hari IV. Menggunakan pengangkutan awam",
       "options": [
         "I, II, III dan IV",
+        "I, II dan IV sahaja",
         "I dan III sahaja",
-        "II, III dan IV sahaja",
-        "I, II dan IV sahaja"
+        "II, III dan IV sahaja"
       ],
       "marks": 1
     },
@@ -168,9 +148,40 @@
       "q": "Encik Lim ingin membeli kereta baharu yang mesra alam. Pilihan manakah paling sesuai?",
       "options": [
         "Kereta diesel lama",
-        "Kereta hibrid",
+        "Kereta yang menggunakan banyak petrol",
         "Kereta berkuasa tinggi",
-        "Kereta yang menggunakan banyak petrol"
+        "Kereta hibrid"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Jadual di bawah membandingkan perjalanan 40 orang pekerja ke tempat kerja. Apakah kesan jika mereka menaiki bas dan bukan kereta masing-masing?",
+      "options": [
+        "Kesesakan lalu lintas di jalan raya bertambah",
+        "Tempat letak kereta yang diperlukan bertambah",
+        "Penggunaan bahan api dan kos perjalanan bertambah",
+        "Bilangan kenderaan dan pembebasan asap berkurang"
+      ],
+      "marks": 1,
+      "image": "img/geografi-tingkatan-2/S11_Q37.png"
+    },
+    {
+      "q": "Sebuah kereta membawa seorang pemandu, manakala sebuah bas membawa 40 orang. Mengapakah bas lebih lestari walaupun menggunakan lebih banyak bahan api?",
+      "options": [
+        "Bas menggunakan lebih banyak ruang jalan raya",
+        "Bahan api bagi setiap penumpang lebih sedikit",
+        "Bahan api bas sentiasa lebih murah daripada kereta",
+        "Bas tidak membebaskan sebarang gas ke udara"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Majlis bandaran membina lorong basikal, tetapi penduduk masih memandu. Tindakan susulan manakah paling sesuai?",
+      "options": [
+        "Menyediakan tempat letak basikal dan laluan yang selamat",
+        "Mengharamkan penduduk berjalan kaki di bandar",
+        "Mengurangkan bayaran tempat letak kereta di bandar",
+        "Menutup lorong basikal dan menambah jalan kereta"
       ],
       "marks": 1
     },
@@ -179,29 +190,18 @@
       "options": [
         "Menyediakan pengangkutan awam yang cekap dan menggalakkan penggunaannya",
         "Menaikkan tambang pengangkutan awam supaya lebih ramai memandu kereta",
-        "Menggalakkan setiap penduduk membeli kereta dan memandu ke tempat kerja",
-        "Menutup semua stesen LRT dan perhentian bas di pusat bandar"
+        "Menutup semua stesen LRT dan perhentian bas di pusat bandar",
+        "Menggalakkan setiap penduduk membeli kereta dan memandu ke tempat kerja"
       ],
       "marks": 1
     },
     {
-      "q": "Jadual di bawah membandingkan perjalanan 40 orang pekerja ke tempat kerja. Apakah kesan jika mereka menaiki bas dan bukan kereta masing-masing?",
-      "options": [
-        "Bilangan kenderaan dan pembebasan asap berkurang",
-        "Tempat letak kereta yang diperlukan bertambah",
-        "Penggunaan bahan api dan kos perjalanan bertambah",
-        "Kesesakan lalu lintas di jalan raya bertambah"
-      ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S11_Q37.png"
-    },
-    {
       "q": "Berdasarkan jadual, berapakah jumlah bahan api yang dapat dijimatkan sehari jika 40 orang pekerja itu menaiki bas?",
       "options": [
-        "20 liter",
+        "160 liter",
         "180 liter",
         "140 liter",
-        "160 liter"
+        "20 liter"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S11_Q37.png"

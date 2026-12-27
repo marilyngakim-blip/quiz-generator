@@ -6,18 +6,18 @@
     {
       "q": "Apakah maksud sistem dalam pembinaan sesuatu produk?",
       "options": [
-        "Faktor persekitaran yang memberi kesan kepada produk",
+        "Pengguna yang menerima kesan daripada produk",
         "Satu komponen yang berfungsi secara bersendirian",
         "Beberapa elemen yang berkait dan saling mempengaruhi",
-        "Pengguna yang menerima kesan daripada produk"
+        "Faktor persekitaran yang memberi kesan kepada produk"
       ],
       "marks": 1
     },
     {
       "q": "Dalam penyelesaian masalah inventif, analisis fungsi bertujuan untuk",
       "options": [
-        "menguji ketahanan bahan yang digunakan pada produk",
         "memilih warna dan corak yang sesuai bagi sesebuah produk",
+        "menguji ketahanan bahan yang digunakan pada produk",
         "menentukan harga jualan yang sesuai bagi sesebuah produk",
         "mengenal pasti sistem yang ada pada sesebuah produk"
       ],
@@ -26,10 +26,10 @@
     {
       "q": "Apakah yang dimaksudkan dengan fungsi?",
       "options": [
+        "Penerima kesan akibat daripada kefungsian sesuatu produk",
         "Faktor persekitaran yang memberikan kesan kepada produk",
-        "Bahagian kecil yang berfungsi menyokong sesuatu produk",
         "Tugas yang dilakukan oleh produk untuk merubah objek sasaran",
-        "Penerima kesan akibat daripada kefungsian sesuatu produk"
+        "Bahagian kecil yang berfungsi menyokong sesuatu produk"
       ],
       "marks": 1
     },
@@ -37,8 +37,8 @@
       "q": "Apakah yang dimaksudkan dengan komponen?",
       "options": [
         "Bahagian kecil yang berfungsi menyokong sesuatu produk",
-        "Penerima kesan daripada fungsi sesuatu produk",
         "Faktor persekitaran yang memberi kesan kepada produk",
+        "Penerima kesan daripada fungsi sesuatu produk",
         "Tindakan produk untuk merubah objek sasaran"
       ],
       "marks": 1
@@ -57,9 +57,9 @@
       "q": "Percanggahan fizikal ialah",
       "options": [
         "keadaan berlawanan yang diperlukan dalam suatu objek",
-        "kesan cuaca dan persekitaran terhadap sesuatu objek",
+        "perbezaan harga dan kualiti antara dua buah produk",
         "kerosakan fizikal yang berlaku pada sesuatu komponen",
-        "perbezaan harga dan kualiti antara dua buah produk"
+        "kesan cuaca dan persekitaran terhadap sesuatu objek"
       ],
       "marks": 1
     },
@@ -76,19 +76,19 @@
     {
       "q": "Beg udara di dalam kereta untuk mengurangkan risiko kecederaan ialah contoh prinsip inventif",
       "options": [
-        "pengembangan terma",
         "kedinamikan",
+        "tindakan berkala",
         "tindakan awal",
-        "tindakan berkala"
+        "pengembangan terma"
       ],
       "marks": 1
     },
     {
       "q": "Rajah menunjukkan model fungsi bagi sebuah meja. Apakah komponen A?",
       "options": [
-        "Kaki meja",
-        "Muka meja",
         "Skru",
+        "Muka meja",
+        "Kaki meja",
         "Lantai"
       ],
       "marks": 1,
@@ -97,10 +97,10 @@
     {
       "q": "Rajah menunjukkan empat simbol garisan interaksi. Garisan manakah yang mewakili interaksi 'berguna tetapi tidak mencukupi'?",
       "options": [
+        "P",
         "S",
-        "R",
         "Q",
-        "P"
+        "R"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-1.2-1.3/S1_Q19.png"
@@ -128,83 +128,83 @@
       "image": "img/rbt-tingkatan-2-1.2-1.3/S1_Q23.png"
     },
     {
-      "q": "Berdasarkan rajah yang sama, mengapakah soalan 'Mengapa?' berhenti pada 'Kelembapan'?",
-      "options": [
-        "Kelembapan ialah fungsi berguna yang diperlukan oleh meja",
-        "Kelembapan boleh dibaiki dengan hanya mengetatkan skru",
-        "Kelembapan ialah halangan semula jadi daripada supersistem",
-        "Kelembapan ialah komponen utama yang memegang kaki meja"
-      ],
-      "marks": 1,
-      "image": "img/rbt-tingkatan-2-1.2-1.3/S1_Q23.png"
-    },
-    {
       "q": "Antara berikut, yang manakah contoh percanggahan fizikal bagi parameter ketinggian meja?",
       "options": [
-        "Tinggi lawan rendah",
         "Berat lawan ringan",
-        "Panas lawan sejuk",
-        "Besar lawan kecil"
+        "Besar lawan kecil",
+        "Tinggi lawan rendah",
+        "Panas lawan sejuk"
       ],
       "marks": 1
     },
     {
       "q": "Khemah perlu besar semasa digunakan dan kecil semasa disimpan. Kaedah pemisahan manakah yang sesuai?",
       "options": [
-        "Pemisahan ruang",
+        "Pemisahan masa",
         "Pemisahan bentuk",
         "Pemisahan saiz",
-        "Pemisahan masa"
+        "Pemisahan ruang"
       ],
       "marks": 1
     },
     {
       "q": "Roda dipasang pada hujung kaki meja supaya mudah digerakkan. Mengapakah roda itu perlu dikunci semasa meja digunakan?",
       "options": [
-        "Supaya meja tidak bergerak dan kekal stabil",
-        "Supaya meja boleh dilipat dengan mudah",
+        "Supaya roda tidak cepat haus",
         "Supaya meja menjadi lebih ringan",
-        "Supaya roda tidak cepat haus"
+        "Supaya meja boleh dilipat dengan mudah",
+        "Supaya meja tidak bergerak dan kekal stabil"
       ],
       "marks": 1
     },
     {
       "q": "Sebuah rak buku dijual dalam kepingan kecil dan dipasang sendiri oleh pembeli (DIY). Prinsip inventif manakah yang digunakan?",
       "options": [
+        "Pembahagian",
         "Penyarangan",
-        "Kedinamikan",
         "Kualiti setempat",
-        "Pembahagian"
+        "Kedinamikan"
       ],
       "marks": 1
+    },
+    {
+      "q": "Berdasarkan rajah yang sama, mengapakah soalan 'Mengapa?' berhenti pada 'Kelembapan'?",
+      "options": [
+        "Kelembapan ialah komponen utama yang memegang kaki meja",
+        "Kelembapan ialah fungsi berguna yang diperlukan oleh meja",
+        "Kelembapan boleh dibaiki dengan hanya mengetatkan skru",
+        "Kelembapan ialah halangan semula jadi daripada supersistem"
+      ],
+      "marks": 1,
+      "image": "img/rbt-tingkatan-2-1.2-1.3/S1_Q23.png"
     },
     {
       "q": "Pemutus litar menggunakan jalur logam yang melentur apabila panas lalu memutuskan litar. Prinsip inventif manakah yang digunakan?",
       "options": [
         "Pembuangan dan pemulihan",
-        "Tindakan berkala",
         "Tindakan awal",
+        "Tindakan berkala",
         "Pengembangan terma"
       ],
       "marks": 1
     },
     {
-      "q": "Kapsul ubat larut di dalam perut selepas ubat dibebaskan. Prinsip inventif manakah yang digunakan?",
+      "q": "Botol air perlu besar untuk mengisi banyak air tetapi kecil supaya mudah dibawa. Reka bentuk manakah menyelesaikan percanggahan ini?",
       "options": [
-        "Pembuangan dan pemulihan",
-        "Tindakan keterlaluan",
-        "Filem nipis dan cangkerang boleh lentur",
-        "Pengembangan terma"
+        "Botol silikon yang boleh dilipat apabila kosong",
+        "Botol plastik kecil yang mempunyai penutup",
+        "Botol kaca besar yang mempunyai pemegang",
+        "Botol logam besar yang dicat dengan warna terang"
       ],
       "marks": 1
     },
     {
-      "q": "Antara pernyataan berikut, yang manakah benar? I. Pemisahan ruang dipilih jika percanggahan berlaku pada masa yang sama. II. Pemisahan masa dipilih jika percanggahan berlaku pada masa yang sama. III. Setiap kaedah pemisahan dibekalkan dengan tujuh prinsip inventif. IV. Murid menggunakan keempat-empat kaedah pemisahan.",
+      "q": "Seorang murid membaiki kerusi dengan menebalkan kakinya. Kerusi itu kuat tetapi terlalu berat untuk dialihkan. Langkah manakah paling sesuai menurut TRIZ?",
       "options": [
-        "I, III dan IV sahaja",
-        "II dan IV sahaja",
-        "I dan II sahaja",
-        "I dan III sahaja"
+        "Menghentikan penggunaan kerusi itu dan membeli yang baharu",
+        "Menebalkan lagi kaki kerusi supaya menjadi lebih kuat",
+        "Mengecat kerusi supaya kelihatan lebih ringan dan menarik",
+        "Mengenal pasti percanggahan fizikal dan memilih kaedah pemisahan"
       ],
       "marks": 1
     }

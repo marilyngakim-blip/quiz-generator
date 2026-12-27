@@ -6,18 +6,18 @@
     {
       "q": "Perkataan telekomunikasi berasal daripada bahasa",
       "options": [
+        "Latin",
         "Sepanyol",
-        "Arab",
         "Greek",
-        "Latin"
+        "Arab"
       ],
       "marks": 1
     },
     {
       "q": "Perkataan 'tele' bermaksud",
       "options": [
-        "Pantas",
         "Bercakap",
+        "Pantas",
         "Sangat dekat",
         "Sangat jauh"
       ],
@@ -26,10 +26,10 @@
     {
       "q": "Telegraf diperkenalkan oleh pihak British di Tanah Melayu pada tahun",
       "options": [
+        "1885",
         "1970",
-        "1891",
         "1876",
-        "1885"
+        "1891"
       ],
       "marks": 1
     },
@@ -67,8 +67,8 @@
       "q": "Stesen satelit bumi yang pertama di Malaysia dibina di",
       "options": [
         "Kuantan (Pahang)",
-        "Alor Gajah (Melaka)",
         "Cyberjaya (Selangor)",
+        "Alor Gajah (Melaka)",
         "Sematan (Sarawak)"
       ],
       "marks": 1
@@ -76,42 +76,20 @@
     {
       "q": "MEASAT ialah singkatan bagi",
       "options": [
+        "Satelit Cuaca Malaysia",
         "Satelit Mikro Malaysia",
-        "Satelit Asia Barat",
         "Satelit Asia Timur Malaysia",
-        "Satelit Cuaca Malaysia"
+        "Satelit Asia Barat"
       ],
       "marks": 1
     },
     {
-      "q": "Rajah di bawah menunjukkan garis masa pelancaran satelit Malaysia. Apakah satelit X?",
-      "options": [
-        "TiungSAT-1",
-        "RazakSAT",
-        "MEASAT-3",
-        "MEASAT-2"
-      ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S12_Q16.png"
-    },
-    {
-      "q": "Berdasarkan garis masa, satelit manakah dilancarkan paling awal?",
-      "options": [
-        "TiungSAT-1",
-        "MEASAT-1",
-        "RazakSAT",
-        "MEASAT-2"
-      ],
-      "marks": 1,
-      "image": "img/geografi-tingkatan-2/S12_Q16.png"
-    },
-    {
       "q": "Kabel fiber optik diperbuat daripada",
       "options": [
+        "Serat kaca atau plastik yang sangat halus",
         "Dawai tembaga yang tebal dan berat",
-        "Besi dan keluli yang disalut getah",
         "Getah sintetik dan kayu yang sangat halus",
-        "Serat kaca atau plastik yang sangat halus"
+        "Besi dan keluli yang disalut getah"
       ],
       "marks": 1
     },
@@ -119,29 +97,30 @@
       "q": "Koridor Raya Multimedia (MSC) berpusat di",
       "options": [
         "Kuantan",
-        "Johor Bahru",
         "Cyberjaya",
-        "Putrajaya"
+        "Putrajaya",
+        "Johor Bahru"
       ],
       "marks": 1
     },
     {
-      "q": "Apakah tujuan penubuhan MSC?",
+      "q": "Rajah di bawah menunjukkan garis masa pelancaran satelit Malaysia. Apakah satelit X?",
       "options": [
-        "Menguruskan pelabuhan kontena dan perkhidmatan kargo udara bagi seluruh negara",
-        "Menyediakan perkhidmatan pos dan telefon talian tetap kepada penduduk luar bandar",
-        "Menarik syarikat berteknologi tinggi dengan pengecualian cukai dan kemudahan lain",
-        "Membina landasan kereta api berkelajuan tinggi dari Kuala Lumpur ke Singapura"
+        "MEASAT-2",
+        "MEASAT-3",
+        "RazakSAT",
+        "TiungSAT-1"
       ],
-      "marks": 1
+      "marks": 1,
+      "image": "img/geografi-tingkatan-2/S12_Q16.png"
     },
     {
       "q": "Apakah keistimewaan RazakSAT?",
       "options": [
-        "Menyalurkan data internet melalui kabel fiber optik di dasar laut",
-        "Membekalkan imej data yang lebih spesifik dengan kamera beresolusi tinggi",
+        "Menyiarkan 185 saluran televisyen dan radio satelit melalui ASTRO",
         "Menyediakan perkhidmatan telefon talian tetap ke seluruh kawasan pedalaman",
-        "Menyiarkan 185 saluran televisyen dan radio satelit melalui ASTRO"
+        "Membekalkan imej data yang lebih spesifik dengan kamera beresolusi tinggi",
+        "Menyalurkan data internet melalui kabel fiber optik di dasar laut"
       ],
       "marks": 1
     },
@@ -149,29 +128,19 @@
       "q": "Satelit cuaca penting kerana",
       "options": [
         "Mengangkut penumpang dan kargo ke angkasa lepas dengan selamat",
-        "Menyimpan wang dan menguruskan akaun bank secara atas talian",
         "Menyiarkan rancangan hiburan dan drama televisyen sahaja",
-        "Memberi data ramalan cuaca dan fenomena alam dengan lebih tepat"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Siaran langsung dari seluruh dunia di televisyen dapat ditonton melalui",
-      "options": [
-        "Aplikasi satelit",
-        "Mesin teleks",
-        "Telegraf",
-        "Mesin faks"
+        "Memberi data ramalan cuaca dan fenomena alam dengan lebih tepat",
+        "Menyimpan wang dan menguruskan akaun bank secara atas talian"
       ],
       "marks": 1
     },
     {
       "q": "Rajah di bawah menunjukkan perkembangan alat telekomunikasi di Malaysia. Apakah alat P?",
       "options": [
-        "Mesin faks",
+        "Telefon pintar",
         "Telefon talian tetap",
         "Satelit",
-        "Telefon pintar"
+        "Mesin faks"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S12_Q31.png"
@@ -180,19 +149,9 @@
       "q": "Pada tahun 1990-an, sebuah syarikat ingin menghantar salinan dokumen bertandatangan dengan segera ke cawangannya. Alat manakah paling sesuai?",
       "options": [
         "Telegraf",
-        "Mesin faks",
         "GPS",
-        "Telefon talian tetap"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Antara berikut, yang manakah salah satu misi utama TiungSAT-1?",
-      "options": [
-        "Penyediaan telefon talian tetap",
-        "Pencerapan bumi",
-        "Siaran televisyen berbayar",
-        "Pemasangan kabel fiber optik"
+        "Telefon talian tetap",
+        "Mesin faks"
       ],
       "marks": 1
     },
@@ -200,9 +159,49 @@
       "q": "Murid di pedalaman Sarawak mengikuti kelas atas talian bersama guru di bandar. Kepentingan manakah ditunjukkan?",
       "options": [
         "Peluang pendidikan lebih luas melalui e-pembelajaran",
+        "Ramalan cuaca lebih tepat melalui satelit cuaca",
         "Urusan perbankan lebih lancar melalui e-perbankan",
-        "Siaran langsung televisyen melalui aplikasi satelit",
-        "Ramalan cuaca lebih tepat melalui satelit cuaca"
+        "Siaran langsung televisyen melalui aplikasi satelit"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Kawasan pergunungan tiada menara telefon dan kabel sukar dipasang. Teknologi manakah paling sesuai untuk menyediakan Internet?",
+      "options": [
+        "Telegraf",
+        "Satelit",
+        "Kabel fiber optik",
+        "Telefon talian tetap"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Gambar satelit menunjukkan titik panas bertambah di sebuah kawasan hutan. Bagaimanakah maklumat ini patut digunakan?",
+      "options": [
+        "Menambah pembakaran terbuka di kawasan itu",
+        "Menghantar pasukan untuk memadamkan kebakaran",
+        "Menunggu sehingga musim hujan tiba",
+        "Menggalakkan pelancong berkhemah di kawasan itu"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Mengapakah kabel fiber optik lebih sesuai daripada kabel tembaga untuk menghantar data yang banyak?",
+      "options": [
+        "Kabel tembaga tidak boleh digunakan untuk menghantar data",
+        "Isyarat cahaya membawa lebih banyak data dengan pantas",
+        "Isyarat cahaya bergerak lebih perlahan tetapi lebih murah",
+        "Kabel fiber optik tidak memerlukan sebarang alat penerima"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "GPS menunjukkan laluan pendek melalui kawasan banjir. Apakah keputusan terbaik bagi pemandu?",
+      "options": [
+        "Memilih laluan lain walaupun jaraknya lebih jauh",
+        "Mematikan GPS dan berhenti di dalam air banjir",
+        "Memandu lebih laju supaya cepat melepasi banjir",
+        "Meneruskan perjalanan kerana GPS sentiasa tepat"
       ],
       "marks": 1
     }

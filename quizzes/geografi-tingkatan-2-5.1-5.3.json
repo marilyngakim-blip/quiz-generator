@@ -16,38 +16,38 @@
     {
       "q": "Organisasi yang bertanggungjawab terhadap jalan raya dan jalan kereta api di Malaysia ialah",
       "options": [
+        "Suruhanjaya Komunikasi dan Multimedia Malaysia (SKMM)",
         "Jabatan Meteorologi Malaysia",
-        "Jabatan Ukur dan Pemetaan Malaysia (JUPEM)",
         "Suruhanjaya Pengangkutan Awam Darat (SPAD)",
-        "Suruhanjaya Komunikasi dan Multimedia Malaysia (SKMM)"
+        "Jabatan Ukur dan Pemetaan Malaysia (JUPEM)"
       ],
       "marks": 1
     },
     {
       "q": "Landasan kereta api yang pertama dibina untuk mengangkut",
       "options": [
-        "Kelapa sawit",
+        "Getah",
         "Penumpang",
         "Bijih timah",
-        "Getah"
+        "Kelapa sawit"
       ],
       "marks": 1
     },
     {
       "q": "Apakah pusat pengangkutan rel bersepadu di Kuala Lumpur?",
       "options": [
-        "Stesen Kereta Api Gemas",
-        "Stesen Sentral Kuala Lumpur",
         "Stesen Padang Besar",
-        "Stesen Kereta Api Tumpat"
+        "Stesen Sentral Kuala Lumpur",
+        "Stesen Kereta Api Tumpat",
+        "Stesen Kereta Api Gemas"
       ],
       "marks": 1
     },
     {
       "q": "Berapakah bilangan lapangan terbang antarabangsa di Malaysia?",
       "options": [
-        "16",
         "4",
+        "16",
         "18",
         "6"
       ],
@@ -57,9 +57,9 @@
       "q": "Pelabuhan manakah dikenali sebagai Pusat Muatan Negara?",
       "options": [
         "Pelabuhan Bintulu",
-        "Pelabuhan Pulau Pinang",
+        "Pelabuhan Kuantan",
         "Pelabuhan Klang",
-        "Pelabuhan Kuantan"
+        "Pelabuhan Pulau Pinang"
       ],
       "marks": 1
     },
@@ -77,8 +77,8 @@
       "q": "Antara berikut, yang manakah pengangkutan awam air?",
       "options": [
         "Feri",
-        "Teksi",
         "ETS",
+        "Teksi",
         "Monorel"
       ],
       "marks": 1
@@ -86,10 +86,20 @@
     {
       "q": "Apakah maksud e-panggilan (e-hailing)?",
       "options": [
-        "Menahan teksi di tepi jalan raya dengan isyarat tangan",
-        "Menghantar barang dan surat melalui perkhidmatan pos",
         "Membeli tiket kapal terbang di kaunter lapangan terbang",
+        "Menghantar barang dan surat melalui perkhidmatan pos",
+        "Menahan teksi di tepi jalan raya dengan isyarat tangan",
         "Menempah kenderaan melalui komputer atau peranti bergerak"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Pelabuhan manakah merupakan laluan tunggal eksport gas asli cecair negara?",
+      "options": [
+        "Pelabuhan Tanjung Pelepas",
+        "Pelabuhan Klang",
+        "Pelabuhan Bintulu",
+        "Pelabuhan Kuantan"
       ],
       "marks": 1
     },
@@ -105,81 +115,31 @@
       "image": "img/geografi-tingkatan-2/S9_Q16.png"
     },
     {
-      "q": "Landasan kereta api di Sabah menghubungkan",
-      "options": [
-        "Kota Kinabalu, Lahad Datu, Semporna dan Tawau",
-        "Kuching, Sarikei, Bintulu dan Miri",
-        "Tanjung Aru, Papar, Beaufort dan Tenom",
-        "Kudat, Ranau, Sandakan dan Tawau"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Pelabuhan manakah merupakan laluan tunggal eksport gas asli cecair negara?",
-      "options": [
-        "Pelabuhan Bintulu",
-        "Pelabuhan Klang",
-        "Pelabuhan Tanjung Pelepas",
-        "Pelabuhan Kuantan"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Pelabuhan Kontena Teluk Sepanggar mengendalikan hampir 70 peratus operasi kontena bagi",
-      "options": [
-        "Seluruh Sarawak",
-        "Seluruh Sabah",
-        "Pantai timur Semenanjung",
-        "Seluruh Semenanjung Malaysia"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Peta di bawah menunjukkan beberapa pelabuhan utama di Semenanjung Malaysia. Pelabuhan S menyediakan perkhidmatan bagi pukal kering, pecah pukal, pukal cecair dan kargo berbahaya. Apakah pelabuhan S?",
       "options": [
-        "Pelabuhan Pulau Pinang",
-        "Pelabuhan Klang",
+        "Pelabuhan Kuantan",
         "Pelabuhan Tanjung Pelepas",
-        "Pelabuhan Kuantan"
+        "Pelabuhan Klang",
+        "Pelabuhan Pulau Pinang"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S9_Q26.png"
     },
     {
-      "q": "Apakah maksud kargo?",
-      "options": [
-        "Barang kering dalam kuantiti yang banyak",
-        "Barang dagangan yang dibawa dengan kapal",
-        "Cecair yang diangkut dalam jumlah besar",
-        "Pangkalan perahu kecil untuk persiaran"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Apakah maksud marina?",
-      "options": [
-        "Barang dagangan yang dibawa dengan kapal",
-        "Terminal kontena yang canggih",
-        "Stesen persimpangan kereta api",
-        "Pangkalan perahu kecil untuk persiaran"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Antara berikut, yang manakah pengangkutan awam rel bersepadu? I. Monorel II. e-panggilan III. Transit Aliran Massa (MRT) IV. Perkhidmatan Tren Elektrik (ETS)",
       "options": [
+        "II, III dan IV sahaja",
         "I, III dan IV sahaja",
         "I, II, III dan IV",
-        "I dan II sahaja",
-        "II, III dan IV sahaja"
+        "I dan II sahaja"
       ],
       "marks": 1
     },
     {
       "q": "Berdasarkan peta jaringan landasan kereta api, laluan manakah dilalui oleh seorang penumpang dari Tumpat ke Seremban?",
       "options": [
-        "Tumpat – Kuantan – Gemas – Seremban",
         "Tumpat – Padang Besar – Ipoh – Seremban",
+        "Tumpat – Kuantan – Gemas – Seremban",
         "Tumpat – Butterworth – Ipoh – Kuala Lumpur – Seremban",
         "Tumpat – Gua Musang – Kuala Lipis – Gemas – Seremban"
       ],
@@ -189,23 +149,63 @@
     {
       "q": "Seorang pelancong ingin ke KLIA dari Kuala Lumpur dengan perkhidmatan rel yang terus. Pilihan manakah paling sesuai?",
       "options": [
+        "KTM Antarabandar",
         "KLIA Ekspres (ERL)",
-        "Monorel",
         "Feri",
-        "KTM Antarabandar"
+        "Monorel"
       ],
       "marks": 1
     },
     {
       "q": "Berdasarkan peta pelabuhan, pelabuhan manakah paling sesuai bagi seorang usahawan di Lembah Klang untuk mengimport kontena barangan?",
       "options": [
-        "Q",
+        "S",
         "P",
         "R",
-        "S"
+        "Q"
       ],
       "marks": 1,
       "image": "img/geografi-tingkatan-2/S9_Q26.png"
+    },
+    {
+      "q": "Sebuah kilang di Pahang mahu menghantar 5 000 tan bijih besi ke pelabuhan. Mengapakah kereta api lebih sesuai daripada lori?",
+      "options": [
+        "Boleh membawa muatan besar dalam satu perjalanan",
+        "Boleh bergerak di semua jalan kampung yang sempit",
+        "Boleh sampai lebih cepat daripada kapal terbang",
+        "Boleh berhenti di hadapan setiap rumah pelanggan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Jika Pelabuhan Klang ditutup selama sebulan, apakah kesan paling mungkin kepada negara?",
+      "options": [
+        "Harga barang import menjadi lebih murah",
+        "Jumlah hujan di Lembah Klang berkurang",
+        "Bilangan pelancong ke pulau bertambah",
+        "Import dan eksport negara terjejas"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Penduduk di hulu sungai Sarawak masih bergantung kepada bot. Cadangan manakah paling sesuai untuk memudahkan rawatan kecemasan?",
+      "options": [
+        "Menyediakan perkhidmatan helikopter ambulans",
+        "Membina pelabuhan kontena di hulu sungai",
+        "Menghentikan semua perkhidmatan bot",
+        "Membina terminal LRT di dalam hutan"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Bilangan penumpang LRT meningkat apabila stesennya disambung dengan perhentian bas. Apakah kesimpulan yang boleh dibuat?",
+      "options": [
+        "Pengangkutan yang bersepadu lebih mudah digunakan",
+        "Penumpang lebih suka memandu kereta sendiri",
+        "Perkhidmatan bas tidak diperlukan di bandar",
+        "LRT hanya sesuai untuk kawasan luar bandar"
+      ],
+      "marks": 1
     }
   ]
 }

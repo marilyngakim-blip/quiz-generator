@@ -6,8 +6,8 @@
     {
       "q": "Antara berikut, yang manakah alatan bagi kaedah konvensional?",
       "options": [
-        "Mesin gergaji",
         "Mesin penyembur cat",
+        "Mesin gergaji",
         "Gergaji tangan",
         "Mesin pelelas"
       ],
@@ -17,9 +17,9 @@
       "q": "Alatan konvensional yang digunakan untuk meratakan permukaan kayu ialah",
       "options": [
         "ketam kayu",
-        "mesin pelelas",
+        "berus cat",
         "pemutar skru",
-        "berus cat"
+        "mesin pelelas"
       ],
       "marks": 1
     },
@@ -27,8 +27,8 @@
       "q": "Rajah menunjukkan carta alir proses pembuatan sesuatu produk. Apakah peringkat X?",
       "options": [
         "Lakaran / Lukisan",
-        "Pemasaran",
         "Pembungkusan",
+        "Pemasaran",
         "Penyelenggaraan"
       ],
       "marks": 1,
@@ -37,9 +37,9 @@
     {
       "q": "Proses membentuk produk dengan meleburkan bahan dan menuangnya ke dalam acuan dikenali sebagai",
       "options": [
-        "pemesinan (machining)",
-        "sambungan (joining)",
         "pembentukan (forming)",
+        "sambungan (joining)",
+        "pemesinan (machining)",
         "tuangan (casting)"
       ],
       "marks": 1
@@ -48,9 +48,9 @@
       "q": "Model yang dihasilkan untuk melihat rupa bentuk sebenar produk dan tiada bahagian yang boleh digerakkan ialah",
       "options": [
         "model statik",
-        "model wireframe",
+        "model berfungsi",
         "model awal 3D",
-        "model berfungsi"
+        "model wireframe"
       ],
       "marks": 1
     },
@@ -58,8 +58,8 @@
       "q": "Tuangan sejuk menggunakan bahan seperti",
       "options": [
         "plaster of paris dan resin epoxy",
-        "besi keluli dan aluminium cair",
         "timah, tembaga dan besi keluli",
+        "besi keluli dan aluminium cair",
         "plastik cair dan timah panas"
       ],
       "marks": 1
@@ -77,9 +77,9 @@
     {
       "q": "Apakah yang dimaksudkan dengan electrostatic?",
       "options": [
-        "Proses menuang logam cair ke dalam acuan",
         "Kaedah memotong logam dengan arus elektrik",
         "Kaedah melukis model menggunakan pen 3D",
+        "Proses menuang logam cair ke dalam acuan",
         "Kajian sains tentang cas elektrik yang statik"
       ],
       "marks": 1
@@ -88,18 +88,18 @@
       "q": "Antara berikut, yang manakah bahan mencetak bagi pen 3D?",
       "options": [
         "Polylactic acid (PLA)",
-        "Resin epoxy",
+        "Plaster of paris",
         "Kuprum sulfat",
-        "Plaster of paris"
+        "Resin epoxy"
       ],
       "marks": 1
     },
     {
       "q": "Jika bahan saduran ialah tembaga, cecair elektrolit yang digunakan dalam proses electroplating ialah",
       "options": [
+        "asid cuka",
         "air suling",
         "minyak tanah",
-        "asid cuka",
         "kuprum sulfat"
       ],
       "marks": 1
@@ -107,8 +107,8 @@
     {
       "q": "Rajah menunjukkan susunan radas bagi proses electroplating sebatang kunci. Apakah fungsi Q?",
       "options": [
-        "Punca kuasa elektrik bagi proses itu",
         "Mengalirkan arus elektrik ke kunci",
+        "Punca kuasa elektrik bagi proses itu",
         "Bahan yang menyaluti objek yang disadur",
         "Bekas untuk menakung cecair elektrolit"
       ],
@@ -116,43 +116,12 @@
       "image": "img/rbt-tingkatan-2-2.1/S1_Q19.png"
     },
     {
-      "q": "Berdasarkan rajah yang sama, bahagian manakah yang menjadi bekas untuk menakung elektrolit?",
-      "options": [
-        "S",
-        "Q",
-        "P",
-        "R"
-      ],
-      "marks": 1,
-      "image": "img/rbt-tingkatan-2-2.1/S1_Q19.png"
-    },
-    {
-      "q": "Apakah tujuan kemasan pada sesuatu produk?",
-      "options": [
-        "Menambah berat supaya produk lebih stabil",
-        "Mengurangkan saiz produk supaya mudah dibawa",
-        "Menukar bentuk produk menjadi lebih ringkas",
-        "Melindungi permukaan dan menambah nilai estetik"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Antara berikut, yang manakah ciri pembuatan kaedah moden?",
       "options": [
-        "Tiada piawai tertentu bagi setiap produk",
-        "Kos rendah bagi pengeluaran berskala besar",
+        "Lama untuk disiapkan kerana dibuat dengan tangan",
         "Kos pembuatan yang tinggi bagi setiap unit",
-        "Lama untuk disiapkan kerana dibuat dengan tangan"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Kaedah pembuatan sambungan (joining) bermaksud",
-      "options": [
-        "bahan dibuang supaya mendapat bentuk tertentu",
-        "komponen disambung menjadi produk yang berfungsi",
-        "bahan diubah bentuk menjadi bentuk yang lain",
-        "bahan dicairkan lalu dituang ke dalam acuan"
+        "Kos rendah bagi pengeluaran berskala besar",
+        "Tiada piawai tertentu bagi setiap produk"
       ],
       "marks": 1
     },
@@ -160,28 +129,18 @@
       "q": "Mengapakah sarung tangan getah perlu dipakai semasa mengendalikan epoxy resin dan epoxy hardener?",
       "options": [
         "Bahan itu mudah terbakar apabila disentuh",
+        "Bahan itu mengalirkan arus elektrik",
         "Bahan itu sangat panas semasa dituang",
-        "Bahan itu merengsakan dan menghakis kulit",
-        "Bahan itu mengalirkan arus elektrik"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Sebuah kilang mahu menghasilkan 10 000 biji cawan plastik yang seragam dengan cepat. Kaedah manakah yang paling sesuai?",
-      "options": [
-        "Tuangan sejuk plaster of paris",
-        "Mesin pengacuan suntikan",
-        "Melukis cawan dengan pen 3D",
-        "Mengukir cawan dengan tangan"
+        "Bahan itu merengsakan dan menghakis kulit"
       ],
       "marks": 1
     },
     {
       "q": "Helaian rambut bercas positif melekat pada lapisan plastik bercas negatif. Mengapakah keadaan ini berlaku?",
       "options": [
-        "Plastik mengalirkan arus elektrik",
-        "Cas yang berlainan saling menarik",
         "Cas yang sama saling menarik",
+        "Cas yang berlainan saling menarik",
+        "Plastik mengalirkan arus elektrik",
         "Rambut lebih berat daripada plastik"
       ],
       "marks": 1
@@ -189,10 +148,10 @@
     {
       "q": "Rajah menunjukkan sebahagian borang penilaian model gasing. Apakah prinsip reka bentuk X?",
       "options": [
-        "Kepelbagaian",
+        "Pengulangan",
         "Keseimbangan",
         "Kontras",
-        "Pengulangan"
+        "Kepelbagaian"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.1/S1_Q36.png"
@@ -200,13 +159,53 @@
     {
       "q": "Berdasarkan borang yang sama, apakah prinsip reka bentuk Y?",
       "options": [
-        "Keseimbangan",
+        "Kesatuan",
         "Keringkasan",
         "Pengulangan",
-        "Kesatuan"
+        "Keseimbangan"
       ],
       "marks": 1,
       "image": "img/rbt-tingkatan-2-2.1/S1_Q36.png"
+    },
+    {
+      "q": "Kunci yang disadur tembaga didapati tidak disaluti sepenuhnya selepas electroplating. Punca manakah paling mungkin?",
+      "options": [
+        "Elektrolit mengandungi ion tembaga yang mencukupi",
+        "Sebahagian kunci tidak terendam di dalam elektrolit",
+        "Kunci terendam sepenuhnya di dalam elektrolit",
+        "Kunci disambung pada punca negatif bateri"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Sebuah syarikat mahu menguji bentuk cawan baharu dengan cepat dan hanya memerlukan satu contoh. Kaedah manakah paling sesuai dan mengapa?",
+      "options": [
+        "Gergaji tangan, kerana bentuk melengkung mudah dipotong",
+        "Cetakan 3D, kerana acuan yang mahal tidak diperlukan",
+        "Pengacuan suntikan, kerana sesuai untuk satu contoh sahaja",
+        "Tuangan logam, kerana cawan perlu dileburkan dahulu"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Permukaan model kayu Aiman masih kasar tetapi dia terus menyembur cat. Apakah kesan yang paling mungkin?",
+      "options": [
+        "Kayu menjadi lebih ringan dan mudah dibentuk",
+        "Cat tidak sekata dan permukaan kelihatan kasar",
+        "Warna cat bertukar menjadi lebih gelap dan berkilat",
+        "Cat menjadi licin dan melekat dengan lebih baik"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Sebuah kilang mahu menghasilkan 10 000 biji cawan plastik yang seragam dengan cepat. Kaedah manakah yang paling sesuai?",
+      "options": [
+        "Mengukir cawan dengan tangan",
+        "Melukis cawan dengan pen 3D",
+        "Mesin pengacuan suntikan",
+        "Tuangan sejuk plaster of paris"
+      ],
+      "marks": 1
     }
   ]
 }

@@ -7,6 +7,8 @@
   const HAN = /[\u3400-\u9fff]/;
   const canSay = 'speechSynthesis' in window;
   let BM = false; // nota BM sahaja (contoh Sejarah): data.bahasa === 'ms'
+  let EN = false; // nota dwibahasa Inggeris–BM: data.bahasa === 'en'
+  const BAHASA = /^(bahasa|english)-/.test(id); // nota subjek bahasa: latihan ada jawapan, bukan jalan kira
 
   function el(tag, cls, ...kids) {
     const n = document.createElement(tag);
@@ -214,7 +216,7 @@
     d.b.forEach(r => { const h = el('th', null, tebal(r[0])); h.scope = 'row'; body.append(el('tr', null, h, ...r.slice(1).map(x => el('td', null, tebal(x))))); });
     tb.append(body);
     const baca = d.b.map(r => r[0] + ': ' + r.slice(1).map((x, i) => d.k[i] + ', ' + x).join('; ')).join('. ');
-    return el('div', 'n-bzw', el('header', null, el('h3', 'n-kt', pic('balance-scale'), d.t), say({ ms: d.t + '. ' + baca })), el('div', 'n-bzs', tb));
+    return el('div', 'n-bzw', el('header', null, el('h3', 'n-kt', pic('balance-scale'), d.t), say(EN ? { en: (d.t + '. ' + baca).replace(/\*\*/g, '') } : { ms: d.t + '. ' + baca })), el('div', 'n-bzs', tb));
   }
   // Rajah alir / kad banding: {j:'A'|'D', t:tajuk, k:[{g, zh, py, ms}]}
   function alir(d) {
@@ -240,7 +242,7 @@
       if (canSay) { t.type = 'button'; t.addEventListener('click', () => speak(BM ? { ms: k.ms + '. ' + k.m } : k, t)); }
       g.append(t);
     });
-    return el('div', 'n-kosaw', el('h3', 'n-kt', pic('open-book'), BM ? 'Kosa kata' : el('span', null, zh({ zh: '词语', py: 'cí yǔ' }), el('span', 'ms', 'Kosa kata · tekan untuk dengar'))), g);
+    return el('div', 'n-kosaw', el('h3', 'n-kt', pic('open-book'), BM ? 'Kosa kata' : el('span', null, EN ? el('span', 'en', 'Words ') : zh({ zh: '词语', py: 'cí yǔ' }), el('span', 'ms', 'Kosa kata · tekan untuk dengar'))), g);
   }
   const rajah = svg => { const f = el('div', 'n-fig'); f.innerHTML = svg; return f; };
   function render(data) {
@@ -248,6 +250,7 @@
     const b = data.bab.find(x => x.n === +q.get('bab')) || data.bab[0];
     const en = data.bahasa === 'en';
     BM = data.bahasa === 'ms';
+    EN = en;
     const url = (n, h) => 'nota.html?id=' + id + '&bab=' + n + (h ? '&hari=' + h : '');
     // Nota ikut hari: b.hari = [{ s: [seksyen], k: [kata kunci], u: [cuba jawab] }, …]. ?hari=1|2|3|semua (0 = semua).
     const H = b.hari || [];
@@ -335,7 +338,7 @@
           const ol = el('ol', 'n-langkah');
           t.l.forEach(x => ol.append(mat(el('li'), x)));
           box.append(el('div', 'n-uji', el('div', 'n-qno', String(j + 1) + '.'), line(t.q),
-            el('details', null, el('summary', null, BM ? (/^bahasa/.test(id) ? 'Tekan untuk lihat jawapan' : 'Tekan untuk lihat jalan kira') : en ? 'Tap for the working · Lihat jalan kira' : '看算法 · Lihat jalan kira'), ol, el('div', 'n-jawab', mat(el('span', 'en'), '✅ ' + t.a)))));
+            el('details', null, el('summary', null, BM ? (BAHASA ? 'Tekan untuk lihat jawapan' : 'Tekan untuk lihat jalan kira') : en ? (BAHASA ? 'Tap for the answer · Lihat jawapan' : 'Tap for the working · Lihat jalan kira') : '看算法 · Lihat jalan kira'), ol, el('div', 'n-jawab', mat(el('span', 'en'), '✅ ' + t.a)))));
         });
         c.append(box);
       }

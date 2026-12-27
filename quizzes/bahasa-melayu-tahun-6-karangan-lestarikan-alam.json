@@ -6,9 +6,9 @@
     {
       "q": "Baca karangan di bawah. Menurut karangan, apakah yang sedang berlaku kepada alam sekitar?",
       "options": [
+        "Kian luas",
         "Kian sejuk",
         "Kian bersih",
-        "Kian luas",
         "Kian tercemar"
       ],
       "marks": 1,
@@ -17,10 +17,10 @@
     {
       "q": "Penanaman pokok ialah langkah untuk menggalakkan ___ di kawasan persekitaran.",
       "options": [
-        "kilang baharu",
+        "kenderaan awam",
         "bangunan tinggi",
         "tanaman hijau",
-        "kenderaan awam"
+        "kilang baharu"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"
@@ -28,8 +28,8 @@
     {
       "q": "Apakah cara kedua memelihara alam sekitar?",
       "options": [
-        "Penjimatan penggunaan air paip",
         "Amalan kitar semula di rumah",
+        "Penjimatan penggunaan air paip",
         "Penanaman pokok di kawasan rumah",
         "Penjagaan kebersihan sungai"
       ],
@@ -40,9 +40,9 @@
       "q": "Siapakah yang perlu terlibat dalam menjaga kebersihan sungai?",
       "options": [
         "Masyarakat secara kolektif",
+        "Murid-murid sekolah sahaja",
         "Pihak kerajaan sahaja",
-        "Para nelayan sahaja",
-        "Murid-murid sekolah sahaja"
+        "Para nelayan sahaja"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"
@@ -51,9 +51,9 @@
       "q": "Antara berikut, yang manakah BUKAN kesan amalan kitar semula yang disebut dalam karangan?",
       "options": [
         "Menambahkan bilangan kilang",
+        "Menambahkan pendapatan",
         "Mengurangkan kos sumber tenaga",
-        "Menyelamatkan alam sekitar",
-        "Menambahkan pendapatan"
+        "Menyelamatkan alam sekitar"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"
@@ -70,34 +70,12 @@
       "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"
     },
     {
-      "q": "'Sungai merupakan nadi kehidupan manusia.' Perkataan 'nadi' dalam ayat ini bermaksud",
-      "options": [
-        "denyutan di pergelangan tangan",
-        "sesuatu yang amat penting",
-        "sesuatu yang berbahaya",
-        "sesuatu yang tidak berguna"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"
-    },
-    {
-      "q": "'Amalan ini boleh dipraktikkan oleh masyarakat.' Perkataan 'dipraktikkan' bermaksud",
-      "options": [
-        "dilaksanakan",
-        "disembunyikan",
-        "dilupakan",
-        "dirosakkan"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"
-    },
-    {
       "q": "Perkataan yang sama maksud dengan 'menyelamatkan' dalam frasa 'menyelamatkan alam sekitar' ialah",
       "options": [
-        "melindungi",
-        "membiarkan",
         "mencemarkan",
-        "memusnahkan"
+        "melindungi",
+        "memusnahkan",
+        "membiarkan"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"
@@ -105,10 +83,32 @@
     {
       "q": "Perkataan 'pokok-pokok' ialah contoh",
       "options": [
-        "kata ganda separa",
+        "kata ganda penuh",
         "kata majmuk",
-        "kata ganda berentak",
-        "kata ganda penuh"
+        "kata ganda separa",
+        "kata ganda berentak"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"
+    },
+    {
+      "q": "'Sungai merupakan nadi kehidupan manusia.' Perkataan 'nadi' dalam ayat ini bermaksud",
+      "options": [
+        "sesuatu yang amat penting",
+        "denyutan di pergelangan tangan",
+        "sesuatu yang tidak berguna",
+        "sesuatu yang berbahaya"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"
+    },
+    {
+      "q": "'Amalan ini boleh dipraktikkan oleh masyarakat.' Perkataan 'dipraktikkan' bermaksud",
+      "options": [
+        "dilupakan",
+        "dirosakkan",
+        "disembunyikan",
+        "dilaksanakan"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"
@@ -116,21 +116,10 @@
     {
       "q": "'Malangnya, alam sekitar kian tercemar.' Perkataan 'kian' boleh digantikan dengan",
       "options": [
+        "sudah",
         "belum",
         "hampir",
-        "sudah",
         "semakin"
-      ],
-      "marks": 1,
-      "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"
-    },
-    {
-      "q": "Antara pernyataan berikut, yang manakah benar berdasarkan karangan? I. Sungai ialah sumber air yang utama. II. Kitar semula dapat menambahkan pendapatan. III. Penanaman pokok menyebabkan udara menjadi kotor. IV. Menjaga alam sekitar ialah tugas kerajaan sahaja.",
-      "options": [
-        "I dan III sahaja",
-        "I dan II sahaja",
-        "II dan IV sahaja",
-        "I, II dan IV sahaja"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"
@@ -138,21 +127,32 @@
     {
       "q": "Dalam kerangka karangan, 'Pd' dan 'Pn' masing-masing bermaksud",
       "options": [
-        "Pendapat dan Pandangan",
         "Pertama dan Penamat",
+        "Pendahuluan dan Penutup",
         "Perenggan dan Penerangan",
-        "Pendahuluan dan Penutup"
+        "Pendapat dan Pandangan"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q25.png"
     },
     {
+      "q": "Antara pernyataan berikut, yang manakah benar berdasarkan karangan? I. Sungai ialah sumber air yang utama. II. Kitar semula dapat menambahkan pendapatan. III. Penanaman pokok menyebabkan udara menjadi kotor. IV. Menjaga alam sekitar ialah tugas kerajaan sahaja.",
+      "options": [
+        "I dan III sahaja",
+        "II dan IV sahaja",
+        "I, II dan IV sahaja",
+        "I dan II sahaja"
+      ],
+      "marks": 1,
+      "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"
+    },
+    {
       "q": "Mengapakah penglibatan masyarakat secara kolektif diperlukan untuk menjaga sungai?",
       "options": [
-        "Masyarakat suka mandi di dalam sungai",
+        "Sungai itu terlalu kecil untuk dijaga",
         "Hanya seorang sahaja yang boleh menjaga sungai",
         "Kerja itu lebih berkesan jika dilakukan bersama",
-        "Sungai itu terlalu kecil untuk dijaga"
+        "Masyarakat suka mandi di dalam sungai"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"
@@ -162,8 +162,8 @@
       "options": [
         "Menanam pokok di kawasan sekolah",
         "Membiarkan paip air terus terbuka",
-        "Memetik bunga di taman sekolah",
-        "Membuang sampah ke dalam longkang"
+        "Membuang sampah ke dalam longkang",
+        "Memetik bunga di taman sekolah"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-6-karangan-lestarikan-alam/S1_Q1.png"

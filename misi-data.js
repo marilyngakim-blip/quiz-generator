@@ -14,6 +14,7 @@
   };
   window.MISI = {
     MULA: '2026-12-23',     // bintang dikira mulai tarikh ini
+    BARU: '2026-12-28',     // peraturan bintang baharu bermula tarikh ini; hari sebelumnya kekal ikut peraturan lama
     SASARAN: 82,            // markah sasaran setiap subjek (%)
     SELESAI_MIN: 40,        // markah minimum supaya kuiz dikira selesai (%)
 
@@ -32,10 +33,21 @@
       }
     },
 
+    // Peraturan bintang (mulai BARU), untuk setiap subjek hari itu:
+    //   Nota + kuiz di web: 2 bintang (siap apabila kuiz dijawab dengan markah SELESAI_MIN ke atas)
+    //   Tugasan buku (ditanda sendiri oleh anak): 1 bintang
+    // Piano dan baca buku: 1 bintang setiap satu.
+    BINTANG: { web: 2, kerja: 1, piano: 1, buku: 1, bonus: 2 },
+    TANPA_NOTA: [K],        // subjek yang belum ada nota di web: misi web hanya kuiz
+    KERJA: {
+      bahasa: { emoji: '✍️', nama: 'Salin dan baca karangan', ket: 'Salin satu karangan dalam buku, kemudian baca dengan kuat' },
+      lain:   { emoji: '📒', nama: 'Latihan buku kerja', ket: 'Sekurang-kurangnya 2 muka surat, topik sama seperti di web' }
+    },
+
     // Subjek yang anak boleh pilih: kuiz buku teks (Unit/Tema/Bab) atau karangan dan kefahaman yang baru dimuat naik.
     PILIHAN: [BM, BI, BC],
 
-    // Hadiah: dibuka apabila jumlah bintang mencapai bilangan ini (paling banyak 8 bintang sehari).
+    // Hadiah: dibuka apabila jumlah bintang mencapai bilangan ini (mulai 28 Dis paling banyak 10 bintang sehari).
     HADIAH: [
       { bintang: 30,  emoji: '🍝', nama: 'Pilih menu makan malam' },
       { bintang: 80,  emoji: '🎬', nama: 'Pilih filem malam keluarga' },

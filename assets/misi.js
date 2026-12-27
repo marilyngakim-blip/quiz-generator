@@ -97,12 +97,27 @@
         bintang: siap ? (!ulang && terbaik.pct >= C.SASARAN ? 2 : 1) : 0, maks: ulang ? 1 : 2 };
     });
     const t = tanda[hari] || '';
-    senarai.push({ jenis: 'tanda', huruf: 'p', emoji: '🎹', nama: 'Piano', siap: t.includes('p'), bintang: t.includes('p') ? 1 : 0, maks: 1 },
-      { jenis: 'tanda', huruf: 'b', emoji: '📖', nama: 'Baca ' + j[2], siap: t.includes('b'), bintang: t.includes('b') ? 1 : 0, maks: 1 });
-    const siap = senarai.filter(m => m.siap).length;
-    const semua = siap === senarai.length;
-    return { senarai, siap, semua, bintang: senarai.reduce((n, m) => n + m.bintang, 0) + (semua ? 2 : 0) };
+    const tg = (huruf, emoji, nama, n, lain) => Object.assign({ jenis: 'tanda', huruf, emoji, nama, siap: t.includes(huruf),
+      bintang: t.includes(huruf) ? n : 0, maks: n }, lain);
+    if (!baharu(hari)) {
+      // Peraturan lama (sebelum C.BARU): tidak diubah supaya bintang yang sudah dikumpul kekal sama.
+      senarai.push(tg('p', '🎹', 'Piano', 1), tg('b', '📖', 'Baca ' + j[2], 1));
+      const siap = senarai.filter(m => m.siap).length, semua = siap === senarai.length;
+      return { senarai, siap, semua, bonus: 2, bintang: senarai.reduce((n, m) => n + m.bintang, 0) + (semua ? 2 : 0) };
+    }
+    // Peraturan baharu: nota + kuiz di web 2 ⭐, tugasan buku 1 ⭐ (setiap subjek), piano 1 ⭐, baca buku 1 ⭐.
+    const B = C.BINTANG, baru = [];
+    senarai.forEach((m, i) => {
+      m.bintang = m.siap ? B.web : 0;
+      m.maks = B.web;
+      const k = (C.KERJA || {})[(C.PILIHAN || []).includes(m.nama) ? 'bahasa' : 'lain'];
+      baru.push(m, tg(String(i + 1), k.emoji, m.nama + ': ' + k.nama, B.kerja, { ket: k.ket, subjek: m.nama }));
+    });
+    baru.push(tg('p', '🎹', 'Piano', B.piano), tg('b', '📖', 'Baca ' + j[2], B.buku));
+    const siap = baru.filter(m => m.siap).length, semua = siap === baru.length;
+    return { senarai: baru, siap, semua, bonus: B.bonus, bintang: baru.reduce((n, m) => n + m.bintang, 0) + (semua ? B.bonus : 0) };
   }
+  const baharu = hari => !!C.BARU && hari >= C.BARU;
   function jumlah() {
     let n = 0, runtun = 0;
     const kini = hariIni();
@@ -157,9 +172,35 @@
         const b = el('a', 'tg-nota', '📖 Baca Nota Hari ' + nh.hari + ' dahulu');
         b.href = nh.url;
         k.append(b);
+      } else if (baharu(pilih)) {
+        // Cari nota bab yang memuatkan kuiz ini, kemudian letak pautannya di atas kuiz.
+        notaKuiz(q.id).then(n => {
+          const kad = l.closest('.tugas');
+          if (!n || !l.isConnected || [...kad.querySelectorAll('a.tg-nota')].some(x => x.getAttribute('href') === n.url)) return;
+          const b = el('a', 'tg-nota', '📖 Baca nota ' + n.tajuk + ' dahulu');
+          b.href = n.url;
+          l.before(b);
+        });
       }
       k.append(l);
     });
+  }
+  // Nota bab bagi satu kuiz: nota/<id>.json, dengan <id> ialah awalan id kuiz (contoh science-tingkatan-2-bab-1-set-1).
+  const notaFail = new Map();
+  function bacaNota(id) {
+    if (!notaFail.has(id)) notaFail.set(id, fetch('nota/' + id + '.json').then(r => r.ok ? r.json() : null).catch(() => null));
+    return notaFail.get(id);
+  }
+  async function notaKuiz(qid) {
+    const p = String(qid).split('-');
+    for (let i = p.length - 1; i >= 2; i--) {
+      const id = p.slice(0, i).join('-'), d = await bacaNota(id);
+      if (!d || !Array.isArray(d.bab)) continue;
+      const b = d.bab.find(x => (x.kuiz || []).some(k => (k.id || k) === qid));
+      if (!b) return null;
+      return { url: 'nota.html?id=' + encodeURIComponent(id) + '&bab=' + b.n, tajuk: (b.l || (d.lbl ? d.lbl + ' ' + b.n : b.no ? 'Unit ' + b.no : 'Bab ' + b.n)) + (b.ms ? ': ' + b.ms : '') };
+    }
+    return null;
   }
   // BM, BI dan BC: anak memilih kuiz buku teks atau karangan. Mana-mana satu menyiapkan misi.
   function pilihanKuiz(k, t) {
@@ -210,7 +251,7 @@
     $('ring').style.setProperty('--p', m.siap / m.senarai.length * 100);
     $('siap').textContent = m.siap + '/' + m.senarai.length;
     $('bintang').textContent = '⭐ ' + n;
-    $('runtun').textContent = runtun ? '🔥 ' + runtun + ' hari penuh berturut-turut' : 'Siapkan 4 misi untuk mula 🔥';
+    $('runtun').textContent = runtun ? '🔥 ' + runtun + ' hari penuh berturut-turut' : 'Siapkan semua ' + m.senarai.length + ' misi untuk mula 🔥';
     const nota = [];
     if (sumber === 'local') nota.push('Google Sheet tidak dapat dihubungi, jadi markah kuiz mungkin belum terkini.');
     if (!awan) nota.push('Tanda piano dan buku disimpan dalam peranti ini dahulu.');
@@ -223,8 +264,8 @@
       const h = tambah(isnin(kini), i), x = misiHari(h), depan = h > kini, dikira = h >= C.MULA;
       const b = el('button', 'hari' + (dikira && x.semua ? ' penuh' : '') + (h === kini ? ' kini' : '') + (h === pilih ? ' pilih' : ''));
       b.type = 'button';
-      b.append(namaHari(h).slice(0, 3), el('b', null, depan || !dikira ? '·' : x.semua ? '⭐' : String(x.siap)), el('small', null, depan || !dikira ? '' : x.siap + '/4'));
-      b.setAttribute('aria-label', namaHari(h) + (depan ? ', belum tiba' : dikira ? ', ' + x.siap + ' daripada 4 misi siap' : ''));
+      b.append(namaHari(h).slice(0, 3), el('b', null, depan || !dikira ? '·' : x.semua ? '⭐' : String(x.siap)), el('small', null, depan || !dikira ? '' : x.siap + '/' + x.senarai.length));
+      b.setAttribute('aria-label', namaHari(h) + (depan ? ', belum tiba' : dikira ? ', ' + x.siap + ' daripada ' + x.senarai.length + ' misi siap' : ''));
       b.setAttribute('aria-pressed', h === pilih);
       b.addEventListener('click', () => { pilih = h; render(); });
       w.append(b);
@@ -239,17 +280,24 @@
     const m = misiHari(pilih), depan = pilih > kini, sebelum = pilih < C.MULA, box = $('misi');
     $('tajukHari').textContent = pilih === kini ? 'Misi hari ini, ' + namaHari(pilih) : 'Misi ' + namaHari(pilih);
     box.innerHTML = '';
-    if (m.semua && !depan) box.append(el('p', 'm-nota', 'Semua misi siap! Bonus ⭐⭐ sudah ditambah.'));
+    if (m.semua && !depan) box.append(el('p', 'm-nota', 'Semua misi siap! Bonus ' + '⭐'.repeat(m.bonus) + ' sudah ditambah.'));
     m.senarai.forEach(t => {
       const d = el('div', 'tugas' + (t.siap ? ' siap' : ''));
       const a = el('div', 'tg-atas'), nm = el('div', 'tg-n');
       let ket;
-      if (t.jenis === 'tanda') ket = t.siap ? 'Siap' : 'Tanda selepas siap';
-      else if (t.siap) ket = 'Siap, ' + t.terbaik.pct + '%' + (t.ulang ? ' (ulangan)' : t.terbaik.pct < C.SASARAN ? '. Capai ' + C.SASARAN + '% dalam kuiz baharu lain untuk satu lagi ⭐' : '');
+      const br = baharu(pilih), adaNota = !(C.TANPA_NOTA || []).includes(t.nama);
+      if (t.jenis === 'tanda') ket = t.siap ? 'Siap' : (t.ket ? t.ket + '. ' : '') + 'Tanda selepas siap' + (br ? ' untuk ' + '⭐'.repeat(t.maks) : '');
+      else if (t.siap) ket = 'Siap, ' + t.terbaik.pct + '%' + (t.ulang ? ' (ulangan)' : !br && t.terbaik.pct < C.SASARAN ? '. Capai ' + C.SASARAN + '% dalam kuiz baharu lain untuk satu lagi ⭐' : '');
       else if (t.terbaik) ket = 'Markah ' + t.terbaik.pct + '%. Perlu ' + C.SELESAI_MIN + '%, cuba kuiz ' + (t.ulang ? 'sekali lagi' : 'baharu lain');
       else if (t.latihan) ket = 'Ulangan tidak dikira. Jawab kuiz baharu';
-      else ket = pilih < kini ? 'Tidak dibuat' : t.ulang && !(pilih === kini && kolamSubjek(t.nama).some(q => !sejarah.some(r => r.quizId === q.id))) ? 'Tiada kuiz baharu, ulang satu kuiz' : 'Jawab satu kuiz baharu';
-      nm.append(el('b', null, t.nama), el('span', null, ket));
+      else if (pilih < kini) ket = 'Tidak dibuat';
+      else {
+        const habisKuiz = t.ulang && !(pilih === kini && kolamSubjek(t.nama).some(q => !sejarah.some(r => r.quizId === q.id)));
+        ket = br ? (habisKuiz ? 'Tiada kuiz baharu. ' + (adaNota ? 'Baca nota, kemudian ulang' : 'Ulang') + ' satu kuiz'
+          : (adaNota ? 'Baca nota, kemudian jawab' : 'Jawab') + ' satu kuiz baharu') + ' untuk ' + '⭐'.repeat(t.maks)
+          : habisKuiz ? 'Tiada kuiz baharu, ulang satu kuiz' : 'Jawab satu kuiz baharu';
+      }
+      nm.append(el('b', null, t.jenis === 'kuiz' && br ? t.nama + (adaNota ? ': nota + kuiz di web' : ': kuiz di web') : t.nama), el('span', null, ket));
       a.append(el('span', 'tg-e', t.jenis === 'kuiz' ? subjek(t.nama).emoji : t.emoji), nm);
       if (t.jenis === 'kuiz') a.append(el('span', 'tg-b', t.bintang ? '⭐'.repeat(t.bintang) : ''));
       else {
@@ -258,6 +306,7 @@
         b.setAttribute('aria-label', (t.siap ? 'Batalkan tanda ' : 'Tanda siap ') + t.nama);
         b.disabled = depan || sebelum;
         b.addEventListener('click', () => togol(pilih, t.huruf));
+        if (br && t.bintang) a.append(el('span', 'tg-b', '⭐'.repeat(t.bintang)));
         a.append(b);
       }
       d.append(a);
@@ -326,7 +375,14 @@
     }
   }
 
-  $('cara').append(...['Siapkan kuiz subjek hari itu dengan markah ' + C.SELESAI_MIN + '% ke atas: 1 ⭐',
+  const caraBaru = ['Setiap subjek hari itu: baca nota dan jawab kuiz di web (Kangaroo: kuiz sahaja) dengan markah ' + C.SELESAI_MIN + '% ke atas: ' + '⭐'.repeat((C.BINTANG || {}).web || 2),
+    'BM, English dan Bahasa Cina: salin dan baca satu karangan, kemudian tanda siap: ⭐',
+    'Subjek lain: buat latihan buku kerja sekurang-kurangnya 2 muka surat, topik sama seperti di web, kemudian tanda siap: ⭐',
+    'Hanya cubaan pertama setiap kuiz dikira. Jika semua kuiz subjek itu sudah dijawab, ulangan pun dikira.',
+    'Piano: ⭐', 'Baca buku: ⭐',
+    'Siap semua 6 misi: bonus ' + '⭐'.repeat((C.BINTANG || {}).bonus || 0) + ' (paling banyak 10 ⭐ sehari)', 'Kuiz mesti dijawab pada hari itu dan guna nama kamu sendiri.'];
+  if (baharu(hariIni())) $('cara').append(...caraBaru.map(t => el('li', null, t)));
+  else $('cara').append(...['Siapkan kuiz subjek hari itu dengan markah ' + C.SELESAI_MIN + '% ke atas: 1 ⭐',
     'Capai ' + C.SASARAN + '% ke atas pada kuiz itu: tambah 1 ⭐', 'Hanya cubaan pertama setiap kuiz dikira untuk bintang. Cubaan 2 dan seterusnya untuk latihan.',
     'BM, English dan Bahasa Cina: pilih kuiz buku teks atau karangan dan kefahaman. Bintangnya sama.',
     'Jika semua kuiz subjek itu sudah dijawab, ulangan dikira 1 ⭐', 'Piano: 1 ⭐', 'Baca buku: 1 ⭐',

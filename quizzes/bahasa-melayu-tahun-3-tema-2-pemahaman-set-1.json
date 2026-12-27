@@ -16,9 +16,9 @@
     {
       "q": "Baca petikan ini. MAKAN MALAM KELUARGA AMIR. Keluarga Amir makan malam pada pukul 7:30 malam. Ibu Amir menyediakan nasi, ikan bakar dan sayur kangkung. Ibu berkata, “Ikan ialah sumber protein. Sayur pula membekalkan vitamin.” Amir mengisi separuh pinggannya dengan sayur dan buah. Selepas makan, Amir membantu ayah mencuci pinggan. Dia juga mencuci tangan dengan sabun. Keluarga Amir sentiasa sihat kerana mengamalkan pemakanan yang seimbang. SOALAN: Menurut ibu Amir, ikan ialah sumber",
       "options": [
+        "lemak",
         "vitamin",
         "gula",
-        "lemak",
         "protein"
       ],
       "marks": 1
@@ -26,9 +26,9 @@
     {
       "q": "Baca petikan ini. PAGI DI TAMAN REKREASI. Pada pagi Ahad, keluarga Mei Mei ke Taman Rekreasi Ceria. Ayah dan Mei Mei berjoging di sekeliling tasik. Nenek melakukan senaman taici bersama kawan-kawannya. Ibu menemani adik bermain buaian. Selepas beriadah, mereka minum air kosong dan makan pisang. Badan mereka berasa segar dan cergas. Mereka bercadang untuk datang ke taman itu setiap minggu. SOALAN: Apakah yang dilakukan oleh nenek?",
       "options": [
-        "Bermain buaian",
-        "Senaman taici",
         "Berbasikal",
+        "Senaman taici",
+        "Bermain buaian",
         "Berjoging"
       ],
       "marks": 1
@@ -36,9 +36,9 @@
     {
       "q": "Baca pantun ini. Burung camar hinggap di atap, | Terbang semula ke atas perahu; | Cuci tangan sebelum menyuap, | Supaya badan sihat selalu. SOALAN: Bilakah kita perlu mencuci tangan menurut pantun ini?",
       "options": [
-        "Selepas tidur",
-        "Sebelum menyuap makanan",
         "Selepas menaiki perahu",
+        "Sebelum menyuap makanan",
+        "Selepas tidur",
         "Sebelum naik ke atap"
       ],
       "marks": 1
@@ -47,9 +47,9 @@
       "q": "Baca petikan ini. PAGI DI TAMAN REKREASI. Pada pagi Ahad, keluarga Mei Mei ke Taman Rekreasi Ceria. Ayah dan Mei Mei berjoging di sekeliling tasik. Nenek melakukan senaman taici bersama kawan-kawannya. Ibu menemani adik bermain buaian. Selepas beriadah, mereka minum air kosong dan makan pisang. Badan mereka berasa segar dan cergas. Mereka bercadang untuk datang ke taman itu setiap minggu. SOALAN: Perkataan 'beriadah' dalam petikan bermaksud",
       "options": [
         "melakukan aktiviti untuk kesihatan",
-        "tidur lewat pada waktu pagi",
         "membeli-belah di pasar raya",
-        "makan bersama keluarga besar"
+        "makan bersama keluarga besar",
+        "tidur lewat pada waktu pagi"
       ],
       "marks": 1
     },
@@ -68,17 +68,17 @@
       "options": [
         "I, III dan IV sahaja",
         "I, II, III dan IV",
-        "I dan II sahaja",
-        "II dan III sahaja"
+        "II dan III sahaja",
+        "I dan II sahaja"
       ],
       "marks": 1
     },
     {
       "q": "Kamu mahu membawa bekal ke sekolah. Bekal manakah yang paling sihat?",
       "options": [
-        "Kerepek dan air bergas",
         "Gula-gula dan coklat",
         "Mi segera dan sosej goreng",
+        "Kerepek dan air bergas",
         "Roti sandwic telur dan buah epal"
       ],
       "marks": 1

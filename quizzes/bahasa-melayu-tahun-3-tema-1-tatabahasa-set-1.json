@@ -6,9 +6,9 @@
     {
       "q": "Perkataan manakah ialah kata nama am?",
       "options": [
-        "Sang Kancil",
-        "kucing",
         "Restoran Enak",
+        "kucing",
+        "Sang Kancil",
         "Encik Ridzuan"
       ],
       "marks": 1
@@ -17,8 +17,8 @@
       "q": "Antara berikut, yang manakah kata nama khas?",
       "options": [
         "Klinik Haiwan Mulia",
-        "klinik",
         "haiwan",
+        "klinik haiwan di bandar",
         "doktor"
       ],
       "marks": 1
@@ -26,59 +26,59 @@
     {
       "q": "Pilih penjodoh bilangan yang betul. Ayah membela beberapa ______ ikan di dalam kolam.",
       "options": [
+        "orang",
         "buah",
-        "biji",
         "ekor",
-        "orang"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Lengkapkan ayat dengan kata ganti nama diri yang betul. Saya ke padang bola dengan abang. ______ mahu bermain bola.",
-      "options": [
-        "Kami",
-        "Mereka",
-        "Beliau",
-        "Kamu"
+        "biji"
       ],
       "marks": 1
     },
     {
       "q": "Apakah kata nama khas dalam ayat ini? Doktor Maria bertugas di sebuah klinik di Kuala Lumpur.",
       "options": [
-        "klinik dan Kuala Lumpur",
+        "Doktor Maria dan Kuala Lumpur",
         "Doktor Maria dan klinik",
         "bertugas dan klinik",
-        "Doktor Maria dan Kuala Lumpur"
+        "klinik dan Kuala Lumpur"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Lengkapkan ayat dengan kata ganti nama diri yang betul. Saya ke padang bola dengan abang. ______ mahu bermain bola.",
+      "options": [
+        "Mereka",
+        "Kamu",
+        "Beliau",
+        "Kami"
       ],
       "marks": 1
     },
     {
       "q": "Varuni bertanya kepada Ming Jun: Ming Jun, adakah ______ seronok melihat objek sains di sini? Pilih kata ganti nama diri yang betul.",
       "options": [
-        "beliau",
+        "saya",
         "kamu",
         "kami",
-        "saya"
+        "beliau"
       ],
       "marks": 1
     },
     {
       "q": "Baca petikan. Datuk duduk di atas se(1) kerusi. Yen Ni menghulurkan se(2) cermin mata kepada datuk. Ibu memberikan se(3) payung kepada ayah. Pilih penjodoh bilangan yang betul bagi (1), (2) dan (3).",
       "options": [
+        "(1) kaki, (2) pasang, (3) buah",
         "(1) pasang, (2) buah, (3) kaki",
-        "(1) buah, (2) kaki, (3) pasang",
         "(1) buah, (2) pasang, (3) kaki",
-        "(1) kaki, (2) pasang, (3) buah"
+        "(1) buah, (2) kaki, (3) pasang"
       ],
       "marks": 1
     },
     {
       "q": "Ayat manakah menulis kata nama khas dengan betul?",
       "options": [
+        "Hanif pulang ke kampung datuknya di kuala kangsar.",
         "Hanif pulang ke Kampung Datuknya di kuala Kangsar.",
         "hanif pulang ke Kampung datuknya di Kuala Kangsar.",
-        "Hanif pulang ke kampung datuknya di kuala kangsar.",
         "Hanif pulang ke kampung datuknya di Kuala Kangsar."
       ],
       "marks": 1

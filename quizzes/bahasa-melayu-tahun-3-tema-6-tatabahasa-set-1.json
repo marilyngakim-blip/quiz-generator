@@ -6,29 +6,19 @@
     {
       "q": "Ayat tunggal ialah ayat yang mempunyai",
       "options": [
-        "dua subjek dan dua predikat",
         "kata tanya sahaja",
+        "dua subjek dan dua predikat",
         "satu subjek dan satu predikat",
         "kata seru sahaja"
       ],
       "marks": 1
     },
     {
-      "q": "Antara berikut, yang manakah ayat majmuk?",
-      "options": [
-        "Ayah tidur kerana letih.",
-        "Ayah tertidur di sofa.",
-        "Ayah di rumah nenek.",
-        "Ayah sangat keletihan."
-      ],
-      "marks": 1
-    },
-    {
       "q": "Pilih penjodoh bilangan yang sesuai. Kami ternampak se______ burung terbang di langit.",
       "options": [
+        "kawan",
         "batang",
         "tandan",
-        "kawan",
         "rumpun"
       ],
       "marks": 1
@@ -38,28 +28,38 @@
       "options": [
         "jauh",
         "tinggi",
-        "merah",
-        "harum"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Ming Jun bertanya, “Projek itu berfaedah?” Ayat ini ialah",
-      "options": [
-        "ayat perintah",
-        "ayat tanya tanpa kata tanya",
-        "ayat seruan",
-        "ayat tanya dengan kata tanya"
+        "harum",
+        "merah"
       ],
       "marks": 1
     },
     {
       "q": "Pilih kata adjektif yang sesuai. Air tasik itu sangat ______ sehingga kita dapat melihat ikan.",
       "options": [
-        "jernih",
+        "bising",
         "kasar",
         "masam",
-        "bising"
+        "jernih"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Antara berikut, yang manakah ayat majmuk?",
+      "options": [
+        "Ayah di rumah nenek.",
+        "Ayah tidur kerana letih.",
+        "Ayah tertidur di sofa.",
+        "Ayah sangat keletihan."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Ming Jun bertanya, “Projek itu berfaedah?” Ayat ini ialah",
+      "options": [
+        "ayat tanya tanpa kata tanya",
+        "ayat tanya dengan kata tanya",
+        "ayat perintah",
+        "ayat seruan"
       ],
       "marks": 1
     },
@@ -68,17 +68,17 @@
       "options": [
         "P: kaki, Q: tandan",
         "P: tandan, Q: kaki",
-        "P: batang, Q: kawan",
-        "P: kawan, Q: batang"
+        "P: kawan, Q: batang",
+        "P: batang, Q: kawan"
       ],
       "marks": 1
     },
     {
       "q": "Ming Jun: (P) Ravin: Ya, air hujan di dalam tangki itu banyak. SOALAN: Apakah ayat tanya tanpa kata tanya yang sesuai bagi P?",
       "options": [
-        "Berapakah air hujan di dalam tangki itu?",
-        "Air hujan di dalam tangki itu banyak.",
         "Wah, banyaknya air hujan itu!",
+        "Air hujan di dalam tangki itu banyak.",
+        "Berapakah air hujan di dalam tangki itu?",
         "Air hujan di dalam tangki itu banyak?"
       ],
       "marks": 1

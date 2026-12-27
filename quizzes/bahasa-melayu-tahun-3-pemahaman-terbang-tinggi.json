@@ -17,9 +17,9 @@
     {
       "q": "Bilakah Azree dan rakan-rakannya pergi ke taman?",
       "options": [
+        "Pada hari hujan",
         "Pada waktu malam",
         "Pada suatu pagi yang mendung",
-        "Pada hari hujan",
         "Pada suatu petang yang cerah"
       ],
       "marks": 1,
@@ -28,10 +28,10 @@
     {
       "q": "Apakah warna layang-layang mereka?",
       "options": [
-        "Merah sahaja",
+        "Hitam sahaja",
         "Putih sahaja",
         "Berwarna-warni",
-        "Hitam sahaja"
+        "Merah sahaja"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman/S1_Q1.png"
@@ -39,9 +39,9 @@
     {
       "q": "Di manakah mereka duduk selepas beberapa ketika?",
       "options": [
-        "Di atas bangku",
-        "Di bawah pokok",
         "Di dalam kereta",
+        "Di bawah pokok",
+        "Di atas bangku",
         "Di atas rumput"
       ],
       "marks": 1,
@@ -50,10 +50,10 @@
     {
       "q": "Apakah maksud perkataan 'teruja'?",
       "options": [
-        "Sangat penat",
+        "Sangat penat dan mahu berehat",
         "Sangat gembira dan bersemangat",
-        "Sangat takut",
-        "Sangat marah"
+        "Sangat marah",
+        "Sangat takut"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman/S1_Q1.png"
@@ -72,10 +72,10 @@
     {
       "q": "Antara berikut, perasaan manakah yang dirasai oleh Azree dan rakan-rakannya?",
       "options": [
-        "Marah",
         "Sedih",
+        "Takut",
         "Gembira",
-        "Takut"
+        "Marah"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman/S1_Q1.png"

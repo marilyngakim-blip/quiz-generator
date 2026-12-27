@@ -6,8 +6,8 @@
     {
       "q": "Baca petikan ini. BIJAK MENGURUS WANG. Encik Harith ialah seorang pegawai muda yang bekerja di Kuala Lumpur. Walaupun kos sara hidup di bandar tinggi, beliau bijak mengurus wang. Setiap bulan, beliau menyimpan 20 peratus daripada gajinya di bank sebaik sahaja menerima gaji. Beliau tidak berbelanja mengikut nafsu. Beliau membeli barang berdasarkan keperluan, bukan kehendak. Untuk menjimatkan perbelanjaan, Encik Harith menaiki pengangkutan awam ke pejabat dan membawa bekal makanan dari rumah. Selain menyimpan, beliau juga melabur dalam skim pelaburan yang sah. Setiap bulan, beliau tidak lupa mengirim wang kepada ibu bapanya di kampung. Rakan-rakan sekerja kagum akan sikapnya. Bagi Encik Harith, ingat sebelum kena, jimat sebelum habis. SOALAN: Di manakah Encik Harith bekerja?",
       "options": [
-        "Johor Bahru",
         "Georgetown",
+        "Johor Bahru",
         "Kuala Lumpur",
         "Kota Kinabalu"
       ],
@@ -28,8 +28,8 @@
       "options": [
         "Melaporkan kepada pihak bank dengan segera",
         "Membuat kad ATM yang baharu sendiri",
-        "Menunggu kad itu dipulangkan semula",
-        "Memberitahu rakan di media sosial"
+        "Memberitahu rakan di media sosial",
+        "Menunggu kad itu dipulangkan semula"
       ],
       "marks": 1
     },
@@ -38,8 +38,48 @@
       "options": [
         "tidak mempunyai sebarang kata kerja",
         "mengutamakan objek asal sebagai subjek",
-        "dimulakan dengan kata seru seperti wah",
-        "mengutamakan pelaku sebagai subjek dalam ayat"
+        "mengutamakan pelaku sebagai subjek dalam ayat",
+        "dimulakan dengan kata seru seperti wah"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Simbol Braille pada wang kertas Malaysia memudahkan",
+      "options": [
+        "orang kurang upaya pelihatan mengenali wang",
+        "bank mencetak wang dengan lebih banyak",
+        "peniaga mengira wang dengan lebih cepat",
+        "pelancong menukar wang asing di bank"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Baca petikan ini. BIJAK MENGURUS WANG. Encik Harith ialah seorang pegawai muda yang bekerja di Kuala Lumpur. Walaupun kos sara hidup di bandar tinggi, beliau bijak mengurus wang. Setiap bulan, beliau menyimpan 20 peratus daripada gajinya di bank sebaik sahaja menerima gaji. Beliau tidak berbelanja mengikut nafsu. Beliau membeli barang berdasarkan keperluan, bukan kehendak. Untuk menjimatkan perbelanjaan, Encik Harith menaiki pengangkutan awam ke pejabat dan membawa bekal makanan dari rumah. Selain menyimpan, beliau juga melabur dalam skim pelaburan yang sah. Setiap bulan, beliau tidak lupa mengirim wang kepada ibu bapanya di kampung. Rakan-rakan sekerja kagum akan sikapnya. Bagi Encik Harith, ingat sebelum kena, jimat sebelum habis. SOALAN: Frasa 'berbelanja mengikut nafsu' bermaksud",
+      "options": [
+        "membeli barang yang diingini tanpa berfikir",
+        "membeli barang dengan harga yang murah",
+        "menyimpan wang di bank setiap bulan",
+        "membeli barang keperluan harian sahaja"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Baca petikan ini. BIJAK MENGURUS WANG. Encik Harith ialah seorang pegawai muda yang bekerja di Kuala Lumpur. Walaupun kos sara hidup di bandar tinggi, beliau bijak mengurus wang. Setiap bulan, beliau menyimpan 20 peratus daripada gajinya di bank sebaik sahaja menerima gaji. Beliau tidak berbelanja mengikut nafsu. Beliau membeli barang berdasarkan keperluan, bukan kehendak. Untuk menjimatkan perbelanjaan, Encik Harith menaiki pengangkutan awam ke pejabat dan membawa bekal makanan dari rumah. Selain menyimpan, beliau juga melabur dalam skim pelaburan yang sah. Setiap bulan, beliau tidak lupa mengirim wang kepada ibu bapanya di kampung. Rakan-rakan sekerja kagum akan sikapnya. Bagi Encik Harith, ingat sebelum kena, jimat sebelum habis. SOALAN: Mengapakah Encik Harith mengirim wang kepada ibu bapanya?",
+      "options": [
+        "Untuk membeli rumah di kampung",
+        "Untuk membayar hutang kawannya",
+        "Untuk membalas jasa ibu bapanya",
+        "Untuk meminjamkan wang kepada mereka"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Jika rumah terbakar atau dilanda banjir, insurans manakah yang akan membayar pampasan?",
+      "options": [
+        "Insurans kenderaan",
+        "Insurans hayat",
+        "Insurans rumah",
+        "Insurans perubatan"
       ],
       "marks": 1
     },
@@ -54,71 +94,31 @@
       "marks": 1
     },
     {
-      "q": "Simbol Braille pada wang kertas Malaysia memudahkan",
-      "options": [
-        "orang kurang upaya pelihatan mengenali wang",
-        "bank mencetak wang dengan lebih banyak",
-        "pelancong menukar wang asing di bank",
-        "peniaga mengira wang dengan lebih cepat"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Baca petikan ini. BIJAK MENGURUS WANG. Encik Harith ialah seorang pegawai muda yang bekerja di Kuala Lumpur. Walaupun kos sara hidup di bandar tinggi, beliau bijak mengurus wang. Setiap bulan, beliau menyimpan 20 peratus daripada gajinya di bank sebaik sahaja menerima gaji. Beliau tidak berbelanja mengikut nafsu. Beliau membeli barang berdasarkan keperluan, bukan kehendak. Untuk menjimatkan perbelanjaan, Encik Harith menaiki pengangkutan awam ke pejabat dan membawa bekal makanan dari rumah. Selain menyimpan, beliau juga melabur dalam skim pelaburan yang sah. Setiap bulan, beliau tidak lupa mengirim wang kepada ibu bapanya di kampung. Rakan-rakan sekerja kagum akan sikapnya. Bagi Encik Harith, ingat sebelum kena, jimat sebelum habis. SOALAN: Frasa 'berbelanja mengikut nafsu' bermaksud",
-      "options": [
-        "menyimpan wang di bank setiap bulan",
-        "membeli barang dengan harga yang murah",
-        "membeli barang yang diingini tanpa berfikir",
-        "membeli barang keperluan harian sahaja"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Baca petikan ini. BIJAK MENGURUS WANG. Encik Harith ialah seorang pegawai muda yang bekerja di Kuala Lumpur. Walaupun kos sara hidup di bandar tinggi, beliau bijak mengurus wang. Setiap bulan, beliau menyimpan 20 peratus daripada gajinya di bank sebaik sahaja menerima gaji. Beliau tidak berbelanja mengikut nafsu. Beliau membeli barang berdasarkan keperluan, bukan kehendak. Untuk menjimatkan perbelanjaan, Encik Harith menaiki pengangkutan awam ke pejabat dan membawa bekal makanan dari rumah. Selain menyimpan, beliau juga melabur dalam skim pelaburan yang sah. Setiap bulan, beliau tidak lupa mengirim wang kepada ibu bapanya di kampung. Rakan-rakan sekerja kagum akan sikapnya. Bagi Encik Harith, ingat sebelum kena, jimat sebelum habis. SOALAN: Mengapakah Encik Harith mengirim wang kepada ibu bapanya?",
-      "options": [
-        "Untuk membayar hutang kawannya",
-        "Untuk membeli rumah di kampung",
-        "Untuk membalas jasa ibu bapanya",
-        "Untuk meminjamkan wang kepada mereka"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Tukarkan ayat aktif 'Syarikat insurans membayar pampasan' kepada ayat pasif.",
       "options": [
-        "Pampasan dibayar oleh syarikat insurans.",
         "Syarikat insurans sedang membayar pampasan.",
+        "Syarikat insurans dibayar oleh pampasan.",
         "Pampasan membayar syarikat insurans.",
-        "Syarikat insurans dibayar oleh pampasan."
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Jika rumah terbakar atau dilanda banjir, insurans manakah yang akan membayar pampasan?",
-      "options": [
-        "Insurans kenderaan",
-        "Insurans hayat",
-        "Insurans perubatan",
-        "Insurans rumah"
+        "Pampasan dibayar oleh syarikat insurans."
       ],
       "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah ciri keselamatan pada wang kertas Malaysia?",
       "options": [
-        "Saiz yang sama untuk semua nilai",
+        "Kertas yang mudah koyak",
         "Cetakan timbul pada potret",
-        "Warna yang cepat pudar",
-        "Kertas yang mudah koyak"
+        "Saiz yang sama untuk semua nilai",
+        "Warna yang cepat pudar"
       ],
       "marks": 1
     },
     {
       "q": "Abang Yi Mun kehilangan dompet yang berisi kad pengenalan dan kad ATM. Apakah tindakan pertama yang paling wajar?",
       "options": [
-        "Menunggu dompet itu dipulangkan sendiri",
-        "Membeli dompet baharu dengan segera",
         "Berdiam diri kerana malu",
+        "Membeli dompet baharu dengan segera",
+        "Menunggu dompet itu dipulangkan sendiri",
         "Melaporkan kepada pihak polis dan bank"
       ],
       "marks": 1
@@ -127,18 +127,18 @@
       "q": "Baca petikan ini. BIJAK MENGURUS WANG. Encik Harith ialah seorang pegawai muda yang bekerja di Kuala Lumpur. Walaupun kos sara hidup di bandar tinggi, beliau bijak mengurus wang. Setiap bulan, beliau menyimpan 20 peratus daripada gajinya di bank sebaik sahaja menerima gaji. Beliau tidak berbelanja mengikut nafsu. Beliau membeli barang berdasarkan keperluan, bukan kehendak. Untuk menjimatkan perbelanjaan, Encik Harith menaiki pengangkutan awam ke pejabat dan membawa bekal makanan dari rumah. Selain menyimpan, beliau juga melabur dalam skim pelaburan yang sah. Setiap bulan, beliau tidak lupa mengirim wang kepada ibu bapanya di kampung. Rakan-rakan sekerja kagum akan sikapnya. Bagi Encik Harith, ingat sebelum kena, jimat sebelum habis. SOALAN: Antara berikut, yang manakah 'keperluan' dan bukan 'kehendak'?",
       "options": [
         "Membeli telefon bimbit terbaharu setiap tahun",
-        "Makan di restoran mewah setiap minggu",
+        "Membeli kasut berjenama yang mahal",
         "Membeli makanan dan membayar sewa rumah",
-        "Membeli kasut berjenama yang mahal"
+        "Makan di restoran mewah setiap minggu"
       ],
       "marks": 1
     },
     {
       "q": "Kamu menerima wang saku RM10 sehari. Antara berikut, yang manakah cara yang paling bijak?",
       "options": [
-        "Memberikan semuanya kepada rakan",
         "Membelanjakan semuanya untuk makanan ringan",
         "Membeli mainan setiap hari",
+        "Memberikan semuanya kepada rakan",
         "Membelanjakan sebahagian dan menyimpan bakinya"
       ],
       "marks": 1
@@ -146,8 +146,8 @@
     {
       "q": "Pada pendapat kamu, mengapakah perlindungan insurans penting?",
       "options": [
-        "Insurans menghalang semua kemalangan",
         "Insurans menjadikan kita kaya dengan cepat",
+        "Insurans menghalang semua kemalangan",
         "Insurans tidak memberikan apa-apa faedah",
         "Insurans membantu menanggung kos musibah"
       ],

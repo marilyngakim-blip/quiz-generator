@@ -6,10 +6,10 @@
     {
       "q": "Antara berikut, yang manakah kata hubung?",
       "options": [
-        "atas",
+        "kepada",
         "kerana",
         "jangan",
-        "kepada"
+        "atas"
       ],
       "marks": 1
     },
@@ -27,19 +27,39 @@
       "q": "Antara berikut, yang manakah kata seru?",
       "options": [
         "aduh",
-        "sebelah",
+        "usah",
         "pada",
-        "usah"
+        "sebelah"
       ],
       "marks": 1
     },
     {
       "q": "Pilih kata perintah yang sesuai. ______ melintas jalan sekarang.",
       "options": [
-        "Atas",
         "Aduh",
+        "Kerana",
         "Sila",
-        "Kerana"
+        "Atas"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Pilih kata tanya yang sesuai. ______ yang memasang alat pengesan asap itu?",
+      "options": [
+        "Berapakah",
+        "Di manakah",
+        "Bilakah",
+        "Siapakah"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Baca dialog ini. Peti Ubat: ______ kamu dipasang? Pengesan Asap: Saya dipasang pada siling bangunan. SOALAN: Apakah kata tanya yang sesuai?",
+      "options": [
+        "Di manakah",
+        "Berapakah",
+        "Bilakah",
+        "Siapakah"
       ],
       "marks": 1
     },
@@ -47,39 +67,19 @@
       "q": "Pilih kata sendi nama yang sesuai. Murid perlu mendapat kebenaran ______ guru.",
       "options": [
         "dari",
-        "ke",
         "di",
-        "daripada"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Pilih kata tanya yang sesuai. ______ yang memasang alat pengesan asap itu?",
-      "options": [
-        "Siapakah",
-        "Di manakah",
-        "Bilakah",
-        "Berapakah"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Baca dialog ini. Peti Ubat: ______ kamu dipasang? Pengesan Asap: Saya dipasang pada siling bangunan. SOALAN: Apakah kata tanya yang sesuai?",
-      "options": [
-        "Berapakah",
-        "Siapakah",
-        "Di manakah",
-        "Bilakah"
+        "daripada",
+        "ke"
       ],
       "marks": 1
     },
     {
       "q": "Pasangan manakah betul? I. sila – kata perintah II. cis – kata seru III. bawah – kata arah IV. dan – kata sendi nama",
       "options": [
-        "I, II, III dan IV",
-        "I, II dan III sahaja",
         "I dan IV sahaja",
-        "II dan IV sahaja"
+        "I, II dan III sahaja",
+        "II dan IV sahaja",
+        "I, II, III dan IV"
       ],
       "marks": 1
     }

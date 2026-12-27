@@ -6,10 +6,10 @@
     {
       "q": "Baca petikan ini. PENGAWAS YANG AMANAH. Hana ialah murid Tahun 6 yang jujur dan bertanggungjawab. Oleh itu, Cikgu Salmah melantiknya sebagai pengawas pusat sumber sekolah. Setiap hari, Hana merekodkan buku yang dipinjam dan dipulangkan ke dalam sistem komputer. Murid yang lewat memulangkan buku akan didenda sepuluh sen sehari. Pada suatu hari, rakan karibnya, Siti, lewat memulangkan buku selama tiga hari. Hana tetap mengenakan denda kepada Siti kerana dia tidak pilih bulu. Siti menerima keputusan itu dengan berlapang dada. Pada waktu senggang, Hana membalut buku yang koyak supaya tahan lama. Suatu petang, Hana menjumpai sebuah dompet berisi wang di celah rak buku. Dia segera menyerahkan dompet itu kepada Cikgu Salmah. Pemilik dompet itu, seorang murid Tahun 4, sangat bersyukur kerana dompetnya ditemukan. SOALAN: Siapakah yang melantik Hana sebagai pengawas pusat sumber?",
       "options": [
-        "Cikgu Dharma",
-        "Cikgu Salmah",
         "Ketua Pengawas",
-        "Guru Besar"
+        "Cikgu Salmah",
+        "Guru Besar",
+        "Cikgu Dharma"
       ],
       "marks": 1
     },
@@ -18,8 +18,8 @@
       "options": [
         "Seminggu",
         "Tiga hari",
-        "Dua hari",
-        "Empat hari"
+        "Empat hari",
+        "Dua hari"
       ],
       "marks": 1
     },
@@ -27,18 +27,18 @@
       "q": "Baca cerita ini. SANG MERPATI YANG BAIK HATI. Pada suatu pagi, seekor anak itik terperangkap pada jaring yang hanyut di sungai. Arus sungai sangat deras. “Tolong! Tolong!” jerit anak itik itu. Sang Merpati yang sedang bertenggek di dahan pokok terdengar jeritan itu. Walaupun takut akan arus yang deras, Sang Merpati memberanikan diri terbang rendah ke arah anak itik itu. Dia mematuk tali jaring itu berulang-ulang kali sehingga putus. Anak itik itu akhirnya terlepas lalu berenang ke tebing. Ibu itik datang dan mengucapkan terima kasih kepada Sang Merpati. Dia bersyukur kerana anaknya selamat. Sang Merpati berkata, “Kita mesti saling membantu ketika susah.” SOALAN: Di manakah anak itik terperangkap?",
       "options": [
         "Di atas dahan pokok yang tinggi",
-        "Di dalam lubang di tepi sawah",
+        "Di dalam sangkar di rumah petani",
         "Pada jaring yang hanyut di sungai",
-        "Di dalam sangkar di rumah petani"
+        "Di dalam lubang di tepi sawah"
       ],
       "marks": 1
     },
     {
       "q": "Apakah maksud 'langkah kanan'?",
       "options": [
-        "Berjalan ke kanan",
-        "Bernasib baik",
         "Berjalan dengan laju",
+        "Bernasib baik",
+        "Berjalan ke kanan",
         "Bernasib malang"
       ],
       "marks": 1
@@ -46,69 +46,29 @@
     {
       "q": "Apakah maksud 'kaki ayam'?",
       "options": [
-        "Suka berjalan jauh",
         "Kaki yang kecil",
+        "Kaki yang cedera",
         "Tidak berkasut",
-        "Kaki yang cedera"
+        "Suka berjalan jauh"
       ],
       "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah tindakan berintegriti sebelum pulang dari sekolah?",
       "options": [
-        "Membawa pulang buku teks rakan",
-        "Menutup suis kipas dan lampu kelas",
         "Meninggalkan sampah di bawah meja",
+        "Menutup suis kipas dan lampu kelas",
+        "Membawa pulang buku teks rakan",
         "Membiarkan tingkap kelas terbuka luas"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Baca petikan ini. PENGAWAS YANG AMANAH. Hana ialah murid Tahun 6 yang jujur dan bertanggungjawab. Oleh itu, Cikgu Salmah melantiknya sebagai pengawas pusat sumber sekolah. Setiap hari, Hana merekodkan buku yang dipinjam dan dipulangkan ke dalam sistem komputer. Murid yang lewat memulangkan buku akan didenda sepuluh sen sehari. Pada suatu hari, rakan karibnya, Siti, lewat memulangkan buku selama tiga hari. Hana tetap mengenakan denda kepada Siti kerana dia tidak pilih bulu. Siti menerima keputusan itu dengan berlapang dada. Pada waktu senggang, Hana membalut buku yang koyak supaya tahan lama. Suatu petang, Hana menjumpai sebuah dompet berisi wang di celah rak buku. Dia segera menyerahkan dompet itu kepada Cikgu Salmah. Pemilik dompet itu, seorang murid Tahun 4, sangat bersyukur kerana dompetnya ditemukan. SOALAN: Frasa 'tidak pilih bulu' dalam petikan bermaksud",
-      "options": [
-        "melayan semua orang dengan adil",
-        "tidak suka akan binatang berbulu",
-        "mudah memaafkan kesalahan rakan",
-        "memilih kawan yang kaya sahaja"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Baca petikan ini. PENGAWAS YANG AMANAH. Hana ialah murid Tahun 6 yang jujur dan bertanggungjawab. Oleh itu, Cikgu Salmah melantiknya sebagai pengawas pusat sumber sekolah. Setiap hari, Hana merekodkan buku yang dipinjam dan dipulangkan ke dalam sistem komputer. Murid yang lewat memulangkan buku akan didenda sepuluh sen sehari. Pada suatu hari, rakan karibnya, Siti, lewat memulangkan buku selama tiga hari. Hana tetap mengenakan denda kepada Siti kerana dia tidak pilih bulu. Siti menerima keputusan itu dengan berlapang dada. Pada waktu senggang, Hana membalut buku yang koyak supaya tahan lama. Suatu petang, Hana menjumpai sebuah dompet berisi wang di celah rak buku. Dia segera menyerahkan dompet itu kepada Cikgu Salmah. Pemilik dompet itu, seorang murid Tahun 4, sangat bersyukur kerana dompetnya ditemukan. SOALAN: Mengapakah Hana membalut buku yang koyak?",
-      "options": [
-        "Supaya Siti tidak didenda",
-        "Supaya buku itu boleh dijual",
-        "Supaya buku itu tahan lama",
-        "Supaya buku itu kelihatan baharu"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Baca cerita ini. SANG MERPATI YANG BAIK HATI. Pada suatu pagi, seekor anak itik terperangkap pada jaring yang hanyut di sungai. Arus sungai sangat deras. “Tolong! Tolong!” jerit anak itik itu. Sang Merpati yang sedang bertenggek di dahan pokok terdengar jeritan itu. Walaupun takut akan arus yang deras, Sang Merpati memberanikan diri terbang rendah ke arah anak itik itu. Dia mematuk tali jaring itu berulang-ulang kali sehingga putus. Anak itik itu akhirnya terlepas lalu berenang ke tebing. Ibu itik datang dan mengucapkan terima kasih kepada Sang Merpati. Dia bersyukur kerana anaknya selamat. Sang Merpati berkata, “Kita mesti saling membantu ketika susah.” SOALAN: Apakah sifat Sang Merpati yang paling ketara?",
-      "options": [
-        "Sombong dan pemarah",
-        "Tamak dan pentingkan diri",
-        "Malas dan penakut",
-        "Berani dan baik hati"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "Pegawai itu menolak duit kopi yang diberikan oleh seorang lelaki. Apakah maksud 'duit kopi'?",
-      "options": [
-        "Wang untuk membeli kopi",
-        "Wang derma",
-        "Wang sogokan",
-        "Wang simpanan"
       ],
       "marks": 1
     },
     {
       "q": "Pilih kata majmuk kiasan yang sesuai. Adik ialah ______ ibu dan ayah.",
       "options": [
+        "buah hati",
         "makan angin",
         "duit kopi",
-        "buah hati",
         "kaki ayam"
       ],
       "marks": 1
@@ -116,10 +76,50 @@
     {
       "q": "Seorang murid menemukan pen guru di lantai kelas. Apakah tindakan yang berintegriti?",
       "options": [
-        "Menyimpan pen itu untuk diri sendiri",
-        "Membuang pen itu ke dalam tong sampah",
         "Memberikan pen itu kepada kawan",
-        "Memulangkan pen itu kepada guru"
+        "Menyimpan pen itu untuk diri sendiri",
+        "Memulangkan pen itu kepada guru",
+        "Membuang pen itu ke dalam tong sampah"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Baca petikan ini. PENGAWAS YANG AMANAH. Hana ialah murid Tahun 6 yang jujur dan bertanggungjawab. Oleh itu, Cikgu Salmah melantiknya sebagai pengawas pusat sumber sekolah. Setiap hari, Hana merekodkan buku yang dipinjam dan dipulangkan ke dalam sistem komputer. Murid yang lewat memulangkan buku akan didenda sepuluh sen sehari. Pada suatu hari, rakan karibnya, Siti, lewat memulangkan buku selama tiga hari. Hana tetap mengenakan denda kepada Siti kerana dia tidak pilih bulu. Siti menerima keputusan itu dengan berlapang dada. Pada waktu senggang, Hana membalut buku yang koyak supaya tahan lama. Suatu petang, Hana menjumpai sebuah dompet berisi wang di celah rak buku. Dia segera menyerahkan dompet itu kepada Cikgu Salmah. Pemilik dompet itu, seorang murid Tahun 4, sangat bersyukur kerana dompetnya ditemukan. SOALAN: Frasa 'tidak pilih bulu' dalam petikan bermaksud",
+      "options": [
+        "mudah memaafkan kesalahan rakan",
+        "tidak suka akan binatang berbulu",
+        "memilih kawan yang kaya sahaja",
+        "melayan semua orang dengan adil"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Baca petikan ini. PENGAWAS YANG AMANAH. Hana ialah murid Tahun 6 yang jujur dan bertanggungjawab. Oleh itu, Cikgu Salmah melantiknya sebagai pengawas pusat sumber sekolah. Setiap hari, Hana merekodkan buku yang dipinjam dan dipulangkan ke dalam sistem komputer. Murid yang lewat memulangkan buku akan didenda sepuluh sen sehari. Pada suatu hari, rakan karibnya, Siti, lewat memulangkan buku selama tiga hari. Hana tetap mengenakan denda kepada Siti kerana dia tidak pilih bulu. Siti menerima keputusan itu dengan berlapang dada. Pada waktu senggang, Hana membalut buku yang koyak supaya tahan lama. Suatu petang, Hana menjumpai sebuah dompet berisi wang di celah rak buku. Dia segera menyerahkan dompet itu kepada Cikgu Salmah. Pemilik dompet itu, seorang murid Tahun 4, sangat bersyukur kerana dompetnya ditemukan. SOALAN: Mengapakah Hana membalut buku yang koyak?",
+      "options": [
+        "Supaya buku itu kelihatan baharu",
+        "Supaya Siti tidak didenda",
+        "Supaya buku itu tahan lama",
+        "Supaya buku itu boleh dijual"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Baca cerita ini. SANG MERPATI YANG BAIK HATI. Pada suatu pagi, seekor anak itik terperangkap pada jaring yang hanyut di sungai. Arus sungai sangat deras. “Tolong! Tolong!” jerit anak itik itu. Sang Merpati yang sedang bertenggek di dahan pokok terdengar jeritan itu. Walaupun takut akan arus yang deras, Sang Merpati memberanikan diri terbang rendah ke arah anak itik itu. Dia mematuk tali jaring itu berulang-ulang kali sehingga putus. Anak itik itu akhirnya terlepas lalu berenang ke tebing. Ibu itik datang dan mengucapkan terima kasih kepada Sang Merpati. Dia bersyukur kerana anaknya selamat. Sang Merpati berkata, “Kita mesti saling membantu ketika susah.” SOALAN: Apakah sifat Sang Merpati yang paling ketara?",
+      "options": [
+        "Malas dan penakut",
+        "Sombong dan pemarah",
+        "Berani dan baik hati",
+        "Tamak dan pentingkan diri"
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Pegawai itu menolak duit kopi yang diberikan oleh seorang lelaki. Apakah maksud 'duit kopi'?",
+      "options": [
+        "Wang derma",
+        "Wang simpanan",
+        "Wang untuk membeli kopi",
+        "Wang sogokan"
       ],
       "marks": 1
     },
@@ -136,9 +136,9 @@
     {
       "q": "Baca cerita ini. SANG MERPATI YANG BAIK HATI. Pada suatu pagi, seekor anak itik terperangkap pada jaring yang hanyut di sungai. Arus sungai sangat deras. “Tolong! Tolong!” jerit anak itik itu. Sang Merpati yang sedang bertenggek di dahan pokok terdengar jeritan itu. Walaupun takut akan arus yang deras, Sang Merpati memberanikan diri terbang rendah ke arah anak itik itu. Dia mematuk tali jaring itu berulang-ulang kali sehingga putus. Anak itik itu akhirnya terlepas lalu berenang ke tebing. Ibu itik datang dan mengucapkan terima kasih kepada Sang Merpati. Dia bersyukur kerana anaknya selamat. Sang Merpati berkata, “Kita mesti saling membantu ketika susah.” SOALAN: Susun peristiwa mengikut urutan. P: Anak itik berenang ke tebing. Q: Sang Merpati mematuk tali jaring. R: Anak itik terperangkap pada jaring. S: Ibu itik berterima kasih.",
       "options": [
-        "R, Q, S, P",
-        "Q, R, P, S",
         "R, P, Q, S",
+        "Q, R, P, S",
+        "R, Q, S, P",
         "R, Q, P, S"
       ],
       "marks": 1
@@ -147,8 +147,8 @@
       "q": "Ketua kelas kamu sering lupa menutup suis kipas dan lampu sebelum pulang. Apakah cadangan yang paling sesuai?",
       "options": [
         "Menyediakan jadual bergilir untuk menutup suis",
-        "Membiarkan sahaja kerana itu tugas ketua",
         "Memecahkan suis supaya tidak boleh digunakan",
+        "Membiarkan sahaja kerana itu tugas ketua",
         "Meminta ibu bapa datang menutup suis"
       ],
       "marks": 1

@@ -6,8 +6,8 @@
     {
       "q": "Baca petikan di bawah. Apakah tajuk petikan ini?",
       "options": [
-        "Bantal Kesayangan Saya",
         "Bilik Tidur Ibu",
+        "Bantal Kesayangan Saya",
         "Katil Baharu Saya",
         "Mimpi Indah Saya"
       ],
@@ -17,10 +17,10 @@
     {
       "q": "Bagaimanakah keadaan katil baharu itu?",
       "options": [
-        "Kecil dan keras",
         "Kecil tetapi selesa",
+        "Besar tetapi keras",
         "Besar dan selesa",
-        "Besar tetapi keras"
+        "Kecil dan keras"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman-katil/S1_Q1.png"
@@ -29,9 +29,9 @@
       "q": "Bantal gebu membuatkan penulis rasa seperti sedang tidur di atas …",
       "options": [
         "awan",
-        "rumput",
+        "air",
         "pasir",
-        "air"
+        "rumput"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman-katil/S1_Q1.png"
@@ -39,8 +39,8 @@
     {
       "q": "Bilakah ibu membacakan cerita kepada penulis?",
       "options": [
-        "Selepas sekolah",
         "Selepas bangun",
+        "Selepas sekolah",
         "Semasa makan",
         "Sebelum tidur"
       ],
@@ -50,9 +50,9 @@
     {
       "q": "Apakah maksud perkataan 'berpelukan'?",
       "options": [
-        "Saling memanggil",
-        "Saling menolak",
         "Saling mengejar",
+        "Saling menolak",
+        "Saling memanggil",
         "Saling memeluk"
       ],
       "marks": 1,
@@ -62,9 +62,9 @@
       "q": "Apakah antonim bagi perkataan 'lembut'?",
       "options": [
         "keras",
-        "halus",
         "licin",
-        "gebu"
+        "gebu",
+        "halus"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman-katil/S1_Q1.png"
@@ -73,8 +73,8 @@
       "q": "Mengapakah penulis bangun dalam keadaan bersedia untuk hari yang baharu?",
       "options": [
         "Kerana dia tidak tidur sepanjang malam",
-        "Kerana katilnya terlalu kecil dan keras",
         "Kerana dia dimarahi oleh ibunya",
+        "Kerana katilnya terlalu kecil dan keras",
         "Kerana dia tidur dengan selesa dan nyenyak"
       ],
       "marks": 1,
@@ -83,10 +83,10 @@
     {
       "q": "Apakah nilai murni yang dapat dipelajari daripada petikan ini?",
       "options": [
-        "Membazir barang yang baru dibeli",
+        "Malas mengemas tempat tidur sendiri",
         "Bersyukur dengan apa yang kita ada",
         "Tidur lewat pada setiap malam",
-        "Malas mengemas tempat tidur sendiri"
+        "Membazir barang yang baru dibeli"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman-katil/S1_Q1.png"

@@ -7,8 +7,8 @@
       "q": "Baca petikan di bawah. Siapakah Lucie?",
       "options": [
         "Seekor anak kucing",
-        "Seekor anak burung",
         "Seekor anak arnab",
+        "Seekor anak burung",
         "Seekor anak anjing"
       ],
       "marks": 1,
@@ -18,9 +18,9 @@
       "q": "Di manakah ibu meletakkan Lucie?",
       "options": [
         "Di dalam kotak kecil",
+        "Di bawah meja",
         "Di atas katil",
-        "Di dalam bakul besar",
-        "Di bawah meja"
+        "Di dalam bakul besar"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman-lucie/S1_Q1.png"
@@ -28,10 +28,10 @@
     {
       "q": "Apakah warna mata Lucie?",
       "options": [
-        "Hijau",
+        "Hitam",
         "Biru",
-        "Coklat",
-        "Hitam"
+        "Hijau",
+        "Coklat"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman-lucie/S1_Q1.png"
@@ -50,10 +50,10 @@
     {
       "q": "Apakah maksud perkataan 'menerkam'?",
       "options": [
-        "Tidur dengan nyenyak",
-        "Melompat untuk menangkap",
         "Makan dengan lahap",
-        "Berjalan dengan perlahan"
+        "Melompat untuk menangkap",
+        "Berjalan dengan perlahan",
+        "Tidur dengan nyenyak"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman-lucie/S1_Q1.png"
@@ -72,10 +72,10 @@
     {
       "q": "Antara pernyataan berikut, yang manakah benar tentang Lucie? I. Lucie berwarna oren. II. Lucie bermata hijau. III. Lucie suka bermain bebola benang. IV. Lucie tidur di dalam kotak.",
       "options": [
+        "I dan II sahaja",
         "III dan IV sahaja",
-        "II dan IV sahaja",
         "I dan III sahaja",
-        "I dan II sahaja"
+        "II dan IV sahaja"
       ],
       "marks": 1,
       "image": "img/bahasa-melayu-tahun-3-pemahaman-lucie/S1_Q1.png"
@@ -83,9 +83,9 @@
     {
       "q": "Ayat manakah yang menunjukkan penulis sangat menyukai Lucie sejak kali pertama melihatnya?",
       "options": [
-        "Ibu saya meletakkannya di dalam sebuah kotak kecil.",
-        "Ia memakai reben merah jambu di leher.",
         "Lucie sangat suka bermain dengan bebola benang.",
+        "Ia memakai reben merah jambu di leher.",
+        "Ibu saya meletakkannya di dalam sebuah kotak kecil.",
         "Saya jatuh cinta dengannya pada pandangan pertama."
       ],
       "marks": 1,

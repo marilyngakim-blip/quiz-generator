@@ -6,10 +6,10 @@
     {
       "q": "Pilih kata nafi yang sesuai. Adik ______ menangis lagi.",
       "options": [
+        "sila",
         "dan",
-        "bukan",
         "tidak",
-        "sila"
+        "bukan"
       ],
       "marks": 1
     },
@@ -18,8 +18,8 @@
       "options": [
         "jagaan",
         "jaga",
-        "menja",
-        "menjaga"
+        "menjaga",
+        "menja"
       ],
       "marks": 1
     },
@@ -27,19 +27,19 @@
       "q": "Antara berikut, yang manakah kata berimbuhan akhiran?",
       "options": [
         "ambilkan",
-        "berjalan",
         "membaca",
-        "dibawa"
+        "dibawa",
+        "berjalan"
       ],
       "marks": 1
     },
     {
       "q": "Kawan-kawan suka belajar dengan Ming Jun kerana dia otak cair. Apakah maksud 'otak cair'?",
       "options": [
-        "Sakit kepala",
+        "Pelupa",
         "Pandai",
-        "Malas",
-        "Pelupa"
+        "Sakit kepala",
+        "Malas"
       ],
       "marks": 1
     },
@@ -47,8 +47,8 @@
       "q": "Pilih kata berimbuhan awalan yang sesuai. Burung-burung itu ______ dengan riangnya.",
       "options": [
         "kicauan",
-        "kicauki",
         "kicaukan",
+        "kicauki",
         "berkicau"
       ],
       "marks": 1
@@ -56,8 +56,8 @@
     {
       "q": "Pilih kata berimbuhan akhiran yang sesuai. Tolong ______ pensel itu.",
       "options": [
-        "diambili",
         "berambil",
+        "diambili",
         "ambilkan",
         "ambilan"
       ],
@@ -66,9 +66,9 @@
     {
       "q": "Baca petikan ini. Hanif mendengar jam loceng berdering. Dia memakai pakaian sukan di bilik tidur. Kemudian, dia meminjam telefon bimbit ayahnya. SOALAN: Berapakah bilangan kata majmuk dalam petikan?",
       "options": [
-        "Lima",
-        "Empat",
         "Tiga",
+        "Empat",
+        "Lima",
         "Dua"
       ],
       "marks": 1

@@ -6,8 +6,8 @@
     {
       "q": "Antara berikut, yang manakah kata ganda berentak?",
       "options": [
-        "bergunung",
         "gunung api",
+        "bergunung",
         "gunung-ganang",
         "gunung-gunung"
       ],
@@ -24,32 +24,32 @@
       "marks": 1
     },
     {
-      "q": "Antara berikut, yang manakah kata kerja transitif?",
-      "options": [
-        "menangis",
-        "menendang",
-        "tidur",
-        "berlari"
-      ],
-      "marks": 1
-    },
-    {
       "q": "Ayat majmuk ialah",
       "options": [
         "ayat yang berakhir dengan tanda seru",
-        "ayat yang bermula dengan kata tanya",
+        "gabungan dua ayat tunggal atau lebih",
         "ayat yang mempunyai satu subjek sahaja",
-        "gabungan dua ayat tunggal atau lebih"
+        "ayat yang bermula dengan kata tanya"
       ],
       "marks": 1
     },
     {
       "q": "Ayat manakah ialah ayat perintah silaan?",
       "options": [
-        "Sila masuk ke dalam kelas.",
         "Mengapakah kamu tidak masuk?",
         "Kelas itu sangat bersih.",
-        "Jangan masuk ke dalam kelas."
+        "Jangan masuk ke dalam kelas.",
+        "Sila masuk ke dalam kelas."
+      ],
+      "marks": 1
+    },
+    {
+      "q": "Antara berikut, yang manakah kata kerja transitif?",
+      "options": [
+        "menendang",
+        "tidur",
+        "berlari",
+        "menangis"
       ],
       "marks": 1
     },
@@ -57,19 +57,19 @@
       "q": "Gabungkan ayat ini: 'Hanif menziarahi nenek. Ibu menziarahi nenek.'",
       "options": [
         "Hanif dan ibu menziarahi nenek.",
-        "Hanif atau ibu menziarahi nenek kerana.",
         "Hanif menziarahi nenek tetapi ibu.",
-        "Hanif menziarahi ibu dan nenek."
+        "Hanif menziarahi ibu dan nenek.",
+        "Hanif atau ibu menziarahi nenek kerana."
       ],
       "marks": 1
     },
     {
       "q": "Antara berikut, yang manakah ayat perintah? I. Sila beratur dengan tertib. II. Pengawas mencatat nama murid. III. Jangan berlari di kantin. IV. Tolong tutup suis kipas.",
       "options": [
-        "II dan III sahaja",
         "I dan II sahaja",
+        "I, II, III dan IV",
         "I, III dan IV sahaja",
-        "I, II, III dan IV"
+        "II dan III sahaja"
       ],
       "marks": 1
     },

@@ -4,19 +4,6 @@
   "createdAt": "2026-12-01T16:35:21.601Z",
   "questions": [
     {
-      "q": "计算：12 + 5 − 4 =",
-      "options": [
-        "21",
-        "3",
-        "13",
-        "11"
-      ],
-      "marks": 1,
-      "py": "jì suàn",
-      "ms": "Kira: 12 + 5 − 4 =",
-      "en": "Calculate: 12 + 5 − 4 ="
-    },
-    {
       "q": "计算：428 − 30 + 65 =",
       "options": [
         "463",
@@ -43,19 +30,6 @@
       "en": "Calculate: 515 + 43 − 11 ="
     },
     {
-      "q": "计算：204 − 37 + 140 =",
-      "options": [
-        "101",
-        "317",
-        "27",
-        "307"
-      ],
-      "marks": 1,
-      "py": "jì suàn",
-      "ms": "Kira: 204 − 37 + 140 =",
-      "en": "Calculate: 204 − 37 + 140 ="
-    },
-    {
       "q": "计算：844 + 207 − 641 =",
       "options": [
         "410",
@@ -67,19 +41,6 @@
       "py": "jì suàn",
       "ms": "Kira: 844 + 207 − 641 =",
       "en": "Calculate: 844 + 207 − 641 ="
-    },
-    {
-      "q": "6 + □ = 11，□ 是多少？",
-      "options": [
-        "6",
-        "5",
-        "4",
-        "17"
-      ],
-      "marks": 1,
-      "py": "shì duō shǎo",
-      "ms": "6 + □ = 11. Berapakah □?",
-      "en": "6 + □ = 11. What is □?"
     },
     {
       "q": "□ − 3 = 5，□ 是多少？",
@@ -148,19 +109,6 @@
       "en": "Zhi Cheng got 6 stars this month. He also got some stars last month, and he got 11 stars altogether. If □ stands for last month's stars, which number sentence is correct?"
     },
     {
-      "q": "把全班学生平分成 5 组，每组有 7 人。用 □ 表示全班学生人数，哪一个算式是正确的？",
-      "options": [
-        "□ ÷ 5 = 7",
-        "5 ÷ □ = 7",
-        "5 + □ = 7",
-        "□ × 7 = 5"
-      ],
-      "marks": 1,
-      "py": "bǎ quán bān xué shēng píng fēn chéng zǔ měi zǔ yǒu rén yòng biǎo shì quán bān xué shēng rén shù nǎ yí gè suàn shì shì zhèng què de",
-      "ms": "Semua murid dalam kelas dibahagi sama banyak kepada 5 kumpulan, dan setiap kumpulan ada 7 orang. Jika □ mewakili jumlah murid kelas itu, ayat matematik manakah yang betul?",
-      "en": "The whole class is divided equally into 5 groups, with 7 pupils in each group. If □ stands for the number of pupils in the class, which number sentence is correct?"
-    },
-    {
       "q": "12 + 5 − 4 = 13。12 + 4 − 5 的答案也是 13 吗？",
       "options": [
         "是，两个答案都是 13",
@@ -203,19 +151,6 @@
       "py": "yí gè shù mù jiǎn qù hòu hái shèng zhè ge shù mù shì duō shǎo",
       "ms": "Suatu nombor ditolak 1 250 dan bakinya 2 750. Berapakah nombor itu?",
       "en": "A number minus 1 250 leaves 2 750. What is the number?"
-    },
-    {
-      "q": "1 500 + □ − 600 = 2 000，□ 是多少？",
-      "options": [
-        "2 900",
-        "300",
-        "1 100",
-        "900"
-      ],
-      "marks": 1,
-      "py": "shì duō shǎo",
-      "ms": "1 500 + □ − 600 = 2 000. Berapakah □?",
-      "en": "1 500 + □ − 600 = 2 000. What is □?"
     }
   ],
   "pinyin": true

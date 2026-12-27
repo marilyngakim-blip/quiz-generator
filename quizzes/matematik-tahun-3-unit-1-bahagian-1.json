@@ -4,37 +4,6 @@
   "createdAt": "2026-11-11T01:29:12.311Z",
   "questions": [
     {
-      "q": "1 600 读作什么？",
-      "options": [
-        "一千零六十",
-        "一百六十",
-        "一万六千",
-        "一千六百"
-      ],
-      "marks": 1,
-      "py": "dú zuò shén me",
-      "ms": "Bagaimanakah 1 600 dibaca?",
-      "en": "How is 1 600 read?",
-      "optionsPy": [
-        "yì qiān líng liù shí",
-        "yì bǎi liù shí",
-        "yí wàn liù qiān",
-        "yì qiān liù bǎi"
-      ],
-      "optionsMs": [
-        "seribu enam puluh",
-        "seratus enam puluh",
-        "enam belas ribu",
-        "seribu enam ratus"
-      ],
-      "optionsEn": [
-        "one thousand and sixty",
-        "one hundred and sixty",
-        "sixteen thousand",
-        "one thousand six hundred"
-      ]
-    },
-    {
       "q": "1 705 读作什么？",
       "options": [
         "一千零七十五",
@@ -123,50 +92,6 @@
       "en": "Ten hundreds equal how much?"
     },
     {
-      "q": "1 246 里，数字 2 在哪个数位？",
-      "options": [
-        "十位",
-        "百位",
-        "千位",
-        "个位"
-      ],
-      "marks": 1,
-      "py": "lǐ shù zì zài nǎ ge shù wèi",
-      "ms": "Dalam 1 246, digit 2 berada di rumah apa?",
-      "en": "In 1 246, which place is the digit 2 in?",
-      "optionsPy": [
-        "shí wèi",
-        "bǎi wèi",
-        "qiān wèi",
-        "gè wèi"
-      ],
-      "optionsMs": [
-        "rumah puluh",
-        "rumah ratus",
-        "rumah ribu",
-        "rumah sa"
-      ],
-      "optionsEn": [
-        "tens place",
-        "hundreds place",
-        "thousands place",
-        "ones place"
-      ]
-    },
-    {
-      "q": "7 379 里，数字 3 的数值是多少？",
-      "options": [
-        "300",
-        "3 000",
-        "3",
-        "30"
-      ],
-      "marks": 1,
-      "py": "lǐ shù zì de shù zhí shì duō shǎo",
-      "ms": "Dalam 7 379, berapakah nilai digit 3?",
-      "en": "In 7 379, what is the value of the digit 3?"
-    },
-    {
       "q": "10 000 里，数字 1 在哪个数位？",
       "options": [
         "万位",
@@ -224,16 +149,6 @@
       "en": "8 thousands, 5 hundreds, 0 tens and 9 ones equal how much?"
     },
     {
-      "q": "3 000 + 80 = ?",
-      "options": [
-        "3 800",
-        "3 008",
-        "3 080",
-        "380"
-      ],
-      "marks": 1
-    },
-    {
       "q": "根据数位表，表格表示的数目是多少？",
       "options": [
         "540",
@@ -260,19 +175,6 @@
       "py": "gēn jù shù wèi biǎo shù zì de shù zhí shì duō shǎo",
       "ms": "Berdasarkan jadual nilai tempat, berapakah nilai digit 4?",
       "en": "Based on the place value chart, what is the value of the digit 4?"
-    },
-    {
-      "q": "哪个数目里，数字 7 的数值是 700？",
-      "options": [
-        "4 715",
-        "7 415",
-        "1 547",
-        "5 174"
-      ],
-      "marks": 1,
-      "py": "nǎ ge shù mù lǐ shù zì de shù zhí shì",
-      "ms": "Dalam nombor manakah nilai digit 7 ialah 700?",
-      "en": "In which number is the value of the digit 7 equal to 700?"
     },
     {
       "q": "我是一个四位数。千位是 9，百位是 0，个位是 3，十位数字比个位数字多 1。我是多少？",

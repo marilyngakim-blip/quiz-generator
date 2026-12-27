@@ -14,16 +14,6 @@
       "marks": 1
     },
     {
-      "q": "RM2 730 + RM190 + RM60 = ？",
-      "options": [
-        "RM3 080",
-        "RM2 980",
-        "RM2 970",
-        "RM2 880"
-      ],
-      "marks": 1
-    },
-    {
       "q": "RM3 578 + RM315.50 = ？",
       "options": [
         "RM3 893.05",
@@ -54,32 +44,12 @@
       "marks": 1
     },
     {
-      "q": "RM700 − RM378.80 = ？",
-      "options": [
-        "RM321.20",
-        "RM321.80",
-        "RM322.20",
-        "RM421.20"
-      ],
-      "marks": 1
-    },
-    {
       "q": "RM5 450.90 + RM68.75 + RM791.20 = ？",
       "options": [
         "RM6 310.58",
         "RM6 310.85",
         "RM6 300.85",
         "RM6 210.85"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "RM360 + RM45 − RM120 = ？",
-      "options": [
-        "RM285",
-        "RM195",
-        "RM275",
-        "RM525"
       ],
       "marks": 1
     },
@@ -129,16 +99,6 @@
       ]
     },
     {
-      "q": "RM6 974.80 − RM420 − RM54.70 = ？",
-      "options": [
-        "RM6 510.10",
-        "RM6 600.10",
-        "RM6 500.10",
-        "RM6 500.01"
-      ],
-      "marks": 1
-    },
-    {
       "q": "厨师的工资扣除房屋贷款 RM720 和汽车贷款 RM400 后，剩下 RM2 000。厨师的工资是多少？",
       "options": [
         "RM2 720",
@@ -150,19 +110,6 @@
       "py": "chú shī de gōng zī kòu chú fáng wū dài kuǎn hé qì chē dài kuǎn hòu shèng xià chú shī de gōng zī shì duō shǎo",
       "ms": "Gaji seorang tukang masak ditolak pinjaman rumah RM720 dan pinjaman kereta RM400, dan bakinya RM2 000. Berapakah gaji tukang masak itu?",
       "en": "A cook's salary minus a house loan of RM720 and a car loan of RM400 leaves RM2 000. What is the cook's salary?"
-    },
-    {
-      "q": "上个月的家庭开销是 RM4 830.15，这个月比上个月少 RM250.50。这个月的家庭开销是多少？",
-      "options": [
-        "RM4 589.65",
-        "RM4 579.65",
-        "RM5 080.65",
-        "RM4 580.65"
-      ],
-      "marks": 1,
-      "py": "shàng gè yuè de jiā tíng kāi xiāo shì zhè ge yuè bǐ shàng gè yuè shǎo zhè ge yuè de jiā tíng kāi xiāo shì duō shǎo",
-      "ms": "Perbelanjaan keluarga bulan lepas ialah RM4 830.15. Bulan ini RM250.50 kurang daripada bulan lepas. Berapakah perbelanjaan keluarga bulan ini?",
-      "en": "Last month the family spent RM4 830.15. This month they spent RM250.50 less. How much did the family spend this month?"
     },
     {
       "q": "永发有 RM1 000。他买了 RM459.90 的手机和 RM89.50 的耳机。他还剩多少钱？",

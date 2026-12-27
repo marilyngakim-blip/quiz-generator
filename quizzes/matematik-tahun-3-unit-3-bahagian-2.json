@@ -4,16 +4,6 @@
   "createdAt": "2026-12-01T16:52:57.368Z",
   "questions": [
     {
-      "q": "³⁄₈ + ²⁄₈ = ？",
-      "options": [
-        "⁵⁄₈",
-        "¹⁄₈",
-        "⁵⁄₁₆",
-        "⁶⁄₈"
-      ],
-      "marks": 1
-    },
-    {
       "q": "¹⁄₄ + ¹⁄₄ = ？（写成最简分数）",
       "options": [
         "³⁄₄",
@@ -68,32 +58,6 @@
         "⁴⁄₁₀"
       ],
       "marks": 1
-    },
-    {
-      "q": "⁵⁄₆ − ¹⁄₃ = ？（写成最简分数）",
-      "options": [
-        "¹⁄₂",
-        "⁴⁄₃",
-        "¹⁄₆",
-        "²⁄₃"
-      ],
-      "marks": 1,
-      "py": "xiě chéng zuì jiǎn fēn shù",
-      "ms": "⁵⁄₆ − ¹⁄₃ = ? (Tulis dalam bentuk termudah)",
-      "en": "⁵⁄₆ − ¹⁄₃ = ? (Write it in simplest form)"
-    },
-    {
-      "q": "³⁄₄ − ²⁄₈ = ？（写成最简分数）",
-      "options": [
-        "¹⁄₄",
-        "⁵⁄₈",
-        "¹⁄₂",
-        "¹⁄₈"
-      ],
-      "marks": 1,
-      "py": "xiě chéng zuì jiǎn fēn shù",
-      "ms": "³⁄₄ − ²⁄₈ = ? (Tulis dalam bentuk termudah)",
-      "en": "³⁄₄ − ²⁄₈ = ? (Write it in simplest form)"
     },
     {
       "q": "哥哥吃了 ¹⁄₄ 个葱油饼，妹妹也吃了 ¹⁄₄ 个葱油饼。他们共吃了几分之几个葱油饼？",
@@ -151,32 +115,6 @@
         "1 box",
         "⁹⁄₁₀ box"
       ]
-    },
-    {
-      "q": "桌上有 ⁷⁄₈ 个比萨，哥哥吃了 ³⁄₄ 个比萨。还剩几分之几个比萨？",
-      "options": [
-        "¹⁄₂",
-        "¹⁄₄",
-        "¹⁄₈",
-        "⁵⁄₈"
-      ],
-      "marks": 1,
-      "py": "zhuō shàng yǒu gè bǐ sà gē gē chī le gè bǐ sà hái shèng jǐ fēn zhī jǐ gè bǐ sà",
-      "ms": "Ada ⁷⁄₈ biji piza di atas meja. Abang makan ³⁄₄ biji piza. Berapakah pecahan piza yang tinggal?",
-      "en": "There is ⁷⁄₈ of a pizza on the table. Big brother ate ³⁄₄ of a pizza. What fraction of a pizza is left?"
-    },
-    {
-      "q": "A⁄₃ + B⁄₆ = ¹⁄₂，A 和 B 都是不等于 0 的整数。A 和 B 是什么数目？",
-      "options": [
-        "A = 1，B = 2",
-        "A = 1，B = 1",
-        "A = 1，B = 3",
-        "A = 2，B = 1"
-      ],
-      "marks": 1,
-      "py": "hé dōu shì bù děng yú de zhěng shù hé shì shén me shù mù",
-      "ms": "A⁄₃ + B⁄₆ = ¹⁄₂, dan A dan B ialah nombor bulat yang bukan 0. Apakah nombor A dan B?",
-      "en": "A⁄₃ + B⁄₆ = ¹⁄₂, and A and B are whole numbers that are not 0. What are A and B?"
     },
     {
       "q": "一个蛋糕切成 9 份。根据上图，我拿了 ¹⁄₉ 个（蓝色），你拿了 ¹⁄₃ 个（橙色）。还剩几分之几个蛋糕？",

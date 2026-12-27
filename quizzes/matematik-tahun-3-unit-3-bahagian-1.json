@@ -31,19 +31,6 @@
       "en": "There are 5 children and 3 of them are boys. What fraction of all the children are boys?"
     },
     {
-      "q": "以下哪一个分数和 ¹⁄₂ 是等值分数？",
-      "options": [
-        "²⁄₄",
-        "³⁄₄",
-        "²⁄₃",
-        "¹⁄₄"
-      ],
-      "marks": 1,
-      "py": "yǐ xià nǎ yí gè fēn shù hé shì děng zhí fēn shù",
-      "ms": "Pecahan manakah yang setara dengan ¹⁄₂?",
-      "en": "Which fraction is equivalent to ¹⁄₂?"
-    },
-    {
       "q": "²⁄₃ = □⁄₆，□ 是多少？",
       "options": [
         "5",
@@ -55,32 +42,6 @@
       "py": "shì duō shǎo",
       "ms": "²⁄₃ = □⁄₆. Berapakah □?",
       "en": "²⁄₃ = □⁄₆. What is □?"
-    },
-    {
-      "q": "把 ⁶⁄₈ 约成最简分数。",
-      "options": [
-        "³⁄₈",
-        "³⁄₄",
-        "²⁄₃",
-        "⁴⁄₆"
-      ],
-      "marks": 1,
-      "py": "bǎ yuē chéng zuì jiǎn fēn shù",
-      "ms": "Permudahkan ⁶⁄₈ kepada pecahan termudah.",
-      "en": "Simplify ⁶⁄₈ to its simplest form."
-    },
-    {
-      "q": "以下哪一个是最简分数？",
-      "options": [
-        "³⁄₉",
-        "³⁄₆",
-        "⁴⁄₈",
-        "²⁄₅"
-      ],
-      "marks": 1,
-      "py": "yǐ xià nǎ yí gè shì zuì jiǎn fēn shù",
-      "ms": "Yang manakah pecahan termudah?",
-      "en": "Which one is in its simplest form?"
     },
     {
       "q": "以下哪一个是假分数？",
@@ -164,19 +125,6 @@
       ]
     },
     {
-      "q": "哪一组是等值分数？",
-      "options": [
-        "¹⁄₃、³⁄₆、⁶⁄₉",
-        "¹⁄₃、²⁄₃、³⁄₃",
-        "¹⁄₃、²⁄₆、³⁄₉",
-        "¹⁄₃、¹⁄₆、¹⁄₉"
-      ],
-      "marks": 1,
-      "py": "nǎ yì zǔ shì děng zhí fēn shù",
-      "ms": "Kumpulan manakah ialah pecahan setara?",
-      "en": "Which group shows equivalent fractions?"
-    },
-    {
       "q": "根据上图，箭头所指的分数是多少？",
       "options": [
         "⁸⁄₆",
@@ -189,19 +137,6 @@
       "py": "gēn jù shàng tú jiàn tóu suǒ zhǐ de fēn shù shì duō shǎo",
       "ms": "Berdasarkan rajah di atas, berapakah pecahan yang ditunjukkan oleh anak panah?",
       "en": "Based on the diagram above, what fraction is the arrow pointing to?"
-    },
-    {
-      "q": "一个蛋糕切成 10 份，丽丽吃了 4 份。她吃了蛋糕的几分之几？（写成最简分数）",
-      "options": [
-        "³⁄₅",
-        "⁴⁄₆",
-        "²⁄₅",
-        "¹⁄₄"
-      ],
-      "marks": 1,
-      "py": "yí gè dàn gāo qiè chéng fèn lì lì chī le fèn tā chī le dàn gāo de jǐ fēn zhī jǐ xiě chéng zuì jiǎn fēn shù",
-      "ms": "Sebiji kek dipotong kepada 10 bahagian. Li Li makan 4 bahagian. Dia makan pecahan berapa daripada kek itu? (Tulis dalam bentuk termudah)",
-      "en": "A cake is cut into 10 pieces. Li Li ate 4 pieces. What fraction of the cake did she eat? (Write it in simplest form)"
     },
     {
       "q": "一盒有 12 粒糖果，其中 ³⁄₄ 是红色的。红色糖果有多少粒？",

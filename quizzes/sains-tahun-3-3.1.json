@@ -4,68 +4,6 @@
   "createdAt": "2026-11-20T07:52:31.719Z",
   "questions": [
     {
-      "q": "哪一种牙齿呈扁平形，能够把食物切断？",
-      "options": [
-        "犬齿",
-        "臼齿",
-        "门齿",
-        "乳牙"
-      ],
-      "marks": 1,
-      "py": "nǎ yì zhǒng yá chǐ chéng biǎn píng xíng néng gòu bǎ shí wù qiē duàn",
-      "optionsPy": [
-        "quǎn chǐ",
-        "jiù chǐ",
-        "mén chǐ",
-        "rǔ yá"
-      ],
-      "ms": "Gigi jenis apakah yang berbentuk leper dan boleh memotong makanan?",
-      "en": "Which type of tooth is flat and can cut food?",
-      "optionsMs": [
-        "Gigi taring",
-        "Gigi geraham",
-        "Gigi kacip",
-        "Gigi susu"
-      ],
-      "optionsEn": [
-        "Canine",
-        "Molar",
-        "Incisor",
-        "Milk tooth"
-      ]
-    },
-    {
-      "q": "哪一种牙齿的表面宽阔，能够把食物磨碎？",
-      "options": [
-        "臼齿",
-        "门齿",
-        "犬齿",
-        "假牙"
-      ],
-      "marks": 1,
-      "py": "nǎ yì zhǒng yá chǐ de biǎo miàn kuān kuò néng gòu bǎ shí wù mó suì",
-      "optionsPy": [
-        "jiù chǐ",
-        "mén chǐ",
-        "quǎn chǐ",
-        "jiǎ yá"
-      ],
-      "ms": "Gigi jenis apakah yang permukaannya lebar dan boleh mengisar makanan?",
-      "en": "Which type of tooth has a wide surface and can grind food?",
-      "optionsMs": [
-        "Gigi geraham",
-        "Gigi kacip",
-        "Gigi taring",
-        "Gigi palsu"
-      ],
-      "optionsEn": [
-        "Molar",
-        "Incisor",
-        "Canine",
-        "False teeth"
-      ]
-    },
-    {
       "q": "哪一种牙齿尖尖的，能够把食物撕裂？",
       "options": [
         "犬齿",
@@ -187,37 +125,6 @@
         "Milk teeth",
         "Canines",
         "Permanent teeth"
-      ]
-    },
-    {
-      "q": "乳牙总共有多少颗？",
-      "options": [
-        "32 颗",
-        "28 颗",
-        "12 颗",
-        "20 颗"
-      ],
-      "marks": 1,
-      "py": "rǔ yá zǒng gòng yǒu duō shǎo kē",
-      "optionsPy": [
-        "kē",
-        "kē",
-        "kē",
-        "kē"
-      ],
-      "ms": "Berapakah jumlah gigi susu?",
-      "en": "How many milk teeth are there altogether?",
-      "optionsMs": [
-        "32 batang",
-        "28 batang",
-        "12 batang",
-        "20 batang"
-      ],
-      "optionsEn": [
-        "32",
-        "28",
-        "12",
-        "20"
       ]
     },
     {
@@ -344,68 +251,6 @@
         "There are 32 of them",
         "Big and strong, they last for life",
         "They never grow back after being pulled out"
-      ]
-    },
-    {
-      "q": "蛀牙是怎样形成的？",
-      "options": [
-        "喝太多白开水",
-        "每天刷两次牙",
-        "食物残渣被细菌分解，产生酸性物质，破坏牙齿釉质",
-        "吃太多蔬菜"
-      ],
-      "marks": 1,
-      "py": "zhù yá shì zěn yàng xíng chéng de",
-      "optionsPy": [
-        "hē tài duō bái kāi shuǐ",
-        "měi tiān shuā liǎng cì yá",
-        "shí wù cán zhā bèi xì jūn fēn jiě chǎn shēng suān xìng wù zhì pò huài yá chǐ yòu zhì",
-        "chī tài duō shū cài"
-      ],
-      "ms": "Bagaimanakah gigi berlubang (gigi rosak) terjadi?",
-      "en": "How does tooth decay (a cavity) happen?",
-      "optionsMs": [
-        "Minum terlalu banyak air kosong",
-        "Memberus gigi dua kali sehari",
-        "Sisa makanan diuraikan oleh bakteria, menghasilkan asid yang merosakkan enamel gigi",
-        "Makan terlalu banyak sayur"
-      ],
-      "optionsEn": [
-        "Drinking too much plain water",
-        "Brushing teeth twice a day",
-        "Bacteria break down food bits and make acid that damages the tooth enamel",
-        "Eating too many vegetables"
-      ]
-    },
-    {
-      "q": "下列哪一个做法可以保护牙齿？",
-      "options": [
-        "用牙齿开瓶盖",
-        "饮食之后要漱口",
-        "多吃糖果",
-        "睡前喝汽水"
-      ],
-      "marks": 1,
-      "py": "xià liè nǎ yí gè zuò fǎ kě yǐ bǎo hù yá chǐ",
-      "optionsPy": [
-        "yòng yá chǐ kāi píng gài",
-        "yǐn shí zhī hòu yào shù kǒu",
-        "duō chī táng guǒ",
-        "shuì qián hē qì shuǐ"
-      ],
-      "ms": "Antara berikut, yang manakah cara melindungi gigi?",
-      "en": "Which of the following protects our teeth?",
-      "optionsMs": [
-        "Membuka penutup botol dengan gigi",
-        "Berkumur selepas makan dan minum",
-        "Makan banyak gula-gula",
-        "Minum minuman bergas sebelum tidur"
-      ],
-      "optionsEn": [
-        "Opening bottle caps with teeth",
-        "Rinsing the mouth after eating and drinking",
-        "Eating lots of sweets",
-        "Drinking fizzy drinks before bed"
       ]
     },
     {

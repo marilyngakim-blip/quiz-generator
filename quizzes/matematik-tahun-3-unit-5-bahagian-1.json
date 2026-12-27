@@ -17,19 +17,6 @@
       "en": "3 hours = ? minutes"
     },
     {
-      "q": "300 分钟 = ？小时",
-      "options": [
-        "30",
-        "5",
-        "50",
-        "3"
-      ],
-      "marks": 1,
-      "py": "fēn zhōng xiǎo shí",
-      "ms": "300 minit = ? jam",
-      "en": "300 minutes = ? hours"
-    },
-    {
       "q": "8 分钟 = ？秒",
       "options": [
         "80",
@@ -41,32 +28,6 @@
       "py": "fēn zhōng miǎo",
       "ms": "8 minit = ? saat",
       "en": "8 minutes = ? seconds"
-    },
-    {
-      "q": "240 秒 = ？分钟",
-      "options": [
-        "2",
-        "4",
-        "40",
-        "24"
-      ],
-      "marks": 1,
-      "py": "miǎo fēn zhōng",
-      "ms": "240 saat = ? minit",
-      "en": "240 seconds = ? minutes"
-    },
-    {
-      "q": "1 小时 20 分钟 = ？分钟",
-      "options": [
-        "120",
-        "70",
-        "21",
-        "80"
-      ],
-      "marks": 1,
-      "py": "xiǎo shí fēn zhōng fēn zhōng",
-      "ms": "1 jam 20 minit = ? minit",
-      "en": "1 hour 20 minutes = ? minutes"
     },
     {
       "q": "125 秒 = ？",
@@ -237,32 +198,6 @@
         "Sunday",
         "Tuesday"
       ]
-    },
-    {
-      "q": "2 小时 15 分钟 = ？分钟",
-      "options": [
-        "135",
-        "75",
-        "215",
-        "145"
-      ],
-      "marks": 1,
-      "py": "xiǎo shí fēn zhōng fēn zhōng",
-      "ms": "2 jam 15 minit = ? minit",
-      "en": "2 hours 15 minutes = ? minutes"
-    },
-    {
-      "q": "3 分钟 40 秒 = ？秒",
-      "options": [
-        "190",
-        "340",
-        "220",
-        "230"
-      ],
-      "marks": 1,
-      "py": "fēn zhōng miǎo miǎo",
-      "ms": "3 minit 40 saat = ? saat",
-      "en": "3 minutes 40 seconds = ? seconds"
     },
     {
       "q": "400 秒 = ？",

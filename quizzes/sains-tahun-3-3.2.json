@@ -66,68 +66,6 @@
       ]
     },
     {
-      "q": "鸡蛋和鱼含有哪一种营养素？",
-      "options": [
-        "蛋白质",
-        "膳食纤维",
-        "碳水化合物",
-        "水"
-      ],
-      "marks": 1,
-      "py": "jī dàn hé yú hán yǒu nǎ yì zhǒng yíng yǎng sù",
-      "optionsPy": [
-        "dàn bái zhì",
-        "shàn shí xiān wéi",
-        "tàn shuǐ huà hé wù",
-        "shuǐ"
-      ],
-      "ms": "Telur dan ikan mengandungi nutrien apa?",
-      "en": "Which nutrient do eggs and fish contain?",
-      "optionsMs": [
-        "Protein",
-        "Serat",
-        "Karbohidrat",
-        "Air"
-      ],
-      "optionsEn": [
-        "Protein",
-        "Fibre",
-        "Carbohydrate",
-        "Water"
-      ]
-    },
-    {
-      "q": "碳水化合物对人体有什么重要性？",
-      "options": [
-        "能帮助成长",
-        "能提供精力",
-        "能调节体温",
-        "能预防便秘"
-      ],
-      "marks": 1,
-      "py": "tàn shuǐ huà hé wù duì rén tǐ yǒu shén me zhòng yào xìng",
-      "optionsPy": [
-        "néng bāng zhù chéng zhǎng",
-        "néng tí gōng jīng lì",
-        "néng tiáo jié tǐ wēn",
-        "néng yù fáng biàn mì"
-      ],
-      "ms": "Apakah kepentingan karbohidrat kepada tubuh?",
-      "en": "Why is carbohydrate important to the body?",
-      "optionsMs": [
-        "Membantu pertumbuhan",
-        "Membekalkan tenaga",
-        "Mengawal suhu badan",
-        "Mencegah sembelit"
-      ],
-      "optionsEn": [
-        "Helps growth",
-        "Gives energy",
-        "Controls body temperature",
-        "Prevents constipation"
-      ]
-    },
-    {
       "q": "蛋白质对人体有什么重要性？",
       "options": [
         "能帮助成长",
@@ -156,37 +94,6 @@
         "Gives energy",
         "Keeps the body warm",
         "Controls body temperature"
-      ]
-    },
-    {
-      "q": "膳食纤维对人体有什么重要性？",
-      "options": [
-        "能预防便秘",
-        "能使身体保暖",
-        "能帮助成长",
-        "能提供精力"
-      ],
-      "marks": 1,
-      "py": "shàn shí xiān wéi duì rén tǐ yǒu shén me zhòng yào xìng",
-      "optionsPy": [
-        "néng yù fáng biàn mì",
-        "néng shǐ shēn tǐ bǎo nuǎn",
-        "néng bāng zhù chéng zhǎng",
-        "néng tí gōng jīng lì"
-      ],
-      "ms": "Apakah kepentingan serat kepada tubuh?",
-      "en": "Why is fibre important to the body?",
-      "optionsMs": [
-        "Mencegah sembelit",
-        "Memanaskan badan",
-        "Membantu pertumbuhan",
-        "Membekalkan tenaga"
-      ],
-      "optionsEn": [
-        "Prevents constipation",
-        "Keeps the body warm",
-        "Helps growth",
-        "Gives energy"
       ]
     },
     {
@@ -316,37 +223,6 @@
       ]
     },
     {
-      "q": "健康又均衡的饮食是指什么？",
-      "options": [
-        "每天只吃蔬菜",
-        "饮食须涵盖各营养素，并按适当的分量",
-        "多吃油炸食物",
-        "只吃自己喜欢的食物"
-      ],
-      "marks": 1,
-      "py": "jiàn kāng yòu jūn héng de yǐn shí shì zhǐ shén me",
-      "optionsPy": [
-        "měi tiān zhǐ chī shū cài",
-        "yǐn shí xū hán gài gè yíng yǎng sù bìng àn shì dàng de fèn liàng",
-        "duō chī yóu zhá shí wù",
-        "zhǐ chī zì jǐ xǐ huān de shí wù"
-      ],
-      "ms": "Apakah maksud makanan yang sihat dan seimbang?",
-      "en": "What does a healthy, balanced diet mean?",
-      "optionsMs": [
-        "Makan sayur sahaja setiap hari",
-        "Makanan mengandungi semua nutrien dalam kuantiti yang sesuai",
-        "Banyak makan makanan bergoreng",
-        "Makan makanan kegemaran sahaja"
-      ],
-      "optionsEn": [
-        "Eating only vegetables every day",
-        "Food that has all the nutrients in suitable amounts",
-        "Eating lots of fried food",
-        "Eating only your favourite food"
-      ]
-    },
-    {
       "q": "饮食不均衡会导致哪些健康问题？",
       "options": [
         "长高和强壮",
@@ -437,37 +313,6 @@
         "Body temperature too low",
         "Too many teeth",
         "Constipation"
-      ]
-    },
-    {
-      "q": "凤琴的午餐只有炸鸡、薯条和一杯汽水。怎样才能让这一餐更均衡？",
-      "options": [
-        "多喝一杯汽水",
-        "多加一份炸鸡",
-        "加入蔬菜和水果，把汽水换成白开水",
-        "把薯条换成蛋糕"
-      ],
-      "marks": 1,
-      "py": "fèng qín de wǔ cān zhǐ yǒu zhá jī shǔ tiáo hé yì bēi qì shuǐ zěn yàng cái néng ràng zhè yì cān gèng jūn héng",
-      "optionsPy": [
-        "duō hē yì bēi qì shuǐ",
-        "duō jiā yí fèn zhá jī",
-        "jiā rù shū cài hé shuǐ guǒ bǎ qì shuǐ huàn chéng bái kāi shuǐ",
-        "bǎ shǔ tiáo huàn chéng dàn gāo"
-      ],
-      "ms": "Makan tengah hari Feng Qin hanya ayam goreng, kentang goreng dan secawan minuman bergas. Bagaimanakah hidangan ini boleh menjadi lebih seimbang?",
-      "en": "Feng Qin's lunch is only fried chicken, chips and a cup of fizzy drink. How can this meal be more balanced?",
-      "optionsMs": [
-        "Minum secawan lagi minuman bergas",
-        "Tambah sepotong lagi ayam goreng",
-        "Tambah sayur dan buah, tukar minuman bergas kepada air kosong",
-        "Tukar kentang goreng kepada kek"
-      ],
-      "optionsEn": [
-        "Drink another cup of fizzy drink",
-        "Add another piece of fried chicken",
-        "Add vegetables and fruit, and change the fizzy drink to plain water",
-        "Change the chips to cake"
       ]
     }
   ],

@@ -18,37 +18,6 @@
       "en": "Based on the hundred square above, how much is shaded?"
     },
     {
-      "q": "⁴³⁄₁₀₀ 读作什么？",
-      "options": [
-        "十分之四十三",
-        "百分之三十四",
-        "四十三分之一百",
-        "百分之四十三"
-      ],
-      "marks": 1,
-      "py": "dú zuò shén me",
-      "ms": "Bagaimanakah ⁴³⁄₁₀₀ dibaca?",
-      "en": "How is ⁴³⁄₁₀₀ read?",
-      "optionsPy": [
-        "shí fēn zhī sì shí sān",
-        "bǎi fēn zhī sān shí sì",
-        "sì shí sān fēn zhī yì bǎi",
-        "bǎi fēn zhī sì shí sān"
-      ],
-      "optionsMs": [
-        "empat puluh tiga per sepuluh",
-        "tiga puluh empat per seratus",
-        "seratus per empat puluh tiga",
-        "empat puluh tiga per seratus"
-      ],
-      "optionsEn": [
-        "forty-three tenths",
-        "thirty-four hundredths",
-        "one hundred over forty-three",
-        "forty-three hundredths"
-      ]
-    },
-    {
       "q": "把 ⁴⁄₁₀₀ 写成小数。",
       "options": [
         "⁠0.04",
@@ -124,32 +93,6 @@
       ]
     },
     {
-      "q": "在小数 0.53 里，数字 5 的数值是多少？",
-      "options": [
-        "⁠0.5",
-        "5",
-        "⁠0.05",
-        "⁠0.53"
-      ],
-      "marks": 1,
-      "py": "zài xiǎo shù lǐ shù zì de shù zhí shì duō shǎo",
-      "ms": "Dalam perpuluhan 0.53, berapakah nilai digit 5?",
-      "en": "In the decimal 0.53, what is the value of the digit 5?"
-    },
-    {
-      "q": "以下哪一个小数等于 0.8？",
-      "options": [
-        "⁠0.08",
-        "⁠0.18",
-        "⁠0.80",
-        "8"
-      ],
-      "marks": 1,
-      "py": "yǐ xià nǎ yí gè xiǎo shù děng yú",
-      "ms": "Perpuluhan manakah yang sama dengan 0.8?",
-      "en": "Which decimal is equal to 0.8?"
-    },
-    {
       "q": "0.8 + 0.1 = ？",
       "options": [
         "⁠0.81",
@@ -158,19 +101,6 @@
         "⁠0.9"
       ],
       "marks": 1
-    },
-    {
-      "q": "以下哪一个小数最大？",
-      "options": [
-        "⁠0.78",
-        "⁠0.91",
-        "⁠0.84",
-        "⁠0.9"
-      ],
-      "marks": 1,
-      "py": "yǐ xià nǎ yí gè xiǎo shù zuì dà",
-      "ms": "Perpuluhan manakah yang paling besar?",
-      "en": "Which decimal is the greatest?"
     },
     {
       "q": "以下哪一个比较是正确的？",
@@ -220,19 +150,6 @@
       "py": "mù bǎn hòu mù bǎn bǐ mù bǎn báo mù bǎn hòu duō shǎo",
       "ms": "Papan Q setebal 0.8 cm. Papan P 0.35 cm lebih nipis daripada papan Q. Berapakah ketebalan papan P dalam cm?",
       "en": "Board Q is 0.8 cm thick. Board P is 0.35 cm thinner than board Q. How thick is board P in cm?"
-    },
-    {
-      "q": "1 − □ = 0.68，□ 是多少？",
-      "options": [
-        "⁠0.68",
-        "⁠0.32",
-        "⁠0.42",
-        "⁠1.68"
-      ],
-      "marks": 1,
-      "py": "shì duō shǎo",
-      "ms": "1 − □ = 0.68. Berapakah □?",
-      "en": "1 − □ = 0.68. What is □?"
     },
     {
       "q": "二位小数一定比一位小数大吗？",

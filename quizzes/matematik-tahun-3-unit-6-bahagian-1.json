@@ -4,16 +4,6 @@
   "createdAt": "2026-12-01T16:56:46.166Z",
   "questions": [
     {
-      "q": "1 m = ？cm",
-      "options": [
-        "10",
-        "1",
-        "1 000",
-        "100"
-      ],
-      "marks": 1
-    },
-    {
       "q": "7 m = ？cm",
       "options": [
         "70",
@@ -34,16 +24,6 @@
       "marks": 1
     },
     {
-      "q": "5 m 50 cm = ？cm",
-      "options": [
-        "5 050",
-        "550",
-        "555",
-        "505"
-      ],
-      "marks": 1
-    },
-    {
       "q": "3 050 cm = ？",
       "options": [
         "30 m 5 cm",
@@ -60,16 +40,6 @@
         "68",
         "608",
         "6 080"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "45 m + 38 m = ？",
-      "options": [
-        "7 m",
-        "73 m",
-        "83 m",
-        "813 m"
       ],
       "marks": 1
     },
@@ -111,16 +81,6 @@
       "en": "One lap around the house is 85 m. Tak Hong ran 6 laps. How many m did he run altogether?"
     },
     {
-      "q": "3 m 25 cm + 2 m 80 cm = ？",
-      "options": [
-        "5 m 15 cm",
-        "6 m 5 cm",
-        "6 m 50 cm",
-        "5 m 5 cm"
-      ],
-      "marks": 1
-    },
-    {
       "q": "一块布长 5 m，剪去 1 m 40 cm 后，还剩多长？",
       "options": [
         "3 m 60 cm",
@@ -132,19 +92,6 @@
       "py": "yí kuài bù cháng jiǎn qù hòu hái shèng duō cháng",
       "ms": "Sehelai kain panjangnya 5 m. Selepas 1 m 40 cm dipotong, berapakah panjang kain yang tinggal?",
       "en": "A piece of cloth is 5 m long. After 1 m 40 cm is cut off, how long is the rest?"
-    },
-    {
-      "q": "桌子与两把米尺一样长。桌子长多少 cm？",
-      "options": [
-        "200 cm",
-        "20 cm",
-        "2 cm",
-        "102 cm"
-      ],
-      "marks": 1,
-      "py": "zhuō zi yǔ liǎng bǎ mǐ chǐ yí yàng cháng zhuō zi cháng duō shǎo",
-      "ms": "Panjang sebuah meja sama dengan panjang dua batang pembaris meter. Berapakah panjang meja itu dalam cm?",
-      "en": "A table is as long as two metre rulers. How long is the table in cm?"
     },
     {
       "q": "9 条绳子，每条长 15 m。这些绳子共长多少？",

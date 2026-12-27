@@ -4,37 +4,6 @@
   "createdAt": "2026-12-01T16:54:48.966Z",
   "questions": [
     {
-      "q": "泰国的钱币单位是什么？",
-      "options": [
-        "元",
-        "比索",
-        "铢",
-        "卢比"
-      ],
-      "marks": 1,
-      "py": "tài guó de qián bì dān wèi shì shén me",
-      "ms": "Apakah unit mata wang Thailand?",
-      "en": "What is the currency unit of Thailand?",
-      "optionsPy": [
-        "yuán",
-        "bǐ suǒ",
-        "zhū",
-        "lú bǐ"
-      ],
-      "optionsMs": [
-        "dolar",
-        "peso",
-        "baht",
-        "rupee"
-      ],
-      "optionsEn": [
-        "dollar",
-        "peso",
-        "baht",
-        "rupee"
-      ]
-    },
-    {
       "q": "印度尼西亚的钱币单位是什么？",
       "options": [
         "卢比",
@@ -66,37 +35,6 @@
       ]
     },
     {
-      "q": "越南的钱币单位是什么？",
-      "options": [
-        "瑞尔",
-        "盾",
-        "铢",
-        "比索"
-      ],
-      "marks": 1,
-      "py": "yuè nán de qián bì dān wèi shì shén me",
-      "ms": "Apakah unit mata wang Vietnam?",
-      "en": "What is the currency unit of Vietnam?",
-      "optionsPy": [
-        "ruì ěr",
-        "dùn",
-        "zhū",
-        "bǐ suǒ"
-      ],
-      "optionsMs": [
-        "riel",
-        "dong",
-        "baht",
-        "peso"
-      ],
-      "optionsEn": [
-        "riel",
-        "dong",
-        "baht",
-        "peso"
-      ]
-    },
-    {
       "q": "菲律宾的钱币单位是什么？",
       "options": [
         "镑",
@@ -125,37 +63,6 @@
         "peso",
         "riel",
         "rupee"
-      ]
-    },
-    {
-      "q": "马来西亚的钱币单位是什么？",
-      "options": [
-        "铢",
-        "令吉",
-        "卢比",
-        "比索"
-      ],
-      "marks": 1,
-      "py": "mǎ lái xī yà de qián bì dān wèi shì shén me",
-      "ms": "Apakah unit mata wang Malaysia?",
-      "en": "What is the currency unit of Malaysia?",
-      "optionsPy": [
-        "zhū",
-        "lìng jí",
-        "lú bǐ",
-        "bǐ suǒ"
-      ],
-      "optionsMs": [
-        "baht",
-        "ringgit",
-        "rupee",
-        "peso"
-      ],
-      "optionsEn": [
-        "baht",
-        "ringgit",
-        "rupee",
-        "peso"
       ]
     },
     {
@@ -285,37 +192,6 @@
       ]
     },
     {
-      "q": "20 令吉和 20 泰国铢的币值相同吗？",
-      "options": [
-        "相同，因为数字都是 20",
-        "相同，因为都是钱币",
-        "不相同，1 令吉可兑换 7.91 铢",
-        "不相同，1 铢可兑换 7.91 令吉"
-      ],
-      "marks": 1,
-      "py": "lìng jí hé tài guó zhū de bì zhí xiāng tóng ma",
-      "ms": "Adakah nilai 20 ringgit sama dengan 20 baht Thailand?",
-      "en": "Is 20 ringgit worth the same as 20 Thai baht?",
-      "optionsPy": [
-        "xiāng tóng yīn wèi shù zì dōu shì",
-        "xiāng tóng yīn wèi dōu shì qián bì",
-        "bù xiāng tóng lìng jí kě duì huàn zhū",
-        "bù xiāng tóng zhū kě duì huàn lìng jí"
-      ],
-      "optionsMs": [
-        "Sama, kerana nombornya sama-sama 20",
-        "Sama, kerana kedua-duanya wang",
-        "Tidak sama, 1 ringgit boleh ditukar kepada 7.91 baht",
-        "Tidak sama, 1 baht boleh ditukar kepada 7.91 ringgit"
-      ],
-      "optionsEn": [
-        "Yes, because both numbers are 20",
-        "Yes, because both are money",
-        "No, 1 ringgit can be exchanged for 7.91 baht",
-        "No, 1 baht can be exchanged for 7.91 ringgit"
-      ]
-    },
-    {
       "q": "以下关于投资的叙述，哪一个是正确的？",
       "options": [
         "投资不会有任何风险",
@@ -402,19 +278,6 @@
         "RM50 is shared equally among 4 people. How much does each get?",
         "4 pupils each donate RM50. How much is donated altogether?"
       ]
-    },
-    {
-      "q": "小明把 RM500 存入银行，每年获得利息 RM10（不提款，利息也不变）。3 年后，他的存款共有多少钱？",
-      "options": [
-        "RM530",
-        "RM503",
-        "RM510",
-        "RM1 500"
-      ],
-      "marks": 1,
-      "py": "xiǎo míng bǎ cún rù yín háng měi nián huò dé lì xī bù tí kuǎn lì xī yě bú biàn nián hòu tā de cún kuǎn gòng yǒu duō shǎo qián",
-      "ms": "Xiao Ming menyimpan RM500 di bank dan mendapat faedah RM10 setiap tahun (tidak dikeluarkan dan faedah tidak berubah). Selepas 3 tahun, berapakah jumlah simpanannya?",
-      "en": "Xiao Ming saves RM500 in a bank and gets RM10 interest every year (no withdrawals, and the interest stays the same). After 3 years, how much are his savings altogether?"
     }
   ],
   "pinyin": true

@@ -67,32 +67,6 @@
       ]
     },
     {
-      "q": "正六边形有几个顶点？",
-      "options": [
-        "6",
-        "12",
-        "8",
-        "5"
-      ],
-      "marks": 1,
-      "py": "zhèng liù biān xíng yǒu jǐ gè dǐng diǎn",
-      "ms": "Berapakah bilangan bucu sebuah heksagon sekata?",
-      "en": "How many vertices does a regular hexagon have?"
-    },
-    {
-      "q": "正八边形有几条边？",
-      "options": [
-        "7",
-        "16",
-        "8",
-        "6"
-      ],
-      "marks": 1,
-      "py": "zhèng bā biān xíng yǒu jǐ tiáo biān",
-      "ms": "Berapakah bilangan sisi sebuah oktagon sekata?",
-      "en": "How many sides does a regular octagon have?"
-    },
-    {
       "q": "以下哪一个不是多边形？",
       "options": [
         "正方形",
@@ -168,19 +142,6 @@
       ]
     },
     {
-      "q": "正方形有几条对称轴？",
-      "options": [
-        "4",
-        "1",
-        "8",
-        "2"
-      ],
-      "marks": 1,
-      "py": "zhèng fāng xíng yǒu jǐ tiáo duì chèn zhóu",
-      "ms": "Berapakah bilangan paksi simetri sebuah segi empat sama?",
-      "en": "How many lines of symmetry does a square have?"
-    },
-    {
       "q": "根据上图，哪一个图的虚线是对称轴？",
       "options": [
         "S",
@@ -193,19 +154,6 @@
       "py": "gēn jù shàng tú nǎ yí gè tú de xū xiàn shì duì chèn zhóu",
       "ms": "Berdasarkan rajah di atas, dalam rajah manakah garis putus-putus ialah paksi simetri?",
       "en": "Based on the diagram above, in which picture is the dotted line a line of symmetry?"
-    },
-    {
-      "q": "正五边形有几条对称轴？",
-      "options": [
-        "10",
-        "1",
-        "5",
-        "2"
-      ],
-      "marks": 1,
-      "py": "zhèng wǔ biān xíng yǒu jǐ tiáo duì chèn zhóu",
-      "ms": "Berapakah bilangan paksi simetri sebuah pentagon sekata?",
-      "en": "How many lines of symmetry does a regular pentagon have?"
     },
     {
       "q": "正六边形有几条对称轴？",
@@ -246,19 +194,6 @@
       "py": "gēn jù shàng tú nǎ yí gè tú xíng shì bā biān xíng",
       "ms": "Berdasarkan rajah di atas, bentuk manakah ialah oktagon?",
       "en": "Based on the diagram above, which shape is an octagon?"
-    },
-    {
-      "q": "一个图案用了 4 个正六边形（每个正六边形分开计算）。4 个正六边形共有几条边？",
-      "options": [
-        "18",
-        "24",
-        "20",
-        "10"
-      ],
-      "marks": 1,
-      "py": "yí gè tú àn yòng le gè zhèng liù biān xíng měi gè zhèng liù biān xíng fēn kāi jì suàn gè zhèng liù biān xíng gòng yǒu jǐ tiáo biān",
-      "ms": "Satu corak menggunakan 4 buah heksagon sekata (setiap heksagon dikira berasingan). Berapakah jumlah sisi 4 buah heksagon sekata itu?",
-      "en": "A pattern uses 4 regular hexagons (each hexagon counted separately). How many sides do the 4 regular hexagons have altogether?"
     },
     {
       "q": "正多边形的边数和对称轴数量有什么关系？",

@@ -97,37 +97,6 @@
       ]
     },
     {
-      "q": "测量课本的长度，应该使用什么工具？",
-      "options": [
-        "尺",
-        "秒表",
-        "温度计",
-        "量筒"
-      ],
-      "marks": 1,
-      "py": "cè liáng kè běn de cháng dù yīng gāi shǐ yòng shén me gōng jù",
-      "optionsPy": [
-        "chǐ",
-        "miǎo biǎo",
-        "wēn dù jì",
-        "liáng tǒng"
-      ],
-      "ms": "Alat apakah yang patut digunakan untuk mengukur panjang buku teks?",
-      "en": "Which tool should be used to measure the length of a textbook?",
-      "optionsMs": [
-        "Pembaris",
-        "Jam randik",
-        "Termometer",
-        "Silinder penyukat"
-      ],
-      "optionsEn": [
-        "Ruler",
-        "Stopwatch",
-        "Thermometer",
-        "Measuring cylinder"
-      ]
-    },
-    {
       "q": "测量网球滚动直到停止所需的时间，应该使用什么工具？",
       "options": [
         "天平",
@@ -156,68 +125,6 @@
         "Stopwatch",
         "Measuring cylinder",
         "Ruler"
-      ]
-    },
-    {
-      "q": "根据以往的经验来解释所观察到的事物或现象。这是什么技能？",
-      "options": [
-        "推断",
-        "分类",
-        "测量",
-        "预测"
-      ],
-      "marks": 1,
-      "py": "gēn jù yǐ wǎng de jīng yàn lái jiě shì suǒ guān chá dào de shì wù huò xiàn xiàng zhè shì shén me jì néng",
-      "optionsPy": [
-        "tuī duàn",
-        "fēn lèi",
-        "cè liáng",
-        "yù cè"
-      ],
-      "ms": "Menerangkan perkara atau fenomena yang diperhatikan berdasarkan pengalaman lalu. Apakah kemahiran ini?",
-      "en": "Explaining something observed based on past experience. Which skill is this?",
-      "optionsMs": [
-        "Membuat inferens",
-        "Mengelas",
-        "Mengukur",
-        "Meramal"
-      ],
-      "optionsEn": [
-        "Making inferences",
-        "Classifying",
-        "Measuring",
-        "Predicting"
-      ]
-    },
-    {
-      "q": "通过观察和旧有经验，说出将会发生的情形。这是什么技能？",
-      "options": [
-        "观察",
-        "预测",
-        "推断",
-        "沟通"
-      ],
-      "marks": 1,
-      "py": "tōng guò guān chá hé jiù yǒu jīng yàn shuō chū jiāng huì fā shēng de qíng xíng zhè shì shén me jì néng",
-      "optionsPy": [
-        "guān chá",
-        "yù cè",
-        "tuī duàn",
-        "gōu tōng"
-      ],
-      "ms": "Menyatakan apa yang akan berlaku berdasarkan pemerhatian dan pengalaman lalu. Apakah kemahiran ini?",
-      "en": "Stating what will happen based on observation and past experience. Which skill is this?",
-      "optionsMs": [
-        "Memerhati",
-        "Meramal",
-        "Membuat inferens",
-        "Berkomunikasi"
-      ],
-      "optionsEn": [
-        "Observing",
-        "Predicting",
-        "Making inferences",
-        "Communicating"
       ]
     },
     {
@@ -280,37 +187,6 @@
         "Predicting",
         "Classifying",
         "Observing"
-      ]
-    },
-    {
-      "q": "地面湿了，小美说：“刚才下了大雨。”小美运用了什么技能？",
-      "options": [
-        "分类",
-        "预测",
-        "测量",
-        "推断"
-      ],
-      "marks": 1,
-      "py": "de miàn shī le xiǎo měi shuō gāng cái xià le dà yǔ xiǎo měi yùn yòng le shén me jì néng",
-      "optionsPy": [
-        "fēn lèi",
-        "yù cè",
-        "cè liáng",
-        "tuī duàn"
-      ],
-      "ms": "Lantai basah. Xiao Mei berkata, “Tadi hujan lebat.” Apakah kemahiran yang digunakan oleh Xiao Mei?",
-      "en": "The ground is wet. Xiao Mei says, “It rained heavily just now.” Which skill did Xiao Mei use?",
-      "optionsMs": [
-        "Mengelas",
-        "Meramal",
-        "Mengukur",
-        "Membuat inferens"
-      ],
-      "optionsEn": [
-        "Classifying",
-        "Predicting",
-        "Measuring",
-        "Making inferences"
       ]
     },
     {
@@ -437,37 +313,6 @@
         "The container wrapped in white paper",
         "The container wrapped in black paper",
         "Neither container changes"
-      ]
-    },
-    {
-      "q": "美华吃了一片橙后皱起眉头，文凯吃了另一片橙后露出笑容。合理的推断是什么？",
-      "options": [
-        "文凯吃的橙是酸的",
-        "美华吃的橙是甜的",
-        "美华吃的橙是酸的",
-        "两人吃的橙都是苦的"
-      ],
-      "marks": 1,
-      "py": "měi huá chī le yí piàn chéng hòu zhòu qǐ méi tóu wén kǎi chī le lìng yí piàn chéng hòu lù chū xiào róng hé lǐ de tuī duàn shì shén me",
-      "optionsPy": [
-        "wén kǎi chī de chéng shì suān de",
-        "měi huá chī de chéng shì tián de",
-        "měi huá chī de chéng shì suān de",
-        "liǎng rén chī de chéng dōu shì kǔ de"
-      ],
-      "ms": "Mei Hua mengerutkan dahi selepas makan sepotong oren, manakala Wen Kai tersenyum selepas makan sepotong oren lain. Apakah inferens yang munasabah?",
-      "en": "Mei Hua frowns after eating a slice of orange, while Wen Kai smiles after eating another slice. What is a reasonable inference?",
-      "optionsMs": [
-        "Oren yang dimakan Wen Kai masam",
-        "Oren yang dimakan Mei Hua manis",
-        "Oren yang dimakan Mei Hua masam",
-        "Oren kedua-duanya pahit"
-      ],
-      "optionsEn": [
-        "Wen Kai's orange is sour",
-        "Mei Hua's orange is sweet",
-        "Mei Hua's orange is sour",
-        "Both oranges are bitter"
       ]
     }
   ],

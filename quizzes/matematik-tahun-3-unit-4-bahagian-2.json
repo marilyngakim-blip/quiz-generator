@@ -14,32 +14,12 @@
       "marks": 1
     },
     {
-      "q": "100 × RM3 = ？",
-      "options": [
-        "RM103",
-        "RM300",
-        "RM3 000",
-        "RM30"
-      ],
-      "marks": 1
-    },
-    {
       "q": "RM7 000 ÷ 10 = ？",
       "options": [
         "RM70 000",
         "RM70",
         "RM700",
         "RM7"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "RM7 000 ÷ 100 = ？",
-      "options": [
-        "RM700",
-        "RM7",
-        "RM70",
-        "RM6 900"
       ],
       "marks": 1
     },
@@ -70,16 +50,6 @@
         "RM36.50",
         "RM37.05",
         "RM15.50"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "1 000 × RM5 = ？",
-      "options": [
-        "RM1 005",
-        "RM500",
-        "RM50 000",
-        "RM5 000"
       ],
       "marks": 1
     },
@@ -120,19 +90,6 @@
       "marks": 1
     },
     {
-      "q": "一张门票卖 RM18.50。买 6 张门票须付多少钱？",
-      "options": [
-        "RM111.00",
-        "RM108.00",
-        "RM111.50",
-        "RM24.50"
-      ],
-      "marks": 1,
-      "py": "yì zhāng mén piào mài mǎi zhāng mén piào xū fù duō shǎo qián",
-      "ms": "Sekeping tiket berharga RM18.50. Berapakah perlu dibayar untuk membeli 6 keping tiket?",
-      "en": "One ticket costs RM18.50. How much must be paid for 6 tickets?"
-    },
-    {
       "q": "根据上表，买 5 本笔记本和 2 支铅笔，共须付多少钱？",
       "options": [
         "RM16.00",
@@ -158,19 +115,6 @@
       "py": "xué xiào bǎ píng fēn gěi gè bān měi gè bān dé duō shǎo qián",
       "ms": "Sekolah membahagikan RM2 450 sama banyak kepada 7 buah kelas. Berapakah yang diterima oleh setiap kelas?",
       "en": "The school shares RM2 450 equally among 7 classes. How much does each class get?"
-    },
-    {
-      "q": "一张布料沙发卖 RM158，一张皮革沙发的价钱是布料沙发的 3 倍。买一张皮革沙发比买一张布料沙发多付多少钱？",
-      "options": [
-        "RM632",
-        "RM161",
-        "RM316",
-        "RM474"
-      ],
-      "marks": 1,
-      "py": "yì zhāng bù liào shā fā mài yì zhāng pí gé shā fā de jià qián shì bù liào shā fā de bèi mǎi yì zhāng pí gé shā fā bǐ mǎi yì zhāng bù liào shā fā duō fù duō shǎo qián",
-      "ms": "Sebuah sofa kain berharga RM158, dan harga sebuah sofa kulit ialah 3 kali harga sofa kain. Berapa lebihkah perlu dibayar untuk membeli sofa kulit berbanding sofa kain?",
-      "en": "A fabric sofa costs RM158, and a leather sofa costs 3 times as much. How much more must be paid for the leather sofa than for the fabric sofa?"
     }
   ],
   "pinyin": true

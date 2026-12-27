@@ -4,19 +4,6 @@
   "createdAt": "2026-12-01T16:33:20.039Z",
   "questions": [
     {
-      "q": "计算：160 + 1 200 =",
-      "options": [
-        "1 360",
-        "2 760",
-        "1 260",
-        "1 460"
-      ],
-      "marks": 1,
-      "py": "jì suàn",
-      "ms": "Kira: 160 + 1 200 =",
-      "en": "Calculate: 160 + 1 200 ="
-    },
-    {
       "q": "计算：2 762 + 3 105 =",
       "options": [
         "5 867",
@@ -82,32 +69,6 @@
       "en": "Calculate: 1 723 + 51 + 120 ="
     },
     {
-      "q": "计算：6 531 + 2 052 =",
-      "options": [
-        "8 483",
-        "8 583",
-        "8 573",
-        "8 593"
-      ],
-      "marks": 1,
-      "py": "jì suàn",
-      "ms": "Kira: 6 531 + 2 052 =",
-      "en": "Calculate: 6 531 + 2 052 ="
-    },
-    {
-      "q": "160 + 1 200 = 1 200 + □，□ 是多少？",
-      "options": [
-        "1 200",
-        "1 040",
-        "1 360",
-        "160"
-      ],
-      "marks": 1,
-      "py": "shì duō shǎo",
-      "ms": "160 + 1 200 = 1 200 + □. Berapakah □?",
-      "en": "160 + 1 200 = 1 200 + □. What is □?"
-    },
-    {
       "q": "根据上表，日丽村的居民有多少人？",
       "options": [
         "5 153",
@@ -148,19 +109,6 @@
       "en": "Estimate 5 198 + 1 462. Which estimate is closest to the actual answer?"
     },
     {
-      "q": "计算：734 + 709 + 756 =",
-      "options": [
-        "2 099",
-        "2 199",
-        "2 189",
-        "2 299"
-      ],
-      "marks": 1,
-      "py": "jì suàn",
-      "ms": "Kira: 734 + 709 + 756 =",
-      "en": "Calculate: 734 + 709 + 756 ="
-    },
-    {
       "q": "图书馆星期一借出 2 430 本书，星期二借出 2 248 本书，星期三借出 2 075 本书。三天共借出多少本书？",
       "options": [
         "6 753",
@@ -172,19 +120,6 @@
       "py": "tú shū guǎn xīng qī yī jiè chū běn shū xīng qī èr jiè chū běn shū xīng qī sān jiè chū běn shū sān tiān gòng jiè chū duō shǎo běn shū",
       "ms": "Perpustakaan meminjamkan 2 430 buah buku pada hari Isnin, 2 248 buah pada hari Selasa dan 2 075 buah pada hari Rabu. Berapakah jumlah buku yang dipinjamkan dalam tiga hari itu?",
       "en": "The library lent out 2 430 books on Monday, 2 248 on Tuesday and 2 075 on Wednesday. How many books were lent out in the three days altogether?"
-    },
-    {
-      "q": "一个加数加 1，另一个加数减 1，和保持不变。哪一个算式的和与 2 999 + 456 相同？",
-      "options": [
-        "2 998 + 455",
-        "3 000 + 457",
-        "3 000 + 455",
-        "3 000 + 456"
-      ],
-      "marks": 1,
-      "py": "yí gè jiā shù jiā lìng yí gè jiā shù jiǎn hé bǎo chí bú biàn nǎ yí gè suàn shì de hé yǔ xiāng tóng",
-      "ms": "Jika satu nombor yang ditambah ditambah 1 dan satu lagi ditolak 1, hasil tambahnya tidak berubah. Ayat matematik manakah yang mempunyai hasil tambah yang sama dengan 2 999 + 456?",
-      "en": "If one addend is increased by 1 and the other is decreased by 1, the sum stays the same. Which number sentence has the same sum as 2 999 + 456?"
     },
     {
       "q": "用数字 1 至 9（每个数字只用一次）组成三个三位数。它们的总和最大可以是多少？",

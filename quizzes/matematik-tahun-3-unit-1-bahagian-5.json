@@ -66,63 +66,6 @@
       ]
     },
     {
-      "q": "3 502 的百位近似值是多少？",
-      "options": [
-        "4 000",
-        "3 510",
-        "3 500",
-        "3 600"
-      ],
-      "marks": 1,
-      "py": "de bǎi wèi jìn sì zhí shì duō shǎo",
-      "ms": "Berapakah 3 502 dibundarkan kepada ratus yang terdekat?",
-      "en": "What is 3 502 rounded to the nearest hundred?"
-    },
-    {
-      "q": "1 463 的百位近似值是多少？",
-      "options": [
-        "1 500",
-        "2 000",
-        "1 460",
-        "1 400"
-      ],
-      "marks": 1,
-      "py": "de bǎi wèi jìn sì zhí shì duō shǎo",
-      "ms": "Berapakah 1 463 dibundarkan kepada ratus yang terdekat?",
-      "en": "What is 1 463 rounded to the nearest hundred?"
-    },
-    {
-      "q": "一盒有 1 000 颗珠子。5 盒共有多少颗珠子？",
-      "options": [
-        "6 000 颗",
-        "1 005 颗",
-        "5 000 颗",
-        "500 颗"
-      ],
-      "marks": 1,
-      "py": "yì hé yǒu kē zhū zi hé gòng yǒu duō shǎo kē zhū zi",
-      "ms": "Satu kotak ada 1 000 biji manik. Berapa biji manik dalam 5 kotak?",
-      "en": "One box has 1 000 beads. How many beads are in 5 boxes?",
-      "optionsPy": [
-        "kē",
-        "kē",
-        "kē",
-        "kē"
-      ],
-      "optionsMs": [
-        "6 000 biji",
-        "1 005 biji",
-        "5 000 biji",
-        "500 biji"
-      ],
-      "optionsEn": [
-        "6 000 beads",
-        "1 005 beads",
-        "5 000 beads",
-        "500 beads"
-      ]
-    },
-    {
       "q": "商店的目标是卖出 2 890 台电脑，现在卖了 2 846 台。目标达到了吗？",
       "options": [
         "还没达到，因为 2 846 比 2 890 小",
@@ -196,38 +139,6 @@
       "py": "děng yú hé duō shǎo",
       "ms": "1 500 sama dengan 1 000 dan berapa?",
       "en": "1 500 equals 1 000 and how much?"
-    },
-    {
-      "q": "根据表，哪一天借阅的书籍数量最多？",
-      "options": [
-        "星期一",
-        "星期四",
-        "星期三",
-        "星期二"
-      ],
-      "marks": 1,
-      "image": "img/matematik-tahun-3/S5_Q9.png",
-      "py": "gēn jù biǎo nǎ yì tiān jiè yuè de shū jí shù liàng zuì duō",
-      "ms": "Berdasarkan jadual, pada hari apakah paling banyak buku dipinjam?",
-      "en": "Based on the table, on which day were the most books borrowed?",
-      "optionsPy": [
-        "xīng qī yī",
-        "xīng qī sì",
-        "xīng qī sān",
-        "xīng qī èr"
-      ],
-      "optionsMs": [
-        "Isnin",
-        "Khamis",
-        "Rabu",
-        "Selasa"
-      ],
-      "optionsEn": [
-        "Monday",
-        "Thursday",
-        "Wednesday",
-        "Tuesday"
-      ]
     },
     {
       "q": "根据表，哪一天借阅的书籍数量最少？",
@@ -322,37 +233,6 @@
         "5 000 people",
         "4 900 people",
         "4 000 people"
-      ]
-    },
-    {
-      "q": "俊伟已拼好 1 025 块拼图。接下来他每天拼 100 块。第五天他共拼好多少块？",
-      "options": [
-        "1 525 块",
-        "1 425 块",
-        "1 125 块",
-        "1 530 块"
-      ],
-      "marks": 1,
-      "py": "jùn wěi yǐ pīn hǎo kuài pīn tú jiē xià lái tā měi tiān pīn kuài dì wǔ tiān tā gòng pīn hǎo duō shǎo kuài",
-      "ms": "Jun Wei sudah menyusun 1 025 keping puzzle. Selepas itu dia menyusun 100 keping setiap hari. Pada hari kelima, berapa kepingkah yang sudah disusun semuanya?",
-      "en": "Jun Wei has put together 1 025 puzzle pieces. After that he puts together 100 pieces every day. On the fifth day, how many pieces has he done in total?",
-      "optionsPy": [
-        "kuài",
-        "kuài",
-        "kuài",
-        "kuài"
-      ],
-      "optionsMs": [
-        "1 525 keping",
-        "1 425 keping",
-        "1 125 keping",
-        "1 530 keping"
-      ],
-      "optionsEn": [
-        "1 525 pieces",
-        "1 425 pieces",
-        "1 125 pieces",
-        "1 530 pieces"
       ]
     },
     {

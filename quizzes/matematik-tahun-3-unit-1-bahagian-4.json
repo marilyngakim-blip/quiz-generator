@@ -17,32 +17,6 @@
       "en": "Count in twos: 5 490, 5 492, 5 494, □. What is □?"
     },
     {
-      "q": "五个五个地数：6 005，6 010，6 015，□。□ 是多少？",
-      "options": [
-        "6 016",
-        "6 115",
-        "6 020",
-        "6 025"
-      ],
-      "marks": 1,
-      "py": "wǔ gè wǔ gè de shǔ shì duō shǎo",
-      "ms": "Membilang dalam langkah lima: 6 005, 6 010, 6 015, □. Berapakah □?",
-      "en": "Count in fives: 6 005, 6 010, 6 015, □. What is □?"
-    },
-    {
-      "q": "十个十个地倒数：3 218，3 208，3 198，□。□ 是多少？",
-      "options": [
-        "3 188",
-        "3 208",
-        "3 197",
-        "3 098"
-      ],
-      "marks": 1,
-      "py": "shí gè shí gè de dào shǔ shì duō shǎo",
-      "ms": "Membilang menurun dalam langkah sepuluh: 3 218, 3 208, 3 198, □. Berapakah □?",
-      "en": "Count backwards in tens: 3 218, 3 208, 3 198, □. What is □?"
-    },
-    {
       "q": "四个四个地数：1 102，1 106，1 110，□。□ 是多少？",
       "options": [
         "1 114",
@@ -82,19 +56,6 @@
       "en": "Count backwards in thousands: 8 032, 7 032, 6 032, □. What is □?"
     },
     {
-      "q": "九个九个地数：7 240，7 249，7 258，□。□ 是多少？",
-      "options": [
-        "7 267",
-        "7 268",
-        "7 348",
-        "7 259"
-      ],
-      "marks": 1,
-      "py": "jiǔ gè jiǔ gè de shǔ shì duō shǎo",
-      "ms": "Membilang dalam langkah sembilan: 7 240, 7 249, 7 258, □. Berapakah □?",
-      "en": "Count in nines: 7 240, 7 249, 7 258, □. What is □?"
-    },
-    {
       "q": "数列 1 658，1 651，1 644，1 637 里的数目有什么变化？",
       "options": [
         "越来越大",
@@ -123,37 +84,6 @@
         "Getting smaller",
         "First bigger, then smaller",
         "No change"
-      ]
-    },
-    {
-      "q": "数列 1 658，1 651，1 644，1 637 的规律是什么？",
-      "options": [
-        "从大到小六个六个地数",
-        "从大到小十个十个地数",
-        "从小到大七个七个地数",
-        "从大到小七个七个地数"
-      ],
-      "marks": 1,
-      "py": "shù liè de guī lǜ shì shén me",
-      "ms": "Apakah pola bagi 1 658, 1 651, 1 644, 1 637?",
-      "en": "What is the pattern of 1 658, 1 651, 1 644, 1 637?",
-      "optionsPy": [
-        "cóng dà dào xiǎo liù gè liù gè de shǔ",
-        "cóng dà dào xiǎo shí gè shí gè de shǔ",
-        "cóng xiǎo dào dà qī gè qī gè de shǔ",
-        "cóng dà dào xiǎo qī gè qī gè de shǔ"
-      ],
-      "optionsMs": [
-        "Menurun dalam langkah enam",
-        "Menurun dalam langkah sepuluh",
-        "Menaik dalam langkah tujuh",
-        "Menurun dalam langkah tujuh"
-      ],
-      "optionsEn": [
-        "Counting down in sixes",
-        "Counting down in tens",
-        "Counting up in sevens",
-        "Counting down in sevens"
       ]
     },
     {
@@ -222,19 +152,6 @@
       "py": "gēn jù shù xiàn shì duō shǎo",
       "ms": "Berdasarkan garis nombor, berapakah Q?",
       "en": "Based on the number line, what is Q?"
-    },
-    {
-      "q": "数列 4 352，4 344，□，□，□，4 312 的规律相同。第四个数目是多少？",
-      "options": [
-        "4 330",
-        "4 328",
-        "4 320",
-        "4 336"
-      ],
-      "marks": 1,
-      "py": "shù liè de guī lǜ xiāng tóng dì sì gè shù mù shì duō shǎo",
-      "ms": "Pola nombor 4 352, 4 344, □, □, □, 4 312 mengikut pola yang sama. Berapakah nombor keempat?",
-      "en": "The number pattern 4 352, 4 344, □, □, □, 4 312 follows the same rule. What is the fourth number?"
     }
   ],
   "pinyin": true

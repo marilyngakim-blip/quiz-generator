@@ -4,38 +4,6 @@
   "createdAt": "2026-12-01T16:59:08.088Z",
   "questions": [
     {
-      "q": "根据上图，从洋洋的格子算起，向右 2 格、向上 2 格是谁的格子？",
-      "options": [
-        "丽梅",
-        "国辉",
-        "敏敏",
-        "礼齐"
-      ],
-      "marks": 1,
-      "image": "img/matematik-tahun-3-unit-8/S1_Q1.png",
-      "py": "gēn jù shàng tú cóng yáng yáng de gé zi suàn qǐ xiàng yòu gé xiàng shàng gé shì shéi de gé zi",
-      "ms": "Berdasarkan rajah di atas, bermula dari petak Yang Yang, 2 petak ke kanan dan 2 petak ke atas ialah petak siapa?",
-      "en": "Based on the diagram above, starting from Yang Yang's square, whose square is 2 squares right and 2 squares up?",
-      "optionsPy": [
-        "lì méi",
-        "guó huī",
-        "mǐn mǐn",
-        "lǐ qí"
-      ],
-      "optionsMs": [
-        "Li Mei",
-        "Guo Hui",
-        "Min Min",
-        "Li Qi"
-      ],
-      "optionsEn": [
-        "Li Mei",
-        "Guo Hui",
-        "Min Min",
-        "Li Qi"
-      ]
-    },
-    {
       "q": "根据上图，从洋洋的格子算起，国辉的格子在哪里？",
       "options": [
         "向右 2 格，向上 1 格",
@@ -164,69 +132,6 @@
       ]
     },
     {
-      "q": "根据上图，学校的东边是什么？",
-      "options": [
-        "图书馆",
-        "动物园",
-        "体育馆",
-        "医院"
-      ],
-      "marks": 1,
-      "image": "img/matematik-tahun-3-unit-8/S1_Q4.png",
-      "py": "gēn jù shàng tú xué xiào de dōng biān shì shén me",
-      "ms": "Berdasarkan rajah di atas, apakah yang terletak di sebelah timur sekolah?",
-      "en": "Based on the diagram above, what is to the east of the school?",
-      "optionsPy": [
-        "tú shū guǎn",
-        "dòng wù yuán",
-        "tǐ yù guǎn",
-        "yī yuàn"
-      ],
-      "optionsMs": [
-        "Perpustakaan",
-        "Zoo",
-        "Dewan sukan",
-        "Hospital"
-      ],
-      "optionsEn": [
-        "Library",
-        "Zoo",
-        "Sports hall",
-        "Hospital"
-      ]
-    },
-    {
-      "q": "用右手指向日出的方向，那是哪个方向？",
-      "options": [
-        "北",
-        "西",
-        "东",
-        "南"
-      ],
-      "marks": 1,
-      "py": "yòng yòu shǒu zhǐ xiàng rì chū de fāng xiàng nà shì nǎ ge fāng xiàng",
-      "ms": "Jika tangan kanan menunjuk ke arah matahari terbit, arah apakah itu?",
-      "en": "If your right hand points to where the sun rises, which direction is that?",
-      "optionsPy": [
-        "běi",
-        "xī",
-        "dōng",
-        "nán"
-      ],
-      "optionsMs": [
-        "Utara",
-        "Barat",
-        "Timur",
-        "Selatan"
-      ],
-      "optionsEn": [
-        "North",
-        "West",
-        "East",
-        "South"
-      ]
-    },
-    {
       "q": "根据上图，坐在第 6 列、第 2 行的是谁？",
       "options": [
         "杰雄",
@@ -323,38 +228,6 @@
       ]
     },
     {
-      "q": "根据上图，在 B5 的是什么棋子？",
-      "options": [
-        "车",
-        "王",
-        "后",
-        "马"
-      ],
-      "marks": 1,
-      "image": "img/matematik-tahun-3-unit-8/S1_Q11.png",
-      "py": "gēn jù shàng tú zài de shì shén me qí zi",
-      "ms": "Berdasarkan rajah di atas, buah catur apakah yang berada di B5?",
-      "en": "Based on the diagram above, which chess piece is on B5?",
-      "optionsPy": [
-        "chē",
-        "wáng",
-        "hòu",
-        "mǎ"
-      ],
-      "optionsMs": [
-        "Tir",
-        "Raja",
-        "Menteri",
-        "Kuda"
-      ],
-      "optionsEn": [
-        "Rook",
-        "King",
-        "Queen",
-        "Knight"
-      ]
-    },
-    {
       "q": "根据上图，“车”在哪里？",
       "options": [
         "E1",
@@ -431,20 +304,6 @@
         "Column 6, row 2",
         "Column 1, row 1"
       ]
-    },
-    {
-      "q": "根据上图，“兵”每次只能向下走 1 格。它走了 3 次之后，会在哪里？",
-      "options": [
-        "H3",
-        "H10",
-        "H4",
-        "E7"
-      ],
-      "marks": 1,
-      "image": "img/matematik-tahun-3-unit-8/S1_Q11.png",
-      "py": "gēn jù shàng tú bīng měi cì zhǐ néng xiàng xià zǒu gé tā zǒu le cì zhī hòu huì zài nǎ lǐ",
-      "ms": "Berdasarkan rajah di atas, \"bidak\" hanya boleh bergerak 1 petak ke bawah setiap kali. Selepas bergerak 3 kali, di manakah ia akan berada?",
-      "en": "Based on the diagram above, the \"pawn\" can only move 1 square down each time. After 3 moves, where will it be?"
     }
   ],
   "pinyin": true

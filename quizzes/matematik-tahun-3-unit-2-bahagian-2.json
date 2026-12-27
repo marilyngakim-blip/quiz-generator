@@ -4,19 +4,6 @@
   "createdAt": "2026-12-01T16:33:50.447Z",
   "questions": [
     {
-      "q": "计算：1 468 − 250 =",
-      "options": [
-        "1 218",
-        "1 718",
-        "1 318",
-        "1 208"
-      ],
-      "marks": 1,
-      "py": "jì suàn",
-      "ms": "Kira: 1 468 − 250 =",
-      "en": "Calculate: 1 468 − 250 ="
-    },
-    {
       "q": "计算：6 785 − 1 320 =",
       "options": [
         "5 465",
@@ -67,32 +54,6 @@
       "py": "jì suàn",
       "ms": "Kira: 7 400 − 299 =",
       "en": "Calculate: 7 400 − 299 ="
-    },
-    {
-      "q": "计算：5 825 − 1 304 =",
-      "options": [
-        "3 521",
-        "4 521",
-        "4 511",
-        "4 621"
-      ],
-      "marks": 1,
-      "py": "jì suàn",
-      "ms": "Kira: 5 825 − 1 304 =",
-      "en": "Calculate: 5 825 − 1 304 ="
-    },
-    {
-      "q": "计算：2 854 − 423 − 410 =",
-      "options": [
-        "2 121",
-        "2 011",
-        "2 021",
-        "2 031"
-      ],
-      "marks": 1,
-      "py": "jì suàn",
-      "ms": "Kira: 2 854 − 423 − 410 =",
-      "en": "Calculate: 2 854 − 423 − 410 ="
     },
     {
       "q": "计算：4 506 − 0 =",
@@ -164,32 +125,6 @@
       "py": "xiù tíng bù xiǎo xīn bǎ kàn chéng dé dào zhèng què de dá àn shì duō shǎo",
       "ms": "Siew Ting tersilap membaca 8 203 − 3 169 sebagai 8 230 − 3 169 dan mendapat 5 061. Berapakah jawapan yang betul?",
       "en": "Siew Ting misread 8 203 − 3 169 as 8 230 − 3 169 and got 5 061. What is the correct answer?"
-    },
-    {
-      "q": "有 5 700 个塑料球，其中 1 240 个是红色，845 个是黄色，其余是蓝色。蓝色塑料球有多少个？",
-      "options": [
-        "3 715",
-        "3 625",
-        "3 615",
-        "4 615"
-      ],
-      "marks": 1,
-      "py": "yǒu gè sù liào qiú qí zhōng gè shì hóng sè gè shì huáng sè qí yú shì lán sè lán sè sù liào qiú yǒu duō shǎo gè",
-      "ms": "Ada 5 700 biji bola plastik. Antaranya 1 240 biji berwarna merah, 845 biji berwarna kuning dan selebihnya berwarna biru. Berapakah bola plastik biru?",
-      "en": "There are 5 700 plastic balls. 1 240 are red, 845 are yellow and the rest are blue. How many blue plastic balls are there?"
-    },
-    {
-      "q": "商店有 6 200 个面包，早上卖了 1 200 个，下午卖了 2 970 个。还剩多少个面包？",
-      "options": [
-        "1 930",
-        "2 030",
-        "2 130",
-        "2 070"
-      ],
-      "marks": 1,
-      "py": "shāng diàn yǒu gè miàn bāo zǎo shàng mài le gè xià wǔ mài le gè hái shèng duō shǎo gè miàn bāo",
-      "ms": "Sebuah kedai ada 6 200 buku roti. Pada waktu pagi 1 200 buku terjual dan pada waktu petang 2 970 buku terjual. Berapakah roti yang tinggal?",
-      "en": "A shop has 6 200 loaves of bread. It sold 1 200 in the morning and 2 970 in the afternoon. How many loaves are left?"
     },
     {
       "q": "2 854 − 423 − 410 和以下哪一个算式的结果相同？",

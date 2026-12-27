@@ -4,37 +4,6 @@
   "createdAt": "2026-12-15T07:23:27.000Z",
   "questions": [
     {
-      "q": "蕨用什么方法繁殖？",
-      "options": [
-        "吸芽",
-        "孢子",
-        "切茎",
-        "种子"
-      ],
-      "marks": 1,
-      "py": "jué yòng shén me fāng fǎ fán zhí",
-      "optionsPy": [
-        "xī yá",
-        "bāo zǐ",
-        "qiē jīng",
-        "zhǒng zi"
-      ],
-      "ms": "Pokok paku pakis membiak dengan cara apa?",
-      "en": "How do ferns reproduce?",
-      "optionsMs": [
-        "Sulur",
-        "Spora",
-        "Keratan batang",
-        "Biji benih"
-      ],
-      "optionsEn": [
-        "Suckers",
-        "Spores",
-        "Stem cuttings",
-        "Seeds"
-      ]
-    },
-    {
       "q": "下列哪一种植物用种子繁殖？",
       "options": [
         "鸟巢蕨",
@@ -66,37 +35,6 @@
       ]
     },
     {
-      "q": "姜用什么方法繁殖？",
-      "options": [
-        "地下茎",
-        "吸芽",
-        "叶子",
-        "孢子"
-      ],
-      "marks": 1,
-      "py": "jiāng yòng shén me fāng fǎ fán zhí",
-      "optionsPy": [
-        "dì xià jīng",
-        "xī yá",
-        "yè zi",
-        "bāo zǐ"
-      ],
-      "ms": "Halia membiak dengan cara apa?",
-      "en": "How does ginger reproduce?",
-      "optionsMs": [
-        "Batang bawah tanah",
-        "Sulur",
-        "Daun",
-        "Spora"
-      ],
-      "optionsEn": [
-        "Underground stems",
-        "Suckers",
-        "Leaves",
-        "Spores"
-      ]
-    },
-    {
       "q": "香蕉用什么方法繁殖？",
       "options": [
         "叶子",
@@ -125,37 +63,6 @@
         "Suckers",
         "Spores",
         "Stem cuttings"
-      ]
-    },
-    {
-      "q": "下列哪一种植物可以用叶子繁殖？",
-      "options": [
-        "落地生根",
-        "洋葱",
-        "辣椒",
-        "玫瑰"
-      ],
-      "marks": 1,
-      "py": "xià liè nǎ yì zhǒng zhí wù kě yǐ yòng yè zi fán zhí",
-      "optionsPy": [
-        "luò dì shēng gēn",
-        "yáng cōng",
-        "là jiāo",
-        "méi gui"
-      ],
-      "ms": "Antara berikut, tumbuhan manakah boleh membiak melalui daun?",
-      "en": "Which of the following plants can reproduce by leaves?",
-      "optionsMs": [
-        "Setawar",
-        "Bawang besar",
-        "Cili",
-        "Bunga ros"
-      ],
-      "optionsEn": [
-        "Life plant (Bryophyllum)",
-        "Onion",
-        "Chilli",
-        "Rose"
       ]
     },
     {
@@ -252,37 +159,6 @@
       ]
     },
     {
-      "q": "凤梨可以用哪两种方法繁殖？",
-      "options": [
-        "叶子或孢子",
-        "吸芽或种子",
-        "孢子或切茎",
-        "地下茎或叶子"
-      ],
-      "marks": 1,
-      "py": "fèng lí kě yǐ yòng nǎ liǎng zhǒng fāng fǎ fán zhí",
-      "optionsPy": [
-        "yè zi huò bāo zǐ",
-        "xī yá huò zhǒng zi",
-        "bāo zǐ huò qiē jīng",
-        "dì xià jīng huò yè zi"
-      ],
-      "ms": "Nanas boleh membiak melalui dua cara yang manakah?",
-      "en": "Which two methods can the pineapple use to reproduce?",
-      "optionsMs": [
-        "Daun atau spora",
-        "Sulur atau biji benih",
-        "Spora atau keratan batang",
-        "Batang bawah tanah atau daun"
-      ],
-      "optionsEn": [
-        "Leaves or spores",
-        "Suckers or seeds",
-        "Spores or stem cuttings",
-        "Underground stems or leaves"
-      ]
-    },
-    {
       "q": "表显示三种植物和它们的繁殖方法。P 和 Q 分别是什么？",
       "options": [
         "P：孢子，Q：切茎",
@@ -374,37 +250,6 @@
         "Plants no longer need sunlight",
         "It reduces the number of plants",
         "It keeps the good qualities of the parent plant"
-      ]
-    },
-    {
-      "q": "下列哪些叙述是正确的？ I. 蕨的孢子长在叶子的背面 II. 甘蔗用种子繁殖 III. 虎尾兰可以用叶子繁殖 IV. 姜用吸芽繁殖",
-      "options": [
-        "II 和 IV",
-        "I 和 II",
-        "I 和 III",
-        "III 和 IV"
-      ],
-      "marks": 1,
-      "py": "xià liè nǎ xiē xù shù shì zhèng què de jué de bāo zǐ zhǎng zài yè zi de bèi miàn gān zhè yòng zhǒng zi fán zhí hǔ wěi lán kě yǐ yòng yè zi fán zhí jiāng yòng xī yá fán zhí",
-      "optionsPy": [
-        "hé",
-        "hé",
-        "hé",
-        "hé"
-      ],
-      "ms": "Pernyataan manakah yang betul? I. Spora paku pakis terdapat di bawah daun II. Tebu membiak melalui biji benih III. Pokok lidah jin boleh membiak melalui daun IV. Halia membiak melalui sulur",
-      "en": "Which statements are correct? I. Fern spores are under the leaves II. Sugarcane reproduces by seeds III. The snake plant can reproduce by leaves IV. Ginger reproduces by suckers",
-      "optionsMs": [
-        "II dan IV",
-        "I dan II",
-        "I dan III",
-        "III dan IV"
-      ],
-      "optionsEn": [
-        "II and IV",
-        "I and II",
-        "I and III",
-        "III and IV"
       ]
     },
     {

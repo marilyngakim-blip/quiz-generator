@@ -35,37 +35,6 @@
       ]
     },
     {
-      "q": "食物进入口腔后，牙齿有什么功能？",
-      "options": [
-        "吸收营养素",
-        "把食物推进胃里",
-        "吸收水分",
-        "把食物弄碎"
-      ],
-      "marks": 1,
-      "py": "shí wù jìn rù kǒu qiāng hòu yá chǐ yǒu shén me gōng néng",
-      "optionsPy": [
-        "xī shōu yíng yǎng sù",
-        "bǎ shí wù tuī jìn wèi lǐ",
-        "xī shōu shuǐ fèn",
-        "bǎ shí wù nòng suì"
-      ],
-      "ms": "Selepas makanan masuk ke dalam mulut, apakah fungsi gigi?",
-      "en": "After food enters the mouth, what do the teeth do?",
-      "optionsMs": [
-        "Menyerap nutrien",
-        "Menolak makanan ke dalam perut",
-        "Menyerap air",
-        "Menghancurkan makanan"
-      ],
-      "optionsEn": [
-        "Absorb nutrients",
-        "Push food into the stomach",
-        "Absorb water",
-        "Break food into small pieces"
-      ]
-    },
-    {
       "q": "当我们吞咽时，食物会被推至哪个器官？",
       "options": [
         "食道",
@@ -128,68 +97,6 @@
       ]
     },
     {
-      "q": "哪个器官吸收食物中的营养素？",
-      "options": [
-        "大肠",
-        "食道",
-        "小肠",
-        "口腔"
-      ],
-      "marks": 1,
-      "py": "nǎ ge qì guān xī shōu shí wù zhōng de yíng yǎng sù",
-      "optionsPy": [
-        "dà cháng",
-        "shí dào",
-        "xiǎo cháng",
-        "kǒu qiāng"
-      ],
-      "ms": "Organ manakah yang menyerap nutrien daripada makanan?",
-      "en": "Which organ absorbs nutrients from food?",
-      "optionsMs": [
-        "Usus besar",
-        "Esofagus",
-        "Usus kecil",
-        "Mulut"
-      ],
-      "optionsEn": [
-        "Large intestine",
-        "Oesophagus",
-        "Small intestine",
-        "Mouth"
-      ]
-    },
-    {
-      "q": "大肠有什么功能？",
-      "options": [
-        "吸收营养素",
-        "吸收食物中的水分",
-        "产生胃液",
-        "把食物磨碎"
-      ],
-      "marks": 1,
-      "py": "dà cháng yǒu shén me gōng néng",
-      "optionsPy": [
-        "xī shōu yíng yǎng sù",
-        "xī shōu shí wù zhōng de shuǐ fèn",
-        "chǎn shēng wèi yè",
-        "bǎ shí wù mó suì"
-      ],
-      "ms": "Apakah fungsi usus besar?",
-      "en": "What is the function of the large intestine?",
-      "optionsMs": [
-        "Menyerap nutrien",
-        "Menyerap air daripada makanan",
-        "Menghasilkan jus gastrik",
-        "Mengisar makanan"
-      ],
-      "optionsEn": [
-        "Absorbs nutrients",
-        "Absorbs water from food",
-        "Makes gastric juice",
-        "Grinds food"
-      ]
-    },
-    {
       "q": "不被身体所需的残渣通过哪里排出体外？",
       "options": [
         "胃",
@@ -249,38 +156,6 @@
         "Cooking food until it is done",
         "Putting food into the fridge",
         "Spitting food out"
-      ]
-    },
-    {
-      "q": "根据图，X 是哪一个器官？",
-      "options": [
-        "口腔",
-        "胃",
-        "大肠",
-        "小肠"
-      ],
-      "marks": 1,
-      "image": "img/sains-tahun-3/S6_Q9.png",
-      "py": "gēn jù tú shì nǎ yí gè qì guān",
-      "optionsPy": [
-        "kǒu qiāng",
-        "wèi",
-        "dà cháng",
-        "xiǎo cháng"
-      ],
-      "ms": "Berdasarkan rajah, X ialah organ apa?",
-      "en": "Based on the diagram, which organ is X?",
-      "optionsMs": [
-        "Mulut",
-        "Perut",
-        "Usus besar",
-        "Usus kecil"
-      ],
-      "optionsEn": [
-        "Mouth",
-        "Stomach",
-        "Large intestine",
-        "Small intestine"
       ]
     },
     {
@@ -437,37 +312,6 @@
         "1 metre",
         "6 centimetres",
         "6 metres"
-      ]
-    },
-    {
-      "q": "静婷喜欢边吃边与同学谈天。这么做恰当吗？",
-      "options": [
-        "不恰当，因为可能会噎着，干扰消化",
-        "恰当，因为可以帮助消化",
-        "不恰当，因为会浪费食物",
-        "恰当，因为吃得比较快"
-      ],
-      "marks": 1,
-      "py": "jìng tíng xǐ huān biān chī biān yǔ tóng xué tán tiān zhè me zuò qià dàng ma",
-      "optionsPy": [
-        "bú qià dàng yīn wèi kě néng huì yē zhe gān rǎo xiāo huà",
-        "qià dàng yīn wèi kě yǐ bāng zhù xiāo huà",
-        "bú qià dàng yīn wèi huì làng fèi shí wù",
-        "qià dàng yīn wèi chī de bǐ jiào kuài"
-      ],
-      "ms": "Jing Ting suka berbual dengan rakan sambil makan. Sesuaikah perbuatan ini?",
-      "en": "Jing Ting likes to chat with classmates while eating. Is this suitable?",
-      "optionsMs": [
-        "Tidak sesuai, kerana boleh tercekik dan mengganggu pencernaan",
-        "Sesuai, kerana boleh membantu pencernaan",
-        "Tidak sesuai, kerana membazir makanan",
-        "Sesuai, kerana makan lebih cepat"
-      ],
-      "optionsEn": [
-        "Not suitable, because she may choke and it disturbs digestion",
-        "Suitable, because it helps digestion",
-        "Not suitable, because it wastes food",
-        "Suitable, because she eats faster"
       ]
     }
   ],

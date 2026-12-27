@@ -4,37 +4,6 @@
   "createdAt": "2026-12-15T07:23:26.000Z",
   "questions": [
     {
-      "q": "只吃植物的动物称为什么？",
-      "options": [
-        "草食动物",
-        "野生动物",
-        "肉食动物",
-        "杂食动物"
-      ],
-      "marks": 1,
-      "py": "zhǐ chī zhí wù de dòng wù chēng wéi shén me",
-      "optionsPy": [
-        "cǎo shí dòng wù",
-        "yě shēng dòng wù",
-        "ròu shí dòng wù",
-        "zá shí dòng wù"
-      ],
-      "ms": "Haiwan yang makan tumbuhan sahaja dipanggil apa?",
-      "en": "What are animals that eat only plants called?",
-      "optionsMs": [
-        "Herbivor",
-        "Haiwan liar",
-        "Karnivor",
-        "Omnivor"
-      ],
-      "optionsEn": [
-        "Herbivores",
-        "Wild animals",
-        "Carnivores",
-        "Omnivores"
-      ]
-    },
-    {
       "q": "以其他动物为食的动物称为什么？",
       "options": [
         "草食动物",
@@ -66,37 +35,6 @@
       ]
     },
     {
-      "q": "下列哪一种动物是杂食动物？",
-      "options": [
-        "老虎",
-        "长颈鹿",
-        "斑马",
-        "棕熊"
-      ],
-      "marks": 1,
-      "py": "xià liè nǎ yì zhǒng dòng wù shì zá shí dòng wù",
-      "optionsPy": [
-        "lǎo hǔ",
-        "cháng jǐng lù",
-        "bān mǎ",
-        "zōng xióng"
-      ],
-      "ms": "Antara berikut, haiwan manakah omnivor?",
-      "en": "Which of the following animals is an omnivore?",
-      "optionsMs": [
-        "Harimau",
-        "Zirafah",
-        "Kuda belang",
-        "Beruang coklat"
-      ],
-      "optionsEn": [
-        "Tiger",
-        "Giraffe",
-        "Zebra",
-        "Brown bear"
-      ]
-    },
-    {
       "q": "下列哪一种动物是草食动物？",
       "options": [
         "狼",
@@ -125,37 +63,6 @@
         "Elephant",
         "Crocodile",
         "Tiger"
-      ]
-    },
-    {
-      "q": "肉食动物的犬齿用来做什么？",
-      "options": [
-        "杀死和撕裂猎物",
-        "磨碎植物的茎",
-        "切断植物的叶子",
-        "磨碎猎物的骨头"
-      ],
-      "marks": 1,
-      "py": "ròu shí dòng wù de quǎn chǐ yòng lái zuò shén me",
-      "optionsPy": [
-        "shā sǐ hé sī liè liè wù",
-        "mó suì zhí wù de jīng",
-        "qiē duàn zhí wù de yè zi",
-        "mó suì liè wù de gǔ tou"
-      ],
-      "ms": "Gigi taring karnivor digunakan untuk apa?",
-      "en": "What do carnivores use their canine teeth for?",
-      "optionsMs": [
-        "Membunuh dan mengoyak mangsa",
-        "Mengisar batang tumbuhan",
-        "Memotong daun tumbuhan",
-        "Mengisar tulang mangsa"
-      ],
-      "optionsEn": [
-        "Killing and tearing prey",
-        "Grinding plant stems",
-        "Cutting plant leaves",
-        "Grinding the prey's bones"
       ]
     },
     {
@@ -284,38 +191,6 @@
       ]
     },
     {
-      "q": "根据表，Q 动物可能是什么动物？",
-      "options": [
-        "斑马",
-        "狮子",
-        "松鼠",
-        "兔子"
-      ],
-      "marks": 1,
-      "image": "img/sains-tahun-3/S7_Q9.png",
-      "py": "gēn jù biǎo dòng wù kě néng shì shén me dòng wù",
-      "optionsPy": [
-        "bān mǎ",
-        "shī zi",
-        "sōng shǔ",
-        "tù zi"
-      ],
-      "ms": "Berdasarkan jadual, haiwan Q mungkin haiwan apa?",
-      "en": "Based on the table, what could animal Q be?",
-      "optionsMs": [
-        "Kuda belang",
-        "Singa",
-        "Tupai",
-        "Arnab"
-      ],
-      "optionsEn": [
-        "Zebra",
-        "Lion",
-        "Squirrel",
-        "Rabbit"
-      ]
-    },
-    {
       "q": "表显示 P 动物和 Q 动物的牙齿。P 动物最可能是什么动物？",
       "options": [
         "狼",
@@ -408,37 +283,6 @@
         "Because the cat's teeth fell out",
         "Because cats eat only plants",
         "To adapt to their environment"
-      ]
-    },
-    {
-      "q": "北极熊的进食习性为什么从杂食改变成肉食？",
-      "options": [
-        "北极熊没有臼齿",
-        "北极地区有很多果实",
-        "北极地区的植物难以生长",
-        "北极熊不喜欢吃植物"
-      ],
-      "marks": 1,
-      "py": "běi jí xióng de jìn shí xí xìng wèi shén me cóng zá shí gǎi biàn chéng ròu shí",
-      "optionsPy": [
-        "běi jí xióng méi yǒu jiù chǐ",
-        "běi jí dì qū yǒu hěn duō guǒ shí",
-        "běi jí dì qū de zhí wù nán yǐ shēng zhǎng",
-        "běi jí xióng bù xǐ huān chī zhí wù"
-      ],
-      "ms": "Mengapakah tabiat makan beruang kutub berubah daripada omnivor kepada karnivor?",
-      "en": "Why did the polar bear's eating habit change from omnivore to carnivore?",
-      "optionsMs": [
-        "Beruang kutub tiada gigi geraham",
-        "Kawasan Kutub Utara ada banyak buah",
-        "Tumbuhan sukar tumbuh di kawasan Kutub Utara",
-        "Beruang kutub tidak suka makan tumbuhan"
-      ],
-      "optionsEn": [
-        "Polar bears have no molars",
-        "There is a lot of fruit in the Arctic",
-        "Plants hardly grow in the Arctic",
-        "Polar bears do not like plants"
       ]
     },
     {

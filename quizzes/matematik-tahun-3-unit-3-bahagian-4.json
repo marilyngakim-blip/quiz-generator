@@ -49,19 +49,6 @@
       ]
     },
     {
-      "q": "把 ²⁵⁄₁₀₀ 写成百分比。",
-      "options": [
-        "⁠2.5%",
-        "75%",
-        "25%",
-        "⁠0.25%"
-      ],
-      "marks": 1,
-      "py": "bǎ xiě chéng bǎi fēn bǐ",
-      "ms": "Tulis ²⁵⁄₁₀₀ sebagai peratus.",
-      "en": "Write ²⁵⁄₁₀₀ as a percentage."
-    },
-    {
       "q": "把 9% 写成分数。",
       "options": [
         "⁹⁄₁₀",
@@ -88,19 +75,6 @@
       "en": "Write 0.32 as a percentage."
     },
     {
-      "q": "把 40% 写成小数。",
-      "options": [
-        "⁠4.0",
-        "⁠0.4",
-        "⁠0.04",
-        "40"
-      ],
-      "marks": 1,
-      "py": "bǎ xiě chéng xiǎo shù",
-      "ms": "Tulis 40% sebagai perpuluhan.",
-      "en": "Write 40% as a decimal."
-    },
-    {
       "q": "40% + 52% = ？",
       "options": [
         "88%",
@@ -109,19 +83,6 @@
         "82%"
       ],
       "marks": 1
-    },
-    {
-      "q": "这里有 100 个汤圆，其中 93 个是白色的。白色汤圆占了多少？",
-      "options": [
-        "⁷⁄₁₀₀",
-        "⁹³⁄₁₀₀",
-        "¹⁰⁰⁄₉₃",
-        "⁹³⁄₁₀"
-      ],
-      "marks": 1,
-      "py": "zhè lǐ yǒu gè tāng yuán qí zhōng gè shì bái sè de bái sè tāng yuán zhàn le duō shǎo",
-      "ms": "Di sini ada 100 biji ladu dan 93 biji daripadanya berwarna putih. Ladu putih ialah berapa bahagian daripada semuanya?",
-      "en": "There are 100 glutinous rice balls here, and 93 of them are white. What part of them are white?"
     },
     {
       "q": "生活营有 100 个小孩，其中 38% 是男孩。有多少个女孩？",
@@ -180,32 +141,6 @@
         "They both rolled the same amount",
         "Seng Yong, because 0.18 = 18%, which is greater than 19%"
       ]
-    },
-    {
-      "q": "100 个球中，蓝色的球占 20%，绿色的球占 38%。蓝色和绿色的球共占百分之几？",
-      "options": [
-        "58%",
-        "18%",
-        "42%",
-        "48%"
-      ],
-      "marks": 1,
-      "py": "gè qiú zhōng lán sè de qiú zhàn lǜ sè de qiú zhàn lán sè hé lǜ sè de qiú gòng zhàn bǎi fēn zhī jǐ",
-      "ms": "Daripada 100 biji bola, bola biru ialah 20% dan bola hijau ialah 38%. Bola biru dan hijau semuanya berapa peratus?",
-      "en": "Of 100 balls, 20% are blue and 38% are green. What percentage are blue and green altogether?"
-    },
-    {
-      "q": "妈妈原有 0.92 kg 的面粉，用了 0.78 kg 来烘焙饼干。还剩多少 kg 的面粉？",
-      "options": [
-        "0.14 kg",
-        "0.24 kg",
-        "1.70 kg",
-        "0.16 kg"
-      ],
-      "marks": 1,
-      "py": "mā mā yuán yǒu de miàn fěn yòng le lái hōng bèi bǐng gān hái shèng duō shǎo de miàn fěn",
-      "ms": "Ibu ada 0.92 kg tepung dan menggunakan 0.78 kg untuk membakar biskut. Berapa kg tepung yang tinggal?",
-      "en": "Mother had 0.92 kg of flour and used 0.78 kg to bake biscuits. How many kg of flour are left?"
     },
     {
       "q": "心悦比景鸿高 0.08 m，启明比心悦高 0.15 m。启明比景鸿高多少 m？",

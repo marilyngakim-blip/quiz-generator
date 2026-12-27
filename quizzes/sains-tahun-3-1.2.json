@@ -66,68 +66,6 @@
       ]
     },
     {
-      "q": "测量水的体积，应该使用什么科学用具？",
-      "options": [
-        "放大镜",
-        "秒表",
-        "量筒",
-        "尺"
-      ],
-      "marks": 1,
-      "py": "cè liáng shuǐ de tǐ jī yīng gāi shǐ yòng shén me kē xué yòng jù",
-      "optionsPy": [
-        "fàng dà jìng",
-        "miǎo biǎo",
-        "liáng tǒng",
-        "chǐ"
-      ],
-      "ms": "Radas sains apakah yang patut digunakan untuk mengukur isi padu air?",
-      "en": "Which science apparatus should be used to measure the volume of water?",
-      "optionsMs": [
-        "Kanta pembesar",
-        "Jam randik",
-        "Silinder penyukat",
-        "Pembaris"
-      ],
-      "optionsEn": [
-        "Magnifying glass",
-        "Stopwatch",
-        "Measuring cylinder",
-        "Ruler"
-      ]
-    },
-    {
-      "q": "活动结束后，应该怎样处理收集回来的土壤？",
-      "options": [
-        "倒进洗手盆",
-        "放回原处",
-        "带回家",
-        "留在桌上"
-      ],
-      "marks": 1,
-      "py": "huó dòng jié shù hòu yīng gāi zěn yàng chǔ lǐ shōu jí huí lái de tǔ rǎng",
-      "optionsPy": [
-        "dào jìn xǐ shǒu pén",
-        "fàng huí yuán chù",
-        "dài huí jiā",
-        "liú zài zhuō shàng"
-      ],
-      "ms": "Selepas aktiviti, bagaimanakah tanah yang dikumpul patut dikendalikan?",
-      "en": "After the activity, what should be done with the soil that was collected?",
-      "optionsMs": [
-        "Tuang ke dalam sinki",
-        "Kembalikan ke tempat asal",
-        "Bawa pulang ke rumah",
-        "Tinggalkan di atas meja"
-      ],
-      "optionsEn": [
-        "Pour it into the sink",
-        "Return it to where it came from",
-        "Take it home",
-        "Leave it on the table"
-      ]
-    },
-    {
       "q": "我们用什么来清洗量筒？",
       "options": [
         "刷子",
@@ -156,37 +94,6 @@
         "Handkerchief",
         "Newspaper",
         "Broom"
-      ]
-    },
-    {
-      "q": "洗干净的漏斗应该怎样处理？",
-      "options": [
-        "晾干后放回原位",
-        "湿湿地放进书包",
-        "马上丢掉",
-        "留在洗手盆里"
-      ],
-      "marks": 1,
-      "py": "xǐ gān jìng de lòu dǒu yīng gāi zěn yàng chǔ lǐ",
-      "optionsPy": [
-        "liàng gān hòu fàng huí yuán wèi",
-        "shī shī de fàng jìn shū bāo",
-        "mǎ shàng diū diào",
-        "liú zài xǐ shǒu pén lǐ"
-      ],
-      "ms": "Bagaimanakah corong yang sudah dicuci patut dikendalikan?",
-      "en": "What should be done with a funnel that has been washed?",
-      "optionsMs": [
-        "Keringkan, kemudian simpan di tempat asal",
-        "Masukkan ke dalam beg sekolah ketika masih basah",
-        "Buang dengan segera",
-        "Tinggalkan di dalam sinki"
-      ],
-      "optionsEn": [
-        "Dry it, then put it back in its place",
-        "Put it into the school bag while still wet",
-        "Throw it away at once",
-        "Leave it in the sink"
       ]
     },
     {
@@ -316,37 +223,6 @@
       ]
     },
     {
-      "q": "读取量筒的读数时，视线须与什么平行？",
-      "options": [
-        "量筒底",
-        "桌面",
-        "量筒口",
-        "弯月面"
-      ],
-      "marks": 1,
-      "py": "dú qǔ liáng tǒng de dú shù shí shì xiàn xū yǔ shén me píng xíng",
-      "optionsPy": [
-        "liáng tǒng dǐ",
-        "zhuō miàn",
-        "liáng tǒng kǒu",
-        "wān yuè miàn"
-      ],
-      "ms": "Semasa membaca bacaan silinder penyukat, garis penglihatan mesti selari dengan apa?",
-      "en": "When reading a measuring cylinder, the line of sight must be level with what?",
-      "optionsMs": [
-        "Dasar silinder penyukat",
-        "Permukaan meja",
-        "Mulut silinder penyukat",
-        "Meniskus"
-      ],
-      "optionsEn": [
-        "The bottom of the measuring cylinder",
-        "The table top",
-        "The mouth of the measuring cylinder",
-        "The meniscus"
-      ]
-    },
-    {
       "q": "根据表，哪种土壤的渗水性最强？",
       "options": [
         "三种都一样",
@@ -408,37 +284,6 @@
         "None of the three is suitable",
         "Sandy soil",
         "Clay soil"
-      ]
-    },
-    {
-      "q": "在渗水土壤的活动中，为什么要在每种土壤里倒入相同分量的水？",
-      "options": [
-        "使量筒变重",
-        "让土壤变干",
-        "使比较的结果公平",
-        "为了节省水"
-      ],
-      "marks": 1,
-      "py": "zài shèn shuǐ tǔ rǎng de huó dòng zhōng wèi shén me yào zài měi zhǒng tǔ rǎng lǐ dào rù xiāng tóng fèn liàng de shuǐ",
-      "optionsPy": [
-        "shǐ liáng tǒng biàn zhòng",
-        "ràng tǔ rǎng biàn gān",
-        "shǐ bǐ jiào de jié guǒ gōng píng",
-        "wèi le jié shěng shuǐ"
-      ],
-      "ms": "Dalam aktiviti air meresap melalui tanah, mengapakah air yang sama banyak dituang ke dalam setiap jenis tanah?",
-      "en": "In the activity on water seeping through soil, why is the same amount of water poured into each type of soil?",
-      "optionsMs": [
-        "Supaya silinder penyukat menjadi berat",
-        "Supaya tanah menjadi kering",
-        "Supaya perbandingan adil",
-        "Untuk menjimatkan air"
-      ],
-      "optionsEn": [
-        "To make the measuring cylinder heavy",
-        "To make the soil dry",
-        "To make the comparison fair",
-        "To save water"
       ]
     },
     {

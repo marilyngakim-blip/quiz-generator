@@ -4,37 +4,6 @@
   "createdAt": "2026-12-15T07:23:28.000Z",
   "questions": [
     {
-      "q": "面积是什么？",
-      "options": [
-        "物体的长度",
-        "物体表面的大小",
-        "物体所占据空间的大小",
-        "物体的轻重"
-      ],
-      "marks": 1,
-      "py": "miàn jī shì shén me",
-      "optionsPy": [
-        "wù tǐ de cháng dù",
-        "wù tǐ biǎo miàn de dà xiǎo",
-        "wù tǐ suǒ zhàn jù kōng jiān de dà xiǎo",
-        "wù tǐ de qīng zhòng"
-      ],
-      "ms": "Apakah luas?",
-      "en": "What is area?",
-      "optionsMs": [
-        "Panjang sesuatu objek",
-        "Saiz permukaan sesuatu objek",
-        "Saiz ruang yang dipenuhi objek",
-        "Berat sesuatu objek"
-      ],
-      "optionsEn": [
-        "The length of an object",
-        "The size of an object's surface",
-        "The size of the space an object takes up",
-        "How heavy an object is"
-      ]
-    },
-    {
       "q": "体积是什么？",
       "options": [
         "物体所占据空间的大小",
@@ -63,37 +32,6 @@
         "How hot an object is",
         "The colour and pattern of an object's surface",
         "The size of an object's surface"
-      ]
-    },
-    {
-      "q": "下列哪一个是面积的单位？",
-      "options": [
-        "平方厘米 (cm²)",
-        "升 (l)",
-        "立方厘米 (cm³)",
-        "毫升 (ml)"
-      ],
-      "marks": 1,
-      "py": "xià liè nǎ yí gè shì miàn jī de dān wèi",
-      "optionsPy": [
-        "píng fāng lí mǐ",
-        "shēng",
-        "lì fāng lí mǐ",
-        "háo shēng"
-      ],
-      "ms": "Antara berikut, yang manakah unit luas?",
-      "en": "Which of the following is a unit of area?",
-      "optionsMs": [
-        "Sentimeter persegi (cm²)",
-        "Liter (l)",
-        "Sentimeter padu (cm³)",
-        "Mililiter (ml)"
-      ],
-      "optionsEn": [
-        "Square centimetre (cm²)",
-        "Litre (l)",
-        "Cubic centimetre (cm³)",
-        "Millilitre (ml)"
       ]
     },
     {
@@ -221,37 +159,6 @@
       ]
     },
     {
-      "q": "1 ml 等于多少？",
-      "options": [
-        "1 000 cm³",
-        "1 cm³",
-        "10 cm³",
-        "1 cm²"
-      ],
-      "marks": 1,
-      "py": "děng yú duō shao",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "1 ml sama dengan berapa?",
-      "en": "1 ml is equal to how much?",
-      "optionsMs": [
-        "1 000 cm³",
-        "1 cm³",
-        "10 cm³",
-        "1 cm²"
-      ],
-      "optionsEn": [
-        "1 000 cm³",
-        "1 cm³",
-        "10 cm³",
-        "1 cm²"
-      ]
-    },
-    {
       "q": "图中每个方格的面积是 1 cm²。阴影部分的面积是多少？",
       "options": [
         "10 cm²",
@@ -281,37 +188,6 @@
         "8 cm²",
         "12 cm²",
         "14 cm²"
-      ]
-    },
-    {
-      "q": "一个盒子刚好可以排满 24 个边长 1 cm 的小正方体。盒子的体积是多少？",
-      "options": [
-        "24 cm³",
-        "12 cm³",
-        "48 cm³",
-        "24 cm²"
-      ],
-      "marks": 1,
-      "py": "yí gè hé zi gāng hǎo kě yǐ pái mǎn gè biān cháng de xiǎo zhèng fāng tǐ hé zi de tǐ jī shì duō shao",
-      "optionsPy": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "ms": "Sebuah kotak dapat diisi penuh dengan 24 kubus kecil bersisi 1 cm. Berapakah isi padu kotak itu?",
-      "en": "A box is exactly filled by 24 small cubes with 1 cm sides. What is the volume of the box?",
-      "optionsMs": [
-        "24 cm³",
-        "12 cm³",
-        "48 cm³",
-        "24 cm²"
-      ],
-      "optionsEn": [
-        "24 cm³",
-        "12 cm³",
-        "48 cm³",
-        "24 cm²"
       ]
     },
     {
@@ -407,37 +283,6 @@
         "Using small cubes",
         "Measuring its length with a ruler",
         "Water displacement method"
-      ]
-    },
-    {
-      "q": "用方格纸估计叶子的面积时，哪些格子要算进去？",
-      "options": [
-        "只算完整、没有被切开的格子",
-        "方格纸上所有的格子",
-        "一半、超过一半或完整的格子",
-        "只算少于一半被盖住的格子"
-      ],
-      "marks": 1,
-      "py": "yòng fāng gé zhǐ gū jì yè zi de miàn jī shí nǎ xiē gé zi yào suàn jìn qù",
-      "optionsPy": [
-        "zhǐ suàn wán zhěng méi yǒu bèi qiē kāi de gé zi",
-        "fāng gé zhǐ shàng suǒ yǒu de gé zi",
-        "yí bàn chāo guò yí bàn huò wán zhěng de gé zi",
-        "zhǐ suàn shǎo yú yí bàn bèi gài zhù de gé zi"
-      ],
-      "ms": "Semasa menganggar luas daun dengan kertas petak, petak manakah yang perlu dikira?",
-      "en": "When estimating the area of a leaf with grid paper, which squares should be counted?",
-      "optionsMs": [
-        "Petak penuh yang tidak terpotong sahaja",
-        "Semua petak di atas kertas petak",
-        "Petak separuh, lebih separuh atau penuh",
-        "Petak yang kurang separuh ditutup sahaja"
-      ],
-      "optionsEn": [
-        "Only full, uncut squares",
-        "All the squares on the grid paper",
-        "Half, more than half or full squares",
-        "Only squares less than half covered"
       ]
     },
     {

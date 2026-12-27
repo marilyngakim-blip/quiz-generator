@@ -14,16 +14,6 @@
       "marks": 1
     },
     {
-      "q": "5 kg = ？g",
-      "options": [
-        "50 000",
-        "50",
-        "500",
-        "5 000"
-      ],
-      "marks": 1
-    },
-    {
       "q": "4 000 g = ？kg",
       "options": [
         "4",
@@ -50,26 +40,6 @@
         "3 080 g",
         "3 800 g",
         "3 008 g"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "1 kg 30 g = ？g",
-      "options": [
-        "1 030",
-        "1 003",
-        "130",
-        "1 300"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "2 kg + 3 kg 500 g = ？",
-      "options": [
-        "5 kg",
-        "5 kg 500 g",
-        "2 kg 503 g",
-        "5 kg 50 g"
       ],
       "marks": 1
     },
@@ -119,32 +89,6 @@
         "375"
       ],
       "marks": 1
-    },
-    {
-      "q": "每箱货物重 12 kg。8 箱货物共重多少？",
-      "options": [
-        "96 kg",
-        "106 kg",
-        "20 kg",
-        "86 kg"
-      ],
-      "marks": 1,
-      "py": "měi xiāng huò wù zhòng xiāng huò wù gòng zhòng duō shǎo",
-      "ms": "Setiap kotak barang berjisim 12 kg. Berapakah jumlah jisim 8 kotak barang?",
-      "en": "Each box of goods has a mass of 12 kg. What is the total mass of 8 boxes?"
-    },
-    {
-      "q": "一袋米重 5 kg，妈妈用了 1 kg 750 g。还剩多少米？",
-      "options": [
-        "3 kg 750 g",
-        "4 kg 250 g",
-        "3 kg 250 g",
-        "4 kg 750 g"
-      ],
-      "marks": 1,
-      "py": "yí dài mǐ zhòng mā mā yòng le hái shèng duō shǎo mǐ",
-      "ms": "Satu beg beras berjisim 5 kg. Ibu menggunakan 1 kg 750 g. Berapakah jisim beras yang tinggal?",
-      "en": "A bag of rice is 5 kg. Mother used 1 kg 750 g. How much rice is left?"
     },
     {
       "q": "洗衣粉每包重 5 kg。妈妈买了 7 包，共重多少？",

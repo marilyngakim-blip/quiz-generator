@@ -35,37 +35,6 @@
       ]
     },
     {
-      "q": "2 小时 5 分钟 + 1 小时 52 分钟 = ？",
-      "options": [
-        "3 小时 57 分钟",
-        "3 小时 7 分钟",
-        "4 小时 57 分钟",
-        "3 小时 47 分钟"
-      ],
-      "marks": 1,
-      "py": "xiǎo shí fēn zhōng xiǎo shí fēn zhōng",
-      "ms": "2 jam 5 minit + 1 jam 52 minit = ?",
-      "en": "2 hours 5 minutes + 1 hour 52 minutes = ?",
-      "optionsPy": [
-        "xiǎo shí fēn zhōng",
-        "xiǎo shí fēn zhōng",
-        "xiǎo shí fēn zhōng",
-        "xiǎo shí fēn zhōng"
-      ],
-      "optionsMs": [
-        "3 jam 57 minit",
-        "3 jam 7 minit",
-        "4 jam 57 minit",
-        "3 jam 47 minit"
-      ],
-      "optionsEn": [
-        "3 hours 57 minutes",
-        "3 hours 7 minutes",
-        "4 hours 57 minutes",
-        "3 hours 47 minutes"
-      ]
-    },
-    {
       "q": "14 分钟 30 秒 + 7 分钟 8 秒 = ？",
       "options": [
         "22 分钟 38 秒",
@@ -94,68 +63,6 @@
         "7 minutes 22 seconds",
         "21 minutes 38 seconds",
         "21 minutes 22 seconds"
-      ]
-    },
-    {
-      "q": "45 分钟 + 30 分钟 = ？",
-      "options": [
-        "1 小时 25 分钟",
-        "1 小时 5 分钟",
-        "1 小时 15 分钟",
-        "7 小时 5 分钟"
-      ],
-      "marks": 1,
-      "py": "fēn zhōng fēn zhōng",
-      "ms": "45 minit + 30 minit = ?",
-      "en": "45 minutes + 30 minutes = ?",
-      "optionsPy": [
-        "xiǎo shí fēn zhōng",
-        "xiǎo shí fēn zhōng",
-        "xiǎo shí fēn zhōng",
-        "xiǎo shí fēn zhōng"
-      ],
-      "optionsMs": [
-        "1 jam 25 minit",
-        "1 jam 5 minit",
-        "1 jam 15 minit",
-        "7 jam 5 minit"
-      ],
-      "optionsEn": [
-        "1 hour 25 minutes",
-        "1 hour 5 minutes",
-        "1 hour 15 minutes",
-        "7 hours 5 minutes"
-      ]
-    },
-    {
-      "q": "5 小时 40 分钟 − 2 小时 15 分钟 = ？",
-      "options": [
-        "3 小时 55 分钟",
-        "3 小时 25 分钟",
-        "2 小时 25 分钟",
-        "7 小时 55 分钟"
-      ],
-      "marks": 1,
-      "py": "xiǎo shí fēn zhōng xiǎo shí fēn zhōng",
-      "ms": "5 jam 40 minit − 2 jam 15 minit = ?",
-      "en": "5 hours 40 minutes − 2 hours 15 minutes = ?",
-      "optionsPy": [
-        "xiǎo shí fēn zhōng",
-        "xiǎo shí fēn zhōng",
-        "xiǎo shí fēn zhōng",
-        "xiǎo shí fēn zhōng"
-      ],
-      "optionsMs": [
-        "3 jam 55 minit",
-        "3 jam 25 minit",
-        "2 jam 25 minit",
-        "7 jam 55 minit"
-      ],
-      "optionsEn": [
-        "3 hours 55 minutes",
-        "3 hours 25 minutes",
-        "2 hours 25 minutes",
-        "7 hours 55 minutes"
       ]
     },
     {
@@ -347,37 +254,6 @@
       ]
     },
     {
-      "q": "可欣组装汽车模型用了 1 小时 30 分钟，学习编码用了 45 分钟，拼拼图用了 50 分钟。她共用了多少时间？",
-      "options": [
-        "3 小时 25 分钟",
-        "3 小时 15 分钟",
-        "2 小时 5 分钟",
-        "3 小时 5 分钟"
-      ],
-      "marks": 1,
-      "py": "kě xīn zǔ zhuāng qì chē mó xíng yòng le xiǎo shí fēn zhōng xué xí biān mǎ yòng le fēn zhōng pīn pīn tú yòng le fēn zhōng tā gòng yòng le duō shǎo shí jiān",
-      "ms": "Ho Yan mengambil masa 1 jam 30 minit untuk memasang model kereta, 45 minit untuk belajar pengekodan dan 50 minit untuk menyusun puzzle. Berapakah jumlah masa yang digunakannya?",
-      "en": "Ho Yan took 1 hour 30 minutes to build a model car, 45 minutes to learn coding and 50 minutes to do a jigsaw puzzle. How much time did she spend altogether?",
-      "optionsPy": [
-        "xiǎo shí fēn zhōng",
-        "xiǎo shí fēn zhōng",
-        "xiǎo shí fēn zhōng",
-        "xiǎo shí fēn zhōng"
-      ],
-      "optionsMs": [
-        "3 jam 25 minit",
-        "3 jam 15 minit",
-        "2 jam 5 minit",
-        "3 jam 5 minit"
-      ],
-      "optionsEn": [
-        "3 hours 25 minutes",
-        "3 hours 15 minutes",
-        "2 hours 5 minutes",
-        "3 hours 5 minutes"
-      ]
-    },
-    {
       "q": "猎豹跑 300 m 用了 11 秒，马跑 300 m 用了 20 秒。马比猎豹多用了几秒？",
       "options": [
         "9 秒",
@@ -406,37 +282,6 @@
         "31 seconds",
         "5 seconds",
         "4 seconds"
-      ]
-    },
-    {
-      "q": "5 小时 + 4 小时 − 2 小时 30 分钟 = ？",
-      "options": [
-        "6 小时",
-        "7 小时 30 分钟",
-        "6 小时 30 分钟",
-        "11 小时 30 分钟"
-      ],
-      "marks": 1,
-      "py": "xiǎo shí xiǎo shí xiǎo shí fēn zhōng",
-      "ms": "5 jam + 4 jam − 2 jam 30 minit = ?",
-      "en": "5 hours + 4 hours − 2 hours 30 minutes = ?",
-      "optionsPy": [
-        "xiǎo shí",
-        "xiǎo shí fēn zhōng",
-        "xiǎo shí fēn zhōng",
-        "xiǎo shí fēn zhōng"
-      ],
-      "optionsMs": [
-        "6 jam",
-        "7 jam 30 minit",
-        "6 jam 30 minit",
-        "11 jam 30 minit"
-      ],
-      "optionsEn": [
-        "6 hours",
-        "7 hours 30 minutes",
-        "6 hours 30 minutes",
-        "11 hours 30 minutes"
       ]
     },
     {

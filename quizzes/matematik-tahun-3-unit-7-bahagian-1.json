@@ -68,37 +68,6 @@
       ]
     },
     {
-      "q": "三角棱柱体的底面形状是什么？",
-      "options": [
-        "圆形",
-        "三角形",
-        "长方形",
-        "正方形"
-      ],
-      "marks": 1,
-      "py": "sān jiǎo léng zhù tǐ de dǐ miàn xíng zhuàng shì shén me",
-      "ms": "Apakah bentuk tapak sebuah prisma segi tiga?",
-      "en": "What shape is the base of a triangular prism?",
-      "optionsPy": [
-        "yuán xíng",
-        "sān jiǎo xíng",
-        "cháng fāng xíng",
-        "zhèng fāng xíng"
-      ],
-      "optionsMs": [
-        "Bulatan",
-        "Segi tiga",
-        "Segi empat tepat",
-        "Segi empat sama"
-      ],
-      "optionsEn": [
-        "Circle",
-        "Triangle",
-        "Rectangle",
-        "Square"
-      ]
-    },
-    {
       "q": "棱柱体是根据什么来命名的？",
       "options": [
         "底面的形状",
@@ -156,45 +125,6 @@
       "en": "How many vertices does a triangular prism have?"
     },
     {
-      "q": "三角棱柱体有几条边？",
-      "options": [
-        "9",
-        "12",
-        "6",
-        "5"
-      ],
-      "marks": 1,
-      "py": "sān jiǎo léng zhù tǐ yǒu jǐ tiáo biān",
-      "ms": "Berapakah bilangan tepi sebuah prisma segi tiga?",
-      "en": "How many edges does a triangular prism have?"
-    },
-    {
-      "q": "长方棱柱体有几个平面？",
-      "options": [
-        "8",
-        "4",
-        "6",
-        "12"
-      ],
-      "marks": 1,
-      "py": "cháng fāng léng zhù tǐ yǒu jǐ gè píng miàn",
-      "ms": "Berapakah bilangan permukaan rata sebuah prisma segi empat tepat?",
-      "en": "How many flat faces does a rectangular prism have?"
-    },
-    {
-      "q": "长方棱柱体有几个顶点？",
-      "options": [
-        "6",
-        "8",
-        "12",
-        "4"
-      ],
-      "marks": 1,
-      "py": "cháng fāng léng zhù tǐ yǒu jǐ gè dǐng diǎn",
-      "ms": "Berapakah bilangan bucu sebuah prisma segi empat tepat?",
-      "en": "How many vertices does a rectangular prism have?"
-    },
-    {
       "q": "长方棱柱体有几条边？",
       "options": [
         "6",
@@ -250,37 +180,6 @@
         "A prism has only one base",
         "Parallel to each other, same shape and size",
         "Perpendicular to each other, different shapes"
-      ]
-    },
-    {
-      "q": "底面是正方形的棱柱体称为什么？",
-      "options": [
-        "正方形",
-        "三角棱柱体",
-        "圆柱体",
-        "正方棱柱体"
-      ],
-      "marks": 1,
-      "py": "dǐ miàn shì zhèng fāng xíng de léng zhù tǐ chēng wéi shén me",
-      "ms": "Prisma yang tapaknya segi empat sama dipanggil apa?",
-      "en": "What is a prism with a square base called?",
-      "optionsPy": [
-        "zhèng fāng xíng",
-        "sān jiǎo léng zhù tǐ",
-        "yuán zhù tǐ",
-        "zhèng fāng léng zhù tǐ"
-      ],
-      "optionsMs": [
-        "Segi empat sama",
-        "Prisma segi tiga",
-        "Silinder",
-        "Prisma segi empat sama"
-      ],
-      "optionsEn": [
-        "Square",
-        "Triangular prism",
-        "Cylinder",
-        "Square prism"
       ]
     },
     {

@@ -4,19 +4,6 @@
   "createdAt": "2026-12-01T16:34:50.063Z",
   "questions": [
     {
-      "q": "计算：40 ÷ 2 =",
-      "options": [
-        "38",
-        "2",
-        "20",
-        "80"
-      ],
-      "marks": 1,
-      "py": "jì suàn",
-      "ms": "Kira: 40 ÷ 2 =",
-      "en": "Calculate: 40 ÷ 2 ="
-    },
-    {
       "q": "计算：4 000 ÷ 2 =",
       "options": [
         "8 000",
@@ -69,32 +56,6 @@
       "en": "Calculate: 364 ÷ 4 ="
     },
     {
-      "q": "计算：700 ÷ 100 =",
-      "options": [
-        "7",
-        "1",
-        "70",
-        "600"
-      ],
-      "marks": 1,
-      "py": "jì suàn",
-      "ms": "Kira: 700 ÷ 100 =",
-      "en": "Calculate: 700 ÷ 100 ="
-    },
-    {
-      "q": "计算：2 000 ÷ 10 =",
-      "options": [
-        "2",
-        "2 010",
-        "20",
-        "200"
-      ],
-      "marks": 1,
-      "py": "jì suàn",
-      "ms": "Kira: 2 000 ÷ 10 =",
-      "en": "Calculate: 2 000 ÷ 10 ="
-    },
-    {
       "q": "把 2 736 枚贴纸平分给 9 人。每人得多少枚贴纸？",
       "options": [
         "340",
@@ -139,19 +100,6 @@
       ]
     },
     {
-      "q": "以下哪一个数目可以被 3 整除？",
-      "options": [
-        "385",
-        "381",
-        "389",
-        "382"
-      ],
-      "marks": 1,
-      "py": "yǐ xià nǎ yí gè shù mù kě yǐ bèi zhěng chú",
-      "ms": "Nombor manakah yang boleh dibahagi tepat dengan 3?",
-      "en": "Which number can be divided exactly by 3?"
-    },
-    {
       "q": "计算：352 ÷ 10 =",
       "options": [
         "352",
@@ -194,19 +142,6 @@
       "py": "yǐ xià nǎ yí gè shù mù néng bèi hé zhěng chú",
       "ms": "Nombor manakah yang boleh dibahagi tepat dengan 2, 5 dan 10?",
       "en": "Which number can be divided exactly by 2, 5 and 10?"
-    },
-    {
-      "q": "把 1 506 枚贴纸平分给 6 人。每人得多少枚？",
-      "options": [
-        "251",
-        "250",
-        "215",
-        "256"
-      ],
-      "marks": 1,
-      "py": "bǎ méi tiē zhǐ píng fēn gěi rén měi rén dé duō shǎo méi",
-      "ms": "1 506 keping pelekat dibahagi sama banyak kepada 6 orang. Berapa keping yang diterima oleh setiap orang?",
-      "en": "1 506 stickers are shared equally among 6 people. How many does each person get?"
     },
     {
       "q": "计算：5 405 ÷ 3 =",

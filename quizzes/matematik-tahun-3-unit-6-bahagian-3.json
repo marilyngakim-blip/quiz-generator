@@ -4,42 +4,12 @@
   "createdAt": "2026-12-01T16:57:41.631Z",
   "questions": [
     {
-      "q": "1 l = ？ml",
-      "options": [
-        "10 000",
-        "100",
-        "1 000",
-        "10"
-      ],
-      "marks": 1
-    },
-    {
       "q": "9 l = ？ml",
       "options": [
         "900",
         "99",
         "9 000",
         "90"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "2 000 ml = ？l",
-      "options": [
-        "200",
-        "2 000",
-        "2",
-        "20"
-      ],
-      "marks": 1
-    },
-    {
-      "q": "3 400 ml = ？",
-      "options": [
-        "3 l 40 ml",
-        "3 l 400 ml",
-        "30 l 400 ml",
-        "34 l"
       ],
       "marks": 1
     },
@@ -127,19 +97,6 @@
       "en": "There are 24 l of paint. 15 l 750 ml was used to paint a mural. How much paint is left?"
     },
     {
-      "q": "6 杯果汁，每杯 250 ml。共有多少果汁？",
-      "options": [
-        "1 l 500 ml",
-        "256 ml",
-        "15 l",
-        "1 l 250 ml"
-      ],
-      "marks": 1,
-      "py": "bēi guǒ zhī měi bēi gòng yǒu duō shǎo guǒ zhī",
-      "ms": "Ada 6 cawan jus, setiap cawan 250 ml. Berapakah jumlah jus?",
-      "en": "There are 6 cups of juice with 250 ml in each. How much juice is there altogether?"
-    },
-    {
       "q": "把 2 l 果汁平分到 8 个杯子里。每个杯子有多少果汁？",
       "options": [
         "250 ml",
@@ -164,19 +121,6 @@
       "py": "zhì huá měi tiān hē de shuǐ tā yí gè xīng qī tiān gòng hē duō shǎo shuǐ",
       "ms": "Chee Wah minum 1 l 500 ml air setiap hari. Berapakah jumlah air yang diminumnya dalam seminggu (7 hari)?",
       "en": "Chee Wah drinks 1 l 500 ml of water every day. How much water does he drink in one week (7 days)?"
-    },
-    {
-      "q": "一个瓶子装满 1 l 200 ml 的水。把水倒进 3 个杯子，每杯 350 ml。瓶子里还剩多少水？",
-      "options": [
-        "150 ml",
-        "850 ml",
-        "50 ml",
-        "250 ml"
-      ],
-      "marks": 1,
-      "py": "yí gè píng zi zhuāng mǎn de shuǐ bǎ shuǐ dào jìn gè bēi zi měi bēi píng zi lǐ hái shèng duō shǎo shuǐ",
-      "ms": "Sebuah botol penuh dengan 1 l 200 ml air. Air itu dituang ke dalam 3 biji cawan, setiap cawan 350 ml. Berapakah air yang tinggal di dalam botol?",
-      "en": "A bottle is full with 1 l 200 ml of water. The water is poured into 3 cups, 350 ml in each. How much water is left in the bottle?"
     }
   ],
   "pinyin": true

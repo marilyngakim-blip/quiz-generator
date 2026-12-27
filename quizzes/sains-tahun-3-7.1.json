@@ -35,68 +35,6 @@
       ]
     },
     {
-      "q": "密度大于水的物体在水中会怎样？",
-      "options": [
-        "变大",
-        "浮",
-        "溶解",
-        "沉"
-      ],
-      "marks": 1,
-      "py": "mì dù dà yú shuǐ de wù tǐ zài shuǐ zhōng huì zěn yàng",
-      "optionsPy": [
-        "biàn dà",
-        "fú",
-        "róng jiě",
-        "chén"
-      ],
-      "ms": "Apakah yang berlaku kepada objek yang ketumpatannya lebih besar daripada air?",
-      "en": "What happens in water to an object denser than water?",
-      "optionsMs": [
-        "Menjadi besar",
-        "Terapung",
-        "Melarut",
-        "Tenggelam"
-      ],
-      "optionsEn": [
-        "It gets bigger",
-        "It floats",
-        "It dissolves",
-        "It sinks"
-      ]
-    },
-    {
-      "q": "密度小于水的物体在水中会怎样？",
-      "options": [
-        "溶解",
-        "浮",
-        "变小",
-        "沉"
-      ],
-      "marks": 1,
-      "py": "mì dù xiǎo yú shuǐ de wù tǐ zài shuǐ zhōng huì zěn yàng",
-      "optionsPy": [
-        "róng jiě",
-        "fú",
-        "biàn xiǎo",
-        "chén"
-      ],
-      "ms": "Apakah yang berlaku kepada objek yang ketumpatannya lebih kecil daripada air?",
-      "en": "What happens in water to an object less dense than water?",
-      "optionsMs": [
-        "Melarut",
-        "Terapung",
-        "Menjadi kecil",
-        "Tenggelam"
-      ],
-      "optionsEn": [
-        "It dissolves",
-        "It floats",
-        "It gets smaller",
-        "It sinks"
-      ]
-    },
-    {
       "q": "下列哪一种物体在水中是浮的？",
       "options": [
         "螺钉",
@@ -125,37 +63,6 @@
         "Cork",
         "Weight",
         "Coin"
-      ]
-    },
-    {
-      "q": "炼乳在水中是沉还是浮？为什么？",
-      "options": [
-        "浮，因为炼乳的密度小于水",
-        "沉，因为炼乳的密度大于水",
-        "浮，因为炼乳是液体",
-        "沉，因为炼乳是白色的"
-      ],
-      "marks": 1,
-      "py": "liàn rǔ zài shuǐ zhōng shì chén hái shì fú wèi shén me",
-      "optionsPy": [
-        "fú yīn wèi liàn rǔ de mì dù xiǎo yú shuǐ",
-        "chén yīn wèi liàn rǔ de mì dù dà yú shuǐ",
-        "fú yīn wèi liàn rǔ shì yè tǐ",
-        "chén yīn wèi liàn rǔ shì bái sè de"
-      ],
-      "ms": "Adakah susu pekat tenggelam atau terapung di dalam air? Mengapa?",
-      "en": "Does condensed milk sink or float in water? Why?",
-      "optionsMs": [
-        "Terapung, kerana ketumpatan susu pekat lebih kecil daripada air",
-        "Tenggelam, kerana ketumpatan susu pekat lebih besar daripada air",
-        "Terapung, kerana susu pekat ialah cecair",
-        "Tenggelam, kerana susu pekat berwarna putih"
-      ],
-      "optionsEn": [
-        "It floats, because it is less dense than water",
-        "It sinks, because it is denser than water",
-        "It floats, because it is a liquid",
-        "It sinks, because it is white"
       ]
     },
     {
@@ -316,37 +223,6 @@
       ]
     },
     {
-      "q": "把会沉的橡皮切成一半后放入水里，橡皮会怎样？",
-      "options": [
-        "仍然是沉的",
-        "溶解在水里",
-        "变成浮的",
-        "一半沉一半浮"
-      ],
-      "marks": 1,
-      "py": "bǎ huì chén de xiàng pí qiē chéng yí bàn hòu fàng rù shuǐ lǐ xiàng pí huì zěn yàng",
-      "optionsPy": [
-        "réng rán shì chén de",
-        "róng jiě zài shuǐ lǐ",
-        "biàn chéng fú de",
-        "yí bàn chén yí bàn fú"
-      ],
-      "ms": "Pemadam yang tenggelam dipotong separuh lalu dimasukkan ke dalam air. Apakah yang berlaku?",
-      "en": "An eraser that sinks is cut in half and put into water. What happens?",
-      "optionsMs": [
-        "Masih tenggelam",
-        "Melarut di dalam air",
-        "Menjadi terapung",
-        "Separuh tenggelam, separuh terapung"
-      ],
-      "optionsEn": [
-        "It still sinks",
-        "It dissolves",
-        "It floats",
-        "Half sinks and half floats"
-      ]
-    },
-    {
       "q": "木块比硬币重，但木块在水中是浮的，硬币是沉的。这说明了什么？",
       "options": [
         "木块会吸水变轻",
@@ -438,37 +314,6 @@
         "Ball A",
         "Neither ball",
         "Ball B"
-      ]
-    },
-    {
-      "q": "制作彩色高塔时，必须先注入含糖量最多的颜色水。为什么？",
-      "options": [
-        "糖会使颜色水变成固体",
-        "它的密度最小，会浮在最上层",
-        "它的密度最大，会留在最下层",
-        "它最轻，所以要先倒"
-      ],
-      "marks": 1,
-      "py": "zhì zuò cǎi sè gāo tǎ shí bì xū xiān zhù rù hán táng liàng zuì duō de yán sè shuǐ wèi shén me",
-      "optionsPy": [
-        "táng huì shǐ yán sè shuǐ biàn chéng gù tǐ",
-        "tā de mì dù zuì xiǎo huì fú zài zuì shàng céng",
-        "tā de mì dù zuì dà huì liú zài zuì xià céng",
-        "tā zuì qīng suǒ yǐ yào xiān dào"
-      ],
-      "ms": "Semasa membuat menara warna, air berwarna yang paling banyak gula mesti dituang dahulu. Mengapa?",
-      "en": "When making a rainbow tower, the coloured water with the most sugar must be poured in first. Why?",
-      "optionsMs": [
-        "Gula menjadikan air berwarna pepejal",
-        "Ketumpatannya paling kecil, jadi ia terapung di atas",
-        "Ketumpatannya paling besar, jadi ia kekal di lapisan paling bawah",
-        "Ia paling ringan, jadi perlu dituang dahulu"
-      ],
-      "optionsEn": [
-        "Sugar turns the coloured water solid",
-        "It is the least dense, so it floats on top",
-        "It is the densest, so it stays at the bottom",
-        "It is the lightest, so it goes in first"
       ]
     }
   ],

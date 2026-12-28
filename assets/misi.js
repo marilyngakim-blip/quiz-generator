@@ -2,13 +2,13 @@
 // Misi kuiz siap secara automatik daripada tab Markah. Piano dan baca buku ditanda sendiri dan disimpan
 // dalam tab Draf (QuizId "papan-misi"), supaya sama di semua peranti.
 (function () {
-  const { SITE, LAIN, decorateHero, subjectOf, levelOf, folderOf, store, currentKid, api, getHistory, byQuiz, pctOf, notaHari } = window.KUIZ;
+  const { SITE, LAIN, decorateHero, subjectOf, levelOf, folderOf, store, currentKid, api, getHistory, localHistory, sheetHistory, byQuiz, pctOf, notaHari } = window.KUIZ;
   const C = window.MISI;
   const $ = id => document.getElementById(id);
   const HARI = ['Ahad', 'Isnin', 'Selasa', 'Rabu', 'Khamis', 'Jumaat', 'Sabtu'];
   const ID_TANDA = 'papan-misi';
   const MAIN_MAIN = 15;            // bawah peratus ini dianggap tidak dijawab betul-betul; tidak masuk purata
-  let kuiz = null, sejarah = [], sumber = '', tanda = {}, awan = true, pilih = '', urutan = 0;
+  let kuiz = null, sejarah = [], sumber = '', tanda = {}, awan = true, pilih = '', urutan = 0, kemas = false;
 
   decorateHero();
   function el(tag, cls, text) {
@@ -76,11 +76,26 @@
   }
 
   /* ---------- Kira misi satu hari ---------- */
+  // Kiraan yang diulang banyak kali (setiap hari x setiap subjek) disimpan; dikosongkan apabila senarai kuiz berubah.
+  // Tanpa ini setiap kuiz dibandingkan dengan semua kuiz lain dan paparan menjadi sangat perlahan.
+  let ingat = new Map(), ingatKuiz = null;
+  function sekali(kunci, kira) {
+    if (ingatKuiz !== kuiz) { ingat = new Map(); ingatKuiz = kuiz; }
+    if (!ingat.has(kunci)) ingat.set(kunci, kira());
+    return ingat.get(kunci);
+  }
+  // Senarai kuiz mengikut subjek dan tahap anak yang dipilih.
+  const kuizAnak = n => (sekali('ikut subjek', () => {
+    const m = new Map();
+    (kuiz || []).forEach(q => { const k = subjectOf(q.title).nama + '|' + levelOf(q.title); if (!m.has(k)) m.set(k, []); m.get(k).push(q); });
+    return m;
+  }).get(n + '|' + currentKid().tahap) || []);
   // Karangan bagi satu subjek: senarai KARANGAN, kemudian kuiz "(Karangan …)" baharu pada tahap anak itu, terbaru dahulu.
-  function karanganAnak(n) {
+  const karanganAnak = n => sekali('karangan|' + currentKid().nama + '|' + n, () => kiraKarangan(n));
+  function kiraKarangan(n) {
     const a = ((C.KARANGAN || {})[currentKid().nama] || {})[n] || [], ada = new Set(a.map(x => x.id));
-    const lain = (kuiz || []).filter(q => !ada.has(q.id) && C.KARANGAN_BARU && q.createdAt && kunciHari(q.createdAt) >= C.KARANGAN_BARU &&
-      /\(\s*Karangan\b/i.test(q.title) && subjectOf(q.title).nama === n && levelOf(q.title) === currentKid().tahap)
+    const lain = kuizAnak(n).filter(q => !ada.has(q.id) && C.KARANGAN_BARU && q.createdAt && kunciHari(q.createdAt) >= C.KARANGAN_BARU &&
+      /\(\s*Karangan\b/i.test(q.title))
       .map(q => ({ id: q.id, tajuk: q.title, auto: true, dari: kunciHari(q.createdAt), kuizSahaja: true }));
     return a.concat(lain).sort((x, y) => String(y.dari || '').localeCompare(String(x.dari || '')));
   }
@@ -89,7 +104,7 @@
   // Rekod lulus yang paling awal bagi satu kuiz: bintang diberi pada hari itu sahaja.
   const lulusAwal = id => sejarah.filter(r => r.quizId === id && r.hari && r.pct >= C.SELESAI_MIN)
     .sort((a, b) => new Date(a.at) - new Date(b.at))[0] || null;
-  const kolamSubjek = n => (kuiz || []).filter(q => !karanganAuto(n, q.id) && subjectOf(q.title).nama === n && levelOf(q.title) === currentKid().tahap);
+  const kolamSubjek = n => sekali('kolam|' + currentKid().nama + '|' + n, () => kuizAnak(n).filter(q => !karanganAuto(n, q.id)));
   // Semua kuiz subjek ini (yang terbit sebelum hari itu) sudah dijawab sebelum hari itu?
   function habis(n, hari) {
     const sudah = new Set(sejarah.filter(r => r.hari && r.hari < hari).map(r => r.quizId));
@@ -210,7 +225,20 @@
     if (!notaFail.has(id)) notaFail.set(id, fetch('nota/' + id + '.json').then(r => r.ok ? r.json() : null).catch(() => null));
     return notaFail.get(id);
   }
+  // Peta kecil (alat/peta_nota.py) supaya fail nota yang besar tidak perlu dimuat turun. Kuiz yang tiada
+  // dalam peta masih dicari dengan cara lama, tetapi sekali sehari sahaja.
+  let peta = null;
   async function notaKuiz(qid) {
+    peta = peta || fetch('nota/peta-kuiz.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
+    const p = (await peta)[qid];
+    if (p) return { url: 'nota.html?id=' + encodeURIComponent(p[0]) + '&bab=' + p[1], tajuk: p[2] };
+    const k = 'notaCari.' + qid, c = bacaJ(k, null);
+    if (c && c.hari === hariIni()) return c.n;
+    const n = await cariNota(qid);
+    if (navigator.onLine) store.set(k, JSON.stringify({ hari: hariIni(), n }));
+    return n;
+  }
+  async function cariNota(qid) {
     const p = String(qid).split('-');
     for (let i = p.length - 1; i >= 2; i--) {
       const id = p.slice(0, i).join('-'), d = await bacaNota(id);
@@ -266,6 +294,14 @@
     $('sapa').textContent = me ? 'Jom siapkan misi, ' + me.nama + '!' : 'Siapa yang ada misi hari ini?';
   }
 
+  function renderNota() {
+    const nota = [];
+    if (kemas) nota.push('🔄 Mengemas kini bintang…');
+    if (sumber === 'local') nota.push('Google Sheet tidak dapat dihubungi, jadi markah kuiz mungkin belum terkini.');
+    if (!awan) nota.push('Tanda piano dan buku disimpan dalam peranti ini dahulu.');
+    $('nota').textContent = nota.join(' ');
+    $('nota').classList.toggle('hidden', !nota.length);
+  }
   function render() {
     const kini = hariIni();
     if (!pilih) pilih = kini;
@@ -278,11 +314,7 @@
     $('siap').textContent = m.siap + '/' + m.senarai.length;
     $('bintang').textContent = '⭐ ' + n;
     $('runtun').textContent = runtun ? '🔥 ' + runtun + ' hari penuh berturut-turut' : 'Siapkan semua ' + m.senarai.length + ' misi untuk mula 🔥';
-    const nota = [];
-    if (sumber === 'local') nota.push('Google Sheet tidak dapat dihubungi, jadi markah kuiz mungkin belum terkini.');
-    if (!awan) nota.push('Tanda piano dan buku disimpan dalam peranti ini dahulu.');
-    $('nota').textContent = nota.join(' ');
-    $('nota').classList.toggle('hidden', !nota.length);
+    renderNota();
 
     const w = $('minggu');
     w.innerHTML = '';
@@ -436,24 +468,71 @@
     'Jika semua kuiz subjek itu sudah dijawab, ulangan dikira 1 ⭐', 'Piano: 1 ⭐', 'Baca buku: 1 ⭐',
     'Siap keempat-empat misi: bonus 2 ⭐ (paling banyak 8 ⭐ sehari)', 'Kuiz mesti dijawab pada hari itu dan guna nama kamu sendiri.'].map(t => el('li', null, t)));
 
-  async function muat(senyap) {
-    renderKids();
-    const me = currentKid();
-    if (!me) return;
-    const no = ++urutan;
-    if (!senyap) { $('isi').classList.add('hidden'); $('tunggu').classList.remove('hidden'); $('tunggu').textContent = '⏳ Memuatkan misi ' + me.nama + '…'; }
-    const [h] = await Promise.all([getHistory(me.nama), segerak(me.nama),
-      kuiz ? null : fetch('quizzes/index.json', { cache: 'no-store' }).then(r => r.json()).then(x => { kuiz = x.filter(q => q.id !== 'contoh'); }).catch(() => {})]);
-    if (no !== urutan) return;       // anak lain sudah dipilih
-    if (!kuiz) { $('tunggu').textContent = 'Senarai kuiz tidak dapat dimuatkan. Semak internet dan muat semula laman.'; return; }
-    sumber = h.source;
-    sejarah = h.items.map(r => ({ quizId: r.quizId, title: r.title, attempt: r.attempt, at: r.at, pct: pctOf(r),
+  /* ---------- Muat ----------
+     Papar dahulu daripada simpanan peranti, kemudian kemas kini apabila Google Sheet menjawab (biasanya beberapa saat). */
+  const URL_KUIZ = 'quizzes/index.json';
+  // Rekod Sheet yang disimpan + kuiz yang baru dijawab di peranti ini (mungkin belum ada dalam simpanan itu).
+  function rekodSimpanan(nama) {
+    const sheet = sheetHistory(nama);
+    if (!sheet) return localHistory(nama);
+    const ada = new Set(sheet.items.map(r => r.quizId + '|' + r.attempt));
+    return sheet.items.concat(localHistory(nama).filter(r => new Date(r.at) > new Date(sheet.masa) && !ada.has(r.quizId + '|' + r.attempt)));
+  }
+  function gunaSejarah(items) {
+    sejarah = items.map(r => ({ quizId: r.quizId, title: r.title, attempt: r.attempt, at: r.at, pct: pctOf(r),
       hari: isNaN(new Date(r.at)) ? '' : kunciHari(r.at), subjek: subjectOf(r.title).nama, tahap: levelOf(r.title) }));
     // Cubaan pertama = rekod paling awal bagi kuiz itu.
     const awal = new Map();
     sejarah.forEach(r => { if (!awal.has(r.quizId) || new Date(r.at) < new Date(awal.get(r.quizId).at)) awal.set(r.quizId, r); });
     awal.forEach(r => { r.pertama = true; });
+  }
+  const tapisKuiz = x => x.filter(q => q.id !== 'contoh');
+  async function kuizSimpanan() {
+    try { const r = await caches.match(URL_KUIZ, { ignoreSearch: true }); return r ? tapisKuiz(await r.json()) : null; } catch (e) { return null; }
+  }
+  const kuizTerkini = () => fetch(URL_KUIZ, { cache: 'no-cache' }).then(r => r.json()).then(tapisKuiz).catch(() => null);
+
+  let cap = '';                    // tanda pengenal paparan terakhir: elak lukis semula jika tiada perubahan
+  function papar() {
+    if (!kuiz) return;
+    if (!pilih) pilih = hariIni();
+    renderNota();
+    const c = JSON.stringify([currentKid().nama, hariIni(), pilih, tanda, sejarah, kuiz.length, (kuiz[0] || {}).id]);
+    if (c === cap && !$('isi').classList.contains('hidden')) return;
+    cap = c;
     render();
+  }
+  async function muat(senyap) {
+    renderKids();
+    const me = currentKid();
+    if (!me) return;
+    const no = ++urutan, kini = () => no === urutan;       // tidak: anak lain sudah dipilih
+    if (!senyap) {
+      tanda = bacaJ(kSimpan(me.nama), {});
+      gunaSejarah(rekodSimpanan(me.nama));
+      sumber = ''; awan = true; kemas = true;
+      if (!kuiz) { $('isi').classList.add('hidden'); $('tunggu').classList.remove('hidden'); $('tunggu').textContent = '⏳ Memuatkan misi ' + me.nama + '…'; }
+      papar();
+    }
+    const senarai = kuizTerkini();
+    if (!kuiz) {
+      const k = await kuizSimpanan();
+      if (kini() && k && !kuiz) { kuiz = k; papar(); }
+    }
+    const a = senarai.then(k => {
+      if (k) kuiz = k;
+      if (!kini()) return;
+      if (kuiz) papar(); else $('tunggu').textContent = 'Senarai kuiz tidak dapat dimuatkan. Semak internet dan muat semula laman.';
+    });
+    const b = getHistory(me.nama).then(h => {
+      if (!kini()) return;
+      sumber = h.source;
+      gunaSejarah(h.source === 'sheet' ? h.items : rekodSimpanan(me.nama));
+      papar();
+    });
+    const c = segerak(me.nama).then(() => { if (kini()) papar(); });
+    await Promise.all([a, b, c]);
+    if (kini()) { kemas = false; papar(); }
   }
   muat();
   // Kembali dari kuiz atau buka semula telefon: kemas kini misi.

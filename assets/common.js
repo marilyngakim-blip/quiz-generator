@@ -136,10 +136,19 @@
     store.set(histKey(nama), JSON.stringify(h.slice(-500)));
   }
   // → { items: [{quizId, title, attempt, score, total, pct, at}], source: 'sheet' | 'local' }
+  // Rekod terakhir dari Sheet bagi seorang anak: { masa, items }, disimpan supaya Papan Misi terus terpapar. null jika tiada.
+  const sheetKey = n => 'sheet.' + String(n || '').trim().toLowerCase();
+  function sheetHistory(nama) {
+    try { const s = JSON.parse(store.get(sheetKey(nama))); return s && Array.isArray(s.items) ? s : null; } catch (e) { return null; }
+  }
   async function getHistory(nama, quizId) {
+    const masa = new Date().toISOString();
     try {
       const r = await api({ action: 'history', nama: nama, quizId: quizId || '' });
-      if (r && r.ok && Array.isArray(r.items)) return { items: r.items, source: 'sheet' };
+      if (r && r.ok && Array.isArray(r.items)) {
+        if (!quizId) store.set(sheetKey(nama), JSON.stringify({ masa, items: r.items }));
+        return { items: r.items, source: 'sheet' };
+      }
     } catch (e) { /* guna salinan peranti */ }
     const items = localHistory(nama).filter(r => !quizId || r.quizId === quizId);
     return { items: items, source: 'local' };
@@ -161,5 +170,5 @@
   }
 
   window.KUIZ = { SITE, LAIN, decorateHero, subjectOf, levelOf, store, currentKid, bestKey,
-    api, getHistory, addLocalHistory, byQuiz, pctOf, fmtDate, folderOf, notaHari };
+    api, getHistory, localHistory, sheetHistory, addLocalHistory, byQuiz, pctOf, fmtDate, folderOf, notaHari };
 })();

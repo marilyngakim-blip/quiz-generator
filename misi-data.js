@@ -47,9 +47,12 @@
     // Karangan untuk misi "Salin dan baca karangan" (karangan.html?id=…). Letak yang terbaru di atas.
     // auto: true = bintang misi ini dikira sendiri apabila kuiz karangan itu lulus (SELESAI_MIN), mulai tarikh 'dari'.
     // Kuiz itu tidak dikira lagi untuk misi web, supaya satu kuiz tidak memberi bintang dua kali.
+    // Kuiz lain bertajuk "… (Karangan …)" yang terbit mulai KARANGAN_BARU masuk sendiri untuk semua anak pada tahap itu
+    // (Elzeario Tahun 3, Ezequiel Tahun 6, Elnathan Tingkatan 2). Senarai di bawah menambah pautan ke laman karangan.
+    KARANGAN_BARU: '2026-12-28',
     KARANGAN: {
       Elzeario: {
-        [BC]: [{ id: 'bahasa-cina-tahun-3-karangan-kartun-kegemaran-saya', tajuk: '我最爱看的动画片', ms: 'Kartun yang paling saya suka' }]
+        [BC]: [{ id: 'bahasa-cina-tahun-3-karangan-kartun-kegemaran-saya', tajuk: '我最爱看的动画片', ms: 'Kartun yang paling saya suka', auto: true, dari: '2026-12-28' }]
       },
       Ezequiel: {
         [BC]: [{ id: 'bahasa-cina-tahun-6-karangan-cara-belajar-matematik', tajuk: '学习数学的方法', ms: 'Cara belajar matematik', auto: true, dari: '2026-12-28' }]

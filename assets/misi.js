@@ -76,7 +76,14 @@
   }
 
   /* ---------- Kira misi satu hari ---------- */
-  const karanganAnak = n => ((C.KARANGAN || {})[currentKid().nama] || {})[n] || [];
+  // Karangan bagi satu subjek: senarai KARANGAN, kemudian kuiz "(Karangan …)" baharu pada tahap anak itu, terbaru dahulu.
+  function karanganAnak(n) {
+    const a = ((C.KARANGAN || {})[currentKid().nama] || {})[n] || [], ada = new Set(a.map(x => x.id));
+    const lain = (kuiz || []).filter(q => !ada.has(q.id) && C.KARANGAN_BARU && q.createdAt && kunciHari(q.createdAt) >= C.KARANGAN_BARU &&
+      /\(\s*Karangan\b/i.test(q.title) && subjectOf(q.title).nama === n && levelOf(q.title) === currentKid().tahap)
+      .map(q => ({ id: q.id, tajuk: q.title, auto: true, dari: kunciHari(q.createdAt), kuizSahaja: true }));
+    return a.concat(lain).sort((x, y) => String(y.dari || '').localeCompare(String(x.dari || '')));
+  }
   // Kuiz karangan auto hanya untuk misi "Salin dan baca karangan", bukan misi web.
   const karanganAuto = (n, id) => karanganAnak(n).some(x => x.auto && x.id === id);
   // Rekod lulus yang paling awal bagi satu kuiz: bintang diberi pada hari itu sahaja.
@@ -332,15 +339,18 @@
       }
       d.append(a);
       const krg = br && !depan && t.jenis === 'tanda' && t.subjek ? karanganAnak(t.subjek) : [];
+      // Yang belum lulus dahulu; yang sudah lulus hanya dipaparkan pada hari itu atau jika tiada yang baharu.
+      const belum = krg.filter(x => !x.auto || !lulusAwal(x.id)), hariIniLulus = krg.filter(x => x.auto && (lulusAwal(x.id) || {}).hari === pilih);
+      const papar = hariIniLulus.concat(belum).slice(0, 3);
       if (krg.length) {
         const k = el('div', 'tg-k');
-        krg.slice(0, 3).forEach(x => {
+        (papar.length ? papar : krg.slice(0, 1)).forEach(x => {
           const l = el('a', null, '📖 ' + x.tajuk);
           l.href = 'karangan.html?id=' + encodeURIComponent(x.id);
           l.append(el('small', null, x.ms + '. Tekan untuk dengar, baca dan salin'));
-          k.append(l);
+          if (!x.kuizSahaja) k.append(l);
           if (x.auto) {
-            const z = el('a', null, '📝 Jawab kuiz karangan ini'), r = lulusAwal(x.id);
+            const z = el('a', null, x.kuizSahaja ? '📝 ' + x.tajuk : '📝 Jawab kuiz karangan ini'), r = lulusAwal(x.id);
             z.href = 'quiz.html?id=' + encodeURIComponent(x.id);
             z.append(el('small', null, r ? 'Sudah lulus ' + r.pct + '%' : '⭐ dikira sendiri selepas hantar'));
             k.append(z);

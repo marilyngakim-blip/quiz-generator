@@ -14,3 +14,5 @@
 .kr-no-py .py, .kr-no-ms .ms, .kr-no-en .en { display: none; }
 .kr li { margin: 6px 0; font-weight: 700; }
 .kr .btn { display: block; text-align: center; margin-top: 12px; }
+.kr-rk { background: var(--cream); border-radius: 14px; padding: 4px 12px; margin-bottom: 10px; }
+.kr-rk summary { cursor: pointer; font-weight: 800; padding: 10px 0; }

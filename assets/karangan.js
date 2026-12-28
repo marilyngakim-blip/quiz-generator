@@ -69,7 +69,7 @@
     app.classList.add('kr');
     document.title = p.tajuk.zh;
     const cara = el('section', 'card'), ol = el('ol');
-    ['Dengar setiap ayat (🔊) dan ikut sebut.', 'Baca seluruh karangan dengan kuat.', 'Tutup pinyin, kemudian baca sekali lagi.', 'Salin karangan ini dalam buku.', 'Kembali ke Papan Misi dan tekan "Dah siap".'].forEach(t => ol.append(el('li', null, t)));
+    ['Dengar setiap ayat (🔊) dan ikut sebut.', 'Baca seluruh karangan dengan kuat.', 'Tutup pinyin, kemudian baca sekali lagi.', 'Salin karangan ini dalam buku.', p.auto ? 'Jawab kuiz di bawah. Bintang dikira sendiri di Papan Misi.' : 'Kembali ke Papan Misi dan tekan "Dah siap".'].forEach(t => ol.append(el('li', null, t)));
     cara.append(el('h2', null, 'Cara buat misi ini'), ol);
     const k = el('section', 'card'), g = el('div', 'kr-togs'), tj = el('div', 'kr-tajuk');
     g.append(togol('Pinyin', 'kr-no-py'), togol('BM', 'kr-no-ms'), togol('BI', 'kr-no-en'));
@@ -81,6 +81,12 @@
     }
     tj.append(zh(p.tajuk), el('div', 'ms', p.tajuk.ms), el('div', 'en', p.tajuk.en));
     k.append(g, tj);
+    if (p.rangka) {
+      const rk = el('details', 'kr-rk');
+      rk.append(el('summary', null, 'Tajuk dan rangka karangan'), ayat(p.rangka.tajuk));
+      p.rangka.baris.forEach(b => { const w = el('div', 'kr-p'); w.append(ayat(b.label), ...b.isi.map(ayat)); rk.append(w); });
+      k.append(rk);
+    }
     p.perenggan.forEach((a, i) => { const w = el('div', 'kr-p'); w.append(el('b', null, 'Perenggan ' + (i + 1)), ...a.map(ayat)); k.append(w); });
     app.append(cara, k);
     if (p.perkataan) {

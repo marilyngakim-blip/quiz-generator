@@ -76,7 +76,13 @@
   }
 
   /* ---------- Kira misi satu hari ---------- */
-  const kolamSubjek = n => (kuiz || []).filter(q => subjectOf(q.title).nama === n && levelOf(q.title) === currentKid().tahap);
+  const karanganAnak = n => ((C.KARANGAN || {})[currentKid().nama] || {})[n] || [];
+  // Kuiz karangan auto hanya untuk misi "Salin dan baca karangan", bukan misi web.
+  const karanganAuto = (n, id) => karanganAnak(n).some(x => x.auto && x.id === id);
+  // Rekod lulus yang paling awal bagi satu kuiz: bintang diberi pada hari itu sahaja.
+  const lulusAwal = id => sejarah.filter(r => r.quizId === id && r.hari && r.pct >= C.SELESAI_MIN)
+    .sort((a, b) => new Date(a.at) - new Date(b.at))[0] || null;
+  const kolamSubjek = n => (kuiz || []).filter(q => !karanganAuto(n, q.id) && subjectOf(q.title).nama === n && levelOf(q.title) === currentKid().tahap);
   // Semua kuiz subjek ini (yang terbit sebelum hari itu) sudah dijawab sebelum hari itu?
   function habis(n, hari) {
     const sudah = new Set(sejarah.filter(r => r.hari && r.hari < hari).map(r => r.quizId));
@@ -87,7 +93,7 @@
     if (!j) return null;
     const hariItu = sejarah.filter(r => r.hari === hari);
     const senarai = [j[0], j[1]].map(n => {
-      const semuaCuba = hariItu.filter(r => r.subjek === n);
+      const semuaCuba = hariItu.filter(r => r.subjek === n && !karanganAuto(n, r.quizId));
       // Bintang hanya untuk cubaan pertama. Jika tiada lagi kuiz baharu, ulangan dikira tetapi 1 bintang sahaja.
       const ulang = habis(n, hari) && !semuaCuba.some(r => r.pertama);
       const cuba = ulang ? semuaCuba : semuaCuba.filter(r => r.pertama);
@@ -111,7 +117,13 @@
       m.bintang = m.siap ? B.web : 0;
       m.maks = B.web;
       const k = (C.KERJA || {})[(C.PILIHAN || []).includes(m.nama) ? 'bahasa' : 'lain'];
-      baru.push(m, tg(String(i + 1), k.emoji, m.nama + ': ' + k.nama, B.kerja, { ket: k.ket, subjek: m.nama }));
+      const kj = tg(String(i + 1), k.emoji, m.nama + ': ' + k.nama, B.kerja, { ket: k.ket, subjek: m.nama });
+      const lulus = karanganAnak(m.nama).filter(x => x.auto && (!x.dari || x.dari <= hari)).map(x => lulusAwal(x.id));
+      const kini = lulus.find(r => r && r.hari === hari);
+      if (kini) Object.assign(kj, { auto: true, siap: true, bintang: B.kerja, pct: kini.pct });
+      else if (lulus.some(r => !r || r.hari > hari)) kj.auto = true;   // karangan belum lulus: tunggu kuiz
+      kj.manual = t.includes(kj.huruf);
+      baru.push(m, kj);
     });
     baru.push(tg('p', '🎹', 'Piano', B.piano), tg('b', '📖', 'Baca ' + j[2], B.buku));
     const siap = baru.filter(m => m.siap).length, semua = siap === baru.length;
@@ -293,7 +305,9 @@
       const a = el('div', 'tg-atas'), nm = el('div', 'tg-n');
       let ket;
       const br = baharu(pilih), adaNota = !(C.TANPA_NOTA || []).includes(t.nama);
-      if (t.jenis === 'tanda') ket = t.siap ? 'Siap' : (t.ket ? t.ket + '. ' : '') + 'Tanda selepas siap' + (br ? ' untuk ' + '⭐'.repeat(t.maks) : '');
+      if (t.auto) ket = t.pct != null ? 'Siap, kuiz karangan ' + t.pct + '%' : t.siap ? 'Siap'
+        : pilih < kini ? 'Tidak dibuat' : 'Baca dan salin karangan, kemudian jawab kuiznya (' + C.SELESAI_MIN + '% ke atas). ' + '⭐'.repeat(t.maks) + ' dikira sendiri';
+      else if (t.jenis === 'tanda') ket = t.siap ? 'Siap' : (t.ket ? t.ket + '. ' : '') + 'Tanda selepas siap' + (br ? ' untuk ' + '⭐'.repeat(t.maks) : '');
       else if (t.siap) ket = 'Siap, ' + t.terbaik.pct + '%' + (t.ulang ? ' (ulangan)' : !br && t.terbaik.pct < C.SASARAN ? '. Capai ' + C.SASARAN + '% dalam kuiz baharu lain untuk satu lagi ⭐' : '');
       else if (t.terbaik) ket = 'Markah ' + t.terbaik.pct + '%. Perlu ' + C.SELESAI_MIN + '%, cuba kuiz ' + (t.ulang ? 'sekali lagi' : 'baharu lain');
       else if (t.latihan) ket = 'Ulangan tidak dikira. Jawab kuiz baharu';
@@ -314,10 +328,10 @@
         b.disabled = depan || sebelum;
         b.addEventListener('click', () => togol(pilih, t.huruf));
         if (br && t.bintang) a.append(el('span', 'tg-b', '⭐'.repeat(t.bintang)));
-        a.append(b);
+        if (!t.auto || (t.manual && t.pct == null)) a.append(b);
       }
       d.append(a);
-      const krg = br && !depan && t.jenis === 'tanda' && t.subjek ? ((C.KARANGAN || {})[currentKid().nama] || {})[t.subjek] || [] : [];
+      const krg = br && !depan && t.jenis === 'tanda' && t.subjek ? karanganAnak(t.subjek) : [];
       if (krg.length) {
         const k = el('div', 'tg-k');
         krg.slice(0, 3).forEach(x => {
@@ -325,6 +339,12 @@
           l.href = 'karangan.html?id=' + encodeURIComponent(x.id);
           l.append(el('small', null, x.ms + '. Tekan untuk dengar, baca dan salin'));
           k.append(l);
+          if (x.auto) {
+            const z = el('a', null, '📝 Jawab kuiz karangan ini'), r = lulusAwal(x.id);
+            z.href = 'quiz.html?id=' + encodeURIComponent(x.id);
+            z.append(el('small', null, r ? 'Sudah lulus ' + r.pct + '%' : '⭐ dikira sendiri selepas hantar'));
+            k.append(z);
+          }
         });
         d.append(k);
       }
@@ -394,7 +414,7 @@
   }
 
   const caraBaru = ['Setiap subjek hari itu: baca nota dan jawab kuiz di web (Kangaroo: kuiz sahaja) dengan markah ' + C.SELESAI_MIN + '% ke atas: ' + '⭐'.repeat((C.BINTANG || {}).web || 2),
-    'BM, English dan Bahasa Cina: salin dan baca satu karangan, kemudian tanda siap: ⭐',
+    'BM, English dan Bahasa Cina: salin dan baca satu karangan, kemudian tanda siap: ⭐. Jika karangan itu ada kuiz sendiri, jawab kuiznya dan ⭐ dikira sendiri.',
     'Subjek lain: buat latihan buku kerja sekurang-kurangnya 2 muka surat, topik sama seperti di web, kemudian tanda siap: ⭐',
     'Hanya cubaan pertama setiap kuiz dikira. Jika semua kuiz subjek itu sudah dijawab, ulangan pun dikira.',
     'Piano: ⭐', 'Baca buku: ⭐',

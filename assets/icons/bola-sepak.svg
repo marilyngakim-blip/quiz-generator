@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <style>
 /* Satu pusingan 3 saat: hayun, tendang (24%), bola masuk gol (44%), GOL!, ulang */
-.badan,.kaki,.betis,.bola,.pusing,.jaring,.gol,.bintang,.bayang{animation:3s infinite}
+.keeper,.badan,.kaki,.betis,.bola,.pusing,.jaring,.gol,.bintang,.bayang{animation:3s infinite}
 .badan{animation-name:badan}
 .kaki{animation-name:kaki;transform-origin:50px 81px}
 .betis{animation-name:betis;transform-origin:69px 89px}
@@ -10,11 +10,13 @@
 .pusing{animation-name:pusing;transform-origin:102px 88px}
 .jaring{animation-name:jaring;transform-origin:102px 44px}
 .gol{animation-name:gol;transform-origin:60px 104px;opacity:0}
-.bintang{animation-name:bintang;transform-origin:102px 58px;opacity:0}
+.bintang{animation-name:bintang;transform-origin:80px 54px;opacity:0}
+.keeper{animation-name:keeper;transform-origin:94px 85px}
+@keyframes keeper{0%,100%{transform:none}7%{transform:translateX(-3px)}14%{transform:translateX(3px)}21%{transform:translateX(-1px)}26%{transform:translateY(1.500px) scale(1.06,.92);animation-timing-function:ease-out}40%{transform:translate(0,-6px) rotate(52deg)}50%,82%{transform:translate(-4px,-2px) rotate(80deg)}92%{transform:none}}
 @keyframes kaki{0%,6%{transform:rotate(12deg)}16%{transform:rotate(20deg);animation-timing-function:ease-in}24%{transform:rotate(0)}30%{transform:rotate(-16deg)}42%,100%{transform:rotate(12deg)}}
 @keyframes betis{0%,6%{transform:rotate(18deg)}16%{transform:rotate(112deg);animation-timing-function:ease-in}24%,30%{transform:rotate(0)}42%,100%{transform:rotate(18deg)}}
 @keyframes badan{0%,42%{transform:none}50%{transform:translateY(-7px)}58%{transform:none}66%{transform:translateY(-7px)}74%,100%{transform:none}}
-@keyframes bola{0%,24%{transform:none;opacity:1;animation-timing-function:ease-out}44%{transform:translate(51px,-3px) scale(.62);opacity:1;animation-timing-function:ease-in}54%,84%{transform:translate(51px,12px) scale(.62);opacity:1}89%{transform:translate(51px,12px) scale(.62);opacity:0}90%{transform:none;opacity:0}96%,100%{transform:none;opacity:1}}
+@keyframes bola{0%,24%{transform:none;opacity:1;animation-timing-function:ease-out}44%{transform:translate(27px,-9.6px) scale(.62);opacity:1;animation-timing-function:ease-in}54%,84%{transform:translate(27px,13px) scale(.62);opacity:1}89%{transform:translate(27px,13px) scale(.62);opacity:0}90%{transform:none;opacity:0}96%,100%{transform:none;opacity:1}}
 @keyframes bayang{0%,24%{opacity:.3}28%,92%{opacity:0}98%,100%{opacity:.3}}
 @keyframes pusing{0%,24%{transform:none}54%,89%{transform:rotate(600deg)}90%,100%{transform:rotate(720deg)}}
 @keyframes jaring{0%,43%{transform:none}47%{transform:scale(1.12,1.1)}52%{transform:scale(.96,.97)}57%{transform:scale(1.05)}63%,100%{transform:none}}
@@ -33,14 +35,22 @@
 <circle cx="60" cy="60" r="58.500" fill="#fff"/>
 <g clip-path="url(#bulat)">
 <rect width="120" height="120" fill="url(#langit)"/>
-<g class="jaring" stroke="#fff" stroke-width="1.100" opacity=".65"><path d="M83 42V84M90 42V84M97 42V84M104 42V84M111 42V84M76 49H120M76 56H120M76 63H120M76 70H120M76 77H120"/></g>
-<path d="M76 84V42H122" stroke="#fff" stroke-width="4"/>
+<g class="jaring" stroke="#fff" stroke-width="1.100" opacity=".65"><path d="M70 42V84M77 42V84M83 42V84M90 42V84M97 42V84M104 42V84M111 42V84M64 49H120M64 56H120M64 63H120M64 70H120M64 77H120"/></g>
+<path d="M64 84V42H122" stroke="#fff" stroke-width="4"/>
 <path d="M0 82Q60 76 120 82V120H0Z" fill="#43c465"/>
 <path d="M0 82Q60 76 120 82V89Q60 83 0 89ZM0 97Q60 91 120 97V107Q60 101 0 107Z" fill="#35ad55"/>
 <path d="M0 112Q60 104 120 112" stroke="#fff" stroke-width="2" opacity=".85"/>
 </g>
-<ellipse cx="46" cy="109" rx="20" ry="3.200" fill="#12552a" opacity=".35"/><ellipse class="bayang" cx="90" cy="107" rx="10" ry="2.200" fill="#12552a" opacity=".3"/>
-<g transform="translate(-7 1)"><g class="badan">
+<ellipse cx="36" cy="109" rx="17" ry="3.200" fill="#12552a" opacity=".35"/><ellipse class="bayang" cx="90" cy="107" rx="10" ry="2.200" fill="#12552a" opacity=".3"/>
+<!-- penjaga gol -->
+<g transform="translate(-9 0)"><g class="keeper">
+<path d="M91 76 88.500 83M97 76 99.500 83" stroke="#e8a878" stroke-width="4"/><path d="M89 81.500 88.500 83.500M99 81.500 99.500 83.500" stroke="#fff" stroke-width="4.500"/><path d="M85.500 85.500H89.500M98.500 85.500H102.500" stroke="#1b2340" stroke-width="3.600"/>
+<path d="M89 65 82 58M99 65 106 58" stroke="#6a35e0" stroke-width="4.600"/><circle cx="81" cy="56.500" r="3.500" fill="#ffe03a" stroke="#1b2340" stroke-width=".8"/><circle cx="107" cy="56.500" r="3.500" fill="#ffe03a" stroke="#1b2340" stroke-width=".8"/>
+<path d="M89 73H99L99.500 78H88.500Z" fill="#1b2340" stroke="#1b2340" stroke-width="1.500"/><path d="M89 64H99L99.500 74H88.500Z" fill="#7c45f5" stroke="#7c45f5" stroke-width="1.500"/><path d="M88 69.500H100" stroke="#fff" stroke-width="1.800" stroke-linecap="butt"/>
+<circle cx="94" cy="56" r="7.800" fill="#ffcb9f"/><path d="M86.200 57Q85 48 93 47 102 46.500 101.900 57 100 52 96 52.500 90 53.500 86.200 57Z" fill="#a8551c"/>
+<circle cx="91" cy="57" r="1.300" fill="#1b2340"/><circle cx="97" cy="57" r="1.300" fill="#1b2340"/><ellipse cx="94" cy="60.700" rx="1.500" ry="1.700" fill="#8a1f24"/>
+</g></g>
+<g transform="translate(-6 14.500) scale(.86)"><g class="badan">
 <!-- lengan jauh -->
 <path d="M58 62 74 68 86 60" stroke="#d98f5f" stroke-width="9"/><path d="M58 62 68 66" stroke="#d95c06" stroke-width="12" stroke-linecap="butt"/><circle cx="87" cy="59.500" r="6" fill="#d98f5f"/>
 <!-- kaki berdiri -->
@@ -71,7 +81,7 @@
 <path d="M102 82.500V76M107.200 86.300 114 84M105.200 92.400 109.500 98.500M98.800 92.400 94.500 98.500M96.800 86.300 90 84" stroke="#1b2340" stroke-width="1.600"/>
 <path d="M98 75H106L102 79.500ZM115 80V88L110.700 85.300ZM112 98 105 101 107.500 95.800ZM92 98 99 101 96.500 95.800ZM89 80V88L93.300 85.300Z" fill="#1b2340"/></g>
 <circle cx="102" cy="88" r="11.500" stroke="#1b2340" stroke-width="1.600"/></g></g></g>
-<g class="bintang" fill="#ffe03a"><path d="M102 32 104 37 109 39 104 41 102 46 100 41 95 39 100 37ZM84 50 85.500 54 89.500 55.500 85.500 57 84 61 82.500 57 78.500 55.500 82.500 54ZM114 66 115.500 70 119.500 71.500 115.500 73 114 77 112.500 73 108.500 71.500 112.500 70Z"/></g>
+<g class="bintang" fill="#ffe03a"><path transform="translate(-16 -4)" d="M102 32 104 37 109 39 104 41 102 46 100 41 95 39 100 37ZM84 50 85.500 54 89.500 55.500 85.500 57 84 61 82.500 57 78.500 55.500 82.500 54ZM114 66 115.500 70 119.500 71.500 115.500 73 114 77 112.500 73 108.500 71.500 112.500 70Z"/></g>
 <g class="gol"><g transform="translate(5 3) scale(.92) rotate(-6 60 104)" stroke-width="13" stroke="#1b2340"><path d="M41 97Q37 93 32 95 26 98 27 104 28 112 35 112 41 112 41 105H36M55 95Q48 95 48 103.500 48 112 55 112 62 112 62 103.500 62 95 55 95ZM70 95V112H80M89 95V105M89 112V112.100"/><path d="M41 97Q37 93 32 95 26 98 27 104 28 112 35 112 41 112 41 105H36M55 95Q48 95 48 103.500 48 112 55 112 62 112 62 103.500 62 95 55 95ZM70 95V112H80M89 95V105M89 112V112.100" stroke="#ffe03a" stroke-width="6"/></g></g>
-<path d="M22 28 24 33 29 35 24 37 22 42 20 37 15 35 20 33Z" fill="#ffe03a"/>
+<path transform="translate(2 -4)" d="M22 28 24 33 29 35 24 37 22 42 20 37 15 35 20 33Z" fill="#ffe03a"/>
 </svg>

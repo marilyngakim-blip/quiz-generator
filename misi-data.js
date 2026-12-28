@@ -44,6 +44,13 @@
       lain:   { emoji: '📒', nama: 'Latihan buku kerja', ket: 'Sekurang-kurangnya 2 muka surat, topik sama seperti di web' }
     },
 
+    // Karangan untuk misi "Salin dan baca karangan" (karangan.html?id=…). Letak yang terbaru di atas.
+    KARANGAN: {
+      Elzeario: {
+        [BC]: [{ id: 'bahasa-cina-tahun-3-karangan-kartun-kegemaran-saya', tajuk: '我最爱看的动画片', ms: 'Kartun yang paling saya suka' }]
+      }
+    },
+
     // Subjek yang anak boleh pilih: kuiz buku teks (Unit/Tema/Bab) atau karangan dan kefahaman yang baru dimuat naik.
     PILIHAN: [BM, BI, BC],
 

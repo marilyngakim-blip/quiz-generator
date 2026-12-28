@@ -81,7 +81,7 @@
   /* Petikan pemahaman sebagai teks (quizzes/petikan/<id>.json), menggantikan gambar yang sama.
      Fail berasingan supaya tidak hilang apabila kuiz diterbitkan semula. */
   let petikan = null;
-  const adaPetikan = /^bahasa-cina-.*pemahaman/.test(quizId)
+  const adaPetikan = /^bahasa-cina-.*(pemahaman|karangan-kartun)/.test(quizId)
     ? fetch('quizzes/petikan/' + quizId + '.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null)
     : Promise.resolve(null);
 

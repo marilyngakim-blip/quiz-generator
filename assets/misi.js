@@ -317,6 +317,17 @@
         a.append(b);
       }
       d.append(a);
+      const krg = br && !depan && t.jenis === 'tanda' && t.subjek ? ((C.KARANGAN || {})[currentKid().nama] || {})[t.subjek] || [] : [];
+      if (krg.length) {
+        const k = el('div', 'tg-k');
+        krg.slice(0, 3).forEach(x => {
+          const l = el('a', null, '📖 ' + x.tajuk);
+          l.href = 'karangan.html?id=' + encodeURIComponent(x.id);
+          l.append(el('small', null, x.ms + '. Tekan untuk dengar, baca dan salin'));
+          k.append(l);
+        });
+        d.append(k);
+      }
       if (t.jenis === 'kuiz' && pilih === kini && t.bintang < t.maks) {
         const k = el('div', 'tg-k');
         let ada;

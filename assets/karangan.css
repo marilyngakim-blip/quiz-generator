@@ -1,0 +1,16 @@
+/* Karangan untuk disalin dan dibaca (karangan.html) */
+.kr .zh { font-size: 1.7rem; line-height: 1.45; }
+.kr .ms, .kr .en { font-size: .92rem; line-height: 1.45; color: #6b5344; margin-top: 2px; }
+.kr h2 { font-size: 1.2rem; margin: 0 0 10px; }
+.kr-togs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.kr-tajuk { text-align: center; font-weight: 700; margin-bottom: 8px; }
+.kr-p { border-top: 1px dashed #c9b9a6; padding: 12px 0 2px; }
+.kr-p > b { color: var(--muted); }
+.kr-s { display: flex; gap: 10px; align-items: flex-start; margin: 6px 0 12px; }
+.kr-s > div { flex: 1; min-width: 0; }
+.kr-say { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--line); background: var(--cream); font-size: 1.1rem; cursor: pointer; }
+.kr-say.aktif { border-color: var(--teal-d); }
+.kr-w { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0 18px; }
+.kr-no-py .py, .kr-no-ms .ms, .kr-no-en .en { display: none; }
+.kr li { margin: 6px 0; font-weight: 700; }
+.kr .btn { display: block; text-align: center; margin-top: 12px; }

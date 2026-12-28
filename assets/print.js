@@ -58,7 +58,7 @@
 
   // Petikan pemahaman sebagai teks: dicetak sekali sahaja sebelum soalan.
   let petikan = null;
-  const adaPetikan = /^bahasa-cina-.*pemahaman/.test(quizId)
+  const adaPetikan = /^bahasa-cina-.*(pemahaman|karangan-kartun)/.test(quizId)
     ? fetch('quizzes/petikan/' + quizId + '.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null)
     : Promise.resolve(null);
   function kotakPetikan(p) {

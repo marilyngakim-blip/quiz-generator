@@ -1,10 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <style>
-.main{animation:l .8s ease-in-out infinite alternate}
-.bola{animation:p 1.6s linear infinite;transform-origin:102px 88px}
-@keyframes l{from{transform:translateY(1px)}to{transform:translateY(-1.5px)}}
-@keyframes p{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){.main,.bola{animation:none}}
+/* Satu pusingan 3 saat: hayun, tendang (24%), bola masuk gol (44%), GOL!, ulang */
+.badan,.kaki,.betis,.bola,.pusing,.jaring,.gol,.bintang,.bayang{animation:3s infinite}
+.badan{animation-name:badan}
+.kaki{animation-name:kaki;transform-origin:50px 81px}
+.betis{animation-name:betis;transform-origin:69px 89px}
+.bola{animation-name:bola}
+.bayang{animation-name:bayang}
+.pusing{animation-name:pusing;transform-origin:102px 88px}
+.jaring{animation-name:jaring;transform-origin:102px 44px}
+.gol{animation-name:gol;transform-origin:60px 104px;opacity:0}
+.bintang{animation-name:bintang;transform-origin:102px 58px;opacity:0}
+@keyframes kaki{0%,6%{transform:rotate(12deg)}16%{transform:rotate(20deg);animation-timing-function:ease-in}24%{transform:rotate(0)}30%{transform:rotate(-16deg)}42%,100%{transform:rotate(12deg)}}
+@keyframes betis{0%,6%{transform:rotate(18deg)}16%{transform:rotate(112deg);animation-timing-function:ease-in}24%,30%{transform:rotate(0)}42%,100%{transform:rotate(18deg)}}
+@keyframes badan{0%,42%{transform:none}50%{transform:translateY(-7px)}58%{transform:none}66%{transform:translateY(-7px)}74%,100%{transform:none}}
+@keyframes bola{0%,24%{transform:none;opacity:1;animation-timing-function:ease-out}44%{transform:translate(51px,-3px) scale(.62);opacity:1;animation-timing-function:ease-in}54%,84%{transform:translate(51px,12px) scale(.62);opacity:1}89%{transform:translate(51px,12px) scale(.62);opacity:0}90%{transform:none;opacity:0}96%,100%{transform:none;opacity:1}}
+@keyframes bayang{0%,24%{opacity:.3}28%,92%{opacity:0}98%,100%{opacity:.3}}
+@keyframes pusing{0%,24%{transform:none}54%,89%{transform:rotate(600deg)}90%,100%{transform:rotate(720deg)}}
+@keyframes jaring{0%,43%{transform:none}47%{transform:scale(1.12,1.1)}52%{transform:scale(.96,.97)}57%{transform:scale(1.05)}63%,100%{transform:none}}
+@keyframes gol{0%,45%{opacity:0;transform:scale(.2)}52%{opacity:1;transform:scale(1.18)}57%{transform:scale(1)}66%{transform:scale(1.08)}74%,82%{opacity:1;transform:scale(1)}88%,100%{opacity:0;transform:scale(.7)}}
+@keyframes bintang{0%,43%{opacity:0;transform:scale(.2)}50%{opacity:1;transform:scale(1)}66%,100%{opacity:0;transform:scale(1.35)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs>
 <linearGradient id="langit" x2="0" y2="1"><stop stop-color="#2f8df5"/><stop offset="1" stop-color="#a5e6ff"/></linearGradient>
@@ -17,20 +33,14 @@
 <circle cx="60" cy="60" r="58.500" fill="#fff"/>
 <g clip-path="url(#bulat)">
 <rect width="120" height="120" fill="url(#langit)"/>
-<g stroke="#fff" stroke-width="1" opacity=".55"><path d="M82 48V84M89 48V84M96 48V84M103 48V84M110 48V84M76 54H120M76 61H120M76 68H120M76 75H120"/></g>
-<path d="M75 84V46H122" stroke="#fff" stroke-width="4"/>
+<g class="jaring" stroke="#fff" stroke-width="1.100" opacity=".65"><path d="M83 42V84M90 42V84M97 42V84M104 42V84M111 42V84M76 49H120M76 56H120M76 63H120M76 70H120M76 77H120"/></g>
+<path d="M76 84V42H122" stroke="#fff" stroke-width="4"/>
 <path d="M0 82Q60 76 120 82V120H0Z" fill="#43c465"/>
 <path d="M0 82Q60 76 120 82V89Q60 83 0 89ZM0 97Q60 91 120 97V107Q60 101 0 107Z" fill="#35ad55"/>
 <path d="M0 112Q60 104 120 112" stroke="#fff" stroke-width="2" opacity=".85"/>
 </g>
-<ellipse cx="46" cy="109" rx="20" ry="3.200" fill="#12552a" opacity=".35"/><ellipse cx="102" cy="104" rx="10" ry="2.200" fill="#12552a" opacity=".3"/>
-<!-- bola -->
-<g class="bola"><circle cx="102" cy="88" r="11.500" fill="#fff"/>
-<g clip-path="url(#bb)"><path d="M102 82.500 107.200 86.300 105.200 92.400H98.800L96.800 86.300Z" fill="#1b2340"/>
-<path d="M102 82.500V76M107.200 86.300 114 84M105.200 92.400 109.500 98.500M98.800 92.400 94.500 98.500M96.800 86.300 90 84" stroke="#1b2340" stroke-width="1.600"/>
-<path d="M98 75H106L102 79.500ZM115 80V88L110.700 85.300ZM112 98 105 101 107.500 95.800ZM92 98 99 101 96.500 95.800ZM89 80V88L93.300 85.300Z" fill="#1b2340"/></g>
-<circle cx="102" cy="88" r="11.500" stroke="#1b2340" stroke-width="1.600"/></g>
-<g class="main">
+<ellipse cx="46" cy="109" rx="20" ry="3.200" fill="#12552a" opacity=".35"/><ellipse class="bayang" cx="90" cy="107" rx="10" ry="2.200" fill="#12552a" opacity=".3"/>
+<g transform="translate(-7 1)"><g class="badan">
 <!-- lengan jauh -->
 <path d="M58 62 74 68 86 60" stroke="#d98f5f" stroke-width="9"/><path d="M58 62 68 66" stroke="#d95c06" stroke-width="12" stroke-linecap="butt"/><circle cx="87" cy="59.500" r="6" fill="#d98f5f"/>
 <!-- kaki berdiri -->
@@ -38,9 +48,9 @@
 <path d="M37 100H50Q53 103 59 104 63 105 62 108H37Z" fill="#e5263a"/><path d="M38 109H61" stroke="#1b2340" stroke-width="3.500"/>
 <path d="M47 80 44 92" stroke="#142a66" stroke-width="16" stroke-linecap="butt"/>
 <!-- kaki menendang -->
-<path d="M52 82 69 89 82 93" stroke="url(#kulit)" stroke-width="11"/><path d="M71 89.600 82 93" stroke="#fff" stroke-width="12" stroke-linecap="butt"/>
+<g class="kaki"><g class="betis"><path d="M69 89 82 93" stroke="#f7bd8e" stroke-width="11"/><path d="M71 89.600 82 93" stroke="#fff" stroke-width="12" stroke-linecap="butt"/>
 <g transform="rotate(-28 84 94)"><path d="M78 88H88Q91 92 96 93 99 95 98 99H78Z" fill="#ff3b4a"/><path d="M79 100H97" stroke="#1b2340" stroke-width="3.500"/></g>
-<path d="M50 81 66 88" stroke="#1f3f9c" stroke-width="17.500" stroke-linecap="butt"/><circle cx="49" cy="81" r="9" fill="#1f3f9c"/>
+</g><path d="M52 82 69 89" stroke="#f9c295" stroke-width="11"/><path d="M50 81 66 88" stroke="#1f3f9c" stroke-width="17.500" stroke-linecap="butt"/><circle cx="49" cy="81" r="9" fill="#1f3f9c"/></g>
 <!-- jersi -->
 <path d="M43 54H63Q65 62 63 69L61 85Q50 88 38 83L40 68Q39 60 40 56Z" fill="url(#baju)"/>
 <path d="M50.500 67.500 54 65V78.500M50.500 78.700H57.500" stroke="#fff" stroke-width="3.600"/>
@@ -54,6 +64,14 @@
 <ellipse cx="60" cy="37" rx="3.700" ry="4.900" fill="#1b2340"/><ellipse cx="75" cy="37" rx="3.300" ry="4.900" fill="#1b2340"/><circle cx="61.300" cy="35.200" r="1.500" fill="#fff"/><circle cx="76.200" cy="35.200" r="1.500" fill="#fff"/>
 <circle cx="54" cy="45" r="3.300" fill="#ff8f7a" opacity=".6"/><circle cx="78.500" cy="44" r="2.300" fill="#ff8f7a" opacity=".6"/>
 <path d="M61 45.500Q68 47 74 45 73 53.500 67 53.500 62 53 61 45.500Z" fill="#8a1f24"/><path d="M61.800 46.200Q68 47.500 73.300 45.900L72.800 48Q68 49.300 62.500 48.200Z" fill="#fff"/>
-</g>
+</g></g>
+<!-- bola -->
+<g transform="translate(-12 7)"><g class="bola"><g class="pusing"><circle cx="102" cy="88" r="11.500" fill="#fff"/>
+<g clip-path="url(#bb)"><path d="M102 82.500 107.200 86.300 105.200 92.400H98.800L96.800 86.300Z" fill="#1b2340"/>
+<path d="M102 82.500V76M107.200 86.300 114 84M105.200 92.400 109.500 98.500M98.800 92.400 94.500 98.500M96.800 86.300 90 84" stroke="#1b2340" stroke-width="1.600"/>
+<path d="M98 75H106L102 79.500ZM115 80V88L110.700 85.300ZM112 98 105 101 107.500 95.800ZM92 98 99 101 96.500 95.800ZM89 80V88L93.300 85.300Z" fill="#1b2340"/></g>
+<circle cx="102" cy="88" r="11.500" stroke="#1b2340" stroke-width="1.600"/></g></g></g>
+<g class="bintang" fill="#ffe03a"><path d="M102 32 104 37 109 39 104 41 102 46 100 41 95 39 100 37ZM84 50 85.500 54 89.500 55.500 85.500 57 84 61 82.500 57 78.500 55.500 82.500 54ZM114 66 115.500 70 119.500 71.500 115.500 73 114 77 112.500 73 108.500 71.500 112.500 70Z"/></g>
+<g class="gol"><g transform="translate(5 3) scale(.92) rotate(-6 60 104)" stroke-width="13" stroke="#1b2340"><path d="M41 97Q37 93 32 95 26 98 27 104 28 112 35 112 41 112 41 105H36M55 95Q48 95 48 103.500 48 112 55 112 62 112 62 103.500 62 95 55 95ZM70 95V112H80M89 95V105M89 112V112.100"/><path d="M41 97Q37 93 32 95 26 98 27 104 28 112 35 112 41 112 41 105H36M55 95Q48 95 48 103.500 48 112 55 112 62 112 62 103.500 62 95 55 95ZM70 95V112H80M89 95V105M89 112V112.100" stroke="#ffe03a" stroke-width="6"/></g></g>
 <path d="M22 28 24 33 29 35 24 37 22 42 20 37 15 35 20 33Z" fill="#ffe03a"/>
 </svg>

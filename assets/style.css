@@ -435,3 +435,7 @@ footer b { font-family: 'Fredoka', sans-serif; color: var(--orange); font-weight
 .pasang .chip-btn { min-height: 44px; }
 .cara-pasang { border: 0; border-radius: 22px; padding: 24px; width: min(460px, 92vw); color: var(--ink); background: var(--paper); }
 .cara-pasang::backdrop { background: rgba(59, 42, 32, .5); }
+
+/* Ikon anak berupa gambar (site.js: ikon) */
+.ikon-anak { width: 1.25em; height: 1.25em; vertical-align: -.25em; }
+.kid .e .ikon-anak { display: block; margin: -.07em auto; }

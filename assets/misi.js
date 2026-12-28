@@ -226,6 +226,12 @@
     });
     return kump.length;
   }
+  // Ikon anak: gambar (k.ikon) jika ada, jika tidak emoji.
+  function ikonAnak(k) {
+    const s = el('span', 'e', k.ikon ? null : k.emoji || '🙂');
+    if (k.ikon) { const g = el('img', 'ikon-anak'); g.src = k.ikon; g.alt = ''; s.append(g); }
+    return s;
+  }
   function renderKids() {
     const me = currentKid(), box = $('kids');
     box.innerHTML = '';
@@ -233,7 +239,7 @@
       const b = el('button', 'kid' + (me && me.nama === k.nama ? ' active' : ''));
       b.type = 'button';
       b.setAttribute('aria-pressed', !!(me && me.nama === k.nama));
-      b.append(el('span', 'e', k.emoji || '🙂'), el('b', null, k.nama), el('small', null, k.tahap || ''));
+      b.append(ikonAnak(k), el('b', null, k.nama), el('small', null, k.tahap || ''));
       b.addEventListener('click', () => { store.set('anak', k.nama); pilih = ''; muat(); });
       box.append(b);
     });

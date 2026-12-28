@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- lengan dan kaki sebelah jauh -->
+<path d="M66 47 84 60 98 48" stroke="#d99a6c" stroke-width="8.5"/><circle cx="99" cy="47" r="5.5" fill="#d99a6c"/>
+<path d="M50 76 42 96 20 98" stroke="#d99a6c" stroke-width="10"/>
+<path d="M27 98 20 98" stroke="#fff" stroke-width="10.5" stroke-linecap="butt"/>
+<path d="M22 91 22 105 Q21 113 14 113 Q9 113 10 106 L13 91Z" fill="#ff7a1a"/><path d="M10 92 8.500 111" stroke="#fff" stroke-width="4"/>
+<path d="M51 74 45 88" stroke="#123a8c" stroke-width="16" stroke-linecap="butt"/>
+<!-- kaki depan -->
+<path d="M55 75 82 80 80 101" stroke="#f0b588" stroke-width="10.500"/>
+<path d="M80.500 95 80 103" stroke="#fff" stroke-width="11" stroke-linecap="butt"/>
+<path d="M74 102 H86 Q89 107 97 108 Q101 110 100 113 H74Z" fill="#ff7a1a"/><path d="M75 114 H99" stroke="#fff" stroke-width="4"/><path d="M75 116.500H99" stroke="#c9ced8" stroke-width="1.500"/>
+<path d="M53 75 73 79" stroke="#1d4fc4" stroke-width="18" stroke-linecap="butt"/><circle cx="53" cy="75" r="9" fill="#1d4fc4"/>
+<path d="M56 82 72 85.500" stroke="#fff" stroke-width="2.500" stroke-linecap="butt"/>
+<!-- leher dan singlet -->
+<path d="M65 44 69 34" stroke="#e0a477" stroke-width="9"/>
+<path d="M55 41 Q58 46 63 46 Q69 46 71 41 L76 43 Q73 50 74 56 L64 78 Q54 80 43 73 L50 54 Q53 48 51 41Z" fill="#e5263a"/>
+<path d="M74 56 64 78 60 78.700 71 53Z" fill="#ffd23f"/>
+<g transform="rotate(20 58 61)"><rect x="50.500" y="54" width="15" height="13" rx="1.500" fill="#fff"/><path d="M55 57.500 57 56.500V64.500M60 57H63L61 64.500" stroke="#1b2340" stroke-width="1.900"/></g>
+<!-- lengan dekat -->
+<path d="M54 47 38 60 26 49" stroke="#f0b588" stroke-width="9"/><circle cx="25" cy="48" r="5.700" fill="#f0b588"/>
+<path d="M31.500 54 29 51.700" stroke="#ffd23f" stroke-width="9.500" stroke-linecap="butt"/>
+<!-- kepala -->
+<circle cx="74" cy="23" r="14.500" fill="#f0b588"/>
+<path d="M60 27 Q56 10 68 6 Q80 1 88 11 Q90 14 88 17 Q80 13 73 17 Q70 22 67 23 Q65 27 60 27Z" fill="#2b1a12"/>
+<path d="M60 19 Q74 11 88.500 18" stroke="#e5263a" stroke-width="4.200"/><path d="M60 20 50 17M60 21 51 24" stroke="#e5263a" stroke-width="3"/>
+<circle cx="68" cy="26" r="3.200" fill="#e0a477"/><circle cx="77" cy="24" r="1.900" fill="#1b2340"/><circle cx="85" cy="24" r="1.900" fill="#1b2340"/>
+<path d="M77 30 Q81 34 85 30Z" fill="#fff" stroke="#8a3b22" stroke-width="1.300"/>
+</svg>

@@ -30,18 +30,30 @@
   function renderAll() { renderKids(); renderLevels(); renderSubjects(); renderList(); if ($('search').value.trim().length >= 2) { searchAllLevels = false; runSearch(); } }
 
   /* ---------- Pilih anak ---------- */
+  // Ikon anak: gambar (k.ikon) jika ada, jika tidak emoji.
+  function ikonAnak(k) {
+    const s = el('span', 'e', k.ikon ? null : k.emoji || '🙂');
+    if (k.ikon) { const g = el('img', 'ikon-anak'); g.src = k.ikon; g.alt = ''; s.append(g); }
+    return s;
+  }
   function renderKids() {
     const kids = SITE.ANAK || [];
     if (!kids.length) return;
     $('who').classList.remove('hidden');
     const me = currentKid();
     $('hello').textContent = me ? 'Hai, ' + me.nama + '! ' + (me.emoji || '👋') : 'Hai! 👋';
+    if (me && me.ikon) {
+      const g = el('img', 'ikon-anak');
+      g.src = me.ikon; g.alt = '';
+      $('hello').textContent = 'Hai, ' + me.nama + '! ';
+      $('hello').append(g);
+    }
     const box = $('kids');
     box.innerHTML = '';
     kids.forEach(k => {
       const b = el('button', 'kid' + (me && me.nama === k.nama ? ' active' : ''));
       b.type = 'button';
-      b.append(el('span', 'e', k.emoji || '🙂'), el('b', null, k.nama), el('small', null, k.tahap || ''));
+      b.append(ikonAnak(k), el('b', null, k.nama), el('small', null, k.tahap || ''));
       b.addEventListener('click', () => {
         store.set('anak', k.nama);
         level = k.tahap || null;

@@ -13,7 +13,7 @@ window.SITE = {
   ANAK: [
     { nama: 'Elnathan', tahap: 'Tingkatan 2', emoji: '🏃‍♂️', ikon: 'assets/icons/atlet.svg?v=3' },
     { nama: 'Ezequiel', tahap: 'Tahun 6',     emoji: '🚀' },
-    { nama: 'Elzeario', tahap: 'Tahun 3',     emoji: '🏀' }
+    { nama: 'Elzeario', tahap: 'Tahun 3',     emoji: '⚽', ikon: 'assets/icons/bola-sepak.svg?v=1' }
   ],
 
   // Subjek di muka depan.

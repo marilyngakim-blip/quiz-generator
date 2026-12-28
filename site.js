@@ -12,7 +12,7 @@ window.SITE = {
   // ikon: (pilihan) gambar yang dipaparkan menggantikan emoji.  gerak: (pilihan) animasi emoji, cth 'roket'.
   ANAK: [
     { nama: 'Elnathan', tahap: 'Tingkatan 2', emoji: '🏃‍♂️', ikon: 'assets/icons/atlet.svg?v=4' },
-    { nama: 'Ezequiel', tahap: 'Tahun 6',     emoji: '🚀', gerak: 'roket' },
+    { nama: 'Ezequiel', tahap: 'Tahun 6',     emoji: '🚀', ikon: 'assets/icons/roket.svg?v=1' },
     { nama: 'Elzeario', tahap: 'Tahun 3',     emoji: '⚽', ikon: 'assets/icons/bola-sepak.svg?v=3' }
   ],
 

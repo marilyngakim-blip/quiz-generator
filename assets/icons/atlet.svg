@@ -35,7 +35,7 @@
 <path d="M54 81 73 84" stroke="#1d4fc4" stroke-width="18" stroke-linecap="butt"/><circle cx="54" cy="81" r="9" fill="#1d4fc4"/><path d="M57 88.500 71.500 90.500" stroke="#fff" stroke-width="2.500" stroke-linecap="butt"/>
 <!-- singlet -->
 <path d="M56 54H75Q74 62 75 68L66 85Q54 86 44 79L51 66Q53 60 52 55Z" fill="url(#baju)"/><path d="M75 68 66 85 61.500 85.300 71 64Z" fill="#ffe03a"/>
-<g transform="rotate(16 59 72)"><rect x="50.500" y="65" width="16" height="14" rx="2" fill="#fff"/><path d="M55 69.500 57 68V76.500M60 68.500H63.500L61 76.500" stroke="#1b2340" stroke-width="2.200"/></g>
+<g transform="rotate(16 59 72)"><rect x="50.500" y="65" width="16" height="14" rx="2" fill="#fff"/><path d="M55 69.500 57 68V76.500M59.800 70.300Q60 68.200 62 68.200 64.200 68.300 64 70.300 63.800 72 59.800 76.500H64.300" stroke="#1b2340" stroke-width="2.200"/></g>
 <!-- lengan dekat -->
 <path d="M54 60 40 72 29 61" stroke="url(#kulit)" stroke-width="9.500"/><circle cx="28" cy="60" r="6.500" fill="#ffc598"/><path d="M34.500 66.500 31.800 63.800" stroke="#ffe03a" stroke-width="10.500" stroke-linecap="butt"/>
 <!-- kepala -->

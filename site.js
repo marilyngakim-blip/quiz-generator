@@ -11,7 +11,7 @@ window.SITE = {
   // Anak-anak. Bila anak pilih nama, hanya subjek dan kuiz untuk tahapnya dipaparkan.
   // ikon: (pilihan) gambar yang dipaparkan menggantikan emoji.
   ANAK: [
-    { nama: 'Elnathan', tahap: 'Tingkatan 2', emoji: '🏃‍♂️', ikon: 'assets/icons/atlet.svg?v=2' },
+    { nama: 'Elnathan', tahap: 'Tingkatan 2', emoji: '🏃‍♂️', ikon: 'assets/icons/atlet.svg?v=3' },
     { nama: 'Ezequiel', tahap: 'Tahun 6',     emoji: '🚀' },
     { nama: 'Elzeario', tahap: 'Tahun 3',     emoji: '🏀' }
   ],

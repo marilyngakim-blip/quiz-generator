@@ -280,7 +280,7 @@
     const m = misiHari(pilih), depan = pilih > kini, sebelum = pilih < C.MULA, box = $('misi');
     $('tajukHari').textContent = pilih === kini ? 'Misi hari ini, ' + namaHari(pilih) : 'Misi ' + namaHari(pilih);
     box.innerHTML = '';
-    if (m.semua && !depan) box.append(el('p', 'm-nota', 'Semua misi siap! Bonus ' + '⭐'.repeat(m.bonus) + ' sudah ditambah.'));
+    if (m.semua && !depan) box.append(el('p', 'm-nota', 'Semua misi siap!' + (m.bonus ? ' Bonus ' + '⭐'.repeat(m.bonus) + ' sudah ditambah.' : ' Hebat!')));
     m.senarai.forEach(t => {
       const d = el('div', 'tugas' + (t.siap ? ' siap' : ''));
       const a = el('div', 'tg-atas'), nm = el('div', 'tg-n');
@@ -380,7 +380,7 @@
     'Subjek lain: buat latihan buku kerja sekurang-kurangnya 2 muka surat, topik sama seperti di web, kemudian tanda siap: ⭐',
     'Hanya cubaan pertama setiap kuiz dikira. Jika semua kuiz subjek itu sudah dijawab, ulangan pun dikira.',
     'Piano: ⭐', 'Baca buku: ⭐',
-    'Siap semua 6 misi: bonus ' + '⭐'.repeat((C.BINTANG || {}).bonus || 0) + ' (paling banyak 10 ⭐ sehari)', 'Kuiz mesti dijawab pada hari itu dan guna nama kamu sendiri.'];
+    ((C.BINTANG || {}).bonus ? 'Siap semua 6 misi: bonus ' + '⭐'.repeat(C.BINTANG.bonus) : 'Paling banyak 8 ⭐ sehari'), 'Kuiz mesti dijawab pada hari itu dan guna nama kamu sendiri.'];
   if (baharu(hariIni())) $('cara').append(...caraBaru.map(t => el('li', null, t)));
   else $('cara').append(...['Siapkan kuiz subjek hari itu dengan markah ' + C.SELESAI_MIN + '% ke atas: 1 ⭐',
     'Capai ' + C.SASARAN + '% ke atas pada kuiz itu: tambah 1 ⭐', 'Hanya cubaan pertama setiap kuiz dikira untuk bintang. Cubaan 2 dan seterusnya untuk latihan.',

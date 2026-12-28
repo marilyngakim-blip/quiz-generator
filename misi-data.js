@@ -37,7 +37,7 @@
     //   Nota + kuiz di web: 2 bintang (siap apabila kuiz dijawab dengan markah SELESAI_MIN ke atas)
     //   Tugasan buku (ditanda sendiri oleh anak): 1 bintang
     // Piano dan baca buku: 1 bintang setiap satu.
-    BINTANG: { web: 2, kerja: 1, piano: 1, buku: 1, bonus: 2 },
+    BINTANG: { web: 2, kerja: 1, piano: 1, buku: 1, bonus: 0 },   // bonus 0: tiada bonus, paling banyak 8 bintang sehari
     TANPA_NOTA: [K],        // subjek yang belum ada nota di web: misi web hanya kuiz
     KERJA: {
       bahasa: { emoji: '✍️', nama: 'Salin dan baca karangan', ket: 'Salin satu karangan dalam buku, kemudian baca dengan kuat' },
@@ -47,7 +47,7 @@
     // Subjek yang anak boleh pilih: kuiz buku teks (Unit/Tema/Bab) atau karangan dan kefahaman yang baru dimuat naik.
     PILIHAN: [BM, BI, BC],
 
-    // Hadiah: dibuka apabila jumlah bintang mencapai bilangan ini (mulai 28 Dis paling banyak 10 bintang sehari).
+    // Hadiah: dibuka apabila jumlah bintang mencapai bilangan ini (mulai 28 Dis paling banyak 8 bintang sehari).
     HADIAH: [
       { bintang: 30,  emoji: '🍝', nama: 'Pilih menu makan malam' },
       { bintang: 80,  emoji: '🎬', nama: 'Pilih filem malam keluarga' },

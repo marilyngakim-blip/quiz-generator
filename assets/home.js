@@ -32,8 +32,9 @@
   /* ---------- Pilih anak ---------- */
   // Ikon anak: gambar (k.ikon) jika ada, jika tidak emoji.
   function ikonAnak(k) {
-    const s = el('span', 'e', k.ikon ? null : k.emoji || '🙂');
+    const s = el('span', 'e', k.ikon || k.gerak ? null : k.emoji || '🙂');
     if (k.ikon) { const g = el('img', 'ikon-anak'); g.src = k.ikon; g.alt = ''; s.append(g); }
+    else if (k.gerak) s.append(el('span', 'gerak-' + k.gerak, k.emoji));
     return s;
   }
   function renderKids() {
@@ -47,6 +48,10 @@
       g.src = me.ikon; g.alt = '';
       $('hello').textContent = 'Hai, ' + me.nama + '! ';
       $('hello').append(g);
+    }
+    if (me && !me.ikon && me.gerak) {
+      $('hello').textContent = 'Hai, ' + me.nama + '! ';
+      $('hello').append(el('span', 'gerak-' + me.gerak, me.emoji));
     }
     const box = $('kids');
     box.innerHTML = '';

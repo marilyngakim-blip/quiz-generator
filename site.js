@@ -9,10 +9,10 @@ window.SITE = {
   TAHAP: ['Tingkatan 2', 'Tahun 6', 'Tahun 3'],
 
   // Anak-anak. Bila anak pilih nama, hanya subjek dan kuiz untuk tahapnya dipaparkan.
-  // ikon: (pilihan) gambar yang dipaparkan menggantikan emoji.
+  // ikon: (pilihan) gambar yang dipaparkan menggantikan emoji.  gerak: (pilihan) animasi emoji, cth 'roket'.
   ANAK: [
     { nama: 'Elnathan', tahap: 'Tingkatan 2', emoji: '🏃‍♂️', ikon: 'assets/icons/atlet.svg?v=3' },
-    { nama: 'Ezequiel', tahap: 'Tahun 6',     emoji: '🚀' },
+    { nama: 'Ezequiel', tahap: 'Tahun 6',     emoji: '🚀', gerak: 'roket' },
     { nama: 'Elzeario', tahap: 'Tahun 3',     emoji: '⚽', ikon: 'assets/icons/bola-sepak.svg?v=1' }
   ],
 

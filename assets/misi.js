@@ -228,8 +228,9 @@
   }
   // Ikon anak: gambar (k.ikon) jika ada, jika tidak emoji.
   function ikonAnak(k) {
-    const s = el('span', 'e', k.ikon ? null : k.emoji || '🙂');
+    const s = el('span', 'e', k.ikon || k.gerak ? null : k.emoji || '🙂');
     if (k.ikon) { const g = el('img', 'ikon-anak'); g.src = k.ikon; g.alt = ''; s.append(g); }
+    else if (k.gerak) s.append(el('span', 'gerak-' + k.gerak, k.emoji));
     return s;
   }
   function renderKids() {

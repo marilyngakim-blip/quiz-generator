@@ -10,7 +10,7 @@ window.SITE = {
 
   // Anak-anak. Bila anak pilih nama, hanya subjek dan kuiz untuk tahapnya dipaparkan.
   ANAK: [
-    { nama: 'Elnathan', tahap: 'Tingkatan 2', emoji: '🦁' },
+    { nama: 'Elnathan', tahap: 'Tingkatan 2', emoji: '🏃‍♂️' },
     { nama: 'Ezequiel', tahap: 'Tahun 6',     emoji: '🚀' },
     { nama: 'Elzeario', tahap: 'Tahun 3',     emoji: '🏀' }
   ],

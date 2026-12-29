@@ -1,0 +1,157 @@
+{
+ "id": "matematik-tahun-3-unit-01-hari-3",
+ "title": "Matematik Tahun 3 (Unit 01 Hari 3)",
+ "createdAt": "2026-12-29T06:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "两个两个地数：5 490，5 492，5 494，□。□ 是多少？",
+   "options": [
+    "5 496",
+    "5 498",
+    "5 495",
+    "5 500"
+   ],
+   "marks": 1,
+   "py": "liǎng gè liǎng gè de shǔ shì duō shǎo",
+   "ms": "Membilang dalam langkah dua: 5 490, 5 492, 5 494, □. Berapakah □?",
+   "en": "Count in twos: 5 490, 5 492, 5 494, □. What is □?"
+  },
+  {
+   "q": "一百一百地数：2 825，2 925，3 025，□。□ 是多少？",
+   "options": [
+    "3 026",
+    "3 035",
+    "3 125",
+    "4 025"
+   ],
+   "marks": 1,
+   "py": "yì bǎi yì bǎi de shǔ shì duō shǎo",
+   "ms": "Membilang dalam langkah seratus: 2 825, 2 925, 3 025, □. Berapakah □?",
+   "en": "Count in hundreds: 2 825, 2 925, 3 025, □. What is □?"
+  },
+  {
+   "q": "数列 1 658，1 651，1 644，1 637 里的数目有什么变化？",
+   "options": [
+    "越来越大",
+    "先变大后变小",
+    "没有变化",
+    "越来越小"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Semakin besar",
+    "Bertambah dahulu, kemudian berkurang",
+    "Tidak berubah",
+    "Semakin kecil"
+   ],
+   "optionsEn": [
+    "Getting bigger",
+    "First bigger, then smaller",
+    "No change",
+    "Getting smaller"
+   ],
+   "optionsPy": [
+    "yuè lái yuè dà",
+    "xiān biàn dà hòu biàn xiǎo",
+    "méi yǒu biàn huà",
+    "yuè lái yuè xiǎo"
+   ],
+   "py": "shù liè lǐ de shù mù yǒu shén me biàn huà",
+   "ms": "Bagaimanakah nombor dalam pola 1 658, 1 651, 1 644, 1 637 berubah?",
+   "en": "How do the numbers in the pattern 1 658, 1 651, 1 644, 1 637 change?"
+  },
+  {
+   "q": "2 964 的千位近似值是多少？",
+   "options": [
+    "2 960",
+    "2 000",
+    "2 900",
+    "3 000"
+   ],
+   "marks": 1,
+   "py": "de qiān wèi jìn sì zhí shì duō shǎo",
+   "ms": "Berapakah 2 964 dibundarkan kepada ribu yang terdekat?",
+   "en": "What is 2 964 rounded to the nearest thousand?"
+  },
+  {
+   "q": "4 382 的十位近似值是多少？",
+   "options": [
+    "4 300",
+    "4 380",
+    "4 390",
+    "4 400"
+   ],
+   "marks": 1,
+   "py": "de shí wèi jìn sì zhí shì duō shǎo",
+   "ms": "Berapakah 4 382 dibundarkan kepada puluh yang terdekat?",
+   "en": "What is 4 382 rounded to the nearest ten?"
+  },
+  {
+   "q": "8 927 的百位近似值是多少？",
+   "options": [
+    "8 930",
+    "8 800",
+    "9 000",
+    "8 900"
+   ],
+   "marks": 1,
+   "py": "de bǎi wèi jìn sì zhí shì duō shǎo",
+   "ms": "Berapakah 8 927 dibundarkan kepada ratus yang terdekat?",
+   "en": "What is 8 927 rounded to the nearest hundred?"
+  },
+  {
+   "q": "6 475 的千位近似值是多少？",
+   "options": [
+    "7 000",
+    "6 000",
+    "6 400",
+    "6 500"
+   ],
+   "marks": 1,
+   "py": "de qiān wèi jìn sì zhí shì duō shǎo",
+   "ms": "Berapakah 6 475 dibundarkan kepada ribu yang terdekat?",
+   "en": "What is 6 475 rounded to the nearest thousand?"
+  },
+  {
+   "q": "数列：7 989，□，7 983，7 980。□ 是多少？",
+   "options": [
+    "7 986",
+    "7 984",
+    "7 985",
+    "7 988"
+   ],
+   "marks": 1,
+   "py": "shù liè shì duō shǎo",
+   "ms": "Pola nombor: 7 989, □, 7 983, 7 980. Berapakah □?",
+   "en": "Number pattern: 7 989, □, 7 983, 7 980. What is □?"
+  },
+  {
+   "q": "一个数目的百位近似值是 3 500。这个数目最大可能是多少？",
+   "options": [
+    "3 599",
+    "3 550",
+    "3 549",
+    "3 500"
+   ],
+   "marks": 1,
+   "py": "yí gè shù mù de bǎi wèi jìn sì zhí shì zhè ge shù mù zuì dà kě néng shì duō shǎo",
+   "ms": "Suatu nombor menjadi 3 500 apabila dibundarkan kepada ratus yang terdekat. Berapakah nombor terbesar yang mungkin?",
+   "en": "A number becomes 3 500 when rounded to the nearest hundred. What is the greatest possible number?"
+  },
+  {
+   "q": "根据数线，P 是多少？",
+   "options": [
+    "1 325",
+    "1 235",
+    "1 250",
+    "1 300"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-3/S4_Q13.png",
+   "py": "gēn jù shù xiàn shì duō shǎo",
+   "ms": "Berdasarkan garis nombor, berapakah P?",
+   "en": "Based on the number line, what is P?"
+  }
+ ]
+}

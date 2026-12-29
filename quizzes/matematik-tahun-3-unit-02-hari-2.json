@@ -1,0 +1,175 @@
+{
+ "id": "matematik-tahun-3-unit-02-hari-2",
+ "title": "Matematik Tahun 3 (Unit 02 Hari 2)",
+ "createdAt": "2026-12-29T06:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "计算：128 × 7 =",
+   "options": [
+    "896",
+    "856",
+    "135",
+    "846"
+   ],
+   "marks": 1,
+   "py": "jì suàn",
+   "ms": "Kira: 128 × 7 =",
+   "en": "Calculate: 128 × 7 ="
+  },
+  {
+   "q": "每个盒子里有 4 个月饼。21 个盒子里共有多少个月饼？",
+   "options": [
+    "25",
+    "74",
+    "48",
+    "84"
+   ],
+   "marks": 1,
+   "py": "měi gè hé zi lǐ yǒu gè yuè bǐng gè hé zi lǐ gòng yǒu duō shǎo gè yuè bǐng",
+   "ms": "Setiap kotak ada 4 biji kuih bulan. Berapakah jumlah kuih bulan dalam 21 kotak?",
+   "en": "Each box has 4 mooncakes. How many mooncakes are there in 21 boxes?"
+  },
+  {
+   "q": "1 034 块饼干的 8 倍是多少块？",
+   "options": [
+    "8 232",
+    "8 272",
+    "1 042",
+    "8 072"
+   ],
+   "marks": 1,
+   "py": "kuài bǐng gān de bèi shì duō shǎo kuài",
+   "ms": "Berapakah 8 kali 1 034 keping biskut?",
+   "en": "What is 8 times 1 034 biscuits?"
+  },
+  {
+   "q": "计算：364 ÷ 4 =",
+   "options": [
+    "90",
+    "81",
+    "91",
+    "901"
+   ],
+   "marks": 1,
+   "py": "jì suàn",
+   "ms": "Kira: 364 ÷ 4 =",
+   "en": "Calculate: 364 ÷ 4 ="
+  },
+  {
+   "q": "计算：352 ÷ 10 =",
+   "options": [
+    "35 余 2",
+    "3 余 52",
+    "352",
+    "35"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "35 baki 2",
+    "3 baki 52",
+    "",
+    ""
+   ],
+   "optionsEn": [
+    "35 remainder 2",
+    "3 remainder 52",
+    "",
+    ""
+   ],
+   "optionsPy": [
+    "yú",
+    "yú",
+    "",
+    ""
+   ],
+   "py": "jì suàn",
+   "ms": "Kira: 352 ÷ 10 =",
+   "en": "Calculate: 352 ÷ 10 ="
+  },
+  {
+   "q": "计算：603 ÷ 8 =",
+   "options": [
+    "75",
+    "75 余 3",
+    "76 余 3",
+    "75 余 1"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "",
+    "75 baki 3",
+    "76 baki 3",
+    "75 baki 1"
+   ],
+   "optionsEn": [
+    "",
+    "75 remainder 3",
+    "76 remainder 3",
+    "75 remainder 1"
+   ],
+   "optionsPy": [
+    "",
+    "yú",
+    "yú",
+    "yú"
+   ],
+   "py": "jì suàn",
+   "ms": "Kira: 603 ÷ 8 =",
+   "en": "Calculate: 603 ÷ 8 ="
+  },
+  {
+   "q": "以下哪一个数目能被 2、5 和 10 整除？",
+   "options": [
+    "75",
+    "1 716",
+    "3 450",
+    "215"
+   ],
+   "marks": 1,
+   "py": "yǐ xià nǎ yí gè shù mù néng bèi hé zhěng chú",
+   "ms": "Nombor manakah yang boleh dibahagi tepat dengan 2, 5 dan 10?",
+   "en": "Which number can be divided exactly by 2, 5 and 10?"
+  },
+  {
+   "q": "根据上图，输入的数目是 690，输出的数目是多少？",
+   "options": [
+    "4 134",
+    "4 146",
+    "4 140",
+    "1 380"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-3-unit-2/S3_Q11.png",
+   "py": "gēn jù shàng tú shū rù de shù mù shì shū chū de shù mù shì duō shǎo",
+   "ms": "Berdasarkan rajah di atas, jika nombor input ialah 690, berapakah nombor output?",
+   "en": "Based on the diagram above, if the input number is 690, what is the output number?"
+  },
+  {
+   "q": "18 + 19 + 20 + 21 + 22 可以用哪一个乘法算式快速算出总和？",
+   "options": [
+    "20 × 4",
+    "18 × 5",
+    "22 × 5",
+    "20 × 5"
+   ],
+   "marks": 1,
+   "py": "kě yǐ yòng nǎ yí gè chéng fǎ suàn shì kuài sù suàn chū zǒng hé",
+   "ms": "Ayat darab manakah yang boleh digunakan untuk mengira jumlah 18 + 19 + 20 + 21 + 22 dengan cepat?",
+   "en": "Which multiplication sentence can quickly give the total of 18 + 19 + 20 + 21 + 22?"
+  },
+  {
+   "q": "一个数目除以 7，商是 125，余数是 3。这个数目是多少？",
+   "options": [
+    "872",
+    "128",
+    "875",
+    "878"
+   ],
+   "marks": 1,
+   "py": "yí gè shù mù chú yǐ shāng shì yú shù shì zhè ge shù mù shì duō shǎo",
+   "ms": "Suatu nombor dibahagi dengan 7, hasil bahaginya 125 dan bakinya 3. Berapakah nombor itu?",
+   "en": "A number divided by 7 gives a quotient of 125 and a remainder of 3. What is the number?"
+  }
+ ]
+}

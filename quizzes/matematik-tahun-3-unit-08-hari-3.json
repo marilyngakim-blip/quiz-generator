@@ -1,0 +1,310 @@
+{
+ "id": "matematik-tahun-3-unit-08-hari-3",
+ "title": "Matematik Tahun 3 (Unit 08 Hari 3)",
+ "createdAt": "2026-12-29T06:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "根据上图，“车”在哪里？",
+   "options": [
+    "D7",
+    "F1",
+    "E1",
+    "F2"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-3-unit-8/S1_Q11.png",
+   "py": "gēn jù shàng tú jū zài nǎ lǐ",
+   "ms": "Berdasarkan rajah di atas, di manakah \"tir\"?",
+   "en": "Based on the diagram above, where is the \"rook\"?"
+  },
+  {
+   "q": "根据上图，房子和球在同一个什么？",
+   "options": [
+    "C 列",
+    "F 列",
+    "第 5 行",
+    "第 6 行"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Lajur C",
+    "Lajur F",
+    "Baris 5",
+    "Baris 6"
+   ],
+   "optionsEn": [
+    "Column C",
+    "Column F",
+    "Row 5",
+    "Row 6"
+   ],
+   "optionsPy": [
+    "liè",
+    "liè",
+    "dì háng",
+    "dì háng"
+   ],
+   "ms": "Berdasarkan rajah di atas, rumah dan bola berada pada apa yang sama?",
+   "en": "Based on the diagram above, the house and the ball are in the same what?",
+   "py": "gēn jù shàng tú fáng zi hé qiú zài tóng yí gè shén me",
+   "image": "img/matematik-tahun-3-hari/grid.png"
+  },
+  {
+   "q": "根据上图，树在哪里？",
+   "options": [
+    "C3",
+    "C2",
+    "B2",
+    "D2"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "C3",
+    "C2",
+    "B2",
+    "D2"
+   ],
+   "optionsEn": [
+    "C3",
+    "C2",
+    "B2",
+    "D2"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan rajah di atas, di manakah pokok?",
+   "en": "Based on the diagram above, where is the tree?",
+   "py": "gēn jù shàng tú shù zài nǎ lǐ",
+   "image": "img/matematik-tahun-3-hari/grid.png"
+  },
+  {
+   "q": "根据上图，球在哪里？",
+   "options": [
+    "C6",
+    "F6",
+    "C5",
+    "D6"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "C6",
+    "F6",
+    "C5",
+    "D6"
+   ],
+   "optionsEn": [
+    "C6",
+    "F6",
+    "C5",
+    "D6"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan rajah di atas, di manakah bola?",
+   "en": "Based on the diagram above, where is the ball?",
+   "py": "gēn jù shàng tú qiú zài nǎ lǐ",
+   "image": "img/matematik-tahun-3-hari/grid.png"
+  },
+  {
+   "q": "根据上图，E3 里有什么？",
+   "options": [
+    "井",
+    "树",
+    "猫",
+    "花"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Telaga",
+    "Pokok",
+    "Kucing",
+    "Bunga"
+   ],
+   "optionsEn": [
+    "A well",
+    "A tree",
+    "A cat",
+    "A flower"
+   ],
+   "optionsPy": [
+    "jǐng",
+    "shù",
+    "māo",
+    "huā"
+   ],
+   "ms": "Berdasarkan rajah di atas, apakah yang ada di E3?",
+   "en": "Based on the diagram above, what is at E3?",
+   "py": "gēn jù shàng tú lǐ yǒu shén me",
+   "image": "img/matematik-tahun-3-hari/grid.png"
+  },
+  {
+   "q": "根据上图，小狗要到骨头那里，应该怎样走？",
+   "options": [
+    "向右 1 格，向上 4 格",
+    "向右 2 格，向上 4 格",
+    "向右 1 格，向上 3 格",
+    "向右 3 格，向上 1 格"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "1 petak ke kanan, 4 petak ke atas",
+    "2 petak ke kanan, 4 petak ke atas",
+    "1 petak ke kanan, 3 petak ke atas",
+    "3 petak ke kanan, 1 petak ke atas"
+   ],
+   "optionsEn": [
+    "1 right, 4 up",
+    "2 right, 4 up",
+    "1 right, 3 up",
+    "3 right, 1 up"
+   ],
+   "optionsPy": [
+    "xiàng yòu gé xiàng shàng gé",
+    "xiàng yòu gé xiàng shàng gé",
+    "xiàng yòu gé xiàng shàng gé",
+    "xiàng yòu gé xiàng shàng gé"
+   ],
+   "ms": "Berdasarkan rajah di atas, bagaimanakah anjing patut bergerak untuk sampai ke tulang?",
+   "en": "Based on the diagram above, how should the dog move to reach the bone?",
+   "py": "gēn jù shàng tú xiǎo gǒu yào dào gǔ tou nà lǐ yīng gāi zěn yàng zǒu",
+   "image": "img/matematik-tahun-3-hari/grid.png"
+  },
+  {
+   "q": "根据上图，从树向上走 4 格，会到哪里？",
+   "options": [
+    "D5，那里有花",
+    "C6，那里有球",
+    "F6，那里有房子",
+    "C5，那里是空的"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "D5, di situ ada bunga",
+    "C6, di situ ada bola",
+    "F6, di situ ada rumah",
+    "C5, di situ kosong"
+   ],
+   "optionsEn": [
+    "D5, where the flower is",
+    "C6, where the ball is",
+    "F6, where the house is",
+    "C5, which is empty"
+   ],
+   "optionsPy": [
+    "nà lǐ yǒu huā",
+    "nà lǐ yǒu qiú",
+    "nà lǐ yǒu fáng zi",
+    "nà lǐ shì kōng de"
+   ],
+   "ms": "Berdasarkan rajah di atas, dari pokok, jika bergerak 4 petak ke atas, sampai di mana?",
+   "en": "Based on the diagram above, where do you arrive if you go 4 squares up from the tree?",
+   "py": "gēn jù shàng tú cóng shù xiàng shàng zǒu gé huì dào nǎ lǐ",
+   "image": "img/matematik-tahun-3-hari/grid.png"
+  },
+  {
+   "q": "根据上图，从小玲的座位向右 5 格、向上 2 格，是谁的座位？",
+   "options": [
+    "美华",
+    "小玲",
+    "杰雄",
+    "志强"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Mei Hua",
+    "Xiao Ling",
+    "Jie Xiong",
+    "Zhi Qiang"
+   ],
+   "optionsEn": [
+    "Mei Hua",
+    "Xiao Ling",
+    "Jie Xiong",
+    "Zhi Qiang"
+   ],
+   "optionsPy": [
+    "měi huá",
+    "xiǎo líng",
+    "jié xióng",
+    "zhì qiáng"
+   ],
+   "image": "img/matematik-tahun-3-unit-8/S1_Q8.png",
+   "py": "gēn jù shàng tú cóng xiǎo líng de zuò wèi xiàng yòu gé xiàng shàng gé shì shéi de zuò wèi",
+   "ms": "Berdasarkan rajah di atas, dari tempat duduk Xiao Ling, 5 petak ke kanan dan 2 petak ke atas ialah tempat duduk siapa?",
+   "en": "Based on the diagram above, from Xiao Ling's seat, whose seat is 5 squares right and 2 squares up?"
+  },
+  {
+   "q": "根据上图，从 D2 向上走 5 格，会到达哪一个棋子？",
+   "options": [
+    "马",
+    "后",
+    "车",
+    "兵"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Kuda",
+    "Menteri",
+    "Tir",
+    "Bidak"
+   ],
+   "optionsEn": [
+    "Knight",
+    "Queen",
+    "Rook",
+    "Pawn"
+   ],
+   "optionsPy": [
+    "mǎ",
+    "hòu",
+    "chē",
+    "bīng"
+   ],
+   "image": "img/matematik-tahun-3-unit-8/S1_Q11.png",
+   "py": "gēn jù shàng tú cóng xiàng shàng zǒu gé huì dào dá nǎ yí gè qí zi",
+   "ms": "Berdasarkan rajah di atas, jika bergerak 5 petak ke atas dari D2, buah catur manakah yang akan dicapai?",
+   "en": "Based on the diagram above, moving 5 squares up from D2, which chess piece do you reach?"
+  },
+  {
+   "q": "根据上图，猫先向左走 3 格，再向上走 1 格。它到了哪里？",
+   "options": [
+    "B2，那里是空的",
+    "C4，那里是空的",
+    "B4，那里有骨头",
+    "D4，那里是空的"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "B2, di situ kosong",
+    "C4, di situ kosong",
+    "B4, di situ ada tulang",
+    "D4, di situ kosong"
+   ],
+   "optionsEn": [
+    "B2, which is empty",
+    "C4, which is empty",
+    "B4, where the bone is",
+    "D4, which is empty"
+   ],
+   "optionsPy": [
+    "nà lǐ shì kōng de",
+    "nà lǐ shì kōng de",
+    "nà lǐ yǒu gǔ tou",
+    "nà lǐ shì kōng de"
+   ],
+   "ms": "Berdasarkan rajah di atas, kucing bergerak 3 petak ke kiri, kemudian 1 petak ke atas. Ia sampai di mana?",
+   "en": "Based on the diagram above, the cat goes 3 squares left and then 1 square up. Where is it?",
+   "py": "gēn jù shàng tú māo xiān xiàng zuǒ zǒu gé zài xiàng shàng zǒu gé tā dào le nǎ lǐ",
+   "image": "img/matematik-tahun-3-hari/grid.png"
+  }
+ ]
+}

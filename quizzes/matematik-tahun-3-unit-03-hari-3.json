@@ -1,0 +1,190 @@
+{
+ "id": "matematik-tahun-3-unit-03-hari-3",
+ "title": "Matematik Tahun 3 (Unit 03 Hari 3)",
+ "createdAt": "2026-12-29T06:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "把 9% 写成分数。",
+   "options": [
+    "⁹¹⁄₁₀₀",
+    "⁹⁄₁₀₀",
+    "⁹⁄₁₀",
+    "¹⁰⁰⁄₉"
+   ],
+   "marks": 1,
+   "py": "bǎ xiě chéng fèn shù",
+   "ms": "Tulis 9% sebagai pecahan.",
+   "en": "Write 9% as a fraction."
+  },
+  {
+   "q": "把 0.32 写成百分比。",
+   "options": [
+    "68%",
+    "32%",
+    "⁠3.2%",
+    "⁠0.32%"
+   ],
+   "marks": 1,
+   "py": "bǎ xiě chéng bǎi fēn bǐ",
+   "ms": "Tulis 0.32 sebagai peratus.",
+   "en": "Write 0.32 as a percentage."
+  },
+  {
+   "q": "在小数 0.72 里，数字 2 的数位是什么？",
+   "options": [
+    "十位",
+    "十分位",
+    "百分位",
+    "个位"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "puluh",
+    "persepuluh",
+    "perseratus",
+    "sa"
+   ],
+   "optionsEn": [
+    "tens",
+    "tenths",
+    "hundredths",
+    "ones"
+   ],
+   "optionsPy": [
+    "shí wèi",
+    "shí fēn wèi",
+    "bǎi fēn wèi",
+    "gè wèi"
+   ],
+   "py": "zài xiǎo shù lǐ shù zì de shù wèi shì shén me",
+   "ms": "Dalam perpuluhan 0.72, digit 2 berada di nilai tempat apa?",
+   "en": "In the decimal 0.72, what place is the digit 2 in?"
+  },
+  {
+   "q": "把 ⁴⁄₁₀₀ 写成小数。",
+   "options": [
+    "⁠4.00",
+    "⁠0.04",
+    "⁠0.4",
+    "⁠0.40"
+   ],
+   "marks": 1,
+   "py": "bǎ xiě chéng xiǎo shù",
+   "ms": "Tulis ⁴⁄₁₀₀ sebagai perpuluhan.",
+   "en": "Write ⁴⁄₁₀₀ as a decimal."
+  },
+  {
+   "q": "根据上面的百格图，蓝色部分占了百分之几？",
+   "options": [
+    "40%",
+    "60%",
+    "⁠0.4%",
+    "4%"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-3-unit-3/S4_Q1.png",
+   "py": "gēn jù shàng miàn de bǎi gé tú lán sè bù fèn zhàn le bǎi fēn zhī jǐ",
+   "ms": "Berdasarkan grid seratus petak di atas, bahagian biru ialah berapa peratus?",
+   "en": "Based on the hundred square above, what percentage is blue?"
+  },
+  {
+   "q": "生活营有 100 个小孩，其中 38% 是男孩。有多少个女孩？",
+   "options": [
+    "62",
+    "138",
+    "72",
+    "38"
+   ],
+   "marks": 1,
+   "py": "shēng huó yíng yǒu gè xiǎo hái qí zhōng shì nán hái yǒu duō shǎo gè nǚ hái",
+   "ms": "Ada 100 orang kanak-kanak di kem, dan 38% daripadanya lelaki. Berapakah bilangan kanak-kanak perempuan?",
+   "en": "There are 100 children at a camp, and 38% of them are boys. How many girls are there?"
+  },
+  {
+   "q": "胜洋搓了 0.18 的汤圆，薇薇搓了 19% 的汤圆。谁搓得比较多？",
+   "options": [
+    "胜洋，因为 0.18 是小数，比较大",
+    "胜洋，因为 0.18 = 18%，比 19% 大",
+    "两个人搓得一样多",
+    "薇薇，因为 19% = 0.19，比 0.18 大"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Seng Yong, kerana 0.18 ialah perpuluhan, jadi lebih besar",
+    "Seng Yong, kerana 0.18 = 18%, lebih besar daripada 19%",
+    "Kedua-duanya menggolek sama banyak",
+    "Wei Wei, kerana 19% = 0.19, lebih besar daripada 0.18"
+   ],
+   "optionsEn": [
+    "Seng Yong, because 0.18 is a decimal, so it is bigger",
+    "Seng Yong, because 0.18 = 18%, which is greater than 19%",
+    "They both rolled the same amount",
+    "Wei Wei, because 19% = 0.19, which is greater than 0.18"
+   ],
+   "optionsPy": [
+    "shèng yáng yīn wèi shì xiǎo shù bǐ jiào dà",
+    "shèng yáng yīn wèi bǐ dà",
+    "liǎng gè rén cuō dé yí yàng duō",
+    "wēi wēi yīn wèi bǐ dà"
+   ],
+   "py": "shèng yáng cuō le de tāng yuán wēi wēi cuō le de tāng yuán shuí cuō de bǐ jiào duō",
+   "ms": "Seng Yong menggolek 0.18 daripada ladu dan Wei Wei menggolek 19% daripada ladu. Siapakah yang menggolek lebih banyak?",
+   "en": "Seng Yong rolled 0.18 of the rice balls and Wei Wei rolled 19%. Who rolled more?"
+  },
+  {
+   "q": "0.4 + 0.28 = ？",
+   "options": [
+    "⁠0.78",
+    "⁠0.6",
+    "⁠0.32",
+    "⁠0.68"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "二位小数一定比一位小数大吗？",
+   "options": [
+    "不一定，例如 0.25 比 0.3 大",
+    "一定，例如 0.25 比 0.3 大",
+    "不一定，例如 0.25 比 0.3 小",
+    "一定，因为二位小数的数字比较多"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Tidak semestinya, contohnya 0.25 lebih besar daripada 0.3",
+    "Semestinya, contohnya 0.25 lebih besar daripada 0.3",
+    "Tidak semestinya, contohnya 0.25 lebih kecil daripada 0.3",
+    "Semestinya, kerana perpuluhan dua tempat ada lebih banyak digit"
+   ],
+   "optionsEn": [
+    "Not always, for example 0.25 is greater than 0.3",
+    "Always, for example 0.25 is greater than 0.3",
+    "Not always, for example 0.25 is smaller than 0.3",
+    "Always, because it has more digits"
+   ],
+   "optionsPy": [
+    "bù yí dìng lì rú bǐ dà",
+    "yí dìng lì rú bǐ dà",
+    "bù yí dìng lì rú bǐ xiǎo",
+    "yí dìng yīn wèi èr wèi xiǎo shù de shù zì bǐ jiào duō"
+   ],
+   "py": "èr wèi xiǎo shù yí dìng bǐ yí wèi xiǎo shù dà ma",
+   "ms": "Adakah perpuluhan dua tempat semestinya lebih besar daripada perpuluhan satu tempat?",
+   "en": "Is a number with two decimal places always greater than one with one decimal place?"
+  },
+  {
+   "q": "一扇窗由两部分组成，分别宽 0.25 m 和 0.68 m。至少需要多长的窗帘？",
+   "options": [
+    "0.43 m",
+    "0.83 m",
+    "0.94 m",
+    "0.93 m"
+   ],
+   "marks": 1,
+   "py": "yí shàn chuāng yóu liǎng bù fèn zǔ chéng fēn bié kuān hé zhì shǎo xū yào duō cháng de chuāng lián",
+   "ms": "Sebuah tingkap terdiri daripada dua bahagian, masing-masing lebar 0.25 m dan 0.68 m. Sekurang-kurangnya berapa panjang langsir yang diperlukan?",
+   "en": "A window has two parts, 0.25 m and 0.68 m wide. What is the shortest curtain length needed?"
+  }
+ ]
+}

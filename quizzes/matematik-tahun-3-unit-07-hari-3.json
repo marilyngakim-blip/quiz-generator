@@ -1,0 +1,266 @@
+{
+ "id": "matematik-tahun-3-unit-07-hari-3",
+ "title": "Matematik Tahun 3 (Unit 07 Hari 3)",
+ "createdAt": "2026-12-29T06:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "正方形有几条对称轴？",
+   "options": [
+    "4",
+    "1",
+    "8",
+    "2"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "4",
+    "1",
+    "8",
+    "2"
+   ],
+   "optionsEn": [
+    "4",
+    "1",
+    "8",
+    "2"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berapakah bilangan paksi simetri segi empat sama?",
+   "en": "How many lines of symmetry does a square have?",
+   "py": "zhèng fāng xíng yǒu jǐ tiáo duì chèn zhóu"
+  },
+  {
+   "q": "长方形有几条对称轴？",
+   "options": [
+    "2",
+    "0",
+    "4",
+    "1"
+   ],
+   "marks": 1,
+   "py": "cháng fāng xíng yǒu jǐ tiáo duì chèn zhóu",
+   "ms": "Berapakah bilangan paksi simetri sebuah segi empat tepat?",
+   "en": "How many lines of symmetry does a rectangle have?"
+  },
+  {
+   "q": "沿着对称轴对折，图形的两边会怎样？",
+   "options": [
+    "不重合",
+    "变成圆形",
+    "完全重合",
+    "变大"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Tidak bertindih",
+    "Menjadi bulatan",
+    "Bertindih dengan tepat",
+    "Menjadi lebih besar"
+   ],
+   "optionsEn": [
+    "They do not match",
+    "They become a circle",
+    "They match exactly",
+    "They get bigger"
+   ],
+   "optionsPy": [
+    "bù chóng hé",
+    "biàn chéng yuán xíng",
+    "wán quán chóng hé",
+    "biàn dà"
+   ],
+   "py": "yán zhe duì chèn zhóu duì zhé tú xíng de liǎng biān huì zěn yàng",
+   "ms": "Apabila dilipat pada paksi simetri, apakah yang berlaku pada dua bahagian bentuk itu?",
+   "en": "When a shape is folded along its line of symmetry, what happens to its two halves?"
+  },
+  {
+   "q": "根据上图，哪一个图的虚线是对称轴？",
+   "options": [
+    "S",
+    "P",
+    "Q",
+    "R"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-3-unit-7/S2_Q9.png",
+   "py": "gēn jù shàng tú nǎ yí gè tú de xū xiàn shì duì chèn zhóu",
+   "ms": "Berdasarkan rajah di atas, dalam rajah manakah garis putus-putus ialah paksi simetri?",
+   "en": "Based on the diagram above, in which picture is the dotted line a line of symmetry?"
+  },
+  {
+   "q": "哪一种东西左右两边对称？",
+   "options": [
+    "铁锤",
+    "手套",
+    "茶壶",
+    "蝴蝶"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Tukul",
+    "Sebelah sarung tangan",
+    "Teko",
+    "Rama-rama"
+   ],
+   "optionsEn": [
+    "A hammer",
+    "One glove",
+    "A teapot",
+    "A butterfly"
+   ],
+   "optionsPy": [
+    "tiě chuí",
+    "shǒu tào",
+    "chá hú",
+    "hú dié"
+   ],
+   "ms": "Benda manakah yang kiri dan kanannya simetri?",
+   "en": "Which thing has matching left and right sides?",
+   "py": "nǎ yì zhǒng dōng xī zuǒ yòu liǎng biān duì chèn"
+  },
+  {
+   "q": "根据上图，在哪一个图形中，虚线是对称轴？",
+   "options": [
+    "R",
+    "S",
+    "Q",
+    "P"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "R",
+    "S",
+    "Q",
+    "P"
+   ],
+   "optionsEn": [
+    "R",
+    "S",
+    "Q",
+    "P"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan rajah di atas, dalam bentuk manakah garis putus-putus ialah paksi simetri?",
+   "en": "Based on the diagram above, in which shape is the dotted line a line of symmetry?",
+   "py": "gēn jù shàng tú zài nǎ yí gè tú xíng zhōng xū xiàn shì duì chèn zhóu",
+   "image": "img/matematik-tahun-3-hari/simetri.png"
+  },
+  {
+   "q": "正六边形有几条对称轴？",
+   "options": [
+    "6",
+    "3",
+    "12",
+    "2"
+   ],
+   "marks": 1,
+   "py": "zhèng liù biān xíng yǒu jǐ tiáo duì chèn zhóu",
+   "ms": "Berapakah bilangan paksi simetri sebuah heksagon sekata?",
+   "en": "How many lines of symmetry does a regular hexagon have?"
+  },
+  {
+   "q": "正三角形比长方形多几条对称轴？",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "0"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "3",
+    "1",
+    "2",
+    "0"
+   ],
+   "optionsEn": [
+    "3",
+    "1",
+    "2",
+    "0"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Segi tiga sekata ada berapa lebih paksi simetri daripada segi empat tepat?",
+   "en": "How many more lines of symmetry does an equilateral triangle have than a rectangle?",
+   "py": "zhèng sān jiǎo xíng bǐ cháng fāng xíng duō jǐ tiáo duì chèn zhóu"
+  },
+  {
+   "q": "正多边形的边数和对称轴数量有什么关系？",
+   "options": [
+    "对称轴的数量比边数少 1",
+    "对称轴的数量等于边的数量",
+    "对称轴的数量是边数的 2 倍",
+    "所有正多边形都只有 1 条对称轴"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Bilangan paksi simetri kurang 1 daripada bilangan sisi",
+    "Bilangan paksi simetri sama dengan bilangan sisi",
+    "Bilangan paksi simetri ialah 2 kali bilangan sisi",
+    "Semua poligon sekata hanya ada 1 paksi simetri"
+   ],
+   "optionsEn": [
+    "There is 1 fewer line of symmetry than sides",
+    "The number of lines of symmetry equals the number of sides",
+    "There are twice as many lines of symmetry as sides",
+    "All regular polygons have only 1 line of symmetry"
+   ],
+   "optionsPy": [
+    "duì chèn zhóu de shù liàng bǐ biān shù shǎo",
+    "duì chèn zhóu de shù liàng děng yú biān de shù liàng",
+    "duì chèn zhóu de shù liàng shì biān shù de bèi",
+    "suǒ yǒu zhèng duō biān xíng dōu zhǐ yǒu tiáo duì chèn zhóu"
+   ],
+   "py": "zhèng duō biān xíng de biān shù hé duì chèn zhóu shù liàng yǒu shén me guān xì",
+   "ms": "Apakah hubungan antara bilangan sisi dan bilangan paksi simetri sebuah poligon sekata?",
+   "en": "What is the link between the number of sides and the number of lines of symmetry of a regular polygon?"
+  },
+  {
+   "q": "一个正多边形有 7 条对称轴。它每条边长 5 cm。所有边的总长度是多少？",
+   "options": [
+    "30 cm",
+    "12 cm",
+    "35 cm",
+    "70 cm"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "30 cm",
+    "12 cm",
+    "35 cm",
+    "70 cm"
+   ],
+   "optionsEn": [
+    "30 cm",
+    "12 cm",
+    "35 cm",
+    "70 cm"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Sebuah poligon sekata ada 7 paksi simetri. Setiap sisinya 5 cm. Berapakah jumlah panjang semua sisinya?",
+   "en": "A regular polygon has 7 lines of symmetry. Each side is 5 cm. What is the total length of its sides?",
+   "py": "yī gè zhèng duō biān xíng yǒu tiáo duì chèn zhóu tā měi tiáo biān cháng suǒ yǒu biān de zǒng zhǎng dù shì duō shǎo"
+  }
+ ]
+}

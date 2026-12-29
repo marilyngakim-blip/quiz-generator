@@ -243,7 +243,7 @@ Di muka depan, kuiz dikumpul dalam folder yang boleh dibuka/tutup, dijana automa
 `(Pemahaman …)` → **Pemahaman**; Kangaroo: `2021 Set 2` → **Kertas 2021**, serta **Diagnostik**, **Topikal**,
 **Berperingkat**, **Simulasi**. Tajuk lain masuk **Lain-lain**, kecuali ditetapkan dalam `FOLDER` di `site.js` (id kuiz → folder). Kuiz dalam folder disusun ikut nombor.
 
-### 1 bab = 3 hari (Sains Tahun 3, Tahun 6 dan Science Tingkatan 2)
+### 1 bab = 3 hari (Sains Tahun 3, Tahun 6, Science Tingkatan 2, Matematik Tahun 3)
 
 - Setiap bab ada 3 kuiz: `sains-tahun-3-bab-01-hari-1`, `…-hari-2`, `…-hari-3` (Tahun 3: 10 soalan, Tahun 6: 20 soalan, aras 5:3:2).
 - Nota `nota/sains-tahun-3.json` dan `-6.json` dibahagi dengan medan `"hari"` seperti Bahasa Cina, jadi nota hari itu sepadan dengan kuiznya.

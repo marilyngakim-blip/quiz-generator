@@ -1,0 +1,230 @@
+{
+ "id": "matematik-tahun-3-unit-01-hari-2",
+ "title": "Matematik Tahun 3 (Unit 01 Hari 2)",
+ "createdAt": "2026-12-29T06:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "比较 4 981 和 4 963 时，千位数和百位数一样。接下来应该比较哪个数位？",
+   "options": [
+    "千位",
+    "十位",
+    "个位",
+    "百位"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "rumah ribu",
+    "rumah puluh",
+    "rumah sa",
+    "rumah ratus"
+   ],
+   "optionsEn": [
+    "thousands place",
+    "tens place",
+    "ones place",
+    "hundreds place"
+   ],
+   "optionsPy": [
+    "qiān wèi",
+    "shí wèi",
+    "gè wèi",
+    "bǎi wèi"
+   ],
+   "py": "bǐ jiào hé shí qiān wèi shù hé bǎi wèi shù yí yàng jiē xià lái yīng gāi bǐ jiào nǎ ge shù wèi",
+   "ms": "Apabila membandingkan 4 981 dan 4 963, digit ribu dan ratus adalah sama. Nilai tempat manakah yang dibandingkan seterusnya?",
+   "en": "When comparing 4 981 and 4 963, the thousands and hundreds digits are the same. Which place should be compared next?"
+  },
+  {
+   "q": "把 2 968、2 469、5 352 从小到大排列。",
+   "options": [
+    "2 469，2 968，5 352",
+    "5 352，2 968，2 469",
+    "2 968，2 469，5 352",
+    "2 469，5 352，2 968"
+   ],
+   "marks": 1,
+   "py": "bǎ cóng xiǎo dào dà pái liè",
+   "ms": "Susun 2 968, 2 469, 5 352 dari yang terkecil hingga terbesar.",
+   "en": "Arrange 2 968, 2 469, 5 352 from smallest to greatest."
+  },
+  {
+   "q": "哪个数目最大？",
+   "options": [
+    "4 220",
+    "4 022",
+    "3 874",
+    "3 990"
+   ],
+   "marks": 1,
+   "py": "nǎ ge shù mù zuì dà",
+   "ms": "Nombor manakah yang paling besar?",
+   "en": "Which number is the greatest?"
+  },
+  {
+   "q": "哪个数目最小？",
+   "options": [
+    "1 060",
+    "984",
+    "1 006",
+    "1 600"
+   ],
+   "marks": 1,
+   "py": "nǎ ge shù mù zuì xiǎo",
+   "ms": "Nombor manakah yang paling kecil?",
+   "en": "Which number is the smallest?"
+  },
+  {
+   "q": "下列哪个说法是正确的？",
+   "options": [
+    "三位数和四位数一样大",
+    "三位数比四位数小",
+    "三位数比四位数大",
+    "位数越多，数目越小"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Nombor tiga digit sama besar dengan nombor empat digit",
+    "Nombor tiga digit lebih kecil daripada nombor empat digit",
+    "Nombor tiga digit lebih besar daripada nombor empat digit",
+    "Semakin banyak digit, semakin kecil nombor itu"
+   ],
+   "optionsEn": [
+    "A three-digit number is as big as a four-digit number",
+    "A three-digit number is smaller than a four-digit number",
+    "A three-digit number is bigger than a four-digit number",
+    "The more digits, the smaller the number"
+   ],
+   "optionsPy": [
+    "sān wèi shù hé sì wèi shù yí yàng dà",
+    "sān wèi shù bǐ sì wèi shù xiǎo",
+    "sān wèi shù bǐ sì wèi shù dà",
+    "wèi shù yuè duō shù mù yuè xiǎo"
+   ],
+   "py": "xià liè nǎ ge shuō fǎ shì zhèng què de",
+   "ms": "Pernyataan manakah yang betul?",
+   "en": "Which statement is correct?"
+  },
+  {
+   "q": "根据表，把四个人的步数从少到多排列。",
+   "options": [
+    "张叔叔、美玲、林阿姨、志明",
+    "志明、林阿姨、张叔叔、美玲",
+    "志明、林阿姨、美玲、张叔叔",
+    "林阿姨、志明、美玲、张叔叔"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Pak Cik Zhang, Mei Ling, Mak Cik Lin, Zhi Ming",
+    "Zhi Ming, Mak Cik Lin, Pak Cik Zhang, Mei Ling",
+    "Zhi Ming, Mak Cik Lin, Mei Ling, Pak Cik Zhang",
+    "Mak Cik Lin, Zhi Ming, Mei Ling, Pak Cik Zhang"
+   ],
+   "optionsEn": [
+    "Uncle Zhang, Mei Ling, Aunt Lin, Zhi Ming",
+    "Zhi Ming, Aunt Lin, Uncle Zhang, Mei Ling",
+    "Zhi Ming, Aunt Lin, Mei Ling, Uncle Zhang",
+    "Aunt Lin, Zhi Ming, Mei Ling, Uncle Zhang"
+   ],
+   "optionsPy": [
+    "zhāng shū shū měi líng lín ā yí zhì míng",
+    "zhì míng lín ā yí zhāng shū shū měi líng",
+    "zhì míng lín ā yí měi líng zhāng shū shū",
+    "lín ā yí zhì míng měi líng zhāng shū shū"
+   ],
+   "image": "img/matematik-tahun-3/S2_Q11.png",
+   "py": "gēn jù biǎo bǎ sì gè rén de bù shù cóng shǎo dào duō pái liè",
+   "ms": "Berdasarkan jadual, susun bilangan langkah empat orang itu dari yang paling sedikit hingga paling banyak.",
+   "en": "Based on the table, arrange the four people's steps from fewest to most."
+  },
+  {
+   "q": "根据表，谁走的步数最多？",
+   "options": [
+    "张叔叔",
+    "林阿姨",
+    "志明",
+    "美玲"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Pak Cik Zhang",
+    "Mak Cik Lin",
+    "Zhi Ming",
+    "Mei Ling"
+   ],
+   "optionsEn": [
+    "Uncle Zhang",
+    "Aunt Lin",
+    "Zhi Ming",
+    "Mei Ling"
+   ],
+   "optionsPy": [
+    "zhāng shū shū",
+    "lín ā yí",
+    "zhì míng",
+    "měi líng"
+   ],
+   "image": "img/matematik-tahun-3/S2_Q11.png",
+   "py": "gēn jù biǎo shuí zǒu de bù shù zuì duō",
+   "ms": "Berdasarkan jadual, siapakah yang berjalan paling banyak langkah?",
+   "en": "Based on the table, who walked the most steps?"
+  },
+  {
+   "q": "3 648 和 3 644，哪个数目比较大？为什么？",
+   "options": [
+    "3 644，因为十位的 4 比较大",
+    "3 644，因为个位的 4 比 8 大",
+    "3 648，因为个位的 8 比 4 大",
+    "3 648，因为千位的 3 比较大"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "3 644, kerana 4 di rumah puluh lebih besar",
+    "3 644, kerana 4 di rumah sa lebih besar daripada 8",
+    "3 648, kerana 8 di rumah sa lebih besar daripada 4",
+    "3 648, kerana 3 di rumah ribu lebih besar"
+   ],
+   "optionsEn": [
+    "3 644, because the 4 in the tens place is greater",
+    "3 644, because the 4 in the ones place is greater than 8",
+    "3 648, because the 8 in the ones place is greater than 4",
+    "3 648, because the 3 in the thousands place is greater"
+   ],
+   "optionsPy": [
+    "yīn wèi shí wèi de bǐ jiào dà",
+    "yīn wèi gè wèi de bǐ dà",
+    "yīn wèi gè wèi de bǐ dà",
+    "yīn wèi qiān wèi de bǐ jiào dà"
+   ],
+   "py": "hé nǎ ge shù mù bǐ jiào dà wèi shén me",
+   "ms": "Antara 3 648 dan 3 644, nombor manakah lebih besar? Mengapa?",
+   "en": "Which is greater, 3 648 or 3 644? Why?"
+  },
+  {
+   "q": "用数字卡 8、0、5、6 组成最大的四位数。（每个数字只能用一次）",
+   "options": [
+    "8 560",
+    "6 850",
+    "8 605",
+    "8 650"
+   ],
+   "marks": 1,
+   "py": "yòng shù zì kǎ zǔ chéng zuì dà de sì wèi shù měi gè shù zì zhǐ néng yòng yí cì",
+   "ms": "Gunakan kad nombor 8, 0, 5, 6 untuk membentuk nombor empat digit yang terbesar. (Setiap digit hanya boleh digunakan sekali)",
+   "en": "Use the number cards 8, 0, 5, 6 to make the greatest four-digit number. (Each digit can be used only once)"
+  },
+  {
+   "q": "用数字 1、7、5、9 组成一个四位数。这个数目比 7 000 大，比 7 500 小。它可能是哪个数目？",
+   "options": [
+    "7 519",
+    "1 759",
+    "7 591",
+    "7 159"
+   ],
+   "marks": 1,
+   "py": "yòng shù zì zǔ chéng yí gè sì wèi shù zhè ge shù mù bǐ dà bǐ xiǎo tā kě néng shì nǎ ge shù mù",
+   "ms": "Gunakan digit 1, 7, 5, 9 untuk membentuk nombor empat digit. Nombor ini lebih besar daripada 7 000 dan lebih kecil daripada 7 500. Nombor manakah yang mungkin?",
+   "en": "Use the digits 1, 7, 5, 9 to make a four-digit number. It is greater than 7 000 and smaller than 7 500. Which number could it be?"
+  }
+ ]
+}

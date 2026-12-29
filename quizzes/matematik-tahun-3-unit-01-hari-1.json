@@ -1,0 +1,194 @@
+{
+ "id": "matematik-tahun-3-unit-01-hari-1",
+ "title": "Matematik Tahun 3 (Unit 01 Hari 1)",
+ "createdAt": "2026-12-29T06:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "1 705 读作什么？",
+   "options": [
+    "一万七千零五",
+    "一千七百五十",
+    "一千七百零五",
+    "一千零七十五"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "tujuh belas ribu lima",
+    "seribu tujuh ratus lima puluh",
+    "seribu tujuh ratus lima",
+    "seribu tujuh puluh lima"
+   ],
+   "optionsEn": [
+    "seventeen thousand and five",
+    "one thousand seven hundred and fifty",
+    "one thousand seven hundred and five",
+    "one thousand and seventy-five"
+   ],
+   "optionsPy": [
+    "yí wàn qī qiān líng wǔ",
+    "yì qiān qī bǎi wǔ shí",
+    "yì qiān qī bǎi líng wǔ",
+    "yì qiān líng qī shí wǔ"
+   ],
+   "py": "dú zuò shén me",
+   "ms": "Bagaimanakah 1 705 dibaca?",
+   "en": "How is 1 705 read?"
+  },
+  {
+   "q": "10 个 100 等于多少？",
+   "options": [
+    "110",
+    "100",
+    "10 000",
+    "1 000"
+   ],
+   "marks": 1,
+   "py": "gè děng yú duō shǎo",
+   "ms": "10 ratus sama dengan berapa?",
+   "en": "Ten hundreds equal how much?"
+  },
+  {
+   "q": "10 000 里，数字 1 在哪个数位？",
+   "options": [
+    "百位",
+    "千位",
+    "十位",
+    "万位"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "rumah ratus",
+    "rumah ribu",
+    "rumah puluh",
+    "rumah puluh ribu"
+   ],
+   "optionsEn": [
+    "hundreds place",
+    "thousands place",
+    "tens place",
+    "ten thousands place"
+   ],
+   "optionsPy": [
+    "bǎi wèi",
+    "qiān wèi",
+    "shí wèi",
+    "wàn wèi"
+   ],
+   "py": "lǐ shù zì zài nǎ ge shù wèi",
+   "ms": "Dalam 10 000, digit 1 berada di rumah apa?",
+   "en": "In 10 000, which place is the digit 1 in?"
+  },
+  {
+   "q": "“五千八百四十”写成数字是多少？",
+   "options": [
+    "5 840",
+    "5 480",
+    "58 040",
+    "5 804"
+   ],
+   "marks": 1,
+   "py": "wǔ qiān bā bǎi sì shí xiě chéng shù zì shì duō shǎo",
+   "ms": "\"Lima ribu lapan ratus empat puluh\" ditulis dalam angka sebagai apa?",
+   "en": "What is \"five thousand eight hundred and forty\" written in numerals?"
+  },
+  {
+   "q": "6 032 读作什么？",
+   "options": [
+    "六百三十二",
+    "六千三百零二",
+    "六千零三十二",
+    "六千三百二十"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "enam ratus tiga puluh dua",
+    "enam ribu tiga ratus dua",
+    "enam ribu tiga puluh dua",
+    "enam ribu tiga ratus dua puluh"
+   ],
+   "optionsEn": [
+    "six hundred and thirty-two",
+    "six thousand three hundred and two",
+    "six thousand and thirty-two",
+    "six thousand three hundred and twenty"
+   ],
+   "optionsPy": [
+    "liù bǎi sān shí èr",
+    "liù qiān sān bǎi líng èr",
+    "liù qiān líng sān shí èr",
+    "liù qiān sān bǎi èr shí"
+   ],
+   "py": "dú zuò shén me",
+   "ms": "Bagaimanakah 6 032 dibaca?",
+   "en": "How is 6 032 read?"
+  },
+  {
+   "q": "根据数位表，表格表示的数目是多少？",
+   "options": [
+    "5 004",
+    "5 040",
+    "5 400",
+    "540"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-3/S1_Q12.png",
+   "py": "gēn jù shù wèi biǎo biǎo gé biǎo shì de shù mù shì duō shǎo",
+   "ms": "Berdasarkan jadual nilai tempat, apakah nombor yang ditunjukkan?",
+   "en": "Based on the place value chart, what number is shown?"
+  },
+  {
+   "q": "根据数位表，数字 4 的数值是多少？",
+   "options": [
+    "4",
+    "40",
+    "400",
+    "4 000"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-3/S1_Q12.png",
+   "py": "gēn jù shù wèi biǎo shù zì de shù zhí shì duō shǎo",
+   "ms": "Berdasarkan jadual nilai tempat, berapakah nilai digit 4?",
+   "en": "Based on the place value chart, what is the value of the digit 4?"
+  },
+  {
+   "q": "2 987 = 2 000 + □ + 80 + 7。□ 是多少？",
+   "options": [
+    "900",
+    "90",
+    "9 000",
+    "9"
+   ],
+   "marks": 1,
+   "py": "shì duō shǎo",
+   "ms": "2 987 = 2 000 + □ + 80 + 7. Berapakah □?",
+   "en": "2 987 = 2 000 + □ + 80 + 7. What is □?"
+  },
+  {
+   "q": "8 个千、5 个百、0 个十和 9 个一等于多少？",
+   "options": [
+    "859",
+    "8 059",
+    "8 509",
+    "8 590"
+   ],
+   "marks": 1,
+   "py": "gè qiān gè bǎi gè shí hé gè yī děng yú duō shǎo",
+   "ms": "8 ribu, 5 ratus, 0 puluh dan 9 sa sama dengan berapa?",
+   "en": "8 thousands, 5 hundreds, 0 tens and 9 ones equal how much?"
+  },
+  {
+   "q": "我是一个四位数。千位是 9，百位是 0，个位是 3，十位数字比个位数字多 1。我是多少？",
+   "options": [
+    "9 403",
+    "9 043",
+    "9 430",
+    "9 034"
+   ],
+   "marks": 1,
+   "py": "wǒ shì yí gè sì wèi shù qiān wèi shì bǎi wèi shì gè wèi shì shí wèi shù zì bǐ gè wèi shù zì duō wǒ shì duō shǎo",
+   "ms": "Saya nombor empat digit. Digit ribu ialah 9, digit ratus ialah 0, digit sa ialah 3, dan digit puluh 1 lebih daripada digit sa. Siapakah saya?",
+   "en": "I am a four-digit number. The thousands digit is 9, the hundreds digit is 0, the ones digit is 3, and the tens digit is 1 more than the ones digit. What number am I?"
+  }
+ ]
+}

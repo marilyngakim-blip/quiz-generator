@@ -1,0 +1,156 @@
+{
+ "id": "matematik-tahun-3-unit-03-hari-1",
+ "title": "Matematik Tahun 3 (Unit 03 Hari 1)",
+ "createdAt": "2026-12-29T06:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "以下哪一个是假分数？",
+   "options": [
+    "¹⁄₂",
+    "⁴⁄₅",
+    "⁵⁄₄",
+    "³⁄₄"
+   ],
+   "marks": 1,
+   "py": "yǐ xià nǎ yí gè shì jiǎ fēn shù",
+   "ms": "Yang manakah pecahan tak wajar?",
+   "en": "Which one is an improper fraction?"
+  },
+  {
+   "q": "2 + ¹⁄₆ = ？",
+   "options": [
+    "2¹⁄₆",
+    "²⁄₆",
+    "³⁄₆",
+    "¹⁄₁₂"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "²⁄₃ = □⁄₆，□ 是多少？",
+   "options": [
+    "4",
+    "5",
+    "2",
+    "3"
+   ],
+   "marks": 1,
+   "py": "shì duō shǎo",
+   "ms": "²⁄₃ = □⁄₆. Berapakah □?",
+   "en": "²⁄₃ = □⁄₆. What is □?"
+  },
+  {
+   "q": "有 5 个孩子，其中 3 个是男孩。男孩占总人数的几分之几？",
+   "options": [
+    "⁵⁄₃",
+    "³⁄₈",
+    "³⁄₅",
+    "²⁄₅"
+   ],
+   "marks": 1,
+   "py": "yǒu gè hái zi qí zhōng gè shì nán hái nán hái zhàn zǒng rén shù de jǐ fēn zhī jǐ",
+   "ms": "Ada 5 orang kanak-kanak dan 3 orang daripadanya lelaki. Kanak-kanak lelaki ialah pecahan berapa daripada jumlah kanak-kanak?",
+   "en": "There are 5 children and 3 of them are boys. What fraction of all the children are boys?"
+  },
+  {
+   "q": "根据上图，涂色部分占整体的几分之几？",
+   "options": [
+    "³⁄₅",
+    "³⁄₈",
+    "⁵⁄₈",
+    "⁸⁄₃"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-3-unit-3/S1_Q1.png",
+   "py": "gēn jù shàng tú tú sè bù fèn zhàn zhěng tǐ de jǐ fēn zhī jǐ",
+   "ms": "Berdasarkan rajah di atas, bahagian berlorek ialah pecahan berapa daripada keseluruhan?",
+   "en": "Based on the diagram above, what fraction of the whole is shaded?"
+  },
+  {
+   "q": "3²⁄₅ 读作什么？",
+   "options": [
+    "三又二分之五",
+    "五又三分之二",
+    "二又五分之三",
+    "三又五分之二"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "tiga lima per dua",
+    "lima dua per tiga",
+    "dua tiga per lima",
+    "tiga dua per lima"
+   ],
+   "optionsEn": [
+    "three and five halves",
+    "five and two thirds",
+    "two and three fifths",
+    "three and two fifths"
+   ],
+   "optionsPy": [
+    "sān yòu èr fēn zhī wǔ",
+    "wǔ yòu sān fēn zhī èr",
+    "èr yòu wǔ fēn zhī sān",
+    "sān yòu wǔ fēn zhī èr"
+   ],
+   "py": "dú zuò shén me",
+   "ms": "Bagaimanakah 3²⁄₅ dibaca?",
+   "en": "How is 3²⁄₅ read?"
+  },
+  {
+   "q": "把 ⁷⁄₄ 写成带分数。",
+   "options": [
+    "7¹⁄₄",
+    "3¹⁄₄",
+    "1⁴⁄₇",
+    "1³⁄₄"
+   ],
+   "marks": 1,
+   "py": "bǎ xiě chéng dài fēn shù",
+   "ms": "Tulis ⁷⁄₄ sebagai nombor bercampur.",
+   "en": "Write ⁷⁄₄ as a mixed number."
+  },
+  {
+   "q": "每个比萨饼切成 4 份。根据上图，涂色的部分等于几分之几个比萨饼？",
+   "options": [
+    "⁶⁄₈",
+    "⁴⁄₆",
+    "¹⁄₆",
+    "⁶⁄₄"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-3-unit-3/S1_Q9.png",
+   "py": "měi gè bǐ sà bǐng qiè chéng fèn gēn jù shàng tú tú sè de bù fèn děng yú jǐ fēn zhī jǐ gè bǐ sà bǐng",
+   "ms": "Setiap piza dipotong kepada 4 bahagian. Berdasarkan rajah di atas, bahagian berlorek sama dengan pecahan berapa biji piza?",
+   "en": "Each pizza is cut into 4 pieces. Based on the diagram above, the shaded part equals what fraction of a pizza?"
+  },
+  {
+   "q": "一盒有 12 粒糖果，其中 ³⁄₄ 是红色的。红色糖果有多少粒？",
+   "options": [
+    "3",
+    "9",
+    "4",
+    "8"
+   ],
+   "marks": 1,
+   "py": "yì hé yǒu lì táng guǒ qí zhōng shì hóng sè de hóng sè táng guǒ yǒu duō shǎo lì",
+   "ms": "Satu kotak ada 12 biji gula-gula dan ³⁄₄ daripadanya berwarna merah. Berapa biji gula-gula merah?",
+   "en": "A box has 12 sweets, and ³⁄₄ of them are red. How many red sweets are there?"
+  },
+  {
+   "q": "根据上图，箭头所指的分数是多少？",
+   "options": [
+    "⁶⁄₈",
+    "⁷⁄₈",
+    "⁵⁄₈",
+    "⁸⁄₆"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-3-unit-3/S1_Q13.png",
+   "py": "gēn jù shàng tú jiàn tóu suǒ zhǐ de fēn shù shì duō shǎo",
+   "ms": "Berdasarkan rajah di atas, berapakah pecahan yang ditunjukkan oleh anak panah?",
+   "en": "Based on the diagram above, what fraction is the arrow pointing to?"
+  }
+ ]
+}

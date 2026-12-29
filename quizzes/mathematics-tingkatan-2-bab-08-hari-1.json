@@ -1,0 +1,209 @@
+{
+ "id": "mathematics-tingkatan-2-bab-08-hari-1",
+ "title": "Mathematics Tingkatan 2 (Bab 08 Hari 1)",
+ "createdAt": "2026-12-29T09:00:00.000Z",
+ "questions": [
+  {
+   "q": "The members of the codomain that are matched make up the",
+   "options": [
+    "axis",
+    "domain",
+    "object",
+    "range"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Based on the arrow diagram, state the codomain of the function.",
+   "options": [
+    "{3, 4, 5, 6}",
+    "{9, 16, 25, 36}",
+    "{1, 3, 4, 5, 6}",
+    "{1, 3, 4, 5}"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q3.png"
+  },
+  {
+   "q": "Given f(x) = x + 6, find f(3).",
+   "options": [
+    "3",
+    "9",
+    "63",
+    "18"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A function is a relation in which each object in the domain has",
+   "options": [
+    "more than one image",
+    "no image at all",
+    "exactly two images",
+    "only one image"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Given f(x) = 2x − 1, find f(5).",
+   "options": [
+    "9",
+    "4",
+    "11",
+    "24"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The arrow diagram shows the function f that maps set P to set Q. State the range of the function.",
+   "options": [
+    "{3, 4, 5}",
+    "{3, 4, 5, 6}",
+    "{9, 16, 25, 36}",
+    "{1, 3, 4, 5, 6}"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2-8.1-8.2/S1_Q3.png"
+  },
+  {
+   "q": "Given f(x) = 3x, find f(4).",
+   "options": [
+    "7",
+    "1",
+    "34",
+    "12"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "In a function, all the inputs are called the",
+   "options": [
+    "codomain",
+    "image",
+    "domain",
+    "range"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Which type of relation is NOT a function?",
+   "options": [
+    "One-to-one relation",
+    "One-to-many relation",
+    "One-to-one function",
+    "Many-to-one relation"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Which type of relation is a function?",
+   "options": [
+    "Many-to-one",
+    "None of these",
+    "Many-to-many",
+    "One-to-many"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "What is the domain of {(2, 4), (3, 9), (4, 16)}?",
+   "options": [
+    "{2, 3, 4}",
+    "{2, 3, 4, 9, 16}",
+    "{4, 9, 16}",
+    "{2, 4, 9}"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Which set of ordered pairs is NOT a function?",
+   "options": [
+    "{(1, 2), (2, 2), (3, 2)}",
+    "{(1, 1), (2, 4), (3, 9)}",
+    "{(1, 2), (1, 3), (2, 4)}",
+    "{(1, 3), (2, 4), (3, 5)}"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Given f(x) = 3x + 1, which object has the image 13?",
+   "options": [
+    "12",
+    "3",
+    "40",
+    "4"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Given f(x) = x², find f(−4).",
+   "options": [
+    "8",
+    "−8",
+    "16",
+    "−16"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "{(1, 5), (2, 6), (3, 7)} shows a function. Which equation describes it?",
+   "options": [
+    "f(x) = 4x + 1",
+    "f(x) = x + 4",
+    "f(x) = x + 5",
+    "f(x) = 5x"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Set P = {1, 2, 3} is mapped to set Q = {4, 5, 6} by adding 3. Which equation represents this function?",
+   "options": [
+    "f(x) = 3x",
+    "f(x) = x + 3",
+    "f(x) = x − 3",
+    "f(x) = 4x"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "f(x) = ax + 2 and f(3) = 17. Find f(5).",
+   "options": [
+    "27",
+    "29",
+    "19",
+    "25"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Function f(x) = 10 − x has the domain {1, 2, 3}. What is its range?",
+   "options": [
+    "{8, 9, 10}",
+    "{11, 12, 13}",
+    "{7, 8, 9}",
+    "{1, 2, 3}"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Each student is matched to his or her birthday month. Why is this a function?",
+   "options": [
+    "Each student has only one birthday month",
+    "Every student has a different month",
+    "Every month has only one student",
+    "There are 12 months in a year"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A machine doubles a number and then adds 3. It gives 19. What number was put in?",
+   "options": [
+    "41",
+    "16",
+    "11",
+    "8"
+   ],
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "id": "mathematics-tingkatan-2-bab-01-hari-1",
+ "title": "Mathematics Tingkatan 2 (Bab 01 Hari 1)",
+ "createdAt": "2026-12-29T09:00:00.000Z",
+ "questions": [
+  {
+   "q": "What is the next number in 2, 6, 18, 54, ...?",
+   "options": [
+    "108",
+    "216",
+    "162",
+    "72"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "What is the next number in 60, 52, 44, 36, ...?",
+   "options": [
+    "28",
+    "26",
+    "32",
+    "30"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A pattern uses 3, 5, 7 and 9 matchsticks. How many matchsticks are added each time?",
+   "options": [
+    "4",
+    "1",
+    "3",
+    "2"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Which list contains only odd numbers?",
+   "options": [
+    "7, 15, 21, 33",
+    "3, 6, 9, 12",
+    "5, 11, 18, 27",
+    "2, 9, 13, 25"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "State the pattern of 5, 12, 19, 26, ...",
+   "options": [
+    "Multiply by 2",
+    "Add 5",
+    "Add 7",
+    "Subtract 7"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Which number is an even number?",
+   "options": [
+    "309",
+    "217",
+    "145",
+    "138"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "What is the next number in 4, 9, 14, 19, ...?",
+   "options": [
+    "24",
+    "25",
+    "29",
+    "23"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "What is the pattern of the number sequence 81, 27, 9, 3, ...?",
+   "options": [
+    "Multiply the previous number by 3",
+    "Divide the previous number by 9",
+    "Divide the previous number by 3",
+    "Subtract 54 from the previous number"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "State the pattern of 162, 54, 18, 6, ...",
+   "options": [
+    "Subtract 108",
+    "Divide by 2",
+    "Divide by 3",
+    "Multiply by 3"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "What is a pattern?",
+   "options": [
+    "A list of numbers that always increases from one to the next",
+    "A list of numbers or objects arranged based on a rule or design",
+    "A list of even numbers written in any order without a rule",
+    "A list of numbers or objects arranged in a random order"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The triangular numbers are 1, 3, 6, 10, 15, ... What is the next number?",
+   "options": [
+    "25",
+    "21",
+    "18",
+    "20"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The sequence 4, 9, 14, 19, 24, 29, ... has even numbers 4, 14, 24, ... What is the pattern of these even numbers?",
+   "options": [
+    "Add 10 to the previous number",
+    "Multiply the previous number by 2",
+    "Add 5 to the previous number",
+    "Add 4 to the previous number"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The diagram shows the number of squares in patterns 1, 2 and 3. How many squares are there in pattern 6?",
+   "options": [
+    "13",
+    "16",
+    "19",
+    "18"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2/S1_Q18.png"
+  },
+  {
+   "q": "The odd numbers in 5, 12, 19, 26, 33, 40, ... are 5, 19, 33, ... What is their pattern?",
+   "options": [
+    "Add 7",
+    "Add 14",
+    "Add 12",
+    "Multiply by 3"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The diagram shows the first four patterns of a dot arrangement. How many dots are there in the 5th pattern?",
+   "options": [
+    "21",
+    "13",
+    "14",
+    "15"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2/S1_Q16.png"
+  },
+  {
+   "q": "Patterns 1, 2 and 3 use 4, 7 and 10 sticks. How many sticks are in pattern 5?",
+   "options": [
+    "19",
+    "13",
+    "15",
+    "16"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Given 11 × 11 = 121, 111 × 111 = 12 321 and 1 111 × 1 111 = 1 234 321, what is 11 111 × 11 111?",
+   "options": [
+    "123 454 321",
+    "1 234 554 321",
+    "12 345 321",
+    "123 456 321"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A ball is dropped from 160 cm. Each bounce reaches half of the last height. How high is the 4th bounce?",
+   "options": [
+    "5 cm",
+    "10 cm",
+    "20 cm",
+    "40 cm"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Squares are made in a row using 4, 7, 10, ... sticks. Aina has 25 sticks. How many squares can she make?",
+   "options": [
+    "7",
+    "9",
+    "8",
+    "6"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Pattern P is 3, 6, 12, ... (× 2). Pattern Q is 3, 13, 23, ... (+ 10). Which pattern has the bigger 6th number?",
+   "options": [
+    "Both have the same 6th number",
+    "Q, because it adds 10 each time",
+    "Q, because it has 63 and P has 48",
+    "P, because it has 96 and Q has 53"
+   ],
+   "marks": 1
+  }
+ ]
+}

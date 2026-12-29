@@ -1,0 +1,209 @@
+{
+ "id": "mathematics-tingkatan-2-bab-07-hari-2",
+ "title": "Mathematics Tingkatan 2 (Bab 07 Hari 2)",
+ "createdAt": "2026-12-29T09:00:00.000Z",
+ "questions": [
+  {
+   "q": "What is the vertical distance between (2, 1) and (5, 8)?",
+   "options": [
+    "9 units",
+    "7 units",
+    "3 units",
+    "10 units"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A slanted line goes 3 units across and 4 units up. How long is it?",
+   "options": [
+    "5 units",
+    "7 units",
+    "1 unit",
+    "12 units"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Which formula gives the distance between (x₁, y₁) and (x₂, y₂)?",
+   "options": [
+    "√((x₂ + x₁)² + (y₂ + y₁)²)",
+    "(x₂ − x₁) + (y₂ − y₁)",
+    "√((x₂ − x₁)² + (y₂ − y₁)²)",
+    "(x₁ + x₂)/2"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "To find the distance of a slanted line, we use",
+   "options": [
+    "Pythagoras' theorem",
+    "the mean formula",
+    "the area formula",
+    "the angle sum"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "In a right-angled triangle on a grid, the slanted side is called the",
+   "options": [
+    "midpoint",
+    "x-axis",
+    "radius",
+    "hypotenuse"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "What is the horizontal distance between (2, 1) and (8, 9)?",
+   "options": [
+    "8 units",
+    "10 units",
+    "14 units",
+    "6 units"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Find the distance between A (1, 2) and B (5, 5).",
+   "options": [
+    "7 units",
+    "25 units",
+    "5 units",
+    "3 units"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The diagram shows points A and B on a Cartesian plane. Calculate the distance of AB.",
+   "options": [
+    "52 units",
+    "7.21 units",
+    "10 units",
+    "6.32 units"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2-7.1-7.3/S1_Q13.png"
+  },
+  {
+   "q": "Find the distance between (0, 0) and (5, 12).",
+   "options": [
+    "17 units",
+    "13 units",
+    "7 units",
+    "60 units"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A slanted line goes 6 units across and 8 units up. How long is it?",
+   "options": [
+    "10 units",
+    "2 units",
+    "48 units",
+    "14 units"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Find the distance between P (−2, 6) and Q (4, 1), correct to 2 decimal places.",
+   "options": [
+    "7.81 units",
+    "11.00 units",
+    "6.00 units",
+    "5.39 units"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Which point is 5 units from the origin?",
+   "options": [
+    "(2, 3)",
+    "(1, 4)",
+    "(5, 5)",
+    "(−3, 4)"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Based on the diagram, find the length of the diagonal LN.",
+   "options": [
+    "8.94 units",
+    "20 units",
+    "14.42 units",
+    "208 units"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2-7.1-7.3/S1_Q23.png"
+  },
+  {
+   "q": "Find the distance between (−3, −4) and (3, 4).",
+   "options": [
+    "7 units",
+    "10 units",
+    "0 units",
+    "14 units"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Find the distance between (−7, 2) and (8, 10).",
+   "options": [
+    "17 units",
+    "9 units",
+    "15 units",
+    "23 units"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A (1, 1), B (3, 4) and C (5, 1) are the vertices of an isosceles triangle. Find the perimeter of the triangle.",
+   "options": [
+    "7.21 units",
+    "14 units",
+    "11.21 units",
+    "12.21 units"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "KLM is a right-angled triangle with K (1, 0), L (5, 0) and M (5, 3). Find the perimeter of the triangle.",
+   "options": [
+    "6 units",
+    "7 units",
+    "12 units",
+    "10 units"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Which triangle corner is nearest to the origin: A (6, 8), B (−5, −5) or C (0, 9)?",
+   "options": [
+    "A",
+    "C",
+    "A and C are equally near",
+    "B"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A (v, 3) and B (6, 9) are 10 units apart. A is on the left of B. Find v.",
+   "options": [
+    "14",
+    "−2",
+    "2",
+    "−4"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A boat sails 9 km east and then 12 km north. How much shorter is the straight path back?",
+   "options": [
+    "3 km",
+    "21 km",
+    "15 km",
+    "6 km"
+   ],
+   "marks": 1
+  }
+ ]
+}

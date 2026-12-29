@@ -1,0 +1,209 @@
+{
+ "id": "mathematics-tingkatan-2-bab-12-hari-3",
+ "title": "Mathematics Tingkatan 2 (Bab 12 Hari 3)",
+ "createdAt": "2026-12-29T09:00:00.000Z",
+ "questions": [
+  {
+   "q": "The times (minutes) taken by 7 students are 5, 6, 7, 7, 8, 9, 20. Which is the extreme value?",
+   "options": [
+    "7",
+    "20",
+    "5",
+    "9"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Classes 1 − 5, 6 − 10 and 11 − 15 have frequencies 4, 9 and 7. Which is the modal class?",
+   "options": [
+    "1 − 5",
+    "11 − 15",
+    "6 − 10",
+    "No modal class"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "What is the midpoint of the class 10 − 19?",
+   "options": [
+    "9",
+    "14.5",
+    "29",
+    "15"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "An extreme value in a set of data is a value that is",
+   "options": [
+    "much larger or smaller than the rest",
+    "the value exactly in the middle",
+    "the value that appears most often",
+    "a value equal to the mean of the data"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Which measure is best to find the most popular drink?",
+   "options": [
+    "Mode",
+    "Mean",
+    "Median",
+    "Midpoint"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Every value in a set of data is increased by 5. What happens to the mean?",
+   "options": [
+    "It stays the same",
+    "It decreases by 5",
+    "It is multiplied by 5",
+    "It increases by 5"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "In a frequency table of grouped data, the class with the highest frequency is called the",
+   "options": [
+    "modal class",
+    "median value",
+    "class midpoint",
+    "class interval"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Which measure is affected the most by an extreme value?",
+   "options": [
+    "Median",
+    "Frequency",
+    "Mean",
+    "Mode"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "What is the midpoint of the class 50 − 54?",
+   "options": [
+    "50",
+    "54",
+    "104",
+    "52"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "In 2, 3, 4, 3, 50, which is the extreme value?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "50"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Classes 1 − 3 and 4 − 6 have frequencies 2 and 8. Find the mean using the midpoints.",
+   "options": [
+    "4.4",
+    "5",
+    "10",
+    "3.5"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The table shows the marks of a group of students. State the modal class.",
+   "options": [
+    "65 − 69",
+    "60 − 64",
+    "50 − 54",
+    "40 − 44"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2-12.1/S1_Q18.png"
+  },
+  {
+   "q": "The table shows the heights of 25 trees. Calculate the mean height.",
+   "options": [
+    "22 cm",
+    "17.6 cm",
+    "17 cm",
+    "88 cm"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2-12.1/S1_Q25.png"
+  },
+  {
+   "q": "Data: 2, 3, 4, 5, 6. The 6 is changed to 36. What are the new mean and median?",
+   "options": [
+    "Mean 4, median 10",
+    "Mean 10, median 5",
+    "Mean 10, median 4",
+    "Mean 4, median 4"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The mean of a set of data is 7. Every value is multiplied by 3. What is the new mean?",
+   "options": [
+    "7",
+    "21",
+    "10",
+    "2.3"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The test marks of a class are close together, with no extreme value. Which measure is the most suitable?",
+   "options": [
+    "Extreme value",
+    "Midpoint",
+    "Mean",
+    "Mode"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A shoe shop wants to know which shoe size to order the most. Which measure should it use?",
+   "options": [
+    "Mean",
+    "Median",
+    "Mode",
+    "Range"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The monthly salaries of 5 workers are RM1 500, RM1 600, RM1 700, RM1 800 and RM15 000. Which measure best shows a typical salary?",
+   "options": [
+    "Mean, because it is the largest value",
+    "Mean, because it uses all the data",
+    "Mode, because it appears most often",
+    "Median, because of the extreme value"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "House prices are RM200 000, RM210 000, RM220 000 and RM2 000 000. An agent says the average price is RM657 500. Why is this misleading?",
+   "options": [
+    "The median is higher than the mean",
+    "The data has two modes",
+    "The mean was calculated wrongly",
+    "One extreme price pulls the mean up"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The pocket money of 5 students is RM3, RM4, RM4, RM6 and RM8. If RM8 is changed to RM32, which statement is true?",
+   "options": [
+    "The mean increases but the median stays the same",
+    "The median increases but the mean stays the same",
+    "The mode changes from RM4 to RM32",
+    "Both the mean and the median increase"
+   ],
+   "marks": 1
+  }
+ ]
+}

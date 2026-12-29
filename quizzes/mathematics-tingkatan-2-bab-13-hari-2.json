@@ -1,0 +1,210 @@
+{
+ "id": "mathematics-tingkatan-2-bab-13-hari-2",
+ "title": "Mathematics Tingkatan 2 (Bab 13 Hari 2)",
+ "createdAt": "2026-12-29T09:00:00.000Z",
+ "questions": [
+  {
+   "q": "What is the sample space when a coin is flipped once?",
+   "options": [
+    "{Head}",
+    "{Head, Tail}",
+    "{Head, Head, Tail, Tail}",
+    "{1, 2}"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A fair dice is thrown. Find the probability of getting an even number.",
+   "options": [
+    "1/2",
+    "2/3",
+    "1/6",
+    "1/3"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A bag has 3 red balls and 7 blue balls. Find the probability of picking red.",
+   "options": [
+    "1/3",
+    "7/10",
+    "3/10",
+    "3/7"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A fair dice is thrown. What is n(S)?",
+   "options": [
+    "1",
+    "3",
+    "6",
+    "12"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A number is chosen at random from the prime numbers between 20 and 40. State n(S).",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "5"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A box contains 25 green apples and 35 red apples. An apple is picked at random. Find the probability of getting a green apple.",
+   "options": [
+    "⁠5/12",
+    "⁠7/12",
+    "⁠5/7",
+    "⁠1/25"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A fair dice is thrown. A is the event of getting an odd number. List A.",
+   "options": [
+    "{1, 2, 3}",
+    "{1, 3, 5, 6}",
+    "{2, 4, 6}",
+    "{1, 3, 5}"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Pramjit gets pocket money every Tuesday, Wednesday and Thursday. A day in a 4-week period is chosen at random. Find the probability that he gets pocket money on that day.",
+   "options": [
+    "⁠1/7",
+    "⁠3/7",
+    "⁠4/7",
+    "⁠3/4"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A letter is chosen from the word KUCING. What is n(S)?",
+   "options": [
+    "2",
+    "7",
+    "6",
+    "5"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A fair dice is thrown. Find the probability of getting 2.",
+   "options": [
+    "1/3",
+    "1/6",
+    "5/6",
+    "1/2"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A letter is chosen at random from MALAYSIA. Find the probability of choosing A.",
+   "options": [
+    "3/8",
+    "1/8",
+    "5/8",
+    "1/4"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A number is chosen from 1 to 10. Find the probability that it is a multiple of 2 or a multiple of 5.",
+   "options": [
+    "7/10",
+    "1/2",
+    "1/5",
+    "3/5"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A souvenir shop sells 25 cups, 30 picture frames and 15 other souvenirs. One item sold is chosen at random. Find the probability that it is one of the other souvenirs.",
+   "options": [
+    "⁠5/14",
+    "⁠3/14",
+    "⁠15/55",
+    "⁠1/3"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Based on the table, find the probability that the sum is 7.",
+   "options": [
+    "⁠7/36",
+    "⁠1/7",
+    "⁠1/6",
+    "⁠1/12"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2-13.1-13.4/S1_Q17.png"
+  },
+  {
+   "q": "The table shows the sum when two fair dice are thrown. Find the probability that the sum is 5.",
+   "options": [
+    "⁠1/6",
+    "⁠4/6",
+    "⁠1/9",
+    "⁠5/36"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2-13.1-13.4/S1_Q17.png"
+  },
+  {
+   "q": "The tree diagram shows one card picked from Jar A and one from Jar B. List the event 'both letters are the same'.",
+   "options": [
+    "{(I, I)}",
+    "{(I, I), (I, A)}",
+    "{(I, K), (I, A), (I, N)}",
+    "{(I, A)}"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2-13.1-13.4/S1_Q15.png"
+  },
+  {
+   "q": "Two coins are flipped. Find the probability of getting two heads.",
+   "options": [
+    "⁠3/4",
+    "⁠1/2",
+    "⁠1/3",
+    "⁠1/4"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A coin is flipped and a dice is thrown. Find the probability of getting a head and a number greater than 4.",
+   "options": [
+    "1/3",
+    "5/6",
+    "1/12",
+    "1/6"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Two fair dice are thrown. Find the probability that both numbers are the same.",
+   "options": [
+    "1/6",
+    "1/3",
+    "1/36",
+    "1/12"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A supermarket gives out 30 lucky draw coupons a day for 7 days, one coupon for every RM50 spent. Danial spends RM450. Find the probability that Danial wins the draw.",
+   "options": [
+    "⁠3/10",
+    "⁠1/210",
+    "⁠9/30",
+    "⁠3/70"
+   ],
+   "marks": 1
+  }
+ ]
+}

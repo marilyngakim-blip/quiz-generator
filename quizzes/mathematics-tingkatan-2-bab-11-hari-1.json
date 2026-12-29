@@ -1,0 +1,211 @@
+{
+ "id": "mathematics-tingkatan-2-bab-11-hari-1",
+ "title": "Mathematics Tingkatan 2 (Bab 11 Hari 1)",
+ "createdAt": "2026-12-29T09:00:00.000Z",
+ "questions": [
+  {
+   "q": "The point P after a transformation is written as",
+   "options": [
+    "P²",
+    "−P",
+    "2P",
+    "P′"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Two objects are congruent if they have the same",
+   "options": [
+    "position and orientation",
+    "shape only",
+    "size only",
+    "shape and size"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Before a transformation takes place, the original figure is called the",
+   "options": [
+    "image",
+    "vector",
+    "object",
+    "axis"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Point P moves 3 units to the right and 4 units upwards. Translation vectors are written [horizontal, vertical]. Write this translation in vector form.",
+   "options": [
+    "[−3, 4]",
+    "[4, 3]",
+    "[3, 4]",
+    "[3, −4]"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Find the translation that maps P (2, 9) to P' (3, 6).",
+   "options": [
+    "[1, −3]",
+    "[1, 3]",
+    "[−1, 3]",
+    "[5, 15]"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Based on the diagram, which shape is NOT congruent to A?",
+   "options": [
+    "P",
+    "S",
+    "R",
+    "Q"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q10.png"
+  },
+  {
+   "q": "Which transformation moves every point of an object through the same distance in the same direction?",
+   "options": [
+    "Rotation",
+    "Enlargement",
+    "Reflection",
+    "Translation"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The diagram shows shape A and shapes P, Q, R and S drawn on a grid. Which shape is the image of A under a translation?",
+   "options": [
+    "Q",
+    "P",
+    "S",
+    "R"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q10.png"
+  },
+  {
+   "q": "Pushing a drawer straight in is an example of a",
+   "options": [
+    "rotation",
+    "enlargement",
+    "translation",
+    "reflection"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A translation moves a point 5 units left and 2 units up. What is its vector in the form [right, up]?",
+   "options": [
+    "[2, −5]",
+    "[5, 2]",
+    "[−5, 2]",
+    "[5, −2]"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The diagram shows checker pieces A, B and C on a board. Agnes moves her piece from A to B. State this translation in the form [horizontal, vertical].",
+   "options": [
+    "[−4, 2]",
+    "[4, 2]",
+    "[2, −4]",
+    "[4, −2]"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q22.png"
+  },
+  {
+   "q": "K′ (−1, 5) is the image of K under the translation [3, −2]. Find K.",
+   "options": [
+    "(−4, 7)",
+    "(2, 3)",
+    "(4, −7)",
+    "(−4, 3)"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Triangle ABC is congruent to triangle PQR in the same order. AB = 6 cm, BC = 8 cm and AC = 9 cm. How long is QR?",
+   "options": [
+    "8 cm",
+    "6 cm",
+    "23 cm",
+    "9 cm"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Find the image of P (2, 1) under the translation [4, 3].",
+   "options": [
+    "(8, 3)",
+    "(6, 4)",
+    "(5, 5)",
+    "(−2, −2)"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Based on the diagram, which single translation moves the piece directly from A to C?",
+   "options": [
+    "[1, 4]",
+    "[1, −4]",
+    "[7, 0]",
+    "[−1, 4]"
+   ],
+   "marks": 1,
+   "image": "img/mathematics-tingkatan-2-11.1-11.3/S1_Q22.png"
+  },
+  {
+   "q": "A (1, 8) moves to A′ (5, 2). Find the translation.",
+   "options": [
+    "[−4, 6]",
+    "[4, −6]",
+    "[4, 6]",
+    "[6, 10]"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A square has corners (0, 0), (3, 0), (3, 3) and (0, 3). It is translated by [2, −1]. Which is NOT a corner of the image?",
+   "options": [
+    "(2, −1)",
+    "(5, −1)",
+    "(5, 3)",
+    "(2, 2)"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A robot moves [3, 5], then [−7, 2]. Which single translation brings it back to the start?",
+   "options": [
+    "[−4, −7]",
+    "[10, −3]",
+    "[−4, 7]",
+    "[4, −7]"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Why are all the floor tiles made by translating one tile congruent?",
+   "options": [
+    "The size and shape do not change",
+    "Every tile becomes smaller",
+    "Every tile turns by 90°",
+    "The colour does not change"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A shape is translated by [3, 2] and then by [−5, 4]. Which single translation gives the same final image?",
+   "options": [
+    "[−2, 6]",
+    "[−2, 2]",
+    "[−15, 8]",
+    "[8, −2]"
+   ],
+   "marks": 1
+  }
+ ]
+}

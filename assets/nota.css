@@ -308,3 +308,7 @@ html { scroll-behavior: smooth; }
 .n-baca.siap > b { white-space: normal; flex: 1; }
 .n-baca.siap a { flex: none; background: #1f8a7a; color: #fff; text-decoration: none; border-radius: 999px; padding: 11px 18px; }
 @media print { .n-baca { display: none; } }
+
+/* Nota di dalam kuiz (butang "Rujuk nota") */
+.rujukan .hero, .rujukan footer, .rujukan .n-links { display: none; }
+.rujukan main.nota { margin-top: 0; padding-top: 10px; }

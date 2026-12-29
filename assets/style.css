@@ -462,3 +462,16 @@ footer b { font-family: 'Fredoka', sans-serif; color: var(--orange); font-weight
   .gerak-roket::before, .gerak-roket::after { display: none; }
 }
 .kid .e { isolation: isolate; }
+
+/* Rujuk nota semasa menjawab kuiz */
+.q-nota { float: right; margin: -4px 0 6px 10px; min-height: 44px; padding: 8px 14px; border-radius: 999px; border: 2px solid var(--teal); background: #fff; color: var(--teal-d); font: inherit; font-weight: 800; cursor: pointer; }
+.q-nota:active { background: #eef8f6; }
+.q-nota ~ .q-text { clear: both; }
+.rujuk { position: fixed; inset: 0; z-index: 200; display: flex; flex-direction: column; background: var(--bg); }
+.rujuk[hidden] { display: none; }
+.rujuk-atas { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: calc(8px + env(safe-area-inset-top)) 12px 10px; background: #fff; border-bottom: 3px solid var(--teal); }
+.rujuk-atas b { min-width: 0; font-size: 1rem; }
+.rujuk-atas .btn { flex: none; width: auto; margin: 0; padding: 10px 14px; font-size: 1rem; }
+.rujuk iframe { flex: 1; width: 100%; border: 0; }
+.rujuk-buka { overflow: hidden; }
+@media print { .q-nota, .rujuk { display: none; } }

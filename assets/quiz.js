@@ -119,6 +119,46 @@
     return box;
   }
 
+  /* Rujuk nota semasa menjawab: nota dibuka di atas kuiz (bingkai), jadi jawapan dan nombor soalan tidak hilang. */
+  let panelNota = null;
+  function tutupNota() {
+    if (!panelNota || panelNota.box.hidden) return;
+    if ('speechSynthesis' in window) speechSynthesis.cancel();
+    try { panelNota.bingkai.contentWindow.speechSynthesis.cancel(); } catch (e) { /* abaikan */ }
+    panelNota.box.hidden = true;
+    document.body.classList.remove('rujuk-buka');
+    if (panelNota.dari) panelNota.dari.focus({ preventScroll: true });
+  }
+  function bukaNota(n, i, dari) {
+    if (!panelNota) {
+      const bingkai = el('iframe', { src: n.url, title: 'Nota ' + n.tajuk });
+      const tajuk = el('b'), tutup = el('button', { type: 'button', class: 'btn teal' });
+      tutup.addEventListener('click', tutupNota);
+      const box = el('div', { class: 'rujuk', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Nota' }, el('div', { class: 'rujuk-atas' }, tajuk, tutup), bingkai);
+      box.hidden = true;
+      document.body.append(box);
+      panelNota = { box, bingkai, tajuk, tutup };
+      // Butang kembali telefon dan Esc menutup nota, bukan keluar dari kuiz.
+      window.addEventListener('popstate', tutupNota);
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') tutupNota(); });
+    }
+    panelNota.dari = dari;
+    panelNota.tajuk.textContent = '📖 Nota ' + n.tajuk;
+    panelNota.tutup.textContent = '✕ Kembali ke Soalan ' + (i + 1);
+    panelNota.box.hidden = false;
+    document.body.classList.add('rujuk-buka');
+    panelNota.tutup.focus({ preventScroll: true });
+    if (!(history.state || {}).nota) history.pushState({ nota: 1 }, '');
+  }
+  async function butangNota(cards) {
+    const n = notaDari(await petaNota(), quizId);
+    if (n) cards.forEach((c, i) => {
+      const b = el('button', { type: 'button', class: 'q-nota', text: '📖 Rujuk nota' });
+      b.addEventListener('click', () => bukaNota(n, i, b));
+      c.prepend(b);
+    });
+  }
+
   /* Nota dahulu: cubaan pertama dikunci sehingga nota kuiz ini dibaca hari itu (misi-data.js: NOTA_DAHULU).
      Tidak dikunci jika tiada anak dipilih, kuiz tiada nota, atau kuiz sudah pernah dijawab. */
   async function notaBelum() {
@@ -209,6 +249,7 @@
     /* ---------- Satu soalan satu paparan ---------- */
     const N = quiz.questions.length;
     const cards = [...form.querySelectorAll('.q-card')];
+    butangNota(cards);
     let cur = 0;
     const bar = el('i');
     const barLabel = el('div', { class: 'progress-label' });  // "Soalan 2 / 28 · 1 dijawab"

@@ -2,6 +2,16 @@
 (function () {
   const { decorateHero, store, currentKid, bestKey, hariIni, bacaTanda, tambahTanda, segerakTanda, notaDibaca, subjectOf, levelOf } = window.KUIZ;
   const q = new URLSearchParams(location.search);
+  // Nota dibuka di atas kuiz (butang "Rujuk nota"): tanpa pengepala, penjejak bacaan dan pautan kuiz.
+  const RUJUK = window.self !== window.top;
+  if (RUJUK) {
+    document.documentElement.classList.add('rujukan');
+    // Pautan dalam halaman tidak menambah sejarah, supaya butang kembali terus ke kuiz.
+    document.addEventListener('click', e => {
+      const a = e.target.closest('a[href^="#"]'), s = a && document.getElementById(a.getAttribute('href').slice(1));
+      if (s && !e.defaultPrevented) { e.preventDefault(); s.scrollIntoView({ block: 'start' }); }
+    });
+  }
   const id = (q.get('id') || 'sains-tahun-3').replace(/[^a-z0-9.-]/g, '');
   const app = document.getElementById('app');
   const HAN = /[\u3400-\u9fff]/;
@@ -395,7 +405,7 @@
      Apabila semua bahagian siap: bintang nota (jika subjek ini misi hari ini) dan kuiz bab ini dibuka. */
   function jejak(data, b, hari, adaHari) {
     const kid = currentKid(), M = window.MISI || {};
-    if (!kid || !M.NOTA_DAHULU) return;
+    if (!kid || !M.NOTA_DAHULU || RUJUK) return;
     const kunci = id + '|' + b.n + (hari ? '|' + hari : ''), tarikh = hariIni();
     const minta = (q.get('kuiz') || '').replace(/[^\w.-]/g, '');
     const senarai = (hari ? [b.kuiz[hari - 1]] : b.kuiz).map(k => k.id || k);

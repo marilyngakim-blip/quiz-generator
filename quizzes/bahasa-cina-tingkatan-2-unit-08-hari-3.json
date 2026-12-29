@@ -1,0 +1,473 @@
+{
+ "id": "bahasa-cina-tingkatan-2-unit-08-hari-3",
+ "title": "Bahasa Cina Tingkatan 2 (Unit 08 Hari 3)",
+ "createdAt": "2026-12-29T13:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "元宵节人们常吃什么？",
+   "options": [
+    "月饼",
+    "粽子",
+    "汤圆",
+    "面包"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "kuih bulan",
+    "bak chang",
+    "tangyuan",
+    "roti"
+   ],
+   "optionsEn": [
+    "mooncakes",
+    "rice dumplings",
+    "glutinous rice balls",
+    "bread"
+   ],
+   "optionsPy": [
+    "yuè bǐng",
+    "zòng zi",
+    "tāng yuán",
+    "miàn bāo"
+   ],
+   "ms": "Apakah makanan biasa pada perayaan Yuanxiao?",
+   "en": "What do people usually eat at the Lantern Festival?",
+   "py": "yuán xiāo jié rén men cháng chī shén me"
+  },
+  {
+   "q": "《池上》的作者是谁？",
+   "options": [
+    "王维",
+    "辛弃疾",
+    "杜牧",
+    "白居易"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Wang Wei",
+    "Xin Qiji",
+    "Du Mu",
+    "Bai Juyi"
+   ],
+   "optionsEn": [
+    "Wang Wei",
+    "Xin Qiji",
+    "Du Mu",
+    "Bai Juyi"
+   ],
+   "optionsPy": [
+    "wáng wéi",
+    "xīn qì jí",
+    "dù mù",
+    "bái jū yì"
+   ],
+   "ms": "Siapakah penulis 《池上》?",
+   "en": "Who wrote 'On the Pond'?",
+   "py": "chí shàng de zuò zhě shì shuí"
+  },
+  {
+   "q": "根据《元宵节》一文，元宵节还有哪一个别名？",
+   "options": [
+    "中元节",
+    "重阳节",
+    "七夕节",
+    "上元节"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Pesta Hantu Lapar (Zhongyuan)",
+    "Pesta Chongyang",
+    "Pesta Qixi",
+    "Pesta Shangyuan"
+   ],
+   "optionsEn": [
+    "Ghost Festival (Zhongyuan)",
+    "Double Ninth Festival",
+    "Qixi Festival",
+    "Shangyuan Festival"
+   ],
+   "optionsPy": [
+    "zhōng yuán jié",
+    "chóng yáng jié",
+    "qī xī jié",
+    "shàng yuán jié"
+   ],
+   "py": "gēn jù yuán xiāo jié yì wén yuán xiāo jié hái yǒu nǎ yí gè bié míng",
+   "ms": "Menurut teks 《元宵节》, apakah nama lain bagi Chap Goh Mei?",
+   "en": "According to 'The Lantern Festival', what is another name for the festival?"
+  },
+  {
+   "q": "“倾囊相授”的意思是什么？",
+   "options": [
+    "把钱全部花完",
+    "把袋子送人",
+    "把会的全部教给别人",
+    "不肯教别人"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "menghabiskan semua wang",
+    "memberi beg kepada orang",
+    "mengajar semua yang diketahui",
+    "enggan mengajar"
+   ],
+   "optionsEn": [
+    "spend all one's money",
+    "give away a bag",
+    "teach everything one knows",
+    "refuse to teach"
+   ],
+   "optionsPy": [
+    "bǎ qián quán bù huā wán",
+    "bǎ dài zi sòng rén",
+    "bǎ huì de quán bù jiāo gěi bié rén",
+    "bù kěn jiāo bié rén"
+   ],
+   "ms": "Apakah maksud “倾囊相授”?",
+   "en": "What does “倾囊相授” mean?",
+   "py": "qīng náng xiāng shòu de yì si shì shén me"
+  },
+  {
+   "q": "《年糕》的作者是谁？",
+   "options": [
+    "尤今",
+    "蓉子",
+    "余秋雨",
+    "辛弃疾"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "You Jin",
+    "Rong Zi",
+    "Yu Qiuyu",
+    "Xin Qiji"
+   ],
+   "optionsEn": [
+    "You Jin",
+    "Rong Zi",
+    "Yu Qiuyu",
+    "Xin Qiji"
+   ],
+   "optionsPy": [
+    "yóu jīn",
+    "róng zi",
+    "yú qiū yǔ",
+    "xīn qì jí"
+   ],
+   "ms": "Siapakah penulis 《年糕》?",
+   "en": "Who wrote 'New Year Cake'?",
+   "py": "nián gāo de zuò zhě shì shuí"
+  },
+  {
+   "q": "“山僧对棋坐”中，两个和尚在做什么？",
+   "options": [
+    "下棋",
+    "念书",
+    "钓鱼",
+    "吃饭"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "bermain catur",
+    "membaca",
+    "memancing",
+    "makan"
+   ],
+   "optionsEn": [
+    "playing chess",
+    "studying",
+    "fishing",
+    "eating"
+   ],
+   "optionsPy": [
+    "xià qí",
+    "niàn shū",
+    "diào yú",
+    "chī fàn"
+   ],
+   "ms": "Apakah yang dibuat oleh dua sami dalam baris ini?",
+   "en": "What are the two monks doing?",
+   "py": "shān sēng duì qí zuò zhōng liǎng gè hé shàng zài zuò shén me"
+  },
+  {
+   "q": "元宵节在农历哪一天？",
+   "options": [
+    "七月初七",
+    "正月十五",
+    "八月十五",
+    "正月初一"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "hari ke-7 bulan ketujuh",
+    "hari ke-15 bulan pertama",
+    "hari ke-15 bulan kelapan",
+    "hari pertama bulan pertama"
+   ],
+   "optionsEn": [
+    "7th day of the seventh month",
+    "15th day of the first month",
+    "15th day of the eighth month",
+    "1st day of the first month"
+   ],
+   "optionsPy": [
+    "qī yuè chū qī",
+    "zhēng yuè shí wǔ",
+    "bā yuè shí wǔ",
+    "zhēng yuè chū yī"
+   ],
+   "ms": "Bilakah perayaan Yuanxiao mengikut kalendar Cina?",
+   "en": "When is the Lantern Festival in the lunar calendar?",
+   "py": "yuán xiāo jié zài nóng lì nǎ yì tiān"
+  },
+  {
+   "q": "做年糕用哪一种米？",
+   "options": [
+    "黑米",
+    "糯米",
+    "香米",
+    "糙米"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "beras hitam",
+    "beras pulut",
+    "beras wangi",
+    "beras perang"
+   ],
+   "optionsEn": [
+    "black rice",
+    "glutinous rice",
+    "fragrant rice",
+    "brown rice"
+   ],
+   "optionsPy": [
+    "hēi mǐ",
+    "nuò mǐ",
+    "xiāng mǐ",
+    "cāo mǐ"
+   ],
+   "ms": "Beras apakah yang digunakan untuk membuat kuih bakul?",
+   "en": "Which rice is used to make New Year cake?",
+   "py": "zuò nián gāo yòng nǎ yì zhǒng mǐ"
+  },
+  {
+   "q": "在《年糕》中，祖母不用市面现成的糯米粉，坚持自己磨，说明了什么？",
+   "options": [
+    "祖母喜欢用石磨运动",
+    "市面没有糯米粉出售",
+    "祖母做年糕很认真",
+    "祖母买不起糯米粉"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Nenek suka bersenam dengan batu kisar",
+    "Tepung pulut tidak dijual di pasaran",
+    "Nenek sangat bersungguh-sungguh membuat kuih bakul",
+    "Nenek tidak mampu membeli tepung pulut"
+   ],
+   "optionsEn": [
+    "She liked exercising with the millstone",
+    "No flour was sold in the market",
+    "Grandmother takes making the cake very seriously",
+    "She could not afford the flour"
+   ],
+   "optionsPy": [
+    "zǔ mǔ xǐ huan yòng shí mò yùn dòng",
+    "shì miàn méi yǒu nuò mǐ fěn chū shòu",
+    "zǔ mǔ zuò nián gāo hěn rèn zhēn",
+    "zǔ mǔ mǎi bù qǐ nuò mǐ fěn"
+   ],
+   "py": "zài nián gāo zhōng zǔ mǔ bú yòng shì miàn xiàn chéng de nuò mǐ fěn jiān chí zì jǐ mó shuō míng le shén me",
+   "ms": "Dalam 《年糕》, nenek tidak menggunakan tepung pulut siap dijual tetapi mengisar sendiri. Apakah yang ditunjukkan?",
+   "en": "In 'New Year Cake', Grandmother grinds her own rice instead of buying ready-made flour. What does this show?"
+  },
+  {
+   "q": "元宵节为什么又叫“灯节”？",
+   "options": [
+    "那天没有电",
+    "人们会赏花灯",
+    "灯最便宜",
+    "孩子要卖灯"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "tiada elektrik pada hari itu",
+    "orang melihat tanglung",
+    "lampu paling murah",
+    "kanak-kanak menjual lampu"
+   ],
+   "optionsEn": [
+    "there is no electricity",
+    "people admire lanterns",
+    "lamps are cheapest",
+    "children sell lamps"
+   ],
+   "optionsPy": [
+    "nà tiān méi yǒu diàn",
+    "rén men huì shǎng huā dēng",
+    "dēng zuì pián yi",
+    "hái zi yào mài dēng"
+   ],
+   "ms": "Mengapakah Yuanxiao juga dipanggil “灯节”?",
+   "en": "Why is it also called the “Lantern” Festival?",
+   "py": "yuán xiāo jié wèi shén me yòu jiào dēng jié"
+  },
+  {
+   "q": "糯米粉加水和糖搅匀以后，下一步是什么？",
+   "options": [
+    "倒进容器去蒸",
+    "用油炸",
+    "放进冰箱",
+    "马上吃掉"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "tuang ke bekas dan kukus",
+    "goreng dengan minyak",
+    "masukkan ke dalam peti sejuk",
+    "terus dimakan"
+   ],
+   "optionsEn": [
+    "pour into a container and steam",
+    "deep-fry it",
+    "put it in the fridge",
+    "eat it at once"
+   ],
+   "optionsPy": [
+    "dào jìn róng qì qù zhēng",
+    "yòng yóu zhá",
+    "fàng jìn bīng xiāng",
+    "mǎ shàng chī diào"
+   ],
+   "ms": "Selepas tepung pulut, air dan gula dikacau, apakah langkah seterusnya?",
+   "en": "After mixing the flour, water and sugar, what comes next?",
+   "py": "nuò mǐ fěn jiā shuǐ hé táng jiǎo yún yǐ hòu xià yí bù shì shén me"
+  },
+  {
+   "q": "《池上》用“时闻下子声”来写什么？",
+   "options": [
+    "天气的炎热",
+    "环境的安静",
+    "人们的吵架",
+    "比赛的紧张"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "cuaca panas",
+    "kesunyian persekitaran",
+    "orang bertengkar",
+    "pertandingan yang sengit"
+   ],
+   "optionsEn": [
+    "the hot weather",
+    "the quietness of the place",
+    "people quarrelling",
+    "the tension of the match"
+   ],
+   "optionsPy": [
+    "tiān qì de yán rè",
+    "huán jìng de ān jìng",
+    "rén men de chǎo jià",
+    "bǐ sài de jǐn zhāng"
+   ],
+   "ms": "Bunyi buah catur digunakan untuk menggambarkan apa?",
+   "en": "What does the sound of chess pieces help to show?",
+   "py": "chí shàng yòng shí wén xià zi shēng lái xiě shén me"
+  },
+  {
+   "q": "年轻人越来越少自己做年糕。哪个办法最能保存这个传统？",
+   "options": [
+    "跟长辈学做，再教给别人",
+    "过年不吃年糕",
+    "把食谱丢掉",
+    "只看图片"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "belajar daripada orang tua dan mengajar orang lain",
+    "tidak makan kuih bakul",
+    "membuang resipi",
+    "melihat gambar sahaja"
+   ],
+   "optionsEn": [
+    "learn from elders, then teach others",
+    "skip it at New Year",
+    "throw away the recipe",
+    "only look at pictures"
+   ],
+   "optionsPy": [
+    "gēn zhǎng bèi xué zuò zài jiāo gěi bié rén",
+    "guò nián bù chī nián gāo",
+    "bǎ shí pǔ diū diào",
+    "zhǐ kàn tú piàn"
+   ],
+   "ms": "Anak muda jarang membuat kuih bakul sendiri. Cara manakah terbaik untuk mengekalkannya?",
+   "en": "Fewer young people make New Year cake. Which best preserves the tradition?",
+   "py": "nián qīng rén yuè lái yuè shǎo zì jǐ zuò nián gāo nǎ ge bàn fǎ zuì néng bǎo cún zhè ge chuán tǒng"
+  },
+  {
+   "q": "小玲做功课只想快点交差，字写得很乱。祖母会怎样劝她？",
+   "options": [
+    "越快越好",
+    "叫朋友帮你做",
+    "不做也没关系",
+    "用心做，才能做好"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "makin cepat makin baik",
+    "suruh kawan buat",
+    "tidak buat pun tidak apa",
+    "buat dengan ikhlas, barulah menjadi"
+   ],
+   "optionsEn": [
+    "the faster the better",
+    "get a friend to do it",
+    "it is fine not to do it",
+    "do it sincerely to do it well"
+   ],
+   "optionsPy": [
+    "yuè kuài yuè hǎo",
+    "jiào péng yǒu bāng nǐ zuò",
+    "bú zuò yě méi guān xì",
+    "yòng xīn zuò cái néng zuò hǎo"
+   ],
+   "ms": "Xiao Ling membuat kerja sekolah dengan cincai. Apakah nasihat nenek dalam 《年糕》?",
+   "en": "Xiao Ling rushes her homework carelessly. What would the grandmother say?",
+   "py": "xiǎo líng zuò gōng kè zhǐ xiǎng kuài diǎn jiāo chāi zì xiě de hěn luàn zǔ mǔ huì zěn yàng quàn tā"
+  },
+  {
+   "q": "《年糕》中“你不诚心，便做不成它”成了作者的处世哲学。下列哪一种做法最符合这句话？",
+   "options": [
+    "小明草草完成作业了事",
+    "小强把工作推给别人做",
+    "小华用心练字，书法大进",
+    "小丽为了得奖抄袭作文"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Xiao Ming menyiapkan kerja rumah sambil lewa",
+    "Xiao Qiang menolak tugasnya kepada orang lain",
+    "Xiao Hua berlatih menulis dengan tekun dan tulisannya bertambah baik",
+    "Xiao Li meniru karangan untuk menang"
+   ],
+   "optionsEn": [
+    "Xiao Ming rushes through his homework",
+    "Xiao Qiang pushes his work onto others",
+    "Xiao Hua practises calligraphy wholeheartedly and improves greatly",
+    "Xiao Li copies an essay to win"
+   ],
+   "optionsPy": [
+    "xiǎo míng cǎo cǎo wán chéng zuò yè liǎo shì",
+    "xiǎo qiáng bǎ gōng zuò tuī gěi bié rén zuò",
+    "xiǎo huá yòng xīn liàn zì shū fǎ dà jìn",
+    "xiǎo lì wèi le dé jiǎng chāo xí zuò wén"
+   ],
+   "py": "nián gāo zhōng nǐ bù chéng xīn biàn zuò bù chéng tā chéng le zuò zhě de chǔ shì zhé xué xià liè nǎ yì zhǒng zuò fǎ zuì fú hé zhè jù huà",
+   "ms": "Dalam 《年糕》, “Jika tidak ikhlas, kamu tidak dapat membuatnya” menjadi falsafah hidup pengarang. Tindakan manakah paling sesuai dengan kata-kata ini?",
+   "en": "In 'New Year Cake', “If you are not sincere, you cannot make it” became the author's life philosophy. Which action best fits this saying?"
+  }
+ ]
+}

@@ -1,0 +1,473 @@
+{
+ "id": "bahasa-cina-tingkatan-2-unit-01-hari-1",
+ "title": "Bahasa Cina Tingkatan 2 (Unit 01 Hari 1)",
+ "createdAt": "2026-12-29T13:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "在《丑石》中，那块丑石原来是什么？",
+   "options": [
+    "一块大青石",
+    "一块汉白玉",
+    "一块陨石",
+    "一块磨刀石"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "sebongkah batu biru besar",
+    "sebongkah marmar putih",
+    "sebuah meteorit",
+    "sebiji batu pengasah"
+   ],
+   "optionsEn": [
+    "a large bluestone",
+    "a piece of white marble",
+    "a meteorite",
+    "a whetstone"
+   ],
+   "optionsPy": [
+    "yí kuài dà qīng shí",
+    "yí kuài hàn bái yù",
+    "yí kuài yǔn shí",
+    "yí kuài mó dāo shí"
+   ],
+   "py": "zài chǒu shí zhōng nà kuài chǒu shí yuán lái shì shén me",
+   "ms": "Dalam 《丑石》, batu hodoh itu sebenarnya apa?",
+   "en": "In 'The Ugly Stone', what was the ugly stone actually?"
+  },
+  {
+   "q": "“燕子去了，有再来的时候；杨柳枯了，有再青的时候”运用了什么修辞手法？",
+   "options": [
+    "设问",
+    "夸张",
+    "排比",
+    "对比"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "soal jawab sendiri",
+    "hiperbola",
+    "penjajaran (ayat selari)",
+    "perbandingan kontras"
+   ],
+   "optionsEn": [
+    "self-answered question",
+    "hyperbole",
+    "parallelism",
+    "contrast"
+   ],
+   "optionsPy": [
+    "shè wèn",
+    "kuā zhāng",
+    "pái bǐ",
+    "duì bǐ"
+   ],
+   "py": "yàn zi qù le yǒu zài lái de shí hou yáng liǔ kū le yǒu zài qīng de shí hou yùn yòng le shén me xiū cí shǒu fǎ",
+   "ms": "Ayat “Burung layang-layang pergi, ada masanya kembali; pohon willow layu, ada masanya hijau semula” menggunakan gaya bahasa apa?",
+   "en": "“Swallows leave, yet return; willows wither, yet turn green again” uses which rhetorical device?"
+  },
+  {
+   "q": "在《匆匆》中，“挪移”的意思是什么？",
+   "options": [
+    "移动",
+    "旋转",
+    "停留",
+    "消失"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "bergerak / beralih",
+    "berputar",
+    "berhenti / tinggal",
+    "hilang"
+   ],
+   "optionsEn": [
+    "to move / shift",
+    "to rotate",
+    "to stay",
+    "to disappear"
+   ],
+   "optionsPy": [
+    "yí dòng",
+    "xuán zhuǎn",
+    "tíng liú",
+    "xiāo shī"
+   ],
+   "py": "zài cōng cōng zhōng nuó yí de yì si shì shén me",
+   "ms": "Dalam 《匆匆》, apakah maksud “挪移”?",
+   "en": "In 'Hurry', what does “挪移” mean?"
+  },
+  {
+   "q": "《匆匆》的作者是谁？",
+   "options": [
+    "刘禹锡",
+    "贾平凹",
+    "许地山",
+    "朱自清"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Liu Yuxi",
+    "Jia Pingwa",
+    "Xu Dishan",
+    "Zhu Ziqing"
+   ],
+   "optionsEn": [
+    "Liu Yuxi",
+    "Jia Pingwa",
+    "Xu Dishan",
+    "Zhu Ziqing"
+   ],
+   "optionsPy": [
+    "liú yǔ xī",
+    "jiǎ píng wā",
+    "xǔ dì shān",
+    "zhū zì qīng"
+   ],
+   "py": "cōng cōng de zuò zhě shì shuí",
+   "ms": "Siapakah pengarang 《匆匆》(Tergesa-gesa)?",
+   "en": "Who is the author of 'Hurry' (《匆匆》)?"
+  },
+  {
+   "q": "《匆匆》写的主要是什么？",
+   "options": [
+    "友情",
+    "战争",
+    "食物",
+    "时间"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "persahabatan",
+    "perang",
+    "makanan",
+    "masa"
+   ],
+   "optionsEn": [
+    "friendship",
+    "war",
+    "food",
+    "time"
+   ],
+   "optionsPy": [
+    "yǒu qíng",
+    "zhàn zhēng",
+    "shí wù",
+    "shí jiān"
+   ],
+   "ms": "Apakah yang ditulis dalam 《匆匆》?",
+   "en": "What is 'Hurry' mainly about?",
+   "py": "cōng cōng xiě de zhǔ yào shì shén me"
+  },
+  {
+   "q": "“过去的日子如轻烟，被微风吹散了”运用了什么修辞手法？",
+   "options": [
+    "对比",
+    "比喻",
+    "拟人",
+    "设问"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "perbandingan kontras",
+    "perumpamaan / metafora",
+    "personifikasi",
+    "soal jawab sendiri"
+   ],
+   "optionsEn": [
+    "contrast",
+    "simile / metaphor",
+    "personification",
+    "self-answered question"
+   ],
+   "optionsPy": [
+    "duì bǐ",
+    "bǐ yù",
+    "nǐ rén",
+    "shè wèn"
+   ],
+   "py": "guò qù de rì zi rú qīng yān bèi wēi fēng chuī sàn le yùn yòng le shén me xiū cí shǒu fǎ",
+   "ms": "Ayat “Hari-hari yang lalu bagai asap nipis, ditiup angin hingga hilang” menggunakan gaya bahasa apa?",
+   "en": "“The past days are like light smoke, blown away by a breeze” uses which rhetorical device?"
+  },
+  {
+   "q": "“徘徊”的意思是什么？",
+   "options": [
+    "大声哭",
+    "快速飞",
+    "来回走动",
+    "安静睡"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "menangis kuat",
+    "terbang laju",
+    "berjalan ke sana sini",
+    "tidur senyap"
+   ],
+   "optionsEn": [
+    "cry loudly",
+    "fly fast",
+    "walk back and forth",
+    "sleep quietly"
+   ],
+   "optionsPy": [
+    "dà shēng kū",
+    "kuài sù fēi",
+    "lái huí zǒu dòng",
+    "ān jìng shuì"
+   ],
+   "ms": "Apakah maksud “徘徊”?",
+   "en": "What does “徘徊” mean?",
+   "py": "pái huái de yì si shì shén me"
+  },
+  {
+   "q": "《丑石》的作者是谁？",
+   "options": [
+    "家贤",
+    "许地山",
+    "朱自清",
+    "贾平凹"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Jia Xian",
+    "Xu Dishan",
+    "Zhu Ziqing",
+    "Jia Pingwa"
+   ],
+   "optionsEn": [
+    "Jia Xian",
+    "Xu Dishan",
+    "Zhu Ziqing",
+    "Jia Pingwa"
+   ],
+   "optionsPy": [
+    "jiā xián",
+    "xǔ dì shān",
+    "zhū zì qīng",
+    "jiǎ píng āo"
+   ],
+   "ms": "Siapakah penulis 《丑石》?",
+   "en": "Who wrote 'The Ugly Stone'?",
+   "py": "chǒu shí de zuò zhě shì shuí"
+  },
+  {
+   "q": "在《丑石》中，奶奶和“我”为什么脸红了？",
+   "options": [
+    "因为天气太热",
+    "为以貌取物感到惭愧",
+    "因为被天文学家责骂了",
+    "因为丑石被人运走"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "kerana cuaca terlalu panas",
+    "malu kerana menilai sesuatu dari rupa",
+    "kerana dimarahi ahli astronomi",
+    "kerana batu itu dibawa pergi"
+   ],
+   "optionsEn": [
+    "because the weather was too hot",
+    "ashamed of judging by appearance",
+    "because the astronomer scolded them",
+    "because the stone was taken away"
+   ],
+   "optionsPy": [
+    "yīn wèi tiān qì tài rè",
+    "wèi yǐ mào qǔ wù gǎn dào cán kuì",
+    "yīn wèi bèi tiān wén xué jiā zé mà le",
+    "yīn wèi chǒu shí bèi rén yùn zǒu"
+   ],
+   "py": "zài chǒu shí zhōng nǎi nai hé wǒ wèi shén me liǎn hóng le",
+   "ms": "Dalam 《丑石》, mengapakah muka nenek dan “saya” menjadi merah?",
+   "en": "In 'The Ugly Stone', why did grandmother and the narrator blush?"
+  },
+  {
+   "q": "是谁发现丑石的价值？",
+   "options": [
+    "老师",
+    "农夫",
+    "天文学家",
+    "奶奶"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "guru",
+    "petani",
+    "ahli astronomi",
+    "nenek"
+   ],
+   "optionsEn": [
+    "a teacher",
+    "a farmer",
+    "an astronomer",
+    "Grandma"
+   ],
+   "optionsPy": [
+    "lǎo shī",
+    "nóng fū",
+    "tiān wén xué jiā",
+    "nǎi nǎi"
+   ],
+   "ms": "Siapakah yang menemui nilai batu hodoh itu?",
+   "en": "Who discovered the value of the ugly stone?",
+   "py": "shì shuí fā xiàn chǒu shí de jià zhí"
+  },
+  {
+   "q": "在《丑石》中，作者写汉白玉和大青石，目的是什么？",
+   "options": [
+    "反衬丑石的丑和无用",
+    "赞美汉白玉的洁白细腻",
+    "介绍村子的特产",
+    "说明丑石从哪里来"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "menonjolkan kehodohan dan ketidakgunaan batu itu secara kontras",
+    "memuji keindahan marmar putih",
+    "memperkenalkan hasil istimewa kampung",
+    "menerangkan asal-usul batu hodoh"
+   ],
+   "optionsEn": [
+    "to contrast and highlight the stone's ugliness and uselessness",
+    "to praise the beauty of white marble",
+    "to introduce the village's specialties",
+    "to explain where the stone came from"
+   ],
+   "optionsPy": [
+    "fǎn chèn chǒu shí de chǒu hé wú yòng",
+    "zàn měi hàn bái yù de jié bái xì nì",
+    "jiè shào cūn zi de tè chǎn",
+    "shuō míng chǒu shí cóng nǎ lǐ lái"
+   ],
+   "py": "zài chǒu shí zhōng zuò zhě xiě hàn bái yù hé dà qīng shí mù dì shì shén me",
+   "ms": "Dalam 《丑石》, apakah tujuan penulis menyebut marmar putih dan batu biru besar?",
+   "en": "In 'The Ugly Stone', why does the author mention white marble and bluestone?"
+  },
+  {
+   "q": "作者把过去的日子比作什么？",
+   "options": [
+    "一块石头",
+    "一滴水",
+    "一本书",
+    "一朵花"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "seketul batu",
+    "setitik air",
+    "sebuah buku",
+    "sekuntum bunga"
+   ],
+   "optionsEn": [
+    "a stone",
+    "a drop of water",
+    "a book",
+    "a flower"
+   ],
+   "optionsPy": [
+    "yí kuài shí tou",
+    "yì dī shuǐ",
+    "yì běn shū",
+    "yì duǒ huā"
+   ],
+   "ms": "Penulis mengibaratkan hari-hari lalu sebagai apa?",
+   "en": "What does the author compare past days to?",
+   "py": "zuò zhě bǎ guò qù de rì zi bǐ zuò shén me"
+  },
+  {
+   "q": "《匆匆》主要想提醒读者什么？",
+   "options": [
+    "珍惜时光，珍惜生命",
+    "欣赏春天的美景",
+    "回忆童年的趣事",
+    "早睡早起身体才会好"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "hargai masa dan nyawa",
+    "menikmati keindahan musim bunga",
+    "mengimbau kenangan zaman kanak-kanak",
+    "tidur awal bangun awal untuk kesihatan"
+   ],
+   "optionsEn": [
+    "treasure time and life",
+    "enjoy the beauty of spring",
+    "recall childhood fun",
+    "early to bed and early to rise"
+   ],
+   "optionsPy": [
+    "zhēn xī shí guāng zhēn xī shēng mìng",
+    "xīn shǎng chūn tiān de měi jǐng",
+    "huí yì tóng nián de qù shì",
+    "zǎo shuì zǎo qǐ shēn tǐ cái huì hǎo"
+   ],
+   "py": "cōng cōng zhǔ yào xiǎng tí xǐng dú zhě shén me",
+   "ms": "Apakah yang ingin diingatkan oleh 《匆匆》 kepada pembaca?",
+   "en": "What does 'Hurry' mainly remind readers of?"
+  },
+  {
+   "q": "新同学不爱说话，大家说他笨。《丑石》会怎样提醒他们？",
+   "options": [
+    "说话越多越好",
+    "不要和他说话",
+    "石头最漂亮",
+    "不要只看外表"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "lebih banyak bercakap lebih baik",
+    "jangan bercakap dengannya",
+    "batu paling cantik",
+    "jangan nilai rupa luar sahaja"
+   ],
+   "optionsEn": [
+    "talking more is better",
+    "do not talk to him",
+    "stones are the prettiest",
+    "do not judge by appearance"
+   ],
+   "optionsPy": [
+    "shuō huà yuè duō yuè hǎo",
+    "bú yào hé tā shuō huà",
+    "shí tou zuì piào liang",
+    "bú yào zhǐ kàn wài biǎo"
+   ],
+   "ms": "Rakan baharu pendiam, semua kata dia lemah. Apakah peringatan daripada 《丑石》?",
+   "en": "A new classmate is quiet and called stupid. What would 'The Ugly Stone' remind them?",
+   "py": "xīn tóng xué bú ài shuō huà dà jiā shuō tā bèn chǒu shí huì zěn yàng tí xǐng tā men"
+  },
+  {
+   "q": "《丑石》用了“先抑后扬”。这是什么意思？",
+   "options": [
+    "先写不好，后写好",
+    "先写好，后写不好",
+    "只写坏的",
+    "只写好的"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "tulis yang buruk dahulu, kemudian yang baik",
+    "tulis yang baik dahulu, kemudian yang buruk",
+    "tulis yang buruk sahaja",
+    "tulis yang baik sahaja"
+   ],
+   "optionsEn": [
+    "bad points first, then good",
+    "good points first, then bad",
+    "only bad points",
+    "only good points"
+   ],
+   "optionsPy": [
+    "xiān xiě bù hǎo hòu xiě hǎo",
+    "xiān xiě hǎo hòu xiě bù hǎo",
+    "zhǐ xiě huài de",
+    "zhǐ xiě hǎo de"
+   ],
+   "ms": "《丑石》 menggunakan “先抑后扬”. Apakah maksudnya?",
+   "en": "'The Ugly Stone' uses “先抑后扬”. What does this mean?",
+   "py": "chǒu shí yòng le xiān yì hòu yáng zhè shì shén me yì si"
+  }
+ ]
+}

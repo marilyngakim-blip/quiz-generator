@@ -1,0 +1,473 @@
+{
+ "id": "bahasa-cina-tingkatan-2-unit-04-hari-2",
+ "title": "Bahasa Cina Tingkatan 2 (Unit 04 Hari 2)",
+ "createdAt": "2026-12-29T13:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "《从百草园到三味书屋》的作者是谁？",
+   "options": [
+    "斯卡德",
+    "曹禺",
+    "鲁迅",
+    "林海音"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Scudder",
+    "Cao Yu",
+    "Lu Xun",
+    "Lin Haiyin"
+   ],
+   "optionsEn": [
+    "Scudder",
+    "Cao Yu",
+    "Lu Xun",
+    "Lin Haiyin"
+   ],
+   "optionsPy": [
+    "sī kǎ dé",
+    "cáo yú",
+    "lǔ xùn",
+    "lín hǎi yīn"
+   ],
+   "py": "cóng bǎi cǎo yuán dào sān wèi shū wū de zuò zhě shì shuí",
+   "ms": "Siapakah pengarang \"Dari Taman Seratus Herba ke Bilik Darjah Tiga Rasa\"?",
+   "en": "Who wrote \"From the Hundred-Herb Garden to the Three Flavours Study\"?"
+  },
+  {
+   "q": "孙康借什么光读书？",
+   "options": [
+    "灯光",
+    "萤火虫的光",
+    "雪光",
+    "月光"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "lampu",
+    "kelip-kelip",
+    "pantulan salji",
+    "bulan"
+   ],
+   "optionsEn": [
+    "lamplight",
+    "fireflies",
+    "light reflected off snow",
+    "moonlight"
+   ],
+   "optionsPy": [
+    "dēng guāng",
+    "yíng huǒ chóng de guāng",
+    "xuě guāng",
+    "yuè guāng"
+   ],
+   "ms": "Sun Kang membaca dengan cahaya apa?",
+   "en": "What light did Sun Kang read by?",
+   "py": "sūn kāng jiè shén me guāng dú shū"
+  },
+  {
+   "q": "在《阿加西斯教授的观察课》中，教授让“我”观察什么？",
+   "options": [
+    "泡在酒精里的鱼",
+    "实验室里的化石",
+    "玻璃瓶里的青蛙",
+    "标本架上的昆虫"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Seekor ikan yang direndam dalam alkohol",
+    "Fosil di makmal",
+    "Katak dalam balang kaca",
+    "Serangga di rak spesimen"
+   ],
+   "optionsEn": [
+    "A fish preserved in alcohol",
+    "A fossil in the laboratory",
+    "A frog in a glass jar",
+    "An insect on the specimen shelf"
+   ],
+   "optionsPy": [
+    "pào zài jiǔ jīng lǐ de yú",
+    "shí yàn shì lǐ de huà shí",
+    "bō lí píng lǐ de qīng wā",
+    "biāo běn jià shàng de kūn chóng"
+   ],
+   "py": "zài ā jiā xī sī jiào shòu de guān chá kè zhōng jiào shòu ràng wǒ guān chá shén me",
+   "ms": "Dalam \"Kelas Pemerhatian Profesor Agassiz\", apakah yang disuruh profesor untuk \"saya\" perhatikan?",
+   "en": "In \"Professor Agassiz's Observation Lesson\", what did the professor ask the narrator to observe?"
+  },
+  {
+   "q": "“凿壁偷光”的主角是谁？",
+   "options": [
+    "匡衡",
+    "孙康",
+    "李贺",
+    "苏秦"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Kuang Heng",
+    "Sun Kang",
+    "Li He",
+    "Su Qin"
+   ],
+   "optionsEn": [
+    "Kuang Heng",
+    "Sun Kang",
+    "Li He",
+    "Su Qin"
+   ],
+   "optionsPy": [
+    "kuāng héng",
+    "sūn kāng",
+    "lǐ hè",
+    "sū qín"
+   ],
+   "ms": "Siapakah watak dalam “凿壁偷光”?",
+   "en": "Who is the main figure of “凿壁偷光”?",
+   "py": "záo bì tōu guāng de zhǔ jué shì shuí"
+  },
+  {
+   "q": "根据“课文知识”，晋朝的车胤夏夜借着什么光亮读书？",
+   "options": [
+    "邻居的灯光",
+    "月亮的光",
+    "萤火虫的光",
+    "白雪的反光"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Cahaya lampu jiran",
+    "Cahaya bulan",
+    "Cahaya kelip-kelip",
+    "Pantulan cahaya salji"
+   ],
+   "optionsEn": [
+    "The neighbour's lamplight",
+    "Moonlight",
+    "Light from fireflies",
+    "Light reflected off snow"
+   ],
+   "optionsPy": [
+    "lín jū de dēng guāng",
+    "yuè liàng de guāng",
+    "yíng huǒ chóng de guāng",
+    "bái xuě de fǎn guāng"
+   ],
+   "py": "gēn jù kè wén zhī shí jìn cháo de chē yìn xià yè jiè zhe shén me guāng liàng dú shū",
+   "ms": "Menurut \"Pengetahuan Teks\", Che Yin dari Dinasti Jin membaca pada malam musim panas dengan cahaya apa?",
+   "en": "According to \"Text Knowledge\", by what light did Che Yin of the Jin dynasty read on summer nights?"
+  },
+  {
+   "q": "“兴致勃勃”的意思是什么？",
+   "options": [
+    "很疲倦",
+    "很难过",
+    "很有兴趣",
+    "很害怕"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "sangat letih",
+    "sangat sedih",
+    "penuh minat",
+    "sangat takut"
+   ],
+   "optionsEn": [
+    "very tired",
+    "very sad",
+    "full of interest",
+    "very scared"
+   ],
+   "optionsPy": [
+    "hěn pí juàn",
+    "hěn nán guò",
+    "hěn yǒu xìng qù",
+    "hěn hài pà"
+   ],
+   "ms": "Apakah maksud “兴致勃勃”?",
+   "en": "What does “兴致勃勃” mean?",
+   "py": "xìng zhì bó bó de yì si shì shén me"
+  },
+  {
+   "q": "教授叫学生做的第一件事是什么？",
+   "options": [
+    "打扫",
+    "观察",
+    "背书",
+    "写作文"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "menyapu",
+    "memerhati",
+    "menghafal",
+    "menulis karangan"
+   ],
+   "optionsEn": [
+    "clean up",
+    "observe",
+    "memorise",
+    "write an essay"
+   ],
+   "optionsPy": [
+    "dǎ sǎo",
+    "guān chá",
+    "bèi shū",
+    "xiě zuò wén"
+   ],
+   "ms": "Apakah perkara pertama yang disuruh oleh profesor?",
+   "en": "What was the first thing the professor told the student to do?",
+   "py": "jiāo shòu jiào xué shēng zuò de dì yī jiàn shì shì shén me"
+  },
+  {
+   "q": "在《阿加西斯教授的观察课》中，“十分钟”“半个小时”“一个小时”“又一个小时”的写法突显了什么？",
+   "options": [
+    "等待漫长，“我”很厌烦",
+    "鱼的身体部位非常多",
+    "教授的工作十分忙碌",
+    "“我”观察得非常快速"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Penantian yang lama dan rasa bosan \"saya\"",
+    "Ikan itu mempunyai banyak bahagian",
+    "Profesor sangat sibuk",
+    "\"Saya\" memerhati dengan sangat pantas"
+   ],
+   "optionsEn": [
+    "The long wait and the narrator's boredom",
+    "The fish had many body parts",
+    "The professor was very busy",
+    "The narrator observed very quickly"
+   ],
+   "optionsPy": [
+    "děng dài màn cháng wǒ hěn yàn fán",
+    "yú de shēn tǐ bù wèi fēi cháng duō",
+    "jiào shòu de gōng zuò shí fēn máng lù",
+    "wǒ guān chá de fēi cháng kuài sù"
+   ],
+   "py": "zài ā jiā xī sī jiào shòu de guān chá kè zhōng shí fēn zhōng bàn gè xiǎo shí yí gè xiǎo shí yòu yí gè xiǎo shí de xiě fǎ tū xiǎn le shén me",
+   "ms": "Dalam \"Kelas Pemerhatian Profesor Agassiz\", cara menulis \"sepuluh minit\", \"setengah jam\", \"sejam\", \"sejam lagi\" menonjolkan apa?",
+   "en": "In \"Professor Agassiz's Observation Lesson\", what does the sequence \"ten minutes, half an hour, an hour, another hour\" emphasise?"
+  },
+  {
+   "q": "李贺的锦囊用来装什么？",
+   "options": [
+    "金钱",
+    "随时写下的诗句",
+    "草药",
+    "食物"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "wang",
+    "baris puisi yang dicatat",
+    "herba",
+    "makanan"
+   ],
+   "optionsEn": [
+    "money",
+    "lines of poetry he jotted down",
+    "herbs",
+    "food"
+   ],
+   "optionsPy": [
+    "jīn qián",
+    "suí shí xiě xià de shī jù",
+    "cǎo yào",
+    "shí wù"
+   ],
+   "ms": "Uncang Li He digunakan untuk menyimpan apa?",
+   "en": "What did Li He keep in his bag?",
+   "py": "lǐ hè de jǐn náng yòng lái zhuāng shén me"
+  },
+  {
+   "q": "苏秦和孙敬的故事叫什么？",
+   "options": [
+    "刺股悬梁",
+    "囊萤映雪",
+    "刻舟求剑",
+    "凿壁偷光"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "cucuk paha, ikat rambut (刺股悬梁)",
+    "kelip-kelip dan salji (囊萤映雪)",
+    "menanda perahu (刻舟求剑)",
+    "tebuk dinding (凿壁偷光)"
+   ],
+   "optionsEn": [
+    "“刺股悬梁”",
+    "“囊萤映雪”",
+    "“刻舟求剑”",
+    "“凿壁偷光”"
+   ],
+   "optionsPy": [
+    "cì gǔ xuán liáng",
+    "náng yíng yìng xuě",
+    "kè zhōu qiú jiàn",
+    "záo bì tōu guāng"
+   ],
+   "ms": "Apakah nama kisah Su Qin dan Sun Jing?",
+   "en": "What is the story of Su Qin and Sun Jing called?",
+   "py": "sū qín hé sūn jìng de gù shì jiào shén me"
+  },
+  {
+   "q": "《阿加西斯教授的观察课》主要说明了什么道理？",
+   "options": [
+    "学科学必须用精密仪器",
+    "老师应该时时陪着学生",
+    "研究鱼类是最有趣的",
+    "仔细观察是学习的关键"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Belajar sains mesti guna alat canggih",
+    "Guru mesti sentiasa menemani murid",
+    "Mengkaji ikan paling menarik",
+    "Pemerhatian yang teliti ialah kunci pembelajaran"
+   ],
+   "optionsEn": [
+    "Science needs precise instruments",
+    "Teachers should always stay with students",
+    "Studying fish is the most interesting",
+    "Careful observation is the key to learning"
+   ],
+   "optionsPy": [
+    "xué kē xué bì xū yòng jīng mì yí qì",
+    "lǎo shī yīng gāi shí shí péi zhe xué shēng",
+    "yán jiū yú lèi shì zuì yǒu qù de",
+    "zǐ xì guān chá shì xué xí de guān jiàn"
+   ],
+   "py": "ā jiā xī sī jiào shòu de guān chá kè zhǔ yào shuō míng le shén me dào lǐ",
+   "ms": "Apakah pengajaran utama \"Kelas Pemerhatian Profesor Agassiz\"?",
+   "en": "What is the main lesson of \"Professor Agassiz's Observation Lesson\"?"
+  },
+  {
+   "q": "“我”用什么方法发现了鱼的新特征？",
+   "options": [
+    "看电视",
+    "问同学",
+    "把鱼煮熟",
+    "把鱼画下来"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "menonton televisyen",
+    "bertanya rakan",
+    "memasak ikan itu",
+    "melukis ikan itu"
+   ],
+   "optionsEn": [
+    "by watching TV",
+    "by asking classmates",
+    "by cooking it",
+    "by drawing it"
+   ],
+   "optionsPy": [
+    "kàn diàn shì",
+    "wèn tóng xué",
+    "bǎ yú zhǔ shú",
+    "bǎ yú huà xià lái"
+   ],
+   "ms": "Bagaimanakah \"saya\" menemui ciri baharu ikan itu?",
+   "en": "How did \"I\" discover new features of the fish?",
+   "py": "wǒ yòng shén me fāng fǎ fā xiàn le yú de xīn tè zhēng"
+  },
+  {
+   "q": "李华写作文时常说没有材料可写。参考李贺和梅尧臣的故事，他应该怎么做？",
+   "options": [
+    "抄写范文中的好句",
+    "随时记下所见所感",
+    "考试前背熟范文",
+    "请同学替他写作文"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Menyalin ayat menarik daripada karangan contoh",
+    "Mencatat apa yang dilihat dan dirasai pada bila-bila masa",
+    "Menghafal karangan contoh sebelum peperiksaan",
+    "Meminta rakan menulis untuknya"
+   ],
+   "optionsEn": [
+    "Copy good sentences from model essays",
+    "Note down what he sees and feels at any time",
+    "Memorise model essays before exams",
+    "Ask a classmate to write it for him"
+   ],
+   "optionsPy": [
+    "chāo xiě fàn wén zhōng de hǎo jù",
+    "suí shí jì xià suǒ jiàn suǒ gǎn",
+    "kǎo shì qián bèi shú fàn wén",
+    "qǐng tóng xué tì tā xiě zuò wén"
+   ],
+   "py": "lǐ huá xiě zuò wén shí cháng shuō méi yǒu cái liào kě xiě cān kǎo lǐ hè hé méi yáo chén de gù shì tā yīng gāi zěn me zuò",
+   "ms": "Li Hua sering berkata dia tiada bahan untuk menulis karangan. Berdasarkan kisah Li He dan Mei Yaochen, apakah yang patut dilakukannya?",
+   "en": "Li Hua often says he has nothing to write about in compositions. Based on the stories of Li He and Mei Yaochen, what should he do?"
+  },
+  {
+   "q": "今天有电灯，我们应学习“凿壁偷光”的什么？",
+   "options": [
+    "在墙上打洞",
+    "借邻居的电",
+    "晚上不睡觉",
+    "克服困难、努力学习的精神"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "menebuk dinding",
+    "menggunakan elektrik jiran",
+    "tidak tidur malam",
+    "semangat belajar walaupun susah"
+   ],
+   "optionsEn": [
+    "making holes in walls",
+    "using a neighbour's electricity",
+    "not sleeping at night",
+    "the spirit of studying despite hardship"
+   ],
+   "optionsPy": [
+    "zài qiáng shàng dǎ dòng",
+    "jiè lín jū de diàn",
+    "wǎn shàng bú shuì jiào",
+    "kè fú kùn nán nǔ lì xué xí de jīng shén"
+   ],
+   "ms": "Kini ada lampu elektrik. Apakah yang patut dicontohi daripada “凿壁偷光”?",
+   "en": "We have electric lights now. What should we learn from “凿壁偷光”?",
+   "py": "jīn tiān yǒu diàn dēng wǒ men yīng xué xí záo bì tōu guāng de shén me"
+  },
+  {
+   "q": "你要写一篇关于蚂蚁的报告。学教授的方法，最好先做什么？",
+   "options": [
+    "请妈妈写",
+    "随便猜一猜",
+    "抄网上的文章",
+    "仔细看蚂蚁并画下来"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "meminta ibu menulis",
+    "meneka sahaja",
+    "menyalin dari Internet",
+    "memerhati semut dan melukisnya"
+   ],
+   "optionsEn": [
+    "ask mother to write it",
+    "just guess",
+    "copy an online article",
+    "watch ants closely and draw them"
+   ],
+   "optionsPy": [
+    "qǐng mā mā xiě",
+    "suí biàn cāi yì cāi",
+    "chāo wǎng shàng de wén zhāng",
+    "zǐ xì kàn mǎ yǐ bìng huà xià lái"
+   ],
+   "ms": "Kamu mahu menulis laporan tentang semut. Mengikut cara profesor, apakah langkah pertama?",
+   "en": "You are writing a report on ants. Following the professor, what should you do first?",
+   "py": "nǐ yào xiě yì piān guān yú mǎ yǐ de bào gào xué jiāo shòu de fāng fǎ zuì hǎo xiān zuò shén me"
+  }
+ ]
+}

@@ -1,473 +1,473 @@
 {
-  "id": "bahasa-cina-tingkatan-2-unit-5",
-  "title": "Bahasa Cina Tingkatan 2 (Unit 5)",
-  "createdAt": "2026-12-21T06:58:19.000Z",
-  "pinyin": true,
-  "questions": [
-    {
-      "q": "在《郑人买履》中，“宁信度，无自信也”的“宁”是什么意思？",
-      "options": [
-        "安宁、平静",
-        "已经、早已",
-        "宁可、宁愿",
-        "难道、怎么"
-      ],
-      "marks": 1,
-      "py": "zài zhèng rén mǎi lǚ zhōng níng xìn dù wú zì xìn yě de níng shì shén me yì si",
-      "optionsPy": [
-        "ān níng píng jìng",
-        "yǐ jīng zǎo yǐ",
-        "nìng kě nìng yuàn",
-        "nán dào zěn me"
-      ],
-      "ms": "Dalam 《郑人买履》, apakah maksud “宁” dalam “宁信度，无自信也”?",
-      "en": "In “The Man of Zheng Buys Shoes”, what does “宁” mean in “宁信度，无自信也”?",
-      "optionsMs": [
-        "tenang, aman",
-        "sudah",
-        "lebih rela / lebih baik",
-        "adakah / bagaimana"
-      ],
-      "optionsEn": [
-        "peaceful, calm",
-        "already",
-        "would rather",
-        "could it be / how"
-      ]
-    },
-    {
-      "q": "《郑人买履》出自哪一部书？",
-      "options": [
-        "《白鹤堂文集》",
-        "《晏子春秋》",
-        "《韩非子》",
-        "《吕氏春秋》"
-      ],
-      "marks": 1,
-      "py": "zhèng rén mǎi lǚ chū zì nǎ yí bù shū",
-      "optionsPy": [
-        "bái hè táng wén jí",
-        "yàn zi chūn qiū",
-        "hán fēi zi",
-        "lǚ shì chūn qiū"
-      ],
-      "ms": "《郑人买履》 dipetik daripada buku yang mana?",
-      "en": "Which book is “The Man of Zheng Buys Shoes” taken from?",
-      "optionsMs": [
-        "Koleksi Esei Baihetang",
-        "Yanzi Chunqiu",
-        "Han Feizi",
-        "Lüshi Chunqiu"
-      ],
-      "optionsEn": [
-        "Baihetang Collected Essays",
-        "Yanzi Chunqiu",
-        "Han Feizi",
-        "Lüshi Chunqiu"
-      ]
-    },
-    {
-      "q": "在《晏子使楚》中，“楚人以晏子短”的“短”是什么意思？",
-      "options": [
-        "衣服太短",
-        "见识短浅",
-        "时间很短",
-        "身材矮小"
-      ],
-      "marks": 1,
-      "py": "zài yàn zi shǐ chǔ zhōng chǔ rén yǐ yàn zi duǎn de duǎn shì shén me yì si",
-      "optionsPy": [
-        "yī fú tài duǎn",
-        "jiàn shí duǎn qiǎn",
-        "shí jiān hěn duǎn",
-        "shēn cái ǎi xiǎo"
-      ],
-      "ms": "Dalam 《晏子使楚》, apakah maksud “短” dalam “楚人以晏子短”?",
-      "en": "In “Yanzi's Mission to Chu”, what does “短” mean in “楚人以晏子短”?",
-      "optionsMs": [
-        "pakaian terlalu pendek",
-        "pengetahuan cetek",
-        "masa yang singkat",
-        "badan rendah / pendek"
-      ],
-      "optionsEn": [
-        "clothes too short",
-        "shallow knowledge",
-        "a short time",
-        "short in stature"
-      ]
-    },
-    {
-      "q": "在《晏子使楚》中，“比肩继踵”形容什么？",
-      "options": [
-        "人们并肩作战",
-        "道路非常狭窄",
-        "人们走得很快",
-        "人很多，很拥挤"
-      ],
-      "marks": 1,
-      "py": "zài yàn zi shǐ chǔ zhōng bǐ jiān jì zhǒng xíng róng shén me",
-      "optionsPy": [
-        "rén men bìng jiān zuò zhàn",
-        "dào lù fēi cháng xiá zhǎi",
-        "rén men zǒu de hěn kuài",
-        "rén hěn duō hěn yōng jǐ"
-      ],
-      "ms": "Dalam 《晏子使楚》, “比肩继踵” menggambarkan apa?",
-      "en": "In “Yanzi's Mission to Chu”, what does “比肩继踵” describe?",
-      "optionsMs": [
-        "orang berjuang bahu-membahu",
-        "jalan sangat sempit",
-        "orang berjalan sangat laju",
-        "orang sangat ramai dan sesak"
-      ],
-      "optionsEn": [
-        "people fighting side by side",
-        "the roads are very narrow",
-        "people walk very fast",
-        "very many people, very crowded"
-      ]
-    },
-    {
-      "q": "在《为学一首示子侄》中，“吾一瓶一钵足矣”的“钵”是什么？",
-      "options": [
-        "和尚的拐杖",
-        "化缘的布袋",
-        "和尚用的饭碗",
-        "装水的瓶子"
-      ],
-      "marks": 1,
-      "py": "zài wèi xué yì shǒu shì zi zhí zhōng wú yì píng yì bō zú yǐ de bō shì shén me",
-      "optionsPy": [
-        "hé shàng de guǎi zhàng",
-        "huà yuán de bù dài",
-        "hé shàng yòng de fàn wǎn",
-        "zhuāng shuǐ de píng zi"
-      ],
-      "ms": "Dalam 《为学一首示子侄》, apakah “钵” dalam “吾一瓶一钵足矣”?",
-      "en": "In “On Learning, for My Nephews”, what is the “钵” in “吾一瓶一钵足矣”?",
-      "optionsMs": [
-        "tongkat sami",
-        "beg kain untuk meminta sedekah",
-        "mangkuk nasi sami",
-        "botol air"
-      ],
-      "optionsEn": [
-        "a monk's walking stick",
-        "a cloth bag for alms",
-        "a monk's alms bowl",
-        "a water bottle"
-      ]
-    },
-    {
-      "q": "《吕氏春秋》是由谁组织门客编撰的？",
-      "options": [
-        "刘向",
-        "韩非",
-        "吕不韦",
-        "晏婴"
-      ],
-      "marks": 1,
-      "py": "lǚ shì chūn qiū shì yóu shuí zǔ zhī mén kè biān zhuàn de",
-      "optionsPy": [
-        "liú xiàng",
-        "hán fēi",
-        "lǚ bù wéi",
-        "yàn yīng"
-      ],
-      "ms": "《吕氏春秋》 disusun oleh pengikut di bawah arahan siapa?",
-      "en": "Who organised his retainers to compile the Lüshi Chunqiu?",
-      "optionsMs": [
-        "Liu Xiang",
-        "Han Fei",
-        "Lü Buwei",
-        "Yan Ying"
-      ],
-      "optionsEn": [
-        "Liu Xiang",
-        "Han Fei",
-        "Lü Buwei",
-        "Yan Ying"
-      ]
-    },
-    {
-      "q": "“宁信度，无自信也”译成现代汉语，意思是什么？",
-      "options": [
-        "尺码和自己都不可信",
-        "宁可相信尺码，不相信自己",
-        "尺码不可信，要相信自己",
-        "宁可相信自己，不信尺码"
-      ],
-      "marks": 1,
-      "py": "níng xìn dù wú zì xìn yě yì chéng xiàn dài hàn yǔ yì si shì shén me",
-      "optionsPy": [
-        "chǐ mǎ hé zì jǐ dōu bù kě xìn",
-        "nìng kě xiāng xìn chǐ mǎ bù xiāng xìn zì jǐ",
-        "chǐ mǎ bù kě xìn yào xiāng xìn zì jǐ",
-        "nìng kě xiāng xìn zì jǐ bú xìn chǐ mǎ"
-      ],
-      "ms": "Apakah maksud “宁信度，无自信也” dalam bahasa Cina moden?",
-      "en": "What does “宁信度，无自信也” mean in modern Chinese?",
-      "optionsMs": [
-        "ukuran dan diri sendiri tidak boleh dipercayai",
-        "lebih rela percaya ukuran, bukan diri sendiri",
-        "ukuran tidak boleh dipercayai, percaya diri",
-        "lebih rela percaya diri, bukan ukuran"
-      ],
-      "optionsEn": [
-        "neither the measurement nor himself can be trusted",
-        "would rather trust the measurement than himself",
-        "the measurement can't be trusted; trust yourself",
-        "would rather trust himself than the measurement"
-      ]
-    },
-    {
-      "q": "在《为学一首示子侄》中，“子何恃而往”的意思是什么？",
-      "options": [
-        "你和谁一起前去呢",
-        "你什么时候前去呢",
-        "你为什么要前去呢",
-        "你凭借什么前去呢"
-      ],
-      "marks": 1,
-      "py": "zài wèi xué yì shǒu shì zi zhí zhōng zi hé shì ér wǎng de yì si shì shén me",
-      "optionsPy": [
-        "nǐ hé shuí yì qǐ qián qù ne",
-        "nǐ shén me shí hou qián qù ne",
-        "nǐ wèi shén me yào qián qù ne",
-        "nǐ píng jiè shén me qián qù ne"
-      ],
-      "ms": "Dalam 《为学一首示子侄》, apakah maksud “子何恃而往”?",
-      "en": "In “On Learning, for My Nephews”, what does “子何恃而往” mean?",
-      "optionsMs": [
-        "Dengan siapa kamu akan pergi?",
-        "Bilakah kamu akan pergi?",
-        "Mengapa kamu mahu pergi?",
-        "Dengan bergantung pada apa kamu hendak pergi?"
-      ],
-      "optionsEn": [
-        "Who are you going with?",
-        "When will you go?",
-        "Why do you want to go?",
-        "What are you relying on to go?"
-      ]
-    },
-    {
-      "q": "“郑人有欲买履者”属于哪一种文言特殊句式？",
-      "options": [
-        "定语后置句",
-        "省略句",
-        "宾语前置句",
-        "被动句"
-      ],
-      "marks": 1,
-      "py": "zhèng rén yǒu yù mǎi lǚ zhě shǔ yú nǎ yì zhǒng wén yán tè shū jù shì",
-      "optionsPy": [
-        "dìng yǔ hòu zhì jù",
-        "shěng lüè jù",
-        "bīn yǔ qián zhì jù",
-        "bèi dòng jù"
-      ],
-      "ms": "“郑人有欲买履者” tergolong dalam struktur ayat khas bahasa klasik yang mana?",
-      "en": "Which special Classical Chinese sentence pattern is “郑人有欲买履者”?",
-      "optionsMs": [
-        "ayat penerang diletak di belakang",
-        "ayat pengguguran",
-        "ayat objek didepankan",
-        "ayat pasif"
-      ],
-      "optionsEn": [
-        "postposed attributive",
-        "elliptical sentence",
-        "preposed object",
-        "passive sentence"
-      ]
-    },
-    {
-      "q": "“齐使使各有所主”中，两个“使”的意思依次是什么？",
-      "options": [
-        "派遣；使臣",
-        "假使；派遣",
-        "使臣；派遣",
-        "出使；使用"
-      ],
-      "marks": 1,
-      "py": "qí shǐ shǐ gè yǒu suǒ zhǔ zhōng liǎng gè shǐ de yì si yī cì shì shén me",
-      "optionsPy": [
-        "pài qiǎn shǐ chén",
-        "jiǎ shǐ pài qiǎn",
-        "shǐ chén pài qiǎn",
-        "chū shǐ shǐ yòng"
-      ],
-      "ms": "Dalam “齐使使各有所主”, apakah maksud dua perkataan “使” mengikut urutan?",
-      "en": "In “齐使使各有所主”, what do the two “使” mean, in order?",
-      "optionsMs": [
-        "menghantar; utusan",
-        "sekiranya; menghantar",
-        "utusan; menghantar",
-        "pergi sebagai utusan; menggunakan"
-      ],
-      "optionsEn": [
-        "to send; envoy",
-        "if; to send",
-        "envoy; to send",
-        "go on a mission; to use"
-      ]
-    },
-    {
-      "q": "“齐之临淄三百闾，张袂成阴，挥汗成雨”运用了什么修辞手法？",
-      "options": [
-        "拟人",
-        "反问",
-        "对比",
-        "夸张"
-      ],
-      "marks": 1,
-      "py": "qí zhī lín zī sān bǎi lǘ zhāng mèi chéng yīn huī hàn chéng yǔ yùn yòng le shén me xiū cí shǒu fǎ",
-      "optionsPy": [
-        "nǐ rén",
-        "fǎn wèn",
-        "duì bǐ",
-        "kuā zhāng"
-      ],
-      "ms": "“齐之临淄三百闾，张袂成阴，挥汗成雨” menggunakan gaya bahasa apa?",
-      "en": "Which rhetorical device is used in “齐之临淄三百闾，张袂成阴，挥汗成雨”?",
-      "optionsMs": [
-        "personifikasi",
-        "soalan retorik",
-        "kontras",
-        "hiperbola"
-      ],
-      "optionsEn": [
-        "personification",
-        "rhetorical question",
-        "contrast",
-        "hyperbole"
-      ]
-    },
-    {
-      "q": "“人之立志，顾不如蜀鄙之僧哉？”运用了什么修辞手法？",
-      "options": [
-        "夸张",
-        "反问",
-        "比喻",
-        "拟人"
-      ],
-      "marks": 1,
-      "py": "rén zhī lì zhì gù bù rú shǔ bǐ zhī sēng zāi yùn yòng le shén me xiū cí shǒu fǎ",
-      "optionsPy": [
-        "kuā zhāng",
-        "fǎn wèn",
-        "bǐ yù",
-        "nǐ rén"
-      ],
-      "ms": "“人之立志，顾不如蜀鄙之僧哉？” menggunakan gaya bahasa apa?",
-      "en": "Which rhetorical device is used in “人之立志，顾不如蜀鄙之僧哉？”?",
-      "optionsMs": [
-        "hiperbola",
-        "soalan retorik",
-        "simile/metafora",
-        "personifikasi"
-      ],
-      "optionsEn": [
-        "hyperbole",
-        "rhetorical question",
-        "metaphor",
-        "personification"
-      ]
-    },
-    {
-      "q": "《郑人买履》主要讽刺哪一种人？",
-      "options": [
-        "不爱读书、不肯学习的人",
-        "墨守成规、不知变通的人",
-        "说谎骗人、不讲诚信的人",
-        "贪图便宜、斤斤计较的人"
-      ],
-      "marks": 1,
-      "py": "zhèng rén mǎi lǚ zhǔ yào fěng cì nǎ yì zhǒng rén",
-      "optionsPy": [
-        "bú ài dú shū bù kěn xué xí de rén",
-        "mò shǒu chéng guī bù zhī biàn tōng de rén",
-        "shuō huǎng piàn rén bù jiǎng chéng xìn de rén",
-        "tān tú pián yi jīn jīn jì jiào de rén"
-      ],
-      "ms": "《郑人买履》 terutamanya menyindir orang yang bagaimana?",
-      "en": "What kind of person does “The Man of Zheng Buys Shoes” mainly satirise?",
-      "optionsMs": [
-        "orang yang malas membaca dan belajar",
-        "orang yang kaku dengan peraturan dan tidak fleksibel",
-        "orang yang menipu dan tidak jujur",
-        "orang yang suka barang murah dan berkira"
-      ],
-      "optionsEn": [
-        "people who dislike reading and learning",
-        "people who rigidly stick to rules and cannot adapt",
-        "people who lie and are dishonest",
-        "people who chase bargains and haggle"
-      ]
-    },
-    {
-      "q": "《为学一首示子侄》通过“蜀鄙二僧”的故事说明了什么道理？",
-      "options": [
-        "只有有钱才能实现理想",
-        "出远门之前要准备充足",
-        "立志并付诸行动才能成功",
-        "和尚都应该到南海朝圣"
-      ],
-      "marks": 1,
-      "py": "wèi xué yì shǒu shì zi zhí tōng guò shǔ bǐ èr sēng de gù shì shuō míng le shén me dào lǐ",
-      "optionsPy": [
-        "zhǐ yǒu yǒu qián cái néng shí xiàn lǐ xiǎng",
-        "chū yuǎn mén zhī qián yào zhǔn bèi chōng zú",
-        "lì zhì bìng fù zhū xíng dòng cái néng chéng gōng",
-        "hé shàng dōu yīng gāi dào nán hǎi cháo shèng"
-      ],
-      "ms": "Melalui kisah dua sami di pedalaman Shu, apakah pengajaran 《为学一首示子侄》?",
-      "en": "Through the story of the two monks, what does “On Learning, for My Nephews” teach?",
-      "optionsMs": [
-        "hanya orang kaya dapat capai cita-cita",
-        "perjalanan jauh perlukan persediaan cukup",
-        "berazam dan bertindak barulah berjaya",
-        "semua sami patut pergi ke Laut Selatan"
-      ],
-      "optionsEn": [
-        "only money lets you achieve dreams",
-        "long trips need full preparation",
-        "set a goal and act on it to succeed",
-        "all monks should go to the South Sea"
-      ]
-    },
-    {
-      "q": "老师更改了考试范围，小明却仍只复习旧范围。他的做法最像哪个故事中的人物？",
-      "options": [
-        "《晏子使楚》的晏子",
-        "《刻舟求剑》的楚人",
-        "《为学》中的穷和尚",
-        "《为学》中的富和尚"
-      ],
-      "marks": 1,
-      "py": "lǎo shī gēng gǎi le kǎo shì fàn wéi xiǎo míng què réng zhǐ fù xí jiù fàn wéi tā de zuò fǎ zuì xiàng nǎ ge gù shì zhōng de rén wù",
-      "optionsPy": [
-        "yàn zi shǐ chǔ de yàn zi",
-        "kè zhōu qiú jiàn de chǔ rén",
-        "wèi xué zhōng de qióng hé shàng",
-        "wèi xué zhōng de fù hé shàng"
-      ],
-      "ms": "Guru menukar skop peperiksaan, tetapi Xiao Ming masih mengulang kaji skop lama. Perbuatannya paling mirip watak dalam cerita mana?",
-      "en": "The teacher changed the exam scope, but Xiao Ming still revises only the old scope. Whom does he most resemble?",
-      "optionsMs": [
-        "Yanzi dalam 《晏子使楚》",
-        "orang Chu dalam 《刻舟求剑》",
-        "sami miskin dalam 《为学》",
-        "sami kaya dalam 《为学》"
-      ],
-      "optionsEn": [
-        "Yanzi in “Yanzi's Mission to Chu”",
-        "the man of Chu in “Carving the Boat”",
-        "the poor monk in “On Learning”",
-        "the rich monk in “On Learning”"
-      ]
-    }
-  ]
+ "id": "bahasa-cina-tingkatan-2-unit-5",
+ "title": "Bahasa Cina Tingkatan 2 (Unit 5)",
+ "createdAt": "2026-12-21T06:58:19.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "在《郑人买履》中，“宁信度，无自信也”的“宁”是什么意思？",
+   "options": [
+    "安宁、平静",
+    "已经、早已",
+    "宁可、宁愿",
+    "难道、怎么"
+   ],
+   "marks": 1,
+   "py": "zài zhèng rén mǎi lǚ zhōng nìng xìn dù wú zì xìn yě de nìng shì shén me yì si",
+   "optionsPy": [
+    "ān níng píng jìng",
+    "yǐ jīng zǎo yǐ",
+    "nìng kě nìng yuàn",
+    "nán dào zěn me"
+   ],
+   "ms": "Dalam 《郑人买履》, apakah maksud “宁” dalam “宁信度，无自信也”?",
+   "en": "In “The Man of Zheng Buys Shoes”, what does “宁” mean in “宁信度，无自信也”?",
+   "optionsMs": [
+    "tenang, aman",
+    "sudah",
+    "lebih rela / lebih baik",
+    "adakah / bagaimana"
+   ],
+   "optionsEn": [
+    "peaceful, calm",
+    "already",
+    "would rather",
+    "could it be / how"
+   ]
+  },
+  {
+   "q": "《郑人买履》出自哪一部书？",
+   "options": [
+    "《白鹤堂文集》",
+    "《晏子春秋》",
+    "《韩非子》",
+    "《吕氏春秋》"
+   ],
+   "marks": 1,
+   "py": "zhèng rén mǎi lǚ chū zì nǎ yí bù shū",
+   "optionsPy": [
+    "bái hè táng wén jí",
+    "yàn zi chūn qiū",
+    "hán fēi zi",
+    "lǚ shì chūn qiū"
+   ],
+   "ms": "《郑人买履》 dipetik daripada buku yang mana?",
+   "en": "Which book is “The Man of Zheng Buys Shoes” taken from?",
+   "optionsMs": [
+    "Koleksi Esei Baihetang",
+    "Yanzi Chunqiu",
+    "Han Feizi",
+    "Lüshi Chunqiu"
+   ],
+   "optionsEn": [
+    "Baihetang Collected Essays",
+    "Yanzi Chunqiu",
+    "Han Feizi",
+    "Lüshi Chunqiu"
+   ]
+  },
+  {
+   "q": "在《晏子使楚》中，“楚人以晏子短”的“短”是什么意思？",
+   "options": [
+    "衣服太短",
+    "见识短浅",
+    "时间很短",
+    "身材矮小"
+   ],
+   "marks": 1,
+   "py": "zài yàn zi shǐ chǔ zhōng chǔ rén yǐ yàn zi duǎn de duǎn shì shén me yì si",
+   "optionsPy": [
+    "yī fú tài duǎn",
+    "jiàn shí duǎn qiǎn",
+    "shí jiān hěn duǎn",
+    "shēn cái ǎi xiǎo"
+   ],
+   "ms": "Dalam 《晏子使楚》, apakah maksud “短” dalam “楚人以晏子短”?",
+   "en": "In “Yanzi's Mission to Chu”, what does “短” mean in “楚人以晏子短”?",
+   "optionsMs": [
+    "pakaian terlalu pendek",
+    "pengetahuan cetek",
+    "masa yang singkat",
+    "badan rendah / pendek"
+   ],
+   "optionsEn": [
+    "clothes too short",
+    "shallow knowledge",
+    "a short time",
+    "short in stature"
+   ]
+  },
+  {
+   "q": "在《晏子使楚》中，“比肩继踵”形容什么？",
+   "options": [
+    "人们并肩作战",
+    "道路非常狭窄",
+    "人们走得很快",
+    "人很多，很拥挤"
+   ],
+   "marks": 1,
+   "py": "zài yàn zi shǐ chǔ zhōng bǐ jiān jì zhǒng xíng róng shén me",
+   "optionsPy": [
+    "rén men bìng jiān zuò zhàn",
+    "dào lù fēi cháng xiá zhǎi",
+    "rén men zǒu de hěn kuài",
+    "rén hěn duō hěn yōng jǐ"
+   ],
+   "ms": "Dalam 《晏子使楚》, “比肩继踵” menggambarkan apa?",
+   "en": "In “Yanzi's Mission to Chu”, what does “比肩继踵” describe?",
+   "optionsMs": [
+    "orang berjuang bahu-membahu",
+    "jalan sangat sempit",
+    "orang berjalan sangat laju",
+    "orang sangat ramai dan sesak"
+   ],
+   "optionsEn": [
+    "people fighting side by side",
+    "the roads are very narrow",
+    "people walk very fast",
+    "very many people, very crowded"
+   ]
+  },
+  {
+   "q": "在《为学一首示子侄》中，“吾一瓶一钵足矣”的“钵”是什么？",
+   "options": [
+    "和尚的拐杖",
+    "化缘的布袋",
+    "和尚用的饭碗",
+    "装水的瓶子"
+   ],
+   "marks": 1,
+   "py": "zài wèi xué yì shǒu shì zi zhí zhōng wú yì píng yì bō zú yǐ de bō shì shén me",
+   "optionsPy": [
+    "hé shàng de guǎi zhàng",
+    "huà yuán de bù dài",
+    "hé shàng yòng de fàn wǎn",
+    "zhuāng shuǐ de píng zi"
+   ],
+   "ms": "Dalam 《为学一首示子侄》, apakah “钵” dalam “吾一瓶一钵足矣”?",
+   "en": "In “On Learning, for My Nephews”, what is the “钵” in “吾一瓶一钵足矣”?",
+   "optionsMs": [
+    "tongkat sami",
+    "beg kain untuk meminta sedekah",
+    "mangkuk nasi sami",
+    "botol air"
+   ],
+   "optionsEn": [
+    "a monk's walking stick",
+    "a cloth bag for alms",
+    "a monk's alms bowl",
+    "a water bottle"
+   ]
+  },
+  {
+   "q": "《吕氏春秋》是由谁组织门客编撰的？",
+   "options": [
+    "刘向",
+    "韩非",
+    "吕不韦",
+    "晏婴"
+   ],
+   "marks": 1,
+   "py": "lǚ shì chūn qiū shì yóu shuí zǔ zhī mén kè biān zhuàn de",
+   "optionsPy": [
+    "liú xiàng",
+    "hán fēi",
+    "lǚ bù wéi",
+    "yàn yīng"
+   ],
+   "ms": "《吕氏春秋》 disusun oleh pengikut di bawah arahan siapa?",
+   "en": "Who organised his retainers to compile the Lüshi Chunqiu?",
+   "optionsMs": [
+    "Liu Xiang",
+    "Han Fei",
+    "Lü Buwei",
+    "Yan Ying"
+   ],
+   "optionsEn": [
+    "Liu Xiang",
+    "Han Fei",
+    "Lü Buwei",
+    "Yan Ying"
+   ]
+  },
+  {
+   "q": "“宁信度，无自信也”译成现代汉语，意思是什么？",
+   "options": [
+    "尺码和自己都不可信",
+    "宁可相信尺码，不相信自己",
+    "尺码不可信，要相信自己",
+    "宁可相信自己，不信尺码"
+   ],
+   "marks": 1,
+   "py": "nìng xìn dù wú zì xìn yě yì chéng xiàn dài hàn yǔ yì si shì shén me",
+   "optionsPy": [
+    "chǐ mǎ hé zì jǐ dōu bù kě xìn",
+    "nìng kě xiāng xìn chǐ mǎ bù xiāng xìn zì jǐ",
+    "chǐ mǎ bù kě xìn yào xiāng xìn zì jǐ",
+    "nìng kě xiāng xìn zì jǐ bú xìn chǐ mǎ"
+   ],
+   "ms": "Apakah maksud “宁信度，无自信也” dalam bahasa Cina moden?",
+   "en": "What does “宁信度，无自信也” mean in modern Chinese?",
+   "optionsMs": [
+    "ukuran dan diri sendiri tidak boleh dipercayai",
+    "lebih rela percaya ukuran, bukan diri sendiri",
+    "ukuran tidak boleh dipercayai, percaya diri",
+    "lebih rela percaya diri, bukan ukuran"
+   ],
+   "optionsEn": [
+    "neither the measurement nor himself can be trusted",
+    "would rather trust the measurement than himself",
+    "the measurement can't be trusted; trust yourself",
+    "would rather trust himself than the measurement"
+   ]
+  },
+  {
+   "q": "在《为学一首示子侄》中，“子何恃而往”的意思是什么？",
+   "options": [
+    "你和谁一起前去呢",
+    "你什么时候前去呢",
+    "你为什么要前去呢",
+    "你凭借什么前去呢"
+   ],
+   "marks": 1,
+   "py": "zài wèi xué yì shǒu shì zi zhí zhōng zi hé shì ér wǎng de yì si shì shén me",
+   "optionsPy": [
+    "nǐ hé shuí yì qǐ qián qù ne",
+    "nǐ shén me shí hou qián qù ne",
+    "nǐ wèi shén me yào qián qù ne",
+    "nǐ píng jiè shén me qián qù ne"
+   ],
+   "ms": "Dalam 《为学一首示子侄》, apakah maksud “子何恃而往”?",
+   "en": "In “On Learning, for My Nephews”, what does “子何恃而往” mean?",
+   "optionsMs": [
+    "Dengan siapa kamu akan pergi?",
+    "Bilakah kamu akan pergi?",
+    "Mengapa kamu mahu pergi?",
+    "Dengan bergantung pada apa kamu hendak pergi?"
+   ],
+   "optionsEn": [
+    "Who are you going with?",
+    "When will you go?",
+    "Why do you want to go?",
+    "What are you relying on to go?"
+   ]
+  },
+  {
+   "q": "“郑人有欲买履者”属于哪一种文言特殊句式？",
+   "options": [
+    "定语后置句",
+    "省略句",
+    "宾语前置句",
+    "被动句"
+   ],
+   "marks": 1,
+   "py": "zhèng rén yǒu yù mǎi lǚ zhě shǔ yú nǎ yì zhǒng wén yán tè shū jù shì",
+   "optionsPy": [
+    "dìng yǔ hòu zhì jù",
+    "shěng lüè jù",
+    "bīn yǔ qián zhì jù",
+    "bèi dòng jù"
+   ],
+   "ms": "“郑人有欲买履者” tergolong dalam struktur ayat khas bahasa klasik yang mana?",
+   "en": "Which special Classical Chinese sentence pattern is “郑人有欲买履者”?",
+   "optionsMs": [
+    "ayat penerang diletak di belakang",
+    "ayat pengguguran",
+    "ayat objek didepankan",
+    "ayat pasif"
+   ],
+   "optionsEn": [
+    "postposed attributive",
+    "elliptical sentence",
+    "preposed object",
+    "passive sentence"
+   ]
+  },
+  {
+   "q": "“齐使使各有所主”中，两个“使”的意思依次是什么？",
+   "options": [
+    "派遣；使臣",
+    "假使；派遣",
+    "使臣；派遣",
+    "出使；使用"
+   ],
+   "marks": 1,
+   "py": "qí shǐ shǐ gè yǒu suǒ zhǔ zhōng liǎng gè shǐ de yì si yī cì shì shén me",
+   "optionsPy": [
+    "pài qiǎn shǐ chén",
+    "jiǎ shǐ pài qiǎn",
+    "shǐ chén pài qiǎn",
+    "chū shǐ shǐ yòng"
+   ],
+   "ms": "Dalam “齐使使各有所主”, apakah maksud dua perkataan “使” mengikut urutan?",
+   "en": "In “齐使使各有所主”, what do the two “使” mean, in order?",
+   "optionsMs": [
+    "menghantar; utusan",
+    "sekiranya; menghantar",
+    "utusan; menghantar",
+    "pergi sebagai utusan; menggunakan"
+   ],
+   "optionsEn": [
+    "to send; envoy",
+    "if; to send",
+    "envoy; to send",
+    "go on a mission; to use"
+   ]
+  },
+  {
+   "q": "“齐之临淄三百闾，张袂成阴，挥汗成雨”运用了什么修辞手法？",
+   "options": [
+    "拟人",
+    "反问",
+    "对比",
+    "夸张"
+   ],
+   "marks": 1,
+   "py": "qí zhī lín zī sān bǎi lǘ zhāng mèi chéng yīn huī hàn chéng yǔ yùn yòng le shén me xiū cí shǒu fǎ",
+   "optionsPy": [
+    "nǐ rén",
+    "fǎn wèn",
+    "duì bǐ",
+    "kuā zhāng"
+   ],
+   "ms": "“齐之临淄三百闾，张袂成阴，挥汗成雨” menggunakan gaya bahasa apa?",
+   "en": "Which rhetorical device is used in “齐之临淄三百闾，张袂成阴，挥汗成雨”?",
+   "optionsMs": [
+    "personifikasi",
+    "soalan retorik",
+    "kontras",
+    "hiperbola"
+   ],
+   "optionsEn": [
+    "personification",
+    "rhetorical question",
+    "contrast",
+    "hyperbole"
+   ]
+  },
+  {
+   "q": "“人之立志，顾不如蜀鄙之僧哉？”运用了什么修辞手法？",
+   "options": [
+    "夸张",
+    "反问",
+    "比喻",
+    "拟人"
+   ],
+   "marks": 1,
+   "py": "rén zhī lì zhì gù bù rú shǔ bǐ zhī sēng zāi yùn yòng le shén me xiū cí shǒu fǎ",
+   "optionsPy": [
+    "kuā zhāng",
+    "fǎn wèn",
+    "bǐ yù",
+    "nǐ rén"
+   ],
+   "ms": "“人之立志，顾不如蜀鄙之僧哉？” menggunakan gaya bahasa apa?",
+   "en": "Which rhetorical device is used in “人之立志，顾不如蜀鄙之僧哉？”?",
+   "optionsMs": [
+    "hiperbola",
+    "soalan retorik",
+    "simile/metafora",
+    "personifikasi"
+   ],
+   "optionsEn": [
+    "hyperbole",
+    "rhetorical question",
+    "metaphor",
+    "personification"
+   ]
+  },
+  {
+   "q": "《郑人买履》主要讽刺哪一种人？",
+   "options": [
+    "不爱读书、不肯学习的人",
+    "墨守成规、不知变通的人",
+    "说谎骗人、不讲诚信的人",
+    "贪图便宜、斤斤计较的人"
+   ],
+   "marks": 1,
+   "py": "zhèng rén mǎi lǚ zhǔ yào fěng cì nǎ yì zhǒng rén",
+   "optionsPy": [
+    "bú ài dú shū bù kěn xué xí de rén",
+    "mò shǒu chéng guī bù zhī biàn tōng de rén",
+    "shuō huǎng piàn rén bù jiǎng chéng xìn de rén",
+    "tān tú pián yi jīn jīn jì jiào de rén"
+   ],
+   "ms": "《郑人买履》 terutamanya menyindir orang yang bagaimana?",
+   "en": "What kind of person does “The Man of Zheng Buys Shoes” mainly satirise?",
+   "optionsMs": [
+    "orang yang malas membaca dan belajar",
+    "orang yang kaku dengan peraturan dan tidak fleksibel",
+    "orang yang menipu dan tidak jujur",
+    "orang yang suka barang murah dan berkira"
+   ],
+   "optionsEn": [
+    "people who dislike reading and learning",
+    "people who rigidly stick to rules and cannot adapt",
+    "people who lie and are dishonest",
+    "people who chase bargains and haggle"
+   ]
+  },
+  {
+   "q": "《为学一首示子侄》通过“蜀鄙二僧”的故事说明了什么道理？",
+   "options": [
+    "只有有钱才能实现理想",
+    "出远门之前要准备充足",
+    "立志并付诸行动才能成功",
+    "和尚都应该到南海朝圣"
+   ],
+   "marks": 1,
+   "py": "wèi xué yì shǒu shì zi zhí tōng guò shǔ bǐ èr sēng de gù shì shuō míng le shén me dào lǐ",
+   "optionsPy": [
+    "zhǐ yǒu yǒu qián cái néng shí xiàn lǐ xiǎng",
+    "chū yuǎn mén zhī qián yào zhǔn bèi chōng zú",
+    "lì zhì bìng fù zhū xíng dòng cái néng chéng gōng",
+    "hé shàng dōu yīng gāi dào nán hǎi cháo shèng"
+   ],
+   "ms": "Melalui kisah dua sami di pedalaman Shu, apakah pengajaran 《为学一首示子侄》?",
+   "en": "Through the story of the two monks, what does “On Learning, for My Nephews” teach?",
+   "optionsMs": [
+    "hanya orang kaya dapat capai cita-cita",
+    "perjalanan jauh perlukan persediaan cukup",
+    "berazam dan bertindak barulah berjaya",
+    "semua sami patut pergi ke Laut Selatan"
+   ],
+   "optionsEn": [
+    "only money lets you achieve dreams",
+    "long trips need full preparation",
+    "set a goal and act on it to succeed",
+    "all monks should go to the South Sea"
+   ]
+  },
+  {
+   "q": "老师更改了考试范围，小明却仍只复习旧范围。他的做法最像哪个故事中的人物？",
+   "options": [
+    "《晏子使楚》的晏子",
+    "《刻舟求剑》的楚人",
+    "《为学》中的穷和尚",
+    "《为学》中的富和尚"
+   ],
+   "marks": 1,
+   "py": "lǎo shī gēng gǎi le kǎo shì fàn wéi xiǎo míng què réng zhǐ fù xí jiù fàn wéi tā de zuò fǎ zuì xiàng nǎ ge gù shì zhōng de rén wù",
+   "optionsPy": [
+    "yàn zi shǐ chǔ de yàn zi",
+    "kè zhōu qiú jiàn de chǔ rén",
+    "wèi xué zhōng de qióng hé shàng",
+    "wèi xué zhōng de fù hé shàng"
+   ],
+   "ms": "Guru menukar skop peperiksaan, tetapi Xiao Ming masih mengulang kaji skop lama. Perbuatannya paling mirip watak dalam cerita mana?",
+   "en": "The teacher changed the exam scope, but Xiao Ming still revises only the old scope. Whom does he most resemble?",
+   "optionsMs": [
+    "Yanzi dalam 《晏子使楚》",
+    "orang Chu dalam 《刻舟求剑》",
+    "sami miskin dalam 《为学》",
+    "sami kaya dalam 《为学》"
+   ],
+   "optionsEn": [
+    "Yanzi in “Yanzi's Mission to Chu”",
+    "the man of Chu in “Carving the Boat”",
+    "the poor monk in “On Learning”",
+    "the rich monk in “On Learning”"
+   ]
+  }
+ ]
 }

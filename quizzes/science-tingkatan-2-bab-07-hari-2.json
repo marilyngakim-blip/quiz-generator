@@ -1,0 +1,216 @@
+{
+ "id": "science-tingkatan-2-bab-07-hari-2",
+ "title": "Science Tingkatan 2 (Bab 07 Hari 2)",
+ "createdAt": "2026-12-29T05:00:00.000Z",
+ "questions": [
+  {
+   "q": "Which instrument is used to measure electric current?",
+   "options": [
+    "Electroscope",
+    "Voltmeter",
+    "Rheostat",
+    "Ammeter"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The table shows the results of Experiment 7.1. What can be concluded?",
+   "options": [
+    "The longer the wire, the higher the resistance and the smaller the current",
+    "The longer the wire, the lower the resistance and the larger the current",
+    "The longer the wire, the higher the voltage of the dry cell",
+    "The length of the wire does not affect the current at all"
+   ],
+   "marks": 1,
+   "image": "img/science-tingkatan-2-bab-7-set-1/S1_Q19.png"
+  },
+  {
+   "q": "What is the direction of electron flow in a circuit?",
+   "options": [
+    "From the positive terminal to the negative terminal",
+    "In both directions at the same time",
+    "From the bulb to the switch only",
+    "From the negative terminal to the positive terminal"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "What is an advantage of a parallel circuit?",
+   "options": [
+    "The voltage for each appliance can be adjusted",
+    "Every component is controlled by the same switch",
+    "Each appliance can be switched on or off separately",
+    "Adding more appliances increases the resistance"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The diagram shows the symbol of an electrical component. What is the component?",
+   "options": [
+    "Fixed resistor",
+    "Galvanometer",
+    "Variable resistor",
+    "Fuse"
+   ],
+   "marks": 1,
+   "image": "img/science-tingkatan-2-bab-7-set-2/S1_Q2.png"
+  },
+  {
+   "q": "In a series circuit, the electrical components are connected",
+   "options": [
+    "in several separate paths",
+    "one after another in a single path",
+    "side by side across the source",
+    "without any connecting wires"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "What is the unit of resistance?",
+   "options": [
+    "Joule (J)",
+    "Ohm (Ω)",
+    "Ampere (A)",
+    "Volt (V)"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The current that flows from the main power supply to the circuits in a house is controlled by",
+   "options": [
+    "a distribution panel",
+    "an electroscope",
+    "a compass",
+    "a galvanometer"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "A complete path that enables electric current to flow is known as",
+   "options": [
+    "a lightning conductor",
+    "an electric circuit",
+    "a magnetic field",
+    "an electroscope"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "What is a disadvantage of a series circuit?",
+   "options": [
+    "Each appliance receives a different amount of current",
+    "Each appliance can be switched off individually",
+    "Adding more appliances decreases the resistance",
+    "When one appliance is damaged, the others stop working"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The diagram shows a circuit. What is the resistance of resistor R?",
+   "options": [
+    "3 Ω",
+    "5.5 Ω",
+    "6.5 Ω",
+    "12 Ω"
+   ],
+   "marks": 1,
+   "image": "img/science-tingkatan-2-bab-7-set-1/S1_Q23.png"
+  },
+  {
+   "q": "Based on the pattern in the table of Experiment 7.1, predict the ammeter reading when the length of the nichrome wire is 80 cm.",
+   "options": [
+    "0.18 A",
+    "0.15 A",
+    "0.10 A",
+    "0.80 A"
+   ],
+   "marks": 1,
+   "image": "img/science-tingkatan-2-bab-7-set-1/S1_Q19.png"
+  },
+  {
+   "q": "The diagram shows a series circuit. What is the effective resistance of the circuit?",
+   "options": [
+    "6 Ω",
+    "8 Ω",
+    "2 Ω",
+    "1.33 Ω"
+   ],
+   "marks": 1,
+   "image": "img/science-tingkatan-2-bab-7-set-2/S1_Q19.png"
+  },
+  {
+   "q": "How should a voltmeter be connected to measure the voltage across a bulb?",
+   "options": [
+    "In series with the dry cell only",
+    "Between the switch and the ammeter",
+    "In parallel with the bulb",
+    "In series with the bulb"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Based on the series circuit in the diagram, what is the voltage across the 4 Ω resistor?",
+   "options": [
+    "8 V",
+    "12 V",
+    "4 V",
+    "3 V"
+   ],
+   "marks": 1,
+   "image": "img/science-tingkatan-2-bab-7-set-2/S1_Q19.png"
+  },
+  {
+   "q": "The graph shows the relationship between current and voltage for a conductor. What is the resistance of the conductor?",
+   "options": [
+    "0.45 Ω",
+    "20 Ω",
+    "45 Ω",
+    "0.05 Ω"
+   ],
+   "marks": 1,
+   "image": "img/science-tingkatan-2-bab-7-set-1/S1_Q24.png"
+  },
+  {
+   "q": "A torch uses two 1.5 V dry cells and a bulb with a resistance of 6 Ω. What is the current that flows through the bulb?",
+   "options": [
+    "0.25 A",
+    "18 A",
+    "0.5 A",
+    "2.0 A"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Based on the parallel circuit in the diagram, what is the current through the 3 Ω resistor?",
+   "options": [
+    "3 A",
+    "1 A",
+    "2 A",
+    "0.67 A"
+   ],
+   "marks": 1,
+   "image": "img/science-tingkatan-2-bab-7-set-2/S1_Q20.png"
+  },
+  {
+   "q": "A student doubles the voltage across a fixed resistor. What happens to the current, and why?",
+   "options": [
+    "It doubles, because current is proportional to voltage",
+    "It halves, because current is inversely proportional to voltage",
+    "It becomes zero, because the resistance becomes too high",
+    "It stays the same, because the resistor does not change"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "The diagram shows a circuit with three identical bulbs. If bulb P blows, which bulbs will still light up?",
+   "options": [
+    "R only",
+    "None of the bulbs",
+    "Q only",
+    "Q and R"
+   ],
+   "marks": 1,
+   "image": "img/science-tingkatan-2-bab-7-set-2/S1_Q27.png"
+  }
+ ]
+}

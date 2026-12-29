@@ -382,7 +382,7 @@
     return (SITE.PAUTAN || []).flatMap((p, i) => {
       const q = { id: 'pautan-' + i, title: p.tajuk, url: p.url, subjek: p.subjek, tahap: p.tahap, ket: p.ket, folder: p.folder, emoji: p.emoji };
       return !p.hari ? [q] : p.hari.map((t, h) => ({ ...q, id: q.id + '-' + (h + 1), title: 'Nota Hari ' + (h + 1), url: p.url + '&hari=' + (h + 1), ket: t, hari: h + 1,
-        unit: p.tajuk.replace(/^Nota (Unit|Bab) \d+:\s*/, '') }));
+        unit: p.tajuk.replace(/^Nota (Unit|Bab|Chapter|Tema) \d+:\s*/, '') }));
     });
   }
 

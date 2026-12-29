@@ -40,7 +40,7 @@
     // Bab permulaan kuiz baharu: mulai tarikh 'dari', kuiz bermula dari bab ini.
     // Bab sebelumnya masih boleh dibuka di laman utama, dan dicadangkan semula selepas bab terakhir siap.
     MULA_BAB: {
-      Elzeario: { [S]: { dari: '2026-12-30', bab: 3 } }
+      Elzeario: { [S]: { dari: '2026-12-29', bab: 3 } }
     },
 
     // Peraturan bintang (mulai BARU), untuk setiap subjek hari itu:

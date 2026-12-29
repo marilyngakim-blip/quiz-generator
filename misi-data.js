@@ -42,7 +42,7 @@
     MULA_BAB: {
       Elzeario: { [S]: { dari: '2026-12-29', bab: 3 } },
       Ezequiel: { [S]: { dari: '2026-12-29', bab: 2 } },
-      Elnathan: { [S]: { dari: '2026-12-29', bab: 2 }, Sejarah: { dari: '2026-12-29', bab: 4 }, [M]: { dari: '2026-12-29', bab: 3 } }
+      Elnathan: { [S]: { dari: '2026-12-29', bab: 2 }, Sejarah: { dari: '2026-12-29', bab: 4 }, [M]: { dari: '2026-12-29', bab: 3 }, [BM]: { dari: '2026-12-29', bab: 3 } }
     },
 
     // Peraturan bintang (mulai BARU), untuk setiap subjek hari itu:

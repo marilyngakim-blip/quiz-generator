@@ -37,6 +37,12 @@
       }
     },
 
+    // Bab permulaan kuiz baharu: mulai tarikh 'dari', kuiz bermula dari bab ini.
+    // Bab sebelumnya masih boleh dibuka di laman utama, dan dicadangkan semula selepas bab terakhir siap.
+    MULA_BAB: {
+      Elzeario: { [S]: { dari: '2026-12-30', bab: 3 } }
+    },
+
     // Peraturan bintang (mulai BARU), untuk setiap subjek hari itu:
     //   Baca nota: 1 bintang (dikira sendiri selepas semua bahagian nota dibaca)
     //   Kuiz di web: 1 bintang (nota sudah dibaca dan markah SELESAI_MIN ke atas)

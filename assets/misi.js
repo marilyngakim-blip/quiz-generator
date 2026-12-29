@@ -145,6 +145,12 @@
       .map(q => ({ q, s: susun(q) }))
       .sort((a, b) => a.s[0] - b.s[0] || String(a.s[1]).localeCompare(String(b.s[1])) || a.s[2] - b.s[2] ||
         a.q.title.localeCompare(b.q.title, 'ms', { numeric: true })).map(x => x.q);
+    const mb = ((C.MULA_BAB || {})[currentKid().nama] || {})[namaSubjek];
+    if (mb && hariIni() >= mb.dari) {
+      // Bab sebelum bab permulaan dipindahkan ke hujung senarai.
+      const awal = q => +((/^Bab (\d+)$/.exec(folderOf(q.title, q.id).nama) || [])[1] || mb.bab) < mb.bab;
+      kolam.splice(0, kolam.length, ...kolam.filter(q => !awal(q)), ...kolam.filter(awal));
+    }
     const akhir = new Map();
     byQuiz(sejarah).forEach((a, id) => akhir.set(id, a[a.length - 1]));
     const hari = hariIni();

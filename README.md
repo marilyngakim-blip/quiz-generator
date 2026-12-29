@@ -245,6 +245,8 @@ Di muka depan, kuiz dikumpul dalam folder yang boleh dibuka/tutup, dijana automa
 
 ### 1 bab = 3 hari (Sains Tahun 3, Tahun 6, Science Tingkatan 2, Matematik Tahun 3)
 
+Bahasa Melayu Tahun 3, Bahasa Melayu Tahun 6 dan Geografi Tingkatan 2: 1 bab = 2 hari (2 nota + 2 kuiz). English Tingkatan 2: 1 unit = 5 hari.
+
 - Setiap bab ada 3 kuiz: `sains-tahun-3-bab-01-hari-1`, `…-hari-2`, `…-hari-3` (Tahun 3: 10 soalan, Tahun 6: 20 soalan, aras 5:3:2).
 - Nota `nota/sains-tahun-3.json` dan `-6.json` dibahagi dengan medan `"hari"` seperti Bahasa Cina, jadi nota hari itu sepadan dengan kuiznya.
 - Kuiz lama (`sains-tahun-3-1.1`, `sains-tahun-6-2.1` …) tidak lagi disenaraikan, tetapi fail, kunci dan rekod markahnya masih ada. Semua soalannya sudah dipindahkan ke kuiz hari.

@@ -1,0 +1,562 @@
+{
+ "id": "matematik-tahun-6-unit-06-hari-1",
+ "title": "Matematik Tahun 6 (Unit 06 Hari 1)",
+ "createdAt": "2026-12-29T07:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "用量角器时，中心点应该放在哪里？",
+   "options": [
+    "纸张的角落",
+    "边的末端",
+    "角的外面",
+    "角的顶点上"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Di penjuru kertas",
+    "Di hujung sisi",
+    "Di luar sudut",
+    "Pada bucu sudut"
+   ],
+   "optionsEn": [
+    "At the corner of the paper",
+    "At the end of a side",
+    "Outside the angle",
+    "On the vertex of the angle"
+   ],
+   "optionsPy": [
+    "zhǐ zhāng de jiǎo luò",
+    "biān de mò duān",
+    "jiǎo de wài miàn",
+    "jiǎo de dǐng diǎn shàng"
+   ],
+   "ms": "Semasa menggunakan protraktor, di manakah pusatnya diletakkan?",
+   "en": "When using a protractor, where should its centre be placed?",
+   "py": "yòng liáng jiǎo qì shí zhōng xīn diǎn yīng gāi fàng zài nǎ lǐ"
+  },
+  {
+   "q": "直角是多少度？",
+   "options": [
+    "180°",
+    "90°",
+    "45°",
+    "360°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "180°",
+    "90°",
+    "45°",
+    "360°"
+   ],
+   "optionsEn": [
+    "180°",
+    "90°",
+    "45°",
+    "360°"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berapakah darjah sudut tegak?",
+   "en": "How many degrees is a right angle?",
+   "py": "zhí jiǎo shì duō shǎo dù"
+  },
+  {
+   "q": "一条直线上的角一共多少度？",
+   "options": [
+    "90°",
+    "180°",
+    "100°",
+    "360°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "90°",
+    "180°",
+    "100°",
+    "360°"
+   ],
+   "optionsEn": [
+    "90°",
+    "180°",
+    "100°",
+    "360°"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berapakah jumlah sudut pada satu garis lurus?",
+   "en": "What is the total of the angles on a straight line?",
+   "py": "yì tiáo zhí xiàn shàng de jiǎo yí gòng duō shǎo dù"
+  },
+  {
+   "q": "用来测量角度的工具是什么？",
+   "options": [
+    "量角器",
+    "天平",
+    "圆规",
+    "直尺"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Protraktor",
+    "Penimbang",
+    "Jangka lukis",
+    "Pembaris"
+   ],
+   "optionsEn": [
+    "Protractor",
+    "Balance scale",
+    "Compasses",
+    "Ruler"
+   ],
+   "optionsPy": [
+    "liáng jiǎo qì",
+    "tiān píng",
+    "yuán guī",
+    "zhí chǐ"
+   ],
+   "py": "yòng lái cè liáng jiǎo dù de gōng jù shì shén me",
+   "ms": "Apakah alat yang digunakan untuk mengukur sudut?",
+   "en": "What tool is used to measure angles?"
+  },
+  {
+   "q": "120° 的角是哪一种角？",
+   "options": [
+    "钝角",
+    "锐角",
+    "平角",
+    "直角"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Sudut cakah",
+    "Sudut tirus",
+    "Sudut garis lurus",
+    "Sudut tegak"
+   ],
+   "optionsEn": [
+    "Obtuse angle",
+    "Acute angle",
+    "Straight angle",
+    "Right angle"
+   ],
+   "optionsPy": [
+    "dùn jiǎo",
+    "ruì jiǎo",
+    "píng jiǎo",
+    "zhí jiǎo"
+   ],
+   "ms": "Sudut 120° ialah jenis sudut apa?",
+   "en": "What type of angle is 120°?",
+   "py": "de jiǎo shì nǎ yì zhǒng jiǎo"
+  },
+  {
+   "q": "根据图，量角器显示的角度是多少？",
+   "options": [
+    "145°",
+    "125°",
+    "35°",
+    "55°"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S11_Q13.png",
+   "py": "gēn jù tú liáng jiǎo qì xiǎn shì de jiǎo dù shì duō shǎo",
+   "ms": "Berdasarkan rajah, berapakah sudut yang ditunjukkan oleh protraktor?",
+   "en": "Based on the diagram, what angle does the protractor show?"
+  },
+  {
+   "q": "根据上图，哪一个角是锐角？",
+   "options": [
+    "S",
+    "P",
+    "Q",
+    "R"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "S",
+    "P",
+    "Q",
+    "R"
+   ],
+   "optionsEn": [
+    "S",
+    "P",
+    "Q",
+    "R"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan rajah di atas, sudut manakah ialah sudut tirus?",
+   "en": "Based on the diagram above, which angle is acute?",
+   "py": "gēn jù shàng tú nǎ yí gè jiǎo shì ruì jiǎo",
+   "image": "img/matematik-tahun-6-hari/sudut.png"
+  },
+  {
+   "q": "使用量角器画角度时，第一个步骤是什么？",
+   "options": [
+    "用尺连接记号",
+    "标出角度",
+    "在刻度上标记号",
+    "画一条横线"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Sambungkan tanda dengan pembaris",
+    "Labelkan sudut",
+    "Tandakan pada skala",
+    "Lukis satu garis mengufuk"
+   ],
+   "optionsEn": [
+    "Join the marks with a ruler",
+    "Label the angle",
+    "Make a mark at the scale",
+    "Draw a horizontal line"
+   ],
+   "optionsPy": [
+    "yòng chǐ lián jiē jì hào",
+    "biāo chū jiǎo dù",
+    "zài kè dù shàng biāo jì hào",
+    "huà yì tiáo héng xiàn"
+   ],
+   "py": "shǐ yòng liáng jiǎo qì huà jiǎo dù shí dì yī gè bù zhòu shì shén me",
+   "ms": "Apabila melukis sudut dengan protraktor, apakah langkah pertama?",
+   "en": "When drawing an angle with a protractor, what is the first step?"
+  },
+  {
+   "q": "角的大小用什么单位表示？",
+   "options": [
+    "度（°）",
+    "升（l）",
+    "厘米（cm）",
+    "公斤（kg）"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Darjah (°)",
+    "Liter (l)",
+    "Sentimeter (cm)",
+    "Kilogram (kg)"
+   ],
+   "optionsEn": [
+    "Degree (°)",
+    "Litre (l)",
+    "Centimetre (cm)",
+    "Kilogram (kg)"
+   ],
+   "optionsPy": [
+    "dù",
+    "shēng",
+    "lí mǐ",
+    "gōng jīn"
+   ],
+   "ms": "Apakah unit untuk saiz sudut?",
+   "en": "What unit is used for the size of an angle?",
+   "py": "jiǎo de dà xiǎo yòng shén me dān wèi biǎo shì"
+  },
+  {
+   "q": "根据上图，哪一个角是直角？",
+   "options": [
+    "S",
+    "Q",
+    "R",
+    "P"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "S",
+    "Q",
+    "R",
+    "P"
+   ],
+   "optionsEn": [
+    "S",
+    "Q",
+    "R",
+    "P"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan rajah di atas, sudut manakah ialah sudut tegak?",
+   "en": "Based on the diagram above, which angle is a right angle?",
+   "py": "gēn jù shàng tú nǎ yí gè jiǎo shì zhí jiǎo",
+   "image": "img/matematik-tahun-6-hari/sudut.png"
+  },
+  {
+   "q": "根据上图，y 是多少度？",
+   "options": [
+    "42°",
+    "132°",
+    "142°",
+    "312°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "42°",
+    "132°",
+    "142°",
+    "312°"
+   ],
+   "optionsEn": [
+    "42°",
+    "132°",
+    "142°",
+    "312°"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan rajah di atas, berapakah y?",
+   "en": "Based on the diagram above, what is y?",
+   "py": "gēn jù shàng tú shì duō shǎo dù",
+   "image": "img/matematik-tahun-6-hari/lurus.png"
+  },
+  {
+   "q": "时钟显示 3:00 时，时针与分针之间形成的角度是多少？",
+   "options": [
+    "60°",
+    "120°",
+    "180°",
+    "90°"
+   ],
+   "marks": 1,
+   "py": "shí zhōng xiǎn shì shí shí zhēn yǔ fēn zhēn zhī jiān xíng chéng de jiǎo dù shì duō shǎo",
+   "ms": "Apabila jam menunjukkan pukul 3:00, berapakah sudut antara jarum jam dengan jarum minit?",
+   "en": "When a clock shows 3:00, what is the angle between the hour hand and the minute hand?"
+  },
+  {
+   "q": "用量角器画出 90° 的角后，把它平分成两个相等的角。每个角是多少？",
+   "options": [
+    "30°",
+    "90°",
+    "60°",
+    "45°"
+   ],
+   "marks": 1,
+   "py": "yòng liáng jiǎo qì huà chū de jiǎo hòu bǎ tā píng fēn chéng liǎng gè xiāng děng de jiǎo měi gè jiǎo shì duō shǎo",
+   "ms": "Selepas melukis sudut 90° dengan protraktor, sudut itu dibahagikan kepada dua sudut yang sama besar. Berapakah setiap sudut?",
+   "en": "After drawing a 90° angle with a protractor, it is divided into two equal angles. What is each angle?"
+  },
+  {
+   "q": "小文量一个锐角，读到 130°。他应该读哪一个数？",
+   "options": [
+    "130°",
+    "40°",
+    "50°",
+    "60°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "130°",
+    "40°",
+    "50°",
+    "60°"
+   ],
+   "optionsEn": [
+    "130°",
+    "40°",
+    "50°",
+    "60°"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Xiao Wen mengukur satu sudut tirus dan membaca 130°. Apakah bacaan yang betul?",
+   "en": "Xiao Wen measures an acute angle and reads 130°. What is the correct reading?",
+   "py": "xiǎo wén liáng yí gè ruì jiǎo dú dào tā yīng gāi dú nǎ yí gè shù"
+  },
+  {
+   "q": "根据上图，把角从小到大排列。",
+   "options": [
+    "P、Q、R、S",
+    "P、R、Q、S",
+    "S、R、Q、P",
+    "Q、P、R、S"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "P, Q, R, S",
+    "P, R, Q, S",
+    "S, R, Q, P",
+    "Q, P, R, S"
+   ],
+   "optionsEn": [
+    "P, Q, R, S",
+    "P, R, Q, S",
+    "S, R, Q, P",
+    "Q, P, R, S"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan rajah di atas, susun sudut dari kecil ke besar.",
+   "en": "Based on the diagram above, arrange the angles from smallest to largest.",
+   "py": "gēn jù shàng tú bǎ jiǎo cóng xiǎo dào dà pái liè",
+   "image": "img/matematik-tahun-6-hari/sudut.png"
+  },
+  {
+   "q": "根据图，若要画出比图中角度大 45° 的角，应画多少度？",
+   "options": [
+    "10°",
+    "190°",
+    "80°",
+    "90°"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S11_Q13.png",
+   "py": "gēn jù tú ruò yào huà chū bǐ tú zhōng jiǎo dù dà de jiǎo yīng huà duō shǎo dù",
+   "ms": "Berdasarkan rajah, jika hendak melukis sudut yang 45° lebih besar daripada sudut dalam rajah, berapa darjahkah yang perlu dilukis?",
+   "en": "Based on the diagram, to draw an angle 45° larger than the one shown, how many degrees should be drawn?"
+  },
+  {
+   "q": "分针从 12 走到 4，转了多少度？",
+   "options": [
+    "90°",
+    "60°",
+    "120°",
+    "40°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "90°",
+    "60°",
+    "120°",
+    "40°"
+   ],
+   "optionsEn": [
+    "90°",
+    "60°",
+    "120°",
+    "40°"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Jarum minit bergerak dari 12 ke 4. Berapa darjahkah ia berputar?",
+   "en": "The minute hand moves from 12 to 4. How many degrees does it turn?",
+   "py": "fēn zhēn cóng zǒu dào zhuàn le duō shǎo dù"
+  },
+  {
+   "q": "一条直线上有三个角：2 个一样大，另一个是 70°。一样大的角每个多少度？",
+   "options": [
+    "35°",
+    "110°",
+    "70°",
+    "55°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "35°",
+    "110°",
+    "70°",
+    "55°"
+   ],
+   "optionsEn": [
+    "35°",
+    "110°",
+    "70°",
+    "55°"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Tiga sudut pada satu garis lurus: dua sama besar dan satu lagi 70°. Berapakah setiap sudut yang sama itu?",
+   "en": "Three angles lie on a straight line: two are equal and the other is 70°. What is each equal angle?",
+   "py": "yì tiáo zhí xiàn shàng yǒu sān gè jiǎo gè yí yàng dà lìng yí gè shì yí yàng dà de jiǎo měi gè duō shǎo dù"
+  },
+  {
+   "q": "时钟指着 5:00。时针和分针之间较小的角是多少度？",
+   "options": [
+    "150°",
+    "210°",
+    "120°",
+    "100°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "150°",
+    "210°",
+    "120°",
+    "100°"
+   ],
+   "optionsEn": [
+    "150°",
+    "210°",
+    "120°",
+    "100°"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Jam menunjukkan pukul 5:00. Berapakah sudut kecil antara jarum jam dengan jarum minit?",
+   "en": "A clock shows 5:00. What is the smaller angle between the two hands?",
+   "py": "shí zhōng zhǐ zhe shí zhēn hé fēn zhēn zhī jiān jiào xiǎo de jiǎo shì duō shǎo dù"
+  },
+  {
+   "q": "一个直角被分成 3 个一样大的角。其中 2 个角合起来是多少度？",
+   "options": [
+    "45°",
+    "30°",
+    "60°",
+    "90°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "45°",
+    "30°",
+    "60°",
+    "90°"
+   ],
+   "optionsEn": [
+    "45°",
+    "30°",
+    "60°",
+    "90°"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Satu sudut tegak dibahagi kepada 3 sudut sama besar. Berapakah jumlah 2 daripadanya?",
+   "en": "A right angle is divided into 3 equal angles. What do 2 of them make together?",
+   "py": "yí gè zhí jiǎo bèi fēn chéng gè yí yàng dà de jiǎo qí zhōng gè jiǎo hé qǐ lái shì duō shǎo dù"
+  }
+ ]
+}

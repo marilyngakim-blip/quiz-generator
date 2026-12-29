@@ -1,0 +1,502 @@
+{
+ "id": "matematik-tahun-6-unit-07-hari-2",
+ "title": "Matematik Tahun 6 (Unit 07 Hari 2)",
+ "createdAt": "2026-12-29T07:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "红球有 8 个，蓝球有 12 个。红球与蓝球的最简比是多少？",
+   "options": [
+    "3 : 2",
+    "2 : 5",
+    "2 : 3",
+    "1 : 2"
+   ],
+   "marks": 1,
+   "py": "hóng qiú yǒu gè lán qiú yǒu gè hóng qiú yǔ lán qiú de zuì jiǎn bǐ shì duō shǎo",
+   "ms": "Ada 8 biji bola merah dan 12 biji bola biru. Apakah nisbah termudah bola merah kepada bola biru?",
+   "en": "There are 8 red balls and 12 blue balls. What is the simplest ratio of red balls to blue balls?"
+  },
+  {
+   "q": "3 个苹果和 7 个橙，苹果和橙的比是多少？",
+   "options": [
+    "3 : 10",
+    "7 : 3",
+    "10 : 7",
+    "3 : 7"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "3 : 10",
+    "7 : 3",
+    "10 : 7",
+    "3 : 7"
+   ],
+   "optionsEn": [
+    "3 : 10",
+    "7 : 3",
+    "10 : 7",
+    "3 : 7"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Ada 3 biji epal dan 7 biji oren. Apakah nisbah epal kepada oren?",
+   "en": "There are 3 apples and 7 oranges. What is the ratio of apples to oranges?",
+   "py": "gè píng guǒ hé gè chéng píng guǒ hé chéng de bǐ shì duō shǎo"
+  },
+  {
+   "q": "化简 10 : 15。",
+   "options": [
+    "3 : 2",
+    "2 : 3",
+    "1 : 5",
+    "5 : 3"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "3 : 2",
+    "2 : 3",
+    "1 : 5",
+    "5 : 3"
+   ],
+   "optionsEn": [
+    "3 : 2",
+    "2 : 3",
+    "1 : 5",
+    "5 : 3"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Permudahkan 10 : 15.",
+   "en": "Simplify 10 : 15.",
+   "py": "huà jiǎn"
+  },
+  {
+   "q": "把 2 : 6 化为最简比。",
+   "options": [
+    "1 : 3",
+    "6 : 2",
+    "1 : 4",
+    "3 : 1"
+   ],
+   "marks": 1,
+   "py": "bǎ huà wéi zuì jiǎn bǐ",
+   "ms": "Permudahkan nisbah 2 : 6.",
+   "en": "Simplify the ratio 2 : 6."
+  },
+  {
+   "q": "哪一个比等于 1 : 2？",
+   "options": [
+    "4 : 6",
+    "8 : 4",
+    "3 : 5",
+    "4 : 8"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "4 : 6",
+    "8 : 4",
+    "3 : 5",
+    "4 : 8"
+   ],
+   "optionsEn": [
+    "4 : 6",
+    "8 : 4",
+    "3 : 5",
+    "4 : 8"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Nisbah manakah sama dengan 1 : 2?",
+   "en": "Which ratio is equal to 1 : 2?",
+   "py": "nǎ yí gè bǐ děng yú"
+  },
+  {
+   "q": "把 12 : 10 化为最简比。",
+   "options": [
+    "3 : 2",
+    "5 : 6",
+    "2 : 5",
+    "6 : 5"
+   ],
+   "marks": 1,
+   "py": "bǎ huà wéi zuì jiǎn bǐ",
+   "ms": "Permudahkan nisbah 12 : 10.",
+   "en": "Simplify the ratio 12 : 10."
+  },
+  {
+   "q": "5 : 6 怎样读？",
+   "options": [
+    "六分之五",
+    "五乘六",
+    "五比六",
+    "五减六"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "lima per enam",
+    "lima darab enam",
+    "lima nisbah enam",
+    "lima tolak enam"
+   ],
+   "optionsEn": [
+    "five sixths",
+    "five times six",
+    "five to six",
+    "five minus six"
+   ],
+   "optionsPy": [
+    "liù fēn zhī wǔ",
+    "wǔ chéng liù",
+    "wǔ bǐ liù",
+    "wǔ jiǎn liù"
+   ],
+   "ms": "Bagaimanakah 5 : 6 dibaca?",
+   "en": "How do we read 5 : 6?",
+   "py": "zěn yàng dú"
+  },
+  {
+   "q": "化简 20 : 5。",
+   "options": [
+    "1 : 4",
+    "10 : 1",
+    "5 : 1",
+    "4 : 1"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "1 : 4",
+    "10 : 1",
+    "5 : 1",
+    "4 : 1"
+   ],
+   "optionsEn": [
+    "1 : 4",
+    "10 : 1",
+    "5 : 1",
+    "4 : 1"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Permudahkan 20 : 5.",
+   "en": "Simplify 20 : 5.",
+   "py": "huà jiǎn"
+  },
+  {
+   "q": "化简 9 : 9。",
+   "options": [
+    "1 : 1",
+    "9 : 1",
+    "0 : 0",
+    "1 : 9"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "1 : 1",
+    "9 : 1",
+    "0 : 0",
+    "1 : 9"
+   ],
+   "optionsEn": [
+    "1 : 1",
+    "9 : 1",
+    "0 : 0",
+    "1 : 9"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Permudahkan 9 : 9.",
+   "en": "Simplify 9 : 9.",
+   "py": "huà jiǎn"
+  },
+  {
+   "q": "把比 3 : 2 的两项同时乘以 16，得到什么比？",
+   "options": [
+    "48 : 32",
+    "48 : 2",
+    "3 : 32",
+    "19 : 18"
+   ],
+   "marks": 1,
+   "py": "bǎ bǐ de liǎng xiàng tóng shí chéng yǐ dé dào shén me bǐ",
+   "ms": "Darabkan kedua-dua sebutan nisbah 3 : 2 dengan 16. Apakah nisbah yang diperoleh?",
+   "en": "Multiply both terms of the ratio 3 : 2 by 16. What ratio do you get?"
+  },
+  {
+   "q": "化简 50 cm : 2 m。",
+   "options": [
+    "1 : 4",
+    "5 : 2",
+    "4 : 1",
+    "25 : 1"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "1 : 4",
+    "5 : 2",
+    "4 : 1",
+    "25 : 1"
+   ],
+   "optionsEn": [
+    "1 : 4",
+    "5 : 2",
+    "4 : 1",
+    "25 : 1"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Permudahkan 50 cm : 2 m.",
+   "en": "Simplify 50 cm : 2 m.",
+   "py": "huà jiǎn"
+  },
+  {
+   "q": "化简 0.6 : 0.9。",
+   "options": [
+    "1 : 3",
+    "6 : 10",
+    "2 : 3",
+    "3 : 2"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "1 : 3",
+    "6 : 10",
+    "2 : 3",
+    "3 : 2"
+   ],
+   "optionsEn": [
+    "1 : 3",
+    "6 : 10",
+    "2 : 3",
+    "3 : 2"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Permudahkan 0.6 : 0.9.",
+   "en": "Simplify 0.6 : 0.9.",
+   "py": "huà jiǎn"
+  },
+  {
+   "q": "化简 24 : 36 : 12。",
+   "options": [
+    "2 : 3 : 1",
+    "2 : 4 : 1",
+    "3 : 2 : 1",
+    "6 : 9 : 2"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "2 : 3 : 1",
+    "2 : 4 : 1",
+    "3 : 2 : 1",
+    "6 : 9 : 2"
+   ],
+   "optionsEn": [
+    "2 : 3 : 1",
+    "2 : 4 : 1",
+    "3 : 2 : 1",
+    "6 : 9 : 2"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Permudahkan 24 : 36 : 12.",
+   "en": "Simplify 24 : 36 : 12.",
+   "py": "huà jiǎn"
+  },
+  {
+   "q": "班上有 30 个学生，其中 12 个是男生。男生和女生的最简比是多少？",
+   "options": [
+    "5 : 2",
+    "3 : 2",
+    "2 : 3",
+    "2 : 5"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "5 : 2",
+    "3 : 2",
+    "2 : 3",
+    "2 : 5"
+   ],
+   "optionsEn": [
+    "5 : 2",
+    "3 : 2",
+    "2 : 3",
+    "2 : 5"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Sebuah kelas ada 30 murid, 12 daripadanya lelaki. Apakah nisbah termudah lelaki kepada perempuan?",
+   "en": "A class has 30 pupils and 12 are boys. What is the simplest ratio of boys to girls?",
+   "py": "bān shàng yǒu gè xué shēng qí zhōng gè shì nán shēng nán shēng hé nǚ shēng de zuì jiǎn bǐ shì duō shǎo"
+  },
+  {
+   "q": "一个班有男生 18 人，女生 24 人。男生人数与全班人数的最简比是多少？",
+   "options": [
+    "7 : 3",
+    "3 : 7",
+    "3 : 4",
+    "4 : 3"
+   ],
+   "marks": 1,
+   "py": "yí gè bān yǒu nán shēng rén nǚ shēng rén nán shēng rén shù yǔ quán bān rén shù de zuì jiǎn bǐ shì duō shǎo",
+   "ms": "Dalam sebuah kelas ada 18 murid lelaki dan 24 murid perempuan. Apakah nisbah termudah murid lelaki kepada semua murid kelas?",
+   "en": "A class has 18 boys and 24 girls. What is the simplest ratio of boys to the whole class?"
+  },
+  {
+   "q": "把 1.5 : 2 化为最简比。",
+   "options": [
+    "2 : 3",
+    "15 : 2",
+    "4 : 3",
+    "3 : 4"
+   ],
+   "marks": 1,
+   "py": "bǎ huà wéi zuì jiǎn bǐ",
+   "ms": "Permudahkan nisbah 1.5 : 2.",
+   "en": "Simplify the ratio 1.5 : 2."
+  },
+  {
+   "q": "长方形长 12 cm、宽 8 cm。长和宽各增加 4 cm 后，长和宽的最简比是多少？",
+   "options": [
+    "3 : 2",
+    "16 : 8",
+    "4 : 3",
+    "3 : 4"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "3 : 2",
+    "16 : 8",
+    "4 : 3",
+    "3 : 4"
+   ],
+   "optionsEn": [
+    "3 : 2",
+    "16 : 8",
+    "4 : 3",
+    "3 : 4"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Segi empat tepat panjangnya 12 cm dan lebarnya 8 cm. Selepas kedua-duanya bertambah 4 cm, apakah nisbah termudah panjang kepada lebar?",
+   "en": "A rectangle is 12 cm by 8 cm. After both sides grow by 4 cm, what is the simplest ratio of length to width?",
+   "py": "cháng fāng xíng cháng kuān cháng hé kuān gè zēng jiā hòu cháng hé kuān de zuì jiǎn bǐ shì duō shǎo"
+  },
+  {
+   "q": "韵莹早餐用了 RM2、午餐 RM6、晚餐 RM4，文具 RM10。三餐支出与文具支出的最简比是多少？",
+   "options": [
+    "2 : 5",
+    "6 : 5",
+    "3 : 5",
+    "5 : 6"
+   ],
+   "marks": 1,
+   "py": "yùn yíng zǎo cān yòng le wǔ cān wǎn cān wén jù sān cān zhī chū yǔ wén jù zhī chū de zuì jiǎn bǐ shì duō shǎo",
+   "ms": "Yun Ying membelanjakan RM2 untuk sarapan, RM6 untuk makan tengah hari, RM4 untuk makan malam dan RM10 untuk alat tulis. Apakah nisbah termudah belanja tiga kali makan kepada belanja alat tulis?",
+   "en": "Yun Ying spent RM2 on breakfast, RM6 on lunch, RM4 on dinner and RM10 on stationery. What is the simplest ratio of the three meals to the stationery?"
+  },
+  {
+   "q": "篮子里红球和蓝球的比是 3 : 5。红球占全部的几分之几？",
+   "options": [
+    "³⁄₂",
+    "³⁄₈",
+    "⁵⁄₈",
+    "³⁄₅"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "³⁄₂",
+    "³⁄₈",
+    "⁵⁄₈",
+    "³⁄₅"
+   ],
+   "optionsEn": [
+    "³⁄₂",
+    "³⁄₈",
+    "⁵⁄₈",
+    "³⁄₅"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Nisbah bola merah kepada bola biru ialah 3 : 5. Berapakah pecahan bola merah daripada semua bola?",
+   "en": "The ratio of red to blue balls is 3 : 5. What fraction of all the balls are red?",
+   "py": "lán zi lǐ hóng qiú hé lán qiú de bǐ shì hóng qiú zhàn quán bù de jǐ fēn zhī jǐ"
+  },
+  {
+   "q": "A 和 B 的比是 2 : 3，B 和 C 的比是 3 : 4。A 和 C 的最简比是多少？",
+   "options": [
+    "2 : 3",
+    "1 : 2",
+    "2 : 7",
+    "3 : 4"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "2 : 3",
+    "1 : 2",
+    "2 : 7",
+    "3 : 4"
+   ],
+   "optionsEn": [
+    "2 : 3",
+    "1 : 2",
+    "2 : 7",
+    "3 : 4"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Nisbah A kepada B ialah 2 : 3, dan B kepada C ialah 3 : 4. Apakah nisbah termudah A kepada C?",
+   "en": "The ratio A to B is 2 : 3 and B to C is 3 : 4. What is the simplest ratio of A to C?",
+   "py": "hé de bǐ shì hé de bǐ shì hé de zuì jiǎn bǐ shì duō shǎo"
+  }
+ ]
+}

@@ -1,0 +1,631 @@
+{
+ "id": "matematik-tahun-6-unit-08-hari-3",
+ "title": "Matematik Tahun 6 (Unit 08 Hari 3)",
+ "createdAt": "2026-12-29T07:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "罐子里红色糖果比黄色糖果多。抽出红色糖果的可能性是什么？",
+   "options": [
+    "可能性小",
+    "不可能",
+    "可能性大",
+    "肯定"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Kecil kemungkinan",
+    "Mustahil",
+    "Besar kemungkinan",
+    "Pasti"
+   ],
+   "optionsEn": [
+    "Less likely",
+    "Impossible",
+    "More likely",
+    "Certain"
+   ],
+   "optionsPy": [
+    "kě néng xìng xiǎo",
+    "bù kě néng",
+    "kě néng xìng dà",
+    "kěn dìng"
+   ],
+   "py": "guàn zi lǐ hóng sè táng guǒ bǐ huáng sè táng guǒ duō chōu chū hóng sè táng guǒ de kě néng xìng shì shén me",
+   "ms": "Dalam balang, gula-gula merah lebih banyak daripada gula-gula kuning. Apakah kebolehjadian mendapat gula-gula merah?",
+   "en": "There are more red sweets than yellow sweets in the jar. What is the likelihood of picking a red sweet?"
+  },
+  {
+   "q": "星期一的后一天是星期二。这件事的可能性是什么？",
+   "options": [
+    "不可能",
+    "可能性小",
+    "一定",
+    "可能性一样"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Mustahil",
+    "Kecil kemungkinan",
+    "Pasti",
+    "Sama kemungkinan"
+   ],
+   "optionsEn": [
+    "Impossible",
+    "Unlikely",
+    "Certain",
+    "Equally likely"
+   ],
+   "optionsPy": [
+    "bù kě néng",
+    "kě néng xìng xiǎo",
+    "yí dìng",
+    "kě néng xìng yí yàng"
+   ],
+   "ms": "Hari selepas Isnin ialah Selasa. Apakah kebolehjadian peristiwa ini?",
+   "en": "The day after Monday is Tuesday. What is the chance of this event?",
+   "py": "xīng qī yì de hòu yì tiān shì xīng qī èr zhè jiàn shì de kě néng xìng shì shén me"
+  },
+  {
+   "q": "根据上图，指针停在哪一种颜色的可能性最小？",
+   "options": [
+    "绿色",
+    "都一样",
+    "蓝色",
+    "红色"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Hijau",
+    "Semua sama",
+    "Biru",
+    "Merah"
+   ],
+   "optionsEn": [
+    "Green",
+    "All the same",
+    "Blue",
+    "Red"
+   ],
+   "optionsPy": [
+    "lǜ sè",
+    "dōu yí yàng",
+    "lán sè",
+    "hóng sè"
+   ],
+   "ms": "Berdasarkan rajah di atas, warna manakah yang paling kecil kemungkinannya?",
+   "en": "Based on the diagram above, which colour is the least likely?",
+   "py": "gēn jù shàng tú zhǐ zhēn tíng zài nǎ yì zhǒng yán sè de kě néng xìng zuì xiǎo",
+   "image": "img/matematik-tahun-6-hari/putar.png"
+  },
+  {
+   "q": "罐子里没有红色糖果。抽出红色糖果的可能性是什么？",
+   "options": [
+    "不可能",
+    "可能性相同",
+    "肯定",
+    "可能性大"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Mustahil",
+    "Sama kemungkinan",
+    "Pasti",
+    "Besar kemungkinan"
+   ],
+   "optionsEn": [
+    "Impossible",
+    "Equally likely",
+    "Certain",
+    "More likely"
+   ],
+   "optionsPy": [
+    "bù kě néng",
+    "kě néng xìng xiāng tóng",
+    "kěn dìng",
+    "kě néng xìng dà"
+   ],
+   "py": "guàn zi lǐ méi yǒu hóng sè táng guǒ chōu chū hóng sè táng guǒ de kě néng xìng shì shén me",
+   "ms": "Tiada gula-gula merah di dalam balang. Apakah kebolehjadian mendapat gula-gula merah?",
+   "en": "There are no red sweets in the jar. What is the likelihood of picking a red sweet?"
+  },
+  {
+   "q": "可能性可以分为多少类？",
+   "options": [
+    "4 类",
+    "2 类",
+    "3 类",
+    "5 类"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "4 jenis",
+    "2 jenis",
+    "3 jenis",
+    "5 jenis"
+   ],
+   "optionsEn": [
+    "4 categories",
+    "2 categories",
+    "3 categories",
+    "5 categories"
+   ],
+   "optionsPy": [
+    "lèi",
+    "lèi",
+    "lèi",
+    "lèi"
+   ],
+   "py": "kě néng xìng kě yǐ fēn wéi duō shǎo lèi",
+   "ms": "Kebolehjadian boleh dibahagikan kepada berapa jenis?",
+   "en": "How many categories of likelihood are there?"
+  },
+  {
+   "q": "事件发生的概率称为什么？",
+   "options": [
+    "时差",
+    "可能性",
+    "比例",
+    "平均数"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Beza masa",
+    "Kebolehjadian",
+    "Kadaran",
+    "Purata"
+   ],
+   "optionsEn": [
+    "Time difference",
+    "Likelihood",
+    "Proportion",
+    "Average"
+   ],
+   "optionsPy": [
+    "shí chà",
+    "kě néng xìng",
+    "bǐ lì",
+    "píng jūn shù"
+   ],
+   "py": "shì jiàn fā shēng de gài lǜ chēng wéi shén me",
+   "ms": "Apakah nama bagi peluang sesuatu peristiwa berlaku?",
+   "en": "What do we call the chance of an event happening?"
+  },
+  {
+   "q": "罐子里红色和黄色糖果的数量相同。抽出红色糖果的可能性是什么？",
+   "options": [
+    "可能性相同",
+    "可能性大",
+    "不可能",
+    "肯定"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Sama kemungkinan",
+    "Besar kemungkinan",
+    "Mustahil",
+    "Pasti"
+   ],
+   "optionsEn": [
+    "Equally likely",
+    "More likely",
+    "Impossible",
+    "Certain"
+   ],
+   "optionsPy": [
+    "kě néng xìng xiāng tóng",
+    "kě néng xìng dà",
+    "bù kě néng",
+    "kěn dìng"
+   ],
+   "py": "guàn zi lǐ hóng sè hé huáng sè táng guǒ de shù liàng xiāng tóng chōu chū hóng sè táng guǒ de kě néng xìng shì shén me",
+   "ms": "Bilangan gula-gula merah dan kuning dalam balang adalah sama. Apakah kebolehjadian mendapat gula-gula merah?",
+   "en": "The jar has equal numbers of red and yellow sweets. What is the likelihood of picking a red sweet?"
+  },
+  {
+   "q": "骰子有 6 个面，从 1 到 6。掷出 7 的可能性是什么？",
+   "options": [
+    "可能性大",
+    "不可能",
+    "可能性一样",
+    "一定"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Besar kemungkinan",
+    "Mustahil",
+    "Sama kemungkinan",
+    "Pasti"
+   ],
+   "optionsEn": [
+    "Likely",
+    "Impossible",
+    "Equally likely",
+    "Certain"
+   ],
+   "optionsPy": [
+    "kě néng xìng dà",
+    "bù kě néng",
+    "kě néng xìng yí yàng",
+    "yí dìng"
+   ],
+   "ms": "Dadu ada 6 muka, dari 1 hingga 6. Apakah kebolehjadian mendapat 7?",
+   "en": "A dice has faces 1 to 6. What is the chance of getting a 7?",
+   "py": "tóu zi yǒu gè miàn cóng dào zhì chū de kě néng xìng shì shén me"
+  },
+  {
+   "q": "太阳从东方升起。这个事件的可能性是什么？",
+   "options": [
+    "可能性小",
+    "可能性相同",
+    "肯定",
+    "不可能"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Kecil kemungkinan",
+    "Sama kemungkinan",
+    "Pasti",
+    "Mustahil"
+   ],
+   "optionsEn": [
+    "Less likely",
+    "Equally likely",
+    "Certain",
+    "Impossible"
+   ],
+   "optionsPy": [
+    "kě néng xìng xiǎo",
+    "kě néng xìng xiāng tóng",
+    "kěn dìng",
+    "bù kě néng"
+   ],
+   "py": "tài yáng cóng dōng fāng shēng qǐ zhè ge shì jiàn de kě néng xìng shì shén me",
+   "ms": "Matahari terbit dari timur. Apakah kebolehjadian peristiwa ini?",
+   "en": "The sun rises in the east. What is the likelihood of this event?"
+  },
+  {
+   "q": "掷一枚硬币，得到正面和反面的可能性怎样？",
+   "options": [
+    "反面比较大",
+    "正面比较大",
+    "一样大",
+    "两个都不可能"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Ekor lebih besar",
+    "Kepala lebih besar",
+    "Sama besar",
+    "Kedua-duanya mustahil"
+   ],
+   "optionsEn": [
+    "Tails is higher",
+    "Heads is higher",
+    "Equal",
+    "Both are impossible"
+   ],
+   "optionsPy": [
+    "fǎn miàn bǐ jiào dà",
+    "zhèng miàn bǐ jiào dà",
+    "yí yàng dà",
+    "liǎng gè dōu bù kě néng"
+   ],
+   "ms": "Lambung sekeping syiling. Bagaimanakah kebolehjadian mendapat kepala dan ekor?",
+   "en": "You toss a coin. How do the chances of heads and tails compare?",
+   "py": "zhì yì méi yìng bì dé dào zhèng miàn hé fǎn miàn de kě néng xìng zěn yàng"
+  },
+  {
+   "q": "数目卡：3、8、17、12、2、9、31、19。抽中质数的可能性是什么？",
+   "options": [
+    "不可能",
+    "可能性大",
+    "肯定",
+    "可能性小"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Mustahil",
+    "Besar kemungkinan",
+    "Pasti",
+    "Kecil kemungkinan"
+   ],
+   "optionsEn": [
+    "Impossible",
+    "More likely",
+    "Certain",
+    "Less likely"
+   ],
+   "optionsPy": [
+    "bù kě néng",
+    "kě néng xìng dà",
+    "kěn dìng",
+    "kě néng xìng xiǎo"
+   ],
+   "py": "shù mù kǎ chōu zhōng zhì shù de kě néng xìng shì shén me",
+   "ms": "Kad nombor: 3, 8, 17, 12, 2, 9, 31, 19. Apakah kebolehjadian mendapat nombor perdana?",
+   "en": "Number cards: 3, 8, 17, 12, 2, 9, 31, 19. What is the likelihood of picking a prime number?"
+  },
+  {
+   "q": "掷骰子，哪一件事的可能性和“得到双数”一样大？",
+   "options": [
+    "得到比 2 大的数",
+    "得到 6",
+    "得到 7",
+    "得到单数"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Mendapat lebih daripada 2",
+    "Mendapat 6",
+    "Mendapat 7",
+    "Mendapat nombor ganjil"
+   ],
+   "optionsEn": [
+    "Getting more than 2",
+    "Getting a 6",
+    "Getting a 7",
+    "Getting an odd number"
+   ],
+   "optionsPy": [
+    "dé dào bǐ dà de shù",
+    "dé dào",
+    "dé dào",
+    "dé dào dān shù"
+   ],
+   "ms": "Semasa melambung dadu, peristiwa manakah sama kemungkinannya dengan \"mendapat nombor genap\"?",
+   "en": "When a dice is rolled, which event is as likely as \"getting an even number\"?",
+   "py": "zhì tóu zi nǎ yí jiàn shì de kě néng xìng hé dé dào shuāng shù yí yàng dà"
+  },
+  {
+   "q": "盒子里有 9 个黄球和 1 个黑球。拿到黑球的可能性是什么？",
+   "options": [
+    "一定",
+    "可能性大",
+    "不可能",
+    "可能性小"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Pasti",
+    "Besar kemungkinan",
+    "Mustahil",
+    "Kecil kemungkinan"
+   ],
+   "optionsEn": [
+    "Certain",
+    "Likely",
+    "Impossible",
+    "Unlikely"
+   ],
+   "optionsPy": [
+    "yí dìng",
+    "kě néng xìng dà",
+    "bù kě néng",
+    "kě néng xìng xiǎo"
+   ],
+   "ms": "Kotak ada 9 biji bola kuning dan 1 biji bola hitam. Apakah kebolehjadian mendapat bola hitam?",
+   "en": "A box has 9 yellow balls and 1 black ball. What is the chance of getting the black ball?",
+   "py": "hé zi lǐ yǒu gè huáng qiú hé gè hēi qiú ná dào hēi qiú de kě néng xìng shì shén me"
+  },
+  {
+   "q": "下列哪个事件是“肯定”发生的？",
+   "options": [
+    "掷骰子得到 6",
+    "每年的一月有 31 天",
+    "鱼在陆地上生活",
+    "太阳从西方升起"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Mendapat 6 apabila melambung dadu",
+    "Bulan Januari setiap tahun mempunyai 31 hari",
+    "Ikan hidup di darat",
+    "Matahari terbit dari barat"
+   ],
+   "optionsEn": [
+    "Rolling a 6 on a dice",
+    "January has 31 days every year",
+    "Fish live on land",
+    "The sun rises in the west"
+   ],
+   "optionsPy": [
+    "zhì tóu zi dé dào",
+    "měi nián de yī yuè yǒu tiān",
+    "yú zài lù dì shàng shēng huó",
+    "tài yáng cóng xī fāng shēng qǐ"
+   ],
+   "py": "xià liè nǎ ge shì jiàn shì kěn dìng fā shēng de",
+   "ms": "Antara peristiwa berikut, yang manakah \"pasti\" berlaku?",
+   "en": "Which of the following events is \"certain\" to happen?"
+  },
+  {
+   "q": "根据上图，指针停在红色的可能性怎样？",
+   "options": [
+    "红色不可能",
+    "红色比较大",
+    "一样大",
+    "红色比较小"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Merah mustahil",
+    "Merah lebih besar",
+    "Sama besar",
+    "Merah lebih kecil"
+   ],
+   "optionsEn": [
+    "Red is impossible",
+    "Red is higher",
+    "Equal",
+    "Red is lower"
+   ],
+   "optionsPy": [
+    "hóng sè bù kě néng",
+    "hóng sè bǐ jiào dà",
+    "yí yàng dà",
+    "hóng sè bǐ jiào xiǎo"
+   ],
+   "ms": "Berdasarkan rajah di atas, bagaimanakah kebolehjadian jarum berhenti pada warna merah berbanding bukan merah?",
+   "en": "Based on the diagram above, how does the chance of red compare with not red?",
+   "py": "gēn jù shàng tú zhǐ zhēn tíng zài hóng sè de kě néng xìng zěn yàng",
+   "image": "img/matematik-tahun-6-hari/putar.png"
+  },
+  {
+   "q": "用两个大小不同的直角三角形拼出正五边形。这个事件的可能性是什么？",
+   "options": [
+    "不可能",
+    "可能性大",
+    "可能性相同",
+    "肯定"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Mustahil",
+    "Besar kemungkinan",
+    "Sama kemungkinan",
+    "Pasti"
+   ],
+   "optionsEn": [
+    "Impossible",
+    "More likely",
+    "Equally likely",
+    "Certain"
+   ],
+   "optionsPy": [
+    "bù kě néng",
+    "kě néng xìng dà",
+    "kě néng xìng xiāng tóng",
+    "kěn dìng"
+   ],
+   "py": "yòng liǎng gè dà xiǎo bù tóng de zhí jiǎo sān jiǎo xíng pīn chū zhèng wǔ biān xíng zhè ge shì jiàn de kě néng xìng shì shén me",
+   "ms": "Membentuk pentagon sekata dengan dua buah segi tiga bersudut tegak yang berlainan saiz. Apakah kebolehjadian peristiwa ini?",
+   "en": "Forming a regular pentagon from two right-angled triangles of different sizes. What is the likelihood of this event?"
+  },
+  {
+   "q": "小丽从袋子里拿球 20 次（每次放回），红球 15 次，白球 5 次。最合理的结论是什么？",
+   "options": [
+    "下一次一定是红球",
+    "袋子里没有白球",
+    "红球和白球一定一样多",
+    "红球可能比白球多"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Kali seterusnya pasti merah",
+    "Tiada bola putih dalam beg",
+    "Bola merah dan putih pasti sama banyak",
+    "Bola merah mungkin lebih banyak"
+   ],
+   "optionsEn": [
+    "The next ball is certainly red",
+    "There are no white balls",
+    "Red and white must be equal in number",
+    "There are probably more red balls"
+   ],
+   "optionsPy": [
+    "xià yí cì yí dìng shì hóng qiú",
+    "dài zi lǐ méi yǒu bái qiú",
+    "hóng qiú hé bái qiú yí dìng yí yàng duō",
+    "hóng qiú kě néng bǐ bái qiú duō"
+   ],
+   "ms": "Xiao Li mengambil bola 20 kali (dipulangkan setiap kali): merah 15 kali, putih 5 kali. Apakah kesimpulan paling munasabah?",
+   "en": "Xiao Li draws a ball 20 times (putting it back each time): red 15 times, white 5 times. What is the most reasonable conclusion?",
+   "py": "xiǎo lì cóng dài zi lǐ ná qiú cì měi cì fàng huí hóng qiú cì bái qiú cì zuì hé lǐ de jié lùn shì shén me"
+  },
+  {
+   "q": "袋子里有 8 颗蓝色弹珠和 2 颗绿色弹珠。要使抽出绿色弹珠变成“肯定”，应该怎么做？",
+   "options": [
+    "加入更多蓝色弹珠",
+    "摇动袋子",
+    "取出所有绿色弹珠",
+    "取出所有蓝色弹珠"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Tambahkan lebih banyak guli biru",
+    "Goncangkan beg",
+    "Keluarkan semua guli hijau",
+    "Keluarkan semua guli biru"
+   ],
+   "optionsEn": [
+    "Add more blue marbles",
+    "Shake the bag",
+    "Take out all the green marbles",
+    "Take out all the blue marbles"
+   ],
+   "optionsPy": [
+    "jiā rù gèng duō lán sè dàn zhū",
+    "yáo dòng dài zi",
+    "qǔ chū suǒ yǒu lǜ sè dàn zhū",
+    "qǔ chū suǒ yǒu lán sè dàn zhū"
+   ],
+   "py": "dài zi lǐ yǒu kē lán sè dàn zhū hé kē lǜ sè dàn zhū yào shǐ chōu chū lǜ sè dàn zhū biàn chéng kěn dìng yīng gāi zěn me zuò",
+   "ms": "Dalam sebuah beg ada 8 biji guli biru dan 2 biji guli hijau. Apakah yang perlu dilakukan supaya \"pasti\" mendapat guli hijau?",
+   "en": "A bag has 8 blue marbles and 2 green marbles. What should be done to make picking a green marble \"certain\"?"
+  },
+  {
+   "q": "袋子里有 5 个红球和 2 个蓝球。最少要加几个蓝球，拿到红球和蓝球的可能性才一样大？",
+   "options": [
+    "7",
+    "3",
+    "2",
+    "5"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "7",
+    "3",
+    "2",
+    "5"
+   ],
+   "optionsEn": [
+    "7",
+    "3",
+    "2",
+    "5"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Beg ada 5 biji bola merah dan 2 biji bola biru. Paling sedikit berapa bola biru perlu ditambah supaya kebolehjadian merah dan biru sama?",
+   "en": "A bag has 5 red and 2 blue balls. At least how many blue balls must be added to make red and blue equally likely?",
+   "py": "dài zi lǐ yǒu gè hóng qiú hé gè lán qiú zuì shǎo yào jiā jǐ gè lán qiú ná dào hóng qiú hé lán qiú de kě néng xìng cái yí yàng dà"
+  },
+  {
+   "q": "根据上图，要让红色的可能性变成“一定”，应该怎样做？",
+   "options": [
+    "把全部扇区涂成红色",
+    "把蓝色涂成绿色",
+    "把转盘做得更大",
+    "把绿色涂成红色"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Warnakan semua sektor merah",
+    "Warnakan sektor biru hijau",
+    "Besarkan cakera itu",
+    "Warnakan sektor hijau merah"
+   ],
+   "optionsEn": [
+    "Colour every sector red",
+    "Colour the blue sectors green",
+    "Make the spinner bigger",
+    "Colour the green sector red"
+   ],
+   "optionsPy": [
+    "bǎ quán bù shàn qū tú chéng hóng sè",
+    "bǎ lán sè tú chéng lǜ sè",
+    "bǎ zhuàn pán zuò de gèng dà",
+    "bǎ lǜ sè tú chéng hóng sè"
+   ],
+   "ms": "Berdasarkan rajah di atas, apakah yang perlu dibuat supaya warna merah menjadi \"pasti\"?",
+   "en": "Based on the diagram above, what must be done to make red \"certain\"?",
+   "py": "gēn jù shàng tú yào ràng hóng sè de kě néng xìng biàn chéng yí dìng yīng gāi zěn yàng zuò",
+   "image": "img/matematik-tahun-6-hari/putar.png"
+  }
+ ]
+}

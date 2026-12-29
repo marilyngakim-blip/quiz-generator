@@ -1,0 +1,443 @@
+{
+ "id": "matematik-tahun-6-unit-07-hari-1",
+ "title": "Matematik Tahun 6 (Unit 07 Hari 1)",
+ "createdAt": "2026-12-29T07:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "地图上两地相距 4 cm。比例尺是 1 cm 代表 5 km。两地的实际距离是多少？",
+   "options": [
+    "5 km",
+    "9 km",
+    "20 km",
+    "45 km"
+   ],
+   "marks": 1,
+   "py": "dì tú shàng liǎng dì xiāng jù bǐ lì chǐ shì dài biǎo liǎng dì de shí jì jù lí shì duō shǎo",
+   "ms": "Jarak dua tempat pada peta ialah 4 cm. Skala ialah 1 cm mewakili 5 km. Berapakah jarak sebenar antara dua tempat itu?",
+   "en": "Two places are 4 cm apart on a map. The scale is 1 cm to 5 km. What is the actual distance between them?"
+  },
+  {
+   "q": "比例尺是用来表示什么？",
+   "options": [
+    "实际距离与时间的比",
+    "两个数量的差",
+    "地图上的长度与实际距离的比",
+    "地图的面积"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Nisbah jarak sebenar kepada masa",
+    "Beza antara dua kuantiti",
+    "Nisbah panjang pada peta kepada jarak sebenar",
+    "Luas peta"
+   ],
+   "optionsEn": [
+    "The ratio of actual distance to time",
+    "The difference between two quantities",
+    "The ratio of length on the map to actual distance",
+    "The area of the map"
+   ],
+   "optionsPy": [
+    "shí jì jù lí yǔ shí jiān de bǐ",
+    "liǎng gè shù liàng de chà",
+    "dì tú shàng de cháng dù yǔ shí jì jù lí de bǐ",
+    "dì tú de miàn jī"
+   ],
+   "py": "bǐ lì chǐ shì yòng lái biǎo shì shén me",
+   "ms": "Skala peta digunakan untuk menunjukkan apa?",
+   "en": "What does a map scale show?"
+  },
+  {
+   "q": "根据地图，巴士站与照相馆的横向距离是实际多少？",
+   "options": [
+    "4 km",
+    "2 km",
+    "6 km",
+    "1 km"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S13_Q9.png",
+   "py": "gēn jù dì tú bā shì zhàn yǔ zhào xiàng guǎn de héng xiàng jù lí shì shí jì duō shǎo",
+   "ms": "Berdasarkan peta, berapakah jarak mengufuk sebenar antara stesen bas dengan studio gambar?",
+   "en": "Based on the map, what is the actual horizontal distance between the bus station and the photo studio?"
+  },
+  {
+   "q": "坐标 (0, 0) 的点称为什么？",
+   "options": [
+    "顶点",
+    "中点",
+    "原点",
+    "圆心"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Bucu",
+    "Titik tengah",
+    "Asalan",
+    "Pusat bulatan"
+   ],
+   "optionsEn": [
+    "Vertex",
+    "Midpoint",
+    "Origin",
+    "Centre of a circle"
+   ],
+   "optionsPy": [
+    "dǐng diǎn",
+    "zhōng diǎn",
+    "yuán diǎn",
+    "yuán xīn"
+   ],
+   "py": "zuò biāo de diǎn chēng wéi shén me",
+   "ms": "Apakah nama titik dengan koordinat (0, 0)?",
+   "en": "What is the point with coordinates (0, 0) called?"
+  },
+  {
+   "q": "比例尺是 1 cm 代表 1 km。地图上 3 cm 代表实际距离多少？",
+   "options": [
+    "3 km",
+    "300 km",
+    "30 km",
+    "6 km"
+   ],
+   "marks": 1,
+   "py": "bǐ lì chǐ shì dài biǎo dì tú shàng dài biǎo shí jì jù lí duō shǎo",
+   "ms": "Skala ialah 1 cm mewakili 1 km. 3 cm pada peta mewakili jarak sebenar berapa?",
+   "en": "The scale is 1 cm to 1 km. What actual distance does 3 cm on the map represent?"
+  },
+  {
+   "q": "比例尺 “1 : 100 000” 也可以写作什么？",
+   "options": [
+    "1 cm 代表 10 km",
+    "1 cm 代表 1 km",
+    "1 cm 代表 100 km",
+    "1 m 代表 1 km"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "1 cm mewakili 10 km",
+    "1 cm mewakili 1 km",
+    "1 cm mewakili 100 km",
+    "1 m mewakili 1 km"
+   ],
+   "optionsEn": [
+    "1 cm represents 10 km",
+    "1 cm represents 1 km",
+    "1 cm represents 100 km",
+    "1 m represents 1 km"
+   ],
+   "optionsPy": [
+    "dài biǎo",
+    "dài biǎo",
+    "dài biǎo",
+    "dài biǎo"
+   ],
+   "py": "bǐ lì chǐ yě kě yǐ xiě zuò shén me",
+   "ms": "Skala \"1 : 100 000\" juga boleh ditulis sebagai apa?",
+   "en": "How else can the scale \"1 : 100 000\" be written?"
+  },
+  {
+   "q": "根据地图，坐标 (2, 4) 是哪个地点？",
+   "options": [
+    "钟表行",
+    "巴士站",
+    "照相馆",
+    "中药店"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Kedai jam",
+    "Stesen bas",
+    "Studio gambar",
+    "Kedai ubat Cina"
+   ],
+   "optionsEn": [
+    "Watch shop",
+    "Bus station",
+    "Photo studio",
+    "Chinese medicine shop"
+   ],
+   "optionsPy": [
+    "zhōng biǎo xíng",
+    "bā shì zhàn",
+    "zhào xiàng guǎn",
+    "zhōng yào diàn"
+   ],
+   "image": "img/matematik-tahun-6/S13_Q9.png",
+   "py": "gēn jù dì tú zuò biāo shì nǎ ge dì diǎn",
+   "ms": "Berdasarkan peta, tempat manakah yang berada di koordinat (2, 4)?",
+   "en": "Based on the map, which place is at the coordinates (2, 4)?"
+  },
+  {
+   "q": "地图的比例尺是 1 : 300 000。地图上的 3 cm 代表实际距离多少？",
+   "options": [
+    "9 km",
+    "3 km",
+    "0.9 km",
+    "90 km"
+   ],
+   "marks": 1,
+   "py": "dì tú de bǐ lì chǐ shì dì tú shàng de dài biǎo shí jì jù lí duō shǎo",
+   "ms": "Skala sebuah peta ialah 1 : 300 000. 3 cm pada peta mewakili jarak sebenar berapa?",
+   "en": "A map has a scale of 1 : 300 000. What actual distance does 3 cm on the map represent?"
+  },
+  {
+   "q": "在笛卡尔平面图上，坐标 (3, 5) 中的 3 表示什么？",
+   "options": [
+    "直向（y 轴）的数值",
+    "比例尺",
+    "横向（x 轴）的数值",
+    "距离原点 3 km"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Nilai mencancang (paksi-y)",
+    "Skala",
+    "Nilai mengufuk (paksi-x)",
+    "3 km dari asalan"
+   ],
+   "optionsEn": [
+    "The vertical (y-axis) value",
+    "Scale",
+    "The horizontal (x-axis) value",
+    "3 km from the origin"
+   ],
+   "optionsPy": [
+    "zhí xiàng zhóu de shù zhí",
+    "bǐ lì chǐ",
+    "héng xiàng zhóu de shù zhí",
+    "jù lí yuán diǎn"
+   ],
+   "py": "zài dí kǎ ěr píng miàn tú shàng zuò biāo zhōng de biǎo shì shén me",
+   "ms": "Pada satah Cartes, apakah maksud 3 dalam koordinat (3, 5)?",
+   "en": "On the Cartesian plane, what does the 3 in the coordinates (3, 5) mean?"
+  },
+  {
+   "q": "根据地图，中药店的坐标是什么？",
+   "options": [
+    "(5, 4)",
+    "(4, 5)",
+    "(2, 4)",
+    "(5, 5)"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S13_Q9.png",
+   "py": "gēn jù dì tú zhōng yào diàn de zuò biāo shì shén me",
+   "ms": "Berdasarkan peta, apakah koordinat kedai ubat Cina?",
+   "en": "Based on the map, what are the coordinates of the Chinese medicine shop?"
+  },
+  {
+   "q": "根据上图，学校到公园的实际距离是多少？",
+   "options": [
+    "5 km",
+    "7 km",
+    "14 km",
+    "10 km"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "5 km",
+    "7 km",
+    "14 km",
+    "10 km"
+   ],
+   "optionsEn": [
+    "5 km",
+    "7 km",
+    "14 km",
+    "10 km"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan rajah di atas, berapakah jarak sebenar dari sekolah ke taman?",
+   "en": "Based on the diagram above, what is the actual distance from the school to the park?",
+   "py": "gēn jù shàng tú xué xiào dào gōng yuán de shí jì jù lí shì duō shǎo",
+   "image": "img/matematik-tahun-6-hari/peta.png"
+  },
+  {
+   "q": "根据上图，公园的坐标是什么？",
+   "options": [
+    "(2, 5)",
+    "(5, 7)",
+    "(7, 4)",
+    "(7, 5)"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "(2, 5)",
+    "(5, 7)",
+    "(7, 4)",
+    "(7, 5)"
+   ],
+   "optionsEn": [
+    "(2, 5)",
+    "(5, 7)",
+    "(7, 4)",
+    "(7, 5)"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan rajah di atas, apakah koordinat taman?",
+   "en": "Based on the diagram above, what are the coordinates of the park?",
+   "py": "gēn jù shàng tú gōng yuán de zuò biāo shì shén me",
+   "image": "img/matematik-tahun-6-hari/peta.png"
+  },
+  {
+   "q": "根据地图，码头与灯塔的横向实际距离是多少？",
+   "options": [
+    "4 km",
+    "8 km",
+    "2 km",
+    "10 km"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S14_Q17.png",
+   "py": "gēn jù dì tú mǎ tóu yǔ dēng tǎ de héng xiàng shí jì jù lí shì duō shǎo",
+   "ms": "Berdasarkan peta, berapakah jarak mengufuk sebenar antara jeti dengan rumah api?",
+   "en": "Based on the map, what is the actual horizontal distance between the jetty and the lighthouse?"
+  },
+  {
+   "q": "根据地图，码头与灯塔的直向实际距离是多少？",
+   "options": [
+    "12 km",
+    "6 km",
+    "8 km",
+    "3 km"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S14_Q17.png",
+   "py": "gēn jù dì tú mǎ tóu yǔ dēng tǎ de zhí xiàng shí jì jù lí shì duō shǎo",
+   "ms": "Berdasarkan peta, berapakah jarak mencancang sebenar antara jeti dengan rumah api?",
+   "en": "Based on the map, what is the actual vertical distance between the jetty and the lighthouse?"
+  },
+  {
+   "q": "根据地图，家与图书馆的横向实际距离是多少？",
+   "options": [
+    "50 km",
+    "1 km",
+    "5 km",
+    "3 km"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S13_Q17.png",
+   "py": "gēn jù dì tú jiā yǔ tú shū guǎn de héng xiàng shí jì jù lí shì duō shǎo",
+   "ms": "Berdasarkan peta, berapakah jarak mengufuk sebenar antara rumah dengan perpustakaan?",
+   "en": "Based on the map, what is the actual horizontal distance between the house and the library?"
+  },
+  {
+   "q": "根据地图，家与图书馆的直向实际距离是多少？",
+   "options": [
+    "3 km",
+    "30 km",
+    "5 km",
+    "2 km"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S13_Q17.png",
+   "py": "gēn jù dì tú jiā yǔ tú shū guǎn de zhí xiàng shí jì jù lí shì duō shǎo",
+   "ms": "Berdasarkan peta, berapakah jarak mencancang sebenar antara rumah dengan perpustakaan?",
+   "en": "Based on the map, what is the actual vertical distance between the house and the library?"
+  },
+  {
+   "q": "根据上图，图书馆在商店的正上方，离商店 6 km。图书馆的坐标是什么？",
+   "options": [
+    "(8, 1)",
+    "(5, 7)",
+    "(4, 5)",
+    "(5, 4)"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "(8, 1)",
+    "(5, 7)",
+    "(4, 5)",
+    "(5, 4)"
+   ],
+   "optionsEn": [
+    "(8, 1)",
+    "(5, 7)",
+    "(4, 5)",
+    "(5, 4)"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan rajah di atas, perpustakaan tepat di atas kedai dan jaraknya 6 km dari kedai. Apakah koordinatnya?",
+   "en": "Based on the diagram above, the library is directly above the shop, 6 km away. What are its coordinates?",
+   "py": "gēn jù shàng tú tú shū guǎn zài shāng diàn de zhèng shàng fāng lí shāng diàn tú shū guǎn de zuò biāo shì shén me",
+   "image": "img/matematik-tahun-6-hari/peta.png"
+  },
+  {
+   "q": "根据地图，一艘船先横向再直向从码头驶到灯塔。它共行驶了多少？",
+   "options": [
+    "10 km",
+    "16 km",
+    "7 km",
+    "14 km"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S14_Q17.png",
+   "py": "gēn jù dì tú yì sōu chuán xiān héng xiàng zài zhí xiàng cóng mǎ tóu shǐ dào dēng tǎ tā gòng xíng shǐ le duō shǎo",
+   "ms": "Berdasarkan peta, sebuah kapal belayar dari jeti ke rumah api secara mengufuk dahulu, kemudian mencancang. Berapakah jumlah jarak pelayarannya?",
+   "en": "Based on the map, a ship sails from the jetty to the lighthouse, horizontally first and then vertically. How far does it travel altogether?"
+  },
+  {
+   "q": "根据上图，小明从家走到学校，再走到公园。他一共走了多少？",
+   "options": [
+    "18 km",
+    "9 km",
+    "20 km",
+    "16 km"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "18 km",
+    "9 km",
+    "20 km",
+    "16 km"
+   ],
+   "optionsEn": [
+    "18 km",
+    "9 km",
+    "20 km",
+    "16 km"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan rajah di atas, Xiao Ming berjalan dari rumah ke sekolah, kemudian ke taman. Berapakah jumlah jaraknya?",
+   "en": "Based on the diagram above, Xiao Ming goes from home to school and then to the park. What is the total distance?",
+   "py": "gēn jù shàng tú xiǎo míng cóng jiā zǒu dào xué xiào zài zǒu dào gōng yuán tā yí gòng zǒu le duō shǎo",
+   "image": "img/matematik-tahun-6-hari/peta.png"
+  },
+  {
+   "q": "根据地图，从家先横向再直向走到图书馆，实际共走了多少？",
+   "options": [
+    "15 km",
+    "8 km",
+    "2 km",
+    "6 km"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S13_Q17.png",
+   "py": "gēn jù dì tú cóng jiā xiān héng xiàng zài zhí xiàng zǒu dào tú shū guǎn shí jì gòng zǒu le duō shǎo",
+   "ms": "Berdasarkan peta, seseorang berjalan dari rumah ke perpustakaan secara mengufuk dahulu, kemudian mencancang. Berapakah jumlah jarak sebenar?",
+   "en": "Based on the map, someone walks from the house to the library, horizontally first and then vertically. What is the total actual distance?"
+  }
+ ]
+}

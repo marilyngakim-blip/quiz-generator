@@ -1,0 +1,497 @@
+{
+ "id": "matematik-tahun-6-unit-08-hari-1",
+ "title": "Matematik Tahun 6 (Unit 08 Hari 1)",
+ "createdAt": "2026-12-29T07:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "一个饼分图显示 ¼ 的学生步行上学。全校有 400 名学生。步行上学的有多少人？",
+   "options": [
+    "40 人",
+    "100 人",
+    "300 人",
+    "200 人"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "40 orang",
+    "100 orang",
+    "300 orang",
+    "200 orang"
+   ],
+   "optionsEn": [
+    "40 people",
+    "100 people",
+    "300 people",
+    "200 people"
+   ],
+   "optionsPy": [
+    "rén",
+    "rén",
+    "rén",
+    "rén"
+   ],
+   "py": "yí gè bǐng fēn tú xiǎn shì de xué shēng bù xíng shàng xué quán xiào yǒu míng xué shēng bù xíng shàng xué de yǒu duō shǎo rén",
+   "ms": "Carta pai menunjukkan ¼ daripada murid berjalan kaki ke sekolah. Ada 400 orang murid di sekolah itu. Berapa orangkah yang berjalan kaki?",
+   "en": "A pie chart shows that ¼ of the pupils walk to school. The school has 400 pupils. How many walk to school?"
+  },
+  {
+   "q": "果篮里的水果共有 120 个。饼分图显示芒果占 ¼。芒果有多少个？",
+   "options": [
+    "90 个",
+    "60 个",
+    "40 个",
+    "30 个"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "90",
+    "60",
+    "40",
+    "30"
+   ],
+   "optionsEn": [
+    "90",
+    "60",
+    "40",
+    "30"
+   ],
+   "optionsPy": [
+    "gè",
+    "gè",
+    "gè",
+    "gè"
+   ],
+   "py": "guǒ lán lǐ de shuǐ guǒ gòng yǒu gè bǐng fēn tú xiǎn shì máng guǒ zhàn máng guǒ yǒu duō shǎo gè",
+   "ms": "Ada 120 biji buah di dalam sebuah bakul. Carta pai menunjukkan ¼ daripadanya ialah mangga. Berapa bijikah mangga?",
+   "en": "There are 120 fruits in a basket. A pie chart shows that ¼ of them are mangoes. How many mangoes are there?"
+  },
+  {
+   "q": "根据饼分图，喜爱动画电影的学生有多少人？",
+   "options": [
+    "10 人",
+    "40 人",
+    "20 人",
+    "80 人"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "10 orang",
+    "40 orang",
+    "20 orang",
+    "80 orang"
+   ],
+   "optionsEn": [
+    "10 people",
+    "40 people",
+    "20 people",
+    "80 people"
+   ],
+   "optionsPy": [
+    "rén",
+    "rén",
+    "rén",
+    "rén"
+   ],
+   "image": "img/matematik-tahun-6/S15_Q9.png",
+   "py": "gēn jù bǐng fēn tú xǐ ài dòng huà diàn yǐng de xué shēng yǒu duō shǎo rén",
+   "ms": "Berdasarkan carta pai, berapa orangkah murid yang menggemari filem animasi?",
+   "en": "Based on the pie chart, how many pupils like animated films?"
+  },
+  {
+   "q": "根据饼分图，喜爱科幻电影的学生占总数的几分之几？",
+   "options": [
+    "⅛",
+    "¾",
+    "¼",
+    "½"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S15_Q9.png",
+   "py": "gēn jù bǐng fēn tú xǐ ài kē huàn diàn yǐng de xué shēng zhàn zǒng shù de jǐ fēn zhī jǐ",
+   "ms": "Berdasarkan carta pai, berapakah pecahan murid yang menggemari filem sains fiksyen daripada jumlah murid?",
+   "en": "Based on the pie chart, what fraction of the pupils like science fiction films?"
+  },
+  {
+   "q": "用圆形的扇区来表示数据的统计图称为什么？",
+   "options": [
+    "棒形图",
+    "象形图",
+    "饼分图",
+    "折线图"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Carta palang",
+    "Piktograf",
+    "Carta pai",
+    "Graf garis"
+   ],
+   "optionsEn": [
+    "Bar chart",
+    "Pictograph",
+    "Pie chart",
+    "Line graph"
+   ],
+   "optionsPy": [
+    "bàng xíng tú",
+    "xiàng xíng tú",
+    "bǐng fēn tú",
+    "zhé xiàn tú"
+   ],
+   "py": "yòng yuán xíng de shàn qū lái biǎo shì shù jù de tǒng jì tú chēng wéi shén me",
+   "ms": "Apakah nama carta yang menggunakan sektor bulatan untuk menunjukkan data?",
+   "en": "What do we call a chart that uses sectors of a circle to show data?"
+  },
+  {
+   "q": "根据饼分图，喜爱动作电影的扇区角度是多少？",
+   "options": [
+    "180°",
+    "120°",
+    "90°",
+    "45°"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S15_Q9.png",
+   "py": "gēn jù bǐng fēn tú xǐ ài dòng zuò diàn yǐng de shàn qū jiǎo dù shì duō shǎo",
+   "ms": "Berdasarkan carta pai, berapakah sudut sektor bagi filem aksi?",
+   "en": "Based on the pie chart, what is the sector angle for action films?"
+  },
+  {
+   "q": "根据饼分图，用于食物的钱是多少？",
+   "options": [
+    "RM30",
+    "RM10",
+    "RM20",
+    "RM5"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S16_Q13.png",
+   "py": "gēn jù bǐng fēn tú yòng yú shí wù de qián shì duō shǎo",
+   "ms": "Berdasarkan carta pai, berapakah wang yang digunakan untuk makanan?",
+   "en": "Based on the pie chart, how much money is spent on food?"
+  },
+  {
+   "q": "饼分图中最大的扇区代表什么？",
+   "options": [
+    "平均数",
+    "数量最少的数据",
+    "总数",
+    "数量最多的数据"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Purata",
+    "Data dengan bilangan paling sedikit",
+    "Jumlah",
+    "Data dengan bilangan paling banyak"
+   ],
+   "optionsEn": [
+    "The average",
+    "The data with the smallest number",
+    "The total",
+    "The data with the greatest number"
+   ],
+   "optionsPy": [
+    "píng jūn shù",
+    "shù liàng zuì shǎo de shù jù",
+    "zǒng shù",
+    "shù liàng zuì duō de shù jù"
+   ],
+   "py": "bǐng fēn tú zhōng zuì dà de shàn qū dài biǎo shén me",
+   "ms": "Sektor terbesar dalam carta pai mewakili apa?",
+   "en": "What does the largest sector in a pie chart represent?"
+  },
+  {
+   "q": "整个饼分图代表什么？",
+   "options": [
+    "总数",
+    "最小的数据",
+    "最大的数据",
+    "零"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Jumlah",
+    "Data terkecil",
+    "Data terbesar",
+    "Sifar"
+   ],
+   "optionsEn": [
+    "The total",
+    "The smallest data",
+    "The largest data",
+    "Zero"
+   ],
+   "optionsPy": [
+    "zǒng shù",
+    "zuì xiǎo de shù jù",
+    "zuì dà de shù jù",
+    "líng"
+   ],
+   "py": "zhěng gè bǐng fēn tú dài biǎo shén me",
+   "ms": "Keseluruhan carta pai mewakili apa?",
+   "en": "What does the whole pie chart represent?"
+  },
+  {
+   "q": "一个完整的圆的角度是多少？",
+   "options": [
+    "100°",
+    "360°",
+    "180°",
+    "90°"
+   ],
+   "marks": 1,
+   "py": "yí gè wán zhěng de yuán de jiǎo dù shì duō shǎo",
+   "ms": "Berapakah sudut sebuah bulatan penuh?",
+   "en": "What is the angle of a full circle?"
+  },
+  {
+   "q": "根据上面的饼分图，“其他”的扇区是多少度？",
+   "options": [
+    "30°",
+    "45°",
+    "90°",
+    "60°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "30°",
+    "45°",
+    "90°",
+    "60°"
+   ],
+   "optionsEn": [
+    "30°",
+    "45°",
+    "90°",
+    "60°"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan carta pai di atas, berapakah sudut sektor \"lain-lain\" (其他)?",
+   "en": "Based on the pie chart above, what is the angle of the \"others\" (其他) sector?",
+   "py": "gēn jù shàng miàn de bǐng fēn tú qí tā de shàn qū shì duō shǎo dù",
+   "image": "img/matematik-tahun-6-hari/pai.png"
+  },
+  {
+   "q": "根据饼分图，果园里的榴莲有多少棵？",
+   "options": [
+    "80 棵",
+    "100 棵",
+    "20 棵",
+    "40 棵"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "80 batang",
+    "100 batang",
+    "20 batang",
+    "40 batang"
+   ],
+   "optionsEn": [
+    "80 trees",
+    "100 trees",
+    "20 trees",
+    "40 trees"
+   ],
+   "optionsPy": [
+    "kē",
+    "kē",
+    "kē",
+    "kē"
+   ],
+   "image": "img/matematik-tahun-6/S16_Q17.png",
+   "py": "gēn jù bǐng fēn tú guǒ yuán lǐ de liú lián yǒu duō shǎo kē",
+   "ms": "Berdasarkan carta pai, berapa batangkah pokok durian di dalam kebun?",
+   "en": "Based on the pie chart, how many durian trees are in the orchard?"
+  },
+  {
+   "q": "根据饼分图，全班有 40 人。报名羽毛球的学生有多少人？",
+   "options": [
+    "20 人",
+    "40 人",
+    "5 人",
+    "10 人"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "20 orang",
+    "40 orang",
+    "5 orang",
+    "10 orang"
+   ],
+   "optionsEn": [
+    "20 people",
+    "40 people",
+    "5 people",
+    "10 people"
+   ],
+   "optionsPy": [
+    "rén",
+    "rén",
+    "rén",
+    "rén"
+   ],
+   "image": "img/matematik-tahun-6/S15_Q17.png",
+   "py": "gēn jù bǐng fēn tú quán bān yǒu rén bào míng yǔ máo qiú de xué shēng yǒu duō shǎo rén",
+   "ms": "Berdasarkan carta pai, ada 40 orang murid dalam kelas. Berapa orangkah yang mendaftar untuk badminton?",
+   "en": "Based on the pie chart, there are 40 pupils in the class. How many signed up for badminton?"
+  },
+  {
+   "q": "根据饼分图，储蓄与文具的钱共多少？",
+   "options": [
+    "RM20",
+    "RM15",
+    "RM10",
+    "RM13.50"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S16_Q13.png",
+   "py": "gēn jù bǐng fēn tú chǔ xù yǔ wén jù de qián gòng duō shǎo",
+   "ms": "Berdasarkan carta pai, berapakah jumlah wang untuk simpanan dan alat tulis?",
+   "en": "Based on the pie chart, how much money is for savings and stationery altogether?"
+  },
+  {
+   "q": "根据上面的饼分图，几个学生喜欢羽毛球？",
+   "options": [
+    "60",
+    "30",
+    "90",
+    "40"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "60",
+    "30",
+    "90",
+    "40"
+   ],
+   "optionsEn": [
+    "60",
+    "30",
+    "90",
+    "40"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan carta pai di atas, berapa orang murid suka badminton?",
+   "en": "Based on the pie chart above, how many pupils like badminton?",
+   "py": "gēn jù shàng miàn de bǐng fēn tú jǐ gè xué shēng xǐ huān yǔ máo qiú",
+   "image": "img/matematik-tahun-6-hari/pai.png"
+  },
+  {
+   "q": "根据饼分图，羽毛球的扇区角度是多少？",
+   "options": [
+    "180°",
+    "60°",
+    "90°",
+    "45°"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S15_Q17.png",
+   "py": "gēn jù bǐng fēn tú yǔ máo qiú de shàn qū jiǎo dù shì duō shǎo",
+   "ms": "Berdasarkan carta pai, berapakah sudut sektor bagi badminton?",
+   "en": "Based on the pie chart, what is the sector angle for badminton?"
+  },
+  {
+   "q": "根据饼分图，芒果与香蕉共占的扇区角度是多少？",
+   "options": [
+    "90°",
+    "180°",
+    "45°",
+    "135°"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S16_Q17.png",
+   "py": "gēn jù bǐng fēn tú máng guǒ yǔ xiāng jiāo gòng zhàn de shàn qū jiǎo dù shì duō shǎo",
+   "ms": "Berdasarkan carta pai, berapakah jumlah sudut sektor bagi mangga dan pisang?",
+   "en": "Based on the pie chart, what is the total sector angle for mangoes and bananas?"
+  },
+  {
+   "q": "一个饼分图有四个扇区。已知三个扇区的角度是 90°、45° 和 45°。第四个扇区的角度是多少？",
+   "options": [
+    "150°",
+    "180°",
+    "90°",
+    "200°"
+   ],
+   "marks": 1,
+   "py": "yí gè bǐng fēn tú yǒu sì gè shàn qū yǐ zhī sān gè shàn qū de jiǎo dù shì hé dì sì gè shàn qū de jiǎo dù shì duō shǎo",
+   "ms": "Sebuah carta pai mempunyai empat sektor. Tiga daripadanya bersudut 90°, 45° dan 45°. Berapakah sudut sektor keempat?",
+   "en": "A pie chart has four sectors. Three of them have angles of 90°, 45° and 45°. What is the angle of the fourth sector?"
+  },
+  {
+   "q": "根据上面的饼分图，如果每 3 个学生用 1° 代表，这样做对吗？",
+   "options": [
+    "对，120 ÷ 3 = 40",
+    "不对，1 个学生是 1°",
+    "不对，1 个学生是 3°",
+    "对，一圈是 120°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Betul, 120 ÷ 3 = 40",
+    "Salah, 1 murid ialah 1°",
+    "Salah, 1 murid ialah 3°",
+    "Betul, satu bulatan ialah 120°"
+   ],
+   "optionsEn": [
+    "Yes, 120 ÷ 3 = 40",
+    "No, 1 pupil is 1°",
+    "No, 1 pupil is 3°",
+    "Yes, a circle is 120°"
+   ],
+   "optionsPy": [
+    "duì",
+    "bú duì gè xué shēng shì",
+    "bú duì gè xué shēng shì",
+    "duì yì quān shì"
+   ],
+   "ms": "Berdasarkan carta pai di atas, betulkah jika setiap 3 orang murid diwakili oleh 1°?",
+   "en": "Based on the pie chart above, is it right to use 1° for every 3 pupils?",
+   "py": "gēn jù shàng miàn de bǐng fēn tú rú guǒ měi gè xué shēng yòng dài biǎo zhè yàng zuò duì ma",
+   "image": "img/matematik-tahun-6-hari/pai.png"
+  },
+  {
+   "q": "根据上面的饼分图，喜欢足球的学生比喜欢游泳的多几个？",
+   "options": [
+    "60",
+    "20",
+    "120",
+    "40"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "60",
+    "20",
+    "120",
+    "40"
+   ],
+   "optionsEn": [
+    "60",
+    "20",
+    "120",
+    "40"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan carta pai di atas, berapa orang lebih ramai yang suka bola sepak berbanding renang?",
+   "en": "Based on the pie chart above, how many more pupils like football than swimming?",
+   "py": "gēn jù shàng miàn de bǐng fēn tú xǐ huān zú qiú de xué shēng bǐ xǐ huān yóu yǒng de duō jǐ gè",
+   "image": "img/matematik-tahun-6-hari/pai.png"
+  }
+ ]
+}

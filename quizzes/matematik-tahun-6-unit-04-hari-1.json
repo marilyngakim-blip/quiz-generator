@@ -1,0 +1,634 @@
+{
+ "id": "matematik-tahun-6-unit-04-hari-1",
+ "title": "Matematik Tahun 6 (Unit 04 Hari 1)",
+ "createdAt": "2026-12-29T07:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "伦敦位于 “0” 时区。我国（“+8” 时区）的时间比伦敦怎样？",
+   "options": [
+    "早 16 小时",
+    "早 8 小时",
+    "一样",
+    "迟 8 小时"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "16 jam lebih awal",
+    "8 jam lebih awal",
+    "Sama",
+    "8 jam lebih lewat"
+   ],
+   "optionsEn": [
+    "16 hours ahead",
+    "8 hours ahead",
+    "The same",
+    "8 hours behind"
+   ],
+   "optionsPy": [
+    "zǎo xiǎo shí",
+    "zǎo xiǎo shí",
+    "yí yàng",
+    "chí xiǎo shí"
+   ],
+   "py": "lún dūn wèi yú shí qū wǒ guó shí qū de shí jiān bǐ lún dūn zěn yàng",
+   "ms": "London berada di zon masa \"0\". Bagaimanakah masa di negara kita (zon masa \"+8\") berbanding dengan London?",
+   "en": "London is in time zone \"0\". How does the time in our country (time zone \"+8\") compare with London?"
+  },
+  {
+   "q": "两个不同时区的地区之间产生的时间差距称为什么？",
+   "options": [
+    "时区",
+    "时差",
+    "时刻",
+    "闰年"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Zon masa",
+    "Beza masa",
+    "Detik masa",
+    "Tahun lompat"
+   ],
+   "optionsEn": [
+    "Time zone",
+    "Time difference",
+    "Moment in time",
+    "Leap year"
+   ],
+   "optionsPy": [
+    "shí qū",
+    "shí chà",
+    "shí kè",
+    "rùn nián"
+   ],
+   "py": "liǎng gè bù tóng shí qū de dì qū zhī jiān chǎn shēng de shí jiān chà jù chēng wéi shén me",
+   "ms": "Apakah nama bagi perbezaan masa antara dua kawasan yang berada di zon masa berlainan?",
+   "en": "What do we call the difference in time between two places in different time zones?"
+  },
+  {
+   "q": "吉隆坡的时区是“+8”。这表示它比时区“0”快多少？",
+   "options": [
+    "8 小时",
+    "8 天",
+    "80 分钟",
+    "8 分钟"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "8 jam",
+    "8 hari",
+    "80 minit",
+    "8 minit"
+   ],
+   "optionsEn": [
+    "8 hours",
+    "8 days",
+    "80 minutes",
+    "8 minutes"
+   ],
+   "optionsPy": [
+    "xiǎo shí",
+    "tiān",
+    "fēn zhōng",
+    "fēn zhōng"
+   ],
+   "ms": "Zon masa Kuala Lumpur ialah \"+8\". Berapa jam lebih awal berbanding zon \"0\"?",
+   "en": "Kuala Lumpur is in time zone \"+8\". How far ahead of zone \"0\" is it?",
+   "py": "jí lóng pō de shí qū shì zhè biǎo shì tā bǐ shí qū kuài duō shǎo"
+  },
+  {
+   "q": "每个时区代表多少时间？",
+   "options": [
+    "24 小时",
+    "30 分钟",
+    "2 小时",
+    "1 小时"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "24 jam",
+    "30 minit",
+    "2 jam",
+    "1 jam"
+   ],
+   "optionsEn": [
+    "24 hours",
+    "30 minutes",
+    "2 hours",
+    "1 hour"
+   ],
+   "optionsPy": [
+    "xiǎo shí",
+    "fēn zhōng",
+    "xiǎo shí",
+    "xiǎo shí"
+   ],
+   "py": "měi gè shí qū dài biǎo duō shǎo shí jiān",
+   "ms": "Berapakah masa yang diwakili oleh setiap zon masa?",
+   "en": "How much time does each time zone represent?"
+  },
+  {
+   "q": "根据时区表，曼谷在哪一个时区？",
+   "options": [
+    "+9",
+    "+8",
+    "+3",
+    "+7"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "+9",
+    "+8",
+    "+3",
+    "+7"
+   ],
+   "optionsEn": [
+    "+9",
+    "+8",
+    "+3",
+    "+7"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan jadual zon masa, Bangkok berada di zon masa manakah?",
+   "en": "Based on the time zone table, which time zone is Bangkok in?",
+   "py": "gēn jù shí qū biǎo màn gǔ zài nǎ yí gè shí qū",
+   "image": "img/matematik-tahun-6-hari/zon.png"
+  },
+  {
+   "q": "根据时区表，哪一个城市的时区是“0”？",
+   "options": [
+    "东京",
+    "伦敦",
+    "曼谷",
+    "利雅得"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Tokyo",
+    "London",
+    "Bangkok",
+    "Riyadh"
+   ],
+   "optionsEn": [
+    "Tokyo",
+    "London",
+    "Bangkok",
+    "Riyadh"
+   ],
+   "optionsPy": [
+    "dōng jīng",
+    "lún dūn",
+    "màn gǔ",
+    "lì yǎ dé"
+   ],
+   "ms": "Berdasarkan jadual zon masa, bandar manakah berada di zon masa \"0\"?",
+   "en": "Based on the time zone table, which city is in time zone \"0\"?",
+   "py": "gēn jù shí qū biǎo nǎ yí gè chéng shì de shí qū shì",
+   "image": "img/matematik-tahun-6-hari/zon.png"
+  },
+  {
+   "q": "马来西亚的领土横跨 “+7” 和 “+8” 的时区。我国统一采用哪个时区？",
+   "options": [
+    "“+7” 时区",
+    "“+9” 时区",
+    "“+8” 时区",
+    "“0” 时区"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Zon masa \"+7\"",
+    "Zon masa \"+9\"",
+    "Zon masa \"+8\"",
+    "Zon masa \"0\""
+   ],
+   "optionsEn": [
+    "Time zone \"+7\"",
+    "Time zone \"+9\"",
+    "Time zone \"+8\"",
+    "Time zone \"0\""
+   ],
+   "optionsPy": [
+    "shí qū",
+    "shí qū",
+    "shí qū",
+    "shí qū"
+   ],
+   "py": "mǎ lái xī yà de lǐng tǔ héng kuà hé de shí qū wǒ guó tǒng yī cǎi yòng nǎ ge shí qū",
+   "ms": "Wilayah Malaysia merentangi zon masa \"+7\" dan \"+8\". Zon masa yang manakah digunakan di seluruh negara kita?",
+   "en": "Malaysia lies across the \"+7\" and \"+8\" time zones. Which time zone does the whole country use?"
+  },
+  {
+   "q": "在时区图上往右移一个时区，时间会怎样？",
+   "options": [
+    "早 30 分钟",
+    "迟 1 小时",
+    "早 1 小时",
+    "不变"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Lebih awal 30 minit",
+    "Lebih lewat 1 jam",
+    "Lebih awal 1 jam",
+    "Tidak berubah"
+   ],
+   "optionsEn": [
+    "30 minutes ahead",
+    "1 hour behind",
+    "1 hour ahead",
+    "No change"
+   ],
+   "optionsPy": [
+    "zǎo fēn zhōng",
+    "chí xiǎo shí",
+    "zǎo xiǎo shí",
+    "bú biàn"
+   ],
+   "py": "zài shí qū tú shàng wǎng yòu yí yí gè shí qū shí jiān huì zěn yàng",
+   "ms": "Pada peta zon masa, apakah yang berlaku kepada masa apabila bergerak satu zon ke kanan?",
+   "en": "On a time zone map, what happens to the time when you move one zone to the right?"
+  },
+  {
+   "q": "在时区图上，向左移动一个时区，时间会怎样？",
+   "options": [
+    "慢 1 小时",
+    "不会改变",
+    "快 1 小时",
+    "慢 24 小时"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Lewat 1 jam",
+    "Tidak berubah",
+    "Awal 1 jam",
+    "Lewat 24 jam"
+   ],
+   "optionsEn": [
+    "1 hour behind",
+    "No change",
+    "1 hour ahead",
+    "24 hours behind"
+   ],
+   "optionsPy": [
+    "màn xiǎo shí",
+    "bú huì gǎi biàn",
+    "kuài xiǎo shí",
+    "màn xiǎo shí"
+   ],
+   "ms": "Pada peta zon masa, apakah yang berlaku kepada masa apabila bergerak satu zon ke kiri?",
+   "en": "On a time zone map, what happens to the time when you move one zone to the left?",
+   "py": "zài shí qū tú shàng xiàng zuǒ yí dòng yí gè shí qū shí jiān huì zěn yàng"
+  },
+  {
+   "q": "为了克服不同区域时间上的混乱，国际规定全球划分为多少个时区？",
+   "options": [
+    "24 个",
+    "360 个",
+    "48 个",
+    "12 个"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "24",
+    "360",
+    "48",
+    "12"
+   ],
+   "optionsEn": [
+    "24",
+    "360",
+    "48",
+    "12"
+   ],
+   "optionsPy": [
+    "gè",
+    "gè",
+    "gè",
+    "gè"
+   ],
+   "py": "wèi le kè fú bù tóng qū yù shí jiān shàng de hùn luàn guó jì guī dìng quán qiú huà fēn wéi duō shǎo gè shí qū",
+   "ms": "Untuk mengatasi kekeliruan masa antara kawasan berlainan, dunia dibahagikan kepada berapa zon masa?",
+   "en": "To avoid confusion over time in different regions, how many time zones is the world divided into?"
+  },
+  {
+   "q": "根据时区表，哪两个城市的时区相差 1？",
+   "options": [
+    "利雅得和曼谷",
+    "东京和惠灵顿",
+    "伦敦和利雅得",
+    "曼谷和吉隆坡"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Riyadh dan Bangkok",
+    "Tokyo dan Wellington",
+    "London dan Riyadh",
+    "Bangkok dan Kuala Lumpur"
+   ],
+   "optionsEn": [
+    "Riyadh and Bangkok",
+    "Tokyo and Wellington",
+    "London and Riyadh",
+    "Bangkok and Kuala Lumpur"
+   ],
+   "optionsPy": [
+    "lì yǎ dé hé màn gǔ",
+    "dōng jīng hé huì líng dùn",
+    "lún dūn hé lì yǎ dé",
+    "màn gǔ hé jí lóng pō"
+   ],
+   "ms": "Berdasarkan jadual zon masa, dua bandar manakah berbeza 1 zon?",
+   "en": "Based on the time zone table, which two cities are one zone apart?",
+   "py": "gēn jù shí qū biǎo nǎ liǎng gè chéng shì de shí qū xiāng chà",
+   "image": "img/matematik-tahun-6-hari/zon.png"
+  },
+  {
+   "q": "把全球划分为时区的目的是什么？",
+   "options": [
+    "克服不同区域时间上的混乱",
+    "增加一天的时间",
+    "让全球使用相同的时间",
+    "方便商家征收服务税"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Mengatasi kekeliruan masa antara kawasan berlainan",
+    "Menambah masa dalam sehari",
+    "Supaya seluruh dunia menggunakan masa yang sama",
+    "Memudahkan peniaga mengutip cukai perkhidmatan"
+   ],
+   "optionsEn": [
+    "To avoid confusion over time in different regions",
+    "To add more time to a day",
+    "To make the whole world use the same time",
+    "To help sellers collect service tax"
+   ],
+   "optionsPy": [
+    "kè fú bù tóng qū yù shí jiān shàng de hùn luàn",
+    "zēng jiā yì tiān de shí jiān",
+    "ràng quán qiú shǐ yòng xiāng tóng de shí jiān",
+    "fāng biàn shāng jiā zhēng shōu fú wù shuì"
+   ],
+   "py": "bǎ quán qiú huà fēn wéi shí qū de mù dì shì shén me",
+   "ms": "Apakah tujuan dunia dibahagikan kepada zon masa?",
+   "en": "Why is the world divided into time zones?"
+  },
+  {
+   "q": "A 市在时区“+5”。向右移动三个时区是哪一个时区？",
+   "options": [
+    "+3",
+    "+2",
+    "+15",
+    "+8"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "+3",
+    "+2",
+    "+15",
+    "+8"
+   ],
+   "optionsEn": [
+    "+3",
+    "+2",
+    "+15",
+    "+8"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Bandar A berada di zon masa \"+5\". Tiga zon ke kanan ialah zon manakah?",
+   "en": "City A is in time zone \"+5\". Which zone is three zones to the right?",
+   "py": "shì zài shí qū xiàng yòu yí dòng sān gè shí qū shì nǎ yí gè shí qū"
+  },
+  {
+   "q": "地球每 24 小时自转一圈（360°）。每 1 小时转多少度？",
+   "options": [
+    "24°",
+    "15°",
+    "10°",
+    "36°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "24°",
+    "15°",
+    "10°",
+    "36°"
+   ],
+   "optionsEn": [
+    "24°",
+    "15°",
+    "10°",
+    "36°"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Bumi berputar satu pusingan (360°) setiap 24 jam. Berapa darjahkah dalam 1 jam?",
+   "en": "The Earth turns once (360°) in 24 hours. How many degrees does it turn in 1 hour?",
+   "py": "dì qiú měi xiǎo shí zì zhuàn yì quān měi xiǎo shí zhuàn duō shǎo dù"
+  },
+  {
+   "q": "下列哪一种情况需要先查时区？",
+   "options": [
+    "看今天的课程表",
+    "打电话给在英国的哥哥",
+    "到学校食堂买面包",
+    "打电话给同班同学"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Melihat jadual waktu hari ini",
+    "Menelefon abang di England",
+    "Membeli roti di kantin sekolah",
+    "Menelefon rakan sekelas"
+   ],
+   "optionsEn": [
+    "Reading today's timetable",
+    "Phoning a brother in England",
+    "Buying bread at the canteen",
+    "Phoning a classmate"
+   ],
+   "optionsPy": [
+    "kàn jīn tiān de kè chéng biǎo",
+    "dǎ diàn huà gěi zài yīng guó dī gē gē",
+    "dào xué xiào shí táng mǎi miàn bāo",
+    "dǎ diàn huà gěi tóng bān tóng xué"
+   ],
+   "ms": "Situasi manakah yang memerlukan kita menyemak zon masa dahulu?",
+   "en": "In which situation should we check the time zone first?",
+   "py": "xià liè nǎ yì zhǒng qíng kuàng xū yào xiān chá shí qū"
+  },
+  {
+   "q": "根据时区表，哪个城市的时间最早？",
+   "options": [
+    "吉隆坡",
+    "纽约",
+    "惠灵顿",
+    "伦敦"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Kuala Lumpur",
+    "New York",
+    "Wellington",
+    "London"
+   ],
+   "optionsEn": [
+    "Kuala Lumpur",
+    "New York",
+    "Wellington",
+    "London"
+   ],
+   "optionsPy": [
+    "jí lóng pō",
+    "niǔ yuē",
+    "huì líng dùn",
+    "lún dūn"
+   ],
+   "image": "img/matematik-tahun-6/S9_Q9.png",
+   "py": "gēn jù shí qū biǎo nǎ ge chéng shì de shí jiān zuì zǎo",
+   "ms": "Berdasarkan jadual zon masa, bandar manakah yang masanya paling awal (paling di hadapan)?",
+   "en": "Based on the time zone table, which city's time is the furthest ahead?"
+  },
+  {
+   "q": "根据时区表，从伦敦到惠灵顿，一共相差几个时区？",
+   "options": [
+    "3",
+    "15",
+    "12",
+    "9"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "3",
+    "15",
+    "12",
+    "9"
+   ],
+   "optionsEn": [
+    "3",
+    "15",
+    "12",
+    "9"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan jadual zon masa, berapakah beza zon antara London dengan Wellington?",
+   "en": "Based on the time zone table, how many zones apart are London and Wellington?",
+   "py": "gēn jù shí qū biǎo cóng lún dūn dào huì líng dùn yí gòng xiāng chà jǐ gè shí qū",
+   "image": "img/matematik-tahun-6-hari/zon.png"
+  },
+  {
+   "q": "城市 P 比吉隆坡（+8）慢 11 小时。城市 P 在哪一个时区？",
+   "options": [
+    "−3",
+    "+3",
+    "+19",
+    "−11"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "−3",
+    "+3",
+    "+19",
+    "−11"
+   ],
+   "optionsEn": [
+    "−3",
+    "+3",
+    "+19",
+    "−11"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Bandar P lewat 11 jam daripada Kuala Lumpur (+8). Bandar P berada di zon masa manakah?",
+   "en": "City P is 11 hours behind Kuala Lumpur (+8). Which time zone is City P in?",
+   "py": "chéng shì bǐ jí lóng pō màn xiǎo shí chéng shì zài nǎ yí gè shí qū"
+  },
+  {
+   "q": "小明说：“世界上所有的地方现在都是中午。”他说得对吗？",
+   "options": [
+    "对，全世界只有一个时间",
+    "对，太阳照到所有地方",
+    "不对，不同时区的时间不同",
+    "不对，世界上没有中午"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Betul, dunia ada satu waktu sahaja",
+    "Betul, Matahari menyinari semua tempat",
+    "Salah, zon berlainan ada waktu berlainan",
+    "Salah, tiada tengah hari di dunia"
+   ],
+   "optionsEn": [
+    "Yes, the world has only one time",
+    "Yes, the Sun shines everywhere",
+    "No, different zones have different times",
+    "No, there is no noon in the world"
+   ],
+   "optionsPy": [
+    "duì quán shì jiè zhǐ yǒu yí gè shí jiān",
+    "duì tài yáng zhào dào suǒ yǒu dì fāng",
+    "bú duì bù tóng shí qū de shí jiān bù tóng",
+    "bú duì shì jiè shàng méi yǒu zhōng wǔ"
+   ],
+   "ms": "Xiao Ming berkata, \"Semua tempat di dunia kini tengah hari.\" Betulkah?",
+   "en": "Xiao Ming says, \"It is noon everywhere in the world now.\" Is he right?",
+   "py": "xiǎo míng shuō shì jiè shàng suǒ yǒu de dì fāng xiàn zài dōu shì zhōng wǔ tā shuō de duì ma"
+  },
+  {
+   "q": "根据时区表，哪一个城市最早看到新的一天？",
+   "options": [
+    "伦敦",
+    "东京",
+    "吉隆坡",
+    "惠灵顿"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "London",
+    "Tokyo",
+    "Kuala Lumpur",
+    "Wellington"
+   ],
+   "optionsEn": [
+    "London",
+    "Tokyo",
+    "Kuala Lumpur",
+    "Wellington"
+   ],
+   "optionsPy": [
+    "lún dūn",
+    "dōng jīng",
+    "jí lóng pō",
+    "huì líng dùn"
+   ],
+   "ms": "Berdasarkan jadual zon masa, bandar manakah yang paling awal menyambut hari baharu?",
+   "en": "Based on the time zone table, which city is the first to start a new day?",
+   "py": "gēn jù shí qū biǎo nǎ yí gè chéng shì zuì zǎo kàn dào xīn de yì tiān",
+   "image": "img/matematik-tahun-6-hari/zon.png"
+  }
+ ]
+}

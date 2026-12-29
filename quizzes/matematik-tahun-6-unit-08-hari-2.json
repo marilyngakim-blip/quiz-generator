@@ -1,0 +1,433 @@
+{
+ "id": "matematik-tahun-6-unit-08-hari-2",
+ "title": "Matematik Tahun 6 (Unit 08 Hari 2)",
+ "createdAt": "2026-12-29T07:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "老师调查 32 名学生所使用的聊天工具。使用 P 的有 8 人。P 占总数的几分之几？",
+   "options": [
+    "⅓",
+    "¼",
+    "½",
+    "⅛"
+   ],
+   "marks": 1,
+   "py": "lǎo shī diào chá míng xué shēng suǒ shǐ yòng de liáo tiān gōng jù shǐ yòng de yǒu rén zhàn zǒng shù de jǐ fēn zhī jǐ",
+   "ms": "Guru meninjau aplikasi sembang yang digunakan oleh 32 orang murid. 8 orang menggunakan P. Berapakah pecahan pengguna P daripada jumlah murid?",
+   "en": "A teacher surveys the chat apps used by 32 pupils. 8 of them use P. What fraction of the total uses P?"
+  },
+  {
+   "q": "占整个圆的 ⅛ 的扇区角度是多少？",
+   "options": [
+    "45°",
+    "60°",
+    "30°",
+    "90°"
+   ],
+   "marks": 1,
+   "py": "zhàn zhěng gè yuán de de shàn qū jiǎo dù shì duō shǎo",
+   "ms": "Berapakah sudut sektor yang meliputi ⅛ daripada bulatan?",
+   "en": "What is the angle of a sector that is ⅛ of a circle?"
+  },
+  {
+   "q": "扇区角度 45° 占整个圆的几分之几？",
+   "options": [
+    "½",
+    "⅙",
+    "¼",
+    "⅛"
+   ],
+   "marks": 1,
+   "py": "shàn qū jiǎo dù zhàn zhěng gè yuán de jǐ fēn zhī jǐ",
+   "ms": "Sudut sektor 45° ialah berapa pecahan daripada bulatan?",
+   "en": "What fraction of a full circle is a sector angle of 45°?"
+  },
+  {
+   "q": "画饼分图时，先画什么？",
+   "options": [
+    "三角形",
+    "坐标",
+    "圆形",
+    "条形"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Segi tiga",
+    "Koordinat",
+    "Bulatan",
+    "Palang"
+   ],
+   "optionsEn": [
+    "A triangle",
+    "Coordinates",
+    "A circle",
+    "A bar"
+   ],
+   "optionsPy": [
+    "sān jiǎo xíng",
+    "zuò biāo",
+    "yuán xíng",
+    "tiáo xíng"
+   ],
+   "ms": "Semasa melukis carta pai, apakah yang dilukis dahulu?",
+   "en": "When drawing a pie chart, what is drawn first?",
+   "py": "huà bǐng fēn tú shí xiān huà shén me"
+  },
+  {
+   "q": "解决问题时使用的波利亚模式（Model Polya）有多少个步骤？",
+   "options": [
+    "4 个",
+    "2 个",
+    "5 个",
+    "3 个"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "4",
+    "2",
+    "5",
+    "3"
+   ],
+   "optionsEn": [
+    "4",
+    "2",
+    "5",
+    "3"
+   ],
+   "optionsPy": [
+    "gè",
+    "gè",
+    "gè",
+    "gè"
+   ],
+   "py": "jiě jué wèn tí shí shǐ yòng de bō lì yà mó shì yǒu duō shǎo gè bù zhòu",
+   "ms": "Berapakah langkah dalam Model Polya yang digunakan untuk menyelesaikan masalah?",
+   "en": "How many steps are there in the Polya Model for solving problems?"
+  },
+  {
+   "q": "饼分图完成后，所有扇区角度的总和应该是多少？",
+   "options": [
+    "90°",
+    "180°",
+    "100°",
+    "360°"
+   ],
+   "marks": 1,
+   "py": "bǐng fēn tú wán chéng hòu suǒ yǒu shàn qū jiǎo dù de zǒng hé yīng gāi shì duō shǎo",
+   "ms": "Apabila carta pai siap, berapakah jumlah semua sudut sektor?",
+   "en": "When a pie chart is finished, what should all the sector angles add up to?"
+  },
+  {
+   "q": "⅓ 的圆，扇区角度是多少？",
+   "options": [
+    "90°",
+    "120°",
+    "180°",
+    "60°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "90°",
+    "120°",
+    "180°",
+    "60°"
+   ],
+   "optionsEn": [
+    "90°",
+    "120°",
+    "180°",
+    "60°"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berapakah sudut sektor bagi ⅓ bulatan?",
+   "en": "What is the sector angle for ⅓ of a circle?",
+   "py": "de yuán shàn qū jiǎo dù shì duō shǎo"
+  },
+  {
+   "q": "根据表，使用 Q 的学生占总数的几分之几？",
+   "options": [
+    "¹⁄₁₆",
+    "¼",
+    "½",
+    "⅛"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S16_Q9.png",
+   "py": "gēn jù biǎo shǐ yòng de xué shēng zhàn zǒng shù de jǐ fēn zhī jǐ",
+   "ms": "Berdasarkan jadual, berapakah pecahan murid yang menggunakan Q daripada jumlah murid?",
+   "en": "Based on the table, what fraction of the pupils use Q?"
+  },
+  {
+   "q": "32 名学生中，使用 S 的有 16 人，占总数的 ½。S 的扇区角度是多少？",
+   "options": [
+    "160°",
+    "45°",
+    "90°",
+    "180°"
+   ],
+   "marks": 1,
+   "py": "míng xué shēng zhōng shǐ yòng de yǒu rén zhàn zǒng shù de de shàn qū jiǎo dù shì duō shǎo",
+   "ms": "Antara 32 orang murid, 16 orang menggunakan S, iaitu ½ daripada jumlah. Berapakah sudut sektor S?",
+   "en": "Of 32 pupils, 16 use S, which is ½ of the total. What is the sector angle of S?"
+  },
+  {
+   "q": "完成饼分图后，应使用什么工具再次检查扇区角度是否正确？",
+   "options": [
+    "圆规",
+    "直尺",
+    "量角器",
+    "计算器"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Jangka lukis",
+    "Pembaris",
+    "Protraktor",
+    "Kalkulator"
+   ],
+   "optionsEn": [
+    "Compasses",
+    "Ruler",
+    "Protractor",
+    "Calculator"
+   ],
+   "optionsPy": [
+    "yuán guī",
+    "zhí chǐ",
+    "liáng jiǎo qì",
+    "jì suàn qì"
+   ],
+   "py": "wán chéng bǐng fēn tú hòu yīng shǐ yòng shén me gōng jù zài cì jiǎn chá shàn qū jiǎo dù shì fǒu zhèng què",
+   "ms": "Selepas carta pai disiapkan, apakah alat yang digunakan untuk menyemak semula ketepatan sudut sektor?",
+   "en": "After completing a pie chart, what tool should be used to check that the sector angles are correct?"
+  },
+  {
+   "q": "根据表，哪个聊天工具的使用人数最多？",
+   "options": [
+    "P",
+    "S",
+    "Q",
+    "R"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S16_Q9.png",
+   "py": "gēn jù biǎo nǎ ge liáo tiān gōng jù de shǐ yòng rén shù zuì duō",
+   "ms": "Berdasarkan jadual, aplikasi sembang manakah yang paling ramai penggunanya?",
+   "en": "Based on the table, which chat app has the most users?"
+  },
+  {
+   "q": "一个扇区占全部的 20%。它的角度是多少？",
+   "options": [
+    "80°",
+    "72°",
+    "36°",
+    "20°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "80°",
+    "72°",
+    "36°",
+    "20°"
+   ],
+   "optionsEn": [
+    "80°",
+    "72°",
+    "36°",
+    "20°"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Satu sektor meliputi 20% daripada jumlah. Berapakah sudutnya?",
+   "en": "A sector takes up 20% of the total. What is its angle?",
+   "py": "yí gè shàn qū zhàn quán bù de tā de jiǎo dù shì duō shǎo"
+  },
+  {
+   "q": "50 个学生中有 10 个喜欢红色。红色扇区是多少度？",
+   "options": [
+    "36°",
+    "72°",
+    "100°",
+    "20°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "36°",
+    "72°",
+    "100°",
+    "20°"
+   ],
+   "optionsEn": [
+    "36°",
+    "72°",
+    "100°",
+    "20°"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "10 daripada 50 orang murid suka warna merah. Berapakah sudut sektor merah?",
+   "en": "10 out of 50 pupils like red. What is the angle of the red sector?",
+   "py": "gè xué shēng zhōng yǒu gè xǐ huān hóng sè hóng sè shàn qū shì duō shǎo dù"
+  },
+  {
+   "q": "一个饼分图显示 25% 的学生乘巴士上学。巴士的扇区角度是多少？",
+   "options": [
+    "90°",
+    "25°",
+    "180°",
+    "45°"
+   ],
+   "marks": 1,
+   "py": "yí gè bǐng fēn tú xiǎn shì de xué shēng chéng bā shì shàng xué bā shì de shàn qū jiǎo dù shì duō shǎo",
+   "ms": "Carta pai menunjukkan 25% daripada murid menaiki bas ke sekolah. Berapakah sudut sektor bagi bas?",
+   "en": "A pie chart shows that 25% of the pupils go to school by bus. What is the sector angle for bus?"
+  },
+  {
+   "q": "60 名学生中，有 15 人喜欢蓝色。在饼分图中，蓝色的扇区角度是多少？",
+   "options": [
+    "60°",
+    "120°",
+    "90°",
+    "15°"
+   ],
+   "marks": 1,
+   "py": "míng xué shēng zhōng yǒu rén xǐ huān lán sè zài bǐng fēn tú zhōng lán sè de shàn qū jiǎo dù shì duō shǎo",
+   "ms": "Antara 60 orang murid, 15 orang menyukai warna biru. Berapakah sudut sektor warna biru dalam carta pai?",
+   "en": "Of 60 pupils, 15 like blue. What is the sector angle for blue in a pie chart?"
+  },
+  {
+   "q": "根据表，S 的扇区角度是多少？",
+   "options": [
+    "90°",
+    "45°",
+    "180°",
+    "160°"
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S16_Q9.png",
+   "py": "gēn jù biǎo de shàn qū jiǎo dù shì duō shǎo",
+   "ms": "Berdasarkan jadual, berapakah sudut sektor S?",
+   "en": "Based on the table, what is the sector angle of S?"
+  },
+  {
+   "q": "一个饼分图中，某项数据占总数的 ⅜。它的扇区角度是多少？",
+   "options": [
+    "90°",
+    "120°",
+    "45°",
+    "135°"
+   ],
+   "marks": 1,
+   "py": "yí gè bǐng fēn tú zhōng mǒu xiàng shù jù zhàn zǒng shù de tā de shàn qū jiǎo dù shì duō shǎo",
+   "ms": "Dalam sebuah carta pai, satu data meliputi ⅜ daripada jumlah. Berapakah sudut sektornya?",
+   "en": "In a pie chart, one item takes up ⅜ of the total. What is its sector angle?"
+  },
+  {
+   "q": "40 名学生投选班长。甲得 10 票，丙的票数是乙的 2 倍。乙得多少票？",
+   "options": [
+    "20 票",
+    "30 票",
+    "10 票",
+    "15 票"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "20 undi",
+    "30 undi",
+    "10 undi",
+    "15 undi"
+   ],
+   "optionsEn": [
+    "20 votes",
+    "30 votes",
+    "10 votes",
+    "15 votes"
+   ],
+   "optionsPy": [
+    "piào",
+    "piào",
+    "piào",
+    "piào"
+   ],
+   "py": "míng xué shēng tóu xuǎn bān zhǎng jiǎ dé piào bǐng de piào shù shì yǐ de bèi yǐ dé duō shǎo piào",
+   "ms": "40 orang murid mengundi ketua darjah. A mendapat 10 undi. Undi C ialah 2 kali undi B. Berapakah undi yang diperoleh B?",
+   "en": "40 pupils vote for class monitor. A gets 10 votes. C gets 2 times as many votes as B. How many votes does B get?"
+  },
+  {
+   "q": "小明画的三个扇区是 150°、120° 和 100°。他画得对吗？",
+   "options": [
+    "不对，加起来是 370°",
+    "对，加起来是 360°",
+    "对，三个角都不一样",
+    "不对，加起来是 350°"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Salah, jumlahnya 370°",
+    "Betul, jumlahnya 360°",
+    "Betul, semua sudut berlainan",
+    "Salah, jumlahnya 350°"
+   ],
+   "optionsEn": [
+    "No, they add up to 370°",
+    "Yes, they add up to 360°",
+    "Yes, all the angles differ",
+    "No, they add up to 350°"
+   ],
+   "optionsPy": [
+    "bú duì jiā qǐ lái shì",
+    "duì jiā qǐ lái shì",
+    "duì sān gè jiǎo dōu bù yí yàng",
+    "bú duì jiā qǐ lái shì"
+   ],
+   "ms": "Tiga sektor yang dilukis Xiao Ming ialah 150°, 120° dan 100°. Betulkah?",
+   "en": "Xiao Ming draws three sectors of 150°, 120° and 100°. Is his chart right?",
+   "py": "xiǎo míng huà de sān gè shàn qū shì hé tā huà de duì ma"
+  },
+  {
+   "q": "80 个学生中，苹果扇区是 135°，香蕉扇区是 90°，其余是西瓜。几个学生喜欢西瓜？",
+   "options": [
+    "30",
+    "45",
+    "20",
+    "40"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "30",
+    "45",
+    "20",
+    "40"
+   ],
+   "optionsEn": [
+    "30",
+    "45",
+    "20",
+    "40"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Antara 80 orang murid, sektor epal 135°, sektor pisang 90° dan selebihnya tembikai. Berapa orang suka tembikai?",
+   "en": "Among 80 pupils, the apple sector is 135°, banana 90° and the rest is watermelon. How many like watermelon?",
+   "py": "gè xué shēng zhōng píng guǒ shàn qū shì xiāng jiāo shàn qū shì qí yú shì xī guā jǐ gè xué shēng xǐ huān xī guā"
+  }
+ ]
+}

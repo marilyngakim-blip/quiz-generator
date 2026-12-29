@@ -148,7 +148,7 @@
     const mb = ((C.MULA_BAB || {})[currentKid().nama] || {})[namaSubjek];
     if (mb && hariIni() >= mb.dari) {
       // Bab sebelum bab permulaan dipindahkan ke hujung senarai.
-      const awal = q => +((/^Bab (\d+)$/.exec(folderOf(q.title, q.id).nama) || [])[1] || mb.bab) < mb.bab;
+      const awal = q => +((/^(?:Bab|Unit|Tema) (\d+)$/.exec(folderOf(q.title, q.id).nama) || [])[1] || mb.bab) < mb.bab;
       kolam.splice(0, kolam.length, ...kolam.filter(q => !awal(q)), ...kolam.filter(awal));
     }
     const akhir = new Map();

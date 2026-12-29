@@ -37,10 +37,12 @@
       }
     },
 
-    // Bab permulaan kuiz baharu: mulai tarikh 'dari', kuiz bermula dari bab ini.
+    // Bab permulaan kuiz baharu = bab terakhir yang anak itu belajar sebelum kuiz dibahagi 3 hari. Mulai tarikh 'dari', kuiz bermula dari bab ini.
     // Bab sebelumnya masih boleh dibuka di laman utama, dan dicadangkan semula selepas bab terakhir siap.
     MULA_BAB: {
-      Elzeario: { [S]: { dari: '2026-12-29', bab: 3 } }
+      Elzeario: { [S]: { dari: '2026-12-29', bab: 3 } },
+      Ezequiel: { [S]: { dari: '2026-12-29', bab: 2 } },
+      Elnathan: { [S]: { dari: '2026-12-29', bab: 2 } }
     },
 
     // Peraturan bintang (mulai BARU), untuk setiap subjek hari itu:

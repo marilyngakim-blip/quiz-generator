@@ -1,0 +1,529 @@
+{
+ "id": "matematik-tahun-6-unit-05-hari-1",
+ "title": "Matematik Tahun 6 (Unit 05 Hari 1)",
+ "createdAt": "2026-12-29T07:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "哥哥的身高是 1.62 m。弟弟比哥哥矮 15 cm。弟弟的身高是多少？",
+   "options": [
+    "1.47 m",
+    "0.12 m",
+    "1.77 m",
+    "1.57 m"
+   ],
+   "marks": 1,
+   "py": "gē gē de shēn gāo shì dì di bǐ gē gē ǎi dì di de shēn gāo shì duō shǎo",
+   "ms": "Tinggi abang ialah 1.62 m. Adik lelaki 15 cm lebih rendah daripada abang. Berapakah tinggi adik?",
+   "en": "The elder brother is 1.62 m tall. The younger brother is 15 cm shorter. How tall is the younger brother?"
+  },
+  {
+   "q": "3.5 m = ? cm",
+   "options": [
+    "350 cm",
+    "305 cm",
+    "35 cm",
+    "3 500 cm"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "6 km = ？m",
+   "options": [
+    "60",
+    "600",
+    "60 000",
+    "6 000"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "60",
+    "600",
+    "60 000",
+    "6 000"
+   ],
+   "optionsEn": [
+    "60",
+    "600",
+    "60 000",
+    "6 000"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "6 km = ? m",
+   "en": "6 km = ? m",
+   "py": ""
+  },
+  {
+   "q": "0.75 kg = ？g",
+   "options": [
+    "750",
+    "7 500",
+    "75",
+    "7.5"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "750",
+    "7 500",
+    "75",
+    "7.5"
+   ],
+   "optionsEn": [
+    "750",
+    "7 500",
+    "75",
+    "7.5"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "0.75 kg = ? g",
+   "en": "0.75 kg = ? g",
+   "py": ""
+  },
+  {
+   "q": "把 2.5 kg 的糖平均分装成 5 包。每包糖重多少 g？",
+   "options": [
+    "250 g",
+    "5 g",
+    "50 g",
+    "500 g"
+   ],
+   "marks": 1,
+   "py": "bǎ de táng píng jūn fēn zhuāng chéng bāo měi bāo táng zhòng duō shǎo",
+   "ms": "2.5 kg gula dibahagikan sama rata kepada 5 bungkus. Berapa g jisim gula dalam setiap bungkus?",
+   "en": "2.5 kg of sugar is packed equally into 5 packs. How many g of sugar are in each pack?"
+  },
+  {
+   "q": "2.08 l = ? ml",
+   "options": [
+    "208 ml",
+    "20 800 ml",
+    "2 080 ml",
+    "28 ml"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "4 200 g = ? kg",
+   "options": [
+    "420 kg",
+    "4.2 kg",
+    "42 kg",
+    "0.42 kg"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "45 mm = ？cm",
+   "options": [
+    "45.0",
+    "4.5",
+    "450",
+    "0.45"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "45.0",
+    "4.5",
+    "450",
+    "0.45"
+   ],
+   "optionsEn": [
+    "45.0",
+    "4.5",
+    "450",
+    "0.45"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "45 mm = ? cm",
+   "en": "45 mm = ? cm",
+   "py": ""
+  },
+  {
+   "q": "一条铁线长 1.2 m，剪成每段 30 cm 的小段。可以剪成多少段？",
+   "options": [
+    "36 段",
+    "3 段",
+    "4 段",
+    "40 段"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "36 keratan",
+    "3 keratan",
+    "4 keratan",
+    "40 keratan"
+   ],
+   "optionsEn": [
+    "36 pieces",
+    "3 pieces",
+    "4 pieces",
+    "40 pieces"
+   ],
+   "optionsPy": [
+    "duàn",
+    "duàn",
+    "duàn",
+    "duàn"
+   ],
+   "py": "yì tiáo tiě xiàn cháng jiǎn chéng měi duàn de xiǎo duàn kě yǐ jiǎn chéng duō shǎo duàn",
+   "ms": "Seutas dawai sepanjang 1.2 m dipotong kepada keratan kecil 30 cm setiap satu. Berapa keratankah yang diperoleh?",
+   "en": "A wire 1.2 m long is cut into short pieces of 30 cm each. How many pieces are there?"
+  },
+  {
+   "q": "3 600 ml = ？l",
+   "options": [
+    "360",
+    "3.6",
+    "0.36",
+    "36"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "360",
+    "3.6",
+    "0.36",
+    "36"
+   ],
+   "optionsEn": [
+    "360",
+    "3.6",
+    "0.36",
+    "36"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "3 600 ml = ? l",
+   "en": "3 600 ml = ? l",
+   "py": ""
+  },
+  {
+   "q": "5 l − 1 250 ml = ？",
+   "options": [
+    "3.75 l",
+    "3.85 l",
+    "3.25 l",
+    "4.75 l"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "3.75 l",
+    "3.85 l",
+    "3.25 l",
+    "4.75 l"
+   ],
+   "optionsEn": [
+    "3.75 l",
+    "3.85 l",
+    "3.25 l",
+    "4.75 l"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "5 l − 1 250 ml = ?",
+   "en": "5 l − 1 250 ml = ?",
+   "py": ""
+  },
+  {
+   "q": "哪一个长度最长？",
+   "options": [
+    "2 050 mm",
+    "0.002 km",
+    "2.5 m",
+    "240 cm"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "2 050 mm",
+    "0.002 km",
+    "2.5 m",
+    "240 cm"
+   ],
+   "optionsEn": [
+    "2 050 mm",
+    "0.002 km",
+    "2.5 m",
+    "240 cm"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Panjang manakah yang paling panjang?",
+   "en": "Which length is the longest?",
+   "py": "nǎ yí gè cháng dù zuì cháng"
+  },
+  {
+   "q": "1.2 kg + 450 g = ？",
+   "options": [
+    "1.245 kg",
+    "5.7 kg",
+    "1.56 kg",
+    "1.65 kg"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "1.245 kg",
+    "5.7 kg",
+    "1.56 kg",
+    "1.65 kg"
+   ],
+   "optionsEn": [
+    "1.245 kg",
+    "5.7 kg",
+    "1.56 kg",
+    "1.65 kg"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "1.2 kg + 450 g = ?",
+   "en": "1.2 kg + 450 g = ?",
+   "py": ""
+  },
+  {
+   "q": "一支铅笔长 17.5 cm。8 支同样的铅笔接成一行，长多少米？",
+   "options": [
+    "0.14 m",
+    "1.4 m",
+    "140 m",
+    "14 m"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "0.14 m",
+    "1.4 m",
+    "140 m",
+    "14 m"
+   ],
+   "optionsEn": [
+    "0.14 m",
+    "1.4 m",
+    "140 m",
+    "14 m"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Sebatang pensel panjangnya 17.5 cm. Berapa meterkah 8 batang pensel yang sama disusun sebaris?",
+   "en": "A pencil is 17.5 cm long. How many metres long are 8 such pencils in a row?",
+   "py": "yì zhī qiān bǐ cháng zhī tóng yàng de qiān bǐ jiē chéng yì háng cháng duō shǎo mǐ"
+  },
+  {
+   "q": "2.04 kg 等于多少？",
+   "options": [
+    "20 kg 4 g",
+    "2 kg 400 g",
+    "2 kg 40 g",
+    "2 kg 4 g"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "20 kg 4 g",
+    "2 kg 400 g",
+    "2 kg 40 g",
+    "2 kg 4 g"
+   ],
+   "optionsEn": [
+    "20 kg 4 g",
+    "2 kg 400 g",
+    "2 kg 40 g",
+    "2 kg 4 g"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "2.04 kg sama dengan berapa?",
+   "en": "What is 2.04 kg equal to?",
+   "py": "děng yú duō shǎo"
+  },
+  {
+   "q": "一瓶 2 l 的果汁倒满 250 ml 的杯子。最多可以倒几杯？",
+   "options": [
+    "10",
+    "8",
+    "6",
+    "4"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "10",
+    "8",
+    "6",
+    "4"
+   ],
+   "optionsEn": [
+    "10",
+    "8",
+    "6",
+    "4"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Sebotol jus 2 l dituang ke dalam cawan 250 ml. Paling banyak berapa cawan?",
+   "en": "A 2 l bottle of juice is poured into 250 ml cups. How many cups can be filled?",
+   "py": "yì píng de guǒ zhī dào mǎn de bēi zi zuì duō kě yǐ dào jǐ bēi"
+  },
+  {
+   "q": "一包米 5 kg，卖 RM19。另一包同样的米 2 kg，卖 RM8。买哪一包每公斤比较便宜？",
+   "options": [
+    "2 kg，每公斤 RM3.50",
+    "2 kg，每公斤 RM4.00",
+    "5 kg，每公斤 RM3.80",
+    "两包一样便宜"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "2 kg, RM3.50 sekilogram",
+    "2 kg, RM4.00 sekilogram",
+    "5 kg, RM3.80 sekilogram",
+    "Kedua-duanya sama"
+   ],
+   "optionsEn": [
+    "2 kg, RM3.50 per kg",
+    "2 kg, RM4.00 per kg",
+    "5 kg, RM3.80 per kg",
+    "Both are the same"
+   ],
+   "optionsPy": [
+    "měi gōng jīn",
+    "měi gōng jīn",
+    "měi gōng jīn",
+    "liǎng bāo yí yàng pián yi"
+   ],
+   "ms": "Sebungkus beras 5 kg berharga RM19. Beras yang sama 2 kg berharga RM8. Yang manakah lebih murah bagi setiap kg?",
+   "en": "A 5 kg bag of rice costs RM19. A 2 kg bag of the same rice costs RM8. Which is cheaper per kg?",
+   "py": "yì bāo mǐ mài lìng yì bāo tóng yàng de mǐ mài mǎi nǎ yì bāo měi gōng jīn bǐ jiào pián yi"
+  },
+  {
+   "q": "一条木板长 3.6 m。先锯掉 85 cm，再把剩下的锯成 5 段一样长。每段长多少？",
+   "options": [
+    "57 cm",
+    "72 cm",
+    "275 cm",
+    "55 cm"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "57 cm",
+    "72 cm",
+    "275 cm",
+    "55 cm"
+   ],
+   "optionsEn": [
+    "57 cm",
+    "72 cm",
+    "275 cm",
+    "55 cm"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Sekeping papan panjangnya 3.6 m. 85 cm dipotong, dan bakinya dipotong kepada 5 bahagian sama panjang. Berapakah panjang setiap bahagian?",
+   "en": "A plank is 3.6 m long. 85 cm is cut off and the rest is cut into 5 equal pieces. How long is each piece?",
+   "py": "yì tiáo mù bǎn cháng xiān jù diào zài bǎ shèng xià de jù chéng duàn yí yàng cháng měi duàn cháng duō shǎo"
+  },
+  {
+   "q": "水龙头每分钟滴 25 ml 水。一天会浪费多少升水？",
+   "options": [
+    "1.5 l",
+    "3.6 l",
+    "360 l",
+    "36 l"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "1.5 l",
+    "3.6 l",
+    "360 l",
+    "36 l"
+   ],
+   "optionsEn": [
+    "1.5 l",
+    "3.6 l",
+    "360 l",
+    "36 l"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Sebuah paip menitis 25 ml air seminit. Berapa literkah air terbuang dalam sehari?",
+   "en": "A tap drips 25 ml of water each minute. How many litres are wasted in a day?",
+   "py": "shuǐ lóng tóu měi fēn zhōng dī shuǐ yì tiān huì làng fèi duō shǎo shēng shuǐ"
+  },
+  {
+   "q": "小明说：“3.05 m 比 3 m 50 cm 长。”他说得对吗？",
+   "options": [
+    "不对，3.05 m 是 3 m 5 cm",
+    "对，3.05 m 是 3 m 500 cm",
+    "对，小数比较大",
+    "不对，它们一样长"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Salah, 3.05 m ialah 3 m 5 cm",
+    "Betul, 3.05 m ialah 3 m 500 cm",
+    "Betul, perpuluhan lebih besar",
+    "Salah, kedua-duanya sama"
+   ],
+   "optionsEn": [
+    "No, 3.05 m is 3 m 5 cm",
+    "Yes, 3.05 m is 3 m 500 cm",
+    "Yes, decimals are larger",
+    "No, they are the same length"
+   ],
+   "optionsPy": [
+    "bú duì shì",
+    "duì shì",
+    "duì xiǎo shù bǐ jiào dà",
+    "bú duì tā men yí yàng cháng"
+   ],
+   "ms": "Xiao Ming berkata, \"3.05 m lebih panjang daripada 3 m 50 cm.\" Betulkah?",
+   "en": "Xiao Ming says, \"3.05 m is longer than 3 m 50 cm.\" Is he right?",
+   "py": "xiǎo míng shuō bǐ cháng tā shuō de duì ma"
+  }
+ ]
+}

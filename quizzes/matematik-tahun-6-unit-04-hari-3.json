@@ -1,0 +1,596 @@
+{
+ "id": "matematik-tahun-6-unit-04-hari-3",
+ "title": "Matematik Tahun 6 (Unit 04 Hari 3)",
+ "createdAt": "2026-12-29T07:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "晚上 10:00 加 4 小时是几点？",
+   "options": [
+    "第二天凌晨 2:00",
+    "同一天晚上 6:00",
+    "第二天凌晨 4:00",
+    "同一天下午 2:00"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "2:00 pagi keesokan hari",
+    "6:00 petang hari sama",
+    "4:00 pagi keesokan hari",
+    "2:00 petang hari sama"
+   ],
+   "optionsEn": [
+    "2:00 a.m. the next day",
+    "6:00 p.m. the same day",
+    "4:00 a.m. the next day",
+    "2:00 p.m. the same day"
+   ],
+   "optionsPy": [
+    "dì èr tiān líng chén",
+    "tóng yì tiān wǎn shàng",
+    "dì èr tiān líng chén",
+    "tóng yì tiān xià wǔ"
+   ],
+   "ms": "10:00 malam ditambah 4 jam ialah pukul berapa?",
+   "en": "What time is 4 hours after 10:00 p.m.?",
+   "py": "wǎn shàng jiā xiǎo shí shì jǐ diǎn"
+  },
+  {
+   "q": "丽莎从利雅得回到吉隆坡，发现手表仍使用利雅得时间 8:45 p.m.。她应把手表调整至几点？",
+   "options": [
+    "1:45 p.m.",
+    "8:45 a.m.",
+    "翌日 1:45 a.m.",
+    "3:45 p.m."
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "1:45 p.m.",
+    "8:45 a.m.",
+    "1:45 a.m. keesokan harinya",
+    "3:45 p.m."
+   ],
+   "optionsEn": [
+    "1:45 p.m.",
+    "8:45 a.m.",
+    "1:45 a.m. the next day",
+    "3:45 p.m."
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "yì rì",
+    ""
+   ],
+   "py": "lì shā cóng lì yǎ dé huí dào jí lóng pō fā xiàn shǒu biǎo réng shǐ yòng lì yǎ dé shí jiān tā yīng bǎ shǒu biǎo tiáo zhěng zhì jǐ diǎn",
+   "ms": "Lisa pulang dari Riyadh ke Kuala Lumpur dan mendapati jam tangannya masih menunjukkan waktu Riyadh, 8:45 p.m. Dia perlu melaraskan jam tangannya kepada pukul berapa?",
+   "en": "Lisa returns from Riyadh to Kuala Lumpur and finds her watch still shows Riyadh time, 8:45 p.m. What time should she set her watch to?"
+  },
+  {
+   "q": "一天有几个小时？",
+   "options": [
+    "60",
+    "30",
+    "24",
+    "12"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "60",
+    "30",
+    "24",
+    "12"
+   ],
+   "optionsEn": [
+    "60",
+    "30",
+    "24",
+    "12"
+   ],
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berapakah jam dalam sehari?",
+   "en": "How many hours are there in a day?",
+   "py": "yì tiān yǒu jǐ gè xiǎo shí"
+  },
+  {
+   "q": "5 月 31 日晚上 11:30 过了 1 小时，是哪一天？",
+   "options": [
+    "6 月 2 日",
+    "6 月 1 日",
+    "5 月 30 日",
+    "5 月 31 日"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "2 Jun",
+    "1 Jun",
+    "30 Mei",
+    "31 Mei"
+   ],
+   "optionsEn": [
+    "2 June",
+    "1 June",
+    "30 May",
+    "31 May"
+   ],
+   "optionsPy": [
+    "yuè rì",
+    "yuè rì",
+    "yuè rì",
+    "yuè rì"
+   ],
+   "ms": "Satu jam selepas 11:30 malam, 31 Mei ialah tarikh berapa?",
+   "en": "What date is it 1 hour after 11:30 p.m. on 31 May?",
+   "py": "yuè rì wǎn shàng guò le xiǎo shí shì nǎ yì tiān"
+  },
+  {
+   "q": "电影晚上 8:45 开始，放映 2 小时 30 分钟。几点结束？",
+   "options": [
+    "晚上 11:45",
+    "晚上 10:45",
+    "晚上 10:15",
+    "晚上 11:15"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "11:45 malam",
+    "10:45 malam",
+    "10:15 malam",
+    "11:15 malam"
+   ],
+   "optionsEn": [
+    "11:45 p.m.",
+    "10:45 p.m.",
+    "10:15 p.m.",
+    "11:15 p.m."
+   ],
+   "optionsPy": [
+    "wǎn shàng",
+    "wǎn shàng",
+    "wǎn shàng",
+    "wǎn shàng"
+   ],
+   "ms": "Filem bermula pukul 8:45 malam dan berlangsung 2 jam 30 minit. Pukul berapakah tamat?",
+   "en": "A film starts at 8:45 p.m. and lasts 2 hours 30 minutes. When does it end?",
+   "py": "diàn yǐng wǎn shàng kāi shǐ fàng yìng xiǎo shí fēn zhōng jǐ diǎn jié shù"
+  },
+  {
+   "q": "吉隆坡（+8）是 5 月 3 日凌晨 2:00。伦敦（0）是哪一天？",
+   "options": [
+    "5 月 3 日",
+    "5 月 2 日",
+    "5 月 4 日",
+    "5 月 1 日"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "3 Mei",
+    "2 Mei",
+    "4 Mei",
+    "1 Mei"
+   ],
+   "optionsEn": [
+    "3 May",
+    "2 May",
+    "4 May",
+    "1 May"
+   ],
+   "optionsPy": [
+    "yuè rì",
+    "yuè rì",
+    "yuè rì",
+    "yuè rì"
+   ],
+   "ms": "Di Kuala Lumpur (+8) pukul 2:00 pagi, 3 Mei. Tarikh berapakah di London (0)?",
+   "en": "It is 2:00 a.m. on 3 May in Kuala Lumpur (+8). What is the date in London (0)?",
+   "py": "jí lóng pō shì yuè rì líng chén lún dūn shì nǎ yì tiān"
+  },
+  {
+   "q": "凌晨 3:00 减 5 小时是几点？",
+   "options": [
+    "同一天上午 8:00",
+    "前一天晚上 8:00",
+    "同一天晚上 10:00",
+    "前一天晚上 10:00"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "8:00 pagi hari sama",
+    "8:00 malam hari sebelumnya",
+    "10:00 malam hari sama",
+    "10:00 malam hari sebelumnya"
+   ],
+   "optionsEn": [
+    "8:00 a.m. the same day",
+    "8:00 p.m. the day before",
+    "10:00 p.m. the same day",
+    "10:00 p.m. the day before"
+   ],
+   "optionsPy": [
+    "tóng yì tiān shàng wǔ",
+    "qián yì tiān wǎn shàng",
+    "tóng yì tiān wǎn shàng",
+    "qián yì tiān wǎn shàng"
+   ],
+   "ms": "3:00 pagi ditolak 5 jam ialah pukul berapa?",
+   "en": "What time is 5 hours before 3:00 a.m.?",
+   "py": "líng chén jiǎn xiǎo shí shì jǐ diǎn"
+  },
+  {
+   "q": "星期五晚上 11:00 过了 3 小时，是星期几？",
+   "options": [
+    "星期六",
+    "星期日",
+    "星期五",
+    "星期四"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Sabtu",
+    "Ahad",
+    "Jumaat",
+    "Khamis"
+   ],
+   "optionsEn": [
+    "Saturday",
+    "Sunday",
+    "Friday",
+    "Thursday"
+   ],
+   "optionsPy": [
+    "xīng qī liù",
+    "xīng qī rì",
+    "xīng qī wǔ",
+    "xīng qī sì"
+   ],
+   "ms": "Tiga jam selepas 11:00 malam Jumaat ialah hari apa?",
+   "en": "What day is it 3 hours after 11:00 p.m. on Friday?",
+   "py": "xīng qī wǔ wǎn shàng guò le xiǎo shí shì xīng qī jǐ"
+  },
+  {
+   "q": "飞机下午 2:00 起飞，飞行 5 小时。几点到达（出发地时间）？",
+   "options": [
+    "晚上 9:00",
+    "上午 9:00",
+    "晚上 7:00",
+    "下午 5:00"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "9:00 malam",
+    "9:00 pagi",
+    "7:00 malam",
+    "5:00 petang"
+   ],
+   "optionsEn": [
+    "9:00 p.m.",
+    "9:00 a.m.",
+    "7:00 p.m.",
+    "5:00 p.m."
+   ],
+   "optionsPy": [
+    "wǎn shàng",
+    "shàng wǔ",
+    "wǎn shàng",
+    "xià wǔ"
+   ],
+   "ms": "Kapal terbang berlepas pukul 2:00 petang dan terbang 5 jam. Pukul berapakah tiba (waktu tempat berlepas)?",
+   "en": "A plane leaves at 2:00 p.m. and flies for 5 hours. When does it arrive (departure city time)?",
+   "py": "fēi jī xià wǔ qǐ fēi fēi xíng xiǎo shí jǐ diǎn dào dá chū fā dì shí jiān"
+  },
+  {
+   "q": "伦敦（0）是星期一下午 5:00。吉隆坡（+8）是星期几？",
+   "options": [
+    "星期日",
+    "星期一",
+    "星期三",
+    "星期二"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Ahad",
+    "Isnin",
+    "Rabu",
+    "Selasa"
+   ],
+   "optionsEn": [
+    "Sunday",
+    "Monday",
+    "Wednesday",
+    "Tuesday"
+   ],
+   "optionsPy": [
+    "xīng qī rì",
+    "xīng qī yī",
+    "xīng qī sān",
+    "xīng qī èr"
+   ],
+   "ms": "Di London (0) pukul 5:00 petang Isnin. Hari apakah di Kuala Lumpur (+8)?",
+   "en": "It is 5:00 p.m. on Monday in London (0). What day is it in Kuala Lumpur (+8)?",
+   "py": "lún dūn shì xīng qī yí xià wǔ jí lóng pō shì xīng qī jǐ"
+  },
+  {
+   "q": "飞机星期六晚上 10:20 从吉隆坡起飞，飞行 6 小时 15 分钟。到达时吉隆坡是几点？",
+   "options": [
+    "星期六凌晨 4:35",
+    "星期日凌晨 5:35",
+    "星期日下午 4:35",
+    "星期日凌晨 4:35"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "4:35 pagi Sabtu",
+    "5:35 pagi Ahad",
+    "4:35 petang Ahad",
+    "4:35 pagi Ahad"
+   ],
+   "optionsEn": [
+    "4:35 a.m. Saturday",
+    "5:35 a.m. Sunday",
+    "4:35 p.m. Sunday",
+    "4:35 a.m. Sunday"
+   ],
+   "optionsPy": [
+    "xīng qī liù líng chén",
+    "xīng qī rì líng chén",
+    "xīng qī rì xià wǔ",
+    "xīng qī rì líng chén"
+   ],
+   "ms": "Kapal terbang berlepas dari Kuala Lumpur pukul 10:20 malam Sabtu dan terbang 6 jam 15 minit. Pukul berapakah di Kuala Lumpur semasa tiba?",
+   "en": "A plane leaves Kuala Lumpur at 10:20 p.m. on Saturday and flies for 6 hours 15 minutes. What time is it in Kuala Lumpur on arrival?",
+   "py": "fēi jī xīng qī liù wǎn shàng cóng jí lóng pō qǐ fēi fēi xíng xiǎo shí fēn zhōng dào dá shí jí lóng pō shì jǐ diǎn"
+  },
+  {
+   "q": "根据航班资料，航班抵达东京时，吉隆坡时间是几点？",
+   "options": [
+    "2:30 p.m.",
+    "4:30 a.m.",
+    "6:30 p.m.",
+    "4:30 p.m."
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S9_Q17.png",
+   "py": "gēn jù háng bān zī liào háng bān dǐ dá dōng jīng shí jí lóng pō shí jiān shì jǐ diǎn",
+   "ms": "Berdasarkan maklumat penerbangan, apabila pesawat tiba di Tokyo, pukul berapakah waktu Kuala Lumpur?",
+   "en": "Based on the flight information, what is the time in Kuala Lumpur when the flight arrives in Tokyo?"
+  },
+  {
+   "q": "根据时区表，惠灵顿是星期三上午 7:00。吉隆坡是什么时候？",
+   "options": [
+    "星期三凌晨 3:00",
+    "星期二晚上 11:00",
+    "星期三上午 11:00",
+    "星期二凌晨 3:00"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "3:00 pagi Rabu",
+    "11:00 malam Selasa",
+    "11:00 pagi Rabu",
+    "3:00 pagi Selasa"
+   ],
+   "optionsEn": [
+    "3:00 a.m. Wednesday",
+    "11:00 p.m. Tuesday",
+    "11:00 a.m. Wednesday",
+    "3:00 a.m. Tuesday"
+   ],
+   "optionsPy": [
+    "xīng qī sān líng chén",
+    "xīng qī èr wǎn shàng",
+    "xīng qī sān shàng wǔ",
+    "xīng qī èr líng chén"
+   ],
+   "ms": "Berdasarkan jadual zon masa, di Wellington pukul 7:00 pagi Rabu. Bilakah di Kuala Lumpur?",
+   "en": "Based on the time zone table, it is 7:00 a.m. on Wednesday in Wellington. What is the time in Kuala Lumpur?",
+   "py": "gēn jù shí qū biǎo huì líng dùn shì xīng qī sān shàng wǔ jí lóng pō shì shén me shí hòu",
+   "image": "img/matematik-tahun-6-hari/zon.png"
+  },
+  {
+   "q": "根据时区表，伦敦是 8 月 9 日晚上 9:00。东京是什么时候？",
+   "options": [
+    "8 月 9 日中午 12:00",
+    "8 月 9 日上午 6:00",
+    "8 月 10 日上午 6:00",
+    "8 月 10 日上午 5:00"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "12:00 tengah hari, 9 Ogos",
+    "6:00 pagi, 9 Ogos",
+    "6:00 pagi, 10 Ogos",
+    "5:00 pagi, 10 Ogos"
+   ],
+   "optionsEn": [
+    "12:00 noon, 9 August",
+    "6:00 a.m., 9 August",
+    "6:00 a.m., 10 August",
+    "5:00 a.m., 10 August"
+   ],
+   "optionsPy": [
+    "yuè rì zhōng wǔ",
+    "yuè rì shàng wǔ",
+    "yuè rì shàng wǔ",
+    "yuè rì shàng wǔ"
+   ],
+   "ms": "Berdasarkan jadual zon masa, di London pukul 9:00 malam, 9 Ogos. Bilakah di Tokyo?",
+   "en": "Based on the time zone table, it is 9:00 p.m. on 9 August in London. What is the time in Tokyo?",
+   "py": "gēn jù shí qū biǎo lún dūn shì yuè rì wǎn shàng dōng jīng shì shén me shí hòu",
+   "image": "img/matematik-tahun-6-hari/zon.png"
+  },
+  {
+   "q": "飞机吉隆坡时间下午 1:00 起飞，晚上 8:30 到达（吉隆坡时间）。飞行了多久？",
+   "options": [
+    "7 小时",
+    "7 小时 30 分钟",
+    "6 小时 30 分钟",
+    "9 小时 30 分钟"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "7 jam",
+    "7 jam 30 minit",
+    "6 jam 30 minit",
+    "9 jam 30 minit"
+   ],
+   "optionsEn": [
+    "7 hours",
+    "7 hours 30 minutes",
+    "6 hours 30 minutes",
+    "9 hours 30 minutes"
+   ],
+   "optionsPy": [
+    "xiǎo shí",
+    "xiǎo shí fēn zhōng",
+    "xiǎo shí fēn zhōng",
+    "xiǎo shí fēn zhōng"
+   ],
+   "ms": "Kapal terbang berlepas 1:00 petang dan tiba 8:30 malam, kedua-duanya waktu Kuala Lumpur. Berapa lamakah penerbangan itu?",
+   "en": "A plane leaves at 1:00 p.m. and arrives at 8:30 p.m., both Kuala Lumpur time. How long is the flight?",
+   "py": "fēi jī jí lóng pō shí jiān xià wǔ qǐ fēi wǎn shàng dào dá jí lóng pō shí jiān fēi xíng le duō jiǔ"
+  },
+  {
+   "q": "根据航班资料，航班抵达时，东京的当地时间是几点？",
+   "options": [
+    "1:30 a.m.",
+    "5:30 p.m.",
+    "3:30 p.m.",
+    "4:30 p.m."
+   ],
+   "marks": 1,
+   "image": "img/matematik-tahun-6/S9_Q17.png",
+   "py": "gēn jù háng bān zī liào háng bān dǐ dá shí dōng jīng de dāng dì shí jiān shì jǐ diǎn",
+   "ms": "Berdasarkan maklumat penerbangan, pukul berapakah waktu tempatan Tokyo semasa pesawat tiba?",
+   "en": "Based on the flight information, what is the local time in Tokyo when the flight arrives?"
+  },
+  {
+   "q": "奥运会开幕礼在伦敦（0）7 月 27 日晚上 9:00 开始，全长 4 小时。吉隆坡（+8）的观众看到结束时是什么时候？",
+   "options": [
+    "7 月 28 日上午 5:00",
+    "7 月 27 日上午 9:00",
+    "7 月 28 日上午 9:00",
+    "7 月 28 日凌晨 1:00"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "5:00 pagi, 28 Julai",
+    "9:00 pagi, 27 Julai",
+    "9:00 pagi, 28 Julai",
+    "1:00 pagi, 28 Julai"
+   ],
+   "optionsEn": [
+    "5:00 a.m., 28 July",
+    "9:00 a.m., 27 July",
+    "9:00 a.m., 28 July",
+    "1:00 a.m., 28 July"
+   ],
+   "optionsPy": [
+    "yuè rì shàng wǔ",
+    "yuè rì shàng wǔ",
+    "yuè rì shàng wǔ",
+    "yuè rì líng chén"
+   ],
+   "ms": "Upacara pembukaan Olimpik bermula di London (0) pukul 9:00 malam, 27 Julai dan berlangsung 4 jam. Bilakah ia tamat bagi penonton di Kuala Lumpur (+8)?",
+   "en": "An Olympic opening ceremony starts in London (0) at 9:00 p.m. on 27 July and lasts 4 hours. When does it end for viewers in Kuala Lumpur (+8)?",
+   "py": "ào yùn huì kāi mù lǐ zài lún dūn yuè rì wǎn shàng kāi shǐ quán cháng xiǎo shí jí lóng pō de guān zhòng kàn dào jié shù shí shì shén me shí hòu"
+  },
+  {
+   "q": "惠灵顿（“+12”）在 1 月 1 日 12:00 a.m. 迎接新年时，吉隆坡是什么时间？",
+   "options": [
+    "12 月 31 日 8:00 p.m.",
+    "12 月 31 日 12:00 p.m.",
+    "1 月 1 日 8:00 p.m.",
+    "1 月 1 日 4:00 a.m."
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "8:00 p.m., 31 Disember",
+    "12:00 p.m., 31 Disember",
+    "8:00 p.m., 1 Januari",
+    "4:00 a.m., 1 Januari"
+   ],
+   "optionsEn": [
+    "8:00 p.m., 31 December",
+    "12:00 p.m., 31 December",
+    "8:00 p.m., 1 January",
+    "4:00 a.m., 1 January"
+   ],
+   "optionsPy": [
+    "yuè rì",
+    "yuè rì",
+    "yuè rì",
+    "yuè rì"
+   ],
+   "py": "huì líng dùn zài yuè rì yíng jiē xīn nián shí jí lóng pō shì shén me shí jiān",
+   "ms": "Apabila Wellington (\"+12\") menyambut tahun baharu pada 12:00 a.m., 1 Januari, apakah waktu di Kuala Lumpur?",
+   "en": "When Wellington (\"+12\") welcomes the new year at 12:00 a.m. on 1 January, what is the time in Kuala Lumpur?"
+  },
+  {
+   "q": "一场足球赛在伦敦晚上 8:00 p.m. 直播。马来西亚的球迷需要在本地时间几点收看？",
+   "options": [
+    "翌日 4:00 a.m.",
+    "同日 4:00 p.m.",
+    "翌日 2:00 a.m.",
+    "同日 12:00 p.m."
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "4:00 a.m. keesokan harinya",
+    "4:00 p.m. hari yang sama",
+    "2:00 a.m. keesokan harinya",
+    "12:00 p.m. hari yang sama"
+   ],
+   "optionsEn": [
+    "4:00 a.m. the next day",
+    "4:00 p.m. the same day",
+    "2:00 a.m. the next day",
+    "12:00 p.m. the same day"
+   ],
+   "optionsPy": [
+    "yì rì",
+    "tóng rì",
+    "yì rì",
+    "tóng rì"
+   ],
+   "py": "yì cháng zú qiú sài zài lún dūn wǎn shàng zhí bō mǎ lái xī yà de qiú mí xū yào zài běn dì shí jiān jǐ diǎn shōu kàn",
+   "ms": "Satu perlawanan bola sepak disiarkan secara langsung di London pada pukul 8:00 p.m. Pukul berapakah waktu tempatan peminat di Malaysia perlu menontonnya?",
+   "en": "A football match is shown live in London at 8:00 p.m. At what local time must fans in Malaysia watch it?"
+  },
+  {
+   "q": "飞机星期五晚上 11:00 从吉隆坡（+8）飞往伦敦（0），飞行 14 小时。到达时伦敦是什么时候？",
+   "options": [
+    "星期五上午 5:00",
+    "星期六上午 5:00",
+    "星期六下午 1:00",
+    "星期六晚上 9:00"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "5:00 pagi Jumaat",
+    "5:00 pagi Sabtu",
+    "1:00 petang Sabtu",
+    "9:00 malam Sabtu"
+   ],
+   "optionsEn": [
+    "5:00 a.m. Friday",
+    "5:00 a.m. Saturday",
+    "1:00 p.m. Saturday",
+    "9:00 p.m. Saturday"
+   ],
+   "optionsPy": [
+    "xīng qī wǔ shàng wǔ",
+    "xīng qī liù shàng wǔ",
+    "xīng qī liù xià wǔ",
+    "xīng qī liù wǎn shàng"
+   ],
+   "ms": "Kapal terbang berlepas dari Kuala Lumpur (+8) pukul 11:00 malam Jumaat ke London (0) dan terbang 14 jam. Bilakah waktu London semasa tiba?",
+   "en": "A plane leaves Kuala Lumpur (+8) at 11:00 p.m. on Friday for London (0) and flies for 14 hours. What is the time in London on arrival?",
+   "py": "fēi jī xīng qī wǔ wǎn shàng cóng jí lóng pō fēi wǎng lún dūn fēi xíng xiǎo shí dào dá shí lún dūn shì shén me shí hòu"
+  }
+ ]
+}

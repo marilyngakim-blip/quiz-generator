@@ -1,0 +1,629 @@
+{
+ "id": "sejarah-tahun-6-unit-05-hari-1",
+ "title": "Sejarah Tahun 6 (Unit 05 Hari 1)",
+ "createdAt": "2026-12-29T14:30:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "伊斯兰教有几功？",
+   "options": [
+    "十功",
+    "三功",
+    "五功",
+    "八功"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "sepuluh",
+    "tiga",
+    "lima",
+    "lapan"
+   ],
+   "optionsEn": [
+    "ten",
+    "three",
+    "five",
+    "eight"
+   ],
+   "optionsPy": [
+    "shí gōng",
+    "sān gōng",
+    "wǔ gōng",
+    "bā gōng"
+   ],
+   "ms": "Berapakah Rukun Islam?",
+   "en": "How many Pillars of Islam are there?",
+   "py": "yī sī lán jiào yǒu jǐ gōng"
+  },
+  {
+   "q": "穆斯林崇拜谁？",
+   "options": [
+    "真主阿拉",
+    "海神",
+    "老子",
+    "佛陀"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Allah",
+    "semangat laut",
+    "Laozi",
+    "Buddha"
+   ],
+   "optionsEn": [
+    "Allah",
+    "a sea spirit",
+    "Laozi",
+    "Buddha"
+   ],
+   "optionsPy": [
+    "zhēn zhǔ ā lā",
+    "hǎi shén",
+    "lǎo zi",
+    "fó tuó"
+   ],
+   "ms": "Siapakah yang disembah oleh umat Islam?",
+   "en": "Whom do Muslims worship?",
+   "py": "mù sī lín chóng bài shuí"
+  },
+  {
+   "q": "⛪ 基督教徒在哪里进行宗教活动？",
+   "options": [
+    "谒师所",
+    "兴都庙",
+    "清真寺",
+    "教堂"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Gurdwara",
+    "Kuil Hindu",
+    "Masjid",
+    "Gereja"
+   ],
+   "optionsEn": [
+    "Gurdwara",
+    "Hindu temple",
+    "Mosque",
+    "Church"
+   ],
+   "optionsPy": [
+    "yè shī suǒ",
+    "xīng dū miào",
+    "qīng zhēn sì",
+    "jiào táng"
+   ],
+   "py": "jī dū jiào tú zài nǎ lǐ jìn xíng zōng jiào huó dòng",
+   "ms": "⛪ Di manakah penganut Kristian menjalankan aktiviti keagamaan?",
+   "en": "⛪ Where do Christians carry out religious activities?"
+  },
+  {
+   "q": "🏯 暹罗族的佛寺被称为什么？",
+   "options": [
+    "樾",
+    "清真寺",
+    "教堂",
+    "谒师所"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Wat",
+    "Masjid",
+    "Gereja",
+    "Gurdwara"
+   ],
+   "optionsEn": [
+    "Wat",
+    "Mosque",
+    "Church",
+    "Gurdwara"
+   ],
+   "optionsPy": [
+    "yuè",
+    "qīng zhēn sì",
+    "jiào táng",
+    "yè shī suǒ"
+   ],
+   "py": "xiān luó zú de fó sì bèi chēng wéi shén me",
+   "ms": "🏯 Apakah nama tokong Buddha kaum Siam?",
+   "en": "🏯 What is a Siamese Buddhist temple called?"
+  },
+  {
+   "q": "基督教徒在星期几做礼拜？",
+   "options": [
+    "星期二",
+    "星期三",
+    "星期四",
+    "星期日"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Selasa",
+    "Rabu",
+    "Khamis",
+    "Ahad"
+   ],
+   "optionsEn": [
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Sunday"
+   ],
+   "optionsPy": [
+    "xīng qī èr",
+    "xīng qī sān",
+    "xīng qī sì",
+    "xīng qī rì"
+   ],
+   "ms": "Hari apakah penganut Kristian beribadat di gereja?",
+   "en": "On which day do Christians attend church?",
+   "py": "jī dū jiào tú zài xīng qī jǐ zuò lǐ bài"
+  },
+  {
+   "q": "📖 伊斯兰教的圣典是什么？",
+   "options": [
+    "《古兰经》",
+    "《圣经》",
+    "《道德经》",
+    "《吠陀经》"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Al-Quran",
+    "Bible",
+    "Tao Te Ching (Daodejing)",
+    "Kitab Veda"
+   ],
+   "optionsEn": [
+    "The Quran",
+    "The Bible",
+    "The Tao Te Ching",
+    "The Vedas"
+   ],
+   "optionsPy": [
+    "gǔ lán jīng",
+    "shèng jīng",
+    "dào dé jīng",
+    "fèi tuó jīng"
+   ],
+   "py": "yī sī lán jiào de shèng diǎn shì shén me",
+   "ms": "📖 Apakah kitab suci agama Islam?",
+   "en": "📖 What is the holy book of Islam?"
+  },
+  {
+   "q": "佛教徒信仰谁的教导？",
+   "options": [
+    "耶稣基督",
+    "佛陀",
+    "姆鲁甘",
+    "老子"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Jesus Christ",
+    "Buddha",
+    "Dewa Murugan",
+    "Laozi"
+   ],
+   "optionsEn": [
+    "Jesus Christ",
+    "Buddha",
+    "Lord Murugan",
+    "Laozi"
+   ],
+   "optionsPy": [
+    "yē sū jī dū",
+    "fó tuó",
+    "mǔ lǔ gān",
+    "lǎo zi"
+   ],
+   "ms": "Penganut Buddha mengikut ajaran siapa?",
+   "en": "Whose teachings do Buddhists follow?",
+   "py": "fó jiào tú xìn yǎng shéi de jiāo dǎo"
+  },
+  {
+   "q": "🙏 锡克教是由谁创立的？",
+   "options": [
+    "宗师纳纳克",
+    "孔子",
+    "老子",
+    "悉达多·乔答摩"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Guru Nanak",
+    "Confucius",
+    "Lao Tzu (Laozi)",
+    "Siddhartha Gautama"
+   ],
+   "optionsEn": [
+    "Guru Nanak",
+    "Confucius",
+    "Laozi",
+    "Siddhartha Gautama"
+   ],
+   "optionsPy": [
+    "zōng shī nà nà kè",
+    "kǒng zǐ",
+    "lǎo zi",
+    "xī dá duō qiáo dá mó"
+   ],
+   "py": "xī kè jiào shì yóu shuí chuàng lì de",
+   "ms": "🙏 Siapakah pengasas agama Sikh?",
+   "en": "🙏 Who founded Sikhism?"
+  },
+  {
+   "q": "儒家思想的主要经典是什么？",
+   "options": [
+    "《古兰经》",
+    "《论语》",
+    "《圣经》",
+    "《道德经》"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "al-Quran",
+    "Lunyu",
+    "Bible",
+    "Daodejing"
+   ],
+   "optionsEn": [
+    "the Quran",
+    "the Analects",
+    "the Bible",
+    "the Daodejing"
+   ],
+   "optionsPy": [
+    "gǔ lán jīng",
+    "lún yǔ",
+    "shèng jīng",
+    "dào dé jīng"
+   ],
+   "ms": "Apakah kitab utama Konfusianisme?",
+   "en": "What is the main text of Confucianism?",
+   "py": "rú jiā sī xiǎng de zhǔ yào jīng diǎn shì shén me"
+  },
+  {
+   "q": "道教源于谁的思想？",
+   "options": [
+    "纳纳克",
+    "孔子",
+    "佛陀",
+    "老子"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Guru Nanak",
+    "Confucius",
+    "Buddha",
+    "Laozi"
+   ],
+   "optionsEn": [
+    "Guru Nanak",
+    "Confucius",
+    "Buddha",
+    "Laozi"
+   ],
+   "optionsPy": [
+    "nà nà kè",
+    "kǒng zi",
+    "fó tuó",
+    "lǎo zi"
+   ],
+   "ms": "Agama Tao berasal daripada ajaran siapa?",
+   "en": "Whose teachings did Taoism come from?",
+   "py": "dào jiào yuán yú shéi de sī xiǎng"
+  },
+  {
+   "q": "伊斯兰教和锡克教有什么相同的信仰？",
+   "options": [
+    "都读《论语》",
+    "相信石头有灵魂",
+    "只相信一位神",
+    "都没有宗教场所"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "membaca Lunyu",
+    "percaya batu bersemangat",
+    "percaya kepada satu Tuhan",
+    "tiada rumah ibadat"
+   ],
+   "optionsEn": [
+    "reading the Analects",
+    "stones have spirits",
+    "belief in one God",
+    "having no places of worship"
+   ],
+   "optionsPy": [
+    "dōu dú lún yǔ",
+    "xiāng xìn shí tou yǒu líng hún",
+    "zhǐ xiāng xìn yí wèi shén",
+    "dōu méi yǒu zōng jiào chǎng suǒ"
+   ],
+   "ms": "Apakah persamaan kepercayaan Islam dengan Sikh?",
+   "en": "What belief do Islam and Sikhism share?",
+   "py": "yī sī lán jiào hé xī kè jiāo yǒu shén me xiāng tóng de xìn yǎng"
+  },
+  {
+   "q": "哪一组宗教和场所的配对是正确的？",
+   "options": [
+    "基督教—清真寺",
+    "锡克教—佛寺",
+    "伊斯兰教—教堂",
+    "兴都教—庙"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Kristian – masjid",
+    "Sikh – wat",
+    "Islam – gereja",
+    "Hindu – kuil"
+   ],
+   "optionsEn": [
+    "Christianity – mosque",
+    "Sikhism – wat",
+    "Islam – church",
+    "Hinduism – temple"
+   ],
+   "optionsPy": [
+    "jī dū jiào qīng zhēn sì",
+    "xī kè jiāo fó sì",
+    "yī sī lán jiào jiào táng",
+    "xīng dōu jiào miào"
+   ],
+   "ms": "Padanan agama dan rumah ibadat manakah betul?",
+   "en": "Which religion and place match?",
+   "py": "nǎ yì zǔ zōng jiào hé chǎng suǒ de pèi duì shì zhèng què de"
+  },
+  {
+   "q": "⚖️ 兴都教徒相信“业报说”，意思是什么？",
+   "options": [
+    "要孝顺父母和守礼",
+    "善有善报，恶有恶报",
+    "只崇拜真主阿拉",
+    "生命只有一次就结束"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Taat kepada ibu bapa dan bersopan",
+    "Perbuatan baik dibalas baik, perbuatan jahat dibalas jahat",
+    "Menyembah Allah SWT sahaja",
+    "Hidup hanya sekali dan terus berakhir"
+   ],
+   "optionsEn": [
+    "Respect parents and good manners",
+    "Good deeds bring good results, bad deeds bring bad results",
+    "Worship only Allah",
+    "Life happens only once and then ends"
+   ],
+   "optionsPy": [
+    "yào xiào shùn fù mǔ hé shǒu lǐ",
+    "shàn yǒu shàn bào è yǒu è bào",
+    "zhǐ chóng bài zhēn zhǔ ā lā",
+    "shēng mìng zhǐ yǒu yí cì jiù jié shù"
+   ],
+   "py": "xīng dū jiào tú xiāng xìn yè bào shuō yì si shì shén me",
+   "ms": "⚖️ Penganut Hindu percaya kepada “karma”. Apakah maksudnya?",
+   "en": "⚖️ Hindus believe in “karma”. What does it mean?"
+  },
+  {
+   "q": "☯️ 道教的经典是什么？",
+   "options": [
+    "《论语》",
+    "《大藏经》",
+    "《道德经》",
+    "《圣训》"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Analects (Lunyu)",
+    "Tripitaka",
+    "Tao Te Ching (Daodejing)",
+    "Hadis"
+   ],
+   "optionsEn": [
+    "The Analects",
+    "The Tripitaka",
+    "Tao Te Ching (Daodejing)",
+    "The Hadith"
+   ],
+   "optionsPy": [
+    "lún yǔ",
+    "dà zàng jīng",
+    "dào dé jīng",
+    "shèng xùn"
+   ],
+   "py": "dào jiào de jīng diǎn shì shén me",
+   "ms": "☯️ Apakah kitab agama Tao?",
+   "en": "☯️ What is the scripture of Taoism?"
+  },
+  {
+   "q": "儒家思想最重视什么？",
+   "options": [
+    "财富和名气",
+    "仁爱、守礼和孝顺",
+    "比赛和奖牌",
+    "服装和食物"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "harta dan kemasyhuran",
+    "kasih sayang, sopan dan taat ibu bapa",
+    "pertandingan dan pingat",
+    "pakaian dan makanan"
+   ],
+   "optionsEn": [
+    "wealth and fame",
+    "kindness, courtesy and filial piety",
+    "contests and medals",
+    "clothes and food"
+   ],
+   "optionsPy": [
+    "cái fù hé míng qì",
+    "rén ài shǒu lǐ hé xiào shùn",
+    "bǐ sài hé jiǎng pái",
+    "fú zhuāng hé shí wù"
+   ],
+   "ms": "Apakah yang paling dipentingkan oleh Konfusianisme?",
+   "en": "What does Confucianism value most?",
+   "py": "rú jiā sī xiǎng zuì zhòng shì shén me"
+  },
+  {
+   "q": "🔍 看看图。锡克教徒的宗教场所“？”叫什么？",
+   "options": [
+    "樾",
+    "教堂",
+    "庙",
+    "谒师所"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Wat",
+    "Gereja",
+    "Tokong",
+    "Gurdwara"
+   ],
+   "optionsEn": [
+    "Wat",
+    "Church",
+    "Temple (tokong)",
+    "Gurdwara"
+   ],
+   "optionsPy": [
+    "yuè",
+    "jiào táng",
+    "miào",
+    "yè shī suǒ"
+   ],
+   "py": "kàn kàn tú xī kè jiào tú de zōng jiào chǎng suǒ jiào shén me",
+   "ms": "🔍 Lihat gambar. Apakah nama rumah ibadat penganut Sikh yang bertanda “？”?",
+   "en": "🔍 Look at the picture. What is the Sikh place of worship marked “？” called?",
+   "image": "img/sejarah-tahun-6-unit-05/Q10.png"
+  },
+  {
+   "q": "“善有善报”鼓励人们怎样做？",
+   "options": [
+    "只等别人帮忙",
+    "多帮助别人",
+    "看不起别人",
+    "做坏事不承认"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "menunggu bantuan sahaja",
+    "lebih banyak membantu orang",
+    "memandang rendah orang",
+    "tidak mengaku kesalahan"
+   ],
+   "optionsEn": [
+    "only waiting for help",
+    "helping others more",
+    "looking down on others",
+    "hiding wrongdoing"
+   ],
+   "optionsPy": [
+    "zhǐ děng bié rén bāng máng",
+    "duō bāng zhù bié rén",
+    "kàn bù qǐ bié rén",
+    "zuò huài shì bù chéng rèn"
+   ],
+   "ms": "\"Baik dibalas baik\" menggalakkan orang berbuat apa?",
+   "en": "What does \"good is rewarded with good\" encourage?",
+   "py": "shàn yǒu shàn bào gǔ lì rén men zěn yàng zuò"
+  },
+  {
+   "q": "阿里在斋戒月，你和他一组做功课。怎样做最体贴？",
+   "options": [
+    "不在他面前吃喝",
+    "不和他一组",
+    "请他一起吃零食",
+    "叫他快点吃"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "tidak makan dan minum di depannya",
+    "tidak mahu sekumpulan",
+    "mengajaknya makan",
+    "menyuruhnya makan"
+   ],
+   "optionsEn": [
+    "not eating or drinking in front of him",
+    "leaving the group",
+    "offering him snacks",
+    "telling him to eat"
+   ],
+   "optionsPy": [
+    "bú zài tā miàn qián chī hē",
+    "bù hé tā yì zǔ",
+    "qǐng tā yì qǐ chī líng shí",
+    "jiào tā kuài diǎn chī"
+   ],
+   "ms": "Ali sedang berpuasa dan kamu sekumpulan dengannya. Apakah yang paling bertimbang rasa?",
+   "en": "Ali is fasting and you are in his group. What is most considerate?",
+   "py": "ā lǐ zài zhāi jiè yuè nǐ hé tā yì zǔ zuò gōng kè zěn yàng zuò zuì tǐ tiē"
+  },
+  {
+   "q": "各宗教都教人行善。学校可以怎样用这一点促进团结？",
+   "options": [
+    "禁止谈宗教",
+    "分开上课",
+    "让各族学生一起做义工",
+    "让他们争论谁最好"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "melarang bercakap tentang agama",
+    "kelas berasingan",
+    "murid pelbagai kaum membuat kerja sukarela bersama",
+    "berdebat agama siapa terbaik"
+   ],
+   "optionsEn": [
+    "ban talk of religion",
+    "separate classes",
+    "pupils volunteer together",
+    "let them argue whose is best"
+   ],
+   "optionsPy": [
+    "jìn zhǐ tán zōng jiào",
+    "fēn kāi shàng kè",
+    "ràng gè zú xué shēng yì qǐ zuò yì gōng",
+    "ràng tā men zhēng lùn shuí zuì hǎo"
+   ],
+   "ms": "Semua agama mengajar kebaikan. Bagaimanakah sekolah boleh memupuk perpaduan?",
+   "en": "All religions teach goodness. How can a school use this to build unity?",
+   "py": "gè zōng jiào dōu jiào rén xíng shàn xué xiào kě yǐ zěn yàng yòng zhè yì diǎn cù jìn tuán jié"
+  },
+  {
+   "q": "☸️ 佛教徒要实现“四圣谛”，就必须遵循什么？",
+   "options": [
+    "业报说",
+    "六信",
+    "八正道",
+    "五功"
+   ],
+   "marks": 1,
+   "optionsMs": [
+    "Karma",
+    "Rukun Iman",
+    "Jalan Lapan Lapis Mulia",
+    "Rukun Islam"
+   ],
+   "optionsEn": [
+    "Karma",
+    "The Six Articles of Faith",
+    "The Noble Eightfold Path",
+    "The Five Pillars of Islam"
+   ],
+   "optionsPy": [
+    "yè bào shuō",
+    "liù xìn",
+    "bā zhèng dào",
+    "wǔ gōng"
+   ],
+   "py": "fó jiào tú yào shí xiàn sì shèng dì jiù bì xū zūn xún shén me",
+   "ms": "☸️ Untuk mencapai “Empat Kebenaran Mulia”, penganut Buddha mesti mengikut apa?",
+   "en": "☸️ To realise the “Four Noble Truths”, what must Buddhists follow?"
+  }
+ ]
+}

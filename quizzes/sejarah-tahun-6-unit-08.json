@@ -1,630 +1,630 @@
 {
-  "id": "sejarah-tahun-6-unit-08",
-  "title": "Sejarah Tahun 6 (Unit 08)",
-  "createdAt": "2026-12-21T14:01:46.000Z",
-  "pinyin": true,
-  "questions": [
-    {
-      "q": "⛏️ 以前的人用什么传统方法淘洗锡米？",
-      "options": [
-        "琉琅法",
-        "用牛犁田",
-        "铁船挖矿",
-        "用收割机"
-      ],
-      "marks": 1,
-      "py": "yǐ qián de rén yòng shén me chuán tǒng fāng fǎ táo xǐ xī mǐ",
-      "optionsPy": [
-        "liú láng fǎ",
-        "yòng niú lí tián",
-        "tiě chuán wā kuàng",
-        "yòng shōu gē jī"
-      ],
-      "ms": "Apakah kaedah tradisional untuk mendulang bijih timah?",
-      "en": "What was the traditional way of panning for tin ore?",
-      "optionsMs": [
-        "Kaedah mendulang",
-        "Membajak dengan lembu",
-        "Kapal korek",
-        "Mesin penuai"
-      ],
-      "optionsEn": [
-        "Panning with a dulang",
-        "Ploughing with buffalo",
-        "Tin dredge",
-        "Harvesting machine"
-      ]
-    },
-    {
-      "q": "🛢️ 我国第一口油井在哪里？",
-      "options": [
-        "吉打亚罗士打",
-        "柔佛新山",
-        "雪兰莪巴生",
-        "砂拉越美里"
-      ],
-      "marks": 1,
-      "py": "wǒ guó dì yī kǒu yóu jǐng zài nǎ lǐ",
-      "optionsPy": [
-        "jí dǎ yà luó shì dǎ",
-        "róu fú xīn shān",
-        "xuě lán é bā shēng",
-        "shā lā yuè měi lǐ"
-      ],
-      "ms": "Di manakah telaga minyak pertama negara kita?",
-      "en": "Where is our country's first oil well?",
-      "optionsMs": [
-        "Alor Setar, Kedah",
-        "Johor Bahru, Johor",
-        "Klang, Selangor",
-        "Miri, Sarawak"
-      ],
-      "optionsEn": [
-        "Alor Setar, Kedah",
-        "Johor Bahru, Johor",
-        "Klang, Selangor",
-        "Miri, Sarawak"
-      ]
-    },
-    {
-      "q": "⛽ 国家石油公司（国油）在哪一年成立？",
-      "options": [
-        "1974年",
-        "1993年",
-        "1983年",
-        "1910年"
-      ],
-      "marks": 1,
-      "py": "guó jiā shí yóu gōng sī guó yóu zài nǎ yì nián chéng lì",
-      "optionsPy": [
-        "nián",
-        "nián",
-        "nián",
-        "nián"
-      ],
-      "ms": "Pada tahun berapakah PETRONAS ditubuhkan?",
-      "en": "In which year was PETRONAS set up?",
-      "optionsMs": [
-        "1974",
-        "1993",
-        "1983",
-        "1910"
-      ],
-      "optionsEn": [
-        "1974",
-        "1993",
-        "1983",
-        "1910"
-      ]
-    },
-    {
-      "q": "🚗 我国第一款国产车叫什么名字？",
-      "options": [
-        "尼普巴汽车",
-        "灵鹿汽车",
-        "普腾赛佳",
-        "吉利汽车"
-      ],
-      "marks": 1,
-      "py": "wǒ guó dì yī kuǎn guó chǎn chē jiào shén me míng zì",
-      "optionsPy": [
-        "ní pǔ bā qì chē",
-        "líng lù qì chē",
-        "pǔ téng sài jiā",
-        "jí lì qì chē"
-      ],
-      "ms": "Apakah nama kereta nasional pertama negara kita?",
-      "en": "What is the name of our country's first national car?",
-      "optionsMs": [
-        "Nippa",
-        "Kancil (Perodua)",
-        "Proton Saga",
-        "Geely"
-      ],
-      "optionsEn": [
-        "Nippa",
-        "Kancil (Perodua)",
-        "Proton Saga",
-        "Geely"
-      ]
-    },
-    {
-      "q": "🏭 2005年，普腾在哪里设立第二家工厂？",
-      "options": [
-        "砂拉越美里",
-        "霹雳丹绒马林",
-        "雪兰莪莎阿南",
-        "吉打亚罗士打"
-      ],
-      "marks": 1,
-      "py": "nián pǔ téng zài nǎ lǐ shè lì dì èr jiā gōng chǎng",
-      "optionsPy": [
-        "shā lā yuè měi lǐ",
-        "pī lì dān róng mǎ lín",
-        "xuě lán é shā ā nán",
-        "jí dǎ yà luó shì dǎ"
-      ],
-      "ms": "Pada 2005, di manakah Proton membuka kilang keduanya?",
-      "en": "In 2005, where did Proton open its second factory?",
-      "optionsMs": [
-        "Miri, Sarawak",
-        "Tanjung Malim, Perak",
-        "Shah Alam, Selangor",
-        "Alor Setar, Kedah"
-      ],
-      "optionsEn": [
-        "Miri, Sarawak",
-        "Tanjung Malim, Perak",
-        "Shah Alam, Selangor",
-        "Alor Setar, Kedah"
-      ]
-    },
-    {
-      "q": "🧳 马来西亚旅游年在哪一年开始推广？",
-      "options": [
-        "1990年",
-        "1983年",
-        "1974年",
-        "1985年"
-      ],
-      "marks": 1,
-      "py": "mǎ lái xī yà lǚ yóu nián zài nǎ yì nián kāi shǐ tuī guǎng",
-      "optionsPy": [
-        "nián",
-        "nián",
-        "nián",
-        "nián"
-      ],
-      "ms": "Pada tahun berapakah Kempen Tahun Melawat Malaysia mula dipromosikan?",
-      "en": "In which year did the Visit Malaysia Year campaign start?",
-      "optionsMs": [
-        "1990",
-        "1983",
-        "1974",
-        "1985"
-      ],
-      "optionsEn": [
-        "1990",
-        "1983",
-        "1974",
-        "1985"
-      ]
-    },
-    {
-      "q": "🛍️ 1985年，政府展开了什么运动？",
-      "options": [
-        "马来西亚旅游年",
-        "植树运动",
-        "购买国货运动",
-        "一学生一运动"
-      ],
-      "marks": 1,
-      "py": "nián zhèng fǔ zhǎn kāi le shén me yùn dòng",
-      "optionsPy": [
-        "mǎ lái xī yà lǚ yóu nián",
-        "zhí shù yùn dòng",
-        "gòu mǎi guó huò yùn dòng",
-        "yì xué shēng yí yùn dòng"
-      ],
-      "ms": "Kempen apakah yang dilancarkan oleh kerajaan pada 1985?",
-      "en": "Which campaign did the government launch in 1985?",
-      "optionsMs": [
-        "Tahun Melawat Malaysia",
-        "Kempen menanam pokok",
-        "Kempen Beli Barangan Malaysia",
-        "1Murid 1Sukan"
-      ],
-      "optionsEn": [
-        "Visit Malaysia Year",
-        "Tree-planting campaign",
-        "Buy Malaysian Goods campaign",
-        "1 Student 1 Sport"
-      ]
-    },
-    {
-      "q": "🎉 普腾赛佳推出之前，举办了什么比赛？",
-      "options": [
-        "汽车清洗比赛",
-        "汽车赛跑比赛",
-        "画汽车海报比赛",
-        "国产车命名比赛"
-      ],
-      "marks": 1,
-      "py": "pǔ téng sài jiā tuī chū zhī qián jǔ bàn le shén me bǐ sài",
-      "optionsPy": [
-        "qì chē qīng xǐ bǐ sài",
-        "qì chē sài pǎo bǐ sài",
-        "huà qì chē hǎi bào bǐ sài",
-        "guó chǎn chē mìng míng bǐ sài"
-      ],
-      "ms": "Pertandingan apakah diadakan sebelum Proton Saga dilancarkan?",
-      "en": "Which contest was held before the Proton Saga was launched?",
-      "optionsMs": [
-        "Pertandingan mencuci kereta",
-        "Pertandingan lumba kereta",
-        "Pertandingan melukis poster kereta",
-        "Pertandingan menamakan kereta nasional"
-      ],
-      "optionsEn": [
-        "Car wash contest",
-        "Car race",
-        "Car poster drawing contest",
-        "National car naming contest"
-      ]
-    },
-    {
-      "q": "🏰 莎莉一家到马六甲参观法摩沙堡。这属于哪一种旅游资源？",
-      "options": [
-        "历史建筑与古迹",
-        "国际体育赛事",
-        "休闲农业旅游",
-        "天然的美丽风景"
-      ],
-      "marks": 1,
-      "py": "shā lì yì jiā dào mǎ liù jiǎ cān guān fǎ mó shā bǎo zhè shǔ yú nǎ yì zhǒng lǚ yóu zī yuán",
-      "optionsPy": [
-        "lì shǐ jiàn zhù yǔ gǔ jì",
-        "guó jì tǐ yù sài shì",
-        "xiū xián nóng yè lǚ yóu",
-        "tiān rán de měi lì fēng jǐng"
-      ],
-      "ms": "Keluarga Sally melawat Kota A Famosa di Melaka. Ini sumber pelancongan jenis apa?",
-      "en": "Sally's family visits A Famosa in Melaka. What kind of tourism resource is this?",
-      "optionsMs": [
-        "Bangunan dan tapak bersejarah",
-        "Acara sukan antarabangsa",
-        "Pelancongan agro",
-        "Keindahan semula jadi"
-      ],
-      "optionsEn": [
-        "Historical buildings and sites",
-        "International sports events",
-        "Agro-tourism",
-        "Natural beauty"
-      ]
-    },
-    {
-      "q": "🛒 你和家人去超市，怎样做可以支持国家经济？",
-      "options": [
-        "买很多然后丢掉",
-        "选购马来西亚国货",
-        "什么东西都不买",
-        "只买外国的品牌"
-      ],
-      "marks": 1,
-      "py": "nǐ hé jiā rén qù chāo shì zěn yàng zuò kě yǐ zhī chí guó jiā jīng jì",
-      "optionsPy": [
-        "mǎi hěn duō rán hòu diū diào",
-        "xuǎn gòu mǎ lái xī yà guó huò",
-        "shén me dōng xī dōu bù mǎi",
-        "zhǐ mǎi wài guó de pǐn pái"
-      ],
-      "ms": "Kamu ke pasar raya bersama keluarga. Bagaimanakah kamu boleh menyokong ekonomi negara?",
-      "en": "You go to the supermarket with your family. How can you support the country's economy?",
-      "optionsMs": [
-        "Beli banyak kemudian buang",
-        "Membeli barangan buatan Malaysia",
-        "Tidak membeli apa-apa",
-        "Beli jenama luar negara sahaja"
-      ],
-      "optionsEn": [
-        "Buy a lot and throw it away",
-        "Buy Malaysian-made goods",
-        "Buy nothing at all",
-        "Buy only foreign brands"
-      ]
-    },
-    {
-      "q": "🌾 爷爷以前用锄头种稻，收成只够自己家吃。这是哪一种经济模式？",
-      "options": [
-        "商业化经济模式",
-        "传统经济模式",
-        "电子商务模式",
-        "重工业模式"
-      ],
-      "marks": 1,
-      "py": "yé ye yǐ qián yòng chú tou zhòng dào shōu chéng zhǐ gòu zì jǐ jiā chī zhè shì nǎ yì zhǒng jīng jì mó shì",
-      "optionsPy": [
-        "shāng yè huà jīng jì mó shì",
-        "chuán tǒng jīng jì mó shì",
-        "diàn zi shāng wù mó shì",
-        "zhòng gōng yè mó shì"
-      ],
-      "ms": "Datuk dahulu menanam padi dengan cangkul dan hasilnya cukup untuk keluarga sahaja. Ini model ekonomi apa?",
-      "en": "Grandpa used a hoe to grow rice, just enough for the family. Which economic model is this?",
-      "optionsMs": [
-        "Model ekonomi komersial",
-        "Model ekonomi tradisional",
-        "Model e-dagang",
-        "Model industri berat"
-      ],
-      "optionsEn": [
-        "Commercial economic model",
-        "Traditional economic model",
-        "E-commerce model",
-        "Heavy industry model"
-      ]
-    },
-    {
-      "q": "📅 看图：普腾赛佳推出几年后，灵鹿也推出了？",
-      "options": [
-        "10年",
-        "11年",
-        "9年",
-        "8年"
-      ],
-      "marks": 1,
-      "py": "kàn tú pǔ téng sài jiā tuī chū jǐ nián hòu líng lù yě tuī chū le",
-      "optionsPy": [
-        "nián",
-        "nián",
-        "nián",
-        "nián"
-      ],
-      "ms": "Lihat gambar: Berapa tahun selepas Proton Saga barulah Kancil dilancarkan?",
-      "en": "Look at the picture: How many years after the Proton Saga was the Kancil launched?",
-      "optionsMs": [
-        "10 tahun",
-        "11 tahun",
-        "9 tahun",
-        "8 tahun"
-      ],
-      "optionsEn": [
-        "10 years",
-        "11 years",
-        "9 years",
-        "8 years"
-      ],
-      "image": "img/sejarah-tahun-6-unit-08/Q10.png"
-    },
-    {
-      "q": "🌴 看图：油棕的问号格子里应该填什么产品？",
-      "options": [
-        "乳胶纱",
-        "家具",
-        "手套",
-        "肥皂"
-      ],
-      "marks": 1,
-      "py": "kàn tú yóu zōng de wèn hào gé zi lǐ yīng gāi tián shén me chǎn pǐn",
-      "optionsPy": [
-        "rǔ jiāo shā",
-        "jiā jù",
-        "shǒu tào",
-        "féi zào"
-      ],
-      "ms": "Lihat gambar: Produk apakah patut diisi dalam petak tanda soal kelapa sawit?",
-      "en": "Look at the picture: Which product belongs in the question-mark box for oil palm?",
-      "optionsMs": [
-        "Benang getah",
-        "Perabot",
-        "Sarung tangan",
-        "Sabun"
-      ],
-      "optionsEn": [
-        "Latex thread",
-        "Furniture",
-        "Gloves",
-        "Soap"
-      ],
-      "image": "img/sejarah-tahun-6-unit-08/Q11.png"
-    },
-    {
-      "q": "🚜 商业化经济模式的生产是为了什么？",
-      "options": [
-        "只够自己家吃",
-        "国内需求和出口",
-        "只为交换礼物",
-        "只给村民享用"
-      ],
-      "marks": 1,
-      "py": "shāng yè huà jīng jì mó shì de shēng chǎn shì wèi le shén me",
-      "optionsPy": [
-        "zhǐ gòu zì jǐ jiā chī",
-        "guó nèi xū qiú hé chū kǒu",
-        "zhǐ wèi jiāo huàn lǐ wù",
-        "zhǐ gěi cūn mín xiǎng yòng"
-      ],
-      "ms": "Pengeluaran dalam model ekonomi komersial bertujuan untuk apa?",
-      "en": "What is production in the commercial economic model for?",
-      "optionsMs": [
-        "Cukup untuk keluarga sahaja",
-        "Keperluan dalam negara dan eksport",
-        "Hanya untuk bertukar hadiah",
-        "Hanya untuk penduduk kampung"
-      ],
-      "optionsEn": [
-        "Just enough for the family",
-        "Local needs and export",
-        "Only to exchange gifts",
-        "Only for the villagers"
-      ]
-    },
-    {
-      "q": "🚙 汽车制造业让国家收入出现了什么变化？",
-      "options": [
-        "完全依赖农业",
-        "收入越来越少",
-        "不再只依赖农业",
-        "只依赖旅游业"
-      ],
-      "marks": 1,
-      "py": "qì chē zhì zào yè ràng guó jiā shōu rù chū xiàn le shén me biàn huà",
-      "optionsPy": [
-        "wán quán yī lài nóng yè",
-        "shōu rù yuè lái yuè shǎo",
-        "bú zài zhǐ yī lài nóng yè",
-        "zhǐ yī lài lǚ yóu yè"
-      ],
-      "ms": "Apakah perubahan pendapatan negara hasil industri automotif?",
-      "en": "How did the car industry change the country's income?",
-      "optionsMs": [
-        "Bergantung sepenuhnya pada pertanian",
-        "Pendapatan semakin berkurang",
-        "Tidak lagi bergantung pada pertanian sahaja",
-        "Bergantung pada pelancongan sahaja"
-      ],
-      "optionsEn": [
-        "Relying fully on farming",
-        "Income keeps falling",
-        "No longer relying only on farming",
-        "Relying only on tourism"
-      ]
-    },
-    {
-      "q": "📱 妈妈在网上售卖自己做的糕点。这是什么经济活动？",
-      "options": [
-        "基础建设",
-        "传统采矿",
-        "下游工业",
-        "电子商务"
-      ],
-      "marks": 1,
-      "py": "mā ma zài wǎng shàng shòu mài zì jǐ zuò de gāo diǎn zhè shì shén me jīng jì huó dòng",
-      "optionsPy": [
-        "jī chǔ jiàn shè",
-        "chuán tǒng cǎi kuàng",
-        "xià yóu gōng yè",
-        "diàn zi shāng wù"
-      ],
-      "ms": "Ibu menjual kuih buatan sendiri dalam talian. Ini aktiviti ekonomi apa?",
-      "en": "Mum sells her homemade cakes online. What economic activity is this?",
-      "optionsMs": [
-        "Infrastruktur",
-        "Perlombongan tradisional",
-        "Industri hiliran",
-        "E-dagang"
-      ],
-      "optionsEn": [
-        "Infrastructure",
-        "Traditional mining",
-        "Downstream industry",
-        "E-commerce"
-      ]
-    },
-    {
-      "q": "甲用锄头种稻，只够家人食用；乙用收割机经营大园丘，产品出口国外。乙最需要什么，而甲不太需要？",
-      "options": [
-        "大量的资金与人力",
-        "肥沃的土地与雨水",
-        "适合耕种的好天气",
-        "种植农作物的知识"
-      ],
-      "marks": 1,
-      "py": "jiǎ yòng chú tou zhòng dào zhǐ gòu jiā rén shí yòng yǐ yòng shōu gē jī jīng yíng dà yuán qiū chǎn pǐn chū kǒu guó wài yǐ zuì xū yào shén me ér jiǎ bú tài xū yào",
-      "optionsPy": [
-        "dà liàng de zī jīn yǔ rén lì",
-        "féi wò de tǔ dì yǔ yǔ shuǐ",
-        "shì hé gēng zhòng de hǎo tiān qì",
-        "zhòng zhí nóng zuò wù de zhī shí"
-      ],
-      "ms": "A menanam padi dengan cangkul untuk keluarga sahaja; B menggunakan jentera di ladang besar dan mengeksport hasilnya. Apakah yang sangat diperlukan oleh B tetapi kurang diperlukan oleh A?",
-      "en": "A grows rice with a hoe just for his family; B uses machines on a large estate and exports the produce. What does B need most that A hardly needs?",
-      "optionsMs": [
-        "Modal dan tenaga kerja yang banyak",
-        "Tanah subur dan hujan",
-        "Cuaca yang sesuai untuk bertani",
-        "Pengetahuan menanam tanaman"
-      ],
-      "optionsEn": [
-        "Large capital and manpower",
-        "Fertile land and rain",
-        "Good weather for farming",
-        "Knowledge of growing crops"
-      ]
-    },
-    {
-      "q": "如果国际油价突然大跌，哪一个国家受到的影响最小？",
-      "options": [
-        "只靠出口石油的国家",
-        "有多种经济领域的国家",
-        "只有一个油田的国家",
-        "石油工人最多的国家"
-      ],
-      "marks": 1,
-      "py": "rú guǒ guó jì yóu jià tū rán dà diē nǎ yí gè guó jiā shòu dào de yǐng xiǎng zuì xiǎo",
-      "optionsPy": [
-        "zhǐ kào chū kǒu shí yóu de guó jiā",
-        "yǒu duō zhǒng jīng jì lǐng yù de guó jiā",
-        "zhǐ yǒu yí gè yóu tián de guó jiā",
-        "shí yóu gōng rén zuì duō de guó jiā"
-      ],
-      "ms": "Jika harga minyak dunia jatuh mendadak, negara manakah paling kurang terjejas?",
-      "en": "If world oil prices suddenly crash, which country is least affected?",
-      "optionsMs": [
-        "Negara yang bergantung pada eksport minyak sahaja",
-        "Negara yang mempunyai pelbagai sektor ekonomi",
-        "Negara yang mempunyai satu telaga minyak sahaja",
-        "Negara yang mempunyai paling ramai pekerja minyak"
-      ],
-      "optionsEn": [
-        "A country that depends only on oil exports",
-        "A country with many economic sectors",
-        "A country with only one oil field",
-        "A country with the most oil workers"
-      ]
-    },
-    {
-      "q": "🧳 为什么各族和谐的社会能吸引外国游客？",
-      "options": [
-        "游客不用付钱",
-        "天气变得凉快",
-        "游客感到安全",
-        "机票变得便宜"
-      ],
-      "marks": 1,
-      "py": "wèi shén me gè zú hé xié de shè huì néng xī yǐn wài guó yóu kè",
-      "optionsPy": [
-        "yóu kè bú yòng fù qián",
-        "tiān qì biàn de liáng kuài",
-        "yóu kè gǎn dào ān quán",
-        "jī piào biàn de pián yi"
-      ],
-      "ms": "Mengapakah masyarakat berbilang kaum yang harmoni dapat menarik pelancong asing?",
-      "en": "Why does a harmonious multiracial society attract foreign tourists?",
-      "optionsMs": [
-        "Pelancong tidak perlu membayar",
-        "Cuaca menjadi sejuk",
-        "Pelancong berasa selamat",
-        "Tiket kapal terbang menjadi murah"
-      ],
-      "optionsEn": [
-        "Tourists don't need to pay",
-        "The weather gets cooler",
-        "Tourists feel safe",
-        "Flight tickets get cheaper"
-      ]
-    },
-    {
-      "q": "1985年政府推行“购买国货运动”，同一年普腾赛佳推出市场。政府鼓励人民买国货，主要是为了什么？",
-      "options": [
-        "停止国家的出口活动",
-        "减少本地工厂的数量",
-        "让外国产品卖得更多",
-        "支持本地工业的发展"
-      ],
-      "marks": 1,
-      "py": "nián zhèng fǔ tuī xíng gòu mǎi guó huò yùn dòng tóng yì nián pǔ téng sài jiā tuī chū shì chǎng zhèng fǔ gǔ lì rén mín mǎi guó huò zhǔ yào shì wèi le shén me",
-      "optionsPy": [
-        "tíng zhǐ guó jiā de chū kǒu huó dòng",
-        "jiǎn shǎo běn dì gōng chǎng de shù liàng",
-        "ràng wài guó chǎn pǐn mài de gèng duō",
-        "zhī chí běn dì gōng yè de fā zhǎn"
-      ],
-      "ms": "Pada 1985 kerajaan melancarkan Kempen Beli Barangan Malaysia dan Proton Saga dipasarkan pada tahun yang sama. Apakah tujuan utama rakyat digalakkan membeli barangan tempatan?",
-      "en": "In 1985 the government launched the Buy Malaysian Goods campaign, and the Proton Saga went on sale the same year. Why were people encouraged to buy local goods?",
-      "optionsMs": [
-        "Menghentikan eksport negara",
-        "Mengurangkan bilangan kilang tempatan",
-        "Meningkatkan jualan produk asing",
-        "Menyokong perkembangan industri tempatan"
-      ],
-      "optionsEn": [
-        "To stop the country's exports",
-        "To reduce the number of local factories",
-        "To help foreign products sell more",
-        "To support the growth of local industries"
-      ]
-    }
-  ]
+ "id": "sejarah-tahun-6-unit-08",
+ "title": "Sejarah Tahun 6 (Unit 08)",
+ "createdAt": "2026-12-21T14:01:46.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "⛏️ 以前的人用什么传统方法淘洗锡米？",
+   "options": [
+    "琉琅法",
+    "用牛犁田",
+    "铁船挖矿",
+    "用收割机"
+   ],
+   "marks": 1,
+   "py": "yǐ qián de rén yòng shén me chuán tǒng fāng fǎ táo xǐ xī mǐ",
+   "optionsPy": [
+    "liú láng fǎ",
+    "yòng niú lí tián",
+    "tiě chuán wā kuàng",
+    "yòng shōu gē jī"
+   ],
+   "ms": "Apakah kaedah tradisional untuk mendulang bijih timah?",
+   "en": "What was the traditional way of panning for tin ore?",
+   "optionsMs": [
+    "Kaedah mendulang",
+    "Membajak dengan lembu",
+    "Kapal korek",
+    "Mesin penuai"
+   ],
+   "optionsEn": [
+    "Panning with a dulang",
+    "Ploughing with buffalo",
+    "Tin dredge",
+    "Harvesting machine"
+   ]
+  },
+  {
+   "q": "🛢️ 我国第一口油井在哪里？",
+   "options": [
+    "吉打亚罗士打",
+    "柔佛新山",
+    "雪兰莪巴生",
+    "砂拉越美里"
+   ],
+   "marks": 1,
+   "py": "wǒ guó dì yī kǒu yóu jǐng zài nǎ lǐ",
+   "optionsPy": [
+    "jí dǎ yà luó shì dǎ",
+    "róu fó xīn shān",
+    "xuě lán é bā shēng",
+    "shā lā yuè měi lǐ"
+   ],
+   "ms": "Di manakah telaga minyak pertama negara kita?",
+   "en": "Where is our country's first oil well?",
+   "optionsMs": [
+    "Alor Setar, Kedah",
+    "Johor Bahru, Johor",
+    "Klang, Selangor",
+    "Miri, Sarawak"
+   ],
+   "optionsEn": [
+    "Alor Setar, Kedah",
+    "Johor Bahru, Johor",
+    "Klang, Selangor",
+    "Miri, Sarawak"
+   ]
+  },
+  {
+   "q": "⛽ 国家石油公司（国油）在哪一年成立？",
+   "options": [
+    "1974年",
+    "1993年",
+    "1983年",
+    "1910年"
+   ],
+   "marks": 1,
+   "py": "guó jiā shí yóu gōng sī guó yóu zài nǎ yì nián chéng lì",
+   "optionsPy": [
+    "nián",
+    "nián",
+    "nián",
+    "nián"
+   ],
+   "ms": "Pada tahun berapakah PETRONAS ditubuhkan?",
+   "en": "In which year was PETRONAS set up?",
+   "optionsMs": [
+    "1974",
+    "1993",
+    "1983",
+    "1910"
+   ],
+   "optionsEn": [
+    "1974",
+    "1993",
+    "1983",
+    "1910"
+   ]
+  },
+  {
+   "q": "🚗 我国第一款国产车叫什么名字？",
+   "options": [
+    "尼普巴汽车",
+    "灵鹿汽车",
+    "普腾赛佳",
+    "吉利汽车"
+   ],
+   "marks": 1,
+   "py": "wǒ guó dì yī kuǎn guó chǎn chē jiào shén me míng zì",
+   "optionsPy": [
+    "ní pǔ bā qì chē",
+    "líng lù qì chē",
+    "pǔ téng sài jiā",
+    "jí lì qì chē"
+   ],
+   "ms": "Apakah nama kereta nasional pertama negara kita?",
+   "en": "What is the name of our country's first national car?",
+   "optionsMs": [
+    "Nippa",
+    "Kancil (Perodua)",
+    "Proton Saga",
+    "Geely"
+   ],
+   "optionsEn": [
+    "Nippa",
+    "Kancil (Perodua)",
+    "Proton Saga",
+    "Geely"
+   ]
+  },
+  {
+   "q": "🏭 2005年，普腾在哪里设立第二家工厂？",
+   "options": [
+    "砂拉越美里",
+    "霹雳丹绒马林",
+    "雪兰莪莎阿南",
+    "吉打亚罗士打"
+   ],
+   "marks": 1,
+   "py": "nián pǔ téng zài nǎ lǐ shè lì dì èr jiā gōng chǎng",
+   "optionsPy": [
+    "shā lā yuè měi lǐ",
+    "pī lì dān róng mǎ lín",
+    "xuě lán é shā ā nán",
+    "jí dǎ yà luó shì dǎ"
+   ],
+   "ms": "Pada 2005, di manakah Proton membuka kilang keduanya?",
+   "en": "In 2005, where did Proton open its second factory?",
+   "optionsMs": [
+    "Miri, Sarawak",
+    "Tanjung Malim, Perak",
+    "Shah Alam, Selangor",
+    "Alor Setar, Kedah"
+   ],
+   "optionsEn": [
+    "Miri, Sarawak",
+    "Tanjung Malim, Perak",
+    "Shah Alam, Selangor",
+    "Alor Setar, Kedah"
+   ]
+  },
+  {
+   "q": "🧳 马来西亚旅游年在哪一年开始推广？",
+   "options": [
+    "1990年",
+    "1983年",
+    "1974年",
+    "1985年"
+   ],
+   "marks": 1,
+   "py": "mǎ lái xī yà lǚ yóu nián zài nǎ yì nián kāi shǐ tuī guǎng",
+   "optionsPy": [
+    "nián",
+    "nián",
+    "nián",
+    "nián"
+   ],
+   "ms": "Pada tahun berapakah Kempen Tahun Melawat Malaysia mula dipromosikan?",
+   "en": "In which year did the Visit Malaysia Year campaign start?",
+   "optionsMs": [
+    "1990",
+    "1983",
+    "1974",
+    "1985"
+   ],
+   "optionsEn": [
+    "1990",
+    "1983",
+    "1974",
+    "1985"
+   ]
+  },
+  {
+   "q": "🛍️ 1985年，政府展开了什么运动？",
+   "options": [
+    "马来西亚旅游年",
+    "植树运动",
+    "购买国货运动",
+    "一学生一运动"
+   ],
+   "marks": 1,
+   "py": "nián zhèng fǔ zhǎn kāi le shén me yùn dòng",
+   "optionsPy": [
+    "mǎ lái xī yà lǚ yóu nián",
+    "zhí shù yùn dòng",
+    "gòu mǎi guó huò yùn dòng",
+    "yì xué shēng yí yùn dòng"
+   ],
+   "ms": "Kempen apakah yang dilancarkan oleh kerajaan pada 1985?",
+   "en": "Which campaign did the government launch in 1985?",
+   "optionsMs": [
+    "Tahun Melawat Malaysia",
+    "Kempen menanam pokok",
+    "Kempen Beli Barangan Malaysia",
+    "1Murid 1Sukan"
+   ],
+   "optionsEn": [
+    "Visit Malaysia Year",
+    "Tree-planting campaign",
+    "Buy Malaysian Goods campaign",
+    "1 Student 1 Sport"
+   ]
+  },
+  {
+   "q": "🎉 普腾赛佳推出之前，举办了什么比赛？",
+   "options": [
+    "汽车清洗比赛",
+    "汽车赛跑比赛",
+    "画汽车海报比赛",
+    "国产车命名比赛"
+   ],
+   "marks": 1,
+   "py": "pǔ téng sài jiā tuī chū zhī qián jǔ bàn le shén me bǐ sài",
+   "optionsPy": [
+    "qì chē qīng xǐ bǐ sài",
+    "qì chē sài pǎo bǐ sài",
+    "huà qì chē hǎi bào bǐ sài",
+    "guó chǎn chē mìng míng bǐ sài"
+   ],
+   "ms": "Pertandingan apakah diadakan sebelum Proton Saga dilancarkan?",
+   "en": "Which contest was held before the Proton Saga was launched?",
+   "optionsMs": [
+    "Pertandingan mencuci kereta",
+    "Pertandingan lumba kereta",
+    "Pertandingan melukis poster kereta",
+    "Pertandingan menamakan kereta nasional"
+   ],
+   "optionsEn": [
+    "Car wash contest",
+    "Car race",
+    "Car poster drawing contest",
+    "National car naming contest"
+   ]
+  },
+  {
+   "q": "🏰 莎莉一家到马六甲参观法摩沙堡。这属于哪一种旅游资源？",
+   "options": [
+    "历史建筑与古迹",
+    "国际体育赛事",
+    "休闲农业旅游",
+    "天然的美丽风景"
+   ],
+   "marks": 1,
+   "py": "shā lì yì jiā dào mǎ liù jiǎ cān guān fǎ mó shā bǎo zhè shǔ yú nǎ yì zhǒng lǚ yóu zī yuán",
+   "optionsPy": [
+    "lì shǐ jiàn zhù yǔ gǔ jì",
+    "guó jì tǐ yù sài shì",
+    "xiū xián nóng yè lǚ yóu",
+    "tiān rán de měi lì fēng jǐng"
+   ],
+   "ms": "Keluarga Sally melawat Kota A Famosa di Melaka. Ini sumber pelancongan jenis apa?",
+   "en": "Sally's family visits A Famosa in Melaka. What kind of tourism resource is this?",
+   "optionsMs": [
+    "Bangunan dan tapak bersejarah",
+    "Acara sukan antarabangsa",
+    "Pelancongan agro",
+    "Keindahan semula jadi"
+   ],
+   "optionsEn": [
+    "Historical buildings and sites",
+    "International sports events",
+    "Agro-tourism",
+    "Natural beauty"
+   ]
+  },
+  {
+   "q": "🛒 你和家人去超市，怎样做可以支持国家经济？",
+   "options": [
+    "买很多然后丢掉",
+    "选购马来西亚国货",
+    "什么东西都不买",
+    "只买外国的品牌"
+   ],
+   "marks": 1,
+   "py": "nǐ hé jiā rén qù chāo shì zěn yàng zuò kě yǐ zhī chí guó jiā jīng jì",
+   "optionsPy": [
+    "mǎi hěn duō rán hòu diū diào",
+    "xuǎn gòu mǎ lái xī yà guó huò",
+    "shén me dōng xī dōu bù mǎi",
+    "zhǐ mǎi wài guó de pǐn pái"
+   ],
+   "ms": "Kamu ke pasar raya bersama keluarga. Bagaimanakah kamu boleh menyokong ekonomi negara?",
+   "en": "You go to the supermarket with your family. How can you support the country's economy?",
+   "optionsMs": [
+    "Beli banyak kemudian buang",
+    "Membeli barangan buatan Malaysia",
+    "Tidak membeli apa-apa",
+    "Beli jenama luar negara sahaja"
+   ],
+   "optionsEn": [
+    "Buy a lot and throw it away",
+    "Buy Malaysian-made goods",
+    "Buy nothing at all",
+    "Buy only foreign brands"
+   ]
+  },
+  {
+   "q": "🌾 爷爷以前用锄头种稻，收成只够自己家吃。这是哪一种经济模式？",
+   "options": [
+    "商业化经济模式",
+    "传统经济模式",
+    "电子商务模式",
+    "重工业模式"
+   ],
+   "marks": 1,
+   "py": "yé ye yǐ qián yòng chú tou zhòng dào shōu chéng zhǐ gòu zì jǐ jiā chī zhè shì nǎ yì zhǒng jīng jì mó shì",
+   "optionsPy": [
+    "shāng yè huà jīng jì mó shì",
+    "chuán tǒng jīng jì mó shì",
+    "diàn zi shāng wù mó shì",
+    "zhòng gōng yè mó shì"
+   ],
+   "ms": "Datuk dahulu menanam padi dengan cangkul dan hasilnya cukup untuk keluarga sahaja. Ini model ekonomi apa?",
+   "en": "Grandpa used a hoe to grow rice, just enough for the family. Which economic model is this?",
+   "optionsMs": [
+    "Model ekonomi komersial",
+    "Model ekonomi tradisional",
+    "Model e-dagang",
+    "Model industri berat"
+   ],
+   "optionsEn": [
+    "Commercial economic model",
+    "Traditional economic model",
+    "E-commerce model",
+    "Heavy industry model"
+   ]
+  },
+  {
+   "q": "📅 看图：普腾赛佳推出几年后，灵鹿也推出了？",
+   "options": [
+    "10年",
+    "11年",
+    "9年",
+    "8年"
+   ],
+   "marks": 1,
+   "py": "kàn tú pǔ téng sài jiā tuī chū jǐ nián hòu líng lù yě tuī chū le",
+   "optionsPy": [
+    "nián",
+    "nián",
+    "nián",
+    "nián"
+   ],
+   "ms": "Lihat gambar: Berapa tahun selepas Proton Saga barulah Kancil dilancarkan?",
+   "en": "Look at the picture: How many years after the Proton Saga was the Kancil launched?",
+   "optionsMs": [
+    "10 tahun",
+    "11 tahun",
+    "9 tahun",
+    "8 tahun"
+   ],
+   "optionsEn": [
+    "10 years",
+    "11 years",
+    "9 years",
+    "8 years"
+   ],
+   "image": "img/sejarah-tahun-6-unit-08/Q10.png"
+  },
+  {
+   "q": "🌴 看图：油棕的问号格子里应该填什么产品？",
+   "options": [
+    "乳胶纱",
+    "家具",
+    "手套",
+    "肥皂"
+   ],
+   "marks": 1,
+   "py": "kàn tú yóu zōng de wèn hào gé zi lǐ yīng gāi tián shén me chǎn pǐn",
+   "optionsPy": [
+    "rǔ jiāo shā",
+    "jiā jù",
+    "shǒu tào",
+    "féi zào"
+   ],
+   "ms": "Lihat gambar: Produk apakah patut diisi dalam petak tanda soal kelapa sawit?",
+   "en": "Look at the picture: Which product belongs in the question-mark box for oil palm?",
+   "optionsMs": [
+    "Benang getah",
+    "Perabot",
+    "Sarung tangan",
+    "Sabun"
+   ],
+   "optionsEn": [
+    "Latex thread",
+    "Furniture",
+    "Gloves",
+    "Soap"
+   ],
+   "image": "img/sejarah-tahun-6-unit-08/Q11.png"
+  },
+  {
+   "q": "🚜 商业化经济模式的生产是为了什么？",
+   "options": [
+    "只够自己家吃",
+    "国内需求和出口",
+    "只为交换礼物",
+    "只给村民享用"
+   ],
+   "marks": 1,
+   "py": "shāng yè huà jīng jì mó shì de shēng chǎn shì wèi le shén me",
+   "optionsPy": [
+    "zhǐ gòu zì jǐ jiā chī",
+    "guó nèi xū qiú hé chū kǒu",
+    "zhǐ wèi jiāo huàn lǐ wù",
+    "zhǐ gěi cūn mín xiǎng yòng"
+   ],
+   "ms": "Pengeluaran dalam model ekonomi komersial bertujuan untuk apa?",
+   "en": "What is production in the commercial economic model for?",
+   "optionsMs": [
+    "Cukup untuk keluarga sahaja",
+    "Keperluan dalam negara dan eksport",
+    "Hanya untuk bertukar hadiah",
+    "Hanya untuk penduduk kampung"
+   ],
+   "optionsEn": [
+    "Just enough for the family",
+    "Local needs and export",
+    "Only to exchange gifts",
+    "Only for the villagers"
+   ]
+  },
+  {
+   "q": "🚙 汽车制造业让国家收入出现了什么变化？",
+   "options": [
+    "完全依赖农业",
+    "收入越来越少",
+    "不再只依赖农业",
+    "只依赖旅游业"
+   ],
+   "marks": 1,
+   "py": "qì chē zhì zào yè ràng guó jiā shōu rù chū xiàn le shén me biàn huà",
+   "optionsPy": [
+    "wán quán yī lài nóng yè",
+    "shōu rù yuè lái yuè shǎo",
+    "bú zài zhǐ yī lài nóng yè",
+    "zhǐ yī lài lǚ yóu yè"
+   ],
+   "ms": "Apakah perubahan pendapatan negara hasil industri automotif?",
+   "en": "How did the car industry change the country's income?",
+   "optionsMs": [
+    "Bergantung sepenuhnya pada pertanian",
+    "Pendapatan semakin berkurang",
+    "Tidak lagi bergantung pada pertanian sahaja",
+    "Bergantung pada pelancongan sahaja"
+   ],
+   "optionsEn": [
+    "Relying fully on farming",
+    "Income keeps falling",
+    "No longer relying only on farming",
+    "Relying only on tourism"
+   ]
+  },
+  {
+   "q": "📱 妈妈在网上售卖自己做的糕点。这是什么经济活动？",
+   "options": [
+    "基础建设",
+    "传统采矿",
+    "下游工业",
+    "电子商务"
+   ],
+   "marks": 1,
+   "py": "mā ma zài wǎng shàng shòu mài zì jǐ zuò de gāo diǎn zhè shì shén me jīng jì huó dòng",
+   "optionsPy": [
+    "jī chǔ jiàn shè",
+    "chuán tǒng cǎi kuàng",
+    "xià yóu gōng yè",
+    "diàn zi shāng wù"
+   ],
+   "ms": "Ibu menjual kuih buatan sendiri dalam talian. Ini aktiviti ekonomi apa?",
+   "en": "Mum sells her homemade cakes online. What economic activity is this?",
+   "optionsMs": [
+    "Infrastruktur",
+    "Perlombongan tradisional",
+    "Industri hiliran",
+    "E-dagang"
+   ],
+   "optionsEn": [
+    "Infrastructure",
+    "Traditional mining",
+    "Downstream industry",
+    "E-commerce"
+   ]
+  },
+  {
+   "q": "甲用锄头种稻，只够家人食用；乙用收割机经营大园丘，产品出口国外。乙最需要什么，而甲不太需要？",
+   "options": [
+    "大量的资金与人力",
+    "肥沃的土地与雨水",
+    "适合耕种的好天气",
+    "种植农作物的知识"
+   ],
+   "marks": 1,
+   "py": "jiǎ yòng chú tou zhòng dào zhǐ gòu jiā rén shí yòng yǐ yòng shōu gē jī jīng yíng dà yuán qiū chǎn pǐn chū kǒu guó wài yǐ zuì xū yào shén me ér jiǎ bú tài xū yào",
+   "optionsPy": [
+    "dà liàng de zī jīn yǔ rén lì",
+    "féi wò de tǔ dì yǔ yǔ shuǐ",
+    "shì hé gēng zhòng de hǎo tiān qì",
+    "zhòng zhí nóng zuò wù de zhī shí"
+   ],
+   "ms": "A menanam padi dengan cangkul untuk keluarga sahaja; B menggunakan jentera di ladang besar dan mengeksport hasilnya. Apakah yang sangat diperlukan oleh B tetapi kurang diperlukan oleh A?",
+   "en": "A grows rice with a hoe just for his family; B uses machines on a large estate and exports the produce. What does B need most that A hardly needs?",
+   "optionsMs": [
+    "Modal dan tenaga kerja yang banyak",
+    "Tanah subur dan hujan",
+    "Cuaca yang sesuai untuk bertani",
+    "Pengetahuan menanam tanaman"
+   ],
+   "optionsEn": [
+    "Large capital and manpower",
+    "Fertile land and rain",
+    "Good weather for farming",
+    "Knowledge of growing crops"
+   ]
+  },
+  {
+   "q": "如果国际油价突然大跌，哪一个国家受到的影响最小？",
+   "options": [
+    "只靠出口石油的国家",
+    "有多种经济领域的国家",
+    "只有一个油田的国家",
+    "石油工人最多的国家"
+   ],
+   "marks": 1,
+   "py": "rú guǒ guó jì yóu jià tū rán dà diē nǎ yí gè guó jiā shòu dào de yǐng xiǎng zuì xiǎo",
+   "optionsPy": [
+    "zhǐ kào chū kǒu shí yóu de guó jiā",
+    "yǒu duō zhǒng jīng jì lǐng yù de guó jiā",
+    "zhǐ yǒu yí gè yóu tián de guó jiā",
+    "shí yóu gōng rén zuì duō de guó jiā"
+   ],
+   "ms": "Jika harga minyak dunia jatuh mendadak, negara manakah paling kurang terjejas?",
+   "en": "If world oil prices suddenly crash, which country is least affected?",
+   "optionsMs": [
+    "Negara yang bergantung pada eksport minyak sahaja",
+    "Negara yang mempunyai pelbagai sektor ekonomi",
+    "Negara yang mempunyai satu telaga minyak sahaja",
+    "Negara yang mempunyai paling ramai pekerja minyak"
+   ],
+   "optionsEn": [
+    "A country that depends only on oil exports",
+    "A country with many economic sectors",
+    "A country with only one oil field",
+    "A country with the most oil workers"
+   ]
+  },
+  {
+   "q": "🧳 为什么各族和谐的社会能吸引外国游客？",
+   "options": [
+    "游客不用付钱",
+    "天气变得凉快",
+    "游客感到安全",
+    "机票变得便宜"
+   ],
+   "marks": 1,
+   "py": "wèi shén me gè zú hé xié de shè huì néng xī yǐn wài guó yóu kè",
+   "optionsPy": [
+    "yóu kè bú yòng fù qián",
+    "tiān qì biàn de liáng kuài",
+    "yóu kè gǎn dào ān quán",
+    "jī piào biàn de pián yi"
+   ],
+   "ms": "Mengapakah masyarakat berbilang kaum yang harmoni dapat menarik pelancong asing?",
+   "en": "Why does a harmonious multiracial society attract foreign tourists?",
+   "optionsMs": [
+    "Pelancong tidak perlu membayar",
+    "Cuaca menjadi sejuk",
+    "Pelancong berasa selamat",
+    "Tiket kapal terbang menjadi murah"
+   ],
+   "optionsEn": [
+    "Tourists don't need to pay",
+    "The weather gets cooler",
+    "Tourists feel safe",
+    "Flight tickets get cheaper"
+   ]
+  },
+  {
+   "q": "1985年政府推行“购买国货运动”，同一年普腾赛佳推出市场。政府鼓励人民买国货，主要是为了什么？",
+   "options": [
+    "停止国家的出口活动",
+    "减少本地工厂的数量",
+    "让外国产品卖得更多",
+    "支持本地工业的发展"
+   ],
+   "marks": 1,
+   "py": "nián zhèng fǔ tuī xíng gòu mǎi guó huò yùn dòng tóng yì nián pǔ téng sài jiā tuī chū shì chǎng zhèng fǔ gǔ lì rén mín mǎi guó huò zhǔ yào shì wèi le shén me",
+   "optionsPy": [
+    "tíng zhǐ guó jiā de chū kǒu huó dòng",
+    "jiǎn shǎo běn dì gōng chǎng de shù liàng",
+    "ràng wài guó chǎn pǐn mài de gèng duō",
+    "zhī chí běn dì gōng yè de fā zhǎn"
+   ],
+   "ms": "Pada 1985 kerajaan melancarkan Kempen Beli Barangan Malaysia dan Proton Saga dipasarkan pada tahun yang sama. Apakah tujuan utama rakyat digalakkan membeli barangan tempatan?",
+   "en": "In 1985 the government launched the Buy Malaysian Goods campaign, and the Proton Saga went on sale the same year. Why were people encouraged to buy local goods?",
+   "optionsMs": [
+    "Menghentikan eksport negara",
+    "Mengurangkan bilangan kilang tempatan",
+    "Meningkatkan jualan produk asing",
+    "Menyokong perkembangan industri tempatan"
+   ],
+   "optionsEn": [
+    "To stop the country's exports",
+    "To reduce the number of local factories",
+    "To help foreign products sell more",
+    "To support the growth of local industries"
+   ]
+  }
+ ]
 }

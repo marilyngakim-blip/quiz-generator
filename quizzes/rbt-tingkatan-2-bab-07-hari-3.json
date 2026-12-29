@@ -1,0 +1,210 @@
+{
+ "id": "rbt-tingkatan-2-bab-07-hari-3",
+ "title": "RBT Tingkatan 2 (Bab 07 Hari 3)",
+ "createdAt": "2026-12-29T13:30:00.000Z",
+ "questions": [
+  {
+   "q": "Arahan \"Timer = 1 sec\" bermaksud",
+   "options": [
+    "matikan 1 LED",
+    "tunggu 1 saat",
+    "baca 1 suis",
+    "ulang 1 kali"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Litar simulasi dibina sebelum litar sebenar untuk",
+   "options": [
+    "menambah bilangan komponen elektronik di dalam litar",
+    "menjimatkan penggunaan bateri telefon pintar pengguna",
+    "menggantikan litar sebenar secara sepenuhnya dan kekal",
+    "melihat cara sistem berfungsi dan mengurangkan kerosakan"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Set arahan kepada mikropengawal dipanggil apa?",
+   "options": [
+    "Penyambungan",
+    "Kemasan",
+    "Pengaturcaraan",
+    "Pembungkusan"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Rajah menunjukkan pengaturcaraan bagi litar LED berkelip. Apakah yang berlaku apabila suis pada DIN1 ditekan?",
+   "options": [
+    "LED tidak menyala kerana arahan Goto = 1",
+    "LED menyala selama 1 saat kemudian terus padam",
+    "LED menyala terus tanpa berkelip sehingga suis dilepas",
+    "LED menyala dan padam berselang 1 saat secara berterusan"
+   ],
+   "marks": 1,
+   "image": "img/rbt-tingkatan-2-2.4/S1_Q31.png"
+  },
+  {
+   "q": "LED disambung pada pin apa?",
+   "options": [
+    "ADC",
+    "AIN",
+    "DIN",
+    "DOUT"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Penderia cahaya disambung pada pin apa?",
+   "options": [
+    "DOUT",
+    "AIN",
+    "DIN",
+    "GND"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "GND ialah sambungan apa?",
+   "options": [
+    "Negatif (−)",
+    "Isyarat Bluetooth",
+    "Isyarat analog",
+    "Positif (+)"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Arahan \"Dout1 = On\" bermaksud",
+   "options": [
+    "hidupkan output 1",
+    "matikan output 1",
+    "baca input 1",
+    "tunggu 1 saat"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Suis disambung pada pin apa?",
+   "options": [
+    "GND",
+    "DOUT",
+    "DIN",
+    "AIN"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Atur cara dibaca dari mana?",
+   "options": [
+    "Bahagian tengah dahulu",
+    "Baris akhir ke atas",
+    "Baris pertama ke bawah",
+    "Mana-mana baris secara rawak"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Apakah kegunaan arahan Goto?",
+   "options": [
+    "Menulis catatan untuk pengguna",
+    "Memadam seluruh atur cara",
+    "Membaca semua peranti input",
+    "Mengulang arahan dari baris tertentu"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Arahan \"If C_Din1 = 1\" menyemak sama ada",
+   "options": [
+    "bateri habis",
+    "suis ditekan",
+    "LED menyala",
+    "motor rosak"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Apakah yang boleh berlaku jika bekalan 12 V disambung terus pada plag mikropengawal?",
+   "options": [
+    "Mikropengawal rosak",
+    "LED menjadi lebih kecil",
+    "Atur cara lebih pantas",
+    "Penderia menjadi digital"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Atur cara mempunyai arahan On tetapi tiada Off. Apakah yang berlaku pada LED?",
+   "options": [
+    "Terus menyala",
+    "Terus padam",
+    "Bertukar warna",
+    "Berkelip-kelip"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Alat manakah digunakan untuk menguji sambungan litar?",
+   "options": [
+    "Termometer",
+    "Meter pelbagai",
+    "Jam randik",
+    "Pembaris"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Berdasarkan pengaturcaraan yang sama, selepas arahan pada baris 8 dilaksanakan, baris manakah yang dilaksanakan seterusnya?",
+   "options": [
+    "Baris 1",
+    "Baris 10",
+    "Baris 4",
+    "Baris 9"
+   ],
+   "marks": 1,
+   "image": "img/rbt-tingkatan-2-2.4/S1_Q31.png"
+  },
+  {
+   "q": "LED perlu menyala 2 saat dan padam 1 saat berulang kali. Urutan manakah betul?",
+   "options": [
+    "On, 1 saat, Off, 2 saat, Goto awal",
+    "On, Off, 2 saat, 1 saat, Goto awal",
+    "Off, 2 saat, On, 1 saat, Goto awal",
+    "On, 2 saat, Off, 1 saat, Goto awal"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Sebuah projek elektronik tidak berfungsi semasa pengujian. Apakah tindakan yang paling sesuai?",
+   "options": [
+    "Uji sambungan dengan meter pelbagai dan semak atur cara",
+    "Gantikan semua komponen dengan komponen yang lebih mahal",
+    "Tambahkan bateri supaya voltan pin input melebihi 12 V",
+    "Teruskan penilaian tanpa membuat sebarang pembaikan"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Rajah menunjukkan pengaturcaraan lampu kawalan penderia cahaya. Jika bacaan pada AIN1 ialah 120, apakah keadaan lampu?",
+   "options": [
+    "Berkelip, kerana bacaan sentiasa berubah",
+    "Menyala, kerana bacaan melebihi 150",
+    "Padam, kerana bacaan tidak melebihi 150",
+    "Menyala, kerana bacaan kurang daripada 150"
+   ],
+   "marks": 1,
+   "image": "img/rbt-tingkatan-2-2.4/S1_Q33.png"
+  },
+  {
+   "q": "Suis ditekan tetapi pembaz senyap. LED ujian pada DOUT yang sama menyala. Apakah punca yang paling mungkin?",
+   "options": [
+    "Suis tidak berfungsi langsung",
+    "Pembaz rosak atau terbalik kekutuban",
+    "Bekalan kuasa telah terputus",
+    "Atur cara tidak dimuat naik"
+   ],
+   "marks": 1
+  }
+ ]
+}

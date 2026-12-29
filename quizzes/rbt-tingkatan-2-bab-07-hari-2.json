@@ -1,0 +1,211 @@
+{
+ "id": "rbt-tingkatan-2-bab-07-hari-2",
+ "title": "RBT Tingkatan 2 (Bab 07 Hari 2)",
+ "createdAt": "2026-12-29T13:30:00.000Z",
+ "questions": [
+  {
+   "q": "LM35D ialah contoh penderia apa?",
+   "options": [
+    "Cahaya",
+    "Air",
+    "Suhu",
+    "Jarak"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Geganti (relay) digunakan sebagai",
+   "options": [
+    "penderia kecerahan cahaya di dalam bilik",
+    "penyimpan cas elektrik dalam litar",
+    "suis kawalan litar berarus tinggi",
+    "pemancar isyarat Bluetooth tanpa wayar"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Penderia jarak menggunakan pantulan apa?",
+   "options": [
+    "Haba badan",
+    "Bunyi loceng",
+    "Cahaya infra merah",
+    "Air hujan"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Pengatur voltan LM7805 menurunkan voltan kepada",
+   "options": [
+    "0.5 V",
+    "5 V",
+    "240 V",
+    "12 V"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Komponen yang mengehadkan arus ialah",
+   "options": [
+    "kapasitor",
+    "motor",
+    "perintang tetap",
+    "bateri"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Pembaz (buzzer) mengeluarkan apa?",
+   "options": [
+    "Putaran",
+    "Cahaya",
+    "Air",
+    "Bunyi"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Apakah fungsi diod dalam litar?",
+   "options": [
+    "Merendahkan voltan daripada 12 V kepada 5 V",
+    "Menyimpan dan membuang cas elektrik dalam litar",
+    "Menjana isyarat jam (clock) bagi mikropengawal",
+    "Membenarkan arus mengalir satu arah sahaja"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Penukar isyarat analog kepada digital dipanggil apa?",
+   "options": [
+    "ROM",
+    "CPU",
+    "GND",
+    "ADC"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Rajah menunjukkan simbol sebuah peranti output. Apakah peranti itu?",
+   "options": [
+    "Diod pemancar cahaya (LED)",
+    "Perintang peka cahaya (LDR)",
+    "Geganti (relay)",
+    "Motor arus terus"
+   ],
+   "marks": 1,
+   "image": "img/rbt-tingkatan-2-2.4/S1_Q10.png"
+  },
+  {
+   "q": "Komponen yang menyimpan dan membuang cas elektrik ialah",
+   "options": [
+    "diod",
+    "kapasitor",
+    "perintang",
+    "suis"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Rajah menunjukkan graf ciri sebuah peranti input. Peranti manakah yang mempunyai ciri ini?",
+   "options": [
+    "Penderia air (water sensor)",
+    "Suis mikro (micro switch)",
+    "Penderia pergerakan (motion sensor)",
+    "Perintang peka cahaya (LDR)"
+   ],
+   "marks": 1,
+   "image": "img/rbt-tingkatan-2-2.4/S1_Q19.png"
+  },
+  {
+   "q": "Apakah kandungan jadual senarai keperluan?",
+   "options": [
+    "Nama murid, kelas dan umur",
+    "Warna, bau dan rasa",
+    "Komponen, kuantiti dan fungsi",
+    "Cuaca, suhu dan masa"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Berdasarkan rajah, isyarat yang dihasilkan oleh peranti input itu adalah dalam bentuk",
+   "options": [
+    "digital",
+    "analog",
+    "bunyi",
+    "haba"
+   ],
+   "marks": 1,
+   "image": "img/rbt-tingkatan-2-2.4/S1_Q23.png"
+  },
+  {
+   "q": "Hari semakin gelap. Apakah yang berlaku kepada rintangan LDR?",
+   "options": [
+    "Berkurang",
+    "Bertambah tinggi",
+    "Menjadi sifar",
+    "Tidak berubah"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Gambar rajah blok berbeza daripada litar skematik kerana gambar rajah blok",
+   "options": [
+    "hanya dilukis selepas projek siap",
+    "menerangkan operasi secara ringkas",
+    "menunjukkan harga setiap komponen",
+    "menggunakan simbol komponen lengkap"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Bagaimanakah arah putaran motor arus terus boleh ditukar?",
+   "options": [
+    "Menukar kekutuban",
+    "Menambah LED",
+    "Menukar warna wayar",
+    "Menggunakan ROM"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Kipas automatik perlu berputar apabila bilik melebihi 30°C. Gabungan manakah paling sesuai?",
+   "options": [
+    "Penderia suhu dan motor arus terus",
+    "Penderia air dan pembaz",
+    "Penderia jarak dan geganti",
+    "Suis mikro dan LED"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Rajah menunjukkan gambar rajah blok lampu kawalan penderia cahaya. Apakah X?",
+   "options": [
+    "Pembaz",
+    "Kapasitor",
+    "Diod",
+    "Geganti"
+   ],
+   "marks": 1,
+   "image": "img/rbt-tingkatan-2-2.4/S1_Q23.png"
+  },
+  {
+   "q": "LED projek Kumar terbakar sebaik sahaja dihidupkan. Komponen apakah yang mungkin tertinggal?",
+   "options": [
+    "Perintang",
+    "Kapasitor",
+    "Modul Bluetooth",
+    "Kristal"
+   ],
+   "marks": 1
+  },
+  {
+   "q": "Mengapakah lampu LED 12 V tidak boleh disambung terus pada pin DOUT mikropengawal?",
+   "options": [
+    "Ia memerlukan bekalan kuasa tambahan dan geganti",
+    "Ia hanya boleh menerima isyarat dalam bentuk analog",
+    "Ia tidak dapat menghasilkan cahaya pada voltan 5 V",
+    "Ia akan memadamkan semua atur cara di dalam ROM"
+   ],
+   "marks": 1
+  }
+ ]
+}

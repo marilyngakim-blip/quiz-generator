@@ -15,6 +15,9 @@
   window.MISI = {
     MULA: '2026-12-23',     // bintang dikira mulai tarikh ini
     BARU: '2026-12-28',     // peraturan bintang baharu bermula tarikh ini; hari sebelumnya kekal ikut peraturan lama
+    PISAH: '2026-12-29',    // mulai tarikh ini: nota 1 bintang + kuiz 1 bintang, dan nota mesti dibaca dahulu
+    NOTA_DAHULU: true,      // kunci kuiz (cubaan pertama) sehingga notanya dibaca hari itu; false = tidak dikunci
+    NOTA_SAAT: 15,          // masa minimum (saat) bagi setiap bahagian nota supaya dikira dibaca
     SASARAN: 82,            // markah sasaran setiap subjek (%)
     SELESAI_MIN: 40,        // markah minimum supaya kuiz dikira selesai (%)
 
@@ -34,10 +37,12 @@
     },
 
     // Peraturan bintang (mulai BARU), untuk setiap subjek hari itu:
-    //   Nota + kuiz di web: 2 bintang (siap apabila kuiz dijawab dengan markah SELESAI_MIN ke atas)
+    //   Baca nota: 1 bintang (dikira sendiri selepas semua bahagian nota dibaca)
+    //   Kuiz di web: 1 bintang (nota sudah dibaca dan markah SELESAI_MIN ke atas)
+    //   Subjek TANPA_NOTA: kuiz sahaja, 2 bintang ('web')
     //   Tugasan buku (ditanda sendiri oleh anak): 1 bintang
     // Piano dan baca buku: 1 bintang setiap satu.
-    BINTANG: { web: 2, kerja: 1, piano: 1, buku: 1, bonus: 0 },   // bonus 0: tiada bonus, paling banyak 8 bintang sehari
+    BINTANG: { web: 2, nota: 1, kuiz: 1, kerja: 1, piano: 1, buku: 1, bonus: 0 },   // bonus 0: tiada bonus, paling banyak 8 bintang sehari
     TANPA_NOTA: [K],        // subjek yang belum ada nota di web: misi web hanya kuiz
     KERJA: {
       bahasa: { emoji: '✍️', nama: 'Salin dan baca karangan', ket: 'Salin satu karangan dalam buku, kemudian baca dengan kuat' },

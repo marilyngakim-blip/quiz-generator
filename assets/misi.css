@@ -46,3 +46,13 @@
 .tg-pilih { margin: 0; font-weight: 800; }
 .tg-g { display: grid; gap: 8px; border: 2px solid var(--line); border-radius: 16px; padding: 10px; background: #fff; }
 .tg-g summary { cursor: pointer; font-weight: 800; padding: 10px 4px; }
+
+/* Langkah nota → kuiz */
+.tg-lk { list-style: none; display: flex; gap: 8px; margin: 12px 0 0; padding: 0; }
+.tg-lk li { flex: 1; text-align: center; padding: 9px 6px; border-radius: 12px; border: 2px dashed var(--line); color: var(--muted); font-weight: 800; font-size: .92rem; }
+.tg-lk li.kini { border: 2px solid var(--teal-d); color: var(--ink); background: #fff; }
+.tg-lk li.ok { border: 2px solid var(--ok); color: var(--ink); background: #fff; }
+.tg-k .tg-kunci { display: block; border-radius: 14px; padding: 11px 14px; font-weight: 800; overflow-wrap: anywhere; color: var(--muted); border: 2px dashed var(--line); }
+.tg-k .tg-kunci small { display: block; font-weight: 700; }
+.tg-k a.tg-nota.dibaca { border-color: var(--ok); }
+.tg-k a.tg-nota:not(.dibaca) { border-color: var(--teal-d); }

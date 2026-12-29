@@ -243,6 +243,13 @@ Di muka depan, kuiz dikumpul dalam folder yang boleh dibuka/tutup, dijana automa
 `(Pemahaman …)` → **Pemahaman**; Kangaroo: `2021 Set 2` → **Kertas 2021**, serta **Diagnostik**, **Topikal**,
 **Berperingkat**, **Simulasi**. Tajuk lain masuk **Lain-lain**, kecuali ditetapkan dalam `FOLDER` di `site.js` (id kuiz → folder). Kuiz dalam folder disusun ikut nombor.
 
+### Papan Misi: nota dahulu, kemudian kuiz
+
+- Mulai `PISAH` dalam `misi-data.js`, 2 bintang web bagi setiap subjek dibahagi: baca nota 1 bintang, kuiz 1 bintang. Kangaroo (`TANPA_NOTA`) kekal 2 bintang untuk kuiz.
+- Nota dikira dibaca apabila setiap bahagian berada di skrin sekurang-kurangnya `NOTA_SAAT` saat. Bar di bawah laman nota menunjukkan kemajuan.
+- Cubaan pertama kuiz dikunci sehingga notanya dibaca pada hari itu, termasuk dari muka depan. Kunci ini tidak dikenakan jika tiada anak dipilih, kuiz tiada nota, atau kuiz sudah pernah dijawab. Matikan dengan `NOTA_DAHULU: false`.
+- Kuiz baharu mesti ada dalam `nota/peta-kuiz.json` (lihat di bawah) supaya dikunci pada nota yang betul.
+
 ### Papan Misi: pautan nota yang laju
 
 Selepas menambah atau mengubah nota, jalankan `python3 alat/peta_nota.py` untuk mengemas kini `nota/peta-kuiz.json`. Papan Misi mencari pautan nota dalam fail kecil ini dahulu, bukan dalam fail nota yang besar.

@@ -1,5 +1,6 @@
 (function () {
-  const { decorateHero, subjectOf, levelOf, store, currentKid, bestKey, getHistory, addLocalHistory, pctOf, fmtDate, notaHari } = window.KUIZ;
+  const { decorateHero, subjectOf, levelOf, store, currentKid, bestKey, getHistory, addLocalHistory, pctOf, fmtDate, notaHari,
+    localHistory, sheetHistory, bacaTanda, segerakTanda, petaNota, notaDari, notaDibaca } = window.KUIZ;
   const app = document.getElementById('app');
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
   const quizId = new URLSearchParams(location.search).get('id');
@@ -118,12 +119,46 @@
     return box;
   }
 
+  /* Nota dahulu: cubaan pertama dikunci sehingga nota kuiz ini dibaca hari itu (misi-data.js: NOTA_DAHULU).
+     Tidak dikunci jika tiada anak dipilih, kuiz tiada nota, atau kuiz sudah pernah dijawab. */
+  async function notaBelum() {
+    const kid = currentKid();
+    if (!kid || !(window.MISI || {}).NOTA_DAHULU) return null;
+    const n = notaDari(await petaNota(), quizId);
+    if (!n || notaDibaca(bacaTanda(kid.nama).n, n.kunci)) return null;
+    const rekod = localHistory(kid.nama).concat((sheetHistory(kid.nama) || { items: [] }).items);
+    if (store.get(bestKey(quizId, kid.nama)) != null || rekod.some(r => r.quizId === quizId)) return null;
+    return n;
+  }
+  function pintuNota(quiz, n) {
+    const kid = currentKid();
+    document.title = quiz.title;
+    document.getElementById('title').textContent = subjectOf(quiz.title).emoji + ' ' + quiz.title;
+    document.getElementById('subtitle').textContent = 'Baca nota dahulu, kemudian jawab kuiz';
+    if (printLink) printLink.classList.add('hidden');
+    app.innerHTML = '';
+    const semak = el('p', { class: 'muted', text: '🔄 Menyemak bacaan nota…' });
+    app.append(el('div', { class: 'card lift', id: 'pintu', style: 'text-align:center' },
+      el('div', { style: 'font-size:3.4rem;line-height:1.2', text: '📖🔒' }),
+      el('h2', { text: kid.nama + ', baca nota dahulu ya!' }),
+      el('p', { text: 'Nota: ' + n.tajuk + '. Kuiz ini dibuka selepas semua bahagian nota dibaca.' }),
+      el('a', { class: 'btn', href: n.url + '&kuiz=' + encodeURIComponent(quizId), text: '📖 Baca nota' }), semak));
+    // Mungkin nota sudah dibaca, atau kuiz sudah dijawab, di peranti lain.
+    let buka = false;
+    const cuba = async () => { if (!buka && !(await notaBelum())) { buka = true; if (printLink) printLink.classList.remove('hidden'); render(quiz); } };
+    Promise.all([segerakTanda(kid.nama), getHistory(kid.nama)]).then(cuba).finally(() => semak.remove());
+    const kembali = () => { if (!document.hidden) cuba(); };
+    window.addEventListener('pageshow', kembali);
+    document.addEventListener('visibilitychange', kembali);
+  }
+
   Promise.all([fetch('quizzes/' + quizId + '.json', { cache: 'no-store' })
     .then(r => { if (!r.ok) throw new Error(); return r.json(); }), adaPetikan])
-    .then(([quiz, p]) => {
+    .then(async ([quiz, p]) => {
       petikan = p;
       if (p) ['pt-no-py', 'pt-no-ms'].forEach(k => { if (ingat('petikan.' + k)) document.body.classList.add(k); });
-      render(quiz);
+      const n = await notaBelum();
+      if (n) pintuNota(quiz, n); else render(quiz);
     })
     .catch(() => showError(navigator.onLine ? 'Kuiz tidak dijumpai.'
       : 'Tiada internet. Kuiz ini perlu dibuka sekali semasa ada internet dahulu.'));

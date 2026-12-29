@@ -1,6 +1,6 @@
 // Laman nota: nota.html?id=sains-tahun-3&bab=1 → data nota/<id>.json
 (function () {
-  const { decorateHero, store, currentKid, bestKey } = window.KUIZ;
+  const { decorateHero, store, currentKid, bestKey, hariIni, bacaTanda, tambahTanda, segerakTanda, notaDibaca, subjectOf, levelOf } = window.KUIZ;
   const q = new URLSearchParams(location.search);
   const id = (q.get('id') || 'sains-tahun-3').replace(/[^a-z0-9.-]/g, '');
   const app = document.getElementById('app');
@@ -360,7 +360,7 @@
     });
     app.append(el('section', 'n-card', el('h2', 'n-h', pic('old-key'), en ? 'Key words · Kata kunci' : 'Kata kunci'), grid));
 
-    const uji = el('section', 'n-card', el('h2', 'n-h', pic('brain'), en ? 'Try this · Cuba jawab' : 'Cuba jawab'));
+    const uji = el('section', 'n-card n-ujian', el('h2', 'n-h', pic('brain'), en ? 'Try this · Cuba jawab' : 'Cuba jawab'));
     ikut('u', b.uji).forEach(u => uji.append(el('div', 'n-uji', line(u.q),
       el('details', null, el('summary', null, en ? 'Tap for the answer · Lihat jawapan' : 'Tekan untuk lihat jawapan'), line(u.a)))));
     app.append(uji);
@@ -384,10 +384,85 @@
     if (hr && hari < H.length) { const a = el('a', 'alt', 'Nota Hari ' + (hari + 1) + ' ➜'); a.href = url(b.n, hari + 1); links.append(a); }
     else if (next) { const a = el('a', 'alt', label(next) + ' ➜'); a.href = url(next.n); links.append(a); }
     app.append(links);
+    jejak(data, b, hari, H.length);
     const act = babs.querySelector('.active');
     babs.scrollLeft = act.offsetLeft - babs.clientWidth / 2;
     // Pautan terus ke satu bahagian (cth dari peta minda hari lain).
     if (/^#s\d+$/.test(location.hash)) requestAnimationFrame(() => { const t = document.querySelector(location.hash); if (t) t.scrollIntoView(); });
+  }
+
+  /* Penjejak bacaan: satu bahagian dikira dibaca selepas berada di skrin NOTA_SAAT saat (masa anak aktif sahaja).
+     Apabila semua bahagian siap: bintang nota (jika subjek ini misi hari ini) dan kuiz bab ini dibuka. */
+  function jejak(data, b, hari, adaHari) {
+    const kid = currentKid(), M = window.MISI || {};
+    if (!kid || !M.NOTA_DAHULU) return;
+    const kunci = id + '|' + b.n + (hari ? '|' + hari : ''), tarikh = hariIni();
+    const minta = (q.get('kuiz') || '').replace(/[^\w.-]/g, '');
+    const senarai = (hari ? [b.kuiz[hari - 1]] : b.kuiz).map(k => k.id || k);
+    const kuiz = senarai.includes(minta) ? minta : senarai.find(k => store.get(bestKey(k, kid.nama)) == null) || senarai[0];
+    const bar = el('div', 'n-baca');
+    bar.setAttribute('role', 'status');
+    document.body.append(bar);
+    document.body.classList.add('ada-baca');
+    let jam = 0;
+    const siap = baru => {
+      clearInterval(jam);
+      const j = ((M.JADUAL || {})[kid.nama] || {})[['Ahad', 'Isnin', 'Selasa', 'Rabu', 'Khamis', 'Jumaat', 'Sabtu'][new Date(tarikh + 'T00:00:00Z').getUTCDay()]] || [];
+      const i = levelOf(data.tajuk) === kid.tahap ? j.slice(0, 2).indexOf(subjectOf(data.tajuk).nama) : -1;
+      if (baru) {
+        tambahTanda(kid.nama, [tarikh, i < 0 ? '' : 'xy'[i], true, kunci]);
+        segerakTanda(kid.nama);
+      }
+      const a = el('a', null, '✏️ Jom kuiz');
+      a.href = 'quiz.html?id=' + encodeURIComponent(kuiz);
+      bar.className = 'n-baca siap';
+      bar.replaceChildren(el('b', null, '✅ Nota siap dibaca' + (i < 0 ? '' : ' ⭐')), kuiz ? a : '');
+    };
+    if (notaDibaca(bacaTanda(kid.nama).n, kunci)) { siap(false); return; }
+
+    const perlu = M.NOTA_SAAT || 15, bhg = [...app.querySelectorAll('.n-sec, .n-ujian')];
+    const kMaju = 'notaMaju.' + kid.nama.toLowerCase();
+    let maju = {};
+    try { maju = JSON.parse(store.get(kMaju)) || {}; } catch (e) { /* mula semula */ }
+    const saat = maju.k === kunci && maju.h === tarikh && maju.s.length === bhg.length ? maju.s : bhg.map(() => 0);
+    const titik = bhg.map((c, i) => {
+      const t = el('button', null, String(i + 1));
+      t.type = 'button';
+      t.addEventListener('click', () => c.scrollIntoView({ block: 'start' }));
+      return t;
+    });
+    const teksBar = el('b'), baris = el('div', 'n-titik', ...titik);
+    bar.append(teksBar, baris);
+    const lukis = () => {
+      const n = saat.filter(x => x >= perlu).length;
+      teksBar.textContent = '📖 ' + n + '/' + bhg.length;
+      titik.forEach((t, i) => {
+        const ok = saat[i] >= perlu;
+        t.classList.toggle('ok', ok);
+        t.textContent = ok ? '✓' : String(i + 1);
+        t.style.setProperty('--p', Math.min(100, saat[i] / perlu * 100) + '%');
+        t.setAttribute('aria-label', 'Bahagian ' + (i + 1) + (ok ? ', sudah dibaca' : ', belum habis dibaca'));
+      });
+      return n === bhg.length;
+    };
+    lukis();
+    // Skrin dibiarkan terbuka tanpa disentuh lebih 60 saat tidak dikira (kecuali suara sedang membaca).
+    let aktif = Date.now();
+    ['scroll', 'touchstart', 'pointerdown', 'keydown'].forEach(e => addEventListener(e, () => { aktif = Date.now(); }, { passive: true }));
+    jam = setInterval(() => {
+      if (document.hidden || (Date.now() - aktif > 6e4 && !(canSay && speechSynthesis.speaking))) return;
+      const H = innerHeight;
+      bhg.forEach((c, i) => {
+        const r = c.getBoundingClientRect(), nampak = Math.min(r.bottom, H) - Math.max(r.top, 0);
+        const di = nampak > 0 && (nampak >= H * .4 || nampak >= r.height * .6);
+        titik[i].classList.toggle('kini', di);
+        if (di && saat[i] < perlu) saat[i]++;
+      });
+      store.set(kMaju, JSON.stringify({ k: kunci, h: tarikh, s: saat }));
+      if (lukis()) siap(true);
+    }, 1000);
+    // Mungkin sudah dibaca hari ini di peranti lain.
+    segerakTanda(kid.nama).then(s => { if (notaDibaca(s.n, kunci) && !bar.classList.contains('siap')) siap(false); });
   }
 
   decorateHero();

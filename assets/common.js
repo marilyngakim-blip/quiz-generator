@@ -169,6 +169,79 @@
       : { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' });
   }
 
-  window.KUIZ = { SITE, LAIN, decorateHero, subjectOf, levelOf, store, currentKid, bestKey,
+  /* ---------- Tanda misi dan nota yang dibaca ----------
+     Disimpan dalam tab Draf (QuizId "papan-misi"): { d: { hari: huruf }, n: { hari: [kunci nota] } }.
+     Huruf: 1/2 tugasan buku, p piano, b baca buku, x/y nota subjek 1/2 hari itu. n hanya 8 hari terakhir. */
+  const ID_TANDA = 'papan-misi';
+  const kunciHari = t => new Date(new Date(t).getTime() + 8 * 36e5).toISOString().slice(0, 10); // waktu Malaysia
+  const hariIni = () => kunciHari(Date.now());
+  const bacaJ = (k, lalai) => { try { return JSON.parse(store.get(k)) || lalai; } catch (e) { return lalai; } };
+  const kD = n => 'misi.' + n.toLowerCase(), kN = n => 'misiNota.' + n.toLowerCase(), kTunggu = n => 'misiTunggu.' + n.toLowerCase();
+  // ops: [hari, huruf, ada, kunci nota (jika ada)]
+  function guna(s, ops) {
+    ops.forEach(([hari, huruf, ada, nota]) => {
+      if (huruf) {
+        const h = new Set(s.d[hari] || '');
+        if (ada) h.add(huruf); else h.delete(huruf);
+        if (h.size) s.d[hari] = [...h].sort().join(''); else delete s.d[hari];
+      }
+      if (nota && ada && !(s.n[hari] || []).includes(nota)) s.n[hari] = (s.n[hari] || []).concat(nota);
+    });
+    const had = kunciHari(Date.now() - 7 * 864e5);
+    Object.keys(s.n).forEach(h => { if (h < had) delete s.n[h]; });
+    return s;
+  }
+  const simpanTanda = (nama, s) => { store.set(kD(nama), JSON.stringify(s.d)); store.set(kN(nama), JSON.stringify(s.n)); };
+  const bacaTanda = nama => ({ d: bacaJ(kD(nama), {}), n: bacaJ(kN(nama), {}) });
+  // Tambah tanda dalam peranti ini; panggil segerakTanda untuk menghantarnya.
+  function tambahTanda(nama, op) {
+    const s = guna(bacaTanda(nama), [op]);
+    simpanTanda(nama, s);
+    store.set(kTunggu(nama), JSON.stringify(bacaJ(kTunggu(nama), []).concat([op])));
+    return s;
+  }
+  let giliran = Promise.resolve();
+  // Baca tanda dari Sheet, tambah perubahan yang belum dihantar, kemudian simpan semula. → { d, n, awan }
+  function segerakTanda(nama) {
+    const kerja = async () => {
+      const ops = bacaJ(kTunggu(nama), []);
+      try {
+        const r = await api({ action: 'loadDraft', quizId: ID_TANDA, nama: nama });
+        if (!r.ok) throw new Error(r.error);
+        let x = {};
+        try { x = JSON.parse(r.data || '{}') || {}; } catch (e) { /* data rosak: mula semula */ }
+        const s = guna({ d: x.d || {}, n: x.n || {} }, ops);
+        if (ops.length) {
+          const w = await api({ action: 'saveDraft', quizId: ID_TANDA, nama: nama, data: JSON.stringify(s) });
+          if (!w.ok) throw new Error(w.error);
+          store.set(kTunggu(nama), JSON.stringify(bacaJ(kTunggu(nama), []).slice(ops.length)));
+        }
+        guna(s, bacaJ(kTunggu(nama), []));
+        simpanTanda(nama, s);
+        return Object.assign(s, { awan: true });
+      } catch (e) {
+        return Object.assign(bacaTanda(nama), { awan: false });
+      }
+    };
+    giliran = giliran.then(kerja, kerja);
+    return giliran;
+  }
+  // Nota bagi satu kuiz, daripada nota/peta-kuiz.json (alat/peta_nota.py). null jika kuiz itu tiada nota.
+  let petaJanji = null;
+  const petaNota = () => petaJanji = petaJanji || fetch('nota/peta-kuiz.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
+  function notaDari(peta, qid) {
+    const p = peta[qid], h = notaHari(qid);
+    if (!p) return null;
+    return { url: h ? h.url : 'nota.html?id=' + encodeURIComponent(p[0]) + '&bab=' + p[1],
+      kunci: p[0] + '|' + p[1] + (h ? '|' + h.hari : ''), tajuk: h ? 'Hari ' + h.hari : p[2] };
+  }
+  // Nota ini sudah dibaca hari ini? (Bahasa ikut hari: membaca "Semua" juga dikira.)
+  function notaDibaca(n, kunci) {
+    const a = (n || {})[hariIni()] || [];
+    return a.includes(kunci) || a.includes(kunci.split('|').slice(0, 2).join('|'));
+  }
+
+  window.KUIZ = { kunciHari, hariIni, bacaTanda, tambahTanda, segerakTanda, petaNota, notaDari, notaDibaca,
+    SITE, LAIN, decorateHero, subjectOf, levelOf, store, currentKid, bestKey,
     api, getHistory, localHistory, sheetHistory, addLocalHistory, byQuiz, pctOf, fmtDate, folderOf, notaHari };
 })();

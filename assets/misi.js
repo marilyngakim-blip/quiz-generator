@@ -2,11 +2,11 @@
 // Misi kuiz siap secara automatik daripada tab Markah. Piano dan baca buku ditanda sendiri dan disimpan
 // dalam tab Draf (QuizId "papan-misi"), supaya sama di semua peranti.
 (function () {
-  const { SITE, LAIN, decorateHero, subjectOf, levelOf, folderOf, store, currentKid, api, getHistory, localHistory, sheetHistory, byQuiz, pctOf, notaHari } = window.KUIZ;
+  const { SITE, LAIN, decorateHero, subjectOf, levelOf, folderOf, store, currentKid, api, getHistory, localHistory, sheetHistory, byQuiz, pctOf,
+    kunciHari, hariIni, bacaTanda, tambahTanda, segerakTanda, petaNota, notaDari, notaDibaca } = window.KUIZ;
   const C = window.MISI;
   const $ = id => document.getElementById(id);
   const HARI = ['Ahad', 'Isnin', 'Selasa', 'Rabu', 'Khamis', 'Jumaat', 'Sabtu'];
-  const ID_TANDA = 'papan-misi';
   const MAIN_MAIN = 15;            // bawah peratus ini dianggap tidak dijawab betul-betul; tidak masuk purata
   let kuiz = null, sejarah = [], sumber = '', tanda = {}, awan = true, pilih = '', urutan = 0, kemas = false;
 
@@ -18,59 +18,19 @@
     return n;
   }
   /* ---------- Tarikh (waktu Malaysia, UTC+8) ---------- */
-  const kunciHari = t => new Date(new Date(t).getTime() + 8 * 36e5).toISOString().slice(0, 10);
-  const hariIni = () => kunciHari(Date.now());
   const tambah = (k, n) => new Date(Date.parse(k + 'T00:00:00Z') + n * 864e5).toISOString().slice(0, 10);
   const namaHari = k => HARI[new Date(k + 'T00:00:00Z').getUTCDay()];
   const isnin = k => tambah(k, -((new Date(k + 'T00:00:00Z').getUTCDay() + 6) % 7));
   const subjek = n => (SITE.SUBJEK || []).find(s => s.nama === n) || LAIN;
 
-  /* ---------- Tanda piano/buku ---------- */
-  const kSimpan = n => 'misi.' + n.toLowerCase(), kTunggu = n => 'misiTunggu.' + n.toLowerCase();
-  const bacaJ = (k, lalai) => { try { return JSON.parse(store.get(k)) || lalai; } catch (e) { return lalai; } };
-  function guna(t, ops) {
-    ops.forEach(([hari, huruf, ada]) => {
-      const s = new Set(t[hari] || '');
-      if (ada) s.add(huruf); else s.delete(huruf);
-      if (s.size) t[hari] = [...s].sort().join(''); else delete t[hari];
-    });
-    return t;
-  }
-  let giliran = Promise.resolve();
-  // Baca tanda dari Sheet, tambah perubahan yang belum dihantar, kemudian simpan semula.
-  function segerak(nama) {
-    const kerja = async () => {
-      const ops = bacaJ(kTunggu(nama), []);
-      let t;
-      try {
-        const r = await api({ action: 'loadDraft', quizId: ID_TANDA, nama: nama });
-        if (!r.ok) throw new Error(r.error);
-        let d = {};
-        try { d = JSON.parse(r.data || '{}').d || {}; } catch (e) { /* data rosak: mula semula */ }
-        t = guna(d, ops);
-        if (ops.length) {
-          const s = await api({ action: 'saveDraft', quizId: ID_TANDA, nama: nama, data: JSON.stringify({ d: t }) });
-          if (!s.ok) throw new Error(s.error);
-          store.set(kTunggu(nama), JSON.stringify(bacaJ(kTunggu(nama), []).slice(ops.length)));
-        }
-        awan = true;
-        t = guna(t, bacaJ(kTunggu(nama), []));
-        store.set(kSimpan(nama), JSON.stringify(t));
-      } catch (e) {
-        awan = false;
-        t = bacaJ(kSimpan(nama), {});
-      }
-      if ((currentKid() || {}).nama === nama) tanda = t;
-    };
-    giliran = giliran.then(kerja, kerja);
-    return giliran;
-  }
+  /* ---------- Tanda piano/buku/nota (disimpan oleh common.js) ---------- */
+  let nota = {}, peta = null;       // nota yang dibaca setiap hari; peta kuiz → nota
+  const ambilTanda = s => { tanda = s.d; nota = s.n; };
+  const segerak = nama => segerakTanda(nama).then(s => { if ((currentKid() || {}).nama === nama) { awan = s.awan; ambilTanda(s); } });
   function togol(hari, huruf) {
     const nama = currentKid().nama;
     const ada = !(tanda[hari] || '').includes(huruf);
-    guna(tanda, [[hari, huruf, ada]]);
-    store.set(kSimpan(nama), JSON.stringify(tanda));
-    store.set(kTunggu(nama), JSON.stringify(bacaJ(kTunggu(nama), []).concat([[hari, huruf, ada]])));
+    ambilTanda(tambahTanda(nama, [hari, huruf, ada]));
     render();
     segerak(nama).then(() => { if ((currentKid() || {}).nama === nama) render(); });
   }
@@ -133,11 +93,19 @@
       const siap = senarai.filter(m => m.siap).length, semua = siap === senarai.length;
       return { senarai, siap, semua, bonus: 2, bintang: senarai.reduce((n, m) => n + m.bintang, 0) + (semua ? 2 : 0) };
     }
-    // Peraturan baharu: nota + kuiz di web 2 ⭐, tugasan buku 1 ⭐ (setiap subjek), piano 1 ⭐, baca buku 1 ⭐.
+    // Peraturan baharu: nota dan kuiz di web 2 ⭐, tugasan buku 1 ⭐ (setiap subjek), piano 1 ⭐, baca buku 1 ⭐.
     const B = C.BINTANG, baru = [];
     senarai.forEach((m, i) => {
-      m.bintang = m.siap ? B.web : 0;
       m.maks = B.web;
+      if (pisah(hari) && adaNota(m.nama)) {
+        // Nota 1 ⭐, kuiz 1 ⭐. Bintang kuiz diberi hanya selepas nota hari itu dibaca.
+        m.pisah = true;
+        m.nota = t.includes('xy'[i]);
+        m.kuiz = m.siap;
+        m.siap = m.nota && m.kuiz;
+        m.maks = B.nota + B.kuiz;
+        m.bintang = (m.nota ? B.nota : 0) + (m.siap ? B.kuiz : 0);
+      } else m.bintang = m.siap ? B.web : 0;
       const k = (C.KERJA || {})[(C.PILIHAN || []).includes(m.nama) ? 'bahasa' : 'lain'];
       const kj = tg(String(i + 1), k.emoji, m.nama + ': ' + k.nama, B.kerja, { ket: k.ket, subjek: m.nama });
       const lulus = karanganAnak(m.nama).filter(x => x.auto && (!x.dari || x.dari <= hari)).map(x => lulusAwal(x.id));
@@ -152,6 +120,8 @@
     return { senarai: baru, siap, semua, bonus: B.bonus, bintang: baru.reduce((n, m) => n + m.bintang, 0) + (semua ? B.bonus : 0) };
   }
   const baharu = hari => !!C.BARU && hari >= C.BARU;
+  const pisah = hari => baharu(hari) && !!C.PISAH && hari >= C.PISAH;
+  const adaNota = n => !(C.TANPA_NOTA || []).includes(n);
   function jumlah() {
     let n = 0, runtun = 0;
     const kini = hariIni();
@@ -197,60 +167,32 @@
   /* ---------- Paparan ---------- */
   const BULAN = ['Jan', 'Feb', 'Mac', 'Apr', 'Mei', 'Jun', 'Jul', 'Ogos', 'Sep', 'Okt', 'Nov', 'Dis'];
   const tarikhRingkas = k => +k.slice(8) + ' ' + BULAN[k.slice(5, 7) - 1];
-  function pautanKuiz(k, senarai) {
+  const sudahJawab = id => sejarah.some(r => r.quizId === id);
+  // Pautan nota di atas kuiz (sekali sahaja bagi setiap nota dalam satu kad misi).
+  function pautanNota(url, tajuk, dibaca, kuizId) {
+    const b = el('a', 'tg-nota' + (dibaca ? ' dibaca' : ''), (dibaca ? '✅ Nota ' : '📖 Baca nota ') + tajuk + (dibaca ? ' sudah dibaca' : ' dahulu'));
+    b.href = url + (kuizId ? '&kuiz=' + encodeURIComponent(kuizId) : '');
+    b.dataset.nota = url;
+    return b;
+  }
+  function pautanKuiz(k, senarai, t, kad) {
+    const br = baharu(pilih), kunciKad = t.pisah && C.NOTA_DAHULU;
     senarai.forEach(([q, ket]) => {
-      const l = el('a', null, q.title), nh = notaHari(q.id);
-      l.href = 'quiz.html?id=' + encodeURIComponent(q.id);
-      l.append(el('small', null, ket));
-      if (nh) {
-        const b = el('a', 'tg-nota', '📖 Baca Nota Hari ' + nh.hari + ' dahulu');
-        b.href = nh.url;
-        k.append(b);
-      } else if (baharu(pilih)) {
-        // Cari nota bab yang memuatkan kuiz ini, kemudian letak pautannya di atas kuiz.
-        notaKuiz(q.id).then(n => {
-          const kad = l.closest('.tugas');
-          if (!n || !l.isConnected || [...kad.querySelectorAll('a.tg-nota')].some(x => x.getAttribute('href') === n.url)) return;
-          const b = el('a', 'tg-nota', '📖 Baca nota ' + n.tajuk + ' dahulu');
-          b.href = n.url;
-          l.before(b);
-        });
-      }
+      const n = peta && notaDari(peta, q.id), dibaca = !!n && notaDibaca(nota, n.kunci);
+      if (n && (br || notaHari(q.id)) && ![...kad.querySelectorAll('.tg-nota')].some(x => x.dataset.nota === n.url)) k.append(pautanNota(n.url, n.tajuk, dibaca, q.id));
+      // Kunci: cubaan pertama perlu nota kuiz itu; kuiz tanpa nota sendiri perlu mana-mana nota subjek ini.
+      const kunci = kunciKad && (!sudahJawab(q.id) || t.ulang) && !(n ? dibaca : t.nota);
+      const l = el(kunci ? 'span' : 'a', kunci ? 'tg-kunci' : null, (kunci ? '🔒 ' : '') + q.title);
+      if (!kunci) l.href = 'quiz.html?id=' + encodeURIComponent(q.id);
+      l.append(el('small', null, kunci ? 'Baca nota dahulu untuk buka kuiz ini' : ket));
       k.append(l);
     });
   }
-  // Nota bab bagi satu kuiz: nota/<id>.json, dengan <id> ialah awalan id kuiz (contoh science-tingkatan-2-bab-1-set-1).
-  const notaFail = new Map();
-  function bacaNota(id) {
-    if (!notaFail.has(id)) notaFail.set(id, fetch('nota/' + id + '.json').then(r => r.ok ? r.json() : null).catch(() => null));
-    return notaFail.get(id);
-  }
-  // Peta kecil (alat/peta_nota.py) supaya fail nota yang besar tidak perlu dimuat turun. Kuiz yang tiada
-  // dalam peta masih dicari dengan cara lama, tetapi sekali sehari sahaja.
-  let peta = null;
-  async function notaKuiz(qid) {
-    peta = peta || fetch('nota/peta-kuiz.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
-    const p = (await peta)[qid];
-    if (p) return { url: 'nota.html?id=' + encodeURIComponent(p[0]) + '&bab=' + p[1], tajuk: p[2] };
-    const k = 'notaCari.' + qid, c = bacaJ(k, null);
-    if (c && c.hari === hariIni()) return c.n;
-    const n = await cariNota(qid);
-    if (navigator.onLine) store.set(k, JSON.stringify({ hari: hariIni(), n }));
-    return n;
-  }
-  async function cariNota(qid) {
-    const p = String(qid).split('-');
-    for (let i = p.length - 1; i >= 2; i--) {
-      const id = p.slice(0, i).join('-'), d = await bacaNota(id);
-      if (!d || !Array.isArray(d.bab)) continue;
-      const b = d.bab.find(x => (x.kuiz || []).some(k => (k.id || k) === qid));
-      if (!b) return null;
-      return { url: 'nota.html?id=' + encodeURIComponent(id) + '&bab=' + b.n, tajuk: (b.l || (d.lbl ? d.lbl + ' ' + b.n : b.no ? 'Unit ' + b.no : 'Bab ' + b.n)) + (b.ms ? ': ' + b.ms : '') };
-    }
-    return null;
-  }
+  // Nota pertama subjek ini: digunakan jika tiada kuiz dalam kad itu yang mempunyai nota.
+  const notaSubjek = n => Object.keys(peta || {}).filter(id => subjectOf(peta[id][0].replace(/-/g, ' ')).nama === n && levelOf(peta[id][0].replace(/-/g, ' ')) === currentKid().tahap)
+    .map(id => notaDari(peta, id))[0];
   // BM, BI dan BC: anak memilih kuiz buku teks atau karangan. Mana-mana satu menyiapkan misi.
-  function pilihanKuiz(k, t) {
+  function pilihanKuiz(k, t, kad) {
     const baharu = karanganBaharu(t.nama), papar = 3;
     const kump = [
       ['📘 Kuiz buku teks', cadang(t.nama, t.ulang, bukuTeks), []],
@@ -261,15 +203,15 @@
     kump.forEach(([tajuk, senarai, lagi]) => {
       const g = el('div', 'tg-g');
       g.append(el('b', null, tajuk));
-      pautanKuiz(g, senarai);
+      k.append(g);
+      pautanKuiz(g, senarai, t, kad);
       if (!senarai.length) g.append(el('span', 'muted', 'Belum ada. Akan muncul di sini selepas dimuat naik.'));
       if (lagi.length) {
         const d = el('details'), dk = el('div', 'tg-k');
         d.append(el('summary', null, 'Lagi ' + lagi.length + ' pilihan'), dk);
-        pautanKuiz(dk, lagi);
+        pautanKuiz(dk, lagi, t, kad);
         g.append(d);
       }
-      k.append(g);
     });
     return kump.length;
   }
@@ -343,21 +285,23 @@
       const d = el('div', 'tugas' + (t.siap ? ' siap' : ''));
       const a = el('div', 'tg-atas'), nm = el('div', 'tg-n');
       let ket;
-      const br = baharu(pilih), adaNota = !(C.TANPA_NOTA || []).includes(t.nama);
+      const br = baharu(pilih), berNota = adaNota(t.nama);
       if (t.auto) ket = t.pct != null ? 'Siap, kuiz karangan ' + t.pct + '%' : t.siap ? 'Siap'
         : pilih < kini ? 'Tidak dibuat' : 'Baca dan salin karangan, kemudian jawab kuiznya (' + C.SELESAI_MIN + '% ke atas). ' + '⭐'.repeat(t.maks) + ' dikira sendiri';
       else if (t.jenis === 'tanda') ket = t.siap ? 'Siap' : (t.ket ? t.ket + '. ' : '') + 'Tanda selepas siap' + (br ? ' untuk ' + '⭐'.repeat(t.maks) : '');
+      else if (t.pisah && t.kuiz && !t.nota) ket = 'Kuiz sudah dijawab, ' + t.terbaik.pct + '%. ' + (pilih < kini ? 'Nota tidak dibaca' : 'Baca nota untuk dapat ' + '⭐'.repeat(t.maks));
       else if (t.siap) ket = 'Siap, ' + t.terbaik.pct + '%' + (t.ulang ? ' (ulangan)' : !br && t.terbaik.pct < C.SASARAN ? '. Capai ' + C.SASARAN + '% dalam kuiz baharu lain untuk satu lagi ⭐' : '');
       else if (t.terbaik) ket = 'Markah ' + t.terbaik.pct + '%. Perlu ' + C.SELESAI_MIN + '%, cuba kuiz ' + (t.ulang ? 'sekali lagi' : 'baharu lain');
       else if (t.latihan) ket = 'Ulangan tidak dikira. Jawab kuiz baharu';
-      else if (pilih < kini) ket = 'Tidak dibuat';
+      else if (pilih < kini) ket = t.nota ? 'Nota dibaca, kuiz tidak dijawab' : 'Tidak dibuat';
+      else if (t.pisah) ket = t.nota ? 'Nota siap ⭐. Sekarang jawab satu kuiz untuk satu lagi ⭐' : 'Baca nota dahulu, kemudian jawab kuiz';
       else {
         const habisKuiz = t.ulang && !(pilih === kini && kolamSubjek(t.nama).some(q => !sejarah.some(r => r.quizId === q.id)));
-        ket = br ? (habisKuiz ? 'Tiada kuiz baharu. ' + (adaNota ? 'Baca nota, kemudian ulang' : 'Ulang') + ' satu kuiz'
-          : (adaNota ? 'Baca nota, kemudian jawab' : 'Jawab') + ' satu kuiz baharu') + ' untuk ' + '⭐'.repeat(t.maks)
+        ket = br ? (habisKuiz ? 'Tiada kuiz baharu. ' + (berNota ? 'Baca nota, kemudian ulang' : 'Ulang') + ' satu kuiz'
+          : (berNota ? 'Baca nota, kemudian jawab' : 'Jawab') + ' satu kuiz baharu') + ' untuk ' + '⭐'.repeat(t.maks)
           : habisKuiz ? 'Tiada kuiz baharu, ulang satu kuiz' : 'Jawab satu kuiz baharu';
       }
-      nm.append(el('b', null, t.jenis === 'kuiz' && br ? t.nama + (adaNota ? ': nota + kuiz di web' : ': kuiz di web') : t.nama), el('span', null, ket));
+      nm.append(el('b', null, t.jenis === 'kuiz' && br ? t.nama + (berNota ? ': nota + kuiz di web' : ': kuiz di web') : t.nama), el('span', null, ket));
       a.append(el('span', 'tg-e', t.jenis === 'kuiz' ? subjek(t.nama).emoji : t.emoji), nm);
       if (t.jenis === 'kuiz') a.append(el('span', 'tg-b', t.bintang ? '⭐'.repeat(t.bintang) : ''));
       else {
@@ -370,6 +314,12 @@
         if (!t.auto || (t.manual && t.pct == null)) a.append(b);
       }
       d.append(a);
+      if (t.pisah) {
+        const lk = el('ol', 'tg-lk'), B = C.BINTANG;
+        [[t.nota, 'Baca nota', '⭐'.repeat(B.nota)], [t.siap, 'Jawab kuiz', '⭐'.repeat(B.kuiz)]].forEach(([ok, nama, b], i) =>
+          lk.append(el('li', ok ? 'ok' : !i || t.nota ? 'kini' : '', (ok ? '✅ ' : i && !t.nota ? '🔒 ' : (i ? '2️⃣ ' : '1️⃣ ')) + nama + ' ' + b)));
+        d.append(lk);
+      }
       const krg = br && !depan && t.jenis === 'tanda' && t.subjek ? karanganAnak(t.subjek) : [];
       // Yang belum lulus dahulu; yang sudah lulus hanya dipaparkan pada hari itu atau jika tiada yang baharu.
       const belum = krg.filter(x => !x.auto || !lulusAwal(x.id)), hariIniLulus = krg.filter(x => x.auto && (lulusAwal(x.id) || {}).hari === pilih);
@@ -393,8 +343,10 @@
       if (t.jenis === 'kuiz' && pilih === kini && t.bintang < t.maks) {
         const k = el('div', 'tg-k');
         let ada;
-        if ((C.PILIHAN || []).includes(t.nama)) ada = pilihanKuiz(k, t);
-        else { const c = cadang(t.nama, t.ulang); pautanKuiz(k, c); ada = c.length; }
+        if ((C.PILIHAN || []).includes(t.nama)) ada = pilihanKuiz(k, t, k);
+        else { const c = cadang(t.nama, t.ulang); pautanKuiz(k, c, t, k); ada = c.length; }
+        const ns = t.pisah && !t.nota && !k.querySelector('.tg-nota') && notaSubjek(t.nama);
+        if (ns) k.prepend(pautanNota(ns.url, ns.tajuk, false));
         if (!ada) k.append(el('span', 'muted', 'Belum ada kuiz untuk subjek ini.'));
         d.append(k);
       }
@@ -455,7 +407,11 @@
     }
   }
 
-  const caraBaru = ['Setiap subjek hari itu: baca nota dan jawab kuiz di web (Kangaroo: kuiz sahaja) dengan markah ' + C.SELESAI_MIN + '% ke atas: ' + '⭐'.repeat((C.BINTANG || {}).web || 2),
+  const caraBaru = [...(pisah(hariIni()) ? [
+    'Langkah 1: baca nota sampai semua bahagian bertanda ✅: ' + '⭐'.repeat(C.BINTANG.nota),
+    'Langkah 2: jawab kuiz dengan markah ' + C.SELESAI_MIN + '% ke atas: ' + '⭐'.repeat(C.BINTANG.kuiz) + '. Kuiz 🔒 sehingga notanya dibaca.',
+    'Kangaroo tiada nota: kuiz sahaja, ' + '⭐'.repeat(C.BINTANG.web)]
+    : ['Setiap subjek hari itu: baca nota dan jawab kuiz di web (Kangaroo: kuiz sahaja) dengan markah ' + C.SELESAI_MIN + '% ke atas: ' + '⭐'.repeat((C.BINTANG || {}).web || 2)]),
     'BM, English dan Bahasa Cina: salin dan baca satu karangan, kemudian tanda siap: ⭐. Jika karangan itu ada kuiz sendiri, jawab kuiznya dan ⭐ dikira sendiri.',
     'Subjek lain: buat latihan buku kerja sekurang-kurangnya 2 muka surat, topik sama seperti di web, kemudian tanda siap: ⭐',
     'Hanya cubaan pertama setiap kuiz dikira. Jika semua kuiz subjek itu sudah dijawab, ulangan pun dikira.',
@@ -497,7 +453,7 @@
     if (!kuiz) return;
     if (!pilih) pilih = hariIni();
     renderNota();
-    const c = JSON.stringify([currentKid().nama, hariIni(), pilih, tanda, sejarah, kuiz.length, (kuiz[0] || {}).id]);
+    const c = JSON.stringify([currentKid().nama, hariIni(), pilih, tanda, nota, !!peta, sejarah, kuiz.length, (kuiz[0] || {}).id]);
     if (c === cap && !$('isi').classList.contains('hidden')) return;
     cap = c;
     render();
@@ -508,12 +464,13 @@
     if (!me) return;
     const no = ++urutan, kini = () => no === urutan;       // tidak: anak lain sudah dipilih
     if (!senyap) {
-      tanda = bacaJ(kSimpan(me.nama), {});
+      ambilTanda(bacaTanda(me.nama));
       gunaSejarah(rekodSimpanan(me.nama));
       sumber = ''; awan = true; kemas = true;
       if (!kuiz) { $('isi').classList.add('hidden'); $('tunggu').classList.remove('hidden'); $('tunggu').textContent = '⏳ Memuatkan misi ' + me.nama + '…'; }
       papar();
     }
+    if (!peta) petaNota().then(p => { peta = p; if (kini()) papar(); });
     const senarai = kuizTerkini();
     if (!kuiz) {
       const k = await kuizSimpanan();

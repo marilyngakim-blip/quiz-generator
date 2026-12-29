@@ -159,8 +159,10 @@
     const baharu = kolam.find(q => !akhir.has(q.id));
     const out = [];
     if (baharu) out.push([baharu, 'Kuiz baharu, ' + baharu.questionCount + ' soalan']);
-    if (lemah) out.push([lemah, 'Baiki markah ' + akhir.get(lemah.id).pct + '%' + (ulang ? '' : ' (latihan, tiada bintang)')]);
-    if (!out.length && kolam.length) out.push([kolam.slice().sort((a, b) => String((akhir.get(a.id) || {}).at || '').localeCompare(String((akhir.get(b.id) || {}).at || '')))[0], 'Ulang kaji' + (ulang ? '' : ' (latihan, tiada bintang)')]);
+    // Hanya kuiz yang memberi bintang dipaparkan: ulangan memberi bintang hanya apabila semua kuiz subjek itu sudah dijawab.
+    if (!ulang) return out;
+    if (lemah) out.push([lemah, 'Baiki markah ' + akhir.get(lemah.id).pct + '%']);
+    if (!out.length && kolam.length) out.push([kolam.slice().sort((a, b) => String((akhir.get(a.id) || {}).at || '').localeCompare(String((akhir.get(b.id) || {}).at || '')))[0], 'Ulang kaji']);
     return out;
   }
 
@@ -205,15 +207,14 @@
     const kump = [
       ['📘 Kuiz buku teks', cadang(t.nama, t.ulang, bukuTeks), []],
       ['✍️ Karangan dan kefahaman', baharu.length ? baharu.slice(0, papar) : cadang(t.nama, t.ulang, q => !bukuTeks(q)), baharu.slice(papar)]
-    ];
-    if (!kump.some(x => x[1].length)) return 0;
-    if (kump.every(x => x[1].length)) k.append(el('p', 'tg-pilih', 'Pilih satu sahaja:'));
+    ].filter(x => x[1].length);
+    if (!kump.length) return 0;
+    if (kump.length > 1) k.append(el('p', 'tg-pilih', 'Pilih satu sahaja:'));
     kump.forEach(([tajuk, senarai, lagi]) => {
       const g = el('div', 'tg-g');
       g.append(el('b', null, tajuk));
       k.append(g);
       pautanKuiz(g, senarai, t, kad);
-      if (!senarai.length) g.append(el('span', 'muted', 'Belum ada. Akan muncul di sini selepas dimuat naik.'));
       if (lagi.length) {
         const d = el('details'), dk = el('div', 'tg-k');
         d.append(el('summary', null, 'Lagi ' + lagi.length + ' pilihan'), dk);
@@ -339,23 +340,28 @@
           l.href = 'karangan.html?id=' + encodeURIComponent(x.id);
           l.append(el('small', null, x.ms + '. Tekan untuk dengar, baca dan salin'));
           if (!x.kuizSahaja) k.append(l);
-          if (x.auto) {
-            const z = el('a', null, x.kuizSahaja ? '📝 ' + x.tajuk : '📝 Jawab kuiz karangan ini'), r = lulusAwal(x.id);
+          const r = x.auto && lulusAwal(x.id);
+          if (x.auto && (!r || r.hari === pilih)) {   // kuiz karangan yang lulus pada hari lain tidak memberi bintang lagi
+            const z = el('a', null, x.kuizSahaja ? '📝 ' + x.tajuk : '📝 Jawab kuiz karangan ini');
             z.href = 'quiz.html?id=' + encodeURIComponent(x.id);
             z.append(el('small', null, r ? 'Sudah lulus ' + r.pct + '%' : '⭐ dikira sendiri selepas hantar'));
             k.append(z);
           }
         });
-        d.append(k);
+        if (k.childNodes.length) d.append(k);
       }
       if (t.jenis === 'kuiz' && pilih === kini && t.bintang < t.maks) {
         const k = el('div', 'tg-k');
         let ada;
-        if ((C.PILIHAN || []).includes(t.nama)) ada = pilihanKuiz(k, t, k);
+        if (t.pisah && t.kuiz) {   // bintang kuiz sudah ada: tinggal nota sahaja
+          const c = cadang(t.nama, t.ulang)[0], n = (c && peta && notaDari(peta, c[0].id)) || notaSubjek(t.nama);
+          if (n) k.append(pautanNota(n.url, n.tajuk, false));
+          ada = 1;
+        } else if ((C.PILIHAN || []).includes(t.nama)) ada = pilihanKuiz(k, t, k);
         else { const c = cadang(t.nama, t.ulang); pautanKuiz(k, c, t, k); ada = c.length; }
         const ns = t.pisah && !t.nota && !k.querySelector('.tg-nota') && notaSubjek(t.nama);
         if (ns) k.prepend(pautanNota(ns.url, ns.tajuk, false));
-        if (!ada) k.append(el('span', 'muted', 'Belum ada kuiz untuk subjek ini.'));
+        if (!ada) k.append(el('span', 'muted', 'Tiada kuiz berbintang untuk subjek ini hari ini.'));
         d.append(k);
       }
       box.append(d);

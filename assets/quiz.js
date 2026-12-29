@@ -1,6 +1,6 @@
 (function () {
   const { decorateHero, subjectOf, levelOf, store, currentKid, bestKey, getHistory, addLocalHistory, pctOf, fmtDate, notaHari,
-    localHistory, sheetHistory, bacaTanda, segerakTanda, petaNota, notaDari, notaDibaca } = window.KUIZ;
+    localHistory, sheetHistory, bacaTanda, segerakTanda, petaNota, notaDari, notaDibaca, rujukan } = window.KUIZ;
   const app = document.getElementById('app');
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
   const quizId = new URLSearchParams(location.search).get('id');
@@ -131,16 +131,21 @@
   }
   function bukaNota(n, i, dari) {
     if (!panelNota) {
-      const bingkai = el('iframe', { src: n.url, title: 'Nota ' + n.tajuk });
+      const bingkai = el('iframe', { src: n.url, title: 'Nota' });
       const tajuk = el('b'), tutup = el('button', { type: 'button', class: 'btn teal' });
       tutup.addEventListener('click', tutupNota);
       const box = el('div', { class: 'rujuk', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Nota' }, el('div', { class: 'rujuk-atas' }, tajuk, tutup), bingkai);
       box.hidden = true;
       document.body.append(box);
-      panelNota = { box, bingkai, tajuk, tutup };
+      panelNota = { box, bingkai, tajuk, tutup, url: n.url };
       // Butang kembali telefon dan Esc menutup nota, bukan keluar dari kuiz.
       window.addEventListener('popstate', tutupNota);
       document.addEventListener('keydown', e => { if (e.key === 'Escape') tutupNota(); });
+    }
+    // Kuiz bercampur topik (Kangaroo, Kancil): setiap soalan membuka nota topiknya sendiri. replace: tidak menambah sejarah pelayar.
+    if (panelNota.url !== n.url) {
+      panelNota.url = n.url;
+      try { panelNota.bingkai.contentWindow.location.replace(n.url); } catch (e) { panelNota.bingkai.src = n.url; }
     }
     panelNota.dari = dari;
     panelNota.tajuk.textContent = '📖 Nota ' + n.tajuk;
@@ -151,10 +156,12 @@
     if (!(history.state || {}).nota) history.pushState({ nota: 1 }, '');
   }
   async function butangNota(cards) {
-    const n = notaDari(await petaNota(), quizId);
-    if (n) cards.forEach((c, i) => {
+    const n = notaDari(await petaNota(), quizId), r = n ? null : await rujukan(quizId);
+    if (n || r) cards.forEach((c, i) => {
+      const x = n || r(i);
+      if (!x) return;
       const b = el('button', { type: 'button', class: 'q-nota', text: '📖 Rujuk nota' });
-      b.addEventListener('click', () => bukaNota(n, i, b));
+      b.addEventListener('click', () => bukaNota(x, i, b));
       c.prepend(b);
     });
   }

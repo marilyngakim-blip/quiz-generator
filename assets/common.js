@@ -235,13 +235,23 @@
     return { url: h ? h.url : 'nota.html?id=' + encodeURIComponent(p[0]) + '&bab=' + p[1],
       kunci: p[0] + '|' + p[1] + (h ? '|' + h.hari : ''), tajuk: h ? 'Hari ' + h.hari : p[2] };
   }
+  // Nota rujukan setiap soalan untuk kuiz bercampur topik (Kangaroo, Kancil, karangan, pemahaman): nota/peta-rujuk.json.
+  // Hanya untuk butang "Rujuk nota"; tidak mengunci kuiz dan tidak dikira dalam misi. Memulangkan i -> nota, atau null.
+  async function rujukan(qid) {
+    const d = await fetch('nota/peta-rujuk.json?v=20261229zf').then(r => r.ok ? r.json() : {}).catch(() => ({}));
+    const p = (d.kuiz || {})[qid];
+    return p ? i => {
+      const n = Array.isArray(p[1]) ? p[1][i] : p[1];
+      return n ? { url: 'nota.html?id=' + encodeURIComponent(p[0]) + '&bab=' + n, tajuk: ((d.nota || {})[p[0]] || {})[n] || '' } : null;
+    } : null;
+  }
   // Nota ini sudah dibaca hari ini? (Bahasa ikut hari: membaca "Semua" juga dikira.)
   function notaDibaca(n, kunci) {
     const a = (n || {})[hariIni()] || [];
     return a.includes(kunci) || a.includes(kunci.split('|').slice(0, 2).join('|'));
   }
 
-  window.KUIZ = { kunciHari, hariIni, bacaTanda, tambahTanda, segerakTanda, petaNota, notaDari, notaDibaca,
+  window.KUIZ = { kunciHari, hariIni, bacaTanda, tambahTanda, segerakTanda, petaNota, notaDari, notaDibaca, rujukan,
     SITE, LAIN, decorateHero, subjectOf, levelOf, store, currentKid, bestKey,
     api, getHistory, localHistory, sheetHistory, addLocalHistory, byQuiz, pctOf, fmtDate, folderOf, notaHari };
 })();

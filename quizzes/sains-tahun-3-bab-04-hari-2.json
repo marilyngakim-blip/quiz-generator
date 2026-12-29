@@ -1,0 +1,320 @@
+{
+ "id": "sains-tahun-3-bab-04-hari-2",
+ "title": "Sains Tahun 3 (Bab 04 Hari 2)",
+ "createdAt": "2026-12-29T03:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "草食动物用臼齿来做什么？",
+   "options": [
+    "杀死猎物",
+    "撕裂肉",
+    "磨碎植物",
+    "咬住猎物"
+   ],
+   "marks": 1,
+   "py": "cǎo shí dòng wù yòng jiù chǐ lái zuò shén me",
+   "optionsPy": [
+    "shā sǐ liè wù",
+    "sī liè ròu",
+    "mó suì zhí wù",
+    "yǎo zhù liè wù"
+   ],
+   "ms": "Herbivor menggunakan gigi geraham untuk apa?",
+   "en": "What do herbivores use their molars for?",
+   "optionsMs": [
+    "Membunuh mangsa",
+    "Mengoyak daging",
+    "Mengisar tumbuhan",
+    "Menggigit mangsa supaya tidak terlepas"
+   ],
+   "optionsEn": [
+    "Killing prey",
+    "Tearing meat",
+    "Grinding plants",
+    "Holding prey"
+   ]
+  },
+  {
+   "q": "肉食动物用哪一种牙齿来撕肉？",
+   "options": [
+    "乳牙",
+    "门齿",
+    "犬齿",
+    "臼齿"
+   ],
+   "marks": 1,
+   "py": "ròu shí dòng wù yòng nǎ yì zhǒng yá chǐ lái sī ròu",
+   "optionsPy": [
+    "rǔ yá",
+    "mén chǐ",
+    "quǎn chǐ",
+    "jiù chǐ"
+   ],
+   "ms": "Gigi manakah yang digunakan karnivor untuk mengoyak daging?",
+   "en": "Which teeth do carnivores use to tear meat?",
+   "optionsMs": [
+    "gigi susu",
+    "gigi kacip",
+    "gigi taring",
+    "gigi geraham"
+   ],
+   "optionsEn": [
+    "milk teeth",
+    "incisors",
+    "canines",
+    "molars"
+   ]
+  },
+  {
+   "q": "草食动物用什么牙齿来切断植物？",
+   "options": [
+    "假牙",
+    "犬齿",
+    "智齿",
+    "门齿"
+   ],
+   "marks": 1,
+   "py": "cǎo shí dòng wù yòng shén me yá chǐ lái qiē duàn zhí wù",
+   "optionsPy": [
+    "jiǎ yá",
+    "quǎn chǐ",
+    "zhì chǐ",
+    "mén chǐ"
+   ],
+   "ms": "Gigi manakah yang digunakan herbivor untuk memotong tumbuhan?",
+   "en": "Which teeth do herbivores use to cut plants?",
+   "optionsMs": [
+    "gigi palsu",
+    "gigi taring",
+    "gigi bongsu",
+    "gigi kacip"
+   ],
+   "optionsEn": [
+    "false teeth",
+    "canines",
+    "wisdom teeth",
+    "incisors"
+   ]
+  },
+  {
+   "q": "草食动物的哪两种牙齿比较发达？",
+   "options": [
+    "门齿和臼齿",
+    "犬齿和臼齿",
+    "只有犬齿",
+    "门齿和犬齿"
+   ],
+   "marks": 1,
+   "py": "cǎo shí dòng wù de nǎ liǎng zhǒng yá chǐ bǐ jiào fā dá",
+   "optionsPy": [
+    "mén chǐ hé jiù chǐ",
+    "quǎn chǐ hé jiù chǐ",
+    "zhǐ yǒu quǎn chǐ",
+    "mén chǐ hé quǎn chǐ"
+   ],
+   "ms": "Dua jenis gigi herbivor yang manakah lebih berkembang?",
+   "en": "Which two types of teeth are better developed in herbivores?",
+   "optionsMs": [
+    "Gigi kacip dan gigi geraham",
+    "Gigi taring dan gigi geraham",
+    "Gigi taring sahaja",
+    "Gigi kacip dan gigi taring"
+   ],
+   "optionsEn": [
+    "Incisors and molars",
+    "Canines and molars",
+    "Canines only",
+    "Incisors and canines"
+   ]
+  },
+  {
+   "q": "老鹰没有牙齿。它用什么来撕开猎物？",
+   "options": [
+    "羽毛",
+    "尾巴",
+    "翅膀",
+    "喙"
+   ],
+   "marks": 1,
+   "py": "lǎo yīng méi yǒu yá chǐ tā yòng shén me lái sī kāi liè wù",
+   "optionsPy": [
+    "yǔ máo",
+    "wěi ba",
+    "chì bǎng",
+    "huì"
+   ],
+   "ms": "Helang tiada gigi. Apakah yang digunakan untuk mengoyak mangsa?",
+   "en": "Eagles have no teeth. What do they use to tear their prey?",
+   "optionsMs": [
+    "bulu",
+    "ekor",
+    "sayap",
+    "paruh"
+   ],
+   "optionsEn": [
+    "feathers",
+    "tail",
+    "wings",
+    "beak"
+   ]
+  },
+  {
+   "q": "表显示 P 动物和 Q 动物的牙齿。P 动物最可能是什么动物？",
+   "options": [
+    "老虎",
+    "豹",
+    "狼",
+    "马"
+   ],
+   "marks": 1,
+   "py": "biǎo xiǎn shì dòng wù hé dòng wù de yá chǐ dòng wù zuì kě néng shì shén me dòng wù",
+   "optionsPy": [
+    "lǎo hǔ",
+    "bào",
+    "láng",
+    "mǎ"
+   ],
+   "ms": "Jadual menunjukkan gigi haiwan P dan Q. Haiwan P paling mungkin haiwan apa?",
+   "en": "The table shows the teeth of animals P and Q. What is animal P most likely to be?",
+   "optionsMs": [
+    "Harimau",
+    "Harimau bintang",
+    "Serigala",
+    "Kuda"
+   ],
+   "optionsEn": [
+    "Tiger",
+    "Leopard",
+    "Wolf",
+    "Horse"
+   ],
+   "image": "img/sains-tahun-3/S7_Q11.png"
+  },
+  {
+   "q": "根据表，Q 动物用哪一种牙齿来杀死猎物？",
+   "options": [
+    "犬齿",
+    "门齿",
+    "臼齿",
+    "门齿和臼齿"
+   ],
+   "marks": 1,
+   "py": "gēn jù biǎo dòng wù yòng nǎ yì zhǒng yá chǐ lái shā sǐ liè wù",
+   "optionsPy": [
+    "quǎn chǐ",
+    "mén chǐ",
+    "jiù chǐ",
+    "mén chǐ hé jiù chǐ"
+   ],
+   "ms": "Berdasarkan jadual, haiwan Q menggunakan gigi apa untuk membunuh mangsa?",
+   "en": "Based on the table, which teeth does animal Q use to kill its prey?",
+   "optionsMs": [
+    "Gigi taring",
+    "Gigi kacip",
+    "Gigi geraham",
+    "Gigi kacip dan geraham"
+   ],
+   "optionsEn": [
+    "Canines",
+    "Incisors",
+    "Molars",
+    "Incisors and molars"
+   ],
+   "image": "img/sains-tahun-3/S7_Q11.png"
+  },
+  {
+   "q": "一个动物头骨有发达的门齿和宽大的臼齿，没有尖长的犬齿。它最可能吃什么？",
+   "options": [
+    "羊肉",
+    "鱼",
+    "草",
+    "老鼠"
+   ],
+   "marks": 1,
+   "py": "yī gè dòng wù tóu gǔ yǒu fā dá de mén chǐ hé kuān dà de jiù chǐ méi yǒu jiān cháng de quǎn chǐ tā zuì kě néng chī shén me",
+   "optionsPy": [
+    "yáng ròu",
+    "yú",
+    "cǎo",
+    "lǎo shǔ"
+   ],
+   "ms": "Tengkorak haiwan mempunyai gigi kacip dan geraham yang besar tetapi tiada taring panjang. Apakah makanannya?",
+   "en": "An animal skull has strong incisors and wide molars but no long canines. What does it most likely eat?",
+   "optionsMs": [
+    "daging kambing",
+    "ikan",
+    "rumput",
+    "tikus"
+   ],
+   "optionsEn": [
+    "mutton",
+    "fish",
+    "grass",
+    "mice"
+   ]
+  },
+  {
+   "q": "如果狮子只有草食动物的牙齿结构，会发生什么情况？",
+   "options": [
+    "狮子的身体会变得更强壮",
+    "狮子难以撕裂猎物的肉",
+    "狮子会长出更长的犬齿",
+    "狮子能更快地捕到猎物"
+   ],
+   "marks": 1,
+   "py": "rú guǒ shī zi zhǐ yǒu cǎo shí dòng wù de yá chǐ jié gòu huì fā shēng shén me qíng kuàng",
+   "optionsPy": [
+    "shī zi de shēn tǐ huì biàn de gèng qiáng zhuàng",
+    "shī zi nán yǐ sī liè liè wù de ròu",
+    "shī zi huì zhǎng chū gèng cháng de quǎn chǐ",
+    "shī zi néng gèng kuài de bǔ dào liè wù"
+   ],
+   "ms": "Jika singa hanya mempunyai struktur gigi herbivor, apakah yang akan berlaku?",
+   "en": "If a lion had only the teeth of a herbivore, what would happen?",
+   "optionsMs": [
+    "Badan singa akan menjadi lebih kuat",
+    "Singa sukar mengoyak daging mangsa",
+    "Singa akan menumbuhkan gigi taring yang lebih panjang",
+    "Singa dapat menangkap mangsa dengan lebih cepat"
+   ],
+   "optionsEn": [
+    "The lion's body would become stronger",
+    "The lion would find it hard to tear meat",
+    "The lion would grow longer canines",
+    "The lion would catch prey faster"
+   ]
+  },
+  {
+   "q": "猴子有门齿、犬齿和臼齿，而且都发达。这对它有什么好处？",
+   "options": [
+    "只能吃柔软的水果",
+    "能吃植物，也能吃动物",
+    "牙齿永远不会坏",
+    "不用咬就能吞下食物"
+   ],
+   "marks": 1,
+   "py": "hóu zi yǒu mén chǐ quǎn chǐ hé jiù chǐ ér qiě dōu fā dá zhè duì tā yǒu shén me hǎo chù",
+   "optionsPy": [
+    "zhǐ néng chī róu ruǎn de shuǐ guǒ",
+    "néng chī zhí wù yě néng chī dòng wù",
+    "yá chǐ yǒng yuǎn bú huì huài",
+    "bú yòng yǎo jiù néng tūn xià shí wù"
+   ],
+   "ms": "Monyet mempunyai gigi kacip, taring dan geraham yang berkembang. Apakah kelebihannya?",
+   "en": "A monkey has well-developed incisors, canines and molars. How does this help?",
+   "optionsMs": [
+    "hanya boleh makan buah lembut",
+    "boleh makan tumbuhan dan haiwan",
+    "gigi tidak akan rosak",
+    "boleh menelan tanpa menggigit"
+   ],
+   "optionsEn": [
+    "it can eat only soft fruit",
+    "it can eat plants and animals",
+    "its teeth never decay",
+    "it can swallow without biting"
+   ]
+  }
+ ]
+}

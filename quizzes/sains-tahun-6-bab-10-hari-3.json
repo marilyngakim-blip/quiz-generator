@@ -1,0 +1,628 @@
+{
+ "id": "sains-tahun-6-bab-10-hari-3",
+ "title": "Sains Tahun 6 (Bab 10 Hari 3)",
+ "createdAt": "2026-12-29T03:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "日食发生时，谁的影子落在地球上？",
+   "options": [
+    "太阳的",
+    "金星的",
+    "星星的",
+    "月球的"
+   ],
+   "marks": 1,
+   "py": "rì shí fā shēng shí shéi de yǐng zi luò zài dì qiú shàng",
+   "optionsPy": [
+    "tài yáng de",
+    "jīn xīng de",
+    "xīng xīng de",
+    "yuè qiú de"
+   ],
+   "ms": "Semasa gerhana matahari, bayang apa jatuh pada Bumi?",
+   "en": "During a solar eclipse, whose shadow falls on Earth?",
+   "optionsMs": [
+    "Matahari",
+    "Zuhrah",
+    "bintang",
+    "Bulan"
+   ],
+   "optionsEn": [
+    "the Sun's",
+    "Venus's",
+    "the stars'",
+    "the Moon's"
+   ]
+  },
+  {
+   "q": "观看日食时，应该使用什么？",
+   "options": [
+    "普通太阳眼镜",
+    "什么都不用",
+    "放大镜",
+    "日食专用眼镜"
+   ],
+   "marks": 1,
+   "py": "guān kàn rì shí shí yīng gāi shǐ yòng shén me",
+   "optionsPy": [
+    "pǔ tōng tài yáng yǎn jìng",
+    "shén me dōu bú yòng",
+    "fàng dà jìng",
+    "rì shí zhuān yòng yǎn jìng"
+   ],
+   "ms": "Apakah yang perlu digunakan untuk melihat gerhana matahari?",
+   "en": "What should be used to watch a solar eclipse?",
+   "optionsMs": [
+    "cermin mata hitam biasa",
+    "tidak perlu apa-apa",
+    "kanta pembesar",
+    "cermin mata khas gerhana"
+   ],
+   "optionsEn": [
+    "ordinary sunglasses",
+    "nothing",
+    "magnifying glass",
+    "special eclipse glasses"
+   ]
+  },
+  {
+   "q": "日食发生时，什么在地球和太阳之间？",
+   "options": [
+    "彗星",
+    "金星",
+    "月球",
+    "火星"
+   ],
+   "marks": 1,
+   "py": "rì shí fā shēng shí shén me zài dì qiú hé tài yáng zhī jiān",
+   "optionsPy": [
+    "huì xīng",
+    "jīn xīng",
+    "yuè qiú",
+    "huǒ xīng"
+   ],
+   "ms": "Semasa gerhana matahari, apakah yang berada di antara Bumi dan Matahari?",
+   "en": "During a solar eclipse, what is between the Earth and the Sun?",
+   "optionsMs": [
+    "Komet",
+    "Zuhrah",
+    "Bulan",
+    "Marikh"
+   ],
+   "optionsEn": [
+    "A comet",
+    "Venus",
+    "The Moon",
+    "Mars"
+   ]
+  },
+  {
+   "q": "只能看到太阳边缘像一个光环，这是什么日食？",
+   "options": [
+    "月偏食",
+    "日环食",
+    "日全食",
+    "日偏食"
+   ],
+   "marks": 1,
+   "py": "zhǐ néng kàn dào tài yáng biān yuán xiàng yí gè guāng huán zhè shì shén me rì shí",
+   "optionsPy": [
+    "yuè piān shí",
+    "rì huán shí",
+    "rì quán shí",
+    "rì piān shí"
+   ],
+   "ms": "Hanya tepi Matahari kelihatan seperti cincin. Gerhana apa?",
+   "en": "Only the Sun's edge shows, like a ring. Which eclipse is it?",
+   "optionsMs": [
+    "gerhana bulan separa",
+    "gerhana matahari anulus",
+    "gerhana matahari penuh",
+    "gerhana matahari separa"
+   ],
+   "optionsEn": [
+    "partial lunar eclipse",
+    "annular solar eclipse",
+    "total solar eclipse",
+    "partial solar eclipse"
+   ]
+  },
+  {
+   "q": "在月球半影区里的人会看到什么？",
+   "options": [
+    "日偏食",
+    "月全食",
+    "日全食",
+    "满月"
+   ],
+   "marks": 1,
+   "py": "zài yuè qiú bàn yǐng qū lǐ de rén huì kàn dào shén me",
+   "optionsPy": [
+    "rì piān shí",
+    "yuè quán shí",
+    "rì quán shí",
+    "mǎn yuè"
+   ],
+   "ms": "Orang di kawasan penumbra Bulan melihat apa?",
+   "en": "What do people in the Moon's penumbra see?",
+   "optionsMs": [
+    "gerhana matahari separa",
+    "gerhana bulan penuh",
+    "gerhana matahari penuh",
+    "bulan penuh"
+   ],
+   "optionsEn": [
+    "partial solar eclipse",
+    "total lunar eclipse",
+    "total solar eclipse",
+    "a full moon"
+   ]
+  },
+  {
+   "q": "日全食时，太阳周围的光圈叫什么？",
+   "options": [
+    "彩虹",
+    "日冕",
+    "星云",
+    "本影"
+   ],
+   "marks": 1,
+   "py": "rì quán shí shí tài yáng zhōu wéi de guāng quān jiào shén me",
+   "optionsPy": [
+    "cǎi hóng",
+    "rì miǎn",
+    "xīng yún",
+    "běn yǐng"
+   ],
+   "ms": "Gelang cahaya di sekeliling Matahari semasa gerhana penuh dipanggil apa?",
+   "en": "What is the ring of light around the Sun in a total eclipse?",
+   "optionsMs": [
+    "pelangi",
+    "korona",
+    "nebula",
+    "umbra"
+   ],
+   "optionsEn": [
+    "rainbow",
+    "corona",
+    "nebula",
+    "umbra"
+   ]
+  },
+  {
+   "q": "日食发生在白天还是夜晚？",
+   "options": [
+    "傍晚后",
+    "半夜到天亮",
+    "白天",
+    "深夜"
+   ],
+   "marks": 1,
+   "py": "rì shí fā shēng zài bái tiān hái shì yè wǎn",
+   "optionsPy": [
+    "bàng wǎn hòu",
+    "bàn yè dào tiān liàng",
+    "bái tiān",
+    "shēn yè"
+   ],
+   "ms": "Gerhana matahari berlaku pada siang atau malam?",
+   "en": "Does a solar eclipse happen by day or night?",
+   "optionsMs": [
+    "selepas senja",
+    "lewat malam hingga subuh",
+    "siang",
+    "tengah malam"
+   ],
+   "optionsEn": [
+    "after dusk",
+    "late night until dawn",
+    "day",
+    "midnight"
+   ]
+  },
+  {
+   "q": "太阳全部被月球挡住的日食叫什么？",
+   "options": [
+    "日环食",
+    "日偏食",
+    "月全食",
+    "日全食"
+   ],
+   "marks": 1,
+   "py": "tài yáng quán bù bèi yuè qiú dǎng zhù de rì shí jiào shén me",
+   "optionsPy": [
+    "rì huán shí",
+    "rì piān shí",
+    "yuè quán shí",
+    "rì quán shí"
+   ],
+   "ms": "Gerhana apabila Matahari terlindung sepenuhnya dipanggil apa?",
+   "en": "What is the eclipse when the Sun is fully blocked called?",
+   "optionsMs": [
+    "gerhana matahari anulus",
+    "gerhana matahari separa",
+    "gerhana bulan penuh",
+    "gerhana matahari penuh"
+   ],
+   "optionsEn": [
+    "annular solar eclipse",
+    "partial solar eclipse",
+    "total lunar eclipse",
+    "total solar eclipse"
+   ]
+  },
+  {
+   "q": "日全食时，天色会怎样？",
+   "options": [
+    "变得更亮",
+    "完全不变",
+    "变暗",
+    "变成绿色"
+   ],
+   "marks": 1,
+   "py": "rì quán shí shí tiān sè huì zěn yàng",
+   "optionsPy": [
+    "biàn de gèng liàng",
+    "wán quán bú biàn",
+    "biàn àn",
+    "biàn chéng lǜ sè"
+   ],
+   "ms": "Semasa gerhana matahari penuh, langit bagaimana?",
+   "en": "What happens to the sky in a total solar eclipse?",
+   "optionsMs": [
+    "lebih terang",
+    "tidak berubah",
+    "menjadi gelap",
+    "menjadi hijau"
+   ],
+   "optionsEn": [
+    "it gets brighter",
+    "nothing changes",
+    "it gets dark",
+    "it turns green"
+   ]
+  },
+  {
+   "q": "日食发生在什么时候？",
+   "options": [
+    "半夜的时候",
+    "新月的时候",
+    "下弦月的时候",
+    "满月的时候"
+   ],
+   "marks": 1,
+   "py": "rì shí fā shēng zài shén me shí hòu",
+   "optionsPy": [
+    "bàn yè de shí hòu",
+    "xīn yuè de shí hòu",
+    "xià xián yuè de shí hòu",
+    "mǎn yuè de shí hòu"
+   ],
+   "ms": "Bilakah gerhana matahari berlaku?",
+   "en": "When does a solar eclipse happen?",
+   "optionsMs": [
+    "Pada tengah malam",
+    "Semasa anak bulan",
+    "Semasa bulan separa akhir",
+    "Semasa bulan purnama"
+   ],
+   "optionsEn": [
+    "At midnight",
+    "At new moon",
+    "At last quarter",
+    "At full moon"
+   ]
+  },
+  {
+   "q": "月球比太阳小很多，为什么能挡住太阳？",
+   "options": [
+    "月球会突然变大",
+    "月球离地球近得多",
+    "月球比较亮",
+    "太阳会变小"
+   ],
+   "marks": 1,
+   "py": "yuè qiú bǐ tài yáng xiǎo hěn duō wèi shén me néng dǎng zhù tài yáng",
+   "optionsPy": [
+    "yuè qiú huì tū rán biàn dà",
+    "yuè qiú lí dì qiú jìn de duō",
+    "yuè qiú bǐ jiào liàng",
+    "tài yáng huì biàn xiǎo"
+   ],
+   "ms": "Bulan jauh lebih kecil daripada Matahari. Mengapa ia boleh melindunginya?",
+   "en": "The Moon is far smaller than the Sun. How can it block it?",
+   "optionsMs": [
+    "Bulan tiba-tiba membesar",
+    "Bulan jauh lebih dekat dengan Bumi",
+    "Bulan lebih terang",
+    "Matahari mengecil"
+   ],
+   "optionsEn": [
+    "the Moon suddenly grows",
+    "the Moon is much closer to Earth",
+    "the Moon is brighter",
+    "the Sun shrinks"
+   ]
+  },
+  {
+   "q": "日环食是怎样形成的？",
+   "options": [
+    "月球离地球较远，只挡住太阳的中央",
+    "月球离地球较近，挡住整个太阳",
+    "地球挡住了照向月球的太阳光",
+    "月球进入了地球的半影区"
+   ],
+   "marks": 1,
+   "py": "rì huán shí shì zěn yàng xíng chéng de",
+   "optionsPy": [
+    "yuè qiú lí dì qiú jiào yuǎn zhǐ dǎng zhù tài yáng de zhōng yāng",
+    "yuè qiú lí dì qiú jiào jìn dǎng zhù zhěng gè tài yáng",
+    "dì qiú dǎng zhù le zhào xiàng yuè qiú de tài yáng guāng",
+    "yuè qiú jìn rù le dì qiú de bàn yǐng qū"
+   ],
+   "ms": "Bagaimanakah gerhana matahari cincin terbentuk?",
+   "en": "How does an annular solar eclipse form?",
+   "optionsMs": [
+    "Bulan lebih jauh dari Bumi dan hanya menghalang bahagian tengah Matahari",
+    "Bulan dekat dan menghalang seluruh Matahari",
+    "Bumi menghalang cahaya Matahari ke Bulan",
+    "Bulan masuk ke penumbra Bumi"
+   ],
+   "optionsEn": [
+    "The Moon is farther away and only blocks the Sun's centre",
+    "The Moon is close and blocks the whole Sun",
+    "The Earth blocks sunlight to the Moon",
+    "The Moon enters the Earth's penumbra"
+   ]
+  },
+  {
+   "q": "为什么只有地球上某些地区的人能看见日食？",
+   "options": [
+    "太阳只照射地球上一个地方",
+    "地球的影子比月球大很多",
+    "日食只在晚上才看得见",
+    "落在地球上的月球影子比较小"
+   ],
+   "marks": 1,
+   "py": "wèi shén me zhǐ yǒu dì qiú shàng mǒu xiē dì qū de rén néng kàn jiàn rì shí",
+   "optionsPy": [
+    "tài yáng zhǐ zhào shè dì qiú shàng yí gè dì fang",
+    "dì qiú de yǐng zi bǐ yuè qiú dà hěn duō",
+    "rì shí zhǐ zài wǎn shàng cái kàn de jiàn",
+    "luò zài dì qiú shàng de yuè qiú yǐng zi bǐ jiào xiǎo"
+   ],
+   "ms": "Mengapakah hanya orang di kawasan tertentu di Bumi dapat melihat gerhana matahari?",
+   "en": "Why can only people in some places see a solar eclipse?",
+   "optionsMs": [
+    "Matahari hanya menyinari satu tempat",
+    "Bayang-bayang Bumi jauh lebih besar",
+    "Gerhana matahari hanya dilihat pada waktu malam",
+    "Bayang-bayang Bulan yang jatuh ke Bumi kecil"
+   ],
+   "optionsEn": [
+    "The Sun only shines on one place",
+    "The Earth's shadow is much bigger",
+    "Solar eclipses are only seen at night",
+    "The Moon's shadow on the Earth is small"
+   ]
+  },
+  {
+   "q": "日全食最长不超过多少分钟？",
+   "options": [
+    "30 分钟",
+    "2 小时",
+    "7.5 分钟",
+    "一整天"
+   ],
+   "marks": 1,
+   "py": "rì quán shí zuì cháng bù chāo guò duō shao fēn zhōng",
+   "optionsPy": [
+    "fēn zhōng",
+    "xiǎo shí",
+    "fēn zhōng",
+    "yì zhěng tiān"
+   ],
+   "ms": "Gerhana matahari penuh paling lama tidak melebihi berapa minit?",
+   "en": "A total solar eclipse lasts at most how long?",
+   "optionsMs": [
+    "30 minit",
+    "2 jam",
+    "7.5 minit",
+    "Sepanjang hari"
+   ],
+   "optionsEn": [
+    "30 minutes",
+    "2 hours",
+    "7.5 minutes",
+    "A whole day"
+   ]
+  },
+  {
+   "q": "观看日食时，我们应该怎么做？",
+   "options": [
+    "不可以用肉眼直视太阳",
+    "用望远镜直接看太阳",
+    "戴普通的太阳眼镜直视太阳",
+    "用肉眼一直盯着太阳看"
+   ],
+   "marks": 1,
+   "py": "guān kàn rì shí shí wǒ men yīng gāi zěn me zuò",
+   "optionsPy": [
+    "bù kě yǐ yòng ròu yǎn zhí shì tài yáng",
+    "yòng wàng yuǎn jìng zhí jiē kàn tài yáng",
+    "dài pǔ tōng de tài yáng yǎn jìng zhí shì tài yáng",
+    "yòng ròu yǎn yì zhí dīng zhe tài yáng kàn"
+   ],
+   "ms": "Apakah yang patut kita lakukan semasa melihat gerhana matahari?",
+   "en": "What should we do when watching a solar eclipse?",
+   "optionsMs": [
+    "Jangan melihat Matahari dengan mata kasar",
+    "Melihat Matahari terus dengan teleskop",
+    "Melihat Matahari dengan cermin mata hitam biasa",
+    "Merenung Matahari dengan mata kasar"
+   ],
+   "optionsEn": [
+    "Never look at the Sun with bare eyes",
+    "Look at the Sun directly through a telescope",
+    "Look at the Sun with ordinary sunglasses",
+    "Stare at the Sun with bare eyes"
+   ]
+  },
+  {
+   "q": "在哪一个区域里的人们才能看见日全食？",
+   "options": [
+    "地球上的任何地方",
+    "月球的半影区",
+    "地球的本影区",
+    "月球的本影区"
+   ],
+   "marks": 1,
+   "py": "zài nǎ yí gè qū yù lǐ de rén men cái néng kàn jiàn rì quán shí",
+   "optionsPy": [
+    "dì qiú shàng de rèn hé dì fang",
+    "yuè qiú de bàn yǐng qū",
+    "dì qiú de běn yǐng qū",
+    "yuè qiú de běn yǐng qū"
+   ],
+   "ms": "Di kawasan manakah orang dapat melihat gerhana matahari penuh?",
+   "en": "Where must people be to see a total solar eclipse?",
+   "optionsMs": [
+    "Di mana-mana sahaja di Bumi",
+    "Penumbra Bulan",
+    "Umbra Bumi",
+    "Umbra Bulan"
+   ],
+   "optionsEn": [
+    "Anywhere on Earth",
+    "In the Moon's penumbra",
+    "In the Earth's umbra",
+    "In the Moon's umbra"
+   ]
+  },
+  {
+   "q": "P 地在月球的本影区，Q 地不在月球的影子里。日食时两地的人会看到什么？",
+   "options": [
+    "P 看不到日食，Q 看到日全食",
+    "P 看到日全食，Q 看不到日食",
+    "两地都看到月食",
+    "两地都看到日全食"
+   ],
+   "marks": 1,
+   "py": "dì zài yuè qiú de běn yǐng qū dì bú zài yuè qiú de yǐng zi lǐ rì shí shí liǎng dì de rén huì kàn dào shén me",
+   "optionsPy": [
+    "kàn bú dào rì shí kàn dào rì quán shí",
+    "kàn dào rì quán shí kàn bú dào rì shí",
+    "liǎng dì dōu kàn dào yuè shí",
+    "liǎng dì dōu kàn dào rì quán shí"
+   ],
+   "ms": "P di dalam umbra Bulan, Q di luar bayang Bulan. Apakah yang dilihat?",
+   "en": "Place P is in the Moon's umbra; Q is outside its shadow. What do people see?",
+   "optionsMs": [
+    "P tidak melihat, Q melihat gerhana penuh",
+    "P melihat gerhana penuh, Q tidak melihat gerhana",
+    "kedua-duanya melihat gerhana bulan",
+    "kedua-duanya melihat gerhana penuh"
+   ],
+   "optionsEn": [
+    "P sees none, Q sees a total eclipse",
+    "P sees a total eclipse, Q sees none",
+    "both see a lunar eclipse",
+    "both see a total eclipse"
+   ]
+  },
+  {
+   "q": "同一次月全食，很多国家看得见；日全食却只有小部分地区看得见。为什么？",
+   "options": [
+    "月球比地球大",
+    "日全食只在晚上发生",
+    "月球的影子很小，只盖住地球的一小部分",
+    "太阳只照一个国家"
+   ],
+   "marks": 1,
+   "py": "tóng yí cì yuè quán shí hěn duō guó jiā kàn de jiàn rì quán shí què zhǐ yǒu xiǎo bù fen dì qū kàn de jiàn wèi shén me",
+   "optionsPy": [
+    "yuè qiú bǐ dì qiú dà",
+    "rì quán shí zhǐ zài wǎn shàng fā shēng",
+    "yuè qiú de yǐng zi hěn xiǎo zhǐ gài zhù dì qiú de yì xiǎo bù fen",
+    "tài yáng zhǐ zhào yí gè guó jiā"
+   ],
+   "ms": "Gerhana bulan penuh dilihat banyak negara, tetapi gerhana matahari penuh di kawasan kecil sahaja. Mengapa?",
+   "en": "Many countries see a total lunar eclipse but few places see a total solar one. Why?",
+   "optionsMs": [
+    "Bulan lebih besar daripada Bumi",
+    "gerhana matahari penuh hanya pada malam",
+    "bayang Bulan kecil dan menutup sebahagian kecil Bumi",
+    "Matahari menyinari satu negara sahaja"
+   ],
+   "optionsEn": [
+    "the Moon is bigger than Earth",
+    "total solar eclipses happen only at night",
+    "the Moon's shadow is small and covers little of Earth",
+    "the Sun lights only one country"
+   ]
+  },
+  {
+   "q": "发生日全食时，我们能看到天空中较亮的星体。为什么？",
+   "options": [
+    "太阳光全部被月球阻挡，天色变暗",
+    "星星在白天会变得更亮",
+    "月球自己会发出很亮的光",
+    "地球挡住了照来的太阳光"
+   ],
+   "marks": 1,
+   "py": "fā shēng rì quán shí shí wǒ men néng kàn dào tiān kōng zhōng jiào liàng de xīng tǐ wèi shén me",
+   "optionsPy": [
+    "tài yáng guāng quán bù bèi yuè qiú zǔ dǎng tiān sè biàn àn",
+    "xīng xīng zài bái tiān huì biàn de gèng liàng",
+    "yuè qiú zì jǐ huì fā chū hěn liàng de guāng",
+    "dì qiú dǎng zhù le zhào lái de tài yáng guāng"
+   ],
+   "ms": "Semasa gerhana matahari penuh, kita dapat melihat bintang yang terang di langit. Mengapa?",
+   "en": "During a total solar eclipse, bright stars can be seen. Why?",
+   "optionsMs": [
+    "Cahaya Matahari dihalang sepenuhnya oleh Bulan, jadi langit gelap",
+    "Bintang menjadi lebih terang pada siang hari",
+    "Bulan mengeluarkan cahaya terang sendiri",
+    "Bumi menghalang cahaya Matahari"
+   ],
+   "optionsEn": [
+    "The Moon blocks all sunlight, so the sky darkens",
+    "Stars get brighter in the daytime",
+    "The Moon gives off its own bright light",
+    "The Earth blocks the sunlight"
+   ]
+  },
+  {
+   "q": "为什么月食和日食不会经常发生？",
+   "options": [
+    "月球的轨道倾斜，三者很少排成直线",
+    "地球一直停在原地，从不移动",
+    "太阳每年只会出现在天空一次",
+    "月球每个月都会消失好几天"
+   ],
+   "marks": 1,
+   "py": "wèi shén me yuè shí hé rì shí bú huì jīng cháng fā shēng",
+   "optionsPy": [
+    "yuè qiú de guǐ dào qīng xié sān zhě hěn shǎo pái chéng zhí xiàn",
+    "dì qiú yì zhí tíng zài yuán dì cóng bù yí dòng",
+    "tài yáng měi nián zhǐ huì chū xiàn zài tiān kōng yí cì",
+    "yuè qiú měi gè yuè dōu huì xiāo shī hǎo jǐ tiān"
+   ],
+   "ms": "Mengapakah gerhana bulan dan gerhana matahari jarang berlaku?",
+   "en": "Why do eclipses not happen often?",
+   "optionsMs": [
+    "Orbit Bulan condong, jadi ketiga-tiganya jarang segaris",
+    "Bumi tidak pernah bergerak",
+    "Matahari muncul di langit sekali setahun",
+    "Bulan hilang beberapa hari setiap bulan"
+   ],
+   "optionsEn": [
+    "The Moon's orbit is tilted, so the three rarely line up",
+    "The Earth never moves",
+    "The Sun appears once a year",
+    "The Moon disappears for days every month"
+   ]
+  }
+ ]
+}

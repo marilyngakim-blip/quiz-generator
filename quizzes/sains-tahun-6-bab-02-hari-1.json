@@ -1,0 +1,629 @@
+{
+ "id": "sains-tahun-6-bab-02-hari-1",
+ "title": "Sains Tahun 6 (Bab 02 Hari 1)",
+ "createdAt": "2026-12-29T03:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "胚胎发育和胎儿成长的地方是哪里？",
+   "options": [
+    "子宫",
+    "输卵管",
+    "阴道",
+    "卵巢"
+   ],
+   "marks": 1,
+   "py": "pēi tāi fā yù hé tāi ér chéng zhǎng de dì fāng shì nǎ lǐ",
+   "optionsPy": [
+    "zǐ gōng",
+    "shū luǎn guǎn",
+    "yīn dào",
+    "luǎn cháo"
+   ],
+   "ms": "Di manakah embrio berkembang dan fetus membesar?",
+   "en": "Where does the embryo develop and the fetus grow?",
+   "optionsMs": [
+    "Uterus",
+    "Tiub falopio",
+    "Faraj",
+    "Ovari"
+   ],
+   "optionsEn": [
+    "Uterus",
+    "Fallopian tube",
+    "Vagina",
+    "Ovary"
+   ]
+  },
+  {
+   "q": "男性的生殖细胞叫什么？",
+   "options": [
+    "卵子",
+    "胎盘",
+    "胚胎",
+    "精子"
+   ],
+   "marks": 1,
+   "py": "nán xìng de shēng zhí xì bāo jiào shén me",
+   "optionsPy": [
+    "luǎn zi",
+    "tāi pán",
+    "pēi tāi",
+    "jīng zi"
+   ],
+   "ms": "Sel pembiakan lelaki dipanggil apa?",
+   "en": "What is the male reproductive cell called?",
+   "optionsMs": [
+    "ovum",
+    "plasenta",
+    "embrio",
+    "sperma"
+   ],
+   "optionsEn": [
+    "ovum",
+    "placenta",
+    "embryo",
+    "sperm"
+   ]
+  },
+  {
+   "q": "哪个器官能产生精子？",
+   "options": [
+    "卵巢",
+    "睾丸",
+    "子宫",
+    "阴茎"
+   ],
+   "marks": 1,
+   "py": "nǎ ge qì guān néng chǎn shēng jīng zi",
+   "optionsPy": [
+    "luǎn cháo",
+    "gāo wán",
+    "zǐ gōng",
+    "yīn jīng"
+   ],
+   "ms": "Organ manakah yang menghasilkan sperma?",
+   "en": "Which organ produces sperm?",
+   "optionsMs": [
+    "Ovari",
+    "Testis",
+    "Uterus",
+    "Zakar"
+   ],
+   "optionsEn": [
+    "Ovary",
+    "Testis",
+    "Uterus",
+    "Penis"
+   ]
+  },
+  {
+   "q": "女性的生殖细胞叫什么？",
+   "options": [
+    "羊水",
+    "脐带",
+    "卵子",
+    "精子"
+   ],
+   "marks": 1,
+   "py": "nǚ xìng de shēng zhí xì bāo jiào shén me",
+   "optionsPy": [
+    "yáng shuǐ",
+    "qí dài",
+    "luǎn zi",
+    "jīng zi"
+   ],
+   "ms": "Sel pembiakan perempuan dipanggil apa?",
+   "en": "What is the female reproductive cell called?",
+   "optionsMs": [
+    "air ketuban",
+    "tali pusat",
+    "ovum",
+    "sperma"
+   ],
+   "optionsEn": [
+    "amniotic fluid",
+    "umbilical cord",
+    "ovum",
+    "sperm"
+   ]
+  },
+  {
+   "q": "哪一个器官把精液输入女性的阴道？",
+   "options": [
+    "子宫",
+    "卵巢",
+    "睾丸",
+    "阴茎"
+   ],
+   "marks": 1,
+   "py": "nǎ yí gè qì guān bǎ jīng yè shū rù nǚ xìng de yīn dào",
+   "optionsPy": [
+    "zi gōng",
+    "luǎn cháo",
+    "gāo wán",
+    "yīn jīng"
+   ],
+   "ms": "Organ manakah menyalurkan air mani ke dalam faraj?",
+   "en": "Which organ carries semen into the vagina?",
+   "optionsMs": [
+    "rahim",
+    "ovari",
+    "testis",
+    "zakar"
+   ],
+   "optionsEn": [
+    "uterus",
+    "ovary",
+    "testis",
+    "penis"
+   ]
+  },
+  {
+   "q": "把卵子从卵巢输入子宫的器官是什么？",
+   "options": [
+    "阴道",
+    "输卵管",
+    "子宫",
+    "阴茎"
+   ],
+   "marks": 1,
+   "py": "bǎ luǎn zi cóng luǎn cháo shū rù zǐ gōng de qì guān shì shén me",
+   "optionsPy": [
+    "yīn dào",
+    "shū luǎn guǎn",
+    "zǐ gōng",
+    "yīn jīng"
+   ],
+   "ms": "Apakah organ yang membawa ovum dari ovari ke uterus?",
+   "en": "Which organ carries the egg from the ovary to the uterus?",
+   "optionsMs": [
+    "Faraj",
+    "Tiub falopio",
+    "Uterus",
+    "Zakar"
+   ],
+   "optionsEn": [
+    "Vagina",
+    "Fallopian tube",
+    "Uterus",
+    "Penis"
+   ]
+  },
+  {
+   "q": "哪个器官能产生卵子？",
+   "options": [
+    "输卵管",
+    "子宫",
+    "卵巢",
+    "睾丸"
+   ],
+   "marks": 1,
+   "py": "nǎ ge qì guān néng chǎn shēng luǎn zi",
+   "optionsPy": [
+    "shū luǎn guǎn",
+    "zǐ gōng",
+    "luǎn cháo",
+    "gāo wán"
+   ],
+   "ms": "Organ manakah yang menghasilkan ovum?",
+   "en": "Which organ produces eggs (ova)?",
+   "optionsMs": [
+    "Tiub falopio",
+    "Uterus",
+    "Ovari",
+    "Testis"
+   ],
+   "optionsEn": [
+    "Fallopian tube",
+    "Uterus",
+    "Ovary",
+    "Testis"
+   ]
+  },
+  {
+   "q": "女性的生殖器官在身体的哪里？",
+   "options": [
+    "手臂",
+    "头部",
+    "体外",
+    "体内"
+   ],
+   "marks": 1,
+   "py": "nǚ xìng de shēng zhí qì guān zài shēn tǐ de nǎ lǐ",
+   "optionsPy": [
+    "shǒu bì",
+    "tóu bù",
+    "tǐ wài",
+    "tǐ nèi"
+   ],
+   "ms": "Di manakah organ pembiakan perempuan?",
+   "en": "Where are the female reproductive organs?",
+   "optionsMs": [
+    "di lengan",
+    "di kepala",
+    "di luar badan",
+    "di dalam badan"
+   ],
+   "optionsEn": [
+    "in the arms",
+    "in the head",
+    "outside the body",
+    "inside the body"
+   ]
+  },
+  {
+   "q": "男性的两个重要生殖器官是什么？",
+   "options": [
+    "卵巢和子宫",
+    "睾丸和阴茎",
+    "输卵管和阴道",
+    "睾丸和卵巢"
+   ],
+   "marks": 1,
+   "py": "nán xìng de liǎng gè zhòng yào shēng zhí qì guān shì shén me",
+   "optionsPy": [
+    "luǎn cháo hé zǐ gōng",
+    "gāo wán hé yīn jīng",
+    "shū luǎn guǎn hé yīn dào",
+    "gāo wán hé luǎn cháo"
+   ],
+   "ms": "Apakah dua organ pembiakan lelaki yang penting?",
+   "en": "What are the two important male reproductive organs?",
+   "optionsMs": [
+    "Ovari dan uterus",
+    "Testis dan zakar",
+    "Tiub falopio dan faraj",
+    "Testis dan ovari"
+   ],
+   "optionsEn": [
+    "Ovaries and uterus",
+    "Testes and penis",
+    "Fallopian tube and vagina",
+    "Testes and ovaries"
+   ]
+  },
+  {
+   "q": "下列哪一个是女性的生殖器官？",
+   "options": [
+    "脊髓",
+    "阴茎",
+    "子宫",
+    "睾丸"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yí gè shì nǚ xìng de shēng zhí qì guān",
+   "optionsPy": [
+    "jǐ suǐ",
+    "yīn jīng",
+    "zi gōng",
+    "gāo wán"
+   ],
+   "ms": "Yang manakah organ pembiakan perempuan?",
+   "en": "Which is a female reproductive organ?",
+   "optionsMs": [
+    "saraf tunjang",
+    "zakar",
+    "rahim",
+    "testis"
+   ],
+   "optionsEn": [
+    "spinal cord",
+    "penis",
+    "uterus",
+    "testis"
+   ]
+  },
+  {
+   "q": "睾丸和卵巢有什么相同的地方？",
+   "options": [
+    "都在体外",
+    "都只有女性才有",
+    "都能产生生殖细胞",
+    "都是胎儿成长的地方"
+   ],
+   "marks": 1,
+   "py": "gāo wán hé luǎn cháo yǒu shén me xiāng tóng de dì fāng",
+   "optionsPy": [
+    "dōu zài tǐ wài",
+    "dōu zhǐ yǒu nǚ xìng cái yǒu",
+    "dōu néng chǎn shēng shēng zhí xì bāo",
+    "dōu shì tāi ér chéng zhǎng de dì fāng"
+   ],
+   "ms": "Apakah persamaan testis dan ovari?",
+   "en": "What do the testes and ovaries have in common?",
+   "optionsMs": [
+    "kedua-duanya di luar badan",
+    "hanya ada pada perempuan",
+    "kedua-duanya menghasilkan sel pembiakan",
+    "tempat fetus membesar"
+   ],
+   "optionsEn": [
+    "both are outside the body",
+    "only females have them",
+    "both produce reproductive cells",
+    "both are where the foetus grows"
+   ]
+  },
+  {
+   "q": "根据表，K 是什么？",
+   "options": [
+    "阴道",
+    "卵巢",
+    "输卵管",
+    "阴茎"
+   ],
+   "marks": 1,
+   "py": "gēn jù biǎo shì shén me",
+   "optionsPy": [
+    "yīn dào",
+    "luǎn cháo",
+    "shū luǎn guǎn",
+    "yīn jīng"
+   ],
+   "ms": "Berdasarkan jadual, apakah K?",
+   "en": "Based on the table, what is K?",
+   "optionsMs": [
+    "Faraj",
+    "Ovari",
+    "Tiub falopio",
+    "Zakar"
+   ],
+   "optionsEn": [
+    "Vagina",
+    "Ovary",
+    "Fallopian tube",
+    "Penis"
+   ],
+   "image": "img/sains-tahun-6-bab-2/S2_Q16.png"
+  },
+  {
+   "q": "精子非常小。要看到精子，需要用什么？",
+   "options": [
+    "显微镜",
+    "太阳眼镜",
+    "望远镜",
+    "镜子"
+   ],
+   "marks": 1,
+   "py": "jīng zi fēi cháng xiǎo yào kàn dào jīng zi xū yào yòng shén me",
+   "optionsPy": [
+    "xiǎn wēi jìng",
+    "tài yáng yǎn jìng",
+    "wàng yuǎn jìng",
+    "jìng zi"
+   ],
+   "ms": "Sperma sangat kecil. Apakah yang diperlukan untuk melihatnya?",
+   "en": "Sperm are very small. What is needed to see them?",
+   "optionsMs": [
+    "mikroskop",
+    "cermin mata hitam",
+    "teleskop",
+    "cermin"
+   ],
+   "optionsEn": [
+    "microscope",
+    "sunglasses",
+    "telescope",
+    "mirror"
+   ]
+  },
+  {
+   "q": "哪一项正确地配对了器官和功能？",
+   "options": [
+    "输卵管 — 产生精液",
+    "子宫 — 产生精子",
+    "睾丸 — 胎儿成长",
+    "卵巢 — 产生卵子"
+   ],
+   "marks": 1,
+   "py": "nǎ yí xiàng zhèng què de pèi duì le qì guān hé gōng néng",
+   "optionsPy": [
+    "shū luǎn guǎn chǎn shēng jīng yè",
+    "zi gōng chǎn shēng jīng zi",
+    "gāo wán tāi ér chéng zhǎng",
+    "luǎn cháo chǎn shēng luǎn zi"
+   ],
+   "ms": "Padanan organ dan fungsi manakah betul?",
+   "en": "Which organ and function are correctly matched?",
+   "optionsMs": [
+    "tiub Fallopio — menghasilkan air mani",
+    "rahim — menghasilkan sperma",
+    "testis — fetus membesar",
+    "ovari — menghasilkan ovum"
+   ],
+   "optionsEn": [
+    "Fallopian tube — produces semen",
+    "uterus — produces sperm",
+    "testis — foetus grows",
+    "ovary — produces ova"
+   ]
+  },
+  {
+   "q": "卵子离开卵巢后，按照顺序会经过哪里？",
+   "options": [
+    "阴道 → 输卵管",
+    "输卵管 → 子宫",
+    "睾丸 → 子宫",
+    "子宫 → 输卵管"
+   ],
+   "marks": 1,
+   "py": "luǎn zi lí kāi luǎn cháo hòu àn zhào shùn xù huì jīng guò nǎ lǐ",
+   "optionsPy": [
+    "yīn dào shū luǎn guǎn",
+    "shū luǎn guǎn zi gōng",
+    "gāo wán zi gōng",
+    "zi gōng shū luǎn guǎn"
+   ],
+   "ms": "Selepas keluar dari ovari, ovum melalui apa mengikut urutan?",
+   "en": "After leaving the ovary, where does the ovum go in order?",
+   "optionsMs": [
+    "faraj → tiub Fallopio",
+    "tiub Fallopio → rahim",
+    "testis → rahim",
+    "rahim → tiub Fallopio"
+   ],
+   "optionsEn": [
+    "vagina → Fallopian tube",
+    "Fallopian tube → uterus",
+    "testis → uterus",
+    "uterus → Fallopian tube"
+   ]
+  },
+  {
+   "q": "一般上，成年女性的两侧卵巢每隔多少天会交替产生一个卵子？",
+   "options": [
+    "28 天",
+    "14 天",
+    "365 天",
+    "7 天"
+   ],
+   "marks": 1,
+   "py": "yì bān shàng chéng nián nǚ xìng de liǎng cè luǎn cháo měi gé duō shǎo tiān huì jiāo tì chǎn shēng yí gè luǎn zi",
+   "optionsPy": [
+    "tiān",
+    "tiān",
+    "tiān",
+    "tiān"
+   ],
+   "ms": "Secara umumnya, setiap berapa hari kedua-dua ovari wanita dewasa menghasilkan satu ovum secara bergilir-gilir?",
+   "en": "Generally, every how many days do the two ovaries of an adult woman take turns to release one egg?",
+   "optionsMs": [
+    "28 hari",
+    "14 hari",
+    "365 hari",
+    "7 hari"
+   ],
+   "optionsEn": [
+    "28 days",
+    "14 days",
+    "365 days",
+    "7 days"
+   ]
+  },
+  {
+   "q": "一名女性的两条输卵管都阻塞了。最可能会发生什么情况？",
+   "options": [
+    "身体不能消化食物",
+    "子宫会变成两个",
+    "卵巢不能产生卵子",
+    "卵子不能到达子宫，很难怀孕"
+   ],
+   "marks": 1,
+   "py": "yī míng nǚ xìng de liǎng tiáo shū luǎn guǎn dōu zǔ sè le zuì kě néng huì fā shēng shén me qíng kuàng",
+   "optionsPy": [
+    "shēn tǐ bù néng xiāo huà shí wù",
+    "zi gōng huì biàn chéng liǎng gè",
+    "luǎn cháo bù néng chǎn shēng luǎn zi",
+    "luǎn zi bù néng dào dá zi gōng hěn nán huái yùn"
+   ],
+   "ms": "Kedua-dua tiub Fallopio seorang wanita tersumbat. Apakah yang mungkin berlaku?",
+   "en": "Both of a woman's Fallopian tubes are blocked. What will most likely happen?",
+   "optionsMs": [
+    "badan tidak dapat mencerna makanan",
+    "rahim menjadi dua",
+    "ovari tidak menghasilkan ovum",
+    "ovum tidak sampai ke rahim, sukar hamil"
+   ],
+   "optionsEn": [
+    "the body cannot digest food",
+    "the uterus becomes two",
+    "the ovaries stop producing ova",
+    "the ovum can't reach the uterus, so pregnancy is hard"
+   ]
+  },
+  {
+   "q": "有人要触摸你身体的隐私部位，让你感到不舒服。你应该怎样做？",
+   "options": [
+    "不说话，也不告诉别人",
+    "大声说“不”，离开并告诉信任的大人",
+    "答应保守秘密",
+    "跟着那个人走"
+   ],
+   "marks": 1,
+   "py": "yǒu rén yào chù mō nǐ shēn tǐ de yǐn sī bù wèi ràng nǐ gǎn dào bù shū fú nǐ yīng gāi zěn yàng zuò",
+   "optionsPy": [
+    "bù shuō huà yě bú gào sù bié rén",
+    "dà shēng shuō bù lí kāi bìng gào sù xìn rèn de dà rén",
+    "dā yìng bǎo shǒu mì mì",
+    "gēn zhe nà ge rén zǒu"
+   ],
+   "ms": "Seseorang mahu menyentuh bahagian sulit kamu dan kamu tidak selesa. Apakah yang patut dibuat?",
+   "en": "Someone wants to touch your private parts and you feel uncomfortable. What should you do?",
+   "optionsMs": [
+    "diam dan jangan beritahu sesiapa",
+    "kata \"tidak\", pergi dan beritahu orang dewasa yang dipercayai",
+    "berjanji merahsiakannya",
+    "ikut orang itu"
+   ],
+   "optionsEn": [
+    "keep quiet and tell no one",
+    "say \"no\", leave and tell a trusted adult",
+    "promise to keep it secret",
+    "go with the person"
+   ]
+  },
+  {
+   "q": "如果男性的睾丸不能产生精子，对繁殖会有什么影响？",
+   "options": [
+    "胎儿会长得更大",
+    "卵子会自己变成胎儿",
+    "卵子不能受精",
+    "没有任何影响"
+   ],
+   "marks": 1,
+   "py": "rú guǒ nán xìng de gāo wán bù néng chǎn shēng jīng zi duì fán zhí huì yǒu shén me yǐng xiǎng",
+   "optionsPy": [
+    "tāi ér huì zhǎng de gèng dà",
+    "luǎn zi huì zì jǐ biàn chéng tāi ér",
+    "luǎn zi bù néng shòu jīng",
+    "méi yǒu rèn hé yǐng xiǎng"
+   ],
+   "ms": "Jika testis tidak dapat menghasilkan sperma, apakah kesannya kepada pembiakan?",
+   "en": "If the testes cannot produce sperm, how is reproduction affected?",
+   "optionsMs": [
+    "fetus lebih besar",
+    "ovum menjadi fetus sendiri",
+    "ovum tidak dapat disenyawakan",
+    "tiada kesan"
+   ],
+   "optionsEn": [
+    "the foetus grows bigger",
+    "the ovum becomes a foetus alone",
+    "the ovum cannot be fertilised",
+    "there is no effect"
+   ]
+  },
+  {
+   "q": "医生用超声仪看到一个胎儿。根据什么可以知道胎儿是男孩？",
+   "options": [
+    "看到男性的生殖器官",
+    "看到胎儿在睡觉",
+    "看到胎儿的手指",
+    "看到胎儿的头发"
+   ],
+   "marks": 1,
+   "py": "yī shēng yòng chāo shēng yí kàn dào yí gè tāi ér gēn jù shén me kě yǐ zhī dào tāi ér shì nán hái",
+   "optionsPy": [
+    "kàn dào nán xìng de shēng zhí qì guān",
+    "kàn dào tāi ér zài shuì jiào",
+    "kàn dào tāi ér de shǒu zhǐ",
+    "kàn dào tāi ér de tóu fa"
+   ],
+   "ms": "Doktor melihat fetus dengan pengimbas ultrabunyi. Bagaimanakah diketahui fetus itu lelaki?",
+   "en": "A doctor sees a foetus on ultrasound. How can the doctor tell it is a boy?",
+   "optionsMs": [
+    "nampak organ pembiakan lelaki",
+    "nampak fetus tidur",
+    "nampak jari fetus",
+    "nampak rambut fetus"
+   ],
+   "optionsEn": [
+    "male reproductive organs are seen",
+    "the foetus is asleep",
+    "the foetus's fingers are seen",
+    "the foetus's hair is seen"
+   ]
+  }
+ ]
+}

@@ -358,7 +358,7 @@
       if (canSay) { t.type = 'button'; t.addEventListener('click', () => speak(BM ? { ms: k.ms + '. ' + k.m } : k, t)); }
       grid.append(t);
     });
-    app.append(el('section', 'n-card', el('h2', 'n-h', pic('old-key'), en ? 'Key words · Kata kunci' : 'Kata kunci'), grid));
+    if (grid.childElementCount) app.append(el('section', 'n-card', el('h2', 'n-h', pic('old-key'), en ? 'Key words · Kata kunci' : 'Kata kunci'), grid));
 
     const uji = el('section', 'n-card n-ujian', el('h2', 'n-h', pic('brain'), en ? 'Try this · Cuba jawab' : 'Cuba jawab'));
     ikut('u', b.uji).forEach(u => uji.append(el('div', 'n-uji', line(u.q),
@@ -420,7 +420,9 @@
     };
     if (notaDibaca(bacaTanda(kid.nama).n, kunci)) { siap(false); return; }
 
-    const perlu = M.NOTA_SAAT || 15, bhg = [...app.querySelectorAll('.n-sec, .n-ujian')];
+    // Nota pendek (contohnya 1 bahagian + Cuba jawab): masa setiap bahagian ditambah supaya jumlahnya sekurang-kurangnya NOTA_JUMLAH.
+    const bhg = [...app.querySelectorAll('.n-sec, .n-ujian')];
+    const perlu = Math.max(M.NOTA_SAAT || 15, Math.ceil((M.NOTA_JUMLAH || 0) / bhg.length));
     const kMaju = 'notaMaju.' + kid.nama.toLowerCase();
     let maju = {};
     try { maju = JSON.parse(store.get(kMaju)) || {}; } catch (e) { /* mula semula */ }
@@ -470,7 +472,7 @@
   const skrip = src => new Promise(ok => { const x = document.createElement('script'); x.src = src; x.onload = x.onerror = ok; document.head.append(x); });
   // Nota yang ada animasi: tambah id di sini selepas membuat nota/animasi/<id>.js.
   const ANIM = ['sains-tahun-3'].includes(id) ? skrip('assets/animasi.js?v=20261223d').then(() => skrip('nota/animasi/' + id + '.js?v=20261223d')) : null;
-  Promise.all([fetch('nota/' + id + '.json?v=20261223r').then(r => { if (!r.ok) throw 0; return r.json(); }), ANIM]).then(x => render(x[0])).catch(e => {
+  Promise.all([fetch('nota/' + id + '.json?v=20261229b').then(r => { if (!r.ok) throw 0; return r.json(); }), ANIM]).then(x => render(x[0])).catch(e => {
     if (e) console.error(e);
     document.getElementById('title').textContent = 'Nota tidak dijumpai';
     app.append(el('div', 'empty', 'Nota tidak dapat dimuatkan. Cuba muat semula.'));

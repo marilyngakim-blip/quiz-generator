@@ -1,0 +1,628 @@
+{
+ "id": "sains-tahun-6-bab-07-hari-2",
+ "title": "Sains Tahun 6 (Bab 07 Hari 2)",
+ "createdAt": "2026-12-29T03:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "小狗 5 秒跑 30 米。它的速度是多少？",
+   "options": [
+    "35 m/s",
+    "25 m/s",
+    "150 m/s",
+    "6 m/s"
+   ],
+   "marks": 1,
+   "py": "xiǎo gǒu miǎo pǎo mǐ tā de sù dù shì duō shǎo",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Anjing berlari 30 m dalam 5 s. Berapakah lajunya?",
+   "en": "A dog runs 30 m in 5 s. What is its speed?",
+   "optionsMs": [
+    "35 m/s",
+    "25 m/s",
+    "150 m/s",
+    "6 m/s"
+   ],
+   "optionsEn": [
+    "35 m/s",
+    "25 m/s",
+    "150 m/s",
+    "6 m/s"
+   ]
+  },
+  {
+   "q": "知道距离和速度，怎样计算时间？",
+   "options": [
+    "距离 ÷ 速度",
+    "速度 ÷ 距离",
+    "距离 × 速度",
+    "距离 − 速度"
+   ],
+   "marks": 1,
+   "py": "zhī dào jù lí hé sù dù zěn yàng jì suàn shí jiān",
+   "optionsPy": [
+    "jù lí sù dù",
+    "sù dù jù lí",
+    "jù lí sù dù",
+    "jù lí sù dù"
+   ],
+   "ms": "Bagaimanakah mengira masa jika jarak dan laju diketahui?",
+   "en": "How do we find time from distance and speed?",
+   "optionsMs": [
+    "jarak ÷ laju",
+    "laju ÷ jarak",
+    "jarak × laju",
+    "jarak − laju"
+   ],
+   "optionsEn": [
+    "distance ÷ speed",
+    "speed ÷ distance",
+    "distance × speed",
+    "distance − speed"
+   ]
+  },
+  {
+   "q": "计算时，速度是 m/s，时间应该用什么单位？",
+   "options": [
+    "天",
+    "分钟",
+    "小时",
+    "秒"
+   ],
+   "marks": 1,
+   "py": "jì suàn shí sù dù shì shí jiān yīng gāi yòng shén me dān wèi",
+   "optionsPy": [
+    "tiān",
+    "fēn zhōng",
+    "xiǎo shí",
+    "miǎo"
+   ],
+   "ms": "Jika laju dalam m/s, masa mesti dalam unit apa?",
+   "en": "If speed is in m/s, which unit must time be in?",
+   "optionsMs": [
+    "hari",
+    "minit",
+    "jam",
+    "saat"
+   ],
+   "optionsEn": [
+    "days",
+    "minutes",
+    "hours",
+    "seconds"
+   ]
+  },
+  {
+   "q": "速度的公式是什么？",
+   "options": [
+    "速度 = 距离 × 时间",
+    "速度 = 距离 ＋ 时间",
+    "速度 = 距离 ÷ 时间",
+    "速度 = 时间 ÷ 距离"
+   ],
+   "marks": 1,
+   "py": "sù dù de gōng shì shì shén me",
+   "optionsPy": [
+    "sù dù jù lí shí jiān",
+    "sù dù jù lí shí jiān",
+    "sù dù jù lí shí jiān",
+    "sù dù shí jiān jù lí"
+   ],
+   "ms": "Apakah rumus laju?",
+   "en": "What is the formula for speed?",
+   "optionsMs": [
+    "Laju = jarak × masa",
+    "Laju = jarak + masa",
+    "Laju = jarak ÷ masa",
+    "Laju = masa ÷ jarak"
+   ],
+   "optionsEn": [
+    "Speed = distance × time",
+    "Speed = distance + time",
+    "Speed = distance ÷ time",
+    "Speed = time ÷ distance"
+   ]
+  },
+  {
+   "q": "犀牛 2 小时能奔跑 100 公里。犀牛的速度是多少？",
+   "options": [
+    "102 km/j",
+    "200 km/j",
+    "50 km/j",
+    "98 km/j"
+   ],
+   "marks": 1,
+   "py": "xī niú xiǎo shí néng bēn pǎo gōng lǐ xī niú de sù dù shì duō shao",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Badak sumbu boleh berlari 100 km dalam 2 jam. Berapakah lajunya?",
+   "en": "A rhino can run 100 km in 2 hours. What is its speed?",
+   "optionsMs": [
+    "102 km/j",
+    "200 km/j",
+    "50 km/j",
+    "98 km/j"
+   ],
+   "optionsEn": [
+    "102 km/h",
+    "200 km/h",
+    "50 km/h",
+    "98 km/h"
+   ]
+  },
+  {
+   "q": "知道速度和时间，怎样计算距离？",
+   "options": [
+    "时间 ÷ 速度",
+    "速度 ÷ 时间",
+    "速度 + 时间",
+    "速度 × 时间"
+   ],
+   "marks": 1,
+   "py": "zhī dào sù dù hé shí jiān zěn yàng jì suàn jù lí",
+   "optionsPy": [
+    "shí jiān sù dù",
+    "sù dù shí jiān",
+    "sù dù shí jiān",
+    "sù dù shí jiān"
+   ],
+   "ms": "Bagaimanakah mengira jarak jika laju dan masa diketahui?",
+   "en": "How do we find distance from speed and time?",
+   "optionsMs": [
+    "masa ÷ laju",
+    "laju ÷ masa",
+    "laju + masa",
+    "laju × masa"
+   ],
+   "optionsEn": [
+    "time ÷ speed",
+    "speed ÷ time",
+    "speed + time",
+    "speed × time"
+   ]
+  },
+  {
+   "q": "蚂蚁 10 秒爬了 20 cm。它的速度是多少？",
+   "options": [
+    "30 cm/s",
+    "200 cm/s",
+    "2 cm/s",
+    "10 cm/s"
+   ],
+   "marks": 1,
+   "py": "mǎ yǐ miǎo pá le tā de sù dù shì duō shǎo",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Semut merayap 20 cm dalam 10 s. Berapakah lajunya?",
+   "en": "An ant crawls 20 cm in 10 s. What is its speed?",
+   "optionsMs": [
+    "30 cm/s",
+    "200 cm/s",
+    "2 cm/s",
+    "10 cm/s"
+   ],
+   "optionsEn": [
+    "30 cm/s",
+    "200 cm/s",
+    "2 cm/s",
+    "10 cm/s"
+   ]
+  },
+  {
+   "q": "火车以 100 km/j 走 300 km，需要多少小时？",
+   "options": [
+    "30 小时",
+    "3 小时",
+    "4 小时",
+    "2 小时"
+   ],
+   "marks": 1,
+   "py": "huǒ chē yǐ zǒu xū yào duō shǎo xiǎo shí",
+   "optionsPy": [
+    "xiǎo shí",
+    "xiǎo shí",
+    "xiǎo shí",
+    "xiǎo shí"
+   ],
+   "ms": "Kereta api 100 km/j menempuh 300 km. Berapa jam?",
+   "en": "A train at 100 km/h covers 300 km. How many hours?",
+   "optionsMs": [
+    "30 jam",
+    "3 jam",
+    "4 jam",
+    "2 jam"
+   ],
+   "optionsEn": [
+    "30 hours",
+    "3 hours",
+    "4 hours",
+    "2 hours"
+   ]
+  },
+  {
+   "q": "马 3 小时能奔跑 240 公里。马的速度是多少？",
+   "options": [
+    "120 km/j",
+    "80 km/j",
+    "60 km/j",
+    "720 km/j"
+   ],
+   "marks": 1,
+   "py": "mǎ xiǎo shí néng bēn pǎo gōng lǐ mǎ de sù dù shì duō shao",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Kuda boleh berlari 240 km dalam 3 jam. Berapakah lajunya?",
+   "en": "A horse can run 240 km in 3 hours. What is its speed?",
+   "optionsMs": [
+    "120 km/j",
+    "80 km/j",
+    "60 km/j",
+    "720 km/j"
+   ],
+   "optionsEn": [
+    "120 km/h",
+    "80 km/h",
+    "60 km/h",
+    "720 km/h"
+   ]
+  },
+  {
+   "q": "巴士以 60 km/j 行驶 2 小时。它走了多远？",
+   "options": [
+    "120 km",
+    "62 km",
+    "58 km",
+    "30 km"
+   ],
+   "marks": 1,
+   "py": "bā shì yǐ xíng shǐ xiǎo shí tā zǒu le duō yuǎn",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Bas bergerak 60 km/j selama 2 jam. Berapakah jaraknya?",
+   "en": "A bus travels at 60 km/h for 2 hours. How far does it go?",
+   "optionsMs": [
+    "120 km",
+    "62 km",
+    "58 km",
+    "30 km"
+   ],
+   "optionsEn": [
+    "120 km",
+    "62 km",
+    "58 km",
+    "30 km"
+   ]
+  },
+  {
+   "q": "一只乌龟每秒移动 8 厘米。它在 2 分钟内能移动多远？",
+   "options": [
+    "960 厘米",
+    "480 厘米",
+    "96 厘米",
+    "16 厘米"
+   ],
+   "marks": 1,
+   "py": "yì zhī wū guī měi miǎo yí dòng lí mǐ tā zài fēn zhōng nèi néng yí dòng duō yuǎn",
+   "optionsPy": [
+    "lí mǐ",
+    "lí mǐ",
+    "lí mǐ",
+    "lí mǐ"
+   ],
+   "ms": "Seekor kura-kura bergerak 8 cm sesaat. Berapa jauhkah ia bergerak dalam 2 minit?",
+   "en": "A tortoise moves 8 cm per second. How far does it move in 2 minutes?",
+   "optionsMs": [
+    "960 cm",
+    "480 cm",
+    "96 cm",
+    "16 cm"
+   ],
+   "optionsEn": [
+    "960 cm",
+    "480 cm",
+    "96 cm",
+    "16 cm"
+   ]
+  },
+  {
+   "q": "纹嘉以 30 km/j 的平均速度骑自行车 15 公里。她骑了多长时间？",
+   "options": [
+    "45 小时",
+    "0.5 小时",
+    "1.5 小时",
+    "2 小时"
+   ],
+   "marks": 1,
+   "py": "wén jiā yǐ de píng jūn sù dù qí zì xíng chē gōng lǐ tā qí le duō cháng shí jiān",
+   "optionsPy": [
+    "xiǎo shí",
+    "xiǎo shí",
+    "xiǎo shí",
+    "xiǎo shí"
+   ],
+   "ms": "Wenjia berbasikal sejauh 15 km dengan laju purata 30 km/j. Berapa lamakah dia berbasikal?",
+   "en": "Wenjia cycles 15 km at an average speed of 30 km/h. How long does she cycle?",
+   "optionsMs": [
+    "45 jam",
+    "0.5 jam",
+    "1.5 jam",
+    "2 jam"
+   ],
+   "optionsEn": [
+    "45 hours",
+    "0.5 hour",
+    "1.5 hours",
+    "2 hours"
+   ]
+  },
+  {
+   "q": "美仪跑步的平均速度是 8 km/j。她跑 12 km 需要多长时间？",
+   "options": [
+    "2 小时",
+    "4 小时",
+    "1.5 小时",
+    "1 小时"
+   ],
+   "marks": 1,
+   "py": "měi yí pǎo bù de píng jūn sù dù shì tā pǎo xū yào duō cháng shí jiān",
+   "optionsPy": [
+    "xiǎo shí",
+    "xiǎo shí",
+    "xiǎo shí",
+    "xiǎo shí"
+   ],
+   "ms": "Laju purata Meiyi 8 km/j. Berapa lamakah untuk 12 km?",
+   "en": "Meiyi runs at 8 km/h on average. How long does 12 km take?",
+   "optionsMs": [
+    "2 jam",
+    "4 jam",
+    "1.5 jam",
+    "1 jam"
+   ],
+   "optionsEn": [
+    "2 hours",
+    "4 hours",
+    "1.5 hours",
+    "1 hour"
+   ]
+  },
+  {
+   "q": "货车上午 9:00 出发，以 60 km/j 行驶 150 km。它什么时候到达？",
+   "options": [
+    "上午 11:00",
+    "上午 10:30",
+    "中午 12:00",
+    "上午 11:30"
+   ],
+   "marks": 1,
+   "py": "huò chē shàng wǔ chū fā yǐ xíng shǐ tā shén me shí hòu dào dá",
+   "optionsPy": [
+    "shàng wǔ",
+    "shàng wǔ",
+    "zhōng wǔ",
+    "shàng wǔ"
+   ],
+   "ms": "Lori bertolak 9:00 pagi, 60 km/j sejauh 150 km. Pukul berapa sampai?",
+   "en": "A lorry leaves at 9:00 a.m. at 60 km/h for 150 km. When does it arrive?",
+   "optionsMs": [
+    "11:00 pagi",
+    "10:30 pagi",
+    "12:00 tengah hari",
+    "11:30 pagi"
+   ],
+   "optionsEn": [
+    "11:00 a.m.",
+    "10:30 a.m.",
+    "12:00 noon",
+    "11:30 a.m."
+   ]
+  },
+  {
+   "q": "P 玩具车在 1 分钟内移动了 90 米。P 玩具车的速度是多少？",
+   "options": [
+    "0.5 m/s",
+    "90 m/s",
+    "9 m/s",
+    "1.5 m/s"
+   ],
+   "marks": 1,
+   "py": "wán jù chē zài fēn zhōng nèi yí dòng le mǐ wán jù chē de sù dù shì duō shao",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Kereta mainan P bergerak 90 m dalam 1 minit. Berapakah lajunya?",
+   "en": "Toy car P moves 90 m in 1 minute. What is its speed?",
+   "optionsMs": [
+    "0.5 m/s",
+    "90 m/s",
+    "9 m/s",
+    "1.5 m/s"
+   ],
+   "optionsEn": [
+    "0.5 m/s",
+    "90 m/s",
+    "9 m/s",
+    "1.5 m/s"
+   ]
+  },
+  {
+   "q": "一只壁虎爬墙的速度是 25 cm/s。在 5 秒内，壁虎能爬多远？",
+   "options": [
+    "30 cm",
+    "125 cm",
+    "5 cm",
+    "20 cm"
+   ],
+   "marks": 1,
+   "py": "yì zhī bì hǔ pá qiáng de sù dù shì zài miǎo nèi bì hǔ néng pá duō yuǎn",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Seekor cicak memanjat dinding pada laju 25 cm/s. Berapa jauhkah ia memanjat dalam 5 saat?",
+   "en": "A gecko climbs a wall at 25 cm/s. How far does it climb in 5 seconds?",
+   "optionsMs": [
+    "30 cm",
+    "125 cm",
+    "5 cm",
+    "20 cm"
+   ],
+   "optionsEn": [
+    "30 cm",
+    "125 cm",
+    "5 cm",
+    "20 cm"
+   ]
+  },
+  {
+   "q": "从家到学校 3 km。骑自行车 12 km/j，走路 4 km/j。骑车比走路少用多少时间？",
+   "options": [
+    "45 分钟",
+    "30 分钟",
+    "60 分钟",
+    "15 分钟"
+   ],
+   "marks": 1,
+   "py": "cóng jiā dào xué xiào qí zì xíng chē zǒu lù qí chē bǐ zǒu lù shǎo yòng duō shǎo shí jiān",
+   "optionsPy": [
+    "fēn zhōng",
+    "fēn zhōng",
+    "fēn zhōng",
+    "fēn zhōng"
+   ],
+   "ms": "Rumah ke sekolah 3 km. Basikal 12 km/j, berjalan 4 km/j. Berapa masa dijimatkan dengan basikal?",
+   "en": "School is 3 km away. Cycling is 12 km/h, walking 4 km/h. How much time does cycling save?",
+   "optionsMs": [
+    "45 minit",
+    "30 minit",
+    "60 minit",
+    "15 minit"
+   ],
+   "optionsEn": [
+    "45 minutes",
+    "30 minutes",
+    "60 minutes",
+    "15 minutes"
+   ]
+  },
+  {
+   "q": "一艘轮船上午 7:00 从 A 小岛出发，以 60 km/j 的速度航行 240 公里到 B 小岛。它会在什么时刻到达？",
+   "options": [
+    "下午 1:00",
+    "上午 10:00",
+    "上午 11:00",
+    "上午 9:00"
+   ],
+   "marks": 1,
+   "py": "yì sōu lún chuán shàng wǔ cóng xiǎo dǎo chū fā yǐ de sù dù háng xíng gōng lǐ dào xiǎo dǎo tā huì zài shén me shí kè dào dá",
+   "optionsPy": [
+    "xià wǔ",
+    "shàng wǔ",
+    "shàng wǔ",
+    "shàng wǔ"
+   ],
+   "ms": "Sebuah kapal bertolak dari Pulau A pada 7:00 pagi dan belayar 240 km ke Pulau B pada laju 60 km/j. Pukul berapakah ia tiba?",
+   "en": "A ship leaves Island A at 7:00 a.m. and sails 240 km to Island B at 60 km/h. When does it arrive?",
+   "optionsMs": [
+    "1:00 petang",
+    "10:00 pagi",
+    "11:00 pagi",
+    "9:00 pagi"
+   ],
+   "optionsEn": [
+    "1:00 p.m.",
+    "10:00 a.m.",
+    "11:00 a.m.",
+    "9:00 a.m."
+   ]
+  },
+  {
+   "q": "犀牛 2 小时跑 100 公里，马 3 小时跑 240 公里。树懒要赶时间，应该请谁帮忙？",
+   "options": [
+    "马，因为马的速度较快",
+    "马，因为它所用的时间较长",
+    "犀牛，因为它跑的距离较短",
+    "犀牛，因为它所用的时间较短"
+   ],
+   "marks": 1,
+   "py": "xī niú xiǎo shí pǎo gōng lǐ mǎ xiǎo shí pǎo gōng lǐ shù lǎn yào gǎn shí jiān yīng gāi qǐng shuí bāng máng",
+   "optionsPy": [
+    "mǎ yīn wèi mǎ de sù dù jiào kuài",
+    "mǎ yīn wèi tā suǒ yòng de shí jiān jiào cháng",
+    "xī niú yīn wèi tā pǎo de jù lí jiào duǎn",
+    "xī niú yīn wèi tā suǒ yòng de shí jiān jiào duǎn"
+   ],
+   "ms": "Badak sumbu berlari 100 km dalam 2 jam, kuda berlari 240 km dalam 3 jam. Sloth sedang tergesa-gesa. Siapakah yang patut diminta bantuan?",
+   "en": "A rhino runs 100 km in 2 hours and a horse runs 240 km in 3 hours. The sloth is in a hurry. Whom should it ask for help?",
+   "optionsMs": [
+    "Kuda, kerana lajunya lebih tinggi",
+    "Kuda, kerana masanya lebih lama",
+    "Badak sumbu, kerana jaraknya lebih pendek",
+    "Badak sumbu, kerana masanya lebih singkat"
+   ],
+   "optionsEn": [
+    "The horse, because it is faster",
+    "The horse, because it takes more time",
+    "The rhino, because it runs a shorter distance",
+    "The rhino, because it takes less time"
+   ]
+  },
+  {
+   "q": "P 车 2 小时走 140 km，Q 车 3 小时走 180 km。两辆车同时出发去 420 km 外的城市，哪一辆先到？早几小时？",
+   "options": [
+    "P 车，早 1 小时",
+    "Q 车，早 2 小时",
+    "Q 车，早 1 小时",
+    "P 车，早 2 小时"
+   ],
+   "marks": 1,
+   "py": "chē xiǎo shí zǒu chē xiǎo shí zǒu liǎng liàng chē tóng shí chū fā qù wài de chéng shì nǎ yí liàng xiān dào zǎo jǐ xiǎo shí",
+   "optionsPy": [
+    "chē zǎo xiǎo shí",
+    "chē zǎo xiǎo shí",
+    "chē zǎo xiǎo shí",
+    "chē zǎo xiǎo shí"
+   ],
+   "ms": "Kereta P 140 km dalam 2 jam, Q 180 km dalam 3 jam. Untuk 420 km, yang manakah sampai dahulu dan berapa jam awal?",
+   "en": "Car P does 140 km in 2 h, Q 180 km in 3 h. For 420 km, which arrives first and by how many hours?",
+   "optionsMs": [
+    "P, 1 jam awal",
+    "Q, 2 jam awal",
+    "Q, 1 jam awal",
+    "P, 2 jam awal"
+   ],
+   "optionsEn": [
+    "P, 1 hour earlier",
+    "Q, 2 hours earlier",
+    "Q, 1 hour earlier",
+    "P, 2 hours earlier"
+   ]
+  }
+ ]
+}

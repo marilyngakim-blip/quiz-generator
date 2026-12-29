@@ -1,0 +1,320 @@
+{
+ "id": "sains-tahun-3-bab-07-hari-1",
+ "title": "Sains Tahun 3 (Bab 07 Hari 1)",
+ "createdAt": "2026-12-29T03:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "图中显示 A 球和 B 球在水中的情况。哪一个球的密度大于水？",
+   "options": [
+    "B 球",
+    "A 球和 B 球",
+    "A 球",
+    "两个球都不是"
+   ],
+   "marks": 1,
+   "py": "tú zhōng xiǎn shì qiú hé qiú zài shuǐ zhōng de qíng kuàng nǎ yí gè qiú de mì dù dà yú shuǐ",
+   "optionsPy": [
+    "qiú",
+    "qiú hé qiú",
+    "qiú",
+    "liǎng gè qiú dōu bú shì"
+   ],
+   "ms": "Rajah menunjukkan bola A dan bola B di dalam air. Bola manakah lebih tumpat daripada air?",
+   "en": "The diagram shows ball A and ball B in water. Which ball is denser than water?",
+   "optionsMs": [
+    "Bola B",
+    "Bola A dan bola B",
+    "Bola A",
+    "Kedua-dua bola bukan"
+   ],
+   "optionsEn": [
+    "Ball B",
+    "Both balls",
+    "Ball A",
+    "Neither ball"
+   ],
+   "image": "img/sains-tahun-3/S10_Q14.png"
+  },
+  {
+   "q": "下列哪一种物体在水中是浮的？",
+   "options": [
+    "木塞",
+    "砝码",
+    "硬币",
+    "螺钉"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yì zhǒng wù tǐ zài shuǐ zhōng shì fú de",
+   "optionsPy": [
+    "mù sāi",
+    "fǎ mǎ",
+    "yìng bì",
+    "luó dīng"
+   ],
+   "ms": "Antara berikut, objek manakah terapung di dalam air?",
+   "en": "Which of the following objects floats in water?",
+   "optionsMs": [
+    "Gabus",
+    "Pemberat",
+    "Duit syiling",
+    "Skru"
+   ],
+   "optionsEn": [
+    "Cork",
+    "Weight",
+    "Coin",
+    "Screw"
+   ]
+  },
+  {
+   "q": "把冰块放入水中，冰块会怎样？",
+   "options": [
+    "粘在杯底不动",
+    "浮在水面",
+    "马上变成水蒸气",
+    "沉入水底"
+   ],
+   "marks": 1,
+   "py": "bǎ bīng kuài fàng rù shuǐ zhōng bīng kuài huì zěn yàng",
+   "optionsPy": [
+    "zhān zài bēi dǐ bú dòng",
+    "fú zài shuǐ miàn",
+    "mǎ shàng biàn chéng shuǐ zhēng qì",
+    "chén rù shuǐ dǐ"
+   ],
+   "ms": "Apakah yang berlaku apabila ketulan ais dimasukkan ke dalam air?",
+   "en": "What happens when ice cubes are put into water?",
+   "optionsMs": [
+    "Melekat di dasar gelas",
+    "Terapung di permukaan air",
+    "Terus menjadi wap air",
+    "Tenggelam ke dasar"
+   ],
+   "optionsEn": [
+    "They stick to the bottom of the glass",
+    "They float on the surface",
+    "They turn into steam at once",
+    "They sink to the bottom"
+   ]
+  },
+  {
+   "q": "物体往下落入水中的现象叫作什么？",
+   "options": [
+    "蒸发",
+    "浮",
+    "沉",
+    "溶解"
+   ],
+   "marks": 1,
+   "py": "wù tǐ wǎng xià luò rù shuǐ zhōng de xiàn xiàng jiào zuò shén me",
+   "optionsPy": [
+    "zhēng fā",
+    "fú",
+    "chén",
+    "róng jiě"
+   ],
+   "ms": "Fenomena objek turun ke dalam air dipanggil apa?",
+   "en": "What do we call it when an object goes down in water?",
+   "optionsMs": [
+    "Menyejat",
+    "Terapung",
+    "Tenggelam",
+    "Melarut"
+   ],
+   "optionsEn": [
+    "Evaporating",
+    "Floating",
+    "Sinking",
+    "Dissolving"
+   ]
+  },
+  {
+   "q": "物体停留在水面上的现象叫作什么？",
+   "options": [
+    "溶解",
+    "沉",
+    "浮",
+    "结冰"
+   ],
+   "marks": 1,
+   "py": "wù tǐ tíng liú zài shuǐ miàn shàng de xiàn xiàng jiào zuò shén me",
+   "optionsPy": [
+    "róng jiě",
+    "chén",
+    "fú",
+    "jié bīng"
+   ],
+   "ms": "Objek yang berada di permukaan air dipanggil apa?",
+   "en": "What do we call it when an object stays on the water surface?",
+   "optionsMs": [
+    "larut",
+    "tenggelam",
+    "terapung",
+    "membeku"
+   ],
+   "optionsEn": [
+    "dissolving",
+    "sinking",
+    "floating",
+    "freezing"
+   ]
+  },
+  {
+   "q": "把一块会沉的橡皮切成两半，再放进水里。两块橡皮会怎样？",
+   "options": [
+    "两块都溶解",
+    "两块都浮",
+    "一块沉，一块浮",
+    "两块都沉"
+   ],
+   "marks": 1,
+   "py": "bǎ yí kuài huì chén de xiàng pí qiē chéng liǎng bàn zài fàng jìn shuǐ lǐ liǎng kuài xiàng pí huì zěn yàng",
+   "optionsPy": [
+    "liǎng kuài dōu róng jiě",
+    "liǎng kuài dōu fú",
+    "yī kuài chén yí kuài fú",
+    "liǎng kuài dōu chén"
+   ],
+   "ms": "Sekeping pemadam yang tenggelam dipotong dua lalu dimasukkan ke dalam air. Apakah yang berlaku?",
+   "en": "An eraser that sinks is cut in half and put in water. What happens?",
+   "optionsMs": [
+    "kedua-duanya larut",
+    "kedua-duanya terapung",
+    "satu tenggelam, satu terapung",
+    "kedua-duanya tenggelam"
+   ],
+   "optionsEn": [
+    "both dissolve",
+    "both float",
+    "one sinks, one floats",
+    "both sink"
+   ]
+  },
+  {
+   "q": "羽毛会浮在水上，因为它的密度怎样？",
+   "options": [
+    "比水大",
+    "比水小",
+    "和硬币一样",
+    "和石头一样"
+   ],
+   "marks": 1,
+   "py": "yǔ máo huì fú zài shuǐ shàng yīn wèi tā de mì dù zěn yàng",
+   "optionsPy": [
+    "bǐ shuǐ dà",
+    "bǐ shuǐ xiǎo",
+    "hé yìng bì yí yàng",
+    "hé shí tou yí yàng"
+   ],
+   "ms": "Bulu terapung kerana ketumpatannya bagaimana?",
+   "en": "A feather floats because its density is what?",
+   "optionsMs": [
+    "lebih daripada air",
+    "kurang daripada air",
+    "sama dengan syiling",
+    "sama dengan batu"
+   ],
+   "optionsEn": [
+    "greater than water",
+    "less than water",
+    "the same as a coin",
+    "the same as a stone"
+   ]
+  },
+  {
+   "q": "下列哪一组物体放进水里都会沉？",
+   "options": [
+    "木塞、羽毛、冰块",
+    "硬币、螺丝钉、石头",
+    "冰块、石头、食油",
+    "硬币、羽毛、木塞"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yì zǔ wù tǐ fàng jìn shuǐ lǐ dū huì chén",
+   "optionsPy": [
+    "mù sāi yǔ máo bīng kuài",
+    "yìng bì luó sī dīng shí tou",
+    "bīng kuài shí tou shí yóu",
+    "yìng bì yǔ máo mù sāi"
+   ],
+   "ms": "Kumpulan objek manakah semuanya tenggelam dalam air?",
+   "en": "Which group of objects all sink in water?",
+   "optionsMs": [
+    "gabus, bulu, ais",
+    "syiling, skru, batu",
+    "ais, batu, minyak masak",
+    "syiling, bulu, gabus"
+   ],
+   "optionsEn": [
+    "cork, feather, ice",
+    "coin, screw, stone",
+    "ice, stone, cooking oil",
+    "coin, feather, cork"
+   ]
+  },
+  {
+   "q": "根据图，塑料瓶盖停在食油和水之间。这说明了什么？",
+   "options": [
+    "瓶盖的密度和炼乳一样",
+    "瓶盖的密度小于食油",
+    "瓶盖的密度大于水和炼乳",
+    "瓶盖的密度小于水，但大于食油"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú sù liào píng gài tíng zài shí yóu hé shuǐ zhī jiān zhè shuō míng le shén me",
+   "optionsPy": [
+    "píng gài de mì dù hé liàn rǔ yí yàng",
+    "píng gài de mì dù xiǎo yú shí yóu",
+    "píng gài de mì dù dà yú shuǐ hé liàn rǔ",
+    "píng gài de mì dù xiǎo yú shuǐ dàn dà yú shí yóu"
+   ],
+   "ms": "Berdasarkan rajah, penutup botol plastik berada di antara minyak masak dan air. Apakah yang ditunjukkan?",
+   "en": "Based on the diagram, the plastic bottle cap stays between the oil and the water. What does this show?",
+   "optionsMs": [
+    "Ketumpatan penutup botol sama dengan susu pekat",
+    "Ketumpatan penutup botol kurang daripada minyak",
+    "Ketumpatan penutup botol lebih daripada air dan susu pekat",
+    "Ketumpatan penutup botol kurang daripada air tetapi lebih daripada minyak"
+   ],
+   "optionsEn": [
+    "The cap is as dense as condensed milk",
+    "The cap is less dense than the oil",
+    "The cap is denser than water and condensed milk",
+    "The cap is less dense than water but denser than oil"
+   ],
+   "image": "img/sains-tahun-3/S10_Q9.png"
+  },
+  {
+   "q": "木块比硬币重，但木块在水中是浮的，硬币是沉的。这说明了什么？",
+   "options": [
+    "木块会吸水变轻",
+    "轻的物体一定会浮",
+    "物体的沉浮与轻重无关",
+    "重的物体一定会沉"
+   ],
+   "marks": 1,
+   "py": "mù kuài bǐ yìng bì zhòng dàn mù kuài zài shuǐ zhōng shì fú de yìng bì shì chén de zhè shuō míng le shén me",
+   "optionsPy": [
+    "mù kuài huì xī shuǐ biàn qīng",
+    "qīng de wù tǐ yí dìng huì fú",
+    "wù tǐ de chén fú yǔ qīng zhòng wú guān",
+    "zhòng de wù tǐ yí dìng huì chén"
+   ],
+   "ms": "Bongkah kayu lebih berat daripada syiling, tetapi kayu terapung dan syiling tenggelam. Apakah yang ditunjukkan?",
+   "en": "A wooden block is heavier than a coin, but the wood floats and the coin sinks. What does this show?",
+   "optionsMs": [
+    "Kayu menyerap air lalu menjadi ringan",
+    "Objek yang ringan pasti terapung",
+    "Tenggelam atau terapung tidak bergantung pada berat objek",
+    "Objek yang berat pasti tenggelam"
+   ],
+   "optionsEn": [
+    "Wood absorbs water and gets lighter",
+    "Light objects always float",
+    "Sinking or floating does not depend on weight",
+    "Heavy objects always sink"
+   ]
+  }
+ ]
+}

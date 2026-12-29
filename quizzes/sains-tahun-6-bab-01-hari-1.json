@@ -1,0 +1,631 @@
+{
+ "id": "sains-tahun-6-bab-01-hari-1",
+ "title": "Sains Tahun 6 (Bab 01 Hari 1)",
+ "createdAt": "2026-12-29T03:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "说出物体的位置随着时间的变化，运用了哪一种技能？",
+   "options": [
+    "作出操作性定义",
+    "分类",
+    "运用空间与时间的关系",
+    "作出假设"
+   ],
+   "marks": 1,
+   "py": "shuō chū wù tǐ de wèi zhì suí zhe shí jiān de biàn huà yùn yòng le nǎ yì zhǒng jì néng",
+   "optionsPy": [
+    "zuò chū cāo zuò xìng dìng yì",
+    "fēn lèi",
+    "yùn yòng kōng jiān yǔ shí jiān de guān xi",
+    "zuò chū jiǎ shè"
+   ],
+   "ms": "Menyatakan perubahan kedudukan objek mengikut masa menggunakan kemahiran apa?",
+   "en": "Describing how an object's position changes with time uses which skill?",
+   "optionsMs": [
+    "mendefinisi secara operasi",
+    "mengelas",
+    "menggunakan perhubungan ruang dan masa",
+    "membuat hipotesis"
+   ],
+   "optionsEn": [
+    "defining operationally",
+    "classifying",
+    "using space-time relationships",
+    "making a hypothesis"
+   ]
+  },
+  {
+   "q": "要知道玻璃瓶里的水有多热，应该用什么工具？",
+   "options": [
+    "量筒",
+    "温度计",
+    "秒表",
+    "弹簧秤"
+   ],
+   "marks": 1,
+   "py": "yào zhī dào bō lí píng lǐ de shuǐ yǒu duō rè yīng gāi yòng shén me gōng jù",
+   "optionsPy": [
+    "liáng tǒng",
+    "wēn dù jì",
+    "miǎo biǎo",
+    "tán huáng chèng"
+   ],
+   "ms": "Alat apakah untuk mengetahui suhu air di dalam botol?",
+   "en": "Which tool tells how hot the water in the bottle is?",
+   "optionsMs": [
+    "silinder penyukat",
+    "termometer",
+    "jam randik",
+    "neraca spring"
+   ],
+   "optionsEn": [
+    "measuring cylinder",
+    "thermometer",
+    "stopwatch",
+    "spring balance"
+   ]
+  },
+  {
+   "q": "根据资料说出接下来可能发生的事。这是哪一种技能？",
+   "options": [
+    "预测",
+    "分类",
+    "沟通",
+    "观察"
+   ],
+   "marks": 1,
+   "py": "gēn jù zī liào shuō chū jiē xià lái kě néng fā shēng de shì zhè shì nǎ yì zhǒng jì néng",
+   "optionsPy": [
+    "yù cè",
+    "fēn lèi",
+    "gōu tōng",
+    "guān chá"
+   ],
+   "ms": "Menyatakan perkara yang mungkin berlaku seterusnya ialah kemahiran apa?",
+   "en": "Saying what may happen next is which skill?",
+   "optionsMs": [
+    "meramal",
+    "mengelas",
+    "berkomunikasi",
+    "memerhati"
+   ],
+   "optionsEn": [
+    "predicting",
+    "classifying",
+    "communicating",
+    "observing"
+   ]
+  },
+  {
+   "q": "用图表、报告或口头方式分享结果。这是哪一种技能？",
+   "options": [
+    "分类",
+    "沟通",
+    "控制变数",
+    "观察"
+   ],
+   "marks": 1,
+   "py": "yòng tú biǎo bào gào huò kǒu tóu fāng shì fēn xiǎng jié guǒ zhè shì nǎ yì zhǒng jì néng",
+   "optionsPy": [
+    "fēn lèi",
+    "gōu tōng",
+    "kòng zhì biàn shù",
+    "guān chá"
+   ],
+   "ms": "Berkongsi keputusan melalui carta, laporan atau lisan ialah kemahiran apa?",
+   "en": "Sharing results by charts, reports or speech is which skill?",
+   "optionsMs": [
+    "mengelas",
+    "berkomunikasi",
+    "mengawal pemboleh ubah",
+    "memerhati"
+   ],
+   "optionsEn": [
+    "classifying",
+    "communicating",
+    "controlling variables",
+    "observing"
+   ]
+  },
+  {
+   "q": "根据图，哪一个斜面所需的力最小？",
+   "options": [
+    "Y 斜面",
+    "X 斜面",
+    "Z 斜面",
+    "三个斜面一样"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú nǎ yí gè xié miàn suǒ xū de lì zuì xiǎo",
+   "optionsPy": [
+    "xié miàn",
+    "xié miàn",
+    "xié miàn",
+    "sān gè xié miàn yí yàng"
+   ],
+   "ms": "Berdasarkan rajah, satah condong manakah memerlukan daya yang paling kecil?",
+   "en": "Based on the diagram, which slope needs the least force?",
+   "optionsMs": [
+    "Satah condong Y",
+    "Satah condong X",
+    "Satah condong Z",
+    "Ketiga-tiga satah condong sama"
+   ],
+   "optionsEn": [
+    "Slope Y",
+    "Slope X",
+    "Slope Z",
+    "All three slopes are the same"
+   ],
+   "image": "img/sains-tahun-6-bab-1/S1_Q17.png"
+  },
+  {
+   "q": "科学家用五官收集资料。这是哪一种科学程序技能？",
+   "options": [
+    "推断",
+    "沟通",
+    "预测",
+    "观察"
+   ],
+   "marks": 1,
+   "py": "kē xué jiā yòng wǔ guān shōu jí zī liào zhè shì nǎ yì zhǒng kē xué chéng xù jì néng",
+   "optionsPy": [
+    "tuī duàn",
+    "gōu tōng",
+    "yù cè",
+    "guān chá"
+   ],
+   "ms": "Saintis menggunakan lima deria untuk mengumpul maklumat. Kemahiran apakah ini?",
+   "en": "Scientists use the five senses to collect information. Which skill is this?",
+   "optionsMs": [
+    "membuat inferens",
+    "berkomunikasi",
+    "meramal",
+    "memerhati"
+   ],
+   "optionsEn": [
+    "inferring",
+    "communicating",
+    "predicting",
+    "observing"
+   ]
+  },
+  {
+   "q": "根据观察到的现象，说出可能的原因。这是哪一种技能？",
+   "options": [
+    "推断",
+    "测量",
+    "分类",
+    "控制变数"
+   ],
+   "marks": 1,
+   "py": "gēn jù guān chá dào de xiàn xiàng shuō chū kě néng de yuán yīn zhè shì nǎ yì zhǒng jì néng",
+   "optionsPy": [
+    "tuī duàn",
+    "cè liáng",
+    "fēn lèi",
+    "kòng zhì biàn shù"
+   ],
+   "ms": "Memberi sebab yang mungkin berdasarkan pemerhatian ialah kemahiran apa?",
+   "en": "Giving a possible reason based on an observation is which skill?",
+   "optionsMs": [
+    "membuat inferens",
+    "mengukur",
+    "mengelas",
+    "mengawal pemboleh ubah"
+   ],
+   "optionsEn": [
+    "inferring",
+    "measuring",
+    "classifying",
+    "controlling variables"
+   ]
+  },
+  {
+   "q": "收集资料后，把资料整理并解释，这个技能称为什么？",
+   "options": [
+    "控制变数",
+    "作出假设",
+    "诠释资料",
+    "观察"
+   ],
+   "marks": 1,
+   "py": "shōu jí zī liào hòu bǎ zī liào zhěng lǐ bìng jiě shì zhè ge jì néng chēng wéi shén me",
+   "optionsPy": [
+    "kòng zhì biàn shù",
+    "zuò chū jiǎ shè",
+    "quán shì zī liào",
+    "guān chá"
+   ],
+   "ms": "Selepas mengumpul data, data disusun dan diterangkan. Apakah nama kemahiran ini?",
+   "en": "After collecting data, the data is organised and explained. What is this skill called?",
+   "optionsMs": [
+    "Mengawal pemboleh ubah",
+    "Membuat hipotesis",
+    "Mentafsir data",
+    "Memerhati"
+   ],
+   "optionsEn": [
+    "Controlling variables",
+    "Making a hypothesis",
+    "Interpreting data",
+    "Observing"
+   ]
+  },
+  {
+   "q": "按照材料把物品分成塑料、金属和木材。这是哪一种技能？",
+   "options": [
+    "分类",
+    "预测",
+    "推断",
+    "测量"
+   ],
+   "marks": 1,
+   "py": "àn zhào cái liào bǎ wù pǐn fēn chéng sù liào jīn shǔ hé mù cái zhè shì nǎ yì zhǒng jì néng",
+   "optionsPy": [
+    "fēn lèi",
+    "yù cè",
+    "tuī duàn",
+    "cè liáng"
+   ],
+   "ms": "Mengasingkan barang kepada plastik, logam dan kayu ialah kemahiran apa?",
+   "en": "Sorting objects into plastic, metal and wood is which skill?",
+   "optionsMs": [
+    "mengelas",
+    "meramal",
+    "membuat inferens",
+    "mengukur"
+   ],
+   "optionsEn": [
+    "classifying",
+    "predicting",
+    "inferring",
+    "measuring"
+   ]
+  },
+  {
+   "q": "用尺测量船只移动的距离，运用了哪一种技能？",
+   "options": [
+    "测量和应用数目",
+    "推断",
+    "预测",
+    "作出假设"
+   ],
+   "marks": 1,
+   "py": "yòng chǐ cè liáng chuán zhī yí dòng de jù lí yùn yòng le nǎ yì zhǒng jì néng",
+   "optionsPy": [
+    "cè liáng hé yìng yòng shù mù",
+    "tuī duàn",
+    "yù cè",
+    "zuò chū jiǎ shè"
+   ],
+   "ms": "Mengukur jarak kapal dengan pembaris menggunakan kemahiran apa?",
+   "en": "Using a ruler to measure how far a boat moves uses which skill?",
+   "optionsMs": [
+    "mengukur dan menggunakan nombor",
+    "membuat inferens",
+    "meramal",
+    "membuat hipotesis"
+   ],
+   "optionsEn": [
+    "measuring and using numbers",
+    "inferring",
+    "predicting",
+    "making a hypothesis"
+   ]
+  },
+  {
+   "q": "早上，美玲看见地上湿湿的，树叶上有水珠。下列哪一项是推断？",
+   "options": [
+    "地上是湿的",
+    "树叶是绿色的",
+    "昨晚可能下过雨",
+    "树叶上有水珠"
+   ],
+   "marks": 1,
+   "py": "zǎo shàng měi líng kàn jiàn dì shàng shī shī de shù yè shàng yǒu shuǐ zhū xià liè nǎ yí xiàng shì tuī duàn",
+   "optionsPy": [
+    "dì shàng shì shī de",
+    "shù yè shì lǜ sè de",
+    "zuó wǎn kě néng xià guò yǔ",
+    "shù yè shàng yǒu shuǐ zhū"
+   ],
+   "ms": "Pagi itu Meiling nampak tanah basah dan titisan air pada daun. Yang manakah inferens?",
+   "en": "In the morning Meiling sees wet ground and water drops on leaves. Which is an inference?",
+   "optionsMs": [
+    "tanah basah",
+    "daun berwarna hijau",
+    "mungkin hujan malam tadi",
+    "ada titisan air pada daun"
+   ],
+   "optionsEn": [
+    "the ground is wet",
+    "the leaves are green",
+    "it may have rained last night",
+    "there are drops on the leaves"
+   ]
+  },
+  {
+   "q": "热水的温度：0 分钟 80°C，10 分钟 70°C，20 分钟 62°C。这些资料显示什么？",
+   "options": [
+    "时间越长，水温越高",
+    "时间越长，水温越低",
+    "水温和时间没有关系",
+    "水温一直没有改变"
+   ],
+   "marks": 1,
+   "py": "rè shuǐ de wēn dù fēn zhōng fēn zhōng fēn zhōng zhè xiē zī liào xiǎn shì shén me",
+   "optionsPy": [
+    "shí jiān yuè cháng shuǐ wēn yuè gāo",
+    "shí jiān yuè cháng shuǐ wēn yuè dī",
+    "shuǐ wēn hé shí jiān méi yǒu guān xi",
+    "shuǐ wēn yì zhí méi yǒu gǎi biàn"
+   ],
+   "ms": "Suhu air panas: 0 min 80°C, 10 min 70°C, 20 min 62°C. Apakah yang ditunjukkan?",
+   "en": "Water temperature: 80°C at 0 min, 70°C at 10 min, 62°C at 20 min. What does it show?",
+   "optionsMs": [
+    "semakin lama, suhu semakin tinggi",
+    "semakin lama, suhu semakin rendah",
+    "suhu tiada kaitan dengan masa",
+    "suhu tidak berubah"
+   ],
+   "optionsEn": [
+    "the longer the time, the higher the temperature",
+    "the longer the time, the lower the temperature",
+    "temperature has no relation to time",
+    "the temperature does not change"
+   ]
+  },
+  {
+   "q": "植物第一天高 4 cm，第二天 6 cm，第三天 8 cm。预测第四天的高度。",
+   "options": [
+    "12 cm",
+    "10 cm",
+    "9 cm",
+    "8 cm"
+   ],
+   "marks": 1,
+   "py": "zhí wù dì yī tiān gāo dì èr tiān dì sān tiān yù cè dì sì tiān de gāo dù",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Tinggi tumbuhan: hari 1 4 cm, hari 2 6 cm, hari 3 8 cm. Ramalkan hari keempat.",
+   "en": "A plant is 4 cm, 6 cm and 8 cm tall on days 1, 2 and 3. Predict day 4.",
+   "optionsMs": [
+    "12 cm",
+    "10 cm",
+    "9 cm",
+    "8 cm"
+   ],
+   "optionsEn": [
+    "12 cm",
+    "10 cm",
+    "9 cm",
+    "8 cm"
+   ]
+  },
+  {
+   "q": "志文把测量到的温度画成折线图。他运用了哪一种技能？",
+   "options": [
+    "推断",
+    "控制变数",
+    "作出假设",
+    "沟通"
+   ],
+   "marks": 1,
+   "py": "zhì wén bǎ cè liáng dào de wēn dù huà chéng zhé xiàn tú tā yùn yòng le nǎ yì zhǒng jì néng",
+   "optionsPy": [
+    "tuī duàn",
+    "kòng zhì biàn shù",
+    "zuò chū jiǎ shè",
+    "gōu tōng"
+   ],
+   "ms": "Zhiwen melukis graf garis daripada suhu yang diukur. Kemahiran apakah yang digunakan?",
+   "en": "Zhiwen draws a line graph of the temperatures. Which skill is he using?",
+   "optionsMs": [
+    "membuat inferens",
+    "mengawal pemboleh ubah",
+    "membuat hipotesis",
+    "berkomunikasi"
+   ],
+   "optionsEn": [
+    "inferring",
+    "controlling variables",
+    "making a hypothesis",
+    "communicating"
+   ]
+  },
+  {
+   "q": "螺旋桨扭转 5 圈，船走 30 cm；10 圈走 60 cm；20 圈走 120 cm。从资料可以看出什么关系？",
+   "options": [
+    "距离每次都一样",
+    "圈数越多，距离越近",
+    "圈数不影响距离",
+    "圈数越多，距离越远"
+   ],
+   "marks": 1,
+   "py": "luó xuán jiǎng niǔ zhuǎn quān chuán zǒu quān zǒu quān zǒu cóng zī liào kě yǐ kàn chū shén me guān xi",
+   "optionsPy": [
+    "jù lí měi cì dōu yí yàng",
+    "quān shù yuè duō jù lí yuè jìn",
+    "quān shù bù yǐng xiǎng jù lí",
+    "quān shù yuè duō jù lí yuè yuǎn"
+   ],
+   "ms": "Kipas dipusing 5 kali: 30 cm; 10 kali: 60 cm; 20 kali: 120 cm. Apakah hubungannya?",
+   "en": "5 turns: 30 cm; 10 turns: 60 cm; 20 turns: 120 cm. What is the relationship?",
+   "optionsMs": [
+    "jarak sentiasa sama",
+    "semakin banyak pusingan, semakin dekat",
+    "pusingan tidak mempengaruhi jarak",
+    "semakin banyak pusingan, semakin jauh"
+   ],
+   "optionsEn": [
+    "the distance is always the same",
+    "more turns, shorter distance",
+    "turns do not affect distance",
+    "more turns, farther distance"
+   ]
+  },
+  {
+   "q": "下列哪一项是观察，而不是推断？",
+   "options": [
+    "冰块在五分钟后变小了",
+    "冰块变小可能是因为室温高",
+    "冰块明天会消失",
+    "冰块可能被人换过"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yí xiàng shì guān chá ér bú shì tuī duàn",
+   "optionsPy": [
+    "bīng kuài zài wǔ fēn zhōng hòu biàn xiǎo le",
+    "bīng kuài biàn xiǎo kě néng shì yīn wèi shì wēn gāo",
+    "bīng kuài míng tiān huì xiāo shī",
+    "bīng kuài kě néng bèi rén huàn guò"
+   ],
+   "ms": "Yang manakah pemerhatian, bukan inferens?",
+   "en": "Which is an observation, not an inference?",
+   "optionsMs": [
+    "ketul ais mengecil selepas lima minit",
+    "ais mengecil mungkin kerana suhu bilik tinggi",
+    "ais akan hilang esok",
+    "ais mungkin ditukar orang"
+   ],
+   "optionsEn": [
+    "the ice cube got smaller after five minutes",
+    "the ice may have shrunk because the room is warm",
+    "the ice will be gone tomorrow",
+    "someone may have changed the ice"
+   ]
+  },
+  {
+   "q": "音调越高，杯里的水越少。P 杯有 200 ml，Q 杯有 50 ml，R 杯有 120 ml。预测哪一杯的音调最高。",
+   "options": [
+    "R 杯",
+    "P 杯",
+    "Q 杯",
+    "三杯一样"
+   ],
+   "marks": 1,
+   "py": "yīn diào yuè gāo bēi lǐ de shuǐ yuè shǎo bēi yǒu bēi yǒu bēi yǒu yù cè nǎ yì bēi de yīn diào zuì gāo",
+   "optionsPy": [
+    "bēi",
+    "bēi",
+    "bēi",
+    "sān bēi yí yàng"
+   ],
+   "ms": "Semakin sedikit air dalam gelas, semakin tinggi nada. P 200 ml, Q 50 ml, R 120 ml. Ramalkan gelas yang nadanya paling tinggi.",
+   "en": "The less water in a glass, the higher the pitch. P 200 ml, Q 50 ml, R 120 ml. Predict which has the highest pitch.",
+   "optionsMs": [
+    "gelas R",
+    "gelas P",
+    "gelas Q",
+    "ketiga-tiganya sama"
+   ],
+   "optionsEn": [
+    "glass R",
+    "glass P",
+    "glass Q",
+    "all the same"
+   ]
+  },
+  {
+   "q": "根据表，预测扭转螺旋桨 15 圈时，船只在 3 秒内移动的距离。",
+   "options": [
+    "100 cm",
+    "75 cm",
+    "150 cm",
+    "90 cm"
+   ],
+   "marks": 1,
+   "py": "gēn jù biǎo yù cè niǔ zhuǎn luó xuán jiǎng quān shí chuán zhī zài miǎo nèi yí dòng de jù lí",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan jadual, ramalkan jarak yang dilalui bot dalam 3 saat apabila kipas dipulas 15 pusingan.",
+   "en": "Based on the table, predict the distance the boat moves in 3 seconds when the propeller is wound 15 turns.",
+   "optionsMs": [
+    "100 cm",
+    "75 cm",
+    "150 cm",
+    "90 cm"
+   ],
+   "optionsEn": [
+    "100 cm",
+    "75 cm",
+    "150 cm",
+    "90 cm"
+   ],
+   "image": "img/sains-tahun-6-bab-1/S1_Q9.png"
+  },
+  {
+   "q": "根据图，可以作出什么结论？",
+   "options": [
+    "斜面的高度不影响所需的力",
+    "木块越重，斜面越高",
+    "斜面越高，所需的力越小",
+    "斜面越高，拉动木块所需的力越大"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú kě yǐ zuò chū shén me jié lùn",
+   "optionsPy": [
+    "xié miàn de gāo dù bù yǐng xiǎng suǒ xū de lì",
+    "mù kuài yuè zhòng xié miàn yuè gāo",
+    "xié miàn yuè gāo suǒ xū de lì yuè xiǎo",
+    "xié miàn yuè gāo lā dòng mù kuài suǒ xū de lì yuè dà"
+   ],
+   "ms": "Berdasarkan rajah, apakah kesimpulan yang boleh dibuat?",
+   "en": "Based on the diagram, what conclusion can be made?",
+   "optionsMs": [
+    "Ketinggian satah condong tidak mempengaruhi daya yang diperlukan",
+    "Semakin berat bongkah kayu, semakin tinggi satah condong",
+    "Semakin tinggi satah condong, semakin kecil daya yang diperlukan",
+    "Semakin tinggi satah condong, semakin besar daya yang diperlukan untuk menarik bongkah kayu"
+   ],
+   "optionsEn": [
+    "The height of the slope does not affect the force needed",
+    "The heavier the block, the higher the slope",
+    "The higher the slope, the less force is needed",
+    "The higher the slope, the more force is needed to pull the block"
+   ],
+   "image": "img/sains-tahun-6-bab-1/S1_Q17.png"
+  },
+  {
+   "q": "鱼缸里的两条鱼不吃东西，也不太游动。下列哪一项推断最合理？",
+   "options": [
+    "鱼明天会长出翅膀",
+    "鱼缸里有两条鱼",
+    "鱼可能生病了",
+    "鱼缸是玻璃做的"
+   ],
+   "marks": 1,
+   "py": "yú gāng lǐ de liǎng tiáo yú bù chī dōng xī yě bú tài yóu dòng xià liè nǎ yí xiàng tuī duàn zuì hé lǐ",
+   "optionsPy": [
+    "yú míng tiān huì zhǎng chū chì bǎng",
+    "yú gāng lǐ yǒu liǎng tiáo yú",
+    "yú kě néng shēng bìng le",
+    "yú gāng shì bō lí zuò de"
+   ],
+   "ms": "Dua ekor ikan di akuarium tidak makan dan kurang berenang. Inferens manakah paling munasabah?",
+   "en": "Two fish in a tank do not eat and hardly swim. Which inference is most reasonable?",
+   "optionsMs": [
+    "ikan akan bersayap esok",
+    "ada dua ekor ikan",
+    "ikan mungkin sakit",
+    "akuarium dibuat daripada kaca"
+   ],
+   "optionsEn": [
+    "the fish will grow wings",
+    "there are two fish in the tank",
+    "the fish may be sick",
+    "the tank is made of glass"
+   ]
+  }
+ ]
+}

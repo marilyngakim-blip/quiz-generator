@@ -1,0 +1,629 @@
+{
+ "id": "sains-tahun-6-bab-07-hari-1",
+ "title": "Sains Tahun 6 (Bab 07 Hari 1)",
+ "createdAt": "2026-12-29T03:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "在相同的时间内，速度较快的物体移动的距离会怎样？",
+   "options": [
+    "一样远",
+    "无法比较",
+    "较远",
+    "较近"
+   ],
+   "marks": 1,
+   "py": "zài xiāng tóng de shí jiān nèi sù dù jiào kuài de wù tǐ yí dòng de jù lí huì zěn yàng",
+   "optionsPy": [
+    "yí yàng yuǎn",
+    "wú fǎ bǐ jiào",
+    "jiào yuǎn",
+    "jiào jìn"
+   ],
+   "ms": "Dalam masa yang sama, bagaimanakah jarak yang dilalui objek yang lebih laju?",
+   "en": "In the same time, how far does a faster object move?",
+   "optionsMs": [
+    "Sama jauh",
+    "Tidak dapat dibandingkan",
+    "Lebih jauh",
+    "Lebih dekat"
+   ],
+   "optionsEn": [
+    "The same distance",
+    "Cannot be compared",
+    "Farther",
+    "Shorter distance"
+   ]
+  },
+  {
+   "q": "下列哪一种动物跑得最快？",
+   "options": [
+    "猎豹",
+    "乌龟",
+    "大象",
+    "母鸡"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yì zhǒng dòng wù pǎo de zuì kuài",
+   "optionsPy": [
+    "liè bào",
+    "wū guī",
+    "dà xiàng",
+    "mǔ jī"
+   ],
+   "ms": "Haiwan manakah berlari paling laju?",
+   "en": "Which animal runs the fastest?",
+   "optionsMs": [
+    "cheetah",
+    "kura-kura",
+    "gajah",
+    "ayam"
+   ],
+   "optionsEn": [
+    "cheetah",
+    "tortoise",
+    "elephant",
+    "hen"
+   ]
+  },
+  {
+   "q": "飞机飞行的速度最适合用哪一个单位？",
+   "options": [
+    "米 (m)",
+    "厘米／秒 (cm/s)",
+    "小时 (j)",
+    "公里／小时 (km/j)"
+   ],
+   "marks": 1,
+   "py": "fēi jī fēi xíng de sù dù zuì shì hé yòng nǎ yí gè dān wèi",
+   "optionsPy": [
+    "mǐ",
+    "lí mǐ miǎo",
+    "xiǎo shí",
+    "gōng lǐ xiǎo shí"
+   ],
+   "ms": "Unit manakah paling sesuai untuk laju kapal terbang?",
+   "en": "Which unit is best for the speed of an aeroplane?",
+   "optionsMs": [
+    "Meter (m)",
+    "Sentimeter sesaat (cm/s)",
+    "Jam (j)",
+    "Kilometer sejam (km/j)"
+   ],
+   "optionsEn": [
+    "Metre (m)",
+    "Centimetres per second (cm/s)",
+    "Hour (h)",
+    "Kilometres per hour (km/h)"
+   ]
+  },
+  {
+   "q": "蜗牛爬行的速度最适合用哪一个单位？",
+   "options": [
+    "厘米／秒 (cm/s)",
+    "厘米 (cm)",
+    "公里／小时 (km/j)",
+    "公里 (km)"
+   ],
+   "marks": 1,
+   "py": "wō niú pá xíng de sù dù zuì shì hé yòng nǎ yí gè dān wèi",
+   "optionsPy": [
+    "lí mǐ miǎo",
+    "lí mǐ",
+    "gōng lǐ xiǎo shí",
+    "gōng lǐ"
+   ],
+   "ms": "Unit manakah paling sesuai untuk laju siput?",
+   "en": "Which unit is best for the speed of a snail?",
+   "optionsMs": [
+    "Sentimeter sesaat (cm/s)",
+    "Sentimeter (cm)",
+    "Kilometer sejam (km/j)",
+    "Kilometer (km)"
+   ],
+   "optionsEn": [
+    "Centimetres per second (cm/s)",
+    "Centimetre (cm)",
+    "Kilometres per hour (km/h)",
+    "Kilometre (km)"
+   ]
+  },
+  {
+   "q": "男孩 1 秒走 2 米。他的速度是多少？",
+   "options": [
+    "2 km/j",
+    "2 cm/s",
+    "1 m/s",
+    "2 m/s"
+   ],
+   "marks": 1,
+   "py": "nán hái miǎo zǒu mǐ tā de sù dù shì duō shǎo",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Budak lelaki bergerak 2 meter dalam 1 saat. Berapakah lajunya?",
+   "en": "A boy moves 2 metres in 1 second. What is his speed?",
+   "optionsMs": [
+    "2 km/j",
+    "2 cm/s",
+    "1 m/s",
+    "2 m/s"
+   ],
+   "optionsEn": [
+    "2 km/h",
+    "2 cm/s",
+    "1 m/s",
+    "2 m/s"
+   ]
+  },
+  {
+   "q": "速度快的物体有什么特点？",
+   "options": [
+    "一定很重",
+    "永远不会停下",
+    "在短时间内移动很远",
+    "在长时间内移动很近"
+   ],
+   "marks": 1,
+   "py": "sù dù kuài de wù tǐ yǒu shén me tè diǎn",
+   "optionsPy": [
+    "yī dìng hěn zhòng",
+    "yǒng yuǎn bú huì tíng xià",
+    "zài duǎn shí jiān nèi yí dòng hěn yuǎn",
+    "zài cháng shí jiān nèi yí dòng hěn jìn"
+   ],
+   "ms": "Apakah ciri objek yang laju?",
+   "en": "What is true of a fast object?",
+   "optionsMs": [
+    "pasti berat",
+    "tidak pernah berhenti",
+    "bergerak jauh dalam masa singkat",
+    "bergerak dekat dalam masa lama"
+   ],
+   "optionsEn": [
+    "it must be heavy",
+    "it never stops",
+    "it moves far in a short time",
+    "it moves little in a long time"
+   ]
+  },
+  {
+   "q": "在相同的距离内，速度较快的物体抵达终点所需的时间会怎样？",
+   "options": [
+    "无法知道",
+    "一样长",
+    "较长",
+    "较短"
+   ],
+   "marks": 1,
+   "py": "zài xiāng tóng de jù lí nèi sù dù jiào kuài de wù tǐ dǐ dá zhōng diǎn suǒ xū de shí jiān huì zěn yàng",
+   "optionsPy": [
+    "wú fǎ zhī dào",
+    "yí yàng cháng",
+    "jiào cháng",
+    "jiào duǎn"
+   ],
+   "ms": "Bagi jarak yang sama, bagaimanakah masa yang diambil oleh objek yang lebih laju untuk sampai?",
+   "en": "Over the same distance, how long does a faster object take to arrive?",
+   "optionsMs": [
+    "Tidak dapat diketahui",
+    "Sama",
+    "Lebih lama",
+    "Lebih singkat"
+   ],
+   "optionsEn": [
+    "Cannot be known",
+    "The same time",
+    "More time",
+    "Less time"
+   ]
+  },
+  {
+   "q": "下列哪一个是速度的单位？",
+   "options": [
+    "公里 (km)",
+    "小时 (j)",
+    "平方米 (m²)",
+    "公里／小时 (km/j)"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yí gè shì sù dù de dān wèi",
+   "optionsPy": [
+    "gōng lǐ",
+    "xiǎo shí",
+    "píng fāng mǐ",
+    "gōng lǐ xiǎo shí"
+   ],
+   "ms": "Antara berikut, yang manakah unit laju?",
+   "en": "Which of the following is a unit of speed?",
+   "optionsMs": [
+    "Kilometer (km)",
+    "Jam (j)",
+    "Meter persegi (m²)",
+    "Kilometer sejam (km/j)"
+   ],
+   "optionsEn": [
+    "Kilometre (km)",
+    "Hour (h)",
+    "Square metre (m²)",
+    "Kilometres per hour (km/h)"
+   ]
+  },
+  {
+   "q": "“m/s”读作什么？",
+   "options": [
+    "米／小时",
+    "米／秒",
+    "厘米／秒",
+    "公里／小时"
+   ],
+   "marks": 1,
+   "py": "dú zuò shén me",
+   "optionsPy": [
+    "mǐ xiǎo shí",
+    "mǐ miǎo",
+    "lí mǐ miǎo",
+    "gōng lǐ xiǎo shí"
+   ],
+   "ms": "\"m/s\" dibaca sebagai apa?",
+   "en": "How is \"m/s\" read?",
+   "optionsMs": [
+    "meter per jam",
+    "meter per saat",
+    "sentimeter per saat",
+    "kilometer per jam"
+   ],
+   "optionsEn": [
+    "metres per hour",
+    "metres per second",
+    "centimetres per second",
+    "kilometres per hour"
+   ]
+  },
+  {
+   "q": "速度是指什么？",
+   "options": [
+    "物体的轻重",
+    "物体移动的快慢程度",
+    "物体移动所需的时间",
+    "物体移动的距离"
+   ],
+   "marks": 1,
+   "py": "sù dù shì zhǐ shén me",
+   "optionsPy": [
+    "wù tǐ de qīng zhòng",
+    "wù tǐ yí dòng de kuài màn chéng dù",
+    "wù tǐ yí dòng suǒ xū de shí jiān",
+    "wù tǐ yí dòng de jù lí"
+   ],
+   "ms": "Apakah laju?",
+   "en": "What is speed?",
+   "optionsMs": [
+    "Berat objek",
+    "Seberapa cepat objek bergerak",
+    "Masa yang diambil objek",
+    "Jarak yang dilalui objek"
+   ],
+   "optionsEn": [
+    "How heavy an object is",
+    "How fast an object moves",
+    "The time an object takes",
+    "The distance an object moves"
+   ]
+  },
+  {
+   "q": "在 10 秒内，P 走 20 m，Q 走 35 m，R 走 28 m。谁最快？",
+   "options": [
+    "R",
+    "一样快",
+    "Q",
+    "P"
+   ],
+   "marks": 1,
+   "py": "zài miǎo nèi zǒu zǒu zǒu shuí zuì kuài",
+   "optionsPy": [
+    "",
+    "yī yàng kuài",
+    "",
+    ""
+   ],
+   "ms": "Dalam 10 saat, P 20 m, Q 35 m, R 28 m. Siapakah paling laju?",
+   "en": "In 10 seconds, P goes 20 m, Q 35 m, R 28 m. Who is fastest?",
+   "optionsMs": [
+    "R",
+    "sama laju",
+    "Q",
+    "P"
+   ],
+   "optionsEn": [
+    "R",
+    "the same",
+    "Q",
+    "P"
+   ]
+  },
+  {
+   "q": "100 米赛跑中，美仪用 18 秒，丽芬用 16 秒，秀兰用 20 秒。谁最慢？",
+   "options": [
+    "秀兰",
+    "三人一样",
+    "美仪",
+    "丽芬"
+   ],
+   "marks": 1,
+   "py": "mǐ sài pǎo zhōng měi yí yòng miǎo lì fēn yòng miǎo xiù lán yòng miǎo shuí zuì màn",
+   "optionsPy": [
+    "xiù lán",
+    "sān rén yí yàng",
+    "měi yí",
+    "lì fēn"
+   ],
+   "ms": "Lumba lari 100 m: Meiyi 18 s, Lifen 16 s, Xiulan 20 s. Siapakah paling perlahan?",
+   "en": "100 m race: Meiyi 18 s, Lifen 16 s, Xiulan 20 s. Who is slowest?",
+   "optionsMs": [
+    "Xiulan",
+    "ketiga-tiganya sama",
+    "Meiyi",
+    "Lifen"
+   ],
+   "optionsEn": [
+    "Xiulan",
+    "all the same",
+    "Meiyi",
+    "Lifen"
+   ]
+  },
+  {
+   "q": "“在相同的距离内，玩具车越快，所需的时间越短。”这项实验的反应性变数是什么？",
+   "options": [
+    "玩具车的速度",
+    "跑道的距离",
+    "到达终点所需的时间",
+    "玩具车的颜色"
+   ],
+   "marks": 1,
+   "py": "zài xiāng tóng de jù lí nèi wán jù chē yuè kuài suǒ xū de shí jiān yuè duǎn zhè xiàng shí yàn de fǎn yìng xìng biàn shù shì shén me",
+   "optionsPy": [
+    "wán jù chē de sù dù",
+    "pǎo dào de jù lí",
+    "dào dá zhōng diǎn suǒ xū de shí jiān",
+    "wán jù chē de yán sè"
+   ],
+   "ms": "\"Bagi jarak sama, semakin laju kereta, semakin singkat masa.\" Apakah pemboleh ubah bergerak balas?",
+   "en": "\"Over the same distance, the faster the car, the shorter the time.\" What is the responding variable?",
+   "optionsMs": [
+    "laju kereta",
+    "jarak trek",
+    "masa untuk sampai",
+    "warna kereta"
+   ],
+   "optionsEn": [
+    "the car's speed",
+    "track distance",
+    "time taken to finish",
+    "colour of the car"
+   ]
+  },
+  {
+   "q": "把斜面升高后，玩具车在 5 秒内走得更远。这说明了什么？",
+   "options": [
+    "玩具车变重了",
+    "玩具车的速度变慢了",
+    "时间变长了",
+    "玩具车的速度变快了"
+   ],
+   "marks": 1,
+   "py": "bǎ xié miàn shēng gāo hòu wán jù chē zài miǎo nèi zǒu de gèng yuǎn zhè shuō míng le shén me",
+   "optionsPy": [
+    "wán jù chē biàn zhòng le",
+    "wán jù chē de sù dù biàn màn le",
+    "shí jiān biàn cháng le",
+    "wán jù chē de sù dù biàn kuài le"
+   ],
+   "ms": "Selepas satah ditinggikan, kereta mainan bergerak lebih jauh dalam 5 saat. Apakah maksudnya?",
+   "en": "With a higher ramp, a toy car goes farther in 5 seconds. What does this show?",
+   "optionsMs": [
+    "kereta lebih berat",
+    "laju kereta berkurang",
+    "masa lebih panjang",
+    "laju kereta bertambah"
+   ],
+   "optionsEn": [
+    "the car got heavier",
+    "the car's speed decreased",
+    "the time got longer",
+    "the car's speed increased"
+   ]
+  },
+  {
+   "q": "飞机 905 km/j，高铁 300 km/j，汽车 110 km/j。由慢到快的顺序是什么？",
+   "options": [
+    "飞机、高铁、汽车",
+    "汽车、高铁、飞机",
+    "高铁、汽车、飞机",
+    "汽车、飞机、高铁"
+   ],
+   "marks": 1,
+   "py": "fēi jī gāo tiě qì chē yóu màn dào kuài de shùn xù shì shén me",
+   "optionsPy": [
+    "fēi jī gāo tiě qì chē",
+    "qì chē gāo tiě fēi jī",
+    "gāo tiě qì chē fēi jī",
+    "qì chē fēi jī gāo tiě"
+   ],
+   "ms": "Kapal terbang 905 km/j, kereta api laju 300 km/j, kereta 110 km/j. Susun dari perlahan ke laju.",
+   "en": "Plane 905 km/h, high-speed train 300 km/h, car 110 km/h. Order from slow to fast.",
+   "optionsMs": [
+    "kapal terbang, kereta api laju, kereta",
+    "kereta, kereta api laju, kapal terbang",
+    "kereta api laju, kereta, kapal terbang",
+    "kereta, kapal terbang, kereta api laju"
+   ],
+   "optionsEn": [
+    "plane, train, car",
+    "car, train, plane",
+    "train, car, plane",
+    "car, plane, train"
+   ]
+  },
+  {
+   "q": "哪一组的速度单位最适合？",
+   "options": [
+    "蚯蚓：cm/s，巴士：km/j",
+    "蚯蚓：km/j，巴士：cm/s",
+    "蚯蚓：km/j，巴士：km/j",
+    "蚯蚓：cm/s，巴士：cm/s"
+   ],
+   "marks": 1,
+   "py": "nǎ yì zǔ de sù dù dān wèi zuì shì hé",
+   "optionsPy": [
+    "qiū yǐn bā shì",
+    "qiū yǐn bā shì",
+    "qiū yǐn bā shì",
+    "qiū yǐn bā shì"
+   ],
+   "ms": "Padanan unit laju manakah paling sesuai?",
+   "en": "Which matching of speed units is most suitable?",
+   "optionsMs": [
+    "cacing: cm/s, bas: km/j",
+    "cacing: km/j, bas: cm/s",
+    "cacing: km/j, bas: km/j",
+    "cacing: cm/s, bas: cm/s"
+   ],
+   "optionsEn": [
+    "earthworm: cm/s, bus: km/h",
+    "earthworm: km/h, bus: cm/s",
+    "earthworm: km/h, bus: km/h",
+    "earthworm: cm/s, bus: cm/s"
+   ]
+  },
+  {
+   "q": "四名组员进行 100 米赛跑，并用秒表计时。这项活动中速度的操作性定义是什么？",
+   "options": [
+    "跑完 100 米所需的时间越短，速度越快",
+    "跑步时脚步越大，速度越快",
+    "身高越高的组员，速度越快",
+    "跑完 100 米所需的时间越长，速度越快"
+   ],
+   "marks": 1,
+   "py": "sì míng zǔ yuán jìn xíng mǐ sài pǎo bìng yòng miǎo biǎo jì shí zhè xiàng huó dòng zhōng sù dù de cāo zuò xìng dìng yì shì shén me",
+   "optionsPy": [
+    "pǎo wán mǐ suǒ xū de shí jiān yuè duǎn sù dù yuè kuài",
+    "pǎo bù shí jiǎo bù yuè dà sù dù yuè kuài",
+    "shēn gāo yuè gāo de zǔ yuán sù dù yuè kuài",
+    "pǎo wán mǐ suǒ xū de shí jiān yuè cháng sù dù yuè kuài"
+   ],
+   "ms": "Empat orang ahli kumpulan berlari 100 m dan masa diambil dengan jam randik. Apakah definisi secara operasi bagi laju dalam aktiviti ini?",
+   "en": "Four members run 100 m and are timed with a stopwatch. What is the operational definition of speed here?",
+   "optionsMs": [
+    "Semakin singkat masa untuk berlari 100 m, semakin laju",
+    "Semakin besar langkah, semakin laju",
+    "Semakin tinggi ahli, semakin laju",
+    "Semakin lama masa untuk berlari 100 m, semakin laju"
+   ],
+   "optionsEn": [
+    "The shorter the time to run 100 m, the faster the speed",
+    "The bigger the steps, the faster the speed",
+    "The taller the runner, the faster the speed",
+    "The longer the time, the faster the speed"
+   ]
+  },
+  {
+   "q": "表显示三名小孩在相同的时间内骑自行车移动的距离。根据速度，由快至慢的顺序是什么？",
+   "options": [
+    "R、P、Q",
+    "Q、P、R",
+    "P、Q、R",
+    "Q、R、P"
+   ],
+   "marks": 1,
+   "py": "biǎo xiǎn shì sān míng xiǎo hái zài xiāng tóng de shí jiān nèi qí zì xíng chē yí dòng de jù lí gēn jù sù dù yóu kuài zhì màn de shùn xù shì shén me",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Jadual menunjukkan jarak tiga orang kanak-kanak berbasikal dalam masa yang sama. Apakah susunan dari paling laju hingga paling perlahan?",
+   "en": "The table shows how far three children cycle in the same time. What is their order from fastest to slowest?",
+   "optionsMs": [
+    "R, P, Q",
+    "Q, P, R",
+    "P, Q, R",
+    "Q, R, P"
+   ],
+   "optionsEn": [
+    "R, P, Q",
+    "Q, P, R",
+    "P, Q, R",
+    "Q, R, P"
+   ],
+   "image": "img/sains-tahun-6-bab-7/S11_Q18.png"
+  },
+  {
+   "q": "志强说：“我走了 2 km，明明走了 1 km，所以我比较快。”这句话有什么问题？",
+   "options": [
+    "走路没有速度",
+    "没有说明所用的时间",
+    "2 km 比 1 km 短",
+    "公里不能测量距离"
+   ],
+   "marks": 1,
+   "py": "zhì qiáng shuō wǒ zǒu le míng míng zǒu le suǒ yǐ wǒ bǐ jiào kuài zhè jù huà yǒu shén me wèn tí",
+   "optionsPy": [
+    "zǒu lù méi yǒu sù dù",
+    "méi yǒu shuō míng suǒ yòng de shí jiān",
+    "bǐ duǎn",
+    "gōng lǐ bù néng cè liáng jù lí"
+   ],
+   "ms": "Zhiqiang: \"Saya berjalan 2 km, Ming 1 km, jadi saya lebih laju.\" Apakah masalahnya?",
+   "en": "Zhiqiang says, \"I walked 2 km and Ming 1 km, so I'm faster.\" What is wrong?",
+   "optionsMs": [
+    "berjalan tiada kelajuan",
+    "masa yang diambil tidak dinyatakan",
+    "2 km lebih pendek daripada 1 km",
+    "kilometer tidak boleh mengukur jarak"
+   ],
+   "optionsEn": [
+    "walking has no speed",
+    "the time taken was not given",
+    "2 km is shorter than 1 km",
+    "km cannot measure distance"
+   ]
+  },
+  {
+   "q": "P 用 10 秒跑 50 m，Q 用 10 秒跑 60 m，R 用 12 秒跑 60 m。谁最快？",
+   "options": [
+    "R",
+    "Q 和 R 一样快",
+    "Q",
+    "P"
+   ],
+   "marks": 1,
+   "py": "yòng miǎo pǎo yòng miǎo pǎo yòng miǎo pǎo shuí zuì kuài",
+   "optionsPy": [
+    "",
+    "hé yí yàng kuài",
+    "",
+    ""
+   ],
+   "ms": "P 50 m dalam 10 s, Q 60 m dalam 10 s, R 60 m dalam 12 s. Siapakah paling laju?",
+   "en": "P runs 50 m in 10 s, Q 60 m in 10 s, R 60 m in 12 s. Who is fastest?",
+   "optionsMs": [
+    "R",
+    "Q dan R sama laju",
+    "Q",
+    "P"
+   ],
+   "optionsEn": [
+    "R",
+    "Q and R are equal",
+    "Q",
+    "P"
+   ]
+  }
+ ]
+}

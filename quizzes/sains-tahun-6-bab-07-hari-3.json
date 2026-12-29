@@ -1,0 +1,643 @@
+{
+ "id": "sains-tahun-6-bab-07-hari-3",
+ "title": "Sains Tahun 6 (Bab 07 Hari 3)",
+ "createdAt": "2026-12-29T03:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "在距离—时间折线统计图里，水平的线表示什么？",
+   "options": [
+    "物体往回走",
+    "物体越来越快",
+    "物体没有移动",
+    "物体不见了"
+   ],
+   "marks": 1,
+   "py": "zài jù lí shí jiān zhé xiàn tǒng jì tú lǐ shuǐ píng de xiàn biǎo shì shén me",
+   "optionsPy": [
+    "wù tǐ wǎng huí zǒu",
+    "wù tǐ yuè lái yuè kuài",
+    "wù tǐ méi yǒu yí dòng",
+    "wù tǐ bú jiàn le"
+   ],
+   "ms": "Dalam graf jarak-masa, garis mendatar bermaksud apa?",
+   "en": "On a distance-time graph, what does a flat line mean?",
+   "optionsMs": [
+    "objek berpatah balik",
+    "objek semakin laju",
+    "objek tidak bergerak",
+    "objek hilang"
+   ],
+   "optionsEn": [
+    "it is going back",
+    "it is speeding up",
+    "the object is not moving",
+    "it disappeared"
+   ]
+  },
+  {
+   "q": "画折线统计图前，我们要先有什么？",
+   "options": [
+    "司机的名字",
+    "车子的照片",
+    "天气报告",
+    "时间和距离的数据"
+   ],
+   "marks": 1,
+   "py": "huà zhé xiàn tǒng jì tú qián wǒ men yào xiān yǒu shén me",
+   "optionsPy": [
+    "sī jī de míng zì",
+    "chē zi de zhào piān",
+    "tiān qì bào gào",
+    "shí jiān hé jù lí de shù jù"
+   ],
+   "ms": "Sebelum melukis graf garis, apakah yang diperlukan?",
+   "en": "What do we need before drawing a line graph?",
+   "optionsMs": [
+    "nama pemandu",
+    "gambar kereta",
+    "laporan cuaca",
+    "data masa dan jarak"
+   ],
+   "optionsEn": [
+    "the driver's name",
+    "a photo of the car",
+    "a weather report",
+    "time and distance data"
+   ]
+  },
+  {
+   "q": "根据图，哪一辆车的速度最快？",
+   "options": [
+    "Q",
+    "一样快",
+    "R",
+    "P"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú nǎ yí liàng chē de sù dù zuì kuài",
+   "optionsPy": [
+    "",
+    "yī yàng kuài",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan graf, kereta manakah paling laju?",
+   "en": "From the graph, which car is the fastest?",
+   "optionsMs": [
+    "Q",
+    "sama laju",
+    "R",
+    "P"
+   ],
+   "optionsEn": [
+    "Q",
+    "the same",
+    "R",
+    "P"
+   ],
+   "image": "img/sains-tahun-6-bab-7/H3_a.png"
+  },
+  {
+   "q": "根据图，这辆车在 Q 城市停留了多久？",
+   "options": [
+    "3 小时",
+    "2 小时",
+    "4 小时",
+    "1 小时"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú zhè liàng chē zài chéng shì tíng liú le duō jiǔ",
+   "optionsPy": [
+    "xiǎo shí",
+    "xiǎo shí",
+    "xiǎo shí",
+    "xiǎo shí"
+   ],
+   "ms": "Berdasarkan graf, berapa lamakah kereta itu berhenti di bandar Q?",
+   "en": "Based on the graph, how long did the car stop in city Q?",
+   "optionsMs": [
+    "3 jam",
+    "2 jam",
+    "4 jam",
+    "1 jam"
+   ],
+   "optionsEn": [
+    "3 hours",
+    "2 hours",
+    "4 hours",
+    "1 hour"
+   ],
+   "image": "img/sains-tahun-6-bab-7/S11_Q15.png"
+  },
+  {
+   "q": "根据图，猫在前 20 秒走了多少米？",
+   "options": [
+    "4 米",
+    "2 米",
+    "5 米",
+    "20 米"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú māo zài qián miǎo zǒu le duō shǎo mǐ",
+   "optionsPy": [
+    "mǐ",
+    "mǐ",
+    "mǐ",
+    "mǐ"
+   ],
+   "ms": "Berdasarkan graf, berapa meter kucing bergerak dalam 20 saat pertama?",
+   "en": "From the graph, how many metres did the cat move in the first 20 seconds?",
+   "optionsMs": [
+    "4 meter",
+    "2 meter",
+    "5 meter",
+    "20 meter"
+   ],
+   "optionsEn": [
+    "4 metres",
+    "2 metres",
+    "5 metres",
+    "20 metres"
+   ],
+   "image": "img/sains-tahun-6-bab-7/H3_b.png"
+  },
+  {
+   "q": "在同一个折线统计图里，线越斜，表示速度怎样？",
+   "options": [
+    "等于零",
+    "越慢",
+    "越快",
+    "一样"
+   ],
+   "marks": 1,
+   "py": "zài tóng yí gè zhé xiàn tǒng jì tú lǐ xiàn yuè xié biǎo shì sù dù zěn yàng",
+   "optionsPy": [
+    "děng yú líng",
+    "yuè màn",
+    "yuè kuài",
+    "yī yàng"
+   ],
+   "ms": "Dalam graf yang sama, garis yang lebih curam bermaksud laju bagaimana?",
+   "en": "On the same graph, what does a steeper line mean about speed?",
+   "optionsMs": [
+    "sifar",
+    "lebih perlahan",
+    "lebih laju",
+    "sama"
+   ],
+   "optionsEn": [
+    "zero",
+    "slower",
+    "faster",
+    "the same"
+   ]
+  },
+  {
+   "q": "根据图，R 车 4 小时走了多远？",
+   "options": [
+    "50 km",
+    "200 km",
+    "100 km",
+    "150 km"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú chē xiǎo shí zǒu le duō yuǎn",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan graf, berapakah jarak R dalam 4 jam?",
+   "en": "From the graph, how far did R go in 4 hours?",
+   "optionsMs": [
+    "50 km",
+    "200 km",
+    "100 km",
+    "150 km"
+   ],
+   "optionsEn": [
+    "50 km",
+    "200 km",
+    "100 km",
+    "150 km"
+   ],
+   "image": "img/sains-tahun-6-bab-7/H3_a.png"
+  },
+  {
+   "q": "距离—时间折线统计图的横轴一般表示什么？",
+   "options": [
+    "温度",
+    "时间",
+    "距离",
+    "重量"
+   ],
+   "marks": 1,
+   "py": "jù lí shí jiān zhé xiàn tǒng jì tú de héng zhóu yì bān biǎo shì shén me",
+   "optionsPy": [
+    "wēn dù",
+    "shí jiān",
+    "jù lí",
+    "zhòng liàng"
+   ],
+   "ms": "Paksi mengufuk graf jarak-masa biasanya menunjukkan apa?",
+   "en": "What does the horizontal axis of a distance-time graph usually show?",
+   "optionsMs": [
+    "suhu",
+    "masa",
+    "jarak",
+    "berat"
+   ],
+   "optionsEn": [
+    "temperature",
+    "time",
+    "distance",
+    "weight"
+   ]
+  },
+  {
+   "q": "根据图，P 车用几小时走了 200 km？",
+   "options": [
+    "1 小时",
+    "3 小时",
+    "2 小时",
+    "4 小时"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú chē yòng jǐ xiǎo shí zǒu le",
+   "optionsPy": [
+    "xiǎo shí",
+    "xiǎo shí",
+    "xiǎo shí",
+    "xiǎo shí"
+   ],
+   "ms": "Berdasarkan graf, P mengambil berapa jam untuk 200 km?",
+   "en": "From the graph, how many hours did P take for 200 km?",
+   "optionsMs": [
+    "1 jam",
+    "3 jam",
+    "2 jam",
+    "4 jam"
+   ],
+   "optionsEn": [
+    "1 hour",
+    "3 hours",
+    "2 hours",
+    "4 hours"
+   ],
+   "image": "img/sains-tahun-6-bab-7/H3_a.png"
+  },
+  {
+   "q": "根据图，猫在什么时候停止移动？",
+   "options": [
+    "一开始",
+    "第 20 秒后",
+    "第 10 秒后",
+    "第 5 秒后"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú māo zài shén me shí hòu tíng zhǐ yí dòng",
+   "optionsPy": [
+    "yī kāi shǐ",
+    "dì miǎo hòu",
+    "dì miǎo hòu",
+    "dì miǎo hòu"
+   ],
+   "ms": "Berdasarkan graf, bilakah kucing berhenti?",
+   "en": "From the graph, when did the cat stop moving?",
+   "optionsMs": [
+    "dari mula",
+    "selepas saat ke-20",
+    "selepas saat ke-10",
+    "selepas saat ke-5"
+   ],
+   "optionsEn": [
+    "from the start",
+    "after 20 seconds",
+    "after 10 seconds",
+    "after 5 seconds"
+   ],
+   "image": "img/sains-tahun-6-bab-7/H3_b.png"
+  },
+  {
+   "q": "根据图，货车一共走了多远？",
+   "options": [
+    "200 km",
+    "320 km",
+    "120 km",
+    "80 km"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú huò chē yí gòng zǒu le duō yuǎn",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan graf, berapakah jumlah jarak lori?",
+   "en": "From the graph, how far did the lorry travel in all?",
+   "optionsMs": [
+    "200 km",
+    "320 km",
+    "120 km",
+    "80 km"
+   ],
+   "optionsEn": [
+    "200 km",
+    "320 km",
+    "120 km",
+    "80 km"
+   ],
+   "image": "img/sains-tahun-6-bab-7/H3_c.png"
+  },
+  {
+   "q": "根据图，比较这辆车在 I 和 II 的速度。",
+   "options": [
+    "I 比 II 快",
+    "无法比较",
+    "I 和 II 一样快",
+    "II 比 I 快"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú bǐ jiào zhè liàng chē zài hé de sù dù",
+   "optionsPy": [
+    "bǐ kuài",
+    "wú fǎ bǐ jiào",
+    "hé yí yàng kuài",
+    "bǐ kuài"
+   ],
+   "ms": "Berdasarkan graf, bandingkan laju kereta pada bahagian I dan II.",
+   "en": "Based on the graph, compare the car's speed in parts I and II.",
+   "optionsMs": [
+    "I lebih laju daripada II",
+    "Tidak dapat dibandingkan",
+    "I dan II sama laju",
+    "II lebih laju daripada I"
+   ],
+   "optionsEn": [
+    "I is faster than II",
+    "They cannot be compared",
+    "I and II are equally fast",
+    "II is faster than I"
+   ],
+   "image": "img/sains-tahun-6-bab-7/S11_Q15.png"
+  },
+  {
+   "q": "根据图，Q 车的速度是多少？",
+   "options": [
+    "100 km/j",
+    "50 km/j",
+    "25 km/j",
+    "200 km/j"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú chē de sù dù shì duō shǎo",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan graf, berapakah laju Q?",
+   "en": "From the graph, what is Q's speed?",
+   "optionsMs": [
+    "100 km/j",
+    "50 km/j",
+    "25 km/j",
+    "200 km/j"
+   ],
+   "optionsEn": [
+    "100 km/h",
+    "50 km/h",
+    "25 km/h",
+    "200 km/h"
+   ],
+   "image": "img/sains-tahun-6-bab-7/H3_a.png"
+  },
+  {
+   "q": "图显示一辆车从 P 城市经过 Q 城市到 R 市镇的行驶情况。这辆车从 P 城市到 Q 城市的速度是多少？",
+   "options": [
+    "100 km/j",
+    "25 km/j",
+    "50 km/j",
+    "200 km/j"
+   ],
+   "marks": 1,
+   "py": "tú xiǎn shì yí liàng chē cóng chéng shì jīng guò chéng shì dào shì zhèn de xíng shǐ qíng kuàng zhè liàng chē cóng chéng shì dào chéng shì de sù dù shì duō shao",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Graf menunjukkan perjalanan sebuah kereta dari bandar P ke bandar Q dan ke pekan R. Berapakah laju kereta dari P ke Q?",
+   "en": "The graph shows a car travelling from city P through city Q to town R. What is its speed from P to Q?",
+   "optionsMs": [
+    "100 km/j",
+    "25 km/j",
+    "50 km/j",
+    "200 km/j"
+   ],
+   "optionsEn": [
+    "100 km/h",
+    "25 km/h",
+    "50 km/h",
+    "200 km/h"
+   ],
+   "image": "img/sains-tahun-6-bab-7/S11_Q15.png"
+  },
+  {
+   "q": "根据图，猫在前 20 秒的速度是多少？",
+   "options": [
+    "0.2 m/s",
+    "0.4 m/s",
+    "5 m/s",
+    "2 m/s"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú māo zài qián miǎo de sù dù shì duō shǎo",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan graf, berapakah laju kucing dalam 20 saat pertama?",
+   "en": "From the graph, what was the cat's speed in the first 20 seconds?",
+   "optionsMs": [
+    "0.2 m/s",
+    "0.4 m/s",
+    "5 m/s",
+    "2 m/s"
+   ],
+   "optionsEn": [
+    "0.2 m/s",
+    "0.4 m/s",
+    "5 m/s",
+    "2 m/s"
+   ],
+   "image": "img/sains-tahun-6-bab-7/H3_b.png"
+  },
+  {
+   "q": "根据图，在第 1 小时，P 车比 Q 车多走多少公里？",
+   "options": [
+    "25 km",
+    "50 km",
+    "150 km",
+    "100 km"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú zài dì xiǎo shí chē bǐ chē duō zǒu duō shǎo gōng lǐ",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ms": "Berdasarkan graf, pada jam pertama, P bergerak berapa km lebih daripada Q?",
+   "en": "From the graph, how many more km did P travel than Q in the first hour?",
+   "optionsMs": [
+    "25 km",
+    "50 km",
+    "150 km",
+    "100 km"
+   ],
+   "optionsEn": [
+    "25 km",
+    "50 km",
+    "150 km",
+    "100 km"
+   ],
+   "image": "img/sains-tahun-6-bab-7/H3_a.png"
+  },
+  {
+   "q": "小美骑车去图书馆，借书后再骑车回家。哪一种描述最符合她“离家的距离”折线图？",
+   "options": [
+    "先上升，再水平，最后下降",
+    "一直上升",
+    "先下降，再水平，最后上升",
+    "一直水平"
+   ],
+   "marks": 1,
+   "py": "xiǎo měi qí chē qù tú shū guǎn jiè shū hòu zài qí chē huí jiā nǎ yì zhǒng miáo shù zuì fú hé tā lí jiā de jù lí zhé xiàn tú",
+   "optionsPy": [
+    "xiān shàng shēng zài shuǐ píng zuì hòu xià jiàng",
+    "yī zhí shàng shēng",
+    "xiān xià jiàng zài shuǐ píng zuì hòu shàng shēng",
+    "yī zhí shuǐ píng"
+   ],
+   "ms": "Mei berbasikal ke perpustakaan, meminjam buku, kemudian pulang. Graf jarak dari rumah bagaimana?",
+   "en": "Mei cycles to the library, borrows books, then cycles home. Which describes the graph of her distance from home?",
+   "optionsMs": [
+    "naik, mendatar, kemudian turun",
+    "sentiasa naik",
+    "turun, mendatar, kemudian naik",
+    "sentiasa mendatar"
+   ],
+   "optionsEn": [
+    "rises, stays flat, then falls",
+    "keeps rising",
+    "falls, stays flat, then rises",
+    "stays flat"
+   ]
+  },
+  {
+   "q": "根据图，如果货车没有休息，速度也不变，它可以早多少时间到达？",
+   "options": [
+    "2 小时",
+    "3 小时",
+    "5 小时",
+    "1 小时"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú rú guǒ huò chē méi yǒu xiū xī sù dù yě bú biàn tā kě yǐ zǎo duō shǎo shí jiān dào dá",
+   "optionsPy": [
+    "xiǎo shí",
+    "xiǎo shí",
+    "xiǎo shí",
+    "xiǎo shí"
+   ],
+   "ms": "Berdasarkan graf, jika lori tidak berehat, berapa awalkah ia sampai?",
+   "en": "From the graph, if the lorry had not rested, how much earlier would it arrive?",
+   "optionsMs": [
+    "2 jam",
+    "3 jam",
+    "5 jam",
+    "1 jam"
+   ],
+   "optionsEn": [
+    "2 hours",
+    "3 hours",
+    "5 hours",
+    "1 hour"
+   ],
+   "image": "img/sains-tahun-6-bab-7/H3_c.png"
+  },
+  {
+   "q": "根据图，如果 R 车保持同样的速度，走 200 km 需要多少小时？",
+   "options": [
+    "10 小时",
+    "8 小时",
+    "4 小时",
+    "6 小时"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú rú guǒ chē bǎo chí tóng yàng de sù dù zǒu xū yào duō shǎo xiǎo shí",
+   "optionsPy": [
+    "xiǎo shí",
+    "xiǎo shí",
+    "xiǎo shí",
+    "xiǎo shí"
+   ],
+   "ms": "Berdasarkan graf, jika laju R kekal, berapa jam untuk 200 km?",
+   "en": "From the graph, at the same speed how long would R take for 200 km?",
+   "optionsMs": [
+    "10 jam",
+    "8 jam",
+    "4 jam",
+    "6 jam"
+   ],
+   "optionsEn": [
+    "10 hours",
+    "8 hours",
+    "4 hours",
+    "6 hours"
+   ],
+   "image": "img/sains-tahun-6-bab-7/H3_a.png"
+  },
+  {
+   "q": "根据图，货车休息前和休息后，哪一段比较快？",
+   "options": [
+    "休息前，60 km/j",
+    "休息后，60 km/j",
+    "两段一样快",
+    "休息前，40 km/j"
+   ],
+   "marks": 1,
+   "py": "gēn jù tú huò chē xiū xī qián hé xiū xī hòu nǎ yí duàn bǐ jiào kuài",
+   "optionsPy": [
+    "xiū xī qián",
+    "xiū xī hòu",
+    "liǎng duàn yí yàng kuài",
+    "xiū xī qián"
+   ],
+   "ms": "Berdasarkan graf, lori lebih laju sebelum atau selepas berehat?",
+   "en": "From the graph, was the lorry faster before or after resting?",
+   "optionsMs": [
+    "sebelum, 60 km/j",
+    "selepas, 60 km/j",
+    "kedua-duanya sama",
+    "sebelum, 40 km/j"
+   ],
+   "optionsEn": [
+    "before, 60 km/h",
+    "after, 60 km/h",
+    "both the same",
+    "before, 40 km/h"
+   ],
+   "image": "img/sains-tahun-6-bab-7/H3_c.png"
+  }
+ ]
+}

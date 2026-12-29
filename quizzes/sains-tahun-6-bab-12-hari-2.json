@@ -1,0 +1,629 @@
+{
+ "id": "sains-tahun-6-bab-12-hari-2",
+ "title": "Sains Tahun 6 (Bab 12 Hari 2)",
+ "createdAt": "2026-12-29T03:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "表显示长度和粗细相同的三种材料能支撑的砝码数量。哪一种材料的强度最大？",
+   "options": [
+    "塑料棒",
+    "三种材料都一样",
+    "竹签",
+    "铁枝"
+   ],
+   "marks": 1,
+   "py": "biǎo xiǎn shì cháng dù hé cū xì xiāng tóng de sān zhǒng cái liào néng zhī chēng de fǎ mǎ shù liàng nǎ yì zhǒng cái liào de qiáng dù zuì dà",
+   "optionsPy": [
+    "sù liào bàng",
+    "sān zhǒng cái liào dōu yí yàng",
+    "zhú qiān",
+    "tiě zhī"
+   ],
+   "ms": "Jadual menunjukkan bilangan pemberat yang dapat disokong oleh tiga bahan yang sama panjang dan tebal. Bahan manakah paling kuat?",
+   "en": "The table shows how many weights three materials of the same size can hold. Which is strongest?",
+   "optionsMs": [
+    "Batang plastik",
+    "Ketiga-tiganya sama",
+    "Lidi buluh",
+    "Rod besi"
+   ],
+   "optionsEn": [
+    "Plastic rod",
+    "All the same",
+    "Bamboo skewer",
+    "Iron rod"
+   ],
+   "image": "img/sains-tahun-6-bab-12/S17_Q12.png"
+  },
+  {
+   "q": "纸箱中间的瓦楞形有什么作用？",
+   "options": [
+    "增加强度",
+    "增加香味",
+    "减少纸张",
+    "让纸箱发光"
+   ],
+   "marks": 1,
+   "py": "zhǐ xiāng zhōng jiān de wǎ léng xíng yǒu shén me zuò yòng",
+   "optionsPy": [
+    "zēng jiā qiáng dù",
+    "zēng jiā xiāng wèi",
+    "jiǎn shǎo zhǐ zhāng",
+    "ràng zhǐ xiāng fā guāng"
+   ],
+   "ms": "Apakah fungsi bentuk beralun dalam kotak?",
+   "en": "What does the corrugated layer in a box do?",
+   "optionsMs": [
+    "menambah kekuatan",
+    "menambah wangi",
+    "mengurangkan kertas",
+    "menjadikan kotak bercahaya"
+   ],
+   "optionsEn": [
+    "adds strength",
+    "adds scent",
+    "uses less paper",
+    "makes it glow"
+   ]
+  },
+  {
+   "q": "强度大的椅子坐上去，不会怎样？",
+   "options": [
+    "站稳",
+    "保持形状",
+    "承受体重",
+    "断裂"
+   ],
+   "marks": 1,
+   "py": "qiáng dù dà de yǐ zi zuò shàng qù bú huì zěn yàng",
+   "optionsPy": [
+    "zhàn wěn",
+    "bǎo chí xíng zhuàng",
+    "chéng shòu tǐ zhòng",
+    "duàn liè"
+   ],
+   "ms": "Kerusi yang kuat tidak akan bagaimana apabila diduduki?",
+   "en": "What will a strong chair not do when sat on?",
+   "optionsMs": [
+    "stabil",
+    "kekal bentuk",
+    "menampung berat",
+    "patah"
+   ],
+   "optionsEn": [
+    "stay steady",
+    "keep its shape",
+    "bear weight",
+    "break"
+   ]
+  },
+  {
+   "q": "影响物体强度的两个因素是形状和什么？",
+   "options": [
+    "名字",
+    "材料",
+    "颜色",
+    "温度计"
+   ],
+   "marks": 1,
+   "py": "yǐng xiǎng wù tǐ qiáng dù de liǎng gè yīn sù shì xíng zhuàng hé shén me",
+   "optionsPy": [
+    "míng zì",
+    "cái liào",
+    "yán sè",
+    "wēn dù jì"
+   ],
+   "ms": "Dua faktor kekuatan objek ialah bentuk dan apa?",
+   "en": "Two factors of strength are shape and what?",
+   "optionsMs": [
+    "nama",
+    "bahan",
+    "warna",
+    "termometer"
+   ],
+   "optionsEn": [
+    "name",
+    "material",
+    "colour",
+    "thermometer"
+   ]
+  },
+  {
+   "q": "屋顶的支架常用什么形状？",
+   "options": [
+    "月牙形",
+    "水滴形",
+    "圆点形",
+    "三角形"
+   ],
+   "marks": 1,
+   "py": "wū dǐng de zhī jià cháng yòng shén me xíng zhuàng",
+   "optionsPy": [
+    "yuè yá xíng",
+    "shuǐ dī xíng",
+    "yuán diǎn xíng",
+    "sān jiǎo xíng"
+   ],
+   "ms": "Kerangka bumbung biasanya berbentuk apa?",
+   "en": "What shape are roof frames usually?",
+   "optionsMs": [
+    "bulan sabit",
+    "titisan air",
+    "bintik",
+    "segi tiga"
+   ],
+   "optionsEn": [
+    "crescent",
+    "teardrop",
+    "dots",
+    "triangle"
+   ]
+  },
+  {
+   "q": "下列哪一种物体的形状强度最大？",
+   "options": [
+    "一张平平的纸",
+    "瓦楞形的纸板",
+    "一根细细的线",
+    "一团松散的棉花"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yì zhǒng wù tǐ de xíng zhuàng qiáng dù zuì dà",
+   "optionsPy": [
+    "yì zhāng píng píng de zhǐ",
+    "wǎ léng xíng de zhǐ bǎn",
+    "yì gēn xì xì de xiàn",
+    "yì tuán sōng sàn de mián huā"
+   ],
+   "ms": "Antara berikut, objek manakah mempunyai bentuk yang paling kuat?",
+   "en": "Which of the following has the strongest shape?",
+   "optionsMs": [
+    "Sehelai kertas rata",
+    "Kadbod beralun",
+    "Seutas benang halus",
+    "Segumpal kapas longgar"
+   ],
+   "optionsEn": [
+    "A flat sheet of paper",
+    "Corrugated cardboard",
+    "A thin thread",
+    "A loose ball of cotton"
+   ]
+  },
+  {
+   "q": "下列哪一种材料的强度最小？",
+   "options": [
+    "混凝土",
+    "钢",
+    "纸",
+    "砖块"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yì zhǒng cái liào de qiáng dù zuì xiǎo",
+   "optionsPy": [
+    "hùn níng tǔ",
+    "gāng",
+    "zhǐ",
+    "zhuān kuài"
+   ],
+   "ms": "Bahan manakah paling lemah?",
+   "en": "Which material is the weakest?",
+   "optionsMs": [
+    "konkrit",
+    "keluli",
+    "kertas",
+    "bata"
+   ],
+   "optionsEn": [
+    "concrete",
+    "steel",
+    "paper",
+    "brick"
+   ]
+  },
+  {
+   "q": "下列哪一种是强度大的建筑材料？",
+   "options": [
+    "混凝土",
+    "塑料袋",
+    "棉花",
+    "纸张"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yì zhǒng shì qiáng dù dà de jiàn zhù cái liào",
+   "optionsPy": [
+    "hùn níng tǔ",
+    "sù liào dài",
+    "mián huā",
+    "zhǐ zhāng"
+   ],
+   "ms": "Antara berikut, yang manakah bahan binaan yang kuat?",
+   "en": "Which of the following is a strong building material?",
+   "optionsMs": [
+    "Konkrit",
+    "Beg plastik",
+    "Kapas",
+    "Kertas"
+   ],
+   "optionsEn": [
+    "Concrete",
+    "Plastic bags",
+    "Cotton",
+    "Paper"
+   ]
+  },
+  {
+   "q": "强度是指什么？",
+   "options": [
+    "物体从底部到顶部的高度",
+    "物体表面所涂上的颜色",
+    "物体处于平衡状态的稳定程度",
+    "物体承受外力作用的能力"
+   ],
+   "marks": 1,
+   "py": "qiáng dù shì zhǐ shén me",
+   "optionsPy": [
+    "wù tǐ cóng dǐ bù dào dǐng bù de gāo dù",
+    "wù tǐ biǎo miàn suǒ tú shàng de yán sè",
+    "wù tǐ chǔ yú píng héng zhuàng tài de wěn dìng chéng dù",
+    "wù tǐ chéng shòu wài lì zuò yòng de néng lì"
+   ],
+   "ms": "Apakah kekuatan?",
+   "en": "What is strength?",
+   "optionsMs": [
+    "Ketinggian objek",
+    "Warna permukaan objek",
+    "Tahap kestabilan objek dalam keadaan seimbang",
+    "Keupayaan objek menahan daya luar"
+   ],
+   "optionsEn": [
+    "An object's height",
+    "An object's colour",
+    "How steady an object is when balanced",
+    "An object's ability to withstand force"
+   ]
+  },
+  {
+   "q": "多数的桥使用什么形状来承受压力？",
+   "options": [
+    "拱形",
+    "波点形",
+    "心形",
+    "星形"
+   ],
+   "marks": 1,
+   "py": "duō shù de qiáo shǐ yòng shén me xíng zhuàng lái chéng shòu yā lì",
+   "optionsPy": [
+    "gǒng xíng",
+    "bō diǎn xíng",
+    "xīn xíng",
+    "xīng xíng"
+   ],
+   "ms": "Kebanyakan jambatan menggunakan bentuk apa?",
+   "en": "Which shape do most bridges use to bear loads?",
+   "optionsMs": [
+    "lengkungan",
+    "bintik",
+    "hati",
+    "bintang"
+   ],
+   "optionsEn": [
+    "arch",
+    "dots",
+    "heart",
+    "star"
+   ]
+  },
+  {
+   "q": "羽毛球拍和跑车用碳纤维制造。碳纤维有什么特点？",
+   "options": [
+    "比钢铁重，又容易断",
+    "比钢铁强硬，又轻又柔韧",
+    "会溶解在水里",
+    "像纸一样软"
+   ],
+   "marks": 1,
+   "py": "yǔ máo qiú pāi hé pǎo chē yòng tàn xiān wéi zhì zào tàn xiān wéi yǒu shén me tè diǎn",
+   "optionsPy": [
+    "bǐ gāng tiě zhòng yòu róng yì duàn",
+    "bǐ gāng tiě qiáng yìng yòu qīng yòu róu rèn",
+    "huì róng jiě zài shuǐ lǐ",
+    "xiàng zhǐ yí yàng ruǎn"
+   ],
+   "ms": "Raket badminton dan kereta lumba dibuat daripada gentian karbon. Apakah cirinya?",
+   "en": "Badminton rackets and sports cars use carbon fibre. What is it like?",
+   "optionsMs": [
+    "lebih berat dan mudah patah",
+    "lebih kuat daripada keluli, ringan dan lentur",
+    "larut dalam air",
+    "lembut seperti kertas"
+   ],
+   "optionsEn": [
+    "heavier than steel and brittle",
+    "stronger than steel, light and flexible",
+    "it dissolves in water",
+    "soft like paper"
+   ]
+  },
+  {
+   "q": "Nyuka 长屋用婆罗洲铁木建成，可使用数百年。为什么？",
+   "options": [
+    "铁木在晚上会发光",
+    "铁木很软，容易弯曲",
+    "铁木质地坚硬，不易腐烂",
+    "铁木非常轻，容易搬运"
+   ],
+   "marks": 1,
+   "py": "cháng wū yòng pó luó zhōu tiě mù jiàn chéng kě shǐ yòng shù bǎi nián wèi shén me",
+   "optionsPy": [
+    "tiě mù zài wǎn shàng huì fā guāng",
+    "tiě mù hěn ruǎn róng yì wān qū",
+    "tiě mù zhì dì jiān yìng bú yì fǔ làn",
+    "tiě mù fēi cháng qīng róng yì bān yùn"
+   ],
+   "ms": "Rumah panjang Nyuka dibina daripada kayu belian dan boleh bertahan ratusan tahun. Mengapa?",
+   "en": "The Nyuka longhouse is built of Borneo ironwood and lasts hundreds of years. Why?",
+   "optionsMs": [
+    "Kayu belian bercahaya pada waktu malam",
+    "Kayu belian lembut dan mudah bengkok",
+    "Kayu belian keras dan tidak mudah reput",
+    "Kayu belian sangat ringan dan mudah diangkut"
+   ],
+   "optionsEn": [
+    "Ironwood glows at night",
+    "Ironwood is soft and bends easily",
+    "Ironwood is hard and does not rot easily",
+    "Ironwood is very light"
+   ]
+  },
+  {
+   "q": "海边的建筑物常用玻璃纤维增强塑料，而不用普通钢筋。为什么？",
+   "options": [
+    "不容易被含盐的海风腐蚀",
+    "它一碰就断",
+    "它比较香",
+    "它会发光"
+   ],
+   "marks": 1,
+   "py": "hǎi biān de jiàn zhù wù cháng yòng bō lí xiān wéi zēng qiáng sù liào ér bú yòng pǔ tōng gāng jīn wèi shén me",
+   "optionsPy": [
+    "bù róng yì bèi hán yán de hǎi fēng fǔ shí",
+    "tā yí pèng jiù duàn",
+    "tā bǐ jiào xiāng",
+    "tā huì fā guāng"
+   ],
+   "ms": "Bangunan tepi laut menggunakan plastik bertetulang gentian kaca, bukan keluli biasa. Mengapa?",
+   "en": "Seaside structures use fibre-reinforced plastic rather than ordinary steel. Why?",
+   "optionsMs": [
+    "tidak mudah terhakis oleh angin laut bergaram",
+    "mudah patah",
+    "lebih wangi",
+    "bercahaya"
+   ],
+   "optionsEn": [
+    "it resists corrosion by salty sea air",
+    "it snaps easily",
+    "it smells nicer",
+    "it glows"
+   ]
+  },
+  {
+   "q": "把同样的纸卷成圆柱、折成方柱、折成平板，再放上书本。哪一个最可能承受最多的书？",
+   "options": [
+    "三种一样",
+    "方柱",
+    "圆柱",
+    "平板"
+   ],
+   "marks": 1,
+   "py": "bǎ tóng yàng de zhǐ juǎn chéng yuán zhù zhé chéng fāng zhù zhé chéng píng bǎn zài fàng shàng shū běn nǎ yí gè zuì kě néng chéng shòu zuì duō de shū",
+   "optionsPy": [
+    "sān zhǒng yí yàng",
+    "fāng zhù",
+    "yuán zhù",
+    "píng bǎn"
+   ],
+   "ms": "Kertas sama dijadikan silinder, turus segi empat dan kepingan rata. Yang manakah menampung paling banyak buku?",
+   "en": "The same paper is made into a cylinder, a square column and a flat sheet. Which holds most books?",
+   "optionsMs": [
+    "ketiga-tiganya sama",
+    "turus segi empat",
+    "silinder",
+    "kepingan rata"
+   ],
+   "optionsEn": [
+    "all the same",
+    "square column",
+    "cylinder",
+    "flat sheet"
+   ]
+  },
+  {
+   "q": "为什么多数的桥都是拱形的？",
+   "options": [
+    "拱形的桥用的材料比较轻",
+    "拱形能使压力向下及向外分散",
+    "拱形的桥看起来比较漂亮",
+    "拱形能让河水流得更快"
+   ],
+   "marks": 1,
+   "py": "wèi shén me duō shù de qiáo dōu shì gǒng xíng de",
+   "optionsPy": [
+    "gǒng xíng de qiáo yòng de cái liào bǐ jiào qīng",
+    "gǒng xíng néng shǐ yā lì xiàng xià jí xiàng wài fēn sàn",
+    "gǒng xíng de qiáo kàn qǐ lái bǐ jiào piào liang",
+    "gǒng xíng néng ràng hé shuǐ liú de gèng kuài"
+   ],
+   "ms": "Mengapakah kebanyakan jambatan berbentuk gerbang?",
+   "en": "Why are many bridges arch-shaped?",
+   "optionsMs": [
+    "Bahan gerbang lebih ringan",
+    "Bentuk gerbang menyebarkan tekanan ke bawah dan ke luar",
+    "Gerbang kelihatan lebih cantik",
+    "Gerbang membolehkan air mengalir lebih laju"
+   ],
+   "optionsEn": [
+    "Arches use lighter materials",
+    "Arches spread pressure downwards and outwards",
+    "Arches look nicer",
+    "Arches make rivers flow faster"
+   ]
+  },
+  {
+   "q": "哪一组都是强度大的形状？",
+   "options": [
+    "平面、细线形、波点形",
+    "平面、拱形、细线形",
+    "拱形、三角形、圆柱体",
+    "三角形、平面、心形"
+   ],
+   "marks": 1,
+   "py": "nǎ yì zǔ dōu shì qiáng dù dà de xíng zhuàng",
+   "optionsPy": [
+    "píng miàn xì xiàn xíng bō diǎn xíng",
+    "píng miàn gǒng xíng xì xiàn xíng",
+    "gǒng xíng sān jiǎo xíng yuán zhù tǐ",
+    "sān jiǎo xíng píng miàn xīn xíng"
+   ],
+   "ms": "Kumpulan manakah semuanya bentuk yang kuat?",
+   "en": "Which are all strong shapes?",
+   "optionsMs": [
+    "satah, benang, bintik",
+    "satah, lengkungan, benang",
+    "lengkungan, segi tiga, silinder",
+    "segi tiga, satah, hati"
+   ],
+   "optionsEn": [
+    "flat sheet, thread, dots",
+    "flat sheet, arch, thread",
+    "arch, triangle, cylinder",
+    "triangle, flat sheet, heart"
+   ]
+  },
+  {
+   "q": "小明用报纸做椅子，坐上去就塌了。只能用报纸和胶带，怎样改进最好？",
+   "options": [
+    "把报纸摊平，叠一层",
+    "把报纸卷成很多紧密的圆柱，绑在一起",
+    "在报纸上画图",
+    "把报纸弄湿"
+   ],
+   "marks": 1,
+   "py": "xiǎo míng yòng bào zhǐ zuò yǐ zi zuò shàng qù jiù tā le zhǐ néng yòng bào zhǐ hé jiāo dài zěn yàng gǎi jìn zuì hǎo",
+   "optionsPy": [
+    "bǎ bào zhǐ tān píng dié yì céng",
+    "bǎ bào zhǐ juǎn chéng hěn duō jǐn mì de yuán zhù bǎng zài yì qǐ",
+    "zài bào zhǐ shàng huà tú",
+    "bǎ bào zhǐ nòng shī"
+   ],
+   "ms": "Kerusi kertas surat khabar Ming runtuh. Dengan kertas dan pita sahaja, bagaimana menambah baik?",
+   "en": "Ming's newspaper chair collapsed. Using only newspaper and tape, what is the best improvement?",
+   "optionsMs": [
+    "bentangkan selapis sahaja",
+    "gulung menjadi banyak silinder padat dan ikat bersama",
+    "lukis pada kertas",
+    "basahkan kertas"
+   ],
+   "optionsEn": [
+    "lay it flat in one layer",
+    "roll it into many tight cylinders and bind them",
+    "draw on the newspaper",
+    "wet the newspaper"
+   ]
+  },
+  {
+   "q": "爷爷的木屋屋顶被暴风雨刮走了。下列哪一个建议最能增加新屋子的强度？",
+   "options": [
+    "用纸板来建造整个屋子的屋顶",
+    "用很多塑料袋把屋顶盖起来",
+    "用钢铁和混凝土，屋顶用三角形结构",
+    "把屋子建得又高又窄又细长"
+   ],
+   "marks": 1,
+   "py": "yé yé de mù wū wū dǐng bèi bào fēng yǔ guā zǒu le xià liè nǎ yí gè jiàn yì zuì néng zēng jiā xīn wū zi de qiáng dù",
+   "optionsPy": [
+    "yòng zhǐ bǎn lái jiàn zào zhěng gè wū zi de wū dǐng",
+    "yòng hěn duō sù liào dài bǎ wū dǐng gài qǐ lái",
+    "yòng gāng tiě hé hùn níng tǔ wū dǐng yòng sān jiǎo xíng jié gòu",
+    "bǎ wū zi jiàn de yòu gāo yòu zhǎi yòu xì zhǎng"
+   ],
+   "ms": "Bumbung rumah kayu datuk diterbangkan ribut. Cadangan manakah paling dapat menambah kekuatan rumah baharu?",
+   "en": "Grandpa's wooden roof was blown away in a storm. Which suggestion best makes the new house stronger?",
+   "optionsMs": [
+    "Bina bumbung dengan kadbod",
+    "Tutup bumbung dengan banyak beg plastik",
+    "Gunakan keluli dan konkrit serta struktur bumbung segi tiga",
+    "Bina rumah tinggi, sempit dan kurus"
+   ],
+   "optionsEn": [
+    "Build the roof from cardboard",
+    "Cover the roof with plastic bags",
+    "Use steel and concrete with a triangular roof frame",
+    "Make the house tall and narrow"
+   ]
+  },
+  {
+   "q": "两座木桥用一样多的木材。P 桥用三角形支架，Q 桥用正方形支架。哪一座比较坚固？为什么？",
+   "options": [
+    "一样坚固，因为木材一样多",
+    "Q，正方形比较漂亮",
+    "Q，正方形有四条边",
+    "P，三角形不容易变形"
+   ],
+   "marks": 1,
+   "py": "liǎng zuò mù qiáo yòng yí yàng duō de mù cái qiáo yòng sān jiǎo xíng zhī jià qiáo yòng zhèng fāng xíng zhī jià nǎ yí zuò bǐ jiào jiān gù wèi shén me",
+   "optionsPy": [
+    "yī yàng jiān gù yīn wèi mù cái yí yàng duō",
+    "zhèng fāng xíng bǐ jiào piào liang",
+    "zhèng fāng xíng yǒu sì tiáo biān",
+    "sān jiǎo xíng bù róng yì biàn xíng"
+   ],
+   "ms": "Dua jambatan guna kayu sama banyak. P berkerangka segi tiga, Q segi empat sama. Yang manakah lebih kukuh?",
+   "en": "Two bridges use equal wood. P has triangular frames, Q square ones. Which is stronger and why?",
+   "optionsMs": [
+    "sama, kerana kayu sama banyak",
+    "Q, segi empat lebih cantik",
+    "Q, segi empat ada empat sisi",
+    "P, segi tiga sukar berubah bentuk"
+   ],
+   "optionsEn": [
+    "equal, the wood is equal",
+    "Q, squares are prettier",
+    "Q, squares have four sides",
+    "P, triangles do not deform easily"
+   ]
+  },
+  {
+   "q": "测试线的强度时，P 线挂 3 kg 断，Q 线挂 5 kg 断，R 线挂 2 kg 断。要挂 4 kg 的灯，应该选哪一条？",
+   "options": [
+    "Q",
+    "P",
+    "R",
+    "三条都可以"
+   ],
+   "marks": 1,
+   "py": "cè shì xiàn de qiáng dù shí xiàn guà duàn xiàn guà duàn xiàn guà duàn yào guà de dēng yīng gāi xuǎn nǎ yì tiáo",
+   "optionsPy": [
+    "",
+    "",
+    "",
+    "sān tiáo dōu kě yǐ"
+   ],
+   "ms": "Benang P putus pada 3 kg, Q 5 kg, R 2 kg. Untuk lampu 4 kg, yang mana dipilih?",
+   "en": "String P breaks at 3 kg, Q at 5 kg, R at 2 kg. Which should hang a 4 kg lamp?",
+   "optionsMs": [
+    "Q",
+    "P",
+    "R",
+    "ketiga-tiganya boleh"
+   ],
+   "optionsEn": [
+    "Q",
+    "P",
+    "R",
+    "any of them"
+   ]
+  }
+ ]
+}

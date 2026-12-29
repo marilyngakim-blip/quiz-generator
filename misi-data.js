@@ -17,6 +17,7 @@
     BARU: '2026-12-28',     // peraturan bintang baharu bermula tarikh ini; hari sebelumnya kekal ikut peraturan lama
     PISAH: '2026-12-29',    // mulai tarikh ini: nota 1 bintang + kuiz 1 bintang, dan nota mesti dibaca dahulu
     NOTA_DAHULU: true,      // kunci kuiz (cubaan pertama) sehingga notanya dibaca hari itu; false = tidak dikunci
+    NOTA_JUMLAH: 60,        // masa minimum (saat) keseluruhan satu nota
     NOTA_SAAT: 15,          // masa minimum (saat) bagi setiap bahagian nota supaya dikira dibaca
     SASARAN: 82,            // markah sasaran setiap subjek (%)
     SELESAI_MIN: 40,        // markah minimum supaya kuiz dikira selesai (%)

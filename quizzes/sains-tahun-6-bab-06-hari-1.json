@@ -1,0 +1,628 @@
+{
+ "id": "sains-tahun-6-bab-06-hari-1",
+ "title": "Sains Tahun 6 (Bab 06 Hari 1)",
+ "createdAt": "2026-12-29T03:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "用手把纸揉成纸团，这个动作涉及了力的哪一种效应？",
+   "options": [
+    "改变物体移动的方向",
+    "让物体停止移动",
+    "改变物体移动的速度",
+    "改变物体的形状"
+   ],
+   "marks": 1,
+   "py": "yòng shǒu bǎ zhǐ róu chéng zhǐ tuán zhè gè dòng zuò shè jí le lì de nǎ yì zhǒng xiào yìng",
+   "optionsPy": [
+    "gǎi biàn wù tǐ yí dòng de fāng xiàng",
+    "ràng wù tǐ tíng zhǐ yí dòng",
+    "gǎi biàn wù tǐ yí dòng de sù dù",
+    "gǎi biàn wù tǐ de xíng zhuàng"
+   ],
+   "ms": "Meronyok kertas menjadi bebola melibatkan kesan daya yang mana?",
+   "en": "Crumpling paper into a ball shows which effect of force?",
+   "optionsMs": [
+    "Mengubah arah objek",
+    "Memberhentikan objek",
+    "Mengubah laju objek",
+    "Mengubah bentuk objek"
+   ],
+   "optionsEn": [
+    "Changing an object's direction",
+    "Stopping an object",
+    "Changing an object's speed",
+    "Changing an object's shape"
+   ]
+  },
+  {
+   "q": "把抽屉拉开，用的是哪一种力？",
+   "options": [
+    "推力",
+    "磁力",
+    "拉力",
+    "气压"
+   ],
+   "marks": 1,
+   "py": "bǎ chōu tì lā kāi yòng de shì nǎ yì zhǒng lì",
+   "optionsPy": [
+    "tuī lì",
+    "cí lì",
+    "lā lì",
+    "qì yā"
+   ],
+   "ms": "Membuka laci menggunakan daya apa?",
+   "en": "What force opens a drawer?",
+   "optionsMs": [
+    "tolakan",
+    "daya magnet",
+    "tarikan",
+    "tekanan udara"
+   ],
+   "optionsEn": [
+    "push",
+    "magnetic force",
+    "pull",
+    "air pressure"
+   ]
+  },
+  {
+   "q": "用脚踩扁铝罐，显示了力的哪一种效应？",
+   "options": [
+    "改变物体的形状",
+    "改变物体移动的速度",
+    "改变物体移动的方向",
+    "让物体停止移动"
+   ],
+   "marks": 1,
+   "py": "yòng jiǎo cǎi biǎn lǚ guàn xiǎn shì le lì de nǎ yì zhǒng xiào yìng",
+   "optionsPy": [
+    "gǎi biàn wù tǐ de xíng zhuàng",
+    "gǎi biàn wù tǐ yí dòng de sù dù",
+    "gǎi biàn wù tǐ yí dòng de fāng xiàng",
+    "ràng wù tǐ tíng zhǐ yí dòng"
+   ],
+   "ms": "Memijak tin aluminium sehingga kemek menunjukkan kesan daya yang mana?",
+   "en": "Stepping on an aluminium can until it is flat shows which effect of force?",
+   "optionsMs": [
+    "Mengubah bentuk objek",
+    "Mengubah laju objek",
+    "Mengubah arah objek",
+    "Memberhentikan objek"
+   ],
+   "optionsEn": [
+    "Changing an object's shape",
+    "Changing an object's speed",
+    "Changing an object's direction",
+    "Stopping an object"
+   ]
+  },
+  {
+   "q": "力是指什么？",
+   "options": [
+    "物体在移动时的快慢程度",
+    "物体对另一个物体施加的推或拉",
+    "物体在空间中所占据的大小",
+    "两个物体之间的距离"
+   ],
+   "marks": 1,
+   "py": "lì shì zhǐ shén me",
+   "optionsPy": [
+    "wù tǐ zài yí dòng shí de kuài màn chéng dù",
+    "wù tǐ duì lìng yí gè wù tǐ shī jiā de tuī huò lā",
+    "wù tǐ zài kōng jiān zhōng suǒ zhàn jù de dà xiǎo",
+    "liǎng gè wù tǐ zhī jiān de jù lí"
+   ],
+   "ms": "Apakah daya?",
+   "en": "What is a force?",
+   "optionsMs": [
+    "Kelajuan pergerakan objek",
+    "Tolakan atau tarikan oleh satu objek ke atas objek lain",
+    "Saiz ruang yang dipenuhi objek",
+    "Jarak antara dua objek"
+   ],
+   "optionsEn": [
+    "How fast an object moves",
+    "A push or pull one object puts on another",
+    "The space an object takes up",
+    "The distance between two objects"
+   ]
+  },
+  {
+   "q": "踢正在滚动的球，球滚得更快。力改变了球的什么？",
+   "options": [
+    "重量",
+    "速度",
+    "大小",
+    "颜色"
+   ],
+   "marks": 1,
+   "py": "tī zhèng zài gǔn dòng de qiú qiú gǔn de gèng kuài lì gǎi biàn le qiú de shén me",
+   "optionsPy": [
+    "zhòng liàng",
+    "sù dù",
+    "dà xiǎo",
+    "yán sè"
+   ],
+   "ms": "Bola yang bergolek ditendang lalu lebih laju. Daya mengubah apa?",
+   "en": "A rolling ball is kicked and goes faster. What did the force change?",
+   "optionsMs": [
+    "berat",
+    "kelajuan",
+    "saiz",
+    "warna"
+   ],
+   "optionsEn": [
+    "weight",
+    "speed",
+    "size",
+    "colour"
+   ]
+  },
+  {
+   "q": "力能不能用眼睛看见？",
+   "options": [
+    "能，要用放大镜",
+    "不能，也没有任何效应",
+    "能，它是红色的",
+    "不能，但能看见它的效应"
+   ],
+   "marks": 1,
+   "py": "lì néng bù néng yòng yǎn jīng kàn jiàn",
+   "optionsPy": [
+    "néng yào yòng fàng dà jìng",
+    "bù néng yě méi yǒu rèn hé xiào yìng",
+    "néng tā shì hóng sè de",
+    "bù néng dàn néng kàn jiàn tā de xiào yìng"
+   ],
+   "ms": "Bolehkah daya dilihat dengan mata?",
+   "en": "Can we see a force?",
+   "optionsMs": [
+    "boleh, guna kanta pembesar",
+    "tidak, dan tiada kesan",
+    "boleh, warnanya merah",
+    "tidak, tetapi kesannya boleh dilihat"
+   ],
+   "optionsEn": [
+    "yes, with a magnifying glass",
+    "no, and it has no effect",
+    "yes, it is red",
+    "no, but we can see its effects"
+   ]
+  },
+  {
+   "q": "用手挤压海绵，海绵的什么会改变？",
+   "options": [
+    "材料",
+    "名字",
+    "气味",
+    "形状"
+   ],
+   "marks": 1,
+   "py": "yòng shǒu jǐ yā hǎi mián hǎi mián de shén me huì gǎi biàn",
+   "optionsPy": [
+    "cái liào",
+    "míng zì",
+    "qì wèi",
+    "xíng zhuàng"
+   ],
+   "ms": "Span diperah. Apakah yang berubah pada span?",
+   "en": "When a sponge is squeezed, what changes?",
+   "optionsMs": [
+    "bahan",
+    "nama",
+    "bau",
+    "bentuk"
+   ],
+   "optionsEn": [
+    "material",
+    "name",
+    "smell",
+    "shape"
+   ]
+  },
+  {
+   "q": "接住飞来的飞盘，显示了力的哪一种效应？",
+   "options": [
+    "改变物体的形状",
+    "让物体停止移动",
+    "让静止的物体移动",
+    "改变物体移动的速度"
+   ],
+   "marks": 1,
+   "py": "jiē zhù fēi lái de fēi pán xiǎn shì le lì de nǎ yì zhǒng xiào yìng",
+   "optionsPy": [
+    "gǎi biàn wù tǐ de xíng zhuàng",
+    "ràng wù tǐ tíng zhǐ yí dòng",
+    "ràng jìng zhǐ de wù tǐ yí dòng",
+    "gǎi biàn wù tǐ yí dòng de sù dù"
+   ],
+   "ms": "Menangkap cakera terbang yang dilempar menunjukkan kesan daya yang mana?",
+   "en": "Catching a flying frisbee shows which effect of force?",
+   "optionsMs": [
+    "Mengubah bentuk objek",
+    "Memberhentikan objek yang bergerak",
+    "Menggerakkan objek yang pegun",
+    "Mengubah laju objek"
+   ],
+   "optionsEn": [
+    "Changing an object's shape",
+    "Stopping a moving object",
+    "Making a still object move",
+    "Changing an object's speed"
+   ]
+  },
+  {
+   "q": "用球杆打静止的桌球，球开始移动。这显示了力的哪一种效应？",
+   "options": [
+    "改变物体移动的方向",
+    "改变物体的形状",
+    "让物体停止移动",
+    "让静止的物体移动"
+   ],
+   "marks": 1,
+   "py": "yòng qiú gān dǎ jìng zhǐ de zhuō qiú qiú kāi shǐ yí dòng zhè xiǎn shì le lì de nǎ yì zhǒng xiào yìng",
+   "optionsPy": [
+    "gǎi biàn wù tǐ yí dòng de fāng xiàng",
+    "gǎi biàn wù tǐ de xíng zhuàng",
+    "ràng wù tǐ tíng zhǐ yí dòng",
+    "ràng jìng zhǐ de wù tǐ yí dòng"
+   ],
+   "ms": "Bola biliard yang pegun dipukul dengan kayu lalu bergerak. Apakah kesan daya ini?",
+   "en": "A still snooker ball is hit with a cue and starts moving. Which effect of force is this?",
+   "optionsMs": [
+    "Mengubah arah objek",
+    "Mengubah bentuk objek",
+    "Memberhentikan objek",
+    "Menggerakkan objek yang pegun"
+   ],
+   "optionsEn": [
+    "Changing an object's direction",
+    "Changing an object's shape",
+    "Stopping an object",
+    "Making a still object move"
+   ]
+  },
+  {
+   "q": "把手推车往前推，用的是哪一种力？",
+   "options": [
+    "拉力",
+    "推力",
+    "浮力",
+    "引力"
+   ],
+   "marks": 1,
+   "py": "bǎ shǒu tuī chē wǎng qián tuī yòng de shì nǎ yì zhǒng lì",
+   "optionsPy": [
+    "lā lì",
+    "tuī lì",
+    "fú lì",
+    "yǐn lì"
+   ],
+   "ms": "Menolak kereta sorong ke depan menggunakan daya apa?",
+   "en": "What force moves a trolley forward?",
+   "optionsMs": [
+    "tarikan",
+    "tolakan",
+    "daya apungan",
+    "graviti"
+   ],
+   "optionsEn": [
+    "pull",
+    "push",
+    "buoyancy",
+    "gravity"
+   ]
+  },
+  {
+   "q": "小强骑自行车，刹车后停下。力产生了什么效应？",
+   "options": [
+    "让静止的物体移动",
+    "让物体变重",
+    "让移动的物体停止",
+    "让物体变形"
+   ],
+   "marks": 1,
+   "py": "xiǎo qiáng qí zì xíng chē shā chē hòu tíng xià lì chǎn shēng le shén me xiào yìng",
+   "optionsPy": [
+    "ràng jìng zhǐ de wù tǐ yí dòng",
+    "ràng wù tǐ biàn zhòng",
+    "ràng yí dòng de wù tǐ tíng zhǐ",
+    "ràng wù tǐ biàn xíng"
+   ],
+   "ms": "Qiang membrek basikalnya lalu berhenti. Apakah kesan daya?",
+   "en": "Qiang brakes and his bicycle stops. What is the effect of the force?",
+   "optionsMs": [
+    "menggerakkan objek pegun",
+    "menambah berat",
+    "menghentikan objek yang bergerak",
+    "mengubah bentuk"
+   ],
+   "optionsEn": [
+    "moves a still object",
+    "makes it heavier",
+    "stops a moving object",
+    "changes its shape"
+   ]
+  },
+  {
+   "q": "拉弓时弓弯曲，放手后箭飞出去。这显示了力的哪两种效应？",
+   "options": [
+    "改变形状，让静止的物体移动",
+    "改变颜色，让物体变重",
+    "改变材料，让物体消失",
+    "停止移动，改变气味"
+   ],
+   "marks": 1,
+   "py": "lā gōng shí gōng wān qū fàng shǒu hòu jiàn fēi chū qù zhè xiǎn shì le lì de nǎ liǎng zhǒng xiào yìng",
+   "optionsPy": [
+    "gǎi biàn xíng zhuàng ràng jìng zhǐ de wù tǐ yí dòng",
+    "gǎi biàn yán sè ràng wù tǐ biàn zhòng",
+    "gǎi biàn cái liào ràng wù tǐ xiāo shī",
+    "tíng zhǐ yí dòng gǎi biàn qì wèi"
+   ],
+   "ms": "Busur melengkung apabila ditarik dan anak panah terbang apabila dilepaskan. Dua kesan daya manakah?",
+   "en": "A bow bends when pulled and the arrow flies when released. Which two effects of force?",
+   "optionsMs": [
+    "mengubah bentuk dan menggerakkan objek pegun",
+    "mengubah warna dan menambah berat",
+    "mengubah bahan dan melenyapkan objek",
+    "berhenti dan mengubah bau"
+   ],
+   "optionsEn": [
+    "changes shape and moves a still object",
+    "changes colour and adds weight",
+    "changes material and makes it vanish",
+    "stops motion and changes smell"
+   ]
+  },
+  {
+   "q": "停止挤压后，海绵恢复原状，铝罐却不会。这说明了什么？",
+   "options": [
+    "力只会影响海绵",
+    "铝罐没有受力",
+    "有些物体受力后不能恢复形状",
+    "海绵比铝罐重"
+   ],
+   "marks": 1,
+   "py": "tíng zhǐ jǐ yā hòu hǎi mián huī fù yuán zhuàng lǚ guàn què bú huì zhè shuō míng le shén me",
+   "optionsPy": [
+    "lì zhǐ huì yǐng xiǎng hǎi mián",
+    "lǚ guàn méi yǒu shòu lì",
+    "yǒu xiē wù tǐ shòu lì hòu bù néng huī fù xíng zhuàng",
+    "hǎi mián bǐ lǚ guàn zhòng"
+   ],
+   "ms": "Span kembali ke bentuk asal selepas diperah, tin aluminium tidak. Apakah maksudnya?",
+   "en": "A sponge regains its shape after squeezing but an aluminium can does not. What does this show?",
+   "optionsMs": [
+    "daya hanya mempengaruhi span",
+    "tin tidak dikenakan daya",
+    "sesetengah objek tidak kembali ke bentuk asal",
+    "span lebih berat"
+   ],
+   "optionsEn": [
+    "force affects only sponges",
+    "no force acted on the can",
+    "some objects cannot regain their shape",
+    "sponges are heavier"
+   ]
+  },
+  {
+   "q": "四个人用相同的力推同一张桌子的同一边。桌子会怎样？",
+   "options": [
+    "完全不会移动",
+    "比一个人推更容易移动",
+    "会变得更重",
+    "会往他们的方向移动"
+   ],
+   "marks": 1,
+   "py": "sì gè rén yòng xiāng tóng de lì tuī tóng yì zhāng zhuō zi de tóng yì biān zhuō zi huì zěn yàng",
+   "optionsPy": [
+    "wán quán bú huì yí dòng",
+    "bǐ yí gè rén tuī gèng róng yì yí dòng",
+    "huì biàn de gèng zhòng",
+    "huì wǎng tā men de fāng xiàng yí dòng"
+   ],
+   "ms": "Empat orang menolak sisi meja yang sama. Apakah yang berlaku berbanding seorang?",
+   "en": "Four people push the same side of a table. Compared with one person, what happens?",
+   "optionsMs": [
+    "tidak bergerak langsung",
+    "lebih mudah bergerak",
+    "menjadi lebih berat",
+    "bergerak ke arah mereka"
+   ],
+   "optionsEn": [
+    "it does not move at all",
+    "it moves more easily",
+    "it becomes heavier",
+    "it moves towards them"
+   ]
+  },
+  {
+   "q": "下列哪一项活动同时用到推力和拉力？",
+   "options": [
+    "用锯子来回锯木头",
+    "把球投出去",
+    "按门铃",
+    "踢足球"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yí xiàng huó dòng tóng shí yòng dào tuī lì hé lā lì",
+   "optionsPy": [
+    "yòng jù zi lái huí jù mù tou",
+    "bǎ qiú tóu chū qù",
+    "àn mén líng",
+    "tī zú qiú"
+   ],
+   "ms": "Aktiviti manakah menggunakan tolakan dan tarikan?",
+   "en": "Which activity uses both a push and a pull?",
+   "optionsMs": [
+    "menggergaji kayu ke depan dan ke belakang",
+    "membaling bola",
+    "menekan loceng pintu",
+    "menendang bola"
+   ],
+   "optionsEn": [
+    "sawing wood back and forth",
+    "throwing a ball",
+    "pressing a doorbell",
+    "kicking a football"
+   ]
+  },
+  {
+   "q": "打羽毛球时，球飞过来又被打回去。这主要显示力能改变什么？",
+   "options": [
+    "球的重量",
+    "球的颜色",
+    "移动的方向",
+    "球的材料"
+   ],
+   "marks": 1,
+   "py": "dǎ yǔ máo qiú shí qiú fēi guò lái yòu bèi dǎ huí qù zhè zhǔ yào xiǎn shì lì néng gǎi biàn shén me",
+   "optionsPy": [
+    "qiú de zhòng liàng",
+    "qiú de yán sè",
+    "yí dòng de fāng xiàng",
+    "qiú de cái liào"
+   ],
+   "ms": "Bulu tangkis dipukul balik. Ini menunjukkan daya mengubah apa?",
+   "en": "A shuttlecock is hit back. What does this mainly show force can change?",
+   "optionsMs": [
+    "berat bola",
+    "warna bola",
+    "arah gerakan",
+    "bahan bola"
+   ],
+   "optionsEn": [
+    "its weight",
+    "its colour",
+    "direction of motion",
+    "its material"
+   ]
+  },
+  {
+   "q": "甲队和乙队拔河，绳子一直不动。最合理的解释是什么？",
+   "options": [
+    "绳子没有重量",
+    "两队都没有用力",
+    "两队的拉力一样大",
+    "甲队的拉力比较大"
+   ],
+   "marks": 1,
+   "py": "jiǎ duì hé yǐ duì bá hé shéng zi yì zhí bú dòng zuì hé lǐ de jiě shì shì shén me",
+   "optionsPy": [
+    "shéng zi méi yǒu zhòng liàng",
+    "liǎng duì dōu méi yǒu yòng lì",
+    "liǎng duì de lā lì yí yàng dà",
+    "jiǎ duì de lā lì bǐ jiào dà"
+   ],
+   "ms": "Pasukan A dan B bertarik tali tetapi tali tidak bergerak. Apakah penjelasannya?",
+   "en": "Teams A and B play tug-of-war but the rope does not move. What is the best explanation?",
+   "optionsMs": [
+    "tali tiada berat",
+    "kedua-dua pasukan tidak menarik",
+    "tarikan kedua-dua pasukan sama besar",
+    "tarikan pasukan A lebih besar"
+   ],
+   "optionsEn": [
+    "the rope has no weight",
+    "neither team is pulling",
+    "both teams pull equally hard",
+    "team A pulls harder"
+   ]
+  },
+  {
+   "q": "船在河里漂向岸边。船夫想让船离开岸边，他应该怎样用竹竿？",
+   "options": [
+    "把竹竿放在船上",
+    "用竹竿拉岸边",
+    "用竹竿敲打船",
+    "用竹竿推岸边"
+   ],
+   "marks": 1,
+   "py": "chuán zài hé lǐ piāo xiàng àn biān chuán fū xiǎng ràng chuán lí kāi àn biān tā yīng gāi zěn yàng yòng zhú gān",
+   "optionsPy": [
+    "bǎ zhú gān fàng zài chuán shàng",
+    "yòng zhú gān lā àn biān",
+    "yòng zhú gān qiāo dǎ chuán",
+    "yòng zhú gān tuī àn biān"
+   ],
+   "ms": "Perahu hanyut ke tebing. Bagaimanakah pendayung menggunakan galah untuk menjauhinya?",
+   "en": "A boat drifts to the bank. How should the boatman use a pole to move away?",
+   "optionsMs": [
+    "meletakkan galah di perahu",
+    "menarik tebing dengan galah",
+    "mengetuk perahu",
+    "menolak tebing dengan galah"
+   ],
+   "optionsEn": [
+    "leave the pole in the boat",
+    "pull the bank with the pole",
+    "hit the boat with the pole",
+    "push against the bank with the pole"
+   ]
+  },
+  {
+   "q": "守门员双手接住飞来的足球时，把手往后缩。这样做有什么好处？",
+   "options": [
+    "让球慢慢停下，手比较不痛",
+    "让球飞得更快",
+    "让球改变颜色",
+    "让球变得更大"
+   ],
+   "marks": 1,
+   "py": "shǒu mén yuán shuāng shǒu jiē zhù fēi lái de zú qiú shí bǎ shǒu wǎng hòu suō zhè yàng zuò yǒu shén me hǎo chù",
+   "optionsPy": [
+    "ràng qiú màn màn tíng xià shǒu bǐ jiào bú tòng",
+    "ràng qiú fēi de gèng kuài",
+    "ràng qiú gǎi biàn yán sè",
+    "ràng qiú biàn de gèng dà"
+   ],
+   "ms": "Penjaga gol menarik tangan ke belakang semasa menangkap bola. Apakah kebaikannya?",
+   "en": "A goalkeeper moves his hands back while catching a ball. Why?",
+   "optionsMs": [
+    "bola berhenti perlahan, tangan kurang sakit",
+    "bola lebih laju",
+    "bola berubah warna",
+    "bola menjadi besar"
+   ],
+   "optionsEn": [
+    "the ball stops gradually, hurting less",
+    "makes the ball faster",
+    "changes the ball's colour",
+    "makes the ball bigger"
+   ]
+  },
+  {
+   "q": "同样的力推空的购物车和装满的购物车。哪一项预测正确？",
+   "options": [
+    "空的购物车移动得比较快",
+    "两辆都会变形",
+    "装满的购物车移动得比较快",
+    "两辆都不会移动"
+   ],
+   "marks": 1,
+   "py": "tóng yàng de lì tuī kōng de gòu wù chē hé zhuāng mǎn de gòu wù chē nǎ yí xiàng yù cè zhèng què",
+   "optionsPy": [
+    "kōng de gòu wù chē yí dòng de bǐ jiào kuài",
+    "liǎng liàng dū huì biàn xíng",
+    "zhuāng mǎn de gòu wù chē yí dòng de bǐ jiào kuài",
+    "liǎng liàng dōu bú huì yí dòng"
+   ],
+   "ms": "Daya sama dikenakan pada troli kosong dan troli penuh. Ramalan manakah betul?",
+   "en": "The same force pushes an empty and a full trolley. Which prediction is right?",
+   "optionsMs": [
+    "troli kosong lebih laju",
+    "kedua-duanya berubah bentuk",
+    "troli penuh lebih laju",
+    "kedua-duanya tidak bergerak"
+   ],
+   "optionsEn": [
+    "the empty trolley moves faster",
+    "both change shape",
+    "the full trolley moves faster",
+    "neither moves"
+   ]
+  }
+ ]
+}

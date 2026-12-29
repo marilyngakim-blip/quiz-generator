@@ -1,0 +1,628 @@
+{
+ "id": "sains-tahun-6-bab-11-hari-3",
+ "title": "Sains Tahun 6 (Bab 11 Hari 3)",
+ "createdAt": "2026-12-29T03:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "太阳系的中心是什么？",
+   "options": [
+    "月球",
+    "地球",
+    "银河",
+    "太阳"
+   ],
+   "marks": 1,
+   "py": "tài yáng xì de zhōng xīn shì shén me",
+   "optionsPy": [
+    "yuè qiú",
+    "dì qiú",
+    "yín hé",
+    "tài yáng"
+   ],
+   "ms": "Apakah pusat Sistem Suria?",
+   "en": "What is at the centre of the Solar System?",
+   "optionsMs": [
+    "Bulan",
+    "Bumi",
+    "Bima Sakti",
+    "Matahari"
+   ],
+   "optionsEn": [
+    "the Moon",
+    "Earth",
+    "the Milky Way",
+    "the Sun"
+   ]
+  },
+  {
+   "q": "由小到大，正确的顺序是什么？",
+   "options": [
+    "银河系、地球、太阳系、宇宙",
+    "太阳系、地球、宇宙、银河系",
+    "地球、太阳系、银河系、宇宙",
+    "宇宙、银河系、太阳系、地球"
+   ],
+   "marks": 1,
+   "py": "yóu xiǎo dào dà zhèng què de shùn xù shì shén me",
+   "optionsPy": [
+    "yín hé xì dì qiú tài yáng xì yǔ zhòu",
+    "tài yáng xì dì qiú yǔ zhòu yín hé xì",
+    "dì qiú tài yáng xì yín hé xì yǔ zhòu",
+    "yǔ zhòu yín hé xì tài yáng xì dì qiú"
+   ],
+   "ms": "Apakah urutan betul dari kecil ke besar?",
+   "en": "What is the correct order from small to large?",
+   "optionsMs": [
+    "Bima Sakti, Bumi, Sistem Suria, alam semesta",
+    "Sistem Suria, Bumi, alam semesta, Bima Sakti",
+    "Bumi, Sistem Suria, Bima Sakti, alam semesta",
+    "alam semesta, Bima Sakti, Sistem Suria, Bumi"
+   ],
+   "optionsEn": [
+    "Milky Way, Earth, Solar System, universe",
+    "Solar System, Earth, universe, Milky Way",
+    "Earth, Solar System, Milky Way, universe",
+    "universe, Milky Way, Solar System, Earth"
+   ]
+  },
+  {
+   "q": "看星星时，最好选择什么天气？",
+   "options": [
+    "有浓雾",
+    "晴朗无云",
+    "有烟霾",
+    "下大雨"
+   ],
+   "marks": 1,
+   "py": "kàn xīng xīng shí zuì hǎo xuǎn zé shén me tiān qì",
+   "optionsPy": [
+    "yǒu nóng wù",
+    "qíng lǎng wú yún",
+    "yǒu yān mái",
+    "xià dà yǔ"
+   ],
+   "ms": "Cuaca manakah terbaik untuk melihat bintang?",
+   "en": "Which weather is best for stargazing?",
+   "optionsMs": [
+    "berkabus tebal",
+    "cerah tanpa awan",
+    "berjerebu",
+    "hujan lebat"
+   ],
+   "optionsEn": [
+    "thick fog",
+    "clear and cloudless",
+    "hazy",
+    "heavy rain"
+   ]
+  },
+  {
+   "q": "科学家用什么来观察遥远的星系？",
+   "options": [
+    "显微镜",
+    "量筒",
+    "温度计",
+    "望远镜"
+   ],
+   "marks": 1,
+   "py": "kē xué jiā yòng shén me lái guān chá yáo yuǎn de xīng xì",
+   "optionsPy": [
+    "xiǎn wēi jìng",
+    "liáng tǒng",
+    "wēn dù jì",
+    "wàng yuǎn jìng"
+   ],
+   "ms": "Apakah yang digunakan saintis untuk melihat galaksi jauh?",
+   "en": "What do scientists use to observe distant galaxies?",
+   "optionsMs": [
+    "mikroskop",
+    "silinder penyukat",
+    "termometer",
+    "teleskop"
+   ],
+   "optionsEn": [
+    "microscope",
+    "measuring cylinder",
+    "thermometer",
+    "telescope"
+   ]
+  },
+  {
+   "q": "“光年”是用来测量什么的单位？",
+   "options": [
+    "重量",
+    "亮度",
+    "距离",
+    "温度"
+   ],
+   "marks": 1,
+   "py": "guāng nián shì yòng lái cè liáng shén me de dān wèi",
+   "optionsPy": [
+    "zhòng liàng",
+    "liàng dù",
+    "jù lí",
+    "wēn dù"
+   ],
+   "ms": "\"Tahun cahaya\" ialah unit untuk mengukur apa?",
+   "en": "What does a \"light year\" measure?",
+   "optionsMs": [
+    "berat",
+    "kecerahan",
+    "jarak",
+    "suhu"
+   ],
+   "optionsEn": [
+    "weight",
+    "brightness",
+    "distance",
+    "temperature"
+   ]
+  },
+  {
+   "q": "地球绕着哪一颗恒星运转？",
+   "options": [
+    "火星",
+    "月球",
+    "北极星",
+    "太阳"
+   ],
+   "marks": 1,
+   "py": "dì qiú rào zhe nǎ yì kē héng xīng yùn zhuǎn",
+   "optionsPy": [
+    "huǒ xīng",
+    "yuè qiú",
+    "běi jí xīng",
+    "tài yáng"
+   ],
+   "ms": "Bumi mengelilingi bintang yang mana?",
+   "en": "Which star does Earth orbit?",
+   "optionsMs": [
+    "Marikh",
+    "Bulan",
+    "Bintang Utara",
+    "Matahari"
+   ],
+   "optionsEn": [
+    "Mars",
+    "the Moon",
+    "the North Star",
+    "the Sun"
+   ]
+  },
+  {
+   "q": "过度使用灯光，使星光看不清楚，这叫什么？",
+   "options": [
+    "月食",
+    "光害",
+    "温室效应",
+    "水灾"
+   ],
+   "marks": 1,
+   "py": "guò dù shǐ yòng dēng guāng shǐ xīng guāng kàn bù qīng chǔ zhè jiào shén me",
+   "optionsPy": [
+    "yuè shí",
+    "guāng hài",
+    "wēn shì xiào yìng",
+    "shuǐ zāi"
+   ],
+   "ms": "Penggunaan lampu berlebihan sehingga bintang kurang jelas dipanggil apa?",
+   "en": "Too much lighting that hides the stars is called what?",
+   "optionsMs": [
+    "gerhana bulan",
+    "pencemaran cahaya",
+    "kesan rumah hijau",
+    "banjir"
+   ],
+   "optionsEn": [
+    "lunar eclipse",
+    "light pollution",
+    "greenhouse effect",
+    "flood"
+   ]
+  },
+  {
+   "q": "宇宙中有很多星系。银河系是其中的几个？",
+   "options": [
+    "一个",
+    "一百个",
+    "一半",
+    "全部"
+   ],
+   "marks": 1,
+   "py": "yǔ zhòu zhōng yǒu hěn duō xīng xì yín hé xì shì qí zhōng de jǐ gè",
+   "optionsPy": [
+    "yī gè",
+    "yī bǎi gè",
+    "yī bàn",
+    "quán bù"
+   ],
+   "ms": "Ada banyak galaksi di alam semesta. Bima Sakti ialah berapa daripadanya?",
+   "en": "There are many galaxies. How many of them is the Milky Way?",
+   "optionsMs": [
+    "satu",
+    "seratus",
+    "separuh",
+    "semua"
+   ],
+   "optionsEn": [
+    "one",
+    "one hundred",
+    "half",
+    "all of them"
+   ]
+  },
+  {
+   "q": "太阳系的直径和银河系相比，怎么样？",
+   "options": [
+    "大两倍",
+    "小得多",
+    "大得多",
+    "刚好一样"
+   ],
+   "marks": 1,
+   "py": "tài yáng xì de zhí jìng hé yín hé xì xiāng bǐ zěn me yàng",
+   "optionsPy": [
+    "dà liǎng bèi",
+    "xiǎo de duō",
+    "dà de duō",
+    "gāng hǎo yí yàng"
+   ],
+   "ms": "Diameter Sistem Suria berbanding Bima Sakti bagaimana?",
+   "en": "How does the Solar System's diameter compare with the Milky Way's?",
+   "optionsMs": [
+    "dua kali ganda",
+    "jauh lebih kecil",
+    "jauh lebih besar",
+    "sama"
+   ],
+   "optionsEn": [
+    "twice as large",
+    "much smaller",
+    "much larger",
+    "exactly the same"
+   ]
+  },
+  {
+   "q": "夜空中横跨天空的银白色光带叫什么？",
+   "options": [
+    "闪电",
+    "彩虹",
+    "日冕",
+    "银河"
+   ],
+   "marks": 1,
+   "py": "yè kōng zhōng héng kuà tiān kōng de yín bái sè guāng dài jiào shén me",
+   "optionsPy": [
+    "shǎn diàn",
+    "cǎi hóng",
+    "rì miǎn",
+    "yín hé"
+   ],
+   "ms": "Jalur cahaya keperakan merentasi langit malam dipanggil apa?",
+   "en": "What is the silvery band across the night sky called?",
+   "optionsMs": [
+    "kilat",
+    "pelangi",
+    "korona",
+    "Bima Sakti (jalur bintang)"
+   ],
+   "optionsEn": [
+    "lightning",
+    "rainbow",
+    "corona",
+    "the Milky Way band"
+   ]
+  },
+  {
+   "q": "如果用一个大足球场代表银河系，太阳系最适合用什么代表？",
+   "options": [
+    "一粒细沙",
+    "另一个足球场",
+    "一座体育馆",
+    "一辆巴士"
+   ],
+   "marks": 1,
+   "py": "rú guǒ yòng yí gè dà zú qiú chǎng dài biǎo yín hé xì tài yáng xì zuì shì hé yòng shén me dài biǎo",
+   "optionsPy": [
+    "yī lì xì shā",
+    "lìng yí gè zú qiú chǎng",
+    "yī zuò tǐ yù guǎn",
+    "yī liàng bā shì"
+   ],
+   "ms": "Jika padang bola mewakili Bima Sakti, apakah yang sesuai mewakili Sistem Suria?",
+   "en": "If a football field stands for the Milky Way, what best stands for the Solar System?",
+   "optionsMs": [
+    "sebutir pasir",
+    "padang bola lain",
+    "sebuah stadium",
+    "sebuah bas"
+   ],
+   "optionsEn": [
+    "a grain of sand",
+    "another football field",
+    "a stadium",
+    "a bus"
+   ]
+  },
+  {
+   "q": "为什么天文台多数建在远离城市的高山上？",
+   "options": [
+    "山上离太阳很近",
+    "山上没有夜晚",
+    "山上的灯比较亮",
+    "光害少，空气也比较清澈"
+   ],
+   "marks": 1,
+   "py": "wèi shén me tiān wén tái duō shù jiàn zài yuǎn lí chéng shì de gāo shān shàng",
+   "optionsPy": [
+    "shān shàng lí tài yáng hěn jìn",
+    "shān shàng méi yǒu yè wǎn",
+    "shān shàng de dēng bǐ jiào liàng",
+    "guāng hài shǎo kōng qì yě bǐ jiào qīng chè"
+   ],
+   "ms": "Mengapakah balai cerap kebanyakannya di gunung yang jauh dari bandar?",
+   "en": "Why are most observatories on mountains far from cities?",
+   "optionsMs": [
+    "gunung dekat dengan Matahari",
+    "tiada malam di gunung",
+    "lampu di gunung lebih terang",
+    "kurang pencemaran cahaya dan udara lebih jernih"
+   ],
+   "optionsEn": [
+    "mountains are near the Sun",
+    "there is no night there",
+    "mountain lights are brighter",
+    "less light pollution and clearer air"
+   ]
+  },
+  {
+   "q": "小镇的居民想减少光害。下列哪一个做法最有效？",
+   "options": [
+    "把所有灯换得更亮",
+    "整夜开着广告灯",
+    "关掉不需要的灯，灯罩向下",
+    "把灯照向天空"
+   ],
+   "marks": 1,
+   "py": "xiǎo zhèn de jū mín xiǎng jiǎn shǎo guāng hài xià liè nǎ yí gè zuò fǎ zuì yǒu xiào",
+   "optionsPy": [
+    "bǎ suǒ yǒu dēng huàn de gèng liàng",
+    "zhěng yè kāi zhe guǎng gào dēng",
+    "guān diào bù xū yào de dēng dēng zhào xiàng xià",
+    "bǎ dēng zhào xiàng tiān kōng"
+   ],
+   "ms": "Penduduk mahu mengurangkan pencemaran cahaya. Cara manakah paling berkesan?",
+   "en": "Residents want less light pollution. Which is most effective?",
+   "optionsMs": [
+    "tukar semua lampu lebih terang",
+    "pasang lampu iklan sepanjang malam",
+    "tutup lampu yang tidak perlu dan halakan lampu ke bawah",
+    "halakan lampu ke langit"
+   ],
+   "optionsEn": [
+    "make every light brighter",
+    "leave ads lit all night",
+    "turn off unneeded lights and shade them downward",
+    "point lights at the sky"
+   ]
+  },
+  {
+   "q": "我们在晴朗的夜晚看到的银河是什么？",
+   "options": [
+    "整个宇宙",
+    "银河系的一部分",
+    "月球的影子",
+    "整个太阳系"
+   ],
+   "marks": 1,
+   "py": "wǒ men zài qíng lǎng de yè wǎn kàn dào de yín hé shì shén me",
+   "optionsPy": [
+    "zhěng gè yǔ zhòu",
+    "yín hé xì de yí bù fen",
+    "yuè qiú de yǐng zi",
+    "zhěng gè tài yáng xì"
+   ],
+   "ms": "Apakah jalur Bima Sakti yang kita lihat pada malam yang cerah?",
+   "en": "What is the Milky Way band we see on clear nights?",
+   "optionsMs": [
+    "Seluruh alam semesta",
+    "Sebahagian daripada galaksi Bima Sakti",
+    "Bayang-bayang Bulan",
+    "Seluruh Sistem Suria"
+   ],
+   "optionsEn": [
+    "The whole universe",
+    "Part of the Milky Way galaxy",
+    "The Moon's shadow",
+    "The whole Solar System"
+   ]
+  },
+  {
+   "q": "为什么住在城市里的人很难看到银河？",
+   "options": [
+    "城市的上空没有星星",
+    "光害使星光被灯光覆盖",
+    "城市的夜空太黑暗",
+    "银河只在白天才出现"
+   ],
+   "marks": 1,
+   "py": "wèi shén me zhù zài chéng shì lǐ de rén hěn nán kàn dào yín hé",
+   "optionsPy": [
+    "chéng shì de shàng kōng méi yǒu xīng xīng",
+    "guāng hài shǐ xīng guāng bèi dēng guāng fù gài",
+    "chéng shì de yè kōng tài hēi àn",
+    "yín hé zhǐ zài bái tiān cái chū xiàn"
+   ],
+   "ms": "Mengapakah orang di bandar sukar melihat jalur Bima Sakti?",
+   "en": "Why is it hard for city people to see the Milky Way?",
+   "optionsMs": [
+    "Tiada bintang di atas bandar",
+    "Pencemaran cahaya menenggelamkan cahaya bintang",
+    "Langit malam bandar terlalu gelap",
+    "Bima Sakti muncul pada siang hari sahaja"
+   ],
+   "optionsEn": [
+    "There are no stars above cities",
+    "Light pollution drowns out the starlight",
+    "City skies are too dark",
+    "The Milky Way only appears by day"
+   ]
+  },
+  {
+   "q": "太阳看起来比其他恒星大又亮。为什么？",
+   "options": [
+    "太阳离地球最近",
+    "太阳是一个星系",
+    "太阳是最大的恒星",
+    "其他恒星不会发光"
+   ],
+   "marks": 1,
+   "py": "tài yáng kàn qǐ lái bǐ qí tā héng xīng dà yòu liàng wèi shén me",
+   "optionsPy": [
+    "tài yáng lí dì qiú zuì jìn",
+    "tài yáng shì yí gè xīng xì",
+    "tài yáng shì zuì dà de héng xīng",
+    "qí tā héng xīng bú huì fā guāng"
+   ],
+   "ms": "Matahari kelihatan lebih besar dan terang daripada bintang lain. Mengapa?",
+   "en": "The Sun looks bigger and brighter than other stars. Why?",
+   "optionsMs": [
+    "Matahari paling dekat dengan Bumi",
+    "Matahari ialah galaksi",
+    "Matahari bintang terbesar",
+    "bintang lain tidak bercahaya"
+   ],
+   "optionsEn": [
+    "it is nearest to Earth",
+    "the Sun is a galaxy",
+    "it is the largest star",
+    "other stars don't shine"
+   ]
+  },
+  {
+   "q": "在模拟活动中，用 25 米长的绳子画圆代表银河系，用 50 仙硬币代表太阳系。这说明了什么？",
+   "options": [
+    "与银河系相比，太阳系非常渺小",
+    "太阳系在银河系的正中心",
+    "太阳系比银河系还要大",
+    "银河系是一个圆球形的星系"
+   ],
+   "marks": 1,
+   "py": "zài mó nǐ huó dòng zhōng yòng mǐ cháng de shéng zi huà yuán dài biǎo yín hé xì yòng xiān yìng bì dài biǎo tài yáng xì zhè shuō míng le shén me",
+   "optionsPy": [
+    "yǔ yín hé xì xiāng bǐ tài yáng xì fēi cháng miǎo xiǎo",
+    "tài yáng xì zài yín hé xì de zhèng zhōng xīn",
+    "tài yáng xì bǐ yín hé xì hái yào dà",
+    "yín hé xì shì yí gè yuán qiú xíng de xīng xì"
+   ],
+   "ms": "Dalam aktiviti simulasi, bulatan dengan tali 25 m mewakili Bima Sakti dan syiling 50 sen mewakili Sistem Suria. Apakah yang ditunjukkan?",
+   "en": "In a model, a circle drawn with a 25 m rope is the Milky Way and a 50 sen coin is the Solar System. What does this show?",
+   "optionsMs": [
+    "Berbanding Bima Sakti, Sistem Suria sangat kecil",
+    "Sistem Suria di pusat Bima Sakti",
+    "Sistem Suria lebih besar daripada Bima Sakti",
+    "Bima Sakti berbentuk bola"
+   ],
+   "optionsEn": [
+    "The Solar System is tiny compared with the Milky Way",
+    "The Solar System is at the centre",
+    "The Solar System is bigger",
+    "The Milky Way is ball-shaped"
+   ]
+  },
+  {
+   "q": "比较太阳系和银河系的大小，可以得出什么结论？",
+   "options": [
+    "太阳系只是银河系很小的一部分",
+    "银河系在太阳系的里面",
+    "太阳系比银河系大得多",
+    "太阳系和银河系的大小一样"
+   ],
+   "marks": 1,
+   "py": "bǐ jiào tài yáng xì hé yín hé xì de dà xiǎo kě yǐ dé chū shén me jié lùn",
+   "optionsPy": [
+    "tài yáng xì zhǐ shì yín hé xì hěn xiǎo de yí bù fen",
+    "yín hé xì zài tài yáng xì de lǐ miàn",
+    "tài yáng xì bǐ yín hé xì dà de duō",
+    "tài yáng xì hé yín hé xì de dà xiǎo yí yàng"
+   ],
+   "ms": "Apakah kesimpulan apabila membandingkan saiz Sistem Suria dengan Bima Sakti?",
+   "en": "Comparing the Solar System with the Milky Way, what can we conclude?",
+   "optionsMs": [
+    "Sistem Suria hanya bahagian yang sangat kecil dalam Bima Sakti",
+    "Bima Sakti berada dalam Sistem Suria",
+    "Sistem Suria jauh lebih besar",
+    "Kedua-duanya sama besar"
+   ],
+   "optionsEn": [
+    "The Solar System is only a tiny part of the Milky Way",
+    "The Milky Way is inside the Solar System",
+    "The Solar System is much bigger",
+    "They are the same size"
+   ]
+  },
+  {
+   "q": "光从太阳传到海王星大约需要 4 小时，从银河系中心传到边缘大约需要 5 万年。这说明了什么？",
+   "options": [
+    "光在银河系里走得比较慢",
+    "海王星在银河系的边缘",
+    "银河系比太阳系大得多",
+    "太阳系比银河系大得多"
+   ],
+   "marks": 1,
+   "py": "guāng cóng tài yáng chuán dào hǎi wáng xīng dà yuē xū yào xiǎo shí cóng yín hé xì zhōng xīn chuán dào biān yuán dà yuē xū yào wàn nián zhè shuō míng le shén me",
+   "optionsPy": [
+    "guāng zài yín hé xì lǐ zǒu de bǐ jiào màn",
+    "hǎi wáng xīng zài yín hé xì de biān yuán",
+    "yín hé xì bǐ tài yáng xì dà de duō",
+    "tài yáng xì bǐ yín hé xì dà de duō"
+   ],
+   "ms": "Cahaya mengambil kira-kira 4 jam dari Matahari ke Neptun, tetapi kira-kira 50 ribu tahun dari pusat Bima Sakti ke pinggirnya. Apakah yang ditunjukkan?",
+   "en": "Light takes about 4 hours from the Sun to Neptune but about 50,000 years from the Milky Way's centre to its edge. What does this show?",
+   "optionsMs": [
+    "Cahaya bergerak lebih perlahan dalam Bima Sakti",
+    "Neptun berada di pinggir Bima Sakti",
+    "Bima Sakti jauh lebih besar daripada Sistem Suria",
+    "Sistem Suria jauh lebih besar"
+   ],
+   "optionsEn": [
+    "Light is slower in the Milky Way",
+    "Neptune is at the edge of the Milky Way",
+    "The Milky Way is much bigger than the Solar System",
+    "The Solar System is much bigger"
+   ]
+  },
+  {
+   "q": "小明想用肉眼观看夜空中的银河带。哪一个地点和时间最合适？",
+   "options": [
+    "远离城市的山区，乌云密布的夜晚",
+    "市中心的高楼上，晴朗无月的夜晚",
+    "远离城市的山区，晴朗无月的夜晚",
+    "灯火通明的海边，月亮又圆又亮时"
+   ],
+   "marks": 1,
+   "py": "xiǎo míng xiǎng yòng ròu yǎn guān kàn yè kōng zhōng de yín hé dài nǎ yí gè dì diǎn hé shí jiān zuì hé shì",
+   "optionsPy": [
+    "yuǎn lí chéng shì de shān qū wū yún mì bù de yè wǎn",
+    "shì zhōng xīn de gāo lóu shàng qíng lǎng wú yuè de yè wǎn",
+    "yuǎn lí chéng shì de shān qū qíng lǎng wú yuè de yè wǎn",
+    "dēng huǒ tōng míng de hǎi biān yuè liàng yòu yuán yòu liàng shí"
+   ],
+   "ms": "Xiao Ming mahu melihat jalur Bima Sakti dengan mata kasar. Tempat dan masa manakah paling sesuai?",
+   "en": "Xiao Ming wants to see the Milky Way band with the naked eye. Which place and time are best?",
+   "optionsMs": [
+    "Kawasan gunung jauh dari bandar, malam berawan tebal",
+    "Atas bangunan tinggi di pusat bandar, malam cerah tanpa Bulan",
+    "Kawasan gunung jauh dari bandar, malam cerah tanpa Bulan",
+    "Tepi pantai yang terang-benderang, semasa Bulan purnama"
+   ],
+   "optionsEn": [
+    "Mountains far from the city, on a very cloudy night",
+    "A tall building in the city centre, on a clear moonless night",
+    "Mountains far from the city, on a clear moonless night",
+    "A brightly lit beach, when the Moon is full and bright"
+   ]
+  }
+ ]
+}

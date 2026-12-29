@@ -1,0 +1,628 @@
+{
+ "id": "sains-tahun-6-bab-05-hari-1",
+ "title": "Sains Tahun 6 (Bab 05 Hari 1)",
+ "createdAt": "2026-12-29T03:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "国家公园是用来做什么的？",
+   "options": [
+    "保护野生动植物",
+    "停放汽车",
+    "建造工厂",
+    "售卖动物"
+   ],
+   "marks": 1,
+   "py": "guó jiā gōng yuán shì yòng lái zuò shén me de",
+   "optionsPy": [
+    "bǎo hù yě shēng dòng zhí wù",
+    "tíng fàng qì chē",
+    "jiàn zào gōng chǎng",
+    "shòu mài dòng wù"
+   ],
+   "ms": "Taman Negara digunakan untuk apa?",
+   "en": "What are national parks for?",
+   "optionsMs": [
+    "melindungi haiwan dan tumbuhan liar",
+    "meletak kereta",
+    "membina kilang",
+    "menjual haiwan"
+   ],
+   "optionsEn": [
+    "protecting wild plants and animals",
+    "parking cars",
+    "building factories",
+    "selling animals"
+   ]
+  },
+  {
+   "q": "下列哪一项是复育的例子？",
+   "options": [
+    "砍伐森林",
+    "捕捉大象",
+    "填平沼泽",
+    "重植红树"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yí xiàng shì fù yù de lì zi",
+   "optionsPy": [
+    "kǎn fá sēn lín",
+    "bǔ zhuō dà xiàng",
+    "tián píng zhǎo zé",
+    "chóng zhí hóng shù"
+   ],
+   "ms": "Yang manakah contoh pemuliharaan?",
+   "en": "Which is an example of conservation (restoration)?",
+   "optionsMs": [
+    "menebang hutan",
+    "menangkap gajah",
+    "menambak paya",
+    "menanam semula bakau"
+   ],
+   "optionsEn": [
+    "cutting down forests",
+    "catching elephants",
+    "filling in swamps",
+    "replanting mangroves"
+   ]
+  },
+  {
+   "q": "下列哪一个是我国实行保护和复育的机构？",
+   "options": [
+    "国家博物馆展览厅",
+    "国家图书馆阅览室",
+    "昔加里海龟复育中心",
+    "国家体育馆和运动场"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yí gè shì wǒ guó shí xíng bǎo hù hé fù yù de jī gòu",
+   "optionsPy": [
+    "guó jiā bó wù guǎn zhǎn lǎn tīng",
+    "guó jiā tú shū guǎn yuè lǎn shì",
+    "xī jiā lǐ hǎi guī fù yù zhōng xīn",
+    "guó jiā tǐ yù guǎn hé yùn dòng chǎng"
+   ],
+   "ms": "Antara berikut, yang manakah pusat pemeliharaan dan pemuliharaan di negara kita?",
+   "en": "Which of the following is a conservation centre in Malaysia?",
+   "optionsMs": [
+    "Dewan pameran Muzium Negara",
+    "Bilik bacaan Perpustakaan Negara",
+    "Pusat Konservasi Penyu Segari",
+    "Stadium dan padang sukan negara"
+   ],
+   "optionsEn": [
+    "National Museum exhibition hall",
+    "National Library reading room",
+    "Segari Turtle Conservation Centre",
+    "National stadium and sports field"
+   ]
+  },
+  {
+   "q": "神山国家公园在马来西亚的哪一个州？",
+   "options": [
+    "玻璃市",
+    "柔佛",
+    "沙巴",
+    "马六甲"
+   ],
+   "marks": 1,
+   "py": "shén shān guó jiā gōng yuán zài mǎ lái xī yà de nǎ yí gè zhōu",
+   "optionsPy": [
+    "bō lí shì",
+    "róu fú",
+    "shā bā",
+    "mǎ liù jiǎ"
+   ],
+   "ms": "Taman Negara Kinabalu terletak di negeri mana?",
+   "en": "In which Malaysian state is Kinabalu National Park?",
+   "optionsMs": [
+    "Perlis",
+    "Johor",
+    "Sabah",
+    "Melaka"
+   ],
+   "optionsEn": [
+    "Perlis",
+    "Johor",
+    "Sabah",
+    "Malacca"
+   ]
+  },
+  {
+   "q": "西必洛保育中心主要照顾哪一种动物？",
+   "options": [
+    "大象",
+    "人猿",
+    "海龟",
+    "老虎"
+   ],
+   "marks": 1,
+   "py": "xī bì luò bǎo yù zhōng xīn zhǔ yào zhào gù nǎ yì zhǒng dòng wù",
+   "optionsPy": [
+    "dà xiàng",
+    "rén yuán",
+    "hǎi guī",
+    "lǎo hǔ"
+   ],
+   "ms": "Pusat Sepilok menjaga haiwan apa?",
+   "en": "Which animal does the Sepilok centre care for?",
+   "optionsMs": [
+    "gajah",
+    "orang utan",
+    "penyu",
+    "harimau"
+   ],
+   "optionsEn": [
+    "elephant",
+    "orangutan",
+    "turtle",
+    "tiger"
+   ]
+  },
+  {
+   "q": "复育帮助哪一类动植物繁殖后代？",
+   "options": [
+    "数量过多的",
+    "人工制造的",
+    "已经变成化石的",
+    "濒临绝种的"
+   ],
+   "marks": 1,
+   "py": "fù yù bāng zhù nǎ yí lèi dòng zhí wù fán zhí hòu dài",
+   "optionsPy": [
+    "shù liàng guò duō de",
+    "rén gōng zhì zào de",
+    "yǐ jīng biàn chéng huà shí de",
+    "bīn lín jué zhǒng de"
+   ],
+   "ms": "Pemuliharaan membantu haiwan dan tumbuhan yang bagaimana membiak?",
+   "en": "Which plants and animals does conservation help to breed?",
+   "optionsMs": [
+    "yang terlalu banyak",
+    "yang buatan manusia",
+    "yang sudah menjadi fosil",
+    "yang hampir pupus"
+   ],
+   "optionsEn": [
+    "too numerous ones",
+    "man-made ones",
+    "fossilised ones",
+    "endangered ones"
+   ]
+  },
+  {
+   "q": "维护动物和植物原有的生态环境，让它们有安全的栖息地，这称为什么？",
+   "options": [
+    "发展",
+    "开发",
+    "复育",
+    "保护"
+   ],
+   "marks": 1,
+   "py": "wéi hù dòng wù hé zhí wù yuán yǒu de shēng tài huán jìng ràng tā men yǒu ān quán de qī xī dì zhè chēng wéi shén me",
+   "optionsPy": [
+    "fā zhǎn",
+    "kāi fā",
+    "fù yù",
+    "bǎo hù"
+   ],
+   "ms": "Mengekalkan persekitaran asal haiwan dan tumbuhan supaya mereka ada habitat yang selamat dipanggil apa?",
+   "en": "Keeping the original environment of animals and plants so they have a safe habitat is called what?",
+   "optionsMs": [
+    "Pembangunan",
+    "Penerokaan tanah",
+    "Pemuliharaan",
+    "Pemeliharaan"
+   ],
+   "optionsEn": [
+    "Development",
+    "Land clearing",
+    "Restoration",
+    "Conservation"
+   ]
+  },
+  {
+   "q": "保护的目的是让动植物有什么？",
+   "options": [
+    "安全的栖息地",
+    "更多的玩具",
+    "好听的名字",
+    "漂亮的笼子"
+   ],
+   "marks": 1,
+   "py": "bǎo hù de mù dì shì ràng dòng zhí wù yǒu shén me",
+   "optionsPy": [
+    "ān quán de qī xī dì",
+    "gèng duō de wán jù",
+    "hǎo tīng de míng zì",
+    "piào liang de lóng zi"
+   ],
+   "ms": "Tujuan pemeliharaan ialah supaya haiwan dan tumbuhan ada apa?",
+   "en": "What does preservation give animals and plants?",
+   "optionsMs": [
+    "habitat yang selamat",
+    "lebih banyak mainan",
+    "nama yang sedap",
+    "sangkar yang cantik"
+   ],
+   "optionsEn": [
+    "a safe habitat",
+    "more toys",
+    "a nice name",
+    "a pretty cage"
+   ]
+  },
+  {
+   "q": "珍拉丁的保育中心主要保护哪一种动物？",
+   "options": [
+    "犀牛",
+    "犀鸟",
+    "海龟",
+    "猴子"
+   ],
+   "marks": 1,
+   "py": "zhēn lā dīng de bǎo yù zhōng xīn zhǔ yào bǎo hù nǎ yì zhǒng dòng wù",
+   "optionsPy": [
+    "xī niú",
+    "xī niǎo",
+    "hǎi guī",
+    "hóu zi"
+   ],
+   "ms": "Pusat di Cherating melindungi haiwan apa?",
+   "en": "Which animal does the Cherating centre protect?",
+   "optionsMs": [
+    "badak",
+    "enggang",
+    "penyu",
+    "monyet"
+   ],
+   "optionsEn": [
+    "rhinoceros",
+    "hornbill",
+    "turtle",
+    "monkey"
+   ]
+  },
+  {
+   "q": "帮助濒临绝种的动植物繁殖后代，以及重建被破坏的生态系统，这称为什么？",
+   "options": [
+    "捕猎",
+    "伐木",
+    "保护",
+    "复育"
+   ],
+   "marks": 1,
+   "py": "bāng zhù bīn lín jué zhǒng de dòng zhí wù fán zhí hòu dài yǐ jí chóng jiàn bèi pò huài de shēng tài xì tǒng zhè chēng wéi shén me",
+   "optionsPy": [
+    "bǔ liè",
+    "fá mù",
+    "bǎo hù",
+    "fù yù"
+   ],
+   "ms": "Membantu haiwan dan tumbuhan yang hampir pupus membiak dan membina semula ekosistem yang rosak dipanggil apa?",
+   "en": "Helping endangered animals and plants breed and rebuilding damaged ecosystems is called what?",
+   "optionsMs": [
+    "Memburu",
+    "Pembalakan",
+    "Pemeliharaan",
+    "Pemuliharaan"
+   ],
+   "optionsEn": [
+    "Hunting",
+    "Logging",
+    "Conservation",
+    "Restoration"
+   ]
+  },
+  {
+   "q": "下列哪一组全部都是我国的国家公园？",
+   "options": [
+    "双峰塔、独立广场、峇哥",
+    "姆鲁山、独立广场、槟城大桥",
+    "兴楼云冰、姆鲁山、峇哥",
+    "兴楼云冰、双峰塔、峇哥"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yì zǔ quán bù dōu shì wǒ guó de guó jiā gōng yuán",
+   "optionsPy": [
+    "shuāng fēng tǎ dú lì guǎng chǎng bā gē",
+    "mǔ lǔ shān dú lì guǎng chǎng bīn chéng dà qiáo",
+    "xīng lóu yún bīng mǔ lǔ shān bā gē",
+    "xīng lóu yún bīng shuāng fēng tǎ bā gē"
+   ],
+   "ms": "Kumpulan manakah semuanya Taman Negara di Malaysia?",
+   "en": "Which are all national parks in Malaysia?",
+   "optionsMs": [
+    "Menara Berkembar, Dataran Merdeka, Bako",
+    "Mulu, Dataran Merdeka, Jambatan Pulau Pinang",
+    "Endau Rompin, Mulu, Bako",
+    "Endau Rompin, Menara Berkembar, Bako"
+   ],
+   "optionsEn": [
+    "Twin Towers, Merdeka Square, Bako",
+    "Mulu, Merdeka Square, Penang Bridge",
+    "Endau Rompin, Mulu, Bako",
+    "Endau Rompin, Twin Towers, Bako"
+   ]
+  },
+  {
+   "q": "下列哪一项是保护，而不是复育？",
+   "options": [
+    "禁止人们进入原始森林伐木",
+    "在被砍伐的土地上重新种树",
+    "清理和修复受污染的河流",
+    "人工孵化海龟蛋"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yí xiàng shì bǎo hù ér bú shì fù yù",
+   "optionsPy": [
+    "jìn zhǐ rén men jìn rù yuán shǐ sēn lín fá mù",
+    "zài bèi kǎn fá de tǔ dì shàng chóng xīn zhòng shù",
+    "qīng lǐ hé xiū fù shòu wū rǎn de hé liú",
+    "rén gōng fū huà hǎi guī dàn"
+   ],
+   "ms": "Yang manakah pemeliharaan, bukan pemuliharaan?",
+   "en": "Which is preservation, not restoration?",
+   "optionsMs": [
+    "melarang pembalakan di hutan dara",
+    "menanam semula pokok di tanah gondol",
+    "memulihkan sungai tercemar",
+    "mengeram telur penyu"
+   ],
+   "optionsEn": [
+    "banning logging in virgin forest",
+    "replanting trees on cleared land",
+    "restoring a polluted river",
+    "hatching turtle eggs"
+   ]
+  },
+  {
+   "q": "人猿保育中心训练小人猿爬树和找食物，再送回森林。这样做为了什么？",
+   "options": [
+    "让它们长得更漂亮",
+    "让它们能在野外生存",
+    "让它们变成宠物",
+    "让它们表演给游客看"
+   ],
+   "marks": 1,
+   "py": "rén yuán bǎo yù zhōng xīn xùn liàn xiǎo rén yuán pá shù hé zhǎo shí wù zài sòng huí sēn lín zhè yàng zuò wèi le shén me",
+   "optionsPy": [
+    "ràng tā men zhǎng de gèng piào liang",
+    "ràng tā men néng zài yě wài shēng cún",
+    "ràng tā men biàn chéng chǒng wù",
+    "ràng tā men biǎo yǎn gěi yóu kè kàn"
+   ],
+   "ms": "Pusat melatih anak orang utan memanjat dan mencari makanan sebelum dilepaskan. Mengapa?",
+   "en": "The centre trains young orangutans to climb and find food before release. Why?",
+   "optionsMs": [
+    "supaya lebih cantik",
+    "supaya dapat hidup di hutan",
+    "supaya menjadi haiwan peliharaan",
+    "supaya membuat persembahan"
+   ],
+   "optionsEn": [
+    "so they look prettier",
+    "so they can survive in the wild",
+    "so they become pets",
+    "so they can perform"
+   ]
+  },
+  {
+   "q": "保护和复育有什么相同的目的？",
+   "options": [
+    "增加木材的售卖",
+    "让物种延续，维持自然平衡",
+    "开发更多土地",
+    "让人们捕猎更多动物"
+   ],
+   "marks": 1,
+   "py": "bǎo hù hé fù yù yǒu shén me xiāng tóng de mù dì",
+   "optionsPy": [
+    "zēng jiā mù cái de shòu mài",
+    "ràng wù zhǒng yán xù wéi chí zì rán píng héng",
+    "kāi fā gèng duō tǔ dì",
+    "ràng rén men bǔ liè gèng duō dòng wù"
+   ],
+   "ms": "Apakah tujuan sama pemeliharaan dan pemuliharaan?",
+   "en": "What aim do preservation and restoration share?",
+   "optionsMs": [
+    "menambah jualan kayu",
+    "meneruskan spesies dan mengekalkan keseimbangan alam",
+    "membangunkan lebih banyak tanah",
+    "lebih banyak haiwan diburu"
+   ],
+   "optionsEn": [
+    "sell more timber",
+    "continue species and keep nature balanced",
+    "develop more land",
+    "let people hunt more"
+   ]
+  },
+  {
+   "q": "红树林有什么好处？",
+   "options": [
+    "让天气变冷",
+    "抵御风浪，也是鱼虾的家",
+    "让海水变甜",
+    "让船走得更快"
+   ],
+   "marks": 1,
+   "py": "hóng shù lín yǒu shén me hǎo chù",
+   "optionsPy": [
+    "ràng tiān qì biàn lěng",
+    "dǐ yù fēng làng yě shì yú xiā de jiā",
+    "ràng hǎi shuǐ biàn tián",
+    "ràng chuán zǒu de gèng kuài"
+   ],
+   "ms": "Apakah kebaikan hutan bakau?",
+   "en": "What are the benefits of mangrove forests?",
+   "optionsMs": [
+    "menyejukkan cuaca",
+    "menahan ombak dan menjadi rumah ikan dan udang",
+    "memaniskan air laut",
+    "kapal lebih laju"
+   ],
+   "optionsEn": [
+    "make the weather cold",
+    "block waves and shelter fish and prawns",
+    "make seawater sweet",
+    "make ships faster"
+   ]
+  },
+  {
+   "q": "保护和复育动植物有什么重要性？",
+   "options": [
+    "维持生态平衡",
+    "让人们捕猎更多动物",
+    "减少森林的面积",
+    "增加环境污染"
+   ],
+   "marks": 1,
+   "py": "bǎo hù hé fù yù dòng zhí wù yǒu shén me zhòng yào xìng",
+   "optionsPy": [
+    "wéi chí shēng tài píng héng",
+    "ràng rén men bǔ liè gèng duō dòng wù",
+    "jiǎn shǎo sēn lín de miàn jī",
+    "zēng jiā huán jìng wū rǎn"
+   ],
+   "ms": "Apakah kepentingan pemeliharaan dan pemuliharaan haiwan dan tumbuhan?",
+   "en": "Why is conserving animals and plants important?",
+   "optionsMs": [
+    "Mengekalkan keseimbangan ekosistem",
+    "Membolehkan lebih banyak haiwan diburu",
+    "Mengurangkan keluasan hutan",
+    "Menambah pencemaran"
+   ],
+   "optionsEn": [
+    "It keeps nature in balance",
+    "It lets people hunt more animals",
+    "It reduces forest area",
+    "It increases pollution"
+   ]
+  },
+  {
+   "q": "工作人员把成功孵化的海龟宝宝放回大海。这项活动有什么作用？",
+   "options": [
+    "让海龟成为人们的宠物",
+    "减少海里鱼类的数量",
+    "让海龟适应陆地的生活",
+    "提高海龟的生存率，避免绝种"
+   ],
+   "marks": 1,
+   "py": "gōng zuò rén yuán bǎ chéng gōng fū huà de hǎi guī bǎo bǎo fàng huí dà hǎi zhè xiàng huó dòng yǒu shén me zuò yòng",
+   "optionsPy": [
+    "ràng hǎi guī chéng wéi rén men de chǒng wù",
+    "jiǎn shǎo hǎi lǐ yú lèi de shù liàng",
+    "ràng hǎi guī shì yìng lù dì de shēng huó",
+    "tí gāo hǎi guī de shēng cún lǜ bì miǎn jué zhǒng"
+   ],
+   "ms": "Petugas melepaskan anak penyu yang berjaya menetas ke laut. Apakah kesan aktiviti ini?",
+   "en": "Workers release newly hatched baby turtles into the sea. What does this do?",
+   "optionsMs": [
+    "Menjadikan penyu haiwan peliharaan",
+    "Mengurangkan bilangan ikan di laut",
+    "Membiasakan penyu hidup di darat",
+    "Meningkatkan kadar kemandirian penyu dan mengelakkan kepupusan"
+   ],
+   "optionsEn": [
+    "It makes turtles into pets",
+    "It reduces the number of fish",
+    "It helps turtles get used to life on land",
+    "It raises the turtles' survival rate and prevents extinction"
+   ]
+  },
+  {
+   "q": "一片森林被火烧毁了。下列哪一个计划最能帮助它恢复？",
+   "options": [
+    "重植本地树种，并禁止开发",
+    "在那里建造购物中心",
+    "铺上水泥，让地面平坦",
+    "把剩下的动物卖掉"
+   ],
+   "marks": 1,
+   "py": "yī piàn sēn lín bèi huǒ shāo huǐ le xià liè nǎ yí gè jì huà zuì néng bāng zhù tā huī fù",
+   "optionsPy": [
+    "chóng zhí běn dì shù zhǒng bìng jìn zhǐ kāi fā",
+    "zài nà lǐ jiàn zào gòu wù zhōng xīn",
+    "pù shàng shuǐ ní ràng dì miàn píng tǎn",
+    "bǎ shèng xià de dòng wù mài diào"
+   ],
+   "ms": "Sebuah hutan musnah terbakar. Rancangan manakah paling membantu memulihkannya?",
+   "en": "A forest was destroyed by fire. Which plan best helps it recover?",
+   "optionsMs": [
+    "tanam semula pokok tempatan dan larang pembangunan",
+    "bina pusat beli-belah",
+    "turap dengan simen",
+    "jual haiwan yang tinggal"
+   ],
+   "optionsEn": [
+    "replant native trees and ban development",
+    "build a shopping mall",
+    "pave it with cement",
+    "sell the remaining animals"
+   ]
+  },
+  {
+   "q": "设立国家公园能避免动植物绝种。下列哪一项最能支持这个说法？",
+   "options": [
+    "国家公园里可以随意狩猎动物",
+    "国家公园能为工厂提供更多木材",
+    "国家公园保护栖息地，杜绝破坏生态的活动",
+    "国家公园能吸引很多游客到里面来购物"
+   ],
+   "marks": 1,
+   "py": "shè lì guó jiā gōng yuán néng bì miǎn dòng zhí wù jué zhǒng xià liè nǎ yí xiàng zuì néng zhī chí zhè gè shuō fǎ",
+   "optionsPy": [
+    "guó jiā gōng yuán lǐ kě yǐ suí yì shòu liè dòng wù",
+    "guó jiā gōng yuán néng wèi gōng chǎng tí gōng gèng duō mù cái",
+    "guó jiā gōng yuán bǎo hù qī xī dì dù jué pò huài shēng tài de huó dòng",
+    "guó jiā gōng yuán néng xī yǐn hěn duō yóu kè dào lǐ miàn lái gòu wù"
+   ],
+   "ms": "Menubuhkan taman negara dapat mengelakkan kepupusan. Pernyataan manakah paling menyokong idea ini?",
+   "en": "National parks can prevent extinction. Which statement best supports this?",
+   "optionsMs": [
+    "Haiwan boleh diburu sesuka hati di taman negara",
+    "Taman negara membekalkan kayu kepada kilang",
+    "Taman negara menghalang aktiviti yang merosakkan alam dan memberi habitat selamat",
+    "Taman negara menarik ramai pelancong untuk membeli-belah"
+   ],
+   "optionsEn": [
+    "Hunting is allowed anywhere in national parks",
+    "National parks supply timber to factories",
+    "National parks stop harmful activities and give living things a safe home",
+    "National parks attract shoppers"
+   ]
+  },
+  {
+   "q": "有人说：“把所有老虎关在动物园里，就不用保护森林了。”为什么这个想法不对？",
+   "options": [
+    "动物园的门票太贵",
+    "森林是许多生物的家，也维持生态平衡",
+    "老虎不喜欢吃肉",
+    "动物园晚上会关门"
+   ],
+   "marks": 1,
+   "py": "yǒu rén shuō bǎ suǒ yǒu lǎo hǔ guān zài dòng wù yuán lǐ jiù bú yòng bǎo hù sēn lín le wèi shén me zhè ge xiǎng fǎ bú duì",
+   "optionsPy": [
+    "dòng wù yuán de mén piào tài guì",
+    "sēn lín shì xǔ duō shēng wù de jiā yě wéi chí shēng tài píng héng",
+    "lǎo hǔ bù xǐ huān chī ròu",
+    "dòng wù yuán wǎn shàng huì guān mén"
+   ],
+   "ms": "\"Kurung semua harimau di zoo, hutan tidak perlu dilindungi.\" Mengapa salah?",
+   "en": "\"Keep all tigers in zoos and we needn't protect forests.\" Why is this wrong?",
+   "optionsMs": [
+    "tiket zoo mahal",
+    "hutan ialah rumah banyak hidupan dan mengekalkan keseimbangan",
+    "harimau tidak suka daging",
+    "zoo tutup pada waktu malam"
+   ],
+   "optionsEn": [
+    "zoo tickets are expensive",
+    "forests are home to many species and keep balance",
+    "tigers dislike meat",
+    "zoos close at night"
+   ]
+  }
+ ]
+}

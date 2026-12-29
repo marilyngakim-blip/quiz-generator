@@ -243,6 +243,13 @@ Di muka depan, kuiz dikumpul dalam folder yang boleh dibuka/tutup, dijana automa
 `(Pemahaman …)` → **Pemahaman**; Kangaroo: `2021 Set 2` → **Kertas 2021**, serta **Diagnostik**, **Topikal**,
 **Berperingkat**, **Simulasi**. Tajuk lain masuk **Lain-lain**, kecuali ditetapkan dalam `FOLDER` di `site.js` (id kuiz → folder). Kuiz dalam folder disusun ikut nombor.
 
+### Sains Tahun 3 dan Tahun 6: 1 bab = 3 hari
+
+- Setiap bab ada 3 kuiz: `sains-tahun-3-bab-01-hari-1`, `…-hari-2`, `…-hari-3` (Tahun 3: 10 soalan, Tahun 6: 20 soalan, aras 5:3:2).
+- Nota `nota/sains-tahun-3.json` dan `-6.json` dibahagi dengan medan `"hari"` seperti Bahasa Cina, jadi nota hari itu sepadan dengan kuiznya.
+- Kuiz lama (`sains-tahun-3-1.1`, `sains-tahun-6-2.1` …) tidak lagi disenaraikan, tetapi fail, kunci dan rekod markahnya masih ada. Semua soalannya sudah dipindahkan ke kuiz hari.
+- Kunci jawapan ditulis terus ke tab Kunci, bukan melalui menu Terbitkan. Menerbitkan semula dari menu akan membuang pinyin dan terjemahan.
+
 ### Papan Misi: nota dahulu, kemudian kuiz
 
 - Mulai `PISAH` dalam `misi-data.js`, 2 bintang web bagi setiap subjek dibahagi: baca nota 1 bintang, kuiz 1 bintang. Kangaroo (`TANPA_NOTA`) kekal 2 bintang untuk kuiz.

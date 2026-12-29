@@ -1,0 +1,631 @@
+{
+ "id": "sains-tahun-6-bab-03-hari-1",
+ "title": "Sains Tahun 6 (Bab 03 Hari 1)",
+ "createdAt": "2026-12-29T03:00:00.000Z",
+ "pinyin": true,
+ "questions": [
+  {
+   "q": "地球上数量最多的生物是什么？",
+   "options": [
+    "病毒",
+    "藻类",
+    "细菌",
+    "原生动物"
+   ],
+   "marks": 1,
+   "py": "dì qiú shàng shù liàng zuì duō de shēng wù shì shén me",
+   "optionsPy": [
+    "bìng dú",
+    "zǎo lèi",
+    "xì jūn",
+    "yuán shēng dòng wù"
+   ],
+   "ms": "Apakah benda hidup yang paling banyak bilangannya di Bumi?",
+   "en": "What are the most numerous living things on Earth?",
+   "optionsMs": [
+    "Virus",
+    "Alga",
+    "Bakteria",
+    "Protozoa"
+   ],
+   "optionsEn": [
+    "Viruses",
+    "Algae",
+    "Bacteria",
+    "Protozoa"
+   ]
+  },
+  {
+   "q": "酵母菌、毛霉菌和烟曲霉属于哪一种微生物？",
+   "options": [
+    "真菌",
+    "病毒",
+    "细菌",
+    "藻类"
+   ],
+   "marks": 1,
+   "py": "jiào mǔ jūn máo méi jūn hé yān qū méi shǔ yú nǎ yì zhǒng wēi shēng wù",
+   "optionsPy": [
+    "zhēn jūn",
+    "bìng dú",
+    "xì jūn",
+    "zǎo lèi"
+   ],
+   "ms": "Yis, Mucor dan Aspergillus fumigatus tergolong dalam jenis mikroorganisma yang manakah?",
+   "en": "Yeast, Mucor and Aspergillus fumigatus belong to which type of microorganism?",
+   "optionsMs": [
+    "Kulat",
+    "Virus",
+    "Bakteria",
+    "Alga"
+   ],
+   "optionsEn": [
+    "Fungi",
+    "Viruses",
+    "Bacteria",
+    "Algae"
+   ]
+  },
+  {
+   "q": "体积微小、绝大部分无法用肉眼看见，而须借助显微镜才能观察到的生物称为什么？",
+   "options": [
+    "微生物",
+    "植物",
+    "原生动物",
+    "寄生虫"
+   ],
+   "marks": 1,
+   "py": "tǐ jī wēi xiǎo jué dà bù fèn wú fǎ yòng ròu yǎn kàn jiàn ér xū jiè zhù xiǎn wēi jìng cái néng guān chá dào de shēng wù chēng wéi shén me",
+   "optionsPy": [
+    "wēi shēng wù",
+    "zhí wù",
+    "yuán shēng dòng wù",
+    "jì shēng chóng"
+   ],
+   "ms": "Benda hidup yang sangat kecil, kebanyakannya tidak dapat dilihat dengan mata kasar dan perlu diperhatikan dengan mikroskop dipanggil apa?",
+   "en": "Living things that are very small, mostly invisible to the naked eye and must be seen with a microscope, are called what?",
+   "optionsMs": [
+    "Mikroorganisma",
+    "Tumbuhan",
+    "Protozoa",
+    "Parasit"
+   ],
+   "optionsEn": [
+    "Microorganisms",
+    "Plants",
+    "Protozoa",
+    "Parasites"
+   ]
+  },
+  {
+   "q": "哪一种微生物能进行光合作用？",
+   "options": [
+    "细菌",
+    "真菌",
+    "病毒",
+    "藻类"
+   ],
+   "marks": 1,
+   "py": "nǎ yì zhǒng wēi shēng wù néng jìn xíng guāng hé zuò yòng",
+   "optionsPy": [
+    "xì jūn",
+    "zhēn jūn",
+    "bìng dú",
+    "zǎo lèi"
+   ],
+   "ms": "Mikroorganisma yang manakah boleh menjalankan fotosintesis?",
+   "en": "Which microorganism can carry out photosynthesis?",
+   "optionsMs": [
+    "Bakteria",
+    "Kulat",
+    "Virus",
+    "Alga"
+   ],
+   "optionsEn": [
+    "Bacteria",
+    "Fungi",
+    "Viruses",
+    "Algae"
+   ]
+  },
+  {
+   "q": "体积最小、必须寄生在其他生物的细胞内复制繁殖的微生物是什么？",
+   "options": [
+    "病毒",
+    "细菌",
+    "真菌",
+    "原生动物"
+   ],
+   "marks": 1,
+   "py": "tǐ jī zuì xiǎo bì xū jì shēng zài qí tā shēng wù de xì bāo nèi fù zhì fán zhí de wēi shēng wù shì shén me",
+   "optionsPy": [
+    "bìng dú",
+    "xì jūn",
+    "zhēn jūn",
+    "yuán shēng dòng wù"
+   ],
+   "ms": "Mikroorganisma yang paling kecil dan mesti hidup dalam sel benda hidup lain untuk membiak ialah apa?",
+   "en": "What is the smallest microorganism that must live inside the cells of other living things to reproduce?",
+   "optionsMs": [
+    "Virus",
+    "Bakteria",
+    "Kulat",
+    "Protozoa"
+   ],
+   "optionsEn": [
+    "Virus",
+    "Bacteria",
+    "Fungi",
+    "Protozoa"
+   ]
+  },
+  {
+   "q": "世界上首位发现微生物的人是谁？",
+   "options": [
+    "安东尼·列文虎克",
+    "爱迪生",
+    "达尔文",
+    "牛顿"
+   ],
+   "marks": 1,
+   "py": "shì jiè shàng shǒu wèi fā xiàn wēi shēng wù de rén shì shuí",
+   "optionsPy": [
+    "ān dōng ní liè wén hǔ kè",
+    "ài dí shēng",
+    "dá ěr wén",
+    "niú dùn"
+   ],
+   "ms": "Siapakah orang pertama di dunia yang menemui mikroorganisma?",
+   "en": "Who was the first person in the world to discover microorganisms?",
+   "optionsMs": [
+    "Antonie van Leeuwenhoek",
+    "Edison",
+    "Darwin",
+    "Newton"
+   ],
+   "optionsEn": [
+    "Antonie van Leeuwenhoek",
+    "Edison",
+    "Darwin",
+    "Newton"
+   ]
+  },
+  {
+   "q": "根据表，P 是什么？",
+   "options": [
+    "草履虫",
+    "毛霉菌",
+    "霍乱弧菌",
+    "水绵"
+   ],
+   "marks": 1,
+   "py": "gēn jù biǎo shì shén me",
+   "optionsPy": [
+    "cǎo lǚ chóng",
+    "máo méi jūn",
+    "huò luàn hú jūn",
+    "shuǐ mián"
+   ],
+   "ms": "Berdasarkan jadual, apakah P?",
+   "en": "Based on the table, what is P?",
+   "optionsMs": [
+    "Paramecium",
+    "Mucor",
+    "Vibrio cholerae",
+    "Spirogyra"
+   ],
+   "optionsEn": [
+    "Paramecium",
+    "Mucor",
+    "Vibrio cholerae",
+    "Spirogyra"
+   ],
+   "image": "img/sains-tahun-6-bab-3/S4_Q9.png"
+  },
+  {
+   "q": "眼虫、变形虫和草履虫属于哪一种微生物？",
+   "options": [
+    "病毒",
+    "藻类",
+    "真菌",
+    "原生动物"
+   ],
+   "marks": 1,
+   "py": "yǎn chóng biàn xíng chóng hé cǎo lǚ chóng shǔ yú nǎ yì zhǒng wēi shēng wù",
+   "optionsPy": [
+    "bìng dú",
+    "zǎo lèi",
+    "zhēn jūn",
+    "yuán shēng dòng wù"
+   ],
+   "ms": "Euglena, Amoeba dan Paramecium tergolong dalam jenis mikroorganisma yang manakah?",
+   "en": "Euglena, Amoeba and Paramecium belong to which type of microorganism?",
+   "optionsMs": [
+    "Virus",
+    "Alga",
+    "Kulat",
+    "Protozoa"
+   ],
+   "optionsEn": [
+    "Viruses",
+    "Algae",
+    "Fungi",
+    "Protozoa"
+   ]
+  },
+  {
+   "q": "根据表，Q 是哪一种微生物？",
+   "options": [
+    "病毒",
+    "细菌",
+    "真菌",
+    "藻类"
+   ],
+   "marks": 1,
+   "py": "gēn jù biǎo shì nǎ yì zhǒng wēi shēng wù",
+   "optionsPy": [
+    "bìng dú",
+    "xì jūn",
+    "zhēn jūn",
+    "zǎo lèi"
+   ],
+   "ms": "Berdasarkan jadual, Q ialah mikroorganisma jenis apa?",
+   "en": "Based on the table, what type of microorganism is Q?",
+   "optionsMs": [
+    "Virus",
+    "Bakteria",
+    "Kulat",
+    "Alga"
+   ],
+   "optionsEn": [
+    "Virus",
+    "Bacteria",
+    "Fungi",
+    "Algae"
+   ],
+   "image": "img/sains-tahun-6-bab-3/S4_Q9.png"
+  },
+  {
+   "q": "下列哪一个是细菌？",
+   "options": [
+    "酵母菌",
+    "水绵",
+    "乳酸杆菌",
+    "草履虫"
+   ],
+   "marks": 1,
+   "py": "xià liè nǎ yí gè shì xì jūn",
+   "optionsPy": [
+    "jiào mǔ jūn",
+    "shuǐ mián",
+    "rǔ suān gǎn jūn",
+    "cǎo lǚ chóng"
+   ],
+   "ms": "Antara berikut, yang manakah bakteria?",
+   "en": "Which of the following is a bacterium?",
+   "optionsMs": [
+    "Yis",
+    "Spirogyra",
+    "Lactobacillus",
+    "Paramecium"
+   ],
+   "optionsEn": [
+    "Yeast",
+    "Spirogyra",
+    "Lactobacillus",
+    "Paramecium"
+   ]
+  },
+  {
+   "q": "为什么病毒必须寄生在其他生物的细胞里？",
+   "options": [
+    "它怕光",
+    "它的身体太大",
+    "它要进行光合作用",
+    "它不能独立进行生命过程"
+   ],
+   "marks": 1,
+   "py": "wèi shén me bìng dú bì xū jì shēng zài qí tā shēng wù de xì bāo lǐ",
+   "optionsPy": [
+    "tā pà guāng",
+    "tā de shēn tǐ tài dà",
+    "tā yào jìn xíng guāng hé zuò yòng",
+    "tā bù néng dú lì jìn xíng shēng mìng guò chéng"
+   ],
+   "ms": "Mengapakah virus mesti hidup di dalam sel hidupan lain?",
+   "en": "Why must viruses live in the cells of other organisms?",
+   "optionsMs": [
+    "ia takut cahaya",
+    "badannya terlalu besar",
+    "ia mahu berfotosintesis",
+    "ia tidak dapat menjalankan proses hidup sendiri"
+   ],
+   "optionsEn": [
+    "it is afraid of light",
+    "its body is too big",
+    "it needs to photosynthesise",
+    "it cannot carry out life processes alone"
+   ]
+  },
+  {
+   "q": "池塘水里有一个会移动、吃更小的单细胞生物的微生物。它最可能是什么？",
+   "options": [
+    "真菌",
+    "病毒",
+    "藻类",
+    "原生动物"
+   ],
+   "marks": 1,
+   "py": "chí táng shuǐ lǐ yǒu yí gè huì yí dòng chī gèng xiǎo de dān xì bāo shēng wù de wēi shēng wù tā zuì kě néng shì shén me",
+   "optionsPy": [
+    "zhēn jūn",
+    "bìng dú",
+    "zǎo lèi",
+    "yuán shēng dòng wù"
+   ],
+   "ms": "Dalam air kolam ada mikroorganisma yang bergerak dan makan hidupan unisel lebih kecil. Ia mungkin apa?",
+   "en": "A microorganism in pond water moves and eats smaller single-celled organisms. What is it most likely?",
+   "optionsMs": [
+    "kulat",
+    "virus",
+    "alga",
+    "protozoa"
+   ],
+   "optionsEn": [
+    "fungi",
+    "virus",
+    "algae",
+    "protozoa"
+   ]
+  },
+  {
+   "q": "哪一组都属于真菌？",
+   "options": [
+    "眼虫、水绵、夜光藻",
+    "乳酸杆菌、毛霉菌、变形虫",
+    "酵母菌、毛霉菌、烟曲霉",
+    "酵母菌、草履虫、水绵"
+   ],
+   "marks": 1,
+   "py": "nǎ yì zǔ dōu shǔ yú zhēn jūn",
+   "optionsPy": [
+    "yǎn chóng shuǐ mián yè guāng zǎo",
+    "rǔ suān gǎn jūn máo méi jūn biàn xíng chóng",
+    "jiào mǔ jūn máo méi jūn yān qū méi",
+    "jiào mǔ jūn cǎo lǚ chóng shuǐ mián"
+   ],
+   "ms": "Kumpulan manakah semuanya kulat?",
+   "en": "Which group consists only of fungi?",
+   "optionsMs": [
+    "Euglena, Spirogira, Noctiluca",
+    "Lactobacillus, Mucor, Ameba",
+    "yis, Mucor, Aspergillus",
+    "yis, Paramesium, Spirogira"
+   ],
+   "optionsEn": [
+    "Euglena, Spirogyra, Noctiluca",
+    "Lactobacillus, Mucor, Amoeba",
+    "yeast, Mucor, Aspergillus",
+    "yeast, Paramecium, Spirogyra"
+   ]
+  },
+  {
+   "q": "根据表，T 是哪一种微生物？",
+   "options": [
+    "原生动物",
+    "病毒",
+    "藻类",
+    "细菌"
+   ],
+   "marks": 1,
+   "py": "gēn jù biǎo shì nǎ yì zhǒng wēi shēng wù",
+   "optionsPy": [
+    "yuán shēng dòng wù",
+    "bìng dú",
+    "zǎo lèi",
+    "xì jūn"
+   ],
+   "ms": "Berdasarkan jadual, T ialah mikroorganisma jenis apa?",
+   "en": "Based on the table, what type of microorganism is T?",
+   "optionsMs": [
+    "Protozoa",
+    "Virus",
+    "Alga",
+    "Bakteria"
+   ],
+   "optionsEn": [
+    "Protozoa",
+    "Virus",
+    "Algae",
+    "Bacteria"
+   ],
+   "image": "img/sains-tahun-6-bab-3/S4_Q9.png"
+  },
+  {
+   "q": "发霉的面包要用什么工具才能看清楚上面的微生物？",
+   "options": [
+    "弹簧秤",
+    "温度计",
+    "望远镜",
+    "显微镜"
+   ],
+   "marks": 1,
+   "py": "fā méi de miàn bāo yào yòng shén me gōng jù cái néng kàn qīng chǔ shàng miàn de wēi shēng wù",
+   "optionsPy": [
+    "tán huáng chèng",
+    "wēn dù jì",
+    "wàng yuǎn jìng",
+    "xiǎn wēi jìng"
+   ],
+   "ms": "Alat apakah untuk melihat mikroorganisma pada roti berkulat dengan jelas?",
+   "en": "Which tool lets us see the microorganisms on mouldy bread clearly?",
+   "optionsMs": [
+    "neraca spring",
+    "termometer",
+    "teleskop",
+    "mikroskop"
+   ],
+   "optionsEn": [
+    "spring balance",
+    "thermometer",
+    "telescope",
+    "microscope"
+   ]
+  },
+  {
+   "q": "水绵是绿色的，能自己制造食物。它属于哪一种微生物？",
+   "options": [
+    "藻类",
+    "细菌",
+    "病毒",
+    "真菌"
+   ],
+   "marks": 1,
+   "py": "shuǐ mián shì lǜ sè de néng zì jǐ zhì zào shí wù tā shǔ yú nǎ yì zhǒng wēi shēng wù",
+   "optionsPy": [
+    "zǎo lèi",
+    "xì jūn",
+    "bìng dú",
+    "zhēn jūn"
+   ],
+   "ms": "Spirogira berwarna hijau dan membuat makanan sendiri. Ia jenis apa?",
+   "en": "Spirogyra is green and makes its own food. What type of microorganism is it?",
+   "optionsMs": [
+    "alga",
+    "bakteria",
+    "virus",
+    "kulat"
+   ],
+   "optionsEn": [
+    "algae",
+    "bacteria",
+    "virus",
+    "fungi"
+   ]
+  },
+  {
+   "q": "科学家发现一种微生物：比细菌小，只能在活细胞里繁殖。应该怎样分类？",
+   "options": [
+    "真菌",
+    "病毒",
+    "原生动物",
+    "藻类"
+   ],
+   "marks": 1,
+   "py": "kē xué jiā fā xiàn yì zhǒng wēi shēng wù bǐ xì jūn xiǎo zhǐ néng zài huó xì bāo lǐ fán zhí yīng gāi zěn yàng fēn lèi",
+   "optionsPy": [
+    "zhēn jūn",
+    "bìng dú",
+    "yuán shēng dòng wù",
+    "zǎo lèi"
+   ],
+   "ms": "Saintis menemui mikroorganisma lebih kecil daripada bakteria dan membiak dalam sel hidup sahaja. Kumpulan apa?",
+   "en": "Scientists find a microorganism smaller than bacteria that multiplies only in living cells. How is it classified?",
+   "optionsMs": [
+    "kulat",
+    "virus",
+    "protozoa",
+    "alga"
+   ],
+   "optionsEn": [
+    "fungi",
+    "virus",
+    "protozoa",
+    "algae"
+   ]
+  },
+  {
+   "q": "妈妈在面粉里加了温水、糖和一种微生物，面团胀大了。这种微生物是什么？属于哪一类？",
+   "options": [
+    "水绵，藻类",
+    "酵母菌，真菌",
+    "酵母菌，病毒",
+    "草履虫，原生动物"
+   ],
+   "marks": 1,
+   "py": "mā mā zài miàn fěn lǐ jiā le wēn shuǐ táng hé yì zhǒng wēi shēng wù miàn tuán zhàng dà le zhè zhǒng wēi shēng wù shì shén me shǔ yú nǎ yí lèi",
+   "optionsPy": [
+    "shuǐ mián zǎo lèi",
+    "jiào mǔ jūn zhēn jūn",
+    "jiào mǔ jūn bìng dú",
+    "cǎo lǚ chóng yuán shēng dòng wù"
+   ],
+   "ms": "Ibu mencampurkan tepung, air suam, gula dan sejenis mikroorganisma lalu doh mengembang. Apakah mikroorganisma itu dan jenisnya?",
+   "en": "Mother mixes flour, warm water, sugar and a microorganism, and the dough rises. What is it and its type?",
+   "optionsMs": [
+    "Spirogira, alga",
+    "yis, kulat",
+    "yis, virus",
+    "Paramesium, protozoa"
+   ],
+   "optionsEn": [
+    "Spirogyra, an alga",
+    "yeast, a fungus",
+    "yeast, a virus",
+    "Paramecium, a protozoan"
+   ]
+  },
+  {
+   "q": "浴室的角落常常长出黑色的霉。为什么会在那里生长？",
+   "options": [
+    "那里阳光很强",
+    "那里阴暗又潮湿",
+    "那里很干燥",
+    "那里有很多冰"
+   ],
+   "marks": 1,
+   "py": "yù shì de jiǎo luò cháng cháng zhǎng chū hēi sè de méi wèi shén me huì zài nà lǐ shēng zhǎng",
+   "optionsPy": [
+    "nà lǐ yáng guāng hěn qiáng",
+    "nà lǐ yīn àn yòu cháo shī",
+    "nà lǐ hěn gān zào",
+    "nà lǐ yǒu hěn duō bīng"
+   ],
+   "ms": "Sudut bilik mandi sering berkulat hitam. Mengapa?",
+   "en": "Black mould often grows in bathroom corners. Why?",
+   "optionsMs": [
+    "cahaya matahari kuat",
+    "tempat itu gelap dan lembap",
+    "tempat itu kering",
+    "banyak ais"
+   ],
+   "optionsEn": [
+    "the sunlight is strong",
+    "it is dark and damp",
+    "it is very dry",
+    "there is a lot of ice"
+   ]
+  },
+  {
+   "q": "学生用肉眼看一滴池塘水，说：“水里没有生物。”这个结论对吗？",
+   "options": [
+    "对，池塘水很干净",
+    "对，看不见就是没有",
+    "不对，微生物要用显微镜才看得见",
+    "不对，水里一定有大鱼"
+   ],
+   "marks": 1,
+   "py": "xué shēng yòng ròu yǎn kàn yì dī chí táng shuǐ shuō shuǐ lǐ méi yǒu shēng wù zhè ge jié lùn duì ma",
+   "optionsPy": [
+    "duì chí táng shuǐ hěn gān jìng",
+    "duì kàn bú jiàn jiù shì méi yǒu",
+    "bú duì wēi shēng wù yào yòng xiǎn wēi jìng cái kàn de jiàn",
+    "bú duì shuǐ lǐ yí dìng yǒu dà yú"
+   ],
+   "ms": "Murid melihat setitis air kolam dengan mata kasar dan berkata tiada hidupan. Betulkah?",
+   "en": "A pupil looks at a drop of pond water with bare eyes and says nothing lives in it. Is this right?",
+   "optionsMs": [
+    "betul, air kolam bersih",
+    "betul, tidak nampak bermakna tiada",
+    "salah, mikroorganisma perlu dilihat dengan mikroskop",
+    "salah, pasti ada ikan besar"
+   ],
+   "optionsEn": [
+    "yes, pond water is clean",
+    "yes, unseen means none",
+    "no, microorganisms need a microscope",
+    "no, there must be big fish"
+   ]
+  }
+ ]
+}

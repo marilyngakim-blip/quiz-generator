@@ -68,7 +68,9 @@
   // Semua kuiz subjek ini (yang terbit sebelum hari itu) sudah dijawab sebelum hari itu?
   function habis(n, hari) {
     const sudah = new Set(sejarah.filter(r => r.hari && r.hari < hari).map(r => r.quizId));
-    return kolamSubjek(n).filter(q => !q.createdAt || kunciHari(q.createdAt) < hari).every(q => sudah.has(q.id));
+    // Tiada kuiz yang terbit sebelum hari itu (contohnya kuiz lama sudah diganti): bukan "habis".
+    const p = kolamSubjek(n).filter(q => !q.createdAt || kunciHari(q.createdAt) < hari);
+    return p.length > 0 && p.every(q => sudah.has(q.id));
   }
   function misiHari(hari) {
     const j = ((C.JADUAL || {})[currentKid().nama] || {})[namaHari(hari)];

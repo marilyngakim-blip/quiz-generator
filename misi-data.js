@@ -12,7 +12,6 @@
     Sabtu:  [K, BC, 'Buku Cina'],
     Ahad:   [S, BI, 'Buku Inggeris']
   };
-  const ADIK2 = Object.assign({}, ADIK, { Ahad: [BM, BI, 'Buku Inggeris'] });
   window.MISI = {
     MULA: '2026-12-23',     // bintang dikira mulai tarikh ini
     BARU: '2026-12-28',     // peraturan bintang baharu bermula tarikh ini; hari sebelumnya kekal ikut peraturan lama
@@ -37,32 +36,6 @@
         Ahad:   ['RBT', 'Geografi', 'Buku Cina']
       }
     },
-
-    // Perubahan jadual mengikut tarikh ('dari' = tarikh mula; yang terkini digunakan). JADUAL di atas kekal untuk hari sebelumnya,
-    // supaya bintang yang sudah dikumpul tidak berubah. Disusun supaya semua kuiz habis selewat-lewatnya Julai 2027.
-    JADUAL_BARU: [
-      { dari: '2026-12-30', jadual: { Elzeario: ADIK2, Ezequiel: ADIK2 } },                 // BM 3 kali, Sains 2 kali seminggu
-      { dari: '2027-03-22', jadual: {                                                       // slot Kangaroo diganti
-        Ezequiel: {
-          Isnin:  [M, BC, 'Buku Cina'],
-          Selasa: [S, BM, 'Buku Melayu'],
-          Rabu:   ['Sejarah', BC, 'Buku Cina'],
-          Khamis: [S, BI, 'Buku Inggeris'],
-          Jumaat: [S, BM, 'Buku Melayu'],
-          Sabtu:  ['Sejarah', BC, 'Buku Cina'],
-          Ahad:   [BM, BI, 'Buku Inggeris']
-        },
-        Elnathan: {
-          Isnin:  [M, BM, 'Buku Melayu'],
-          Selasa: [S, BC, 'Buku Cina'],
-          Rabu:   ['Geografi', 'Sejarah', 'Buku Inggeris'],
-          Khamis: [M, BM, 'Buku Melayu'],
-          Jumaat: [S, BC, 'Buku Cina'],
-          Sabtu:  ['Sejarah', BI, 'Buku Inggeris'],
-          Ahad:   ['RBT', 'Geografi', 'Buku Cina']
-        }
-      } }
-    ],
 
     // Bab permulaan kuiz baharu = bab terakhir yang anak itu belajar sebelum kuiz dibahagi 3 hari. Mulai tarikh 'dari', kuiz bermula dari bab ini.
     // Bab sebelumnya masih boleh dibuka di laman utama, dan dicadangkan semula selepas bab terakhir siap.
@@ -122,7 +95,4 @@
       { dari: '2027-02-01', nama: 'Fasa 3: Kertas penuh bermasa', sasaran: 85 }
     ]
   };
-  // Jadual seminggu bagi seorang anak pada satu tarikh ('YYYY-MM-DD').
-  window.MISI.jadualPada = (nama, tarikh) => (window.MISI.JADUAL_BARU || []).reduce(
-    (j, x) => x.dari <= tarikh && x.jadual[nama] ? x.jadual[nama] : j, (window.MISI.JADUAL || {})[nama]) || {};
 })();

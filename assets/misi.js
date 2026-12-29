@@ -73,7 +73,7 @@
     return p.length > 0 && p.every(q => sudah.has(q.id));
   }
   function misiHari(hari) {
-    const j = C.jadualPada(currentKid().nama, hari)[namaHari(hari)];
+    const j = ((C.JADUAL || {})[currentKid().nama] || {})[namaHari(hari)];
     if (!j) return null;
     const hariItu = sejarah.filter(r => r.hari === hari);
     const senarai = [j[0], j[1]].map(n => {
@@ -388,7 +388,7 @@
   function renderSasaran(kini) {
     const box = $('sasaran');
     box.innerHTML = '';
-    const j = C.jadualPada(currentKid().nama, kini), nama = [...new Set(Object.values(j).flatMap(x => [x[0], x[1]]))];
+    const j = C.JADUAL[currentKid().nama], nama = [...new Set(Object.values(j).flatMap(x => [x[0], x[1]]))];
     const tahap = currentKid().tahap;
     const purata = s => {
       const a = [...byQuiz(sejarah.filter(r => r.subjek === s && r.tahap === tahap && r.pct >= MAIN_MAIN)).values()].map(x => x[x.length - 1].pct);

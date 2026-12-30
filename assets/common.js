@@ -226,6 +226,40 @@
     giliran = giliran.then(kerja, kerja);
     return giliran;
   }
+  /* ---------- Jawapan setiap cubaan (untuk "Lihat semula") ----------
+     Disimpan dalam peranti dan dalam tab Draf (QuizId "semakan.<id kuiz>"): { c: [{ n: cubaan, j: jawapan, k: kunci, s: cap soalan, at }] }. */
+  const kJ = (id, n) => 'semakan.' + id + '.' + String(n || '').trim().toLowerCase();
+  const gabungJ = (a, b) => {
+    const m = new Map();
+    a.concat(b).forEach(x => { if (x && x.j) m.set(x.n + '|' + x.j, x); });
+    return [...m.values()].sort((x, y) => x.n - y.n || String(x.at).localeCompare(String(y.at))).slice(-20);
+  };
+  const bacaJawapan = (id, nama) => bacaJ(kJ(id, nama), {}).c || [];
+  // Cap soalan: berubah jika soalan atau pilihan kuiz diubah.
+  function capKuiz(quiz) {
+    const t = quiz.questions.map(q => [q.q].concat(q.options).join('|')).join('\n');
+    let h = 5381;
+    for (let i = 0; i < t.length; i++) h = (h * 33 + t.charCodeAt(i)) % 4294967296;
+    return h.toString(36);
+  }
+  // Gabung jawapan peranti ini dengan Google Sheet; hantar yang belum ada di sana. → senarai cubaan
+  async function segerakJawapan(id, nama) {
+    const sini = bacaJawapan(id, nama);
+    try {
+      const r = await api({ action: 'loadDraft', quizId: 'semakan.' + id, nama: nama });
+      if (!r.ok) throw new Error(r.error);
+      let awan = [];
+      try { awan = (JSON.parse(r.data || '{}') || {}).c || []; } catch (e) { /* data rosak */ }
+      const semua = gabungJ(awan, bacaJawapan(id, nama)), data = JSON.stringify({ c: semua });
+      store.set(kJ(id, nama), data);
+      if (semua.length > awan.length) await api({ action: 'saveDraft', quizId: 'semakan.' + id, nama: nama, data: data });
+      return semua;
+    } catch (e) { return sini; }
+  }
+  function simpanJawapan(id, nama, rekod) {
+    store.set(kJ(id, nama), JSON.stringify({ c: gabungJ(bacaJawapan(id, nama), [rekod]) }));
+    return segerakJawapan(id, nama);
+  }
   // Nota bagi satu kuiz, daripada nota/peta-kuiz.json (alat/peta_nota.py). null jika kuiz itu tiada nota.
   let petaJanji = null;
   const petaNota = () => petaJanji = petaJanji || fetch('nota/peta-kuiz.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
@@ -238,7 +272,7 @@
   // Nota rujukan setiap soalan untuk kuiz bercampur topik (Kangaroo, Kancil, karangan, pemahaman): nota/peta-rujuk.json.
   // Hanya untuk butang "Rujuk nota"; tidak mengunci kuiz dan tidak dikira dalam misi. Memulangkan i -> nota, atau null.
   async function rujukan(qid) {
-    const d = await fetch('nota/peta-rujuk.json?v=20261230b').then(r => r.ok ? r.json() : {}).catch(() => ({}));
+    const d = await fetch('nota/peta-rujuk.json?v=20261230m').then(r => r.ok ? r.json() : {}).catch(() => ({}));
     const p = (d.kuiz || {})[qid];
     return p ? i => {
       const n = Array.isArray(p[1]) ? p[1][i] : p[1];
@@ -252,6 +286,7 @@
   }
 
   window.KUIZ = { kunciHari, hariIni, bacaTanda, tambahTanda, segerakTanda, petaNota, notaDari, notaDibaca, rujukan,
+    bacaJawapan, segerakJawapan, simpanJawapan, capKuiz,
     SITE, LAIN, decorateHero, subjectOf, levelOf, store, currentKid, bestKey,
     api, getHistory, localHistory, sheetHistory, addLocalHistory, byQuiz, pctOf, fmtDate, folderOf, notaHari };
 })();

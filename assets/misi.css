@@ -56,3 +56,17 @@
 .tg-k .tg-kunci small { display: block; font-weight: 700; }
 .tg-k a.tg-nota.dibaca { border-color: var(--ok); }
 .tg-k a.tg-nota:not(.dibaca) { border-color: var(--teal-d); }
+
+/* Kuiz yang sudah dijawab (ulang kaji) */
+.ul { display: grid; gap: 8px; margin-top: 12px; }
+.ul-t { margin: 0; font-weight: 800; font-size: .92rem; }
+.ul-b { background: #fff; border: 2px solid var(--line); border-radius: 14px; padding: 11px 14px; overflow-wrap: anywhere; }
+.ul-b > b, .ul-b > small { display: block; }
+.ul-b > small { color: var(--muted); font-weight: 700; }
+.ul-a { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.ul-a a { flex: 1 1 auto; min-height: 44px; display: flex; align-items: center; justify-content: center; padding: 6px 12px; border-radius: 999px; border: 2px solid var(--teal-d); color: var(--ink); text-decoration: none; font-weight: 800; font-size: .92rem; }
+.ul-a a.ul-l { background: var(--teal-d); color: #fff; }
+.ul-s + .ul-s { border-top: 1px solid var(--line); }
+.ul-s summary { cursor: pointer; font-weight: 800; padding: 12px 2px; }
+.ul-s summary small { color: var(--muted); font-weight: 700; margin-left: 8px; }
+.ul-s .ul-b { margin-bottom: 8px; }

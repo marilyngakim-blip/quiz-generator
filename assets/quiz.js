@@ -1,6 +1,7 @@
 (function () {
   const { decorateHero, subjectOf, levelOf, store, currentKid, bestKey, getHistory, addLocalHistory, pctOf, fmtDate, notaHari,
-    localHistory, sheetHistory, bacaTanda, segerakTanda, petaNota, notaDari, notaDibaca, rujukan } = window.KUIZ;
+    localHistory, sheetHistory, bacaTanda, segerakTanda, petaNota, notaDari, notaDibaca, rujukan,
+    segerakJawapan, simpanJawapan, capKuiz } = window.KUIZ;
   const app = document.getElementById('app');
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
   const quizId = new URLSearchParams(location.search).get('id');
@@ -155,8 +156,9 @@
     panelNota.tutup.focus({ preventScroll: true });
     if (!(history.state || {}).nota) history.pushState({ nota: 1 }, '');
   }
-  async function butangNota(cards) {
-    const n = notaDari(await petaNota(), quizId), r = n ? null : await rujukan(quizId);
+  // arkib: soalan versi lama tidak sama susunannya dengan peta nota setiap soalan, jadi hanya nota seluruh kuiz digunakan.
+  async function butangNota(cards, arkib) {
+    const n = notaDari(await petaNota(), quizId), r = n || arkib ? null : await rujukan(quizId);
     if (n || r) cards.forEach((c, i) => {
       const x = n || r(i);
       if (!x) return;
@@ -204,11 +206,108 @@
     .then(async ([quiz, p]) => {
       petikan = p;
       if (p) ['pt-no-py', 'pt-no-ms'].forEach(k => { if (ingat('petikan.' + k)) document.body.classList.add(k); });
+      if (new URLSearchParams(location.search).get('semak') && currentKid()) return lihatSemula(quiz);
       const n = await notaBelum();
       if (n) pintuNota(quiz, n); else render(quiz);
     })
     .catch(() => showError(navigator.onLine ? 'Kuiz tidak dijumpai.'
       : 'Tiada internet. Kuiz ini perlu dibuka sekali semasa ada internet dahulu.'));
+
+  function kadSoalan(q, i) {
+    const card = el('div', { class: 'card q-card', id: 'q' + (i + 1) });
+    card.append(el('div', { class: 'q-no', text: 'Soalan ' + (i + 1) }), el('div', { class: 'q-text' + (q.py ? ' has-py' : '') }, zh(q.q, q.py)), trLines(q.ms, q.en));
+    if (q.image && petikan && q.image === petikan.gambar) card.append(kotakPetikan(petikan, i));
+    else if (q.image) card.append(el('img', { class: 'q-img', src: 'quizzes/' + q.image, alt: 'Rajah soalan ' + (i + 1) }));
+    q.options.forEach((opt, j) => {
+      const oPy = (q.optionsPy || [])[j];
+      card.append(el('label', { class: 'opt' }, el('input', { type: 'radio', name: 'q' + i, value: LETTERS[j] }), el('span', { class: 'L', text: LETTERS[j] }),
+        el('span', { class: 'opt-body' + (oPy ? ' has-py' : '') }, zh(opt, oPy), optTr(opt, (q.optionsMs || [])[j], (q.optionsEn || [])[j]))));
+    });
+    return card;
+  }
+
+  /* ---------- Lihat semula kuiz yang sudah dijawab (?semak=1&cubaan=N) ----------
+     Baca sahaja: tidak menghantar jawapan, jadi markah dan bintang tidak berubah. */
+  async function lihatSemula(quiz) {
+    const kid = currentKid(), cap = capKuiz(quiz);
+    const laman = 'quiz.html?id=' + encodeURIComponent(quizId);
+    document.title = quiz.title;
+    document.getElementById('title').textContent = subjectOf(quiz.title).emoji + ' ' + quiz.title;
+    document.getElementById('subtitle').textContent = '👀 Lihat semula jawapan ' + kid.nama;
+    app.innerHTML = '';
+    app.append(el('p', { class: 'card lift', text: '⏳ Memuatkan jawapan kamu…' }));
+    const [cubaan, d, sejarah] = await Promise.all([segerakJawapan(quizId, kid.nama),
+      fetch('quizzes/penerangan/' + quizId + '.json', { cache: 'no-store' }).then(r => (r.ok ? r.json() : null)).catch(() => null),
+      getHistory(kid.nama, quizId)]);
+    let N = quiz.questions.length;
+    const kini = d && Array.isArray(d.jawapan) && d.jawapan.length === N ? d.jawapan.join('') : '';
+    const terkini = { q: quiz, terang: d && Array.isArray(d.penerangan) ? d.penerangan : [], kunci: kini };
+    // Kuiz yang sudah diubah: soalan asal ada dalam quizzes/arkib/<id>.<cap>.json.
+    const arkib = new Map();
+    await Promise.all([...new Set(cubaan.filter(c => c.s && c.s !== cap && !(kini && c.k === kini)).map(c => c.s))].map(s =>
+      fetch('quizzes/arkib/' + quizId + '.' + s + '.json').then(r => (r.ok ? r.json() : null))
+        .then(q => { if (q) arkib.set(s, { q, terang: q.penerangan || [], kunci: (q.jawapan || []).join(''), arkib: true }); }).catch(() => {})));
+    const versi = c => (c.s === cap || (kini && c.k === kini) ? terkini : arkib.get(c.s));
+    // Hanya cubaan pada versi kuiz yang sama: soalan yang sudah diubah tidak boleh dipadankan dengan jawapan lama.
+    const sah = cubaan.filter(c => { const v = versi(c); return v && c.j.length === v.q.questions.length && c.k.length === c.j.length; });
+    const pernah = sah.length || sejarah.items.some(r => r.quizId === quizId);
+    const mahu = +new URLSearchParams(location.search).get('cubaan');
+    let c = sah.filter(x => x.n === mahu).pop() || (mahu ? null : sah[sah.length - 1]) || null;
+    let semua = false;
+
+    const butang = (teks, aktif, klik) => {
+      const b = el('button', { type: 'button', class: 'btn ' + (aktif ? 'teal' : 'ghost'), 'aria-pressed': !!aktif, text: teks });
+      b.addEventListener('click', klik);
+      return b;
+    };
+    const hujung = () => el('div', { class: 'actions' }, el('a', { class: 'btn', href: 'misi.html', text: '🎯 Papan Misi' }),
+      el('a', { class: 'btn ghost', href: laman, text: '🔁 Jawab semula' }));
+    function lukis() {
+      app.innerHTML = '';
+      const v = c ? versi(c) : terkini, kunci = v.kunci || (c || {}).k || '', terang = v.terang, soalan = v.q.questions;
+      N = soalan.length;
+      if (!pernah || (!c && !kunci)) {
+        app.append(el('div', { class: 'card lift' }, el('p', { text: pernah ? 'Kuiz lama ini tiada simpanan jawapan yang boleh dipaparkan. Tekan Jawab semula untuk berlatih.' : 'Kamu belum menjawab kuiz ini.' }), hujung()));
+        return;
+      }
+      const salah = i => !c || c.j[i] !== kunci[i];
+      const nSalah = soalan.filter((_, i) => salah(i)).length;
+      const papar = semua || !c || !nSalah;
+      const atas = el('div', { class: 'card lift result' });
+      if (sah.length > 1) atas.append(el('div', { class: 'actions' }, ...sah.map(x => butang('Cubaan ' + x.n, x === c, () => { c = x; semua = false; lukis(); }))));
+      if (c) {
+        atas.append(el('h2', { text: nSalah ? (N - nSalah) + ' betul, ' + nSalah + ' salah' : 'Semua betul! 🏆' }),
+          el('p', { class: 'muted', text: 'Cubaan ' + c.n + (fmtDate(c.at) ? ' · ' + fmtDate(c.at) : '') }));
+        if (nSalah && nSalah < N) atas.append(el('div', { class: 'actions' },
+          butang('✗ Soalan salah (' + nSalah + ')', !papar, () => { semua = false; lukis(); }),
+          butang('Semua soalan (' + N + ')', papar, () => { semua = true; lukis(); })));
+      } else atas.append(el('p', { text: 'Soalan kuiz ini sudah dikemas kini selepas kamu menjawab, jadi pilihan kamu yang dahulu tidak dapat dipaparkan. Ini soalan terkini dengan jawapan betul.' }));
+      if (v.arkib) atas.append(el('p', { class: 'muted', text: 'Ini soalan asal yang kamu jawab. Kuiz ini sudah dikemas kini selepas itu.' }));
+      atas.append(el('p', { class: 'muted', text: 'Untuk ulang kaji sahaja. Markah dan bintang tidak berubah.' }));
+      app.append(atas);
+      const cards = soalan.map((q, i) => {
+        const card = kadSoalan(q, i), pilih = c ? c.j[i] : '';
+        card.querySelectorAll('.opt').forEach((o, j) => {
+          const inp = o.querySelector('input');
+          inp.disabled = true;
+          inp.checked = LETTERS[j] === pilih;
+          if (LETTERS[j] === kunci[i]) o.classList.add('correct');
+          else if (LETTERS[j] === pilih) o.classList.add('wrong');
+        });
+        if (c) card.querySelector('.q-no').after(el('span', { class: 'badge ' + (salah(i) ? 'bad' : 'ok'),
+          text: !salah(i) ? '✓ Betul' : pilih === '-' ? '✗ Tidak dijawab' : '✗ Salah' }));
+        const box = el('div', { class: 'explain' });
+        if (salah(i)) box.append(el('p', {}, el('b', { text: (c && pilih !== '-' ? 'Jawapan kamu: ' + pilih + ' · ' : '') + 'Jawapan betul: ' + kunci[i] })));
+        if (terang[i]) box.append(el('strong', { text: '💡 Penerangan' }), el('p', { text: terang[i] }));
+        if (box.childNodes.length) card.append(box);
+        card.classList.toggle('hidden', !papar && !salah(i));
+        return card;
+      });
+      app.append(...cards, hujung());
+      butangNota(cards, v.arkib);
+    }
+    lukis();
+  }
 
   function render(quiz) {
     const sub = subjectOf(quiz.title);
@@ -233,23 +332,13 @@
 
     const form = el('form');
     quiz.questions.forEach((q, i) => {
-      const card = el('div', { class: 'card q-card', id: 'q' + (i + 1) });
-      card.append(el('div', { class: 'q-no', text: 'Soalan ' + (i + 1) }), el('div', { class: 'q-text' + (q.py ? ' has-py' : '') }, zh(q.q, q.py)), trLines(q.ms, q.en));
-      if (q.image && petikan && q.image === petikan.gambar) card.append(kotakPetikan(petikan, i));
-      else if (q.image) card.append(el('img', { class: 'q-img', src: 'quizzes/' + q.image, alt: 'Rajah soalan ' + (i + 1) }));
-      q.options.forEach((opt, j) => {
-        const input = el('input', { type: 'radio', name: 'q' + i, value: LETTERS[j] });
-        const oPy = (q.optionsPy || [])[j];
-        const label = el('label', { class: 'opt' }, input, el('span', { class: 'L', text: LETTERS[j] }),
-          el('span', { class: 'opt-body' + (oPy ? ' has-py' : '') }, zh(opt, oPy), optTr(opt, (q.optionsMs || [])[j], (q.optionsEn || [])[j])));
-        input.addEventListener('change', () => {
-          markChosen(card, label);
-          updateProgress();
-          saveDraft();
-          revealNow(i);
-        });
-        card.append(label);
-      });
+      const card = kadSoalan(q, i);
+      card.querySelectorAll('.opt input').forEach(input => input.addEventListener('change', () => {
+        markChosen(card, input.parentElement);
+        updateProgress();
+        saveDraft();
+        revealNow(i);
+      }));
       form.append(card);
     });
 
@@ -569,6 +658,10 @@
         if (!quiz.demoKey) {
           const prev = quiz._prev || [];
           result.attempt = result.attempt || (prev.length ? prev[prev.length - 1].attempt + 1 : 1);
+          // Simpan jawapan anak supaya boleh dilihat semula dari Papan Misi.
+          const anak = ((window.SITE || {}).ANAK || []).find(k => k.nama.toLowerCase() === nama.value.trim().toLowerCase());
+          if (anak) simpanJawapan(quiz.id, anak.nama, { n: result.attempt, j: result.results.map(x => x.chosen || '-').join(''),
+            k: result.results.map(x => x.answer).join(''), s: capKuiz(quiz), at: new Date().toISOString() });
           addLocalHistory(nama.value.trim(), { quizId: quiz.id, title: quiz.title, attempt: result.attempt,
             score: result.score, total: result.total, pct: pctOf(result), at: new Date().toISOString() });
         }

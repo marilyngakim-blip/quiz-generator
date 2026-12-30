@@ -241,6 +241,46 @@
     });
     return kump.length;
   }
+  /* ---------- Kuiz yang sudah dijawab: kekal dalam papan untuk ulang kaji ---------- */
+  const pautanSemak = r => 'quiz.html?id=' + encodeURIComponent(r.quizId) + '&semak=1&cubaan=' + r.attempt;
+  function barisJawab(r) {
+    const d = el('div', 'ul-b'), a = el('div', 'ul-a'), salah = r.jumlah - r.betul;
+    const lihat = el('a', 'ul-l', salah > 0 ? '👀 Lihat ' + salah + ' kesilapan' : '👀 Lihat semula');
+    lihat.href = pautanSemak(r);
+    const jawab = el('a', null, '🔁 Jawab semula');
+    jawab.href = 'quiz.html?id=' + encodeURIComponent(r.quizId);
+    [lihat, jawab].forEach(x => x.setAttribute('aria-label', x.textContent.slice(3) + ': ' + r.title));
+    a.append(lihat, jawab);
+    d.append(el('b', null, r.title), el('small', null, (r.hari ? tarikhRingkas(r.hari) + ' · ' : '') + r.betul + '/' + r.jumlah + ' betul · ' + r.pct + '%'), a);
+    return d;
+  }
+  // Cubaan terakhir bagi setiap kuiz dalam senarai rekod, terbaru dahulu. Kuiz yang sudah dibuang dari web tidak dipaparkan.
+  function terakhir(rekod) {
+    const ada = sekali('id kuiz', () => new Set((kuiz || []).map(q => q.id)));
+    return [...byQuiz(rekod.filter(r => ada.has(r.quizId))).values()].map(a => a[a.length - 1])
+      .sort((a, b) => new Date(b.at) - new Date(a.at));
+  }
+  function kotakJawab(rekod) {
+    const a = terakhir(rekod);
+    if (!a.length) return null;
+    const k = el('div', 'ul');
+    k.append(el('p', 'ul-t', '📚 Sudah dijawab, untuk ulang kaji'), ...a.map(barisJawab));
+    return k;
+  }
+  function renderLama() {
+    const box = $('lama'), a = terakhir(sejarah), m = new Map();
+    box.innerHTML = '';
+    if (!a.length) { box.append(el('p', 'muted', 'Belum ada kuiz dijawab.')); return; }
+    a.forEach(r => { if (!m.has(r.subjek)) m.set(r.subjek, []); m.get(r.subjek).push(r); });
+    m.forEach((senarai, s) => {
+      const d = el('details', 'ul-s'), salah = senarai.filter(r => r.betul < r.jumlah).length;
+      const sm = el('summary', null, subjek(s).emoji + ' ' + s);
+      sm.append(el('small', null, senarai.length + ' kuiz' + (salah ? ', ' + salah + ' ada kesilapan' : '')));
+      d.append(sm, ...senarai.map(barisJawab));
+      box.append(d);
+    });
+  }
+
   // Ikon anak: gambar (k.ikon) jika ada, jika tidak emoji.
   function ikonAnak(k) {
     const s = el('span', 'e', k.ikon || k.gerak ? null : k.emoji || '🙂');
@@ -299,6 +339,7 @@
     renderMisi(kini);
     renderHadiah(n);
     renderSasaran(kini);
+    renderLama();
     if (m.semua && store.get('misiRaikan.' + currentKid().nama) !== kini) { store.set('misiRaikan.' + currentKid().nama, kini); konfeti(); }
   }
 
@@ -382,6 +423,10 @@
         if (!ada) k.append(el('span', 'muted', 'Tiada kuiz berbintang untuk subjek ini hari ini.'));
         d.append(k);
       }
+      // Kuiz yang dijawab pada hari itu kekal di sini walaupun misi sudah siap.
+      const sub = t.jenis === 'kuiz' ? t.nama : t.subjek;
+      const kotak = sub && !depan && kotakJawab(sejarah.filter(r => r.hari === pilih && r.subjek === sub && karanganAuto(sub, r.quizId) === (t.jenis !== 'kuiz')));
+      if (kotak) d.append(kotak);
       box.append(d);
     });
   }
@@ -468,7 +513,7 @@
     return sheet.items.concat(localHistory(nama).filter(r => new Date(r.at) > new Date(sheet.masa) && !ada.has(r.quizId + '|' + r.attempt)));
   }
   function gunaSejarah(items) {
-    sejarah = items.map(r => ({ quizId: r.quizId, title: r.title, attempt: r.attempt, at: r.at, pct: pctOf(r),
+    sejarah = items.map(r => ({ quizId: r.quizId, title: r.title, attempt: r.attempt, at: r.at, pct: pctOf(r), betul: r.score, jumlah: r.total,
       hari: isNaN(new Date(r.at)) ? '' : kunciHari(r.at), subjek: subjectOf(r.title).nama, tahap: levelOf(r.title) }));
     // Cubaan pertama = rekod paling awal bagi kuiz itu.
     const awal = new Map();

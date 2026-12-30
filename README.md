@@ -150,6 +150,11 @@ Empat misi setiap hari mengikut jadual anak: dua kuiz subjek, piano dan baca buk
   1 bintang dikira apabila kuiznya lulus, dan kuiz itu tidak dikira untuk misi web.
 - Setiap hari Kangaroo Math, latihan buku kerja diganti dengan satu kuiz **Kancil Science** (1 bintang, dikira sendiri). Tetapan: `GANTI_KERJA`. Susunan: topikal, set kertas, kemudian simulasi.
 - Kuiz Kangaroo dan Kancil Science Tahun 3 (Ecolier, Alpha): paling banyak **8 soalan** setiap kuiz.
+- Kuiz yang sudah dijawab kekal dalam kad misi hari itu dan dalam **Kuiz yang sudah dijawab** (semua hari). **Lihat semula**
+  membuka `quiz.html?id=…&semak=1&cubaan=N`: jawapan anak, jawapan betul dan penerangan, tanpa mengubah markah atau bintang.
+  Jawapan setiap cubaan disimpan dalam tab **Draf** (QuizId `semakan.<id kuiz>`); **jangan padam baris itu**.
+- **Sebelum mengubah soalan kuiz yang sudah dijawab**, jalankan `python3 alat/arkib_kuiz.py <id kuiz>` supaya soalan asal kekal boleh dilihat
+  semula (`quizzes/arkib/`). Tanpa arkib, laman menunjukkan soalan terkini dengan jawapan betul sahaja.
 - Piano dan baca buku ditanda oleh anak. Tanda disimpan dalam tab **Draf** (QuizId `papan-misi`); **jangan padam baris itu**.
 - Bintang dikira semula daripada tab Markah dan tanda itu, bermula dari tarikh `MULA`.
 - Jadual, hadiah, bilangan bintang dan fasa Kangaroo: ubah dalam [`misi-data.js`](misi-data.js).

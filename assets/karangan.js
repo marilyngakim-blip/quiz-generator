@@ -95,6 +95,13 @@
       w.append(el('h2', null, 'Perkataan penting'), s);
       app.append(w);
     }
+    // Latihan menulis dalam buku (tajuk lain dengan rangka), jika ada.
+    if (p.latihan) {
+      const w = el('section', 'card'), s = el('div', 'kr-p');
+      s.append(ayat(p.latihan.tajuk), ...p.latihan.isi.map(ayat));
+      w.append(el('h2', null, 'Cuba tulis sendiri'), s);
+      app.append(w);
+    }
     const a = el('a', 'btn', '📝 Jawab kuiz karangan ini'), m = el('a', 'btn', '🎯 Kembali ke Papan Misi');
     a.href = 'quiz.html?id=' + encodeURIComponent(id); m.href = 'misi.html';
     app.append(a, m);

@@ -49,17 +49,6 @@
    "marks": 1
   },
   {
-   "q": "Five children stand in a queue. Dan is first. Eva is right behind Dan. Fiza is last. Gopal is somewhere in front of Hana. Who is in the middle of the queue? / Lima orang kanak-kanak beratur. Dan di hadapan sekali. Eva betul-betul di belakang Dan. Fiza paling belakang. Gopal berada di hadapan Hana. Siapakah yang berada di tengah-tengah barisan?",
-   "options": [
-    "Dan",
-    "Eva",
-    "Fiza",
-    "Gopal",
-    "Hana"
-   ],
-   "marks": 1
-  },
-  {
    "q": "Each row and each column must contain the numbers 1, 2, 3 and 4 exactly once. Which number goes in the square with the question mark? / Setiap baris dan setiap lajur mesti mengandungi nombor 1, 2, 3 dan 4 sekali sahaja. Nombor manakah sesuai di petak bertanda soal?",
    "options": [
     "1",
@@ -83,17 +72,6 @@
    "marks": 1
   },
   {
-   "q": "A bag has 4 red balls and 3 blue balls. How many balls must you take out without looking to be sure of getting at least one red ball? / Sebuah beg mengandungi 4 biji bola merah dan 3 biji bola biru. Berapakah bilangan bola yang mesti dikeluarkan tanpa melihat untuk pasti mendapat sekurang-kurangnya sebiji bola merah?",
-   "options": [
-    "2",
-    "3",
-    "4",
-    "5",
-    "7"
-   ],
-   "marks": 1
-  },
-  {
    "q": "Five children ran a race. Lina finished before Mei but after Pam. Omar finished right after Mei. Nora finished before Pam. Who finished second? / Lima orang kanak-kanak berlumba lari. Lina tiba sebelum Mei tetapi selepas Pam. Omar tiba betul-betul selepas Mei. Nora tiba sebelum Pam. Siapakah yang tiba di tempat kedua?",
    "options": [
     "Lina",
@@ -101,29 +79,6 @@
     "Nora",
     "Omar",
     "Pam"
-   ],
-   "marks": 1
-  },
-  {
-   "q": "Each row and each column must contain the numbers 1, 2, 3 and 4 exactly once. Which number goes in the square with the question mark? / Setiap baris dan setiap lajur mesti mengandungi nombor 1, 2, 3 dan 4 sekali sahaja. Nombor manakah sesuai di petak bertanda soal?",
-   "options": [
-    "1",
-    "2",
-    "3",
-    "4",
-    "Cannot tell / Tidak dapat ditentukan"
-   ],
-   "marks": 1,
-   "image": "img/kangaroo-ecolier-berperingkat-5/EB5_Q10.png"
-  },
-  {
-   "q": "Irfan, Jaya, Kiki, Lim and Mona live in a house. Two of them live on the ground floor and three live on the upper floor. Irfan and Lim live on the same floor. Mona does not live on the same floor as Irfan. Kiki lives on the upper floor, and Jaya does not live on the same floor as Kiki. Who lives on the ground floor? / Irfan, Jaya, Kiki, Lim dan Mona tinggal di sebuah rumah. Dua orang tinggal di tingkat bawah dan tiga orang di tingkat atas. Irfan dan Lim tinggal di tingkat yang sama. Mona tidak tinggal di tingkat yang sama dengan Irfan. Kiki tinggal di tingkat atas, dan Jaya tidak tinggal di tingkat yang sama dengan Kiki. Siapakah yang tinggal di tingkat bawah?",
-   "options": [
-    "Irfan and Lim / Irfan dan Lim",
-    "Jaya and Mona / Jaya dan Mona",
-    "Kiki and Mona / Kiki dan Mona",
-    "Jaya and Kiki / Jaya dan Kiki",
-    "Lim and Mona / Lim dan Mona"
    ],
    "marks": 1
   },

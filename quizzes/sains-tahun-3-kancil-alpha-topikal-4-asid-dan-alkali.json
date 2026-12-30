@@ -40,41 +40,6 @@
       ]
     },
     {
-      "q": "酸性物质通常有什么味道？",
-      "options": [
-        "咸味",
-        "没有味道",
-        "酸味",
-        "甜味",
-        "苦味"
-      ],
-      "marks": 1,
-      "py": "suān xìng wù zhì tōng cháng yǒu shén me wèi dào",
-      "optionsPy": [
-        "xián wèi",
-        "méi yǒu wèi dào",
-        "suān wèi",
-        "tián wèi",
-        "kǔ wèi"
-      ],
-      "ms": "Apakah rasa biasa bahan berasid?",
-      "en": "What do acidic foods usually taste like?",
-      "optionsMs": [
-        "Masin",
-        "Tiada rasa",
-        "Masam",
-        "Manis",
-        "Pahit"
-      ],
-      "optionsEn": [
-        "Salty",
-        "No taste",
-        "Sour",
-        "Sweet",
-        "Bitter"
-      ]
-    },
-    {
       "q": "哪一种工具可以用来测试物质的酸碱性？",
       "options": [
         "放大镜",
@@ -284,41 +249,6 @@
         "Toothpaste is neutral and does not change the acid",
         "Toothpaste makes the teeth bigger",
         "Toothpaste is acidic and adds more acid"
-      ]
-    },
-    {
-      "q": "一种清洁剂使红色石蕊试纸变蓝，蓝色石蕊试纸不变。下列哪一项是正确的？",
-      "options": [
-        "它又酸又碱",
-        "石蕊试纸坏了",
-        "它是中性的",
-        "它是酸性的",
-        "它是碱性的"
-      ],
-      "marks": 1,
-      "py": "yì zhǒng qīng jié jì shǐ hóng sè shí ruǐ shì zhǐ biàn lán lán sè shí ruǐ shì zhǐ bú biàn xià liè nǎ yí xiàng shì zhèng què de",
-      "optionsPy": [
-        "tā yòu suān yòu jiǎn",
-        "shí ruǐ shì zhǐ huài le",
-        "tā shì zhōng xìng de",
-        "tā shì suān xìng de",
-        "tā shì jiǎn xìng de"
-      ],
-      "ms": "Sejenis bahan pencuci menukarkan litmus merah kepada biru, tetapi litmus biru tidak berubah. Yang manakah betul?",
-      "en": "A cleaner turns red litmus blue but does not change blue litmus. Which is correct?",
-      "optionsMs": [
-        "Bahan itu berasid dan beralkali",
-        "Kertas litmus itu rosak",
-        "Bahan itu neutral",
-        "Bahan itu berasid",
-        "Bahan itu beralkali"
-      ],
-      "optionsEn": [
-        "It is both acidic and alkaline",
-        "The litmus paper is spoilt",
-        "It is neutral",
-        "It is acidic",
-        "It is alkaline"
       ]
     },
     {

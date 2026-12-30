@@ -75,41 +75,6 @@
       ]
     },
     {
-      "q": "下列哪一种材料能让光完全通过？",
-      "options": [
-        "厚纸皮",
-        "透明玻璃",
-        "砖头",
-        "铁片",
-        "木板"
-      ],
-      "marks": 1,
-      "py": "xià liè nǎ yì zhǒng cái liào néng ràng guāng wán quán tōng guò",
-      "optionsPy": [
-        "hòu zhǐ pí",
-        "tòu míng bō lí",
-        "zhuān tou",
-        "tiě piàn",
-        "mù bǎn"
-      ],
-      "ms": "Bahan manakah yang membenarkan semua cahaya melaluinya?",
-      "en": "Which material lets light pass through completely?",
-      "optionsMs": [
-        "Kadbod tebal",
-        "Kaca lutsinar",
-        "Batu bata",
-        "Kepingan besi",
-        "Papan kayu"
-      ],
-      "optionsEn": [
-        "Thick cardboard",
-        "Clear glass",
-        "Brick",
-        "Iron sheet",
-        "Wooden board"
-      ]
-    },
-    {
       "q": "下列哪一种东西能导电？",
       "options": [
         "橡皮擦",
@@ -215,41 +180,6 @@
         "Q"
       ],
       "image": "img/sains-tahun-3-kancil-alpha-topikal-6-magnet-elektrik-dan-cahaya/litar.png"
-    },
-    {
-      "q": "影子是怎样形成的？",
-      "options": [
-        "房间里完全没有光",
-        "物体自己会发光",
-        "物体吸收了水分",
-        "光穿过透明的玻璃",
-        "不透明的物体挡住了光"
-      ],
-      "marks": 1,
-      "py": "yǐng zi shì zěn yàng xíng chéng de",
-      "optionsPy": [
-        "fáng jiān lǐ wán quán méi yǒu guāng",
-        "wù tǐ zì jǐ huì fā guāng",
-        "wù tǐ xī shōu le shuǐ fèn",
-        "guāng chuān guò tòu míng de bō lí",
-        "bú tòu míng de wù tǐ dǎng zhù le guāng"
-      ],
-      "ms": "Bagaimanakah bayang-bayang terbentuk?",
-      "en": "How is a shadow formed?",
-      "optionsMs": [
-        "Bilik itu langsung tiada cahaya",
-        "Objek itu mengeluarkan cahaya",
-        "Objek itu menyerap air",
-        "Cahaya menembusi kaca lutsinar",
-        "Objek legap menghalang cahaya"
-      ],
-      "optionsEn": [
-        "The room has no light at all",
-        "The object gives out light",
-        "The object absorbs water",
-        "Light passes through clear glass",
-        "An opaque object blocks the light"
-      ]
     },
     {
       "q": "小明把手移近手电筒，墙上的手影会怎样？",

@@ -40,41 +40,6 @@
       ]
     },
     {
-      "q": "下列哪一种动物只吃肉？",
-      "options": [
-        "鸡",
-        "山羊",
-        "兔子",
-        "老虎",
-        "大象"
-      ],
-      "marks": 1,
-      "py": "xià liè nǎ yì zhǒng dòng wù zhǐ chī ròu",
-      "optionsPy": [
-        "jī",
-        "shān yáng",
-        "tù zi",
-        "lǎo hǔ",
-        "dà xiàng"
-      ],
-      "ms": "Antara haiwan berikut, yang manakah makan daging sahaja?",
-      "en": "Which animal eats only meat?",
-      "optionsMs": [
-        "Ayam",
-        "Kambing",
-        "Arnab",
-        "Harimau",
-        "Gajah"
-      ],
-      "optionsEn": [
-        "Chicken",
-        "Goat",
-        "Rabbit",
-        "Tiger",
-        "Elephant"
-      ]
-    },
-    {
       "q": "下列哪一种动物是胎生的？",
       "options": [
         "企鹅",
@@ -284,41 +249,6 @@
         "I, III and IV",
         "I, II and IV",
         "I, II, III and IV"
-      ]
-    },
-    {
-      "q": "狮子有又长又尖的犬齿。这些犬齿的功能是什么？",
-      "options": [
-        "咬开种子的壳",
-        "撕开肉",
-        "磨碎草",
-        "吸花蜜",
-        "切断树叶"
-      ],
-      "marks": 1,
-      "py": "shī zi yǒu yòu cháng yòu jiān de quǎn chǐ zhè xiē quǎn chǐ de gōng néng shì shén me",
-      "optionsPy": [
-        "yǎo kāi zhǒng zi de ké",
-        "sī kāi ròu",
-        "mó suì cǎo",
-        "xī huā mì",
-        "qiē duàn shù yè"
-      ],
-      "ms": "Singa mempunyai gigi taring yang panjang dan tajam. Apakah fungsi gigi taring itu?",
-      "en": "A lion has long, sharp canines. What are these canines for?",
-      "optionsMs": [
-        "Membuka kulit biji benih",
-        "Mengoyakkan daging",
-        "Mengisar rumput",
-        "Menghisap madu bunga",
-        "Memotong daun"
-      ],
-      "optionsEn": [
-        "Cracking seed shells",
-        "Tearing meat",
-        "Grinding grass",
-        "Sucking nectar",
-        "Cutting leaves"
       ]
     },
     {

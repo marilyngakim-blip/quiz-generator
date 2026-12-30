@@ -110,41 +110,6 @@
       ]
     },
     {
-      "q": "小美看不清楚黑板上的字。哪一种工具可以帮助她？",
-      "options": [
-        "温度计",
-        "听诊器",
-        "拐杖",
-        "助听器",
-        "眼镜"
-      ],
-      "marks": 1,
-      "py": "xiǎo měi kàn bù qīng chǔ hēi bǎn shàng de zì nǎ yì zhǒng gōng jù kě yǐ bāng zhù tā",
-      "optionsPy": [
-        "wēn dù jì",
-        "tīng zhěn qì",
-        "guǎi zhàng",
-        "zhù tīng qì",
-        "yǎn jìng"
-      ],
-      "ms": "Xiao Mei tidak nampak tulisan di papan hitam dengan jelas. Alat manakah yang dapat membantunya?",
-      "en": "Xiao Mei cannot see the words on the blackboard clearly. Which tool can help her?",
-      "optionsMs": [
-        "Termometer",
-        "Stetoskop",
-        "Tongkat",
-        "Alat bantu pendengaran",
-        "Cermin mata"
-      ],
-      "optionsEn": [
-        "Thermometer",
-        "Stethoscope",
-        "Crutches",
-        "Hearing aid",
-        "Spectacles"
-      ]
-    },
-    {
       "q": "根据下图，食物离开口腔后经过 X，再到胃。X 是什么？",
       "options": [
         "肺",
@@ -213,41 +178,6 @@
         "I and III",
         "II and IV",
         "I, III and IV"
-      ]
-    },
-    {
-      "q": "哪一种食物主要给我们能量？",
-      "options": [
-        "黄瓜",
-        "白开水",
-        "盐",
-        "米饭",
-        "菠菜"
-      ],
-      "marks": 1,
-      "py": "nǎ yì zhǒng shí wù zhǔ yào gěi wǒ men néng liàng",
-      "optionsPy": [
-        "huáng guā",
-        "bái kāi shuǐ",
-        "yán",
-        "mǐ fàn",
-        "bō cài"
-      ],
-      "ms": "Makanan manakah yang terutamanya memberi kita tenaga?",
-      "en": "Which food mainly gives us energy?",
-      "optionsMs": [
-        "Timun",
-        "Air kosong",
-        "Garam",
-        "Nasi",
-        "Bayam"
-      ],
-      "optionsEn": [
-        "Cucumber",
-        "Plain water",
-        "Salt",
-        "Rice",
-        "Spinach"
       ]
     },
     {

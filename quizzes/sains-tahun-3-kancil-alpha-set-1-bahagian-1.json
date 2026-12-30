@@ -1,0 +1,291 @@
+{
+  "id": "sains-tahun-3-kancil-alpha-set-1-bahagian-1",
+  "title": "Sains Tahun 3 (Kancil Alpha Set 1 Bahagian 1)",
+  "createdAt": "2026-12-21T23:36:36.000Z",
+  "pinyin": true,
+  "questions": [
+    {
+      "q": "在科学室里，下列哪一项是正确的行为？",
+      "options": [
+        "尝一尝不认识的化学品",
+        "在科学室里吃东西",
+        "活动后把仪器放回原处",
+        "在科学室里奔跑",
+        "没有老师的允许就触摸仪器"
+      ],
+      "marks": 1,
+      "py": "zài kē xué shì lǐ xià liè nǎ yí xiàng shì zhèng què de xíng wéi",
+      "optionsPy": [
+        "cháng yi cháng bú rèn shi de huà xué pǐn",
+        "zài kē xué shì lǐ chī dōng xi",
+        "huó dòng hòu bǎ yí qì fàng huí yuán chù",
+        "zài kē xué shì lǐ bēn pǎo",
+        "méi yǒu lǎo shī de yǔn xǔ jiù chù mō yí qì"
+      ],
+      "ms": "Antara berikut, yang manakah tingkah laku yang betul di dalam bilik sains?",
+      "en": "Which of the following is the correct behaviour in the science room?",
+      "optionsMs": [
+        "Merasa bahan kimia yang tidak dikenali",
+        "Makan di dalam bilik sains",
+        "Menyimpan semula radas di tempat asal selepas aktiviti",
+        "Berlari di dalam bilik sains",
+        "Menyentuh radas tanpa kebenaran guru"
+      ],
+      "optionsEn": [
+        "Taste a chemical you do not know",
+        "Eat in the science room",
+        "Put the apparatus back in its place after the activity",
+        "Run in the science room",
+        "Touch the apparatus without the teacher's permission"
+      ]
+    },
+    {
+      "q": "哪一种动物的身体覆盖着羽毛？",
+      "options": [
+        "猫",
+        "鳄鱼",
+        "青蛙",
+        "鸭子",
+        "鱼"
+      ],
+      "marks": 1,
+      "py": "nǎ yì zhǒng dòng wù de shēn tǐ fù gài zhe yǔ máo",
+      "optionsPy": [
+        "māo",
+        "è yú",
+        "qīng wā",
+        "yā zi",
+        "yú"
+      ],
+      "ms": "Haiwan manakah yang badannya diliputi bulu pelepah?",
+      "en": "Which animal has a body covered with feathers?",
+      "optionsMs": [
+        "Kucing",
+        "Buaya",
+        "Katak",
+        "Itik",
+        "Ikan"
+      ],
+      "optionsEn": [
+        "Cat",
+        "Crocodile",
+        "Frog",
+        "Duck",
+        "Fish"
+      ]
+    },
+    {
+      "q": "下雨时，我们穿雨衣。为什么雨衣能让我们的身体保持干爽？",
+      "options": [
+        "雨衣很重",
+        "雨衣会发光",
+        "雨衣的材料容易吸水",
+        "雨衣的材料不吸水",
+        "雨衣的颜色很鲜艳"
+      ],
+      "marks": 1,
+      "py": "xià yǔ shí wǒ men chuān yǔ yī wèi shén me yǔ yī néng ràng wǒ men de shēn tǐ bǎo chí gān shuǎng",
+      "optionsPy": [
+        "yǔ yī hěn zhòng",
+        "yǔ yī huì fā guāng",
+        "yǔ yī de cái liào róng yì xī shuǐ",
+        "yǔ yī de cái liào bù xī shuǐ",
+        "yǔ yī de yán sè hěn xiān yàn"
+      ],
+      "ms": "Kita memakai baju hujan ketika hujan. Mengapakah baju hujan dapat memastikan badan kita kekal kering?",
+      "en": "We wear a raincoat when it rains. Why does a raincoat keep our body dry?",
+      "optionsMs": [
+        "Baju hujan sangat berat",
+        "Baju hujan boleh bercahaya",
+        "Bahan baju hujan mudah menyerap air",
+        "Bahan baju hujan tidak menyerap air",
+        "Warna baju hujan sangat terang"
+      ],
+      "optionsEn": [
+        "The raincoat is very heavy",
+        "The raincoat can give out light",
+        "The raincoat material absorbs water easily",
+        "The raincoat material does not absorb water",
+        "The raincoat has a bright colour"
+      ]
+    },
+    {
+      "q": "下图显示一棵植物。哪一个部分从泥土里吸收水分？",
+      "options": [
+        "P",
+        "Q",
+        "R",
+        "S",
+        "Q 和 S"
+      ],
+      "marks": 1,
+      "py": "xià tú xiǎn shì yì kē zhí wù nǎ yí gè bù fen cóng ní tǔ lǐ xī shōu shuǐ fèn",
+      "optionsPy": [
+        "",
+        "",
+        "",
+        "",
+        "hé"
+      ],
+      "ms": "Rajah di bawah menunjukkan sepohon tumbuhan. Bahagian manakah yang menyerap air dari tanah?",
+      "en": "The diagram below shows a plant. Which part absorbs water from the soil?",
+      "optionsMs": [
+        "P",
+        "Q",
+        "R",
+        "S",
+        "Q dan S"
+      ],
+      "optionsEn": [
+        "P",
+        "Q",
+        "R",
+        "S",
+        "Q and S"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-set-1/S1_Q13.png"
+    },
+    {
+      "q": "古玛把同样多的水倒进三种泥土。哪一种泥土能保留最多的水？",
+      "options": [
+        "小石子",
+        "黏土",
+        "园土",
+        "沙土",
+        "三种泥土一样多"
+      ],
+      "marks": 1,
+      "py": "gǔ mǎ bǎ tóng yàng duō de shuǐ dào jìn sān zhǒng ní tǔ nǎ yì zhǒng ní tǔ néng bǎo liú zuì duō de shuǐ",
+      "optionsPy": [
+        "xiǎo shí zǐ",
+        "nián tǔ",
+        "yuán tǔ",
+        "shā tǔ",
+        "sān zhǒng ní tǔ yí yàng duō"
+      ],
+      "ms": "Kumar menuang air yang sama banyak ke dalam tiga jenis tanah. Tanah manakah yang dapat menyimpan air paling banyak?",
+      "en": "Kumar poured the same amount of water into three types of soil. Which soil can hold the most water?",
+      "optionsMs": [
+        "Batu kecil",
+        "Tanah liat",
+        "Tanah kebun",
+        "Tanah pasir",
+        "Ketiga-tiga tanah sama banyak"
+      ],
+      "optionsEn": [
+        "Small stones",
+        "Clay",
+        "Garden soil",
+        "Sandy soil",
+        "All three soils hold the same amount"
+      ]
+    },
+    {
+      "q": "阿里把四个物体放进一盆水里，结果如下图所示。下列哪一项分类是正确的？",
+      "options": [
+        "浮：乒乓球、铁钉；沉：木块、石头",
+        "浮：石头、铁钉；沉：乒乓球、木块",
+        "浮：乒乓球、石头；沉：铁钉、木块",
+        "浮：乒乓球、木块；沉：铁钉、石头",
+        "浮：铁钉、木块；沉：乒乓球、石头"
+      ],
+      "marks": 1,
+      "py": "ā lǐ bǎ sì gè wù tǐ fàng jìn yì pén shuǐ lǐ jié guǒ rú xià tú suǒ shì xià liè nǎ yí xiàng fēn lèi shì zhèng què de",
+      "optionsPy": [
+        "fú pīng pāng qiú tiě dīng chén mù kuài shí tou",
+        "fú shí tou tiě dīng chén pīng pāng qiú mù kuài",
+        "fú pīng pāng qiú shí tou chén tiě dīng mù kuài",
+        "fú pīng pāng qiú mù kuài chén tiě dīng shí tou",
+        "fú tiě dīng mù kuài chén pīng pāng qiú shí tou"
+      ],
+      "ms": "Ali memasukkan empat objek ke dalam sebesen air. Keputusannya ditunjukkan dalam rajah di bawah. Antara berikut, pengelasan manakah yang betul?",
+      "en": "Ali put four objects into a basin of water. The results are shown in the diagram below. Which of the following classifications is correct?",
+      "optionsMs": [
+        "Terapung: bola pingpong, paku besi; Tenggelam: bongkah kayu, batu",
+        "Terapung: batu, paku besi; Tenggelam: bola pingpong, bongkah kayu",
+        "Terapung: bola pingpong, batu; Tenggelam: paku besi, bongkah kayu",
+        "Terapung: bola pingpong, bongkah kayu; Tenggelam: paku besi, batu",
+        "Terapung: paku besi, bongkah kayu; Tenggelam: bola pingpong, batu"
+      ],
+      "optionsEn": [
+        "Float: ping-pong ball, iron nail; Sink: wooden block, stone",
+        "Float: stone, iron nail; Sink: ping-pong ball, wooden block",
+        "Float: ping-pong ball, stone; Sink: iron nail, wooden block",
+        "Float: ping-pong ball, wooden block; Sink: iron nail, stone",
+        "Float: iron nail, wooden block; Sink: ping-pong ball, stone"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-set-1/S1_Q21.png"
+    },
+    {
+      "q": "根据下图，预测下午 4 点时木棍的影子大约有多长？",
+      "options": [
+        "170 cm",
+        "10 cm",
+        "60 cm",
+        "250 cm",
+        "120 cm"
+      ],
+      "marks": 1,
+      "py": "gēn jù xià tú yù cè xià wǔ diǎn shí mù gùn de yǐng zi dà yuē yǒu duō cháng",
+      "optionsPy": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "ms": "Berdasarkan rajah di bawah, ramalkan panjang bayang-bayang kayu itu pada pukul 4 petang.",
+      "en": "Based on the diagram below, predict the length of the stick's shadow at 4 p.m.",
+      "optionsMs": [
+        "170 cm",
+        "10 cm",
+        "60 cm",
+        "250 cm",
+        "120 cm"
+      ],
+      "optionsEn": [
+        "170 cm",
+        "10 cm",
+        "60 cm",
+        "250 cm",
+        "120 cm"
+      ],
+      "image": "img/sains-tahun-3-kancil-alpha-set-1/S1_Q24.png"
+    },
+    {
+      "q": "阿里把冰水倒进一个玻璃杯，放在桌上。几分钟后，杯子外面出现了小水珠。这些小水珠是从哪里来的？",
+      "options": [
+        "空气中的水蒸气",
+        "阿里的手",
+        "桌子",
+        "杯子里的冰水渗出来",
+        "玻璃杯本身"
+      ],
+      "marks": 1,
+      "py": "ā lǐ bǎ bīng shuǐ dào jìn yí gè bō li bēi fàng zài zhuō shàng jǐ fēn zhōng hòu bēi zi wài miàn chū xiàn le xiǎo shuǐ zhū zhè xiē xiǎo shuǐ zhū shì cóng nǎ lǐ lái de",
+      "optionsPy": [
+        "kōng qì zhōng de shuǐ zhēng qì",
+        "ā lǐ de shǒu",
+        "zhuō zi",
+        "bēi zi lǐ de bīng shuǐ shèn chū lái",
+        "bō li bēi běn shēn"
+      ],
+      "ms": "Ali menuang air sejuk berais ke dalam sebiji gelas dan meletakkannya di atas meja. Selepas beberapa minit, titisan air kecil muncul di luar gelas. Dari manakah titisan air itu datang?",
+      "en": "Ali poured ice water into a glass and put it on the table. After a few minutes, small water droplets appeared on the outside of the glass. Where did the water droplets come from?",
+      "optionsMs": [
+        "Wap air di udara",
+        "Tangan Ali",
+        "Meja",
+        "Air sejuk dalam gelas meresap keluar",
+        "Gelas itu sendiri"
+      ],
+      "optionsEn": [
+        "Water vapour in the air",
+        "Ali's hands",
+        "The table",
+        "The ice water leaked out of the glass",
+        "The glass itself"
+      ]
+    }
+  ]
+}

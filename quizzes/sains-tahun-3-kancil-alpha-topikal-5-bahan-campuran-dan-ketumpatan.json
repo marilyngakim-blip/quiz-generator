@@ -110,41 +110,6 @@
       ]
     },
     {
-      "q": "为什么雨伞用防水的布来做？",
-      "options": [
-        "它能溶解在水里",
-        "它比水更重",
-        "它能发光",
-        "水不能通过它",
-        "它能吸很多水"
-      ],
-      "marks": 1,
-      "py": "wèi shén me yǔ sǎn yòng fáng shuǐ de bù lái zuò",
-      "optionsPy": [
-        "tā néng róng jiě zài shuǐ lǐ",
-        "tā bǐ shuǐ gèng zhòng",
-        "tā néng fā guāng",
-        "shuǐ bù néng tōng guò tā",
-        "tā néng xī hěn duō shuǐ"
-      ],
-      "ms": "Mengapakah payung dibuat daripada kain kalis air?",
-      "en": "Why are umbrellas made of waterproof cloth?",
-      "optionsMs": [
-        "Ia larut dalam air",
-        "Ia lebih berat daripada air",
-        "Ia boleh bercahaya",
-        "Air tidak dapat menembusinya",
-        "Ia menyerap banyak air"
-      ],
-      "optionsEn": [
-        "It dissolves in water",
-        "It is heavier than water",
-        "It can give out light",
-        "Water cannot pass through it",
-        "It absorbs a lot of water"
-      ]
-    },
-    {
       "q": "下图显示三种液体。哪一种液体的密度最大？",
       "options": [
         "食用油和水",
@@ -284,42 +249,6 @@
         "III and IV",
         "I, II and IV"
       ]
-    },
-    {
-      "q": "下图显示分开混合物的步骤。混合物里有铁屑、盐和沙子。方法 X 是什么？",
-      "options": [
-        "用手捡",
-        "过滤",
-        "晒干",
-        "漂浮",
-        "用磁铁吸"
-      ],
-      "marks": 1,
-      "py": "xià tú xiǎn shì fēn kāi hùn hé wù de bù zhòu hùn hé wù lǐ yǒu tiě xiè yán hé shā zi fāng fǎ shì shén me",
-      "optionsPy": [
-        "yòng shǒu jiǎn",
-        "guò lǜ",
-        "shài gān",
-        "piāo fú",
-        "yòng cí tiě xī"
-      ],
-      "ms": "Rajah di bawah menunjukkan langkah mengasingkan campuran serbuk besi, garam dan pasir. Apakah kaedah X?",
-      "en": "The diagram below shows the steps to separate iron filings, salt and sand. What is method X?",
-      "optionsMs": [
-        "Mengutip dengan tangan",
-        "Menuras",
-        "Menjemur",
-        "Mengapung",
-        "Menggunakan magnet"
-      ],
-      "optionsEn": [
-        "Picking by hand",
-        "Filtering",
-        "Drying in the sun",
-        "Floating",
-        "Using a magnet"
-      ],
-      "image": "img/sains-tahun-3-kancil-alpha-topikal-5-bahan-campuran-dan-ketumpatan/asing.png"
     },
     {
       "q": "小丽把三块布放进水里，各浸一分钟，然后测量剩下的水。每个杯子原来有 100 ml 水。根据下表，哪一块布最适合做抹布？",

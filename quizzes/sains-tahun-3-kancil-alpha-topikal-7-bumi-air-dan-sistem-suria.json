@@ -110,41 +110,6 @@
       ]
     },
     {
-      "q": "哪一种土壤摸起来又黏又滑，适合做陶器？",
-      "options": [
-        "碎石",
-        "黏土",
-        "花园土",
-        "海沙",
-        "沙土"
-      ],
-      "marks": 1,
-      "py": "nǎ yì zhǒng tǔ rǎng mō qǐ lái yòu nián yòu huá shì hé zuò táo qì",
-      "optionsPy": [
-        "suì shí",
-        "nián tǔ",
-        "huā yuán tǔ",
-        "hǎi shā",
-        "shā tǔ"
-      ],
-      "ms": "Tanah manakah yang melekit dan sesuai untuk membuat tembikar?",
-      "en": "Which soil feels sticky and is suitable for making pottery?",
-      "optionsMs": [
-        "Batu kerikil",
-        "Tanah liat",
-        "Tanah kebun",
-        "Pasir pantai",
-        "Tanah pasir"
-      ],
-      "optionsEn": [
-        "Gravel",
-        "Clay soil",
-        "Garden soil",
-        "Beach sand",
-        "Sandy soil"
-      ]
-    },
-    {
       "q": "根据下图，行星 X 是哪一颗？",
       "options": [
         "土星",
@@ -179,41 +144,6 @@
         "Venus"
       ],
       "image": "img/sains-tahun-3-kancil-alpha-topikal-7-bumi-air-dan-sistem-suria/suria.png"
-    },
-    {
-      "q": "哪一颗行星绕太阳一圈需要的时间最长？",
-      "options": [
-        "水星",
-        "地球",
-        "木星",
-        "火星",
-        "海王星"
-      ],
-      "marks": 1,
-      "py": "nǎ yì kē xíng xīng rào tài yáng yì quān xū yào de shí jiān zuì cháng",
-      "optionsPy": [
-        "shuǐ xīng",
-        "dì qiú",
-        "mù xīng",
-        "huǒ xīng",
-        "hǎi wáng xīng"
-      ],
-      "ms": "Planet manakah yang mengambil masa paling lama untuk mengelilingi Matahari?",
-      "en": "Which planet takes the longest time to go around the Sun?",
-      "optionsMs": [
-        "Utarid",
-        "Bumi",
-        "Musytari",
-        "Marikh",
-        "Neptun"
-      ],
-      "optionsEn": [
-        "Mercury",
-        "Earth",
-        "Jupiter",
-        "Mars",
-        "Neptune"
-      ]
     },
     {
       "q": "下列哪些做法可以节约用水？\nI. 刷牙时关上水龙头\nII. 用雨水浇花\nIII. 开着水龙头洗车\nIV. 修理漏水的水管",

@@ -148,6 +148,7 @@ Empat misi setiap hari mengikut jadual anak: dua kuiz subjek, piano dan baca buk
 - Karangan untuk misi "Salin dan baca karangan": senarai `KARANGAN` dalam `misi-data.js`, dibuka dalam `karangan.html?id=…`
   (teks daripada `quizzes/petikan/<id>.json`). Kuiz bertajuk `… (Karangan …)` yang terbit mulai `KARANGAN_BARU` masuk sendiri;
   1 bintang dikira apabila kuiznya lulus, dan kuiz itu tidak dikira untuk misi web.
+- Setiap hari Kangaroo Math, latihan buku kerja diganti dengan satu kuiz **Kancil Science** (1 bintang, dikira sendiri). Tetapan: `GANTI_KERJA`. Susunan: topikal, set kertas, kemudian simulasi.
 - Piano dan baca buku ditanda oleh anak. Tanda disimpan dalam tab **Draf** (QuizId `papan-misi`); **jangan padam baris itu**.
 - Bintang dikira semula daripada tab Markah dan tanda itu, bermula dari tarikh `MULA`.
 - Jadual, hadiah, bilangan bintang dan fasa Kangaroo: ubah dalam [`misi-data.js`](misi-data.js).

@@ -76,7 +76,7 @@
     const j = ((C.JADUAL || {})[currentKid().nama] || {})[namaHari(hari)];
     if (!j) return null;
     const hariItu = sejarah.filter(r => r.hari === hari);
-    const senarai = [j[0], j[1]].map(n => {
+    const misiKuiz = n => {
       const semuaCuba = hariItu.filter(r => r.subjek === n && !karanganAuto(n, r.quizId));
       // Bintang hanya untuk cubaan pertama. Jika tiada lagi kuiz baharu, ulangan dikira tetapi 1 bintang sahaja.
       const ulang = habis(n, hari) && !semuaCuba.some(r => r.pertama);
@@ -85,7 +85,8 @@
       const siap = !!terbaik && terbaik.pct >= C.SELESAI_MIN;
       return { jenis: 'kuiz', nama: n, terbaik, siap, ulang, latihan: !ulang && !cuba.length && semuaCuba.length > 0,
         bintang: siap ? (!ulang && terbaik.pct >= C.SASARAN ? 2 : 1) : 0, maks: ulang ? 1 : 2 };
-    });
+    };
+    const senarai = [j[0], j[1]].map(misiKuiz);
     const t = tanda[hari] || '';
     const tg = (huruf, emoji, nama, n, lain) => Object.assign({ jenis: 'tanda', huruf, emoji, nama, siap: t.includes(huruf),
       bintang: t.includes(huruf) ? n : 0, maks: n }, lain);
@@ -108,6 +109,18 @@
         m.maks = B.nota + B.kuiz;
         m.bintang = (m.nota ? B.nota : 0) + (m.siap ? B.kuiz : 0);
       } else m.bintang = m.siap ? B.web : 0;
+      const gk = (C.GANTI_KERJA || {})[m.nama];
+      if (gk && hari >= gk.dari) {
+        // Tugasan buku subjek ini diganti dengan kuiz web subjek lain (cth Kangaroo Math → Kancil Science).
+        // Tanda "Dah siap" yang sudah dibuat sebelum pertukaran masih dikira.
+        const kz = misiKuiz(gk.subjek);
+        kz.maks = B.kerja;
+        kz.buku = !kz.siap && t.includes(String(i + 1));
+        kz.siap = kz.siap || kz.buku;
+        kz.bintang = kz.siap ? B.kerja : 0;
+        baru.push(m, kz);
+        return;
+      }
       const k = (C.KERJA || {})[(C.PILIHAN || []).includes(m.nama) ? 'bahasa' : 'lain'];
       const kj = tg(String(i + 1), k.emoji, m.nama + ': ' + k.nama, B.kerja, { ket: k.ket, subjek: m.nama });
       const lulus = karanganAnak(m.nama).filter(x => x.auto && (!x.dari || x.dari <= hari)).map(x => lulusAwal(x.id));
@@ -140,7 +153,11 @@
   // Kuiz buku teks = folder Unit/Tema/Bab. Selebihnya ialah karangan dan kefahaman yang dimuat naik.
   const bukuTeks = q => folderOf(q.title, q.id).susun[0] === 1;
   function cadang(namaSubjek, ulang, tapis) {
-    const susun = q => { const f = folderOf(q.title, q.id); return f.nama === 'Simulasi' ? [4, '', 0] : f.susun; };
+    const susun = q => { const f = folderOf(q.title, q.id); 
+      // Kancil: topikal dahulu, kemudian set kertas, akhir sekali simulasi penuh.
+      const kc = /\(Kancil \w+ (Topikal|Set|Simulasi)\b/i.exec(q.title);
+      if (kc) return [2, '', ['topikal', 'set', 'simulasi'].indexOf(kc[1].toLowerCase())];
+      return f.nama === 'Simulasi' ? [4, '', 0] : f.susun; };
     const kolam = kolamSubjek(namaSubjek).filter(tapis || (() => true))
       .map(q => ({ q, s: susun(q) }))
       .sort((a, b) => a.s[0] - b.s[0] || String(a.s[1]).localeCompare(String(b.s[1])) || a.s[2] - b.s[2] ||
@@ -299,6 +316,7 @@
         : pilih < kini ? 'Tidak dibuat' : 'Baca dan salin karangan, kemudian jawab kuiznya (' + C.SELESAI_MIN + '% ke atas). ' + '⭐'.repeat(t.maks) + ' dikira sendiri';
       else if (t.jenis === 'tanda') ket = t.siap ? 'Siap' : (t.ket ? t.ket + '. ' : '') + 'Tanda selepas siap' + (br ? ' untuk ' + '⭐'.repeat(t.maks) : '');
       else if (t.pisah && t.kuiz && !t.nota) ket = 'Kuiz sudah dijawab, ' + t.terbaik.pct + '%. ' + (pilih < kini ? 'Nota tidak dibaca' : 'Baca nota untuk dapat ' + '⭐'.repeat(t.maks));
+      else if (t.buku) ket = 'Siap, latihan buku kerja';
       else if (t.siap) ket = 'Siap, ' + t.terbaik.pct + '%' + (t.ulang ? ' (ulangan)' : !br && t.terbaik.pct < C.SASARAN ? '. Capai ' + C.SASARAN + '% dalam kuiz baharu lain untuk satu lagi ⭐' : '');
       else if (t.terbaik) ket = 'Markah ' + t.terbaik.pct + '%. Perlu ' + C.SELESAI_MIN + '%, cuba kuiz ' + (t.ulang ? 'sekali lagi' : 'baharu lain');
       else if (t.latihan) ket = 'Ulangan tidak dikira. Jawab kuiz baharu';
@@ -394,7 +412,7 @@
   function renderSasaran(kini) {
     const box = $('sasaran');
     box.innerHTML = '';
-    const j = C.JADUAL[currentKid().nama], nama = [...new Set(Object.values(j).flatMap(x => [x[0], x[1]]))];
+    const j = C.JADUAL[currentKid().nama], nama = [...new Set(Object.values(j).flatMap(x => [x[0], x[1], ((C.GANTI_KERJA || {})[x[0]] || {}).subjek, ((C.GANTI_KERJA || {})[x[1]] || {}).subjek]).filter(Boolean))];
     const tahap = currentKid().tahap;
     const purata = s => {
       const a = [...byQuiz(sejarah.filter(r => r.subjek === s && r.tahap === tahap && r.pct >= MAIN_MAIN)).values()].map(x => x[x.length - 1].pct);
@@ -427,6 +445,7 @@
     'Kangaroo tiada nota: kuiz sahaja, ' + '⭐'.repeat(C.BINTANG.web)]
     : ['Setiap subjek hari itu: baca nota dan jawab kuiz di web (Kangaroo: kuiz sahaja) dengan markah ' + C.SELESAI_MIN + '% ke atas: ' + '⭐'.repeat((C.BINTANG || {}).web || 2)]),
     'BM, English dan Bahasa Cina: salin dan baca satu karangan, kemudian tanda siap: ⭐. Jika karangan itu ada kuiz sendiri, jawab kuiznya dan ⭐ dikira sendiri.',
+    ...Object.entries(C.GANTI_KERJA || {}).map(([a, g]) => 'Setiap hari ' + a + ': jawab juga satu kuiz ' + g.subjek + ' dengan markah ' + C.SELESAI_MIN + '% ke atas: ⭐ dikira sendiri. Tiada latihan buku kerja untuk ' + a + '.'),
     'Subjek lain: buat latihan buku kerja sekurang-kurangnya 2 muka surat, topik sama seperti di web, kemudian tanda siap: ⭐',
     'Hanya cubaan pertama setiap kuiz dikira. Jika semua kuiz subjek itu sudah dijawab, ulangan pun dikira.',
     'Piano: ⭐', 'Baca buku: ⭐',

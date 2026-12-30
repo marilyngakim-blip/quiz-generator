@@ -2,7 +2,7 @@
 // Jadual daripada fail "Jadual Belajar Anak.xlsx" (tab Jadual Ringkas).
 // Nama subjek mesti sama dengan SUBJEK dalam site.js.
 (function () {
-  const M = 'Matematik', S = 'Sains', K = 'Kangaroo Math', BM = 'Bahasa Melayu', BC = 'Bahasa Cina', BI = 'English';
+  const M = 'Matematik', S = 'Sains', K = 'Kangaroo Math', BM = 'Bahasa Melayu', BC = 'Bahasa Cina', BI = 'English', KS = 'Kancil Science';
   const ADIK = {
     Isnin:  [M, BC, 'Buku Cina'],
     Selasa: [S, BM, 'Buku Melayu'],
@@ -52,11 +52,15 @@
     //   Tugasan buku (ditanda sendiri oleh anak): 1 bintang
     // Piano dan baca buku: 1 bintang setiap satu.
     BINTANG: { web: 2, nota: 1, kuiz: 1, kerja: 1, piano: 1, buku: 1, bonus: 0 },   // bonus 0: tiada bonus, paling banyak 8 bintang sehari
-    TANPA_NOTA: [K],        // subjek yang belum ada nota di web: misi web hanya kuiz
+    TANPA_NOTA: [K, KS],        // subjek yang belum ada nota di web: misi web hanya kuiz
     KERJA: {
       bahasa: { emoji: '✍️', nama: 'Salin dan baca karangan', ket: 'Salin satu karangan dalam buku, kemudian baca dengan kuat' },
       lain:   { emoji: '📒', nama: 'Latihan buku kerja', ket: 'Sekurang-kurangnya 2 muka surat, topik sama seperti di web' }
     },
+
+    // Tugasan buku diganti dengan kuiz web subjek lain: setiap hari Kangaroo Math, anak juga menjawab satu kuiz Kancil Science
+    // (Elzeario Alpha, Ezequiel Beta, Elnathan Gamma). Nilainya sama dengan tugasan buku: 1 bintang, dikira sendiri. 'dari' = tarikh mula.
+    GANTI_KERJA: { [K]: { subjek: KS, dari: '2026-12-30' } },
 
     // Karangan untuk misi "Salin dan baca karangan" (karangan.html?id=…). Letak yang terbaru di atas.
     // auto: true = bintang misi ini dikira sendiri apabila kuiz karangan itu lulus (SELESAI_MIN), mulai tarikh 'dari'.

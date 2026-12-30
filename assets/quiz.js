@@ -1,7 +1,7 @@
 (function () {
   const { decorateHero, subjectOf, levelOf, store, currentKid, bestKey, getHistory, addLocalHistory, pctOf, fmtDate, notaHari,
     localHistory, sheetHistory, bacaTanda, segerakTanda, petaNota, notaDari, notaDibaca, rujukan,
-    segerakJawapan, simpanJawapan, capKuiz } = window.KUIZ;
+    segerakJawapan, simpanJawapan, jawapanLama, capKuiz } = window.KUIZ;
   const app = document.getElementById('app');
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
   const quizId = new URLSearchParams(location.search).get('id');
@@ -236,9 +236,11 @@
     document.getElementById('subtitle').textContent = '👀 Lihat semula jawapan ' + kid.nama;
     app.innerHTML = '';
     app.append(el('p', { class: 'card lift', text: '⏳ Memuatkan jawapan kamu…' }));
-    const [cubaan, d, sejarah] = await Promise.all([segerakJawapan(quizId, kid.nama),
+    const [baru, lama, d, sejarah] = await Promise.all([segerakJawapan(quizId, kid.nama), jawapanLama(quizId, kid.nama),
       fetch('quizzes/penerangan/' + quizId + '.json', { cache: 'no-store' }).then(r => (r.ok ? r.json() : null)).catch(() => null),
       getHistory(kid.nama, quizId)]);
+    lama.forEach(c => { c.at = (sejarah.items.find(r => r.quizId === quizId && r.attempt === c.n) || {}).at || ''; });
+    const cubaan = lama.concat(baru).sort((a, b) => a.n - b.n || String(a.at).localeCompare(String(b.at)));
     let N = quiz.questions.length;
     const kini = d && Array.isArray(d.jawapan) && d.jawapan.length === N ? d.jawapan.join('') : '';
     const terkini = { q: quiz, terang: d && Array.isArray(d.penerangan) ? d.penerangan : [], kunci: kini };
@@ -249,7 +251,7 @@
         .then(q => { if (q) arkib.set(s, { q, terang: q.penerangan || [], kunci: (q.jawapan || []).join(''), arkib: true }); }).catch(() => {})));
     const versi = c => (c.s === cap || (kini && c.k === kini) ? terkini : arkib.get(c.s));
     // Hanya cubaan pada versi kuiz yang sama: soalan yang sudah diubah tidak boleh dipadankan dengan jawapan lama.
-    const sah = cubaan.filter(c => { const v = versi(c); return v && c.j.length === v.q.questions.length && c.k.length === c.j.length; });
+    const sah = cubaan.filter(c => { const v = versi(c); return v && c.j.length === v.q.questions.length && (c.k || v.kunci).length === c.j.length; });
     const pernah = sah.length || sejarah.items.some(r => r.quizId === quizId);
     const mahu = +new URLSearchParams(location.search).get('cubaan');
     let c = sah.filter(x => x.n === mahu).pop() || (mahu ? null : sah[sah.length - 1]) || null;

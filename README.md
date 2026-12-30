@@ -152,7 +152,7 @@ Empat misi setiap hari mengikut jadual anak: dua kuiz subjek, piano dan baca buk
 - Kuiz Kangaroo dan Kancil Science Tahun 3 (Ecolier, Alpha): paling banyak **8 soalan** setiap kuiz.
 - Kuiz yang sudah dijawab kekal dalam kad misi hari itu dan dalam **Kuiz yang sudah dijawab** (semua hari). **Lihat semula**
   membuka `quiz.html?id=…&semak=1&cubaan=N`: jawapan anak, jawapan betul dan penerangan, tanpa mengubah markah atau bintang.
-  Jawapan setiap cubaan disimpan dalam tab **Draf** (QuizId `semakan.<id kuiz>`); **jangan padam baris itu**.
+  Jawapan setiap cubaan disimpan dalam tab **Draf** (QuizId `semakan.<id kuiz>`; jawapan sebelum 30 Dis 2026 dibaca daripada tab Markah melalui formula dalam baris `semakan-lama`); **jangan padam baris itu**.
 - **Sebelum mengubah soalan kuiz yang sudah dijawab**, jalankan `python3 alat/arkib_kuiz.py <id kuiz>` supaya soalan asal kekal boleh dilihat
   semula (`quizzes/arkib/`). Tanpa arkib, laman menunjukkan soalan terkini dengan jawapan betul sahaja.
 - Piano dan baca buku ditanda oleh anak. Tanda disimpan dalam tab **Draf** (QuizId `papan-misi`); **jangan padam baris itu**.

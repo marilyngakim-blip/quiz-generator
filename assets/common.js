@@ -236,8 +236,8 @@
   };
   const bacaJawapan = (id, nama) => bacaJ(kJ(id, nama), {}).c || [];
   // Cap soalan: berubah jika soalan atau pilihan kuiz diubah.
-  function capKuiz(quiz) {
-    const t = quiz.questions.map(q => [q.q].concat(q.options).join('|')).join('\n');
+  const capKuiz = quiz => cap(quiz.questions.map(q => [q.q].concat(q.options).join('|')).join('\n'));
+  function cap(t) {
     let h = 5381;
     for (let i = 0; i < t.length; i++) h = (h * 33 + t.charCodeAt(i)) % 4294967296;
     return h.toString(36);
@@ -255,6 +255,23 @@
       if (semua.length > awan.length) await api({ action: 'saveDraft', quizId: 'semakan.' + id, nama: nama, data: data });
       return semua;
     } catch (e) { return sini; }
+  }
+  // Jawapan sebelum 30 Dis 2026: tab Draf, QuizId "semakan-lama" (formula yang membaca tab Markah): "id|cubaan|jawapan;…".
+  // quizzes/arkib/lama.json: id → { cap jawapan: cap soalan yang dijawab }.
+  async function jawapanLama(id, nama) {
+    const k = 'semakanLama.' + String(nama).trim().toLowerCase();
+    try {
+      let t = store.get(k);
+      if (!t) {
+        const r = await api({ action: 'loadDraft', quizId: 'semakan-lama', nama: nama });
+        t = (r.ok && r.data) || '';
+        if (/^[a-z0-9._-]+\|\d+\|[A-E-]+(;|$)/.test(t)) store.set(k, t); else return [];
+      }
+      const punya = t.split(';').map(x => x.split('|')).filter(x => x[0] === id);
+      if (!punya.length) return [];
+      const m = (await fetch('quizzes/arkib/lama.json').then(r => r.ok ? r.json() : {}))[id] || {};
+      return punya.map(x => ({ n: +x[1], j: x[2], k: '', s: m[cap(x[2])] || '', at: '' })).filter(x => x.s);
+    } catch (e) { return []; }
   }
   function simpanJawapan(id, nama, rekod) {
     store.set(kJ(id, nama), JSON.stringify({ c: gabungJ(bacaJawapan(id, nama), [rekod]) }));
@@ -286,7 +303,7 @@
   }
 
   window.KUIZ = { kunciHari, hariIni, bacaTanda, tambahTanda, segerakTanda, petaNota, notaDari, notaDibaca, rujukan,
-    bacaJawapan, segerakJawapan, simpanJawapan, capKuiz,
+    bacaJawapan, segerakJawapan, simpanJawapan, jawapanLama, capKuiz,
     SITE, LAIN, decorateHero, subjectOf, levelOf, store, currentKid, bestKey,
     api, getHistory, localHistory, sheetHistory, addLocalHistory, byQuiz, pctOf, fmtDate, folderOf, notaHari };
 })();

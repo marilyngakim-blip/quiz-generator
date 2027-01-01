@@ -78,7 +78,8 @@
           { id: 'bahasa-cina-tahun-6-karangan-cara-belajar-matematik', tajuk: '学习数学的方法', ms: 'Cara belajar matematik', auto: true, dari: '2026-12-28' }]
       },
       Elnathan: {
-        [BC]: [{ id: 'bahasa-cina-tingkatan-2-karangan-larangan-telefon-bimbit', tajuk: '校方不允许学生携带手机到校', ms: 'Sekolah melarang murid membawa telefon bimbit', auto: true, dari: '2026-12-29' }]
+        [BC]: [{ id: 'bahasa-cina-tingkatan-2-karangan-malam-yang-sunyi', tajuk: '静谧的夜色', ms: 'Malam yang sunyi', auto: true, dari: '2027-01-01' },
+          { id: 'bahasa-cina-tingkatan-2-karangan-larangan-telefon-bimbit', tajuk: '校方不允许学生携带手机到校', ms: 'Sekolah melarang murid membawa telefon bimbit', auto: true, dari: '2026-12-29' }]
       }
     },
 

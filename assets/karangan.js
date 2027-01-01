@@ -81,6 +81,10 @@
     }
     tj.append(zh(p.tajuk), el('div', 'ms', p.tajuk.ms), el('div', 'en', p.tajuk.en));
     k.append(g, tj);
+    if (p.lukisan && p.gambar) {   // lukisan hiasan (bukan gambar teks)
+      const g = el('img'); g.src = 'quizzes/' + p.gambar; g.alt = ''; g.style.cssText = 'display:block;width:100%;border-radius:14px;margin:10px 0';
+      k.append(g);
+    }
     if (p.rangka) {
       const rk = el('details', 'kr-rk');
       rk.append(el('summary', null, 'Tajuk dan rangka karangan'), ayat(p.rangka.tajuk));

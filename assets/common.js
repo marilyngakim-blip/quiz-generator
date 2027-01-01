@@ -289,7 +289,7 @@
   // Nota rujukan setiap soalan untuk kuiz bercampur topik (Kangaroo, Kancil, karangan, pemahaman): nota/peta-rujuk.json.
   // Hanya untuk butang "Rujuk nota"; tidak mengunci kuiz dan tidak dikira dalam misi. Memulangkan i -> nota, atau null.
   async function rujukan(qid) {
-    const d = await fetch('nota/peta-rujuk.json?v=20261230m').then(r => r.ok ? r.json() : {}).catch(() => ({}));
+    const d = await fetch('nota/peta-rujuk.json?v=20270101a').then(r => r.ok ? r.json() : {}).catch(() => ({}));
     const p = (d.kuiz || {})[qid];
     return p ? i => {
       const n = Array.isArray(p[1]) ? p[1][i] : p[1];

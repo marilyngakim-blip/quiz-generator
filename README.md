@@ -145,6 +145,9 @@ Empat misi setiap hari mengikut jadual anak: dua kuiz subjek, piano dan baca buk
   Hanya **cubaan pertama** setiap kuiz diberi bintang; jika semua kuiz subjek itu sudah dijawab, ulangan dikira 1 bintang.
 - Bagi subjek dalam `PILIHAN` (BM, English, Bahasa Cina), anak memilih kuiz buku teks (Unit/Tema/Bab) atau
   karangan dan kefahaman (semua kuiz lain, terbaru dahulu). Kuiz yang baru diterbitkan masuk sendiri. Bintangnya sama.
+- Nombor muka surat buku karangan: medan `hal` dalam `quizzes/petikan/<id>.json`, tajuk kuiz `…-ms N)` dan `ms` dalam `misi-data.js`.
+  Sebelum menambah karangan baharu, semak `hal` bagi tahap yang sama supaya muka surat itu tidak dibuat dua kali
+  (Bahasa Cina Tahun 3 setakat ini: m.s. 1, 4, 6).
 - Karangan untuk misi "Salin dan baca karangan": senarai `KARANGAN` dalam `misi-data.js`, dibuka dalam `karangan.html?id=…`
   (teks daripada `quizzes/petikan/<id>.json`). Kuiz bertajuk `… (Karangan …)` yang terbit mulai `KARANGAN_BARU` masuk sendiri;
   1 bintang dikira apabila kuiznya lulus, dan kuiz itu tidak dikira untuk misi web.

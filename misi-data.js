@@ -125,7 +125,8 @@
           { id: 'bahasa-cina-tahun-3-karangan-menyertai-pertandingan-nyanyian-ms-50', hal: 50, tajuk: '参加歌唱比赛', ms: 'Menyertai Pertandingan Nyanyian (buku karangan m.s. 50)', auto: true, dari: '2027-01-02' }]
       },
       Ezequiel: {
-        [BC]: [{ id: 'bahasa-cina-tahun-6-karangan-sebab-saya-mahu-ke-angkasa', tajuk: '我想去太空的理由', ms: 'Sebab saya mahu ke angkasa lepas', auto: true, dari: '2026-12-30' },
+        [BC]: [{ id: 'bahasa-cina-tahun-6-karangan-cara-bermain-guli-ms-2', hal: 2, tajuk: '打弹子的玩法', ms: 'Cara bermain guli (buku karangan m.s. 2)', auto: true, dari: '2027-01-02' },
+          { id: 'bahasa-cina-tahun-6-karangan-sebab-saya-mahu-ke-angkasa', tajuk: '我想去太空的理由', ms: 'Sebab saya mahu ke angkasa lepas', auto: true, dari: '2026-12-30' },
           { id: 'bahasa-cina-tahun-6-karangan-cara-belajar-matematik', tajuk: '学习数学的方法', ms: 'Cara belajar matematik', auto: true, dari: '2026-12-28' }]
       },
       Elnathan: {

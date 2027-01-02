@@ -1,0 +1,143 @@
+{
+ "hal": 10,
+ "gambar": "img/bahasa-cina-tahun-3-karangan-tentang-diri-saya-ms-10/lukisan.png",
+ "lukisan": true,
+ "auto": true,
+ "tajuk": {
+  "zh": "我的自述",
+  "py": "wǒ de zì shù",
+  "ms": "Tentang Diri Saya",
+  "en": "About Myself"
+ },
+ "nombor": true,
+ "perenggan": [
+  [
+   {
+    "zh": "我叫戴家宇，今年八岁，是培华小学二年级的一名学生。",
+    "py": "wǒ jiào dài jiā yǔ jīn nián bā suì shì péi huá xiǎo xué èr nián jí de yì míng xué sheng",
+    "ms": "Nama saya Dai Jiayu, berumur lapan tahun, murid Tahun Dua di Sekolah Pei Hwa.",
+    "en": "My name is Dai Jiayu. I am eight and a Year Two pupil at Pei Hwa Primary School."
+   }
+  ],
+  [
+   {
+    "zh": "我长得高大，浓浓的眉毛下有一对有神的眼睛，高高的鼻梁上架着一副小眼镜，微微一笑，会露出洁白的牙齿。",
+    "py": "wǒ zhǎng de gāo dà nóng nóng de méi máo xià yǒu yí duì yǒu shén de yǎn jing gāo gāo de bí liáng shàng jià zhe yí fù xiǎo yǎn jìng wēi wēi yí xiào huì lù chū jié bái de yá chǐ",
+    "ms": "Badan saya tinggi dan besar. Di bawah kening yang lebat ada sepasang mata yang bersinar, dan di atas hidung yang mancung ada cermin mata kecil. Apabila tersenyum, nampak gigi saya yang putih bersih.",
+    "en": "I am tall and big. Under thick eyebrows I have a pair of bright eyes, and small glasses sit on my high nose. When I smile, my clean white teeth show."
+   }
+  ],
+  [
+   {
+    "zh": "我是一个爱学习的孩子。",
+    "py": "wǒ shì yí gè ài xué xí de hái zi",
+    "ms": "Saya seorang kanak-kanak yang suka belajar.",
+    "en": "I am a child who loves learning."
+   },
+   {
+    "zh": "我每天按时上学，上课专心听讲，主动举手回答问题。",
+    "py": "wǒ měi tiān àn shí shàng xué shàng kè zhuān xīn tīng jiǎng zhǔ dòng jǔ shǒu huí dá wèn tí",
+    "ms": "Setiap hari saya ke sekolah tepat pada masanya, memberi perhatian di kelas dan mengangkat tangan sendiri untuk menjawab soalan.",
+    "en": "Every day I go to school on time, listen carefully and raise my hand to answer questions."
+   },
+   {
+    "zh": "课后，我看课外书，认真完成作业。",
+    "py": "kè hòu wǒ kàn kè wài shū rèn zhēn wán chéng zuò yè",
+    "ms": "Selepas kelas, saya membaca buku tambahan dan menyiapkan kerja sekolah dengan bersungguh-sungguh.",
+    "en": "After class, I read extra books and finish my homework seriously."
+   }
+  ],
+  [
+   {
+    "zh": "可是，我做事粗心大意，所以每次考试，我都吃亏。",
+    "py": "kě shì wǒ zuò shì cū xīn dà yì suǒ yǐ měi cì kǎo shì wǒ dōu chī kuī",
+    "ms": "Tetapi saya cuai semasa membuat kerja, jadi saya rugi setiap kali peperiksaan.",
+    "en": "But I am careless, so I lose out in every exam."
+   },
+   {
+    "zh": "我要改掉这个毛病，做个细心的人。",
+    "py": "wǒ yào gǎi diào zhè gè máo bìng zuò gè xì xīn de rén",
+    "ms": "Saya mahu membuang tabiat buruk ini dan menjadi orang yang teliti.",
+    "en": "I want to get rid of this fault and become a careful person."
+   }
+  ]
+ ],
+ "perkataan": [
+  {
+   "zh": "按时",
+   "py": "àn shí",
+   "ms": "tepat pada masanya",
+   "en": "on time"
+  },
+  {
+   "zh": "吃亏",
+   "py": "chī kuī",
+   "ms": "rugi",
+   "en": "to lose out"
+  },
+  {
+   "zh": "毛病",
+   "py": "máo bìng",
+   "ms": "tabiat buruk, kelemahan",
+   "en": "fault, bad habit"
+  },
+  {
+   "zh": "眉毛",
+   "py": "méi máo",
+   "ms": "kening",
+   "en": "eyebrow"
+  },
+  {
+   "zh": "主动",
+   "py": "zhǔ dòng",
+   "ms": "dengan rela sendiri",
+   "en": "on one's own initiative"
+  },
+  {
+   "zh": "粗心大意",
+   "py": "cū xīn dà yì",
+   "ms": "cuai",
+   "en": "careless"
+  },
+  {
+   "zh": "细心",
+   "py": "xì xīn",
+   "ms": "teliti",
+   "en": "careful"
+  }
+ ],
+ "latihan": {
+  "tajuk": {
+   "zh": "习作：《我的自述》",
+   "py": "xí zuò wǒ de zì shù",
+   "ms": "Latihan menulis: Tentang Diri Saya",
+   "en": "Writing practice: About Myself"
+  },
+  "isi": [
+   {
+    "zh": "你的姓名、年龄和就读的学校。",
+    "py": "nǐ de xìng míng nián líng hé jiù dú de xué xiào",
+    "ms": "Nama, umur dan sekolah kamu.",
+    "en": "Your name, age and school."
+   },
+   {
+    "zh": "描写自己的外貌。",
+    "py": "miáo xiě zì jǐ de wài mào",
+    "ms": "Gambarkan rupa diri kamu.",
+    "en": "Describe your appearance."
+   },
+   {
+    "zh": "写出自己的学习情况和优点。",
+    "py": "xiě chū zì jǐ de xué xí qíng kuàng hé yōu diǎn",
+    "ms": "Tulis tentang pelajaran dan kebaikan kamu.",
+    "en": "Write about your studies and strengths."
+   },
+   {
+    "zh": "说出自己的缺点和改过的决心。",
+    "py": "shuō chū zì jǐ de quē diǎn hé gǎi guò de jué xīn",
+    "ms": "Nyatakan kelemahan kamu dan azam untuk berubah.",
+    "en": "State your weaknesses and your resolve to improve."
+   }
+  ]
+ }
+}

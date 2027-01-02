@@ -1,0 +1,161 @@
+{
+ "hal": 23,
+ "gambar": "img/bahasa-cina-tahun-3-karangan-saya-sakit-ms-23/lukisan.png",
+ "lukisan": true,
+ "auto": true,
+ "tajuk": {
+  "zh": "我生病了",
+  "py": "wǒ shēng bìng le",
+  "ms": "Saya Sakit",
+  "en": "I Fell Ill"
+ },
+ "nombor": true,
+ "perenggan": [
+  [
+   {
+    "zh": "昨天下午，我从学校回家时，下了一场大雨。",
+    "py": "zuó tiān xià wǔ wǒ cóng xué xiào huí jiā shí xià le yì cháng dà yǔ",
+    "ms": "Petang semalam, semasa saya pulang dari sekolah, hujan turun dengan lebat.",
+    "en": "Yesterday afternoon, it rained heavily as I was going home from school."
+   },
+   {
+    "zh": "因为忘了带雨伞，我只好冒着雨回家。",
+    "py": "yīn wèi wàng le dài yǔ sǎn wǒ zhǐ hǎo mào zhe yǔ huí jiā",
+    "ms": "Oleh sebab terlupa membawa payung, saya terpaksa meredah hujan pulang ke rumah.",
+    "en": "Because I had forgotten my umbrella, I had to go home in the rain."
+   }
+  ],
+  [
+   {
+    "zh": "晚上，我觉得全身不舒服，没有胃口吃饭。",
+    "py": "wǎn shàng wǒ jué de quán shēn bù shū fu méi yǒu wèi kǒu chī fàn",
+    "ms": "Pada waktu malam, seluruh badan saya rasa tidak sihat dan saya tiada selera makan.",
+    "en": "At night I felt unwell all over and had no appetite."
+   },
+   {
+    "zh": "父母便带我到诊所给医生检查。",
+    "py": "fù mǔ biàn dài wǒ dào zhěn suǒ gěi yī shēng jiǎn chá",
+    "ms": "Ibu bapa saya membawa saya ke klinik untuk diperiksa doktor.",
+    "en": "My parents took me to the clinic to see the doctor."
+   },
+   {
+    "zh": "医生说我发烧了。",
+    "py": "yī shēng shuō wǒ fā shāo le",
+    "ms": "Doktor berkata saya demam.",
+    "en": "The doctor said I had a fever."
+   },
+   {
+    "zh": "他给我配了一些药，并吩咐我多休息。",
+    "py": "tā gěi wǒ pèi le yì xiē yào bìng fēn fù wǒ duō xiū xī",
+    "ms": "Dia memberi saya ubat dan menyuruh saya banyak berehat.",
+    "en": "He gave me some medicine and told me to rest more."
+   }
+  ],
+  [
+   {
+    "zh": "我很感谢父母亲，因为在我生病时，他们轮流到我的睡房，陪我睡觉。",
+    "py": "wǒ hěn gǎn xiè fù mǔ qīn yīn wèi zài wǒ shēng bìng shí tā men lún liú dào wǒ de shuì fáng péi wǒ shuì jiào",
+    "ms": "Saya sangat berterima kasih kepada ibu bapa saya kerana semasa saya sakit, mereka bergilir-gilir datang ke bilik menemani saya tidur.",
+    "en": "I am very grateful to my parents, because when I was ill they took turns keeping me company in my bedroom."
+   },
+   {
+    "zh": "他们无微不至地照顾我，使我感动不已。",
+    "py": "tā men wú wēi bú zhì de zhào gù wǒ shǐ wǒ gǎn dòng bù yǐ",
+    "ms": "Mereka menjaga saya dengan penuh teliti sehingga saya sangat terharu.",
+    "en": "They looked after me with every care, which moved me deeply."
+   }
+  ],
+  [
+   {
+    "zh": "我一定要做个孝顺的好孩子，长大后报答父母亲。",
+    "py": "wǒ yí dìng yào zuò gè xiào shùn de hǎo hái zi zhǎng dà hòu bào dá fù mǔ qīn",
+    "ms": "Saya pasti akan menjadi anak yang taat dan membalas jasa ibu bapa apabila besar.",
+    "en": "I will surely be a good, filial child and repay my parents when I grow up."
+   }
+  ]
+ ],
+ "perkataan": [
+  {
+   "zh": "冒",
+   "py": "mào",
+   "ms": "meredah, tidak menghiraukan",
+   "en": "to brave"
+  },
+  {
+   "zh": "无微不至",
+   "py": "wú wēi bú zhì",
+   "ms": "dengan penuh teliti",
+   "en": "with every care"
+  },
+  {
+   "zh": "感动",
+   "py": "gǎn dòng",
+   "ms": "terharu",
+   "en": "moved"
+  },
+  {
+   "zh": "雨伞",
+   "py": "yǔ sǎn",
+   "ms": "payung",
+   "en": "umbrella"
+  },
+  {
+   "zh": "胃口",
+   "py": "wèi kǒu",
+   "ms": "selera makan",
+   "en": "appetite"
+  },
+  {
+   "zh": "发烧",
+   "py": "fā shāo",
+   "ms": "demam",
+   "en": "to have a fever"
+  },
+  {
+   "zh": "休息",
+   "py": "xiū xī",
+   "ms": "berehat",
+   "en": "to rest"
+  },
+  {
+   "zh": "孝顺",
+   "py": "xiào shùn",
+   "ms": "taat kepada ibu bapa",
+   "en": "filial"
+  }
+ ],
+ "latihan": {
+  "tajuk": {
+   "zh": "习作：《医院探病记》",
+   "py": "xí zuò yī yuàn tàn bìng jì",
+   "ms": "Latihan menulis: Melawat Pesakit di Hospital",
+   "en": "Writing practice: A Hospital Visit"
+  },
+  "isi": [
+   {
+    "zh": "班上一个同学得了急病入院。",
+    "py": "bān shàng yí gè tóng xué dé le jí bìng rù yuàn",
+    "ms": "Seorang rakan sekelas jatuh sakit mengejut dan masuk hospital.",
+    "en": "A classmate fell suddenly ill and went into hospital."
+   },
+   {
+    "zh": "约了同学带水果、鲜花一起到医院探病。",
+    "py": "yuē le tóng xué dài shuǐ guǒ xiān huā yì qǐ dào yī yuàn tàn bìng",
+    "ms": "Saya mengajak rakan-rakan membawa buah dan bunga untuk melawatnya.",
+    "en": "I asked classmates to visit together with fruit and flowers."
+   },
+   {
+    "zh": "和同学聊天后，向他道别。",
+    "py": "hé tóng xué liáo tiān hòu xiàng tā dào bié",
+    "ms": "Selepas berbual dengannya, kami mengucapkan selamat tinggal.",
+    "en": "After chatting with him, we said goodbye."
+   },
+   {
+    "zh": "生病后不能上学，要多注意健康。",
+    "py": "shēng bìng hòu bù néng shàng xué yào duō zhù yì jiàn kāng",
+    "ms": "Apabila sakit kita tidak dapat ke sekolah, jadi jagalah kesihatan.",
+    "en": "When ill you cannot go to school, so take care of your health."
+   }
+  ]
+ }
+}

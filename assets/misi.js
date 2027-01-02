@@ -50,6 +50,8 @@
     (kuiz || []).forEach(q => { const k = subjectOf(q.title).nama + '|' + levelOf(q.title); if (!m.has(k)) m.set(k, []); m.get(k).push(q); });
     return m;
   }).get(n + '|' + currentKid().tahap) || []);
+  // Anak yang mendapat satu karangan setiap hari (C.KARANGAN_HARIAN).
+  const harian = n => { const h = (C.KARANGAN_HARIAN || {})[(currentKid() || {}).nama]; return h && (!n || h.subjek === n) ? h : null; };
   // Karangan bagi satu subjek: senarai KARANGAN, kemudian kuiz "(Karangan …)" baharu pada tahap anak itu, terbaru dahulu.
   const karanganAnak = n => sekali('karangan|' + currentKid().nama + '|' + n, () => kiraKarangan(n));
   function kiraKarangan(n) {
@@ -57,6 +59,7 @@
     const lain = kuizAnak(n).filter(q => !ada.has(q.id) && C.KARANGAN_BARU && q.createdAt && kunciHari(q.createdAt) >= C.KARANGAN_BARU &&
       /\(\s*Karangan\b/i.test(q.title))
       .map(q => ({ id: q.id, tajuk: q.title, auto: true, dari: kunciHari(q.createdAt), kuizSahaja: true }));
+    if (harian(n)) return a.concat(lain).sort((x, y) => (x.hal || 999) - (y.hal || 999));   // satu hari satu: ikut muka surat buku
     return a.concat(lain).sort((x, y) => String(y.dari || '').localeCompare(String(x.dari || '')));
   }
   // Kuiz karangan auto hanya untuk misi "Salin dan baca karangan", bukan misi web.
@@ -98,6 +101,16 @@
     }
     // Peraturan baharu: nota dan kuiz di web 2 ⭐, tugasan buku 1 ⭐ (setiap subjek), piano 1 ⭐, baca buku 1 ⭐.
     const B = C.BINTANG, baru = [];
+    const tgKarangan = (huruf, n) => {
+      const k = (C.KERJA || {})[(C.PILIHAN || []).includes(n) ? 'bahasa' : 'lain'];
+      const kj = tg(huruf, k.emoji, n + ': ' + k.nama, B.kerja, { ket: k.ket, subjek: n });
+      const lulus = karanganAnak(n).filter(x => x.auto && (!x.dari || x.dari <= hari)).map(x => lulusAwal(x.id));
+      const kini = lulus.find(r => r && r.hari === hari);
+      if (kini) Object.assign(kj, { auto: true, siap: true, bintang: B.kerja, pct: kini.pct });
+      else if (lulus.some(r => !r || r.hari > hari)) kj.auto = true;   // karangan belum lulus: tunggu kuiz
+      kj.manual = t.includes(kj.huruf);
+      return kj;
+    };
     senarai.forEach((m, i) => {
       m.maks = B.web;
       if (pisah(hari) && adaNota(m.nama)) {
@@ -121,15 +134,11 @@
         baru.push(m, kz);
         return;
       }
-      const k = (C.KERJA || {})[(C.PILIHAN || []).includes(m.nama) ? 'bahasa' : 'lain'];
-      const kj = tg(String(i + 1), k.emoji, m.nama + ': ' + k.nama, B.kerja, { ket: k.ket, subjek: m.nama });
-      const lulus = karanganAnak(m.nama).filter(x => x.auto && (!x.dari || x.dari <= hari)).map(x => lulusAwal(x.id));
-      const kini = lulus.find(r => r && r.hari === hari);
-      if (kini) Object.assign(kj, { auto: true, siap: true, bintang: B.kerja, pct: kini.pct });
-      else if (lulus.some(r => !r || r.hari > hari)) kj.auto = true;   // karangan belum lulus: tunggu kuiz
-      kj.manual = t.includes(kj.huruf);
-      baru.push(m, kj);
+      baru.push(m, tgKarangan(String(i + 1), m.nama));
     });
+    // Satu hari satu karangan: tambah pada hari yang subjek itu tiada dalam jadual.
+    const kh = harian();
+    if (kh && hari >= kh.dari && !senarai.some(m => m.nama === kh.subjek)) { const kj = tgKarangan('k', kh.subjek); if (kj.auto) baru.push(kj); }
     baru.push(tg('p', '🎹', 'Piano', B.piano), tg('b', '📖', 'Baca ' + j[2], B.buku));
     const siap = baru.filter(m => m.siap).length, semua = siap === baru.length;
     return { senarai: baru, siap, semua, bonus: B.bonus, bintang: baru.reduce((n, m) => n + m.bintang, 0) + (semua ? B.bonus : 0) };
@@ -391,7 +400,7 @@
       const krg = br && !depan && t.jenis === 'tanda' && t.subjek ? karanganAnak(t.subjek) : [];
       // Yang belum lulus dahulu; yang sudah lulus hanya dipaparkan pada hari itu atau jika tiada yang baharu.
       const belum = krg.filter(x => !x.auto || !lulusAwal(x.id)), hariIniLulus = krg.filter(x => x.auto && (lulusAwal(x.id) || {}).hari === pilih);
-      const papar = hariIniLulus.concat(belum).slice(0, 3);
+      const papar = harian(t.subjek) ? (hariIniLulus.length ? hariIniLulus : belum.slice(0, 1)) : hariIniLulus.concat(belum).slice(0, 3);
       if (krg.length) {
         const k = el('div', 'tg-k');
         (papar.length ? papar : krg.slice(0, 1)).forEach(x => {
@@ -494,7 +503,7 @@
     'Subjek lain: buat latihan buku kerja sekurang-kurangnya 2 muka surat, topik sama seperti di web, kemudian tanda siap: ⭐',
     'Hanya cubaan pertama setiap kuiz dikira. Jika semua kuiz subjek itu sudah dijawab, ulangan pun dikira.',
     'Piano: ⭐', 'Baca buku: ⭐',
-    ((C.BINTANG || {}).bonus ? 'Siap semua 6 misi: bonus ' + '⭐'.repeat(C.BINTANG.bonus) : 'Paling banyak 8 ⭐ sehari'), 'Kuiz mesti dijawab pada hari itu dan guna nama kamu sendiri.'];
+    ((C.BINTANG || {}).bonus ? 'Siap semua 6 misi: bonus ' + '⭐'.repeat(C.BINTANG.bonus) : 'Paling banyak 8 ⭐ sehari' + Object.keys(C.KARANGAN_HARIAN || {}).map(a => ' (' + a + ': 9 ⭐ pada hari yang ada karangan tambahan)').join('')), 'Kuiz mesti dijawab pada hari itu dan guna nama kamu sendiri.'];
   if (baharu(hariIni())) $('cara').append(...caraBaru.map(t => el('li', null, t)));
   else $('cara').append(...['Siapkan kuiz subjek hari itu dengan markah ' + C.SELESAI_MIN + '% ke atas: 1 ⭐',
     'Capai ' + C.SASARAN + '% ke atas pada kuiz itu: tambah 1 ⭐', 'Hanya cubaan pertama setiap kuiz dikira untuk bintang. Cubaan 2 dan seterusnya untuk latihan.',

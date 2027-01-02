@@ -1,0 +1,161 @@
+{
+ "hal": 2,
+ "gambar": "img/bahasa-cina-tahun-3-karangan-hobi-saya-ms-2/lukisan.png",
+ "lukisan": true,
+ "auto": true,
+ "tajuk": {
+  "zh": "我的爱好",
+  "py": "wǒ de ài hào",
+  "ms": "Hobi Saya",
+  "en": "My Hobby"
+ },
+ "nombor": true,
+ "perenggan": [
+  [
+   {
+    "zh": "每个人都有自己的爱好，我也不例外。",
+    "py": "měi gè rén dōu yǒu zì jǐ de ài hào wǒ yě bú lì wài",
+    "ms": "Setiap orang ada hobi sendiri, saya pun tidak terkecuali.",
+    "en": "Everyone has their own hobby, and I am no exception."
+   },
+   {
+    "zh": "我的爱好是画画。",
+    "py": "wǒ de ài hào shì huà huà",
+    "ms": "Hobi saya ialah melukis.",
+    "en": "My hobby is drawing."
+   }
+  ],
+  [
+   {
+    "zh": "记得小的时候，我不太会写字，但会拿着笔在纸上画画。",
+    "py": "jì de xiǎo de shí hou wǒ bú tài huì xiě zì dàn huì ná zhe bǐ zài zhǐ shàng huà huà",
+    "ms": "Saya ingat semasa kecil, saya tidak begitu pandai menulis, tetapi pandai memegang pensel dan melukis di atas kertas.",
+    "en": "I remember that when I was little I could not write well, but I could hold a pen and draw on paper."
+   },
+   {
+    "zh": "父母都说我画得好。",
+    "py": "fù mǔ dōu shuō wǒ huà de hǎo",
+    "ms": "Ibu bapa saya berkata lukisan saya cantik.",
+    "en": "My parents said I drew well."
+   },
+   {
+    "zh": "从那时起，我就对画画产生了兴趣。",
+    "py": "cóng nà shí qǐ wǒ jiù duì huà huà chǎn shēng le xìng qù",
+    "ms": "Sejak itu, saya mula berminat melukis.",
+    "en": "Since then, I have been interested in drawing."
+   }
+  ],
+  [
+   {
+    "zh": "在六岁时，我参加了绘画班。",
+    "py": "zài liù suì shí wǒ cān jiā le huì huà bān",
+    "ms": "Semasa berumur enam tahun, saya menyertai kelas lukisan.",
+    "en": "When I was six, I joined an art class."
+   },
+   {
+    "zh": "经过长期的练习，我现在可会画画了。",
+    "py": "jīng guò cháng qī de liàn xí wǒ xiàn zài kě huì huà huà le",
+    "ms": "Selepas berlatih untuk masa yang lama, sekarang saya memang pandai melukis.",
+    "en": "After long practice, I can now draw really well."
+   },
+   {
+    "zh": "只要一有时间，我就会挥动彩笔，在纸上画起来，不一会儿，就出现一幅美丽的图画。",
+    "py": "zhǐ yào yì yǒu shí jiān wǒ jiù huì huī dòng cǎi bǐ zài zhǐ shàng huà qǐ lái bù yí huì ér jiù chū xiàn yì fú měi lì de tú huà",
+    "ms": "Asalkan ada masa, saya akan menggerakkan pen warna dan melukis di atas kertas. Tidak lama kemudian, muncullah sebuah gambar yang cantik.",
+    "en": "Whenever I have time, I wave my colour pens and draw on paper, and soon a beautiful picture appears."
+   }
+  ],
+  [
+   {
+    "zh": "我要继续努力，希望长大后能够当个画家。",
+    "py": "wǒ yào jì xù nǔ lì xī wàng zhǎng dà hòu néng gòu dāng gè huà jiā",
+    "ms": "Saya mahu terus berusaha dan berharap dapat menjadi pelukis apabila besar nanti.",
+    "en": "I will keep working hard and hope to become an artist when I grow up."
+   }
+  ]
+ ],
+ "perkataan": [
+  {
+   "zh": "例外",
+   "py": "lì wài",
+   "ms": "terkecuali",
+   "en": "exception"
+  },
+  {
+   "zh": "长期",
+   "py": "cháng qī",
+   "ms": "masa yang lama",
+   "en": "long-term"
+  },
+  {
+   "zh": "挥动",
+   "py": "huī dòng",
+   "ms": "menggerakkan, mengayunkan tangan",
+   "en": "to wave, to swing"
+  },
+  {
+   "zh": "爱好",
+   "py": "ài hào",
+   "ms": "hobi",
+   "en": "hobby"
+  },
+  {
+   "zh": "画画",
+   "py": "huà huà",
+   "ms": "melukis",
+   "en": "to draw"
+  },
+  {
+   "zh": "兴趣",
+   "py": "xìng qù",
+   "ms": "minat",
+   "en": "interest"
+  },
+  {
+   "zh": "继续",
+   "py": "jì xù",
+   "ms": "meneruskan",
+   "en": "to continue"
+  },
+  {
+   "zh": "画家",
+   "py": "huà jiā",
+   "ms": "pelukis",
+   "en": "artist"
+  }
+ ],
+ "latihan": {
+  "tajuk": {
+   "zh": "习作：《我的爱好》",
+   "py": "xí zuò wǒ de ài hào",
+   "ms": "Latihan menulis: Hobi Saya",
+   "en": "Writing practice: My Hobby"
+  },
+  "isi": [
+   {
+    "zh": "打乒乓是我的爱好。",
+    "py": "dǎ pīng pāng shì wǒ de ài hào",
+    "ms": "Bermain pingpong ialah hobi saya.",
+    "en": "Playing table tennis is my hobby."
+   },
+   {
+    "zh": "下课铃声响了，就和同学打乒乓。",
+    "py": "xià kè líng shēng xiǎng le jiù hé tóng xué dǎ pīng pāng",
+    "ms": "Apabila loceng rehat berbunyi, saya bermain pingpong dengan rakan sekelas.",
+    "en": "When the recess bell rings, I play table tennis with my classmates."
+   },
+   {
+    "zh": "常观赏乒乓比赛，从中学习。",
+    "py": "cháng guān shǎng pīng pāng bǐ sài cóng zhōng xué xí",
+    "ms": "Selalu menonton pertandingan pingpong dan belajar daripadanya.",
+    "en": "I often watch table tennis matches and learn from them."
+   },
+   {
+    "zh": "打乒乓是一项有益身心的运动。",
+    "py": "dǎ pīng pāng shì yí xiàng yǒu yì shēn xīn de yùn dòng",
+    "ms": "Pingpong ialah sukan yang baik untuk badan dan minda.",
+    "en": "Table tennis is a sport that is good for body and mind."
+   }
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "hal": 38,
+ "gambar": "img/bahasa-cina-tahun-3-karangan-sekolah-saya-ms-38/lukisan.png",
+ "lukisan": true,
+ "auto": true,
+ "tajuk": {
+  "zh": "我的学校",
+  "py": "wǒ de xué xiào",
+  "ms": "Sekolah Saya",
+  "en": "My School"
+ },
+ "nombor": true,
+ "perenggan": [
+  [
+   {
+    "zh": "我的学校坐落在一个环境幽静的市郊，四周一片青葱。",
+    "py": "wǒ de xué xiào zuò luò zài yí gè huán jìng yōu jìng de shì jiāo sì zhōu yí piàn qīng cōng",
+    "ms": "Sekolah saya terletak di pinggir bandar yang tenang, dikelilingi kehijauan.",
+    "en": "My school stands in a quiet suburb, with greenery all around."
+   }
+  ],
+  [
+   {
+    "zh": "站在校门口，你可以看到围墙上九个黑色大字——“光明国民型华文小学”。",
+    "py": "zhàn zài xiào mén kǒu nǐ kě yǐ kàn dào wéi qiáng shàng jiǔ gè hēi sè dà zì guāng míng guó mín xíng huá wén xiǎo xué",
+    "ms": "Apabila berdiri di pintu pagar, kamu dapat melihat sembilan tulisan besar berwarna hitam pada tembok: \"Sekolah Jenis Kebangsaan (Cina) Kwang Ming\".",
+    "en": "Standing at the school gate, you can see nine big black characters on the wall: \"SJK (C) Kwang Ming\"."
+   },
+   {
+    "zh": "走进学校，眼前是一个宽广的草场。",
+    "py": "zǒu jìn xué xiào yǎn qián shì yí gè kuān guǎng de cǎo chǎng",
+    "ms": "Apabila masuk, di hadapan mata ialah padang yang luas.",
+    "en": "Walking in, you see a wide field."
+   },
+   {
+    "zh": "草场的四边种满了五颜六色的鲜花，美丽极了。",
+    "py": "cǎo chǎng de sì biān zhòng mǎn le wǔ yán liù sè de xiān huā měi lì jí le",
+    "ms": "Di sekeliling padang ditanam bunga pelbagai warna, cantik sungguh.",
+    "en": "Colourful flowers are planted all round it. It is beautiful."
+   }
+  ],
+  [
+   {
+    "zh": "草场的尽头是两座三层的教学楼，里头是教室和老师的办公室。",
+    "py": "cǎo chǎng de jìn tóu shì liǎng zuò sān céng de jiào xué lóu lǐ tou shì jiào shì hé lǎo shī de bàn gōng shì",
+    "ms": "Di hujung padang ada dua buah bangunan tiga tingkat yang menempatkan bilik darjah dan pejabat guru.",
+    "en": "At the end of the field are two three-storey blocks with classrooms and teachers' offices."
+   },
+   {
+    "zh": "教学楼的走廊里贴满了同学们的美术作品，是同学们展示才能的园地。",
+    "py": "jiào xué lóu de zǒu láng lǐ tiē mǎn le tóng xué men de měi shù zuò pǐn shì tóng xué men zhǎn shì cái néng de yuán dì",
+    "ms": "Koridor bangunan penuh dengan hasil seni murid, tempat murid menunjukkan bakat.",
+    "en": "The corridors are covered with pupils' artwork, a place for them to show their talents."
+   }
+  ],
+  [
+   {
+    "zh": "我爱我的学校，因为这里有老师的关心，也有同学的爱护。",
+    "py": "wǒ ài wǒ de xué xiào yīn wèi zhè lǐ yǒu lǎo shī de guān xīn yě yǒu tóng xué de ài hù",
+    "ms": "Saya sayang sekolah saya kerana di sini ada guru yang mengambil berat dan rakan yang penyayang.",
+    "en": "I love my school because here I have my teachers' care and my classmates' affection."
+   }
+  ]
+ ],
+ "perkataan": [
+  {
+   "zh": "坐落",
+   "py": "zuò luò",
+   "ms": "terletak",
+   "en": "to be located"
+  },
+  {
+   "zh": "青葱",
+   "py": "qīng cōng",
+   "ms": "hijau segar",
+   "en": "lush green"
+  },
+  {
+   "zh": "展示",
+   "py": "zhǎn shì",
+   "ms": "menunjukkan",
+   "en": "to display"
+  },
+  {
+   "zh": "幽静",
+   "py": "yōu jìng",
+   "ms": "tenang dan sunyi",
+   "en": "quiet and peaceful"
+  },
+  {
+   "zh": "宽广",
+   "py": "kuān guǎng",
+   "ms": "luas",
+   "en": "wide"
+  },
+  {
+   "zh": "尽头",
+   "py": "jìn tóu",
+   "ms": "hujung",
+   "en": "the end"
+  },
+  {
+   "zh": "走廊",
+   "py": "zǒu láng",
+   "ms": "koridor",
+   "en": "corridor"
+  },
+  {
+   "zh": "才能",
+   "py": "cái néng",
+   "ms": "bakat",
+   "en": "talent"
+  }
+ ],
+ "latihan": {
+  "tajuk": {
+   "zh": "习作：《我的教室》",
+   "py": "xí zuò wǒ de jiào shì",
+   "ms": "Latihan menulis: Bilik Darjah Saya",
+   "en": "Writing practice: My Classroom"
+  },
+  "isi": [
+   {
+    "zh": "我的教室是在教学楼的底层。",
+    "py": "wǒ de jiào shì shì zài jiào xué lóu de dǐ céng",
+    "ms": "Bilik darjah saya di tingkat bawah bangunan.",
+    "en": "My classroom is on the ground floor."
+   },
+   {
+    "zh": "一进教室，眼前是一张张整齐的课桌和课椅。",
+    "py": "yí jìn jiào shì yǎn qián shì yì zhāng zhāng zhěng qí de kè zhuō hé kè yǐ",
+    "ms": "Sebaik sahaja masuk, nampak meja dan kerusi yang tersusun kemas.",
+    "en": "On entering, you see neat rows of desks and chairs."
+   },
+   {
+    "zh": "前面有教学用的白板，后面有展示同学作品的板报。",
+    "py": "qián miàn yǒu jiào xué yòng de bái bǎn hòu miàn yǒu zhǎn shì tóng xué zuò pǐn de bǎn bào",
+    "ms": "Di depan ada papan putih, di belakang ada papan kenyataan yang memaparkan hasil murid.",
+    "en": "In front is a whiteboard, and at the back a board displaying pupils' work."
+   },
+   {
+    "zh": "我的教室真漂亮，我爱我的教室。",
+    "py": "wǒ de jiào shì zhēn piào liang wǒ ài wǒ de jiào shì",
+    "ms": "Bilik darjah saya sungguh cantik. Saya sayang bilik darjah saya.",
+    "en": "My classroom is really pretty. I love it."
+   }
+  ]
+ }
+}

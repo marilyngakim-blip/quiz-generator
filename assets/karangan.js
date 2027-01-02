@@ -80,6 +80,7 @@
       g.append(b);
     }
     tj.append(zh(p.tajuk), el('div', 'ms', p.tajuk.ms), el('div', 'en', p.tajuk.en));
+    if (p.hal) tj.append(el('div', 'kr-hal', '📖 Buku karangan muka surat ' + p.hal));   // nombor muka surat buku, jika ada
     k.append(g, tj);
     if (p.lukisan && p.gambar) {   // lukisan hiasan (bukan gambar teks)
       const g = el('img'); g.src = 'quizzes/' + p.gambar; g.alt = ''; g.style.cssText = 'display:block;width:100%;border-radius:14px;margin:10px 0';

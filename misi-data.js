@@ -70,7 +70,8 @@
     KARANGAN_BARU: '2026-12-28',
     KARANGAN: {
       Elzeario: {
-        [BC]: [{ id: 'bahasa-cina-tahun-3-karangan-hari-jadi-saya', tajuk: '我的生日', ms: 'Hari jadi saya', auto: true, dari: '2026-12-30' },
+        [BC]: [{ id: 'bahasa-cina-tahun-3-karangan-ikan-emas-saya-ms-1', tajuk: '我的小金鱼', ms: 'Ikan emas saya (buku karangan m.s. 1)', auto: true, dari: '2027-01-02' },
+          { id: 'bahasa-cina-tahun-3-karangan-hari-jadi-saya', tajuk: '我的生日', ms: 'Hari jadi saya', auto: true, dari: '2026-12-30' },
           { id: 'bahasa-cina-tahun-3-karangan-kartun-kegemaran-saya', tajuk: '我最爱看的动画片', ms: 'Kartun yang paling saya suka', auto: true, dari: '2026-12-28' }]
       },
       Ezequiel: {

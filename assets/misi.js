@@ -139,7 +139,13 @@
     // Satu hari satu karangan: tambah pada hari yang subjek itu tiada dalam jadual.
     const kh = harian();
     if (kh && hari >= kh.dari && !senarai.some(m => m.nama === kh.subjek)) { const kj = tgKarangan('k', kh.subjek); if (kj.auto) baru.push(kj); }
-    baru.push(tg('p', '🎹', 'Piano', B.piano), tg('b', '📖', 'Baca ' + j[2], B.buku));
+    // Anak dalam C.BUKU_AUTO: karangan subjek itu yang siap hari ini turut menyiapkan misi baca buku.
+    const bk = tg('b', '📖', 'Baca ' + j[2], B.buku), ba = (C.BUKU_AUTO || {})[currentKid().nama];
+    if (ba && ba.buku === j[2] && hari >= ba.dari) {
+      bk.ikut = ba.subjek;
+      if (baru.some(m => m.jenis === 'tanda' && m.subjek === ba.subjek && m.pct != null)) Object.assign(bk, { ikutSiap: true, siap: true, bintang: B.buku });
+    }
+    baru.push(tg('p', '🎹', 'Piano', B.piano), bk);
     const siap = baru.filter(m => m.siap).length, semua = siap === baru.length;
     return { senarai: baru, siap, semua, bonus: B.bonus, bintang: baru.reduce((n, m) => n + m.bintang, 0) + (semua ? B.bonus : 0) };
   }
@@ -364,6 +370,8 @@
       const br = baharu(pilih), berNota = adaNota(t.nama);
       if (t.auto) ket = t.pct != null ? 'Siap, kuiz karangan ' + t.pct + '%' : t.siap ? 'Siap'
         : pilih < kini ? 'Tidak dibuat' : 'Baca dan salin karangan, kemudian jawab kuiznya (' + C.SELESAI_MIN + '% ke atas). ' + '⭐'.repeat(t.maks) + ' dikira sendiri';
+      else if (t.ikutSiap) ket = 'Siap sendiri, karangan ' + t.ikut + ' sudah siap';
+      else if (t.ikut && !t.siap && pilih >= kini) ket = 'Siap sendiri selepas karangan ' + t.ikut + ' dibaca, disalin dan kuiznya lulus: ' + '⭐'.repeat(t.maks);
       else if (t.jenis === 'tanda') ket = t.siap ? 'Siap' : (t.ket ? t.ket + '. ' : '') + 'Tanda selepas siap' + (br ? ' untuk ' + '⭐'.repeat(t.maks) : '');
       else if (t.pisah && t.kuiz && !t.nota) ket = 'Kuiz sudah dijawab, ' + t.terbaik.pct + '%. ' + (pilih < kini ? 'Nota tidak dibaca' : 'Baca nota untuk dapat ' + '⭐'.repeat(t.maks));
       else if (t.buku) ket = 'Siap, latihan buku kerja';
@@ -388,7 +396,7 @@
         b.disabled = depan || sebelum;
         b.addEventListener('click', () => togol(pilih, t.huruf));
         if (br && t.bintang) a.append(el('span', 'tg-b', '⭐'.repeat(t.bintang)));
-        if (!t.auto || (t.manual && t.pct == null)) a.append(b);
+        if (!t.ikutSiap && (!t.auto || (t.manual && t.pct == null))) a.append(b);
       }
       d.append(a);
       if (t.pisah) {
@@ -502,7 +510,7 @@
     ...Object.entries(C.GANTI_KERJA || {}).map(([a, g]) => 'Setiap hari ' + a + ': jawab juga satu kuiz ' + g.subjek + ' dengan markah ' + C.SELESAI_MIN + '% ke atas: ⭐ dikira sendiri. Tiada latihan buku kerja untuk ' + a + '.'),
     'Subjek lain: buat latihan buku kerja sekurang-kurangnya 2 muka surat, topik sama seperti di web, kemudian tanda siap: ⭐',
     'Hanya cubaan pertama setiap kuiz dikira. Jika semua kuiz subjek itu sudah dijawab, ulangan pun dikira.',
-    'Piano: ⭐', 'Baca buku: ⭐',
+    'Piano: ⭐', 'Baca buku: ⭐' + Object.entries(C.BUKU_AUTO || {}).map(([a, x]) => ' (' + a + ', hari ' + x.buku + ': dikira sendiri selepas karangan ' + x.subjek + ' siap)').join(''),
     ((C.BINTANG || {}).bonus ? 'Siap semua 6 misi: bonus ' + '⭐'.repeat(C.BINTANG.bonus) : 'Paling banyak 8 ⭐ sehari' + Object.keys(C.KARANGAN_HARIAN || {}).map(a => ' (' + a + ': 9 ⭐ pada hari yang ada karangan tambahan)').join('')), 'Kuiz mesti dijawab pada hari itu dan guna nama kamu sendiri.'];
   if (baharu(hariIni())) $('cara').append(...caraBaru.map(t => el('li', null, t)));
   else $('cara').append(...['Siapkan kuiz subjek hari itu dengan markah ' + C.SELESAI_MIN + '% ke atas: 1 ⭐',

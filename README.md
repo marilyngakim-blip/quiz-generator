@@ -159,7 +159,7 @@ Empat misi setiap hari mengikut jadual anak: dua kuiz subjek, piano dan baca buk
   Jawapan setiap cubaan disimpan dalam tab **Draf** (QuizId `semakan.<id kuiz>`; jawapan sebelum 30 Dis 2026 dibaca daripada tab Markah melalui formula dalam baris `semakan-lama`); **jangan padam baris itu**.
 - **Sebelum mengubah soalan kuiz yang sudah dijawab**, jalankan `python3 alat/arkib_kuiz.py <id kuiz>` supaya soalan asal kekal boleh dilihat
   semula (`quizzes/arkib/`). Tanpa arkib, laman menunjukkan soalan terkini dengan jawapan betul sahaja.
-- Piano dan baca buku ditanda oleh anak. Tanda disimpan dalam tab **Draf** (QuizId `papan-misi`); **jangan padam baris itu**.
+- Piano dan baca buku ditanda oleh anak. Kecuali `BUKU_AUTO` dalam `misi-data.js`: bagi Elzeario, pada hari Buku Cina, misi baca buku siap sendiri apabila kuiz karangan Bahasa Cina hari itu lulus. Tanda disimpan dalam tab **Draf** (QuizId `papan-misi`); **jangan padam baris itu**.
 - Bintang dikira semula daripada tab Markah dan tanda itu, bermula dari tarikh `MULA`.
 - Jadual, hadiah, bilangan bintang dan fasa Kangaroo: ubah dalam [`misi-data.js`](misi-data.js).
 

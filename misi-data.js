@@ -71,6 +71,9 @@
     // Satu hari satu karangan: setiap hari (juga hari yang tiada Bahasa Cina dalam JADUAL) anak ini dapat satu karangan,
     // ikut nombor muka surat (hal). Karangan yang belum lulus kekal sebagai karangan hari berikutnya. Nilainya 1 bintang. 'dari' = tarikh mula.
     KARANGAN_HARIAN: { Elzeario: { subjek: BC, dari: '2027-01-02' } },
+    // Misi "Baca Buku Cina" siap sendiri apabila karangan hari itu siap (baca, salin dan lulus kuiznya). Hanya pada hari JADUAL anak itu ialah 'buku' ini.
+    // Anak yang tiada di sini masih menanda "Dah siap" sendiri. 'dari' = tarikh mula.
+    BUKU_AUTO: { Elzeario: { buku: 'Buku Cina', subjek: BC, dari: '2027-01-02' } },
     KARANGAN: {
       Elzeario: {
         [BC]: [{ id: 'bahasa-cina-tahun-3-karangan-ikan-emas-saya-ms-1', hal: 1, tajuk: '我的小金鱼', ms: 'Ikan emas saya (buku karangan m.s. 1)', auto: true, dari: '2027-01-02' },
